@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.potential-energy-and-work",
+ "subtopicSlug": "potential-energy-and-work",
+ "subtopicName": "Potential, energy and work",
+ "patterns": [
+  {
+   "id": "field-from-a-potential-function",
+   "name": "Getting the field from a potential function",
+   "approach_note": "The field is minus the gradient of the potential: $E_x=-\\dfrac{\\partial V}{\\partial x}$, $E_y=-\\dfrac{\\partial V}{\\partial y}$, $E_z=-\\dfrac{\\partial V}{\\partial z}$. Differentiate one variable at a time holding the others fixed, then put the coordinates of the point in. The minus sign is the whole question — most wrong options are the gradient with the sign left off.",
+   "count": 1
+  },
+  {
+   "id": "work-done-in-a-non-uniform-field",
+   "name": "Work done moving a charge through a non-uniform field",
+   "approach_note": "When $\\vec E$ depends on position, $W=q\\int\\vec E\\cdot d\\vec r=q\\left[\\int E_x\\,dx+\\int E_y\\,dy+\\int E_z\\,dz\\right]$. Because an electrostatic field is conservative each term can be integrated separately between that coordinate's start and end values, so the path never matters.",
+   "count": 1
+  },
+  {
+   "id": "charged-drop-balanced-between-plates",
+   "name": "Charged drop held up between parallel plates",
+   "approach_note": "Balance weight against electric force: $qE=mg$ with $m=\\rho\\cdot\\tfrac43\\pi r^3$, then convert the field to a potential difference with $V=Ed$. Finish by deciding which plate must be at the higher potential — the field has to push the charge upward, so for a positive drop the field points up and the lower plate is the positive one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q39",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 39,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "charged-drop-balanced-between-plates",
+   "format": "single",
+   "question": "Two metal plates $(A,\\,B)$ are kept horizontally with separation of $\\left(\\dfrac{12}{\\pi}\\right)$ cm, with plate $A$ on the top. An atomizer jet sprays oil (density $1.5\\ \\mathrm{g/cm^3}$) droplets of radius $1$ mm horizontally. All oil droplets carry a charge $5$ nC. The potentials $V_A$ and $V_B$ are required on plates $A$ and $B$ respectively in order to ensure the droplets do not descend. The values of $V_A$ and $V_B$ are ________.\n\n(Neglect the air resistance to the droplets and take $g=10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$100\\ V$ and $580\\ V$",
+    "$580\\ V$ and $100\\ V$",
+    "$60\\ V$ and $400\\ V$",
+    "$0\\ V$ and $-200\\ V$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$100\\ V$ and $580\\ V$"
+   },
+   "answer_source": "official",
+   "solution": "**Mass of one droplet.**\n\nWith $\\rho=1.5\\ \\mathrm{g/cm^3}=1500\\ \\mathrm{kg/m^3}$ and $r=1\\ \\mathrm{mm}=10^{-3}$ m,\n\n$$m=\\rho\\cdot\\frac43\\pi r^{3}=1500\\times\\frac43\\pi\\times10^{-9}=2\\pi\\times10^{-6}\\ \\mathrm{kg}.$$\n\n**Field needed to hold it up.**\n\n$$qE=mg\\quad\\Longrightarrow\\quad E=\\frac{mg}{q}=\\frac{2\\pi\\times10^{-6}\\times10}{5\\times10^{-9}}=4000\\pi\\ \\mathrm{V/m}.$$\n\n**Convert to a potential difference.**\n\nThe separation is $d=\\dfrac{12}{\\pi}\\ \\mathrm{cm}=\\dfrac{0.12}{\\pi}$ m, so\n\n$$|\\Delta V|=Ed=4000\\pi\\times\\frac{0.12}{\\pi}=480\\ \\mathrm V.$$\n\nThe $\\pi$ in the separation is there purely to cancel the $\\pi$ from the volume of the sphere.\n\n**Which plate is at the higher potential?**\n\nThe droplets are positively charged, so the force $q\\vec E$ is along $\\vec E$. To hold them up the field must point **upward**, i.e. from the bottom plate $B$ to the top plate $A$. Field points from high to low potential, so $B$ is the higher one:\n\n$$V_B-V_A=480\\ \\mathrm V.$$\n\nOnly $V_A=100\\ \\mathrm V$, $V_B=580\\ \\mathrm V$ fits both the size and the sign.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q37",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "field-from-a-potential-function",
+   "format": "single",
+   "question": "The electric potential as a function of $x,\\,y$ is given by $V=5(x^{2}-y^{2})$ V. The electric field at a point $(2,3)$ m is ________ V/m.",
+   "options": [
+    "$(-20\\hat i+30\\hat j)$",
+    "$(20\\hat i-30\\hat j)$",
+    "$(20\\hat i+45\\hat j)$",
+    "$(-4\\hat i+6\\hat j)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$(-20\\hat i+30\\hat j)$"
+   },
+   "answer_source": "official",
+   "solution": "**The field is minus the gradient of the potential.**\n\n$$E_x=-\\frac{\\partial V}{\\partial x},\\qquad E_y=-\\frac{\\partial V}{\\partial y}.$$\n\n**Differentiate $V=5(x^{2}-y^{2})$.**\n\n$$\\frac{\\partial V}{\\partial x}=10x\\quad\\Longrightarrow\\quad E_x=-10x,$$\n\n$$\\frac{\\partial V}{\\partial y}=-10y\\quad\\Longrightarrow\\quad E_y=+10y.$$\n\nThe minus sign inside $V$ and the minus sign in the gradient cancel for the $y$ part — that is where the two components end up with opposite signs.\n\n**Put in $(x,y)=(2,3)$.**\n\n$$E_x=-10(2)=-20,\\qquad E_y=10(3)=30,$$\n\n$$\\vec E=(-20\\hat i+30\\hat j)\\ \\mathrm{V/m}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "work-done-in-a-non-uniform-field",
+   "format": "numerical",
+   "question": "A three coulomb charge moves from the point $(0,-2,-5)$ to the point $(5,1,2)$ in an electric field expressed as $\\vec E=2x\\hat i+3y^{2}\\hat j+4\\hat k$ N/C. The work done in moving the charge is ________ J.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 186,
+    "text": "186"
+   },
+   "answer_source": "official",
+   "solution": "**The field is conservative, so split the line integral by coordinate.**\n\n$$W=q\\int\\vec E\\cdot d\\vec r=q\\left[\\int E_x\\,dx+\\int E_y\\,dy+\\int E_z\\,dz\\right].$$\n\nEach component depends only on its own variable here, so each integral runs between that coordinate's start and end values and the path never enters the answer.\n\n**Do the three integrals.**\n\n$$\\int_{0}^{5}2x\\,dx=\\big[x^{2}\\big]_0^5=25,$$\n\n$$\\int_{-2}^{1}3y^{2}\\,dy=\\big[y^{3}\\big]_{-2}^{1}=1-(-8)=9,$$\n\n$$\\int_{-5}^{2}4\\,dz=4\\big[z\\big]_{-5}^{2}=4(2-(-5))=28.$$\n\n**Add and multiply by the charge.**\n\n$$W=3\\,(25+9+28)=3\\times62=186\\ \\mathrm J.$$\n\nWatch the $y$ term: $(-2)^3=-8$, and subtracting it *adds* $8$. Reading it as $1-8=-7$ is the usual slip.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

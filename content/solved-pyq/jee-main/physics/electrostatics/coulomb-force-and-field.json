@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.coulomb-force-and-field",
+ "subtopicSlug": "coulomb-force-and-field",
+ "subtopicName": "Coulomb force and electric field",
+ "patterns": [
+  {
+   "id": "coulomb-force-in-vector-form",
+   "name": "Coulomb force between two point charges in vector form",
+   "approach_note": "The charges are given as position vectors, so write $\\vec r$ from the charge producing the force to the charge feeling it, get $r=|\\vec r|$, then use $\\vec F=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1q_2}{r^2}\\,\\hat r$. Keep the sign of the product $q_1q_2$ inside the formula — a negative product simply flips the vector so the force points back along $-\\hat r$.",
+   "count": 1
+  },
+  {
+   "id": "field-of-a-charged-arc-at-its-centre",
+   "name": "Field at the centre of a charged arc or ring",
+   "approach_note": "Split the arc into elements $dq=\\lambda R\\,d\\theta$, each giving $dE=\\dfrac{k\\,dq}{R^2}$ at the centre. The components along the axis of symmetry add and the perpendicular ones cancel, so you only ever integrate $\\cos\\theta$ over the arc. For a half ring this gives the standard result $E=\\dfrac{2k\\lambda}{R}$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-06-s1-q38",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "field-of-a-charged-arc-at-its-centre",
+   "format": "single",
+   "question": "A thin half ring of radius $35$ cm is uniformly charged with a total charge of $Q$ coulomb. If the magnitude of the electric field at centre of the half ring is $100$ V/m, then the value of $Q$ is ________ nC.\n\n$(\\varepsilon_0=8.85\\times10^{-12}\\ \\mathrm{C^2/Nm^2}$ and $\\pi=3.14)$",
+   "options": [
+    "$2.14$",
+    "$2.44$",
+    "$3.25$",
+    "$0.7$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$2.14$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the integral.**\n\nThe half ring has length $\\pi R$, so the linear charge density is\n\n$$\\lambda=\\frac{Q}{\\pi R}.$$\n\nTake an element at angle $\\theta$ measured from the axis of symmetry, carrying $dq=\\lambda R\\,d\\theta$. It produces a field $dE=\\dfrac{k\\,dq}{R^{2}}$ at the centre.\n\n**Only the symmetric component survives.**\n\nPairing elements on either side of the symmetry axis, the components across the axis cancel and the components along it add:\n\n$$E=\\int_{-\\pi/2}^{\\pi/2}\\frac{k\\lambda R\\,d\\theta}{R^{2}}\\cos\\theta=\\frac{k\\lambda}{R}\\big[\\sin\\theta\\big]_{-\\pi/2}^{\\pi/2}=\\frac{2k\\lambda}{R}.$$\n\n**Put $\\lambda$ back in.**\n\n$$E=\\frac{2k}{R}\\cdot\\frac{Q}{\\pi R}=\\frac{2kQ}{\\pi R^{2}}=\\frac{Q}{2\\pi^{2}\\varepsilon_0R^{2}}.$$\n\n**Solve for $Q$.**\n\n$$Q=2\\pi^{2}\\varepsilon_0R^{2}E=2(3.14)^{2}(8.85\\times10^{-12})(0.35)^{2}(100).$$\n\nStep by step: $2\\pi^{2}=19.72$; $19.72\\times8.85\\times10^{-12}=1.745\\times10^{-10}$; $\\times0.1225=2.138\\times10^{-11}$; $\\times100=2.14\\times10^{-9}$ C.\n\n$$Q\\approx2.14\\ \\mathrm{nC}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "coulomb-force-in-vector-form",
+   "format": "single",
+   "question": "Two point charges $q_1=3\\ \\mu C$ and $q_2=-4\\ \\mu C$ are placed at points $(2\\hat i+3\\hat j+3\\hat k)$ and $(\\hat i+\\hat j+\\hat k)$ respectively. Force on charge $q_2$ is ________ N. $\\left(\\text{Take }\\dfrac{1}{4\\pi\\varepsilon_0}=9\\times10^{9}\\ \\text{SI Units}\\right)$",
+   "options": [
+    "$(12\\hat i+24\\hat j+24\\hat k)\\times10^{-3}$",
+    "$(4\\hat i+8\\hat j+8\\hat k)\\times10^{-3}$",
+    "$(3\\hat i+6\\hat j+6\\hat k)\\times10^{-3}$",
+    "$(-4\\hat i-8\\hat j-8\\hat k)\\times10^{-3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$(4\\hat i+8\\hat j+8\\hat k)\\times10^{-3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Separation vector, pointing from $q_1$ towards $q_2$.**\n\n$$\\vec r=(\\hat i+\\hat j+\\hat k)-(2\\hat i+3\\hat j+3\\hat k)=-\\hat i-2\\hat j-2\\hat k,$$\n\n$$r=\\sqrt{1+4+4}=3,\\qquad \\hat r=\\frac{-\\hat i-2\\hat j-2\\hat k}{3}.$$\n\n**Apply Coulomb's law with signs kept in.**\n\n$$\\vec F_{2}=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r^{2}}\\,\\hat r.$$\n\nThe scalar part:\n\n$$\\frac{9\\times10^{9}\\times(3\\times10^{-6})\\times(-4\\times10^{-6})}{3^{2}}=\\frac{-108\\times10^{-3}}{9}=-12\\times10^{-3}.$$\n\n**Multiply by the unit vector.**\n\n$$\\vec F_2=-12\\times10^{-3}\\cdot\\frac{-\\hat i-2\\hat j-2\\hat k}{3}=-4\\times10^{-3}(-\\hat i-2\\hat j-2\\hat k),$$\n\n$$\\vec F_2=(4\\hat i+8\\hat j+8\\hat k)\\times10^{-3}\\ \\mathrm N.$$\n\nThe sign works out as it should: the charges are opposite, so $q_2$ is pulled **towards** $q_1$, i.e. along $+\\hat r$ reversed — back up the vector from $q_1$ to $q_2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

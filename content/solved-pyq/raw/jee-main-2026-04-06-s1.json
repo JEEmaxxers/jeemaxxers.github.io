@@ -1185,22 +1185,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "field-of-a-charged-arc-at-its-centre",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A thin half ring of radius $35$ cm is uniformly charged with a total charge of $Q$ coulomb. If the magnitude of the electric field at centre of the half ring is $100$ V/m, then the value of $Q$ is ________ nC.\n\n$(\\varepsilon_0=8.85\\times10^{-12}\\ \\mathrm{C^2/Nm^2}$ and $\\pi=3.14)$",
+   "options": [
+    "$2.14$",
+    "$2.44$",
+    "$3.25$",
+    "$0.7$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$2.14$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the integral.**\n\nThe half ring has length $\\pi R$, so the linear charge density is\n\n$$\\lambda=\\frac{Q}{\\pi R}.$$\n\nTake an element at angle $\\theta$ measured from the axis of symmetry, carrying $dq=\\lambda R\\,d\\theta$. It produces a field $dE=\\dfrac{k\\,dq}{R^{2}}$ at the centre.\n\n**Only the symmetric component survives.**\n\nPairing elements on either side of the symmetry axis, the components across the axis cancel and the components along it add:\n\n$$E=\\int_{-\\pi/2}^{\\pi/2}\\frac{k\\lambda R\\,d\\theta}{R^{2}}\\cos\\theta=\\frac{k\\lambda}{R}\\big[\\sin\\theta\\big]_{-\\pi/2}^{\\pi/2}=\\frac{2k\\lambda}{R}.$$\n\n**Put $\\lambda$ back in.**\n\n$$E=\\frac{2k}{R}\\cdot\\frac{Q}{\\pi R}=\\frac{2kQ}{\\pi R^{2}}=\\frac{Q}{2\\pi^{2}\\varepsilon_0R^{2}}.$$\n\n**Solve for $Q$.**\n\n$$Q=2\\pi^{2}\\varepsilon_0R^{2}E=2(3.14)^{2}(8.85\\times10^{-12})(0.35)^{2}(100).$$\n\nStep by step: $2\\pi^{2}=19.72$; $19.72\\times8.85\\times10^{-12}=1.745\\times10^{-10}$; $\\times0.1225=2.138\\times10^{-11}$; $\\times100=2.14\\times10^{-9}$ C.\n\n$$Q\\approx2.14\\ \\mathrm{nC}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q39",
@@ -1519,11 +1524,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "work-done-in-a-non-uniform-field",
    "format": "numerical",
-   "question": "",
+   "question": "A three coulomb charge moves from the point $(0,-2,-5)$ to the point $(5,1,2)$ in an electric field expressed as $\\vec E=2x\\hat i+3y^{2}\\hat j+4\\hat k$ N/C. The work done in moving the charge is ________ J.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1531,10 +1536,10 @@
     "text": "186"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The field is conservative, so split the line integral by coordinate.**\n\n$$W=q\\int\\vec E\\cdot d\\vec r=q\\left[\\int E_x\\,dx+\\int E_y\\,dy+\\int E_z\\,dz\\right].$$\n\nEach component depends only on its own variable here, so each integral runs between that coordinate's start and end values and the path never enters the answer.\n\n**Do the three integrals.**\n\n$$\\int_{0}^{5}2x\\,dx=\\big[x^{2}\\big]_0^5=25,$$\n\n$$\\int_{-2}^{1}3y^{2}\\,dy=\\big[y^{3}\\big]_{-2}^{1}=1-(-8)=9,$$\n\n$$\\int_{-5}^{2}4\\,dz=4\\big[z\\big]_{-5}^{2}=4(2-(-5))=28.$$\n\n**Add and multiply by the charge.**\n\n$$W=3\\,(25+9+28)=3\\times62=186\\ \\mathrm J.$$\n\nWatch the $y$ term: $(-2)^3=-8$, and subtracting it *adds* $8$. Reading it as $1-8=-7$ is the usual slip.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q50",

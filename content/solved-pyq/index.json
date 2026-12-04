@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 371,
+   "count": 381,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 71,
+     "count": 81,
      "units": [
       {
        "name": "General & Mechanics",
@@ -170,6 +170,102 @@
             {
              "id": "energy-stored-in-a-stretched-wire",
              "name": "Energy stored in a stretched wire",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Electricity & Magnetism",
+       "chapters": [
+        {
+         "id": "phy.electrostatics",
+         "slug": "electrostatics",
+         "fullSlug": "phy-electrostatics",
+         "name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "phy.electrostatics.gauss-law-and-conductors",
+           "slug": "gauss-law-and-conductors",
+           "name": "Gauss's law and conductors",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "flux-from-enclosed-charge",
+             "name": "Flux through a closed surface from the charge it encloses",
+             "count": 1
+            },
+            {
+             "id": "two-conductors-joined-by-a-wire",
+             "name": "Two charged conductors joined by a wire",
+             "count": 1
+            },
+            {
+             "id": "assertion-reason-on-conductors",
+             "name": "Assertion-Reason on conductors and fields",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.electrostatics.potential-energy-and-work",
+           "slug": "potential-energy-and-work",
+           "name": "Potential, energy and work",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "field-from-a-potential-function",
+             "name": "Getting the field from a potential function",
+             "count": 1
+            },
+            {
+             "id": "work-done-in-a-non-uniform-field",
+             "name": "Work done moving a charge through a non-uniform field",
+             "count": 1
+            },
+            {
+             "id": "charged-drop-balanced-between-plates",
+             "name": "Charged drop held up between parallel plates",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.electrostatics.coulomb-force-and-field",
+           "slug": "coulomb-force-and-field",
+           "name": "Coulomb force and electric field",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "coulomb-force-in-vector-form",
+             "name": "Coulomb force between two point charges in vector form",
+             "count": 1
+            },
+            {
+             "id": "field-of-a-charged-arc-at-its-centre",
+             "name": "Field at the centre of a charged arc or ring",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.electrostatics.electric-dipole",
+           "slug": "electric-dipole",
+           "name": "Electric dipole",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "resultant-field-of-two-dipoles",
+             "name": "Resultant field of two perpendicular dipoles",
+             "count": 1
+            },
+            {
+             "id": "dipole-oscillating-in-a-uniform-field",
+             "name": "Dipole oscillating in a uniform field",
              "count": 1
             }
            ]
@@ -2491,10 +2587,10 @@
   }
  },
  "totals": {
-  "published": 371,
+  "published": 381,
   "held": 2,
-  "notTranscribed": 302,
-  "subtopics": 118,
-  "patterns": 241
+  "notTranscribed": 292,
+  "subtopics": 122,
+  "patterns": 251
  }
 }

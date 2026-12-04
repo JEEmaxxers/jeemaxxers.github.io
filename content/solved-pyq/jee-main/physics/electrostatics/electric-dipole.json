@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.electric-dipole",
+ "subtopicSlug": "electric-dipole",
+ "subtopicName": "Electric dipole",
+ "patterns": [
+  {
+   "id": "resultant-field-of-two-dipoles",
+   "name": "Resultant field of two perpendicular dipoles",
+   "approach_note": "Identify where the point sits relative to each dipole: on the axis of one, $E=\\dfrac{2kp}{r^3}$, and on the equator of the other, $E=\\dfrac{kp}{r^3}$. The two fields are perpendicular, so the direction of the resultant comes straight from $\\tan\\theta=\\dfrac{E_\\perp}{E_\\parallel}$.",
+   "count": 1
+  },
+  {
+   "id": "dipole-oscillating-in-a-uniform-field",
+   "name": "Dipole oscillating in a uniform field",
+   "approach_note": "Small oscillations of a dipole about the field direction have $\\omega=\\sqrt{\\dfrac{pE}{I}}$, so the frequency depends on the field only through $\\sqrt{E}$. When extra fields are switched on, add them as vectors first and use the magnitude of the resultant — the direction of the equilibrium shifts but the frequency does not care about it.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "resultant-field-of-two-dipoles",
+   "format": "single",
+   "question": "Two short electric dipoles $A$ and $B$ having dipole moment $p_1$ and $p_2$ respectively are placed with their axis mutually perpendicular as shown in the figure. The resultant electric field at a point $x$ is making an angle of $60^\\circ$ with the line joining points $O$ and $x$. The ratio of the dipole moments $p_2/p_1$ is ________.",
+   "options": [
+    "$\\dfrac{\\sqrt3}{2}$",
+    "$2\\sqrt3$",
+    "$\\dfrac{1}{\\sqrt3}$",
+    "$\\sqrt3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2\\sqrt3$"
+   },
+   "answer_source": "official",
+   "solution": "**Work out where the point $x$ sits relative to each dipole.**\n\nDipole $A$ lies along the line $Ox$, so $x$ is on the **axial** line of $A$. Dipole $B$ is perpendicular to that line, so $x$ is on the **equatorial** line of $B$. Call the distance $Ox=r$.\n\n**Write the two fields.**\n\nAxial field of $A$, along $Ox$:\n\n$$E_1=\\frac{1}{4\\pi\\varepsilon_0}\\frac{2p_1}{r^{3}}.$$\n\nEquatorial field of $B$, perpendicular to $Ox$:\n\n$$E_2=\\frac{1}{4\\pi\\varepsilon_0}\\frac{p_2}{r^{3}}.$$\n\n**Use the angle.**\n\nThe two are at right angles, so the resultant makes an angle $\\theta$ with $Ox$ given by\n\n$$\\tan\\theta=\\frac{E_2}{E_1}=\\frac{p_2}{2p_1}.$$\n\nPutting $\\theta=60^\\circ$:\n\n$$\\tan 60^\\circ=\\sqrt3=\\frac{p_2}{2p_1}\\quad\\Longrightarrow\\quad \\frac{p_2}{p_1}=2\\sqrt3.$$\n\nThe factor $2$ is the whole point of the question: the axial field of a short dipole is twice its equatorial field at the same distance.",
+   "svg": "<svg viewBox=\"0 0 400 190\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 70 100 L 190 100\"/><path d=\"M 130 45 L 130 155\"/><circle cx=\"70\" cy=\"100\" r=\"3\" fill=\"currentColor\"/><circle cx=\"190\" cy=\"100\" r=\"3\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"45\" r=\"3\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"155\" r=\"3\" fill=\"currentColor\"/><circle cx=\"360\" cy=\"100\" r=\"3\" fill=\"currentColor\"/><path d=\"M 190 100 L 360 100\" stroke-dasharray=\"5 4\"/><text x=\"70\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+</text><text x=\"97\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"118\" y=\"45\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+</text><text x=\"118\" y=\"155\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−</text><text x=\"143\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"143\" y=\"116\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"190\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">x</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-oscillating-in-a-uniform-field",
+   "format": "single",
+   "question": "A rigid dipole undergoes a simple harmonic motion about its centre in the presence of an electric field $\\vec E_1=E_0\\hat x$. If another electric field $\\vec E_2=2E_0(\\hat y+\\hat z)$ is introduced to the system, what will be the percentage change in the frequency of the oscillation (approximate)?",
+   "options": [
+    "$73\\%$",
+    "$63\\%$",
+    "$83\\%$",
+    "$53\\%$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$73\\%$"
+   },
+   "answer_source": "official",
+   "solution": "**Frequency of a dipole oscillating in a uniform field.**\n\nFor small angular displacements about the field direction the restoring torque is $\\tau=-pE\\sin\\theta\\approx-pE\\theta$, so\n\n$$\\omega=\\sqrt{\\frac{pE}{I}}\\qquad\\Longrightarrow\\qquad f\\propto\\sqrt{E}.$$\n\nThe dipole moment $p$ and the moment of inertia $I$ do not change, so only the **magnitude** of the total field matters.\n\n**Field before and after.**\n\nBefore: $E_{\\text{i}}=|E_0\\hat x|=E_0$.\n\nAfter, the two fields add as vectors:\n\n$$\\vec E=E_0\\hat x+2E_0\\hat y+2E_0\\hat z,\\qquad E_{\\text f}=E_0\\sqrt{1^2+2^2+2^2}=3E_0.$$\n\nThe dipole now oscillates about this new direction, but the frequency depends only on how strong the field is.\n\n**Percentage change.**\n\n$$\\frac{f_{\\text f}}{f_{\\text i}}=\\sqrt{\\frac{3E_0}{E_0}}=\\sqrt3\\approx1.732,$$\n\n$$\\text{change}=(1.732-1)\\times100\\approx73\\%.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1151,22 +1151,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "field-from-a-potential-function",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The electric potential as a function of $x,\\,y$ is given by $V=5(x^{2}-y^{2})$ V. The electric field at a point $(2,3)$ m is ________ V/m.",
+   "options": [
+    "$(-20\\hat i+30\\hat j)$",
+    "$(20\\hat i-30\\hat j)$",
+    "$(20\\hat i+45\\hat j)$",
+    "$(-4\\hat i+6\\hat j)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$(-20\\hat i+30\\hat j)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The field is minus the gradient of the potential.**\n\n$$E_x=-\\frac{\\partial V}{\\partial x},\\qquad E_y=-\\frac{\\partial V}{\\partial y}.$$\n\n**Differentiate $V=5(x^{2}-y^{2})$.**\n\n$$\\frac{\\partial V}{\\partial x}=10x\\quad\\Longrightarrow\\quad E_x=-10x,$$\n\n$$\\frac{\\partial V}{\\partial y}=-10y\\quad\\Longrightarrow\\quad E_y=+10y.$$\n\nThe minus sign inside $V$ and the minus sign in the gradient cancel for the $y$ part — that is where the two components end up with opposite signs.\n\n**Put in $(x,y)=(2,3)$.**\n\n$$E_x=-10(2)=-20,\\qquad E_y=10(3)=30,$$\n\n$$\\vec E=(-20\\hat i+30\\hat j)\\ \\mathrm{V/m}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q38",

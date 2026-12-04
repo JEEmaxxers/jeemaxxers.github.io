@@ -1189,22 +1189,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "charged-drop-balanced-between-plates",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two metal plates $(A,\\,B)$ are kept horizontally with separation of $\\left(\\dfrac{12}{\\pi}\\right)$ cm, with plate $A$ on the top. An atomizer jet sprays oil (density $1.5\\ \\mathrm{g/cm^3}$) droplets of radius $1$ mm horizontally. All oil droplets carry a charge $5$ nC. The potentials $V_A$ and $V_B$ are required on plates $A$ and $B$ respectively in order to ensure the droplets do not descend. The values of $V_A$ and $V_B$ are ________.\n\n(Neglect the air resistance to the droplets and take $g=10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$100\\ V$ and $580\\ V$",
+    "$580\\ V$ and $100\\ V$",
+    "$60\\ V$ and $400\\ V$",
+    "$0\\ V$ and $-200\\ V$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$100\\ V$ and $580\\ V$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Mass of one droplet.**\n\nWith $\\rho=1.5\\ \\mathrm{g/cm^3}=1500\\ \\mathrm{kg/m^3}$ and $r=1\\ \\mathrm{mm}=10^{-3}$ m,\n\n$$m=\\rho\\cdot\\frac43\\pi r^{3}=1500\\times\\frac43\\pi\\times10^{-9}=2\\pi\\times10^{-6}\\ \\mathrm{kg}.$$\n\n**Field needed to hold it up.**\n\n$$qE=mg\\quad\\Longrightarrow\\quad E=\\frac{mg}{q}=\\frac{2\\pi\\times10^{-6}\\times10}{5\\times10^{-9}}=4000\\pi\\ \\mathrm{V/m}.$$\n\n**Convert to a potential difference.**\n\nThe separation is $d=\\dfrac{12}{\\pi}\\ \\mathrm{cm}=\\dfrac{0.12}{\\pi}$ m, so\n\n$$|\\Delta V|=Ed=4000\\pi\\times\\frac{0.12}{\\pi}=480\\ \\mathrm V.$$\n\nThe $\\pi$ in the separation is there purely to cancel the $\\pi$ from the volume of the sphere.\n\n**Which plate is at the higher potential?**\n\nThe droplets are positively charged, so the force $q\\vec E$ is along $\\vec E$. To hold them up the field must point **upward**, i.e. from the bottom plate $B$ to the top plate $A$. Field points from high to low potential, so $B$ is the higher one:\n\n$$V_B-V_A=480\\ \\mathrm V.$$\n\nOnly $V_A=100\\ \\mathrm V$, $V_B=580\\ \\mathrm V$ fits both the size and the sign.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q40",
@@ -1218,22 +1223,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-from-enclosed-charge",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two point charges $8\\ \\mu C$ and $-2\\ \\mu C$ are located at $x=2$ cm and $x=4$ cm, respectively on the $x$-axis. The ratio of electric flux due to these charges through two spheres of radii $3$ cm and $5$ cm with their centers at the origin is ________.",
+   "options": [
+    "$4:1$",
+    "$3:4$",
+    "$4:3$",
+    "$4:5$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$4:3$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Gauss's law only counts the charge inside.**\n\n$$\\phi=\\frac{q_{\\text{enc}}}{\\varepsilon_0}.$$\n\n**Sphere of radius $3$ cm, centred at the origin.**\n\nIt reaches out to $x=3$ cm. The $8\\ \\mu$C charge at $x=2$ cm is inside; the $-2\\ \\mu$C charge at $x=4$ cm is outside. So\n\n$$q_1=8\\ \\mu\\mathrm C,\\qquad \\phi_1=\\frac{8\\ \\mu\\mathrm C}{\\varepsilon_0}.$$\n\n**Sphere of radius $5$ cm.**\n\nIt reaches out to $x=5$ cm, so **both** charges are inside:\n\n$$q_2=8-2=6\\ \\mu\\mathrm C,\\qquad \\phi_2=\\frac{6\\ \\mu\\mathrm C}{\\varepsilon_0}.$$\n\n**Ratio.**\n\n$$\\frac{\\phi_1}{\\phi_2}=\\frac{8}{6}=\\frac{4}{3},$$\n\nso the flux ratio is $4:3$. Note the negative charge *reduces* the flux through the larger sphere even though it is farther from the centre — position inside or outside is all that matters, not distance.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q41",

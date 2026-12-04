@@ -1243,6 +1243,64 @@
    "approach_note": "Read the **slope** $\\Delta L / W$ off the straight line, using a far-out point so the reading is accurate. Then rearrange $\\Delta L = \\dfrac{WL}{AY}$ into $Y = \\dfrac{L}{A}\\cdot\\dfrac{1}{\\text{slope}}$. Watch the powers of ten on the axis label."
   }
  ],
+ "phy.electrostatics.coulomb-force-and-field": [
+  {
+   "id": "coulomb-force-in-vector-form",
+   "name": "Coulomb force between two point charges in vector form",
+   "approach_note": "The charges are given as position vectors, so write $\\vec r$ from the charge producing the force to the charge feeling it, get $r=|\\vec r|$, then use $\\vec F=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1q_2}{r^2}\\,\\hat r$. Keep the sign of the product $q_1q_2$ inside the formula — a negative product simply flips the vector so the force points back along $-\\hat r$."
+  },
+  {
+   "id": "field-of-a-charged-arc-at-its-centre",
+   "name": "Field at the centre of a charged arc or ring",
+   "approach_note": "Split the arc into elements $dq=\\lambda R\\,d\\theta$, each giving $dE=\\dfrac{k\\,dq}{R^2}$ at the centre. The components along the axis of symmetry add and the perpendicular ones cancel, so you only ever integrate $\\cos\\theta$ over the arc. For a half ring this gives the standard result $E=\\dfrac{2k\\lambda}{R}$."
+  }
+ ],
+ "phy.electrostatics.electric-dipole": [
+  {
+   "id": "resultant-field-of-two-dipoles",
+   "name": "Resultant field of two perpendicular dipoles",
+   "approach_note": "Identify where the point sits relative to each dipole: on the axis of one, $E=\\dfrac{2kp}{r^3}$, and on the equator of the other, $E=\\dfrac{kp}{r^3}$. The two fields are perpendicular, so the direction of the resultant comes straight from $\\tan\\theta=\\dfrac{E_\\perp}{E_\\parallel}$."
+  },
+  {
+   "id": "dipole-oscillating-in-a-uniform-field",
+   "name": "Dipole oscillating in a uniform field",
+   "approach_note": "Small oscillations of a dipole about the field direction have $\\omega=\\sqrt{\\dfrac{pE}{I}}$, so the frequency depends on the field only through $\\sqrt{E}$. When extra fields are switched on, add them as vectors first and use the magnitude of the resultant — the direction of the equilibrium shifts but the frequency does not care about it."
+  }
+ ],
+ "phy.electrostatics.gauss-law-and-conductors": [
+  {
+   "id": "flux-from-enclosed-charge",
+   "name": "Flux through a closed surface from the charge it encloses",
+   "approach_note": "Gauss's law only cares about the charge inside: $\\phi=\\dfrac{q_{\\text{enc}}}{\\varepsilon_0}$. So the work is geometric — for each surface check which charges fall inside it, add those with their signs, and ignore everything outside however close it sits."
+  },
+  {
+   "id": "two-conductors-joined-by-a-wire",
+   "name": "Two charged conductors joined by a wire",
+   "approach_note": "Joining them makes the potential common, $V=\\dfrac{kQ}{R}$ equal for both. Since the surface field is $E=\\dfrac{kQ}{R^2}=\\dfrac{V}{R}$, the field at the surface goes as $1/R$: the smaller sphere ends up with the larger field even though it carries the smaller charge."
+  },
+  {
+   "id": "assertion-reason-on-conductors",
+   "name": "Assertion-Reason on conductors and fields",
+   "approach_note": "Judge the two statements separately before you compare them. Only then ask whether the Reason is the mechanism behind the Assertion — two true statements about the same topic are very often unrelated, which is exactly what the second option is for."
+  }
+ ],
+ "phy.electrostatics.potential-energy-and-work": [
+  {
+   "id": "field-from-a-potential-function",
+   "name": "Getting the field from a potential function",
+   "approach_note": "The field is minus the gradient of the potential: $E_x=-\\dfrac{\\partial V}{\\partial x}$, $E_y=-\\dfrac{\\partial V}{\\partial y}$, $E_z=-\\dfrac{\\partial V}{\\partial z}$. Differentiate one variable at a time holding the others fixed, then put the coordinates of the point in. The minus sign is the whole question — most wrong options are the gradient with the sign left off."
+  },
+  {
+   "id": "work-done-in-a-non-uniform-field",
+   "name": "Work done moving a charge through a non-uniform field",
+   "approach_note": "When $\\vec E$ depends on position, $W=q\\int\\vec E\\cdot d\\vec r=q\\left[\\int E_x\\,dx+\\int E_y\\,dy+\\int E_z\\,dz\\right]$. Because an electrostatic field is conservative each term can be integrated separately between that coordinate's start and end values, so the path never matters."
+  },
+  {
+   "id": "charged-drop-balanced-between-plates",
+   "name": "Charged drop held up between parallel plates",
+   "approach_note": "Balance weight against electric force: $qE=mg$ with $m=\\rho\\cdot\\tfrac43\\pi r^3$, then convert the field to a potential difference with $V=Ed$. Finish by deciding which plate must be at the higher potential — the field has to push the charge upward, so for a positive drop the field points up and the lower plate is the positive one."
+  }
+ ],
  "phy.kinematics.motion-in-a-straight-line": [
   {
    "id": "free-fall-and-drop-from-a-moving-body",

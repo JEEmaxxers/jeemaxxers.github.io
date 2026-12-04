@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+ "subtopicSlug": "gauss-law-and-conductors",
+ "subtopicName": "Gauss's law and conductors",
+ "patterns": [
+  {
+   "id": "flux-from-enclosed-charge",
+   "name": "Flux through a closed surface from the charge it encloses",
+   "approach_note": "Gauss's law only cares about the charge inside: $\\phi=\\dfrac{q_{\\text{enc}}}{\\varepsilon_0}$. So the work is geometric — for each surface check which charges fall inside it, add those with their signs, and ignore everything outside however close it sits.",
+   "count": 1
+  },
+  {
+   "id": "two-conductors-joined-by-a-wire",
+   "name": "Two charged conductors joined by a wire",
+   "approach_note": "Joining them makes the potential common, $V=\\dfrac{kQ}{R}$ equal for both. Since the surface field is $E=\\dfrac{kQ}{R^2}=\\dfrac{V}{R}$, the field at the surface goes as $1/R$: the smaller sphere ends up with the larger field even though it carries the smaller charge.",
+   "count": 1
+  },
+  {
+   "id": "assertion-reason-on-conductors",
+   "name": "Assertion-Reason on conductors and fields",
+   "approach_note": "Judge the two statements separately before you compare them. Only then ask whether the Reason is the mechanism behind the Assertion — two true statements about the same topic are very often unrelated, which is exactly what the second option is for.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "two-conductors-joined-by-a-wire",
+   "format": "single",
+   "question": "Two charged conducting spheres $S_1$ and $S_2$ of radii $8$ cm and $18$ cm are connected to each other by a wire. After equilibrium is established, the electric fields on $S_1$ and $S_2$ spheres are $E_{S_1}$ and $E_{S_2}$ respectively. The value of $\\dfrac{E_{S_1}}{E_{S_2}}$ is ________.",
+   "options": [
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{4}{9}$",
+    "$\\dfrac{9}{4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{9}{4}$"
+   },
+   "answer_source": "official",
+   "solution": "**The wire forces one common potential.**\n\nCharge flows until both spheres sit at the same potential. For an isolated conducting sphere of radius $R$ carrying charge $Q$,\n\n$$V=\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}.$$\n\nSo at equilibrium $V_1=V_2=V$.\n\n**Write the surface field in terms of that potential.**\n\nThe field just outside the sphere is\n\n$$E=\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^{2}}=\\frac{1}{R}\\left(\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}\\right)=\\frac{V}{R}.$$\n\nThis is the useful form: once the potential is common, the surface field is simply $V/R$.\n\n**Take the ratio.**\n\n$$\\frac{E_{S_1}}{E_{S_2}}=\\frac{V/R_1}{V/R_2}=\\frac{R_2}{R_1}=\\frac{18}{8}=\\frac{9}{4}.$$\n\nThe smaller sphere ends up with the *larger* surface field — the same reason charge concentrates at sharp points on a conductor.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-from-enclosed-charge",
+   "format": "single",
+   "question": "Two point charges $8\\ \\mu C$ and $-2\\ \\mu C$ are located at $x=2$ cm and $x=4$ cm, respectively on the $x$-axis. The ratio of electric flux due to these charges through two spheres of radii $3$ cm and $5$ cm with their centers at the origin is ________.",
+   "options": [
+    "$4:1$",
+    "$3:4$",
+    "$4:3$",
+    "$4:5$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$4:3$"
+   },
+   "answer_source": "official",
+   "solution": "**Gauss's law only counts the charge inside.**\n\n$$\\phi=\\frac{q_{\\text{enc}}}{\\varepsilon_0}.$$\n\n**Sphere of radius $3$ cm, centred at the origin.**\n\nIt reaches out to $x=3$ cm. The $8\\ \\mu$C charge at $x=2$ cm is inside; the $-2\\ \\mu$C charge at $x=4$ cm is outside. So\n\n$$q_1=8\\ \\mu\\mathrm C,\\qquad \\phi_1=\\frac{8\\ \\mu\\mathrm C}{\\varepsilon_0}.$$\n\n**Sphere of radius $5$ cm.**\n\nIt reaches out to $x=5$ cm, so **both** charges are inside:\n\n$$q_2=8-2=6\\ \\mu\\mathrm C,\\qquad \\phi_2=\\frac{6\\ \\mu\\mathrm C}{\\varepsilon_0}.$$\n\n**Ratio.**\n\n$$\\frac{\\phi_1}{\\phi_2}=\\frac{8}{6}=\\frac{4}{3},$$\n\nso the flux ratio is $4:3$. Note the negative charge *reduces* the flux through the larger sphere even though it is farther from the centre — position inside or outside is all that matters, not distance.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q38",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "assertion-reason-on-conductors",
+   "format": "single",
+   "question": "Given below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** In electrostatics, a conductor does not store any net charge inside.\n\n**Reason R:** Inside the capacitor (with no dielectric medium), the free charge carriers, if placed between the plates of capacitor, experience force and drift.\n\nChoose the *correct* answer from the options given below",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Both A and R are true but R is NOT the correct explanation of A"
+   },
+   "answer_source": "official",
+   "solution": "**Check the Assertion.**\n\nIn electrostatic equilibrium the field inside the body of a conductor is zero. Apply Gauss's law to any closed surface drawn entirely inside the metal: $\\oint\\vec E\\cdot d\\vec A=0$, so $q_{\\text{enc}}=0$. Any excess charge therefore sits on the outer surface and none is stored in the interior. **A is true.**\n\n**Check the Reason.**\n\nBetween the plates of a charged capacitor with vacuum in between there *is* a field $E=\\sigma/\\varepsilon_0$. A free charge carrier placed there feels a force $qE$ and drifts across the gap. **R is true.**\n\n**Are they connected?**\n\nR describes free charges in the empty gap *between* the plates — a region where the field is deliberately non-zero. A says there is no net charge *inside the material* of a conductor, which follows from the field being zero there. One is about the gap, the other about the metal, and R gives no reason why the interior of a conductor must be neutral.\n\nSo both statements are true, but R is **not** the explanation of A.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
