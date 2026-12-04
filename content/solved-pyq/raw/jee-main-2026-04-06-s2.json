@@ -1586,22 +1586,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "hydrogen-like-radius",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The Bohr radius of a hydrogen like species is 70.53 pm. The species and the stationary state ($n$) are respectively\n\n(Given : Hydrogen atom Bohr radius is 52.9 pm)",
+   "options": [
+    "$\\mathrm{Li^{2+}}$, 3",
+    "$\\mathrm{He^{+}}$, 3",
+    "$\\mathrm{He^{+}}$, 2",
+    "$\\mathrm{Li^{2+}}$, 2"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\mathrm{Li^{2+}}$, 2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the ratio.** For a hydrogen-like species,\n\n$$ r_n = 52.9\\,\\frac{n^{2}}{Z}\\ \\text{pm} \\quad\\Longrightarrow\\quad \\frac{n^{2}}{Z} = \\frac{r_n}{52.9} $$\n\n**Put the number in.**\n\n$$ \\frac{n^{2}}{Z} = \\frac{70.53}{52.9} = 1.333\\ldots = \\frac{4}{3} $$\n\n**Find the pair that fits.** We need $n^2 = 4$ and $Z = 3$, that is $n = 2$ for lithium — so the species is $\\mathrm{Li^{2+}}$ in its second stationary state.\n\n**Check the others, to be sure no pair also gives $4/3$:**\n\n| option | $Z$ | $n$ | $n^2/Z$ |\n| --- | --- | --- | --- |\n| $\\mathrm{Li^{2+}}$, 3 | 3 | 3 | $9/3 = 3$ |\n| $\\mathrm{He^{+}}$, 3 | 2 | 3 | $9/2 = 4.5$ |\n| $\\mathrm{He^{+}}$, 2 | 2 | 2 | $4/2 = 2$ |\n| $\\mathrm{Li^{2+}}$, 2 | 3 | 2 | $4/3 \\approx 1.33$ |\n\nOnly the last matches.\n\n$\\mathrm{Li^{2+}}$, $n = 2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q53",

@@ -1,0 +1,209 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.atomic-structure",
+ "chapterSlug": "atomic-structure",
+ "chapterFullSlug": "che-atomic-structure",
+ "chapterName": "Atomic Structure",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+ "subtopicSlug": "bohr-model-and-spectra",
+ "subtopicName": "The Bohr model and atomic spectra",
+ "patterns": [
+  {
+   "id": "hydrogen-like-energy-and-ionisation",
+   "name": "Energy and ionisation energy of a hydrogen-like ion",
+   "approach_note": "Any one-electron species obeys $E_n = -\\dfrac{Z^2}{n^2}\\times 13.6\\ \\text{eV}$ (or $\\times\\,2.18\\times10^{-18}$ J). Removing the last electron from the ground state costs $Z^2$ times the hydrogen ionisation energy — so the whole question is usually just spotting $Z$ and squaring it.",
+   "count": 1
+  },
+  {
+   "id": "hydrogen-like-radius",
+   "name": "Radius of a hydrogen-like orbit",
+   "approach_note": "$r_n = 52.9\\,\\dfrac{n^2}{Z}$ pm. Everything depends on the single combination $n^2/Z$, so to compare species work that ratio out for each, and to identify an unknown species divide the given radius by 52.9 pm and find the $(n, Z)$ pair that fits.",
+   "count": 2
+  },
+  {
+   "id": "spectral-line-wavelengths",
+   "name": "Wavelength or wave number of a spectral line",
+   "approach_note": "$\\bar{\\nu} = \\dfrac{1}{\\lambda} = RZ^{2}\\left(\\dfrac{1}{n_1^{2}} - \\dfrac{1}{n_2^{2}}\\right)$. Translate the words first: the series name fixes $n_1$ (Lyman 1, Balmer 2, Paschen 3, Brackett 4), the *first* or *longest-wavelength* line is $n_2 = n_1 + 1$, and the *shortest* wavelength (series limit) is $n_2 = \\infty$.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q52",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "hydrogen-like-energy-and-ionisation",
+   "format": "single",
+   "question": "What is the energy (in J atom$^{-1}$) required for the following process?\n\n$$\\mathrm{Li^{2+}(g)} \\longrightarrow \\mathrm{Li^{3+}(g)} + \\mathrm{e^{-}}$$\n\n(Take the ionization energy for the H atom in the ground state as $2.18 \\times 10^{-18}$ J atom$^{-1}$)",
+   "options": [
+    "$8.72 \\times 10^{-18}$",
+    "$1.962 \\times 10^{-18}$",
+    "$1.962 \\times 10^{-17}$",
+    "$6.54 \\times 10^{-17}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$1.962 \\times 10^{-17}$"
+   },
+   "answer_source": "official",
+   "solution": "**What the process is.** $\\mathrm{Li^{2+}}$ has lost two of its three electrons, so it is a **one-electron (hydrogen-like) species** with $Z = 3$. Removing that last electron is its ionisation energy from the ground state, $n = 1$.\n\n**Energy of a hydrogen-like ion.**\n\n$$ E_n = -\\frac{Z^{2}}{n^{2}} \\times 2.18 \\times 10^{-18}\\ \\text{J} $$\n\nFor $\\mathrm{Li^{2+}}$ in the ground state, $Z = 3$ and $n = 1$:\n\n$$ E_1 = -\\frac{9}{1} \\times 2.18\\times10^{-18} = -1.962\\times10^{-17}\\ \\text{J} $$\n\n**Energy required.** Ionisation takes the electron to $E = 0$, so the energy needed is the magnitude of $E_1$:\n\n$$ \\text{IE} = 1.962 \\times 10^{-17}\\ \\text{J atom}^{-1} $$\n\n**Where the distractors come from.** $8.72\\times10^{-18}$ is $4 \\times$ (that is, $Z^2$ for helium rather than lithium) and $6.54\\times10^{-17}$ uses $Z^2 = 30$; the key step is squaring $Z = 3$, not multiplying by it.\n\n$1.962 \\times 10^{-17}$ J atom$^{-1}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q52",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "spectral-line-wavelengths",
+   "format": "single",
+   "question": "What is the ratio of wave number of first line (lowest energy line) of Balmer series of H atomic spectrum to first line of its Brackett series?",
+   "options": [
+    "5:1",
+    "5:0.81",
+    "5:1.75",
+    "5:27"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "5:0.81"
+   },
+   "answer_source": "official",
+   "solution": "**Translate the names into quantum numbers.** The series is named after where the electron *lands*, and the first line of a series is the smallest jump into it:\n\n- Balmer first line: $n_2 = 3 \\to n_1 = 2$\n- Brackett first line: $n_2 = 5 \\to n_1 = 4$\n\n**Wave numbers.** With $\\bar{\\nu} = R\\left(\\dfrac{1}{n_1^{2}} - \\dfrac{1}{n_2^{2}}\\right)$ and $Z = 1$:\n\n$$ \\bar{\\nu}_{\\text{Balmer}} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = R\\cdot\\frac{9-4}{36} = \\frac{5R}{36} $$\n\n$$ \\bar{\\nu}_{\\text{Brackett}} = R\\left(\\frac{1}{16} - \\frac{1}{25}\\right) = R\\cdot\\frac{25-16}{400} = \\frac{9R}{400} $$\n\n**Take the ratio.**\n\n$$ \\frac{\\bar{\\nu}_{\\text{Balmer}}}{\\bar{\\nu}_{\\text{Brackett}}} = \\frac{5/36}{9/400} = \\frac{5}{36}\\times\\frac{400}{9} = \\frac{2000}{324} = 6.17 $$\n\n**Match it to an option.** Written with 5 in front, $\\dfrac{5}{0.81} = 6.17$ — so the ratio is $5 : 0.81$. (Indeed $\\dfrac{9/400}{5/36}\\times 5 = 0.81$ exactly, since $\\dfrac{324}{400} = 0.81$.)\n\n**5 : 0.81.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q52",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "hydrogen-like-radius",
+   "format": "single",
+   "question": "The species having identical radii according to the Bohr's theory are:\n\nA. H (first orbit)\n\nB. $\\mathrm{He^{+}}$ (first orbit)\n\nC. $\\mathrm{He^{+}}$ (Second orbit)\n\nD. $\\mathrm{Li^{2+}}$ (first orbit)\n\nE. $\\mathrm{Be^{3+}}$ (Second orbit)\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and C Only",
+    "A and E Only",
+    "B and E Only",
+    "C and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "A and E Only"
+   },
+   "answer_source": "official",
+   "solution": "**One formula does it all.** For any one-electron species,\n\n$$ r_n = 52.9\\,\\frac{n^{2}}{Z}\\ \\text{pm} $$\n\nso two species have the same radius exactly when they have the same value of $\\dfrac{n^{2}}{Z}$.\n\n**Work out $n^2/Z$ for each.**\n\n| | species | $Z$ | $n$ | $n^2/Z$ |\n| --- | --- | --- | --- | --- |\n| A | H | 1 | 1 | $1/1 = 1$ |\n| B | $\\mathrm{He^{+}}$ | 2 | 1 | $1/2 = 0.5$ |\n| C | $\\mathrm{He^{+}}$ | 2 | 2 | $4/2 = 2$ |\n| D | $\\mathrm{Li^{2+}}$ | 3 | 1 | $1/3 \\approx 0.33$ |\n| E | $\\mathrm{Be^{3+}}$ | 4 | 2 | $4/4 = 1$ |\n\n**Match them up.** Only **A** and **E** share a value, both giving $n^2/Z = 1$, so both have the hydrogen ground-state radius of 52.9 pm.\n\n**The pattern behind it:** going from H to $\\mathrm{Be^{3+}}$ multiplies $Z$ by 4, which would shrink the orbit fourfold — but moving from $n = 1$ to $n = 2$ multiplies $n^2$ by 4 and exactly undoes it.\n\n**A and E Only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q52",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "spectral-line-wavelengths",
+   "format": "single",
+   "question": "If shortest wavelength of hydrogen atom in Lyman series is $x$, then longest wavelength in Balmer series of $\\mathrm{He^{+}}$ is:",
+   "options": [
+    "$\\dfrac{9x}{5}$",
+    "$\\dfrac{36x}{5}$",
+    "$\\dfrac{x}{4}$",
+    "$\\dfrac{5x}{9}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{9x}{5}$"
+   },
+   "answer_source": "official",
+   "solution": "**The shortest Lyman wavelength of hydrogen.** Shortest wavelength means the largest energy jump, which is the series limit $n = \\infty \\to 1$, with $Z = 1$:\n\n$$ \\frac{1}{x} = R\\left(\\frac{1}{1^{2}} - \\frac{1}{\\infty}\\right) = R \\quad\\Longrightarrow\\quad x = \\frac{1}{R} $$\n\n**The longest Balmer wavelength of $\\mathrm{He^{+}}$.** Longest wavelength means the *smallest* energy jump of the series, and the Balmer series lands on $n = 2$, so it is $n = 3 \\to 2$. For $\\mathrm{He^{+}}$, $Z = 2$ so $Z^{2} = 4$:\n\n$$ \\frac{1}{\\lambda} = R Z^{2}\\left(\\frac{1}{2^{2}} - \\frac{1}{3^{2}}\\right) = 4R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = 4R \\cdot \\frac{5}{36} = \\frac{5R}{9} $$\n\n$$ \\lambda = \\frac{9}{5R} $$\n\n**Write it in terms of $x$.** Since $\\dfrac{1}{R} = x$,\n\n$$ \\lambda = \\frac{9}{5}\\cdot\\frac{1}{R} = \\frac{9x}{5} $$\n\n**Two things to keep straight:** *shortest* wavelength is the $\\infty$ transition while *longest* is the smallest step, and the $Z^2 = 4$ for $\\mathrm{He^{+}}$ must not be forgotten — dropping it would give $\\dfrac{36x}{5}$, which is option 2.\n\n$\\dfrac{9x}{5}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q52",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "hydrogen-like-radius",
+   "format": "single",
+   "question": "The Bohr radius of a hydrogen like species is 70.53 pm. The species and the stationary state ($n$) are respectively\n\n(Given : Hydrogen atom Bohr radius is 52.9 pm)",
+   "options": [
+    "$\\mathrm{Li^{2+}}$, 3",
+    "$\\mathrm{He^{+}}$, 3",
+    "$\\mathrm{He^{+}}$, 2",
+    "$\\mathrm{Li^{2+}}$, 2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\mathrm{Li^{2+}}$, 2"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the ratio.** For a hydrogen-like species,\n\n$$ r_n = 52.9\\,\\frac{n^{2}}{Z}\\ \\text{pm} \\quad\\Longrightarrow\\quad \\frac{n^{2}}{Z} = \\frac{r_n}{52.9} $$\n\n**Put the number in.**\n\n$$ \\frac{n^{2}}{Z} = \\frac{70.53}{52.9} = 1.333\\ldots = \\frac{4}{3} $$\n\n**Find the pair that fits.** We need $n^2 = 4$ and $Z = 3$, that is $n = 2$ for lithium — so the species is $\\mathrm{Li^{2+}}$ in its second stationary state.\n\n**Check the others, to be sure no pair also gives $4/3$:**\n\n| option | $Z$ | $n$ | $n^2/Z$ |\n| --- | --- | --- | --- |\n| $\\mathrm{Li^{2+}}$, 3 | 3 | 3 | $9/3 = 3$ |\n| $\\mathrm{He^{+}}$, 3 | 2 | 3 | $9/2 = 4.5$ |\n| $\\mathrm{He^{+}}$, 2 | 2 | 2 | $4/2 = 2$ |\n| $\\mathrm{Li^{2+}}$, 2 | 3 | 2 | $4/3 \\approx 1.33$ |\n\nOnly the last matches.\n\n$\\mathrm{Li^{2+}}$, $n = 2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.atomic-structure",
+ "chapterSlug": "atomic-structure",
+ "chapterFullSlug": "che-atomic-structure",
+ "chapterName": "Atomic Structure",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.atomic-structure.photoelectric-and-dual-nature",
+ "subtopicSlug": "photoelectric-and-dual-nature",
+ "subtopicName": "The photoelectric effect and dual nature",
+ "patterns": [
+  {
+   "id": "photoelectric-wavelength",
+   "name": "Wavelength from the photoelectric equation",
+   "approach_note": "$\\dfrac{hc}{\\lambda} = \\phi + \\text{KE}$. Put both the work function and the kinetic energy into the *same* unit — usually joules, via $1\\ \\text{eV} = 1.6\\times10^{-19}$ J — add them, and divide $hc$ by the total.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q71",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 71,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.photoelectric-and-dual-nature",
+   "pattern_id": "photoelectric-wavelength",
+   "format": "numerical",
+   "question": "The surface of sodium metal is irradiated with radiation of wavelength $x$ nm. The kinetic energy of ejected electrons is $2.8 \\times 10^{-20}$ J. The work function of sodium is 2.3 eV. The value of $x$ is ______ $\\times 10^{2}$ nm. (Nearest integer)\n\n(Given : $h = 6.6 \\times 10^{-34}$ J s ; 1 eV $= 1.6 \\times 10^{-19}$ J; $c = 3.0 \\times 10^{8}$ m s$^{-1}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Photoelectric equation.**\n\n$$ \\frac{hc}{\\lambda} = \\phi + \\text{KE} $$\n\n**Put the work function into joules.**\n\n$$ \\phi = 2.3\\ \\text{eV} = 2.3 \\times 1.6\\times10^{-19} = 3.68\\times10^{-19}\\ \\text{J} $$\n\n**Energy of one photon.**\n\n$$ \\frac{hc}{\\lambda} = 3.68\\times10^{-19} + 2.8\\times10^{-20} = 3.96\\times10^{-19}\\ \\text{J} $$\n\n**Solve for the wavelength.** With $hc = 6.6\\times10^{-34} \\times 3.0\\times10^{8} = 1.98\\times10^{-25}$ J m,\n\n$$ \\lambda = \\frac{1.98\\times10^{-25}}{3.96\\times10^{-19}} = 5.0\\times10^{-7}\\ \\text{m} = 500\\ \\text{nm} $$\n\n**Read off $x$.** The wavelength is $x$ nm, so $x = 500 = 5 \\times 10^{2}$.\n\n$$ x = 5 $$\n\n**A check on the physics:** the threshold wavelength for a 2.3 eV work function is $hc/\\phi = 538$ nm, and our 500 nm is a little shorter — just energetic enough to eject electrons with a small kinetic energy, which is what the small value $2.8\\times10^{-20}$ J (about 0.18 eV) says.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -47,6 +47,52 @@
    "approach_note": "Track the ring's substitution pattern after every arrow, and at each step ask which group is directing. Two standard moves dominate: reduce $\\mathrm{NO_2}$ to $\\mathrm{NH_2}$ with $\\mathrm{Sn/HCl}$, and protect a strongly activating $\\mathrm{NH_2}$ as its acetamide before halogenation or nitration, removing it again with aqueous acid at the end."
   }
  ],
+ "che.atomic-structure.bohr-model-and-spectra": [
+  {
+   "id": "hydrogen-like-energy-and-ionisation",
+   "name": "Energy and ionisation energy of a hydrogen-like ion",
+   "approach_note": "Any one-electron species obeys $E_n = -\\dfrac{Z^2}{n^2}\\times 13.6\\ \\text{eV}$ (or $\\times\\,2.18\\times10^{-18}$ J). Removing the last electron from the ground state costs $Z^2$ times the hydrogen ionisation energy — so the whole question is usually just spotting $Z$ and squaring it."
+  },
+  {
+   "id": "hydrogen-like-radius",
+   "name": "Radius of a hydrogen-like orbit",
+   "approach_note": "$r_n = 52.9\\,\\dfrac{n^2}{Z}$ pm. Everything depends on the single combination $n^2/Z$, so to compare species work that ratio out for each, and to identify an unknown species divide the given radius by 52.9 pm and find the $(n, Z)$ pair that fits."
+  },
+  {
+   "id": "spectral-line-wavelengths",
+   "name": "Wavelength or wave number of a spectral line",
+   "approach_note": "$\\bar{\\nu} = \\dfrac{1}{\\lambda} = RZ^{2}\\left(\\dfrac{1}{n_1^{2}} - \\dfrac{1}{n_2^{2}}\\right)$. Translate the words first: the series name fixes $n_1$ (Lyman 1, Balmer 2, Paschen 3, Brackett 4), the *first* or *longest-wavelength* line is $n_2 = n_1 + 1$, and the *shortest* wavelength (series limit) is $n_2 = \\infty$."
+  }
+ ],
+ "che.atomic-structure.photoelectric-and-dual-nature": [
+  {
+   "id": "photoelectric-wavelength",
+   "name": "Wavelength from the photoelectric equation",
+   "approach_note": "$\\dfrac{hc}{\\lambda} = \\phi + \\text{KE}$. Put both the work function and the kinetic energy into the *same* unit — usually joules, via $1\\ \\text{eV} = 1.6\\times10^{-19}$ J — add them, and divide $hc$ by the total."
+  }
+ ],
+ "che.atomic-structure.quantum-numbers-and-orbitals": [
+  {
+   "id": "quantum-numbers-of-a-named-electron",
+   "name": "Quantum numbers of a particular electron",
+   "approach_note": "Write the configuration in **filling** order and count electrons until you reach the one named; the subshell you land in gives $n$ and $l$, and the position within it gives $m$ and $s$. If the question says \"in accordance with the Aufbau principle\", use the plain filling order even for an element such as Cr whose real configuration is an exception."
+  },
+  {
+   "id": "orbital-energy-order",
+   "name": "Ordering orbitals by energy with the (n + l) rule",
+   "approach_note": "Convert each $(n, l)$ into a subshell name, then sort by $n + l$; where two tie, the one with the smaller $n$ is lower. $m$ never affects the energy, so ignore it. This holds for multi-electron atoms — in hydrogen the energy depends on $n$ alone."
+  },
+  {
+   "id": "nodes-of-an-orbital",
+   "name": "Radial nodes and nodal planes of an orbital",
+   "approach_note": "Two counts, from the same two quantum numbers: radial (spherical) nodes $= n - l - 1$, and nodal planes (angular nodes) $= l$. Together they make $n - 1$ total nodes. s has no nodal plane, p has one, d has two."
+  },
+  {
+   "id": "atomic-structure-statements",
+   "name": "Which statements about atoms and orbitals are correct",
+   "approach_note": "Check each statement on its own against one specific fact, and look out for the recurring false ones: orbital energies in multi-electron atoms *fall* as $Z$ rises (they do not increase), and the energy of a given subshell is the same across elements only in one-electron species. A single counter-example is enough to kill a statement."
+  }
+ ],
  "che.biomolecules.amino-acids": [
   {
    "id": "one-letter-codes-and-essential-amino-acids",

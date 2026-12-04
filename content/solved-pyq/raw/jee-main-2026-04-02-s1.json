@@ -1582,22 +1582,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "hydrogen-like-energy-and-ionisation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "What is the energy (in J atom$^{-1}$) required for the following process?\n\n$$\\mathrm{Li^{2+}(g)} \\longrightarrow \\mathrm{Li^{3+}(g)} + \\mathrm{e^{-}}$$\n\n(Take the ionization energy for the H atom in the ground state as $2.18 \\times 10^{-18}$ J atom$^{-1}$)",
+   "options": [
+    "$8.72 \\times 10^{-18}$",
+    "$1.962 \\times 10^{-18}$",
+    "$1.962 \\times 10^{-17}$",
+    "$6.54 \\times 10^{-17}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$1.962 \\times 10^{-17}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the process is.** $\\mathrm{Li^{2+}}$ has lost two of its three electrons, so it is a **one-electron (hydrogen-like) species** with $Z = 3$. Removing that last electron is its ionisation energy from the ground state, $n = 1$.\n\n**Energy of a hydrogen-like ion.**\n\n$$ E_n = -\\frac{Z^{2}}{n^{2}} \\times 2.18 \\times 10^{-18}\\ \\text{J} $$\n\nFor $\\mathrm{Li^{2+}}$ in the ground state, $Z = 3$ and $n = 1$:\n\n$$ E_1 = -\\frac{9}{1} \\times 2.18\\times10^{-18} = -1.962\\times10^{-17}\\ \\text{J} $$\n\n**Energy required.** Ionisation takes the electron to $E = 0$, so the energy needed is the magnitude of $E_1$:\n\n$$ \\text{IE} = 1.962 \\times 10^{-17}\\ \\text{J atom}^{-1} $$\n\n**Where the distractors come from.** $8.72\\times10^{-18}$ is $4 \\times$ (that is, $Z^2$ for helium rather than lithium) and $6.54\\times10^{-17}$ uses $Z^2 = 30$; the key step is squaring $Z = 3$, not multiplying by it.\n\n$1.962 \\times 10^{-17}$ J atom$^{-1}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q53",

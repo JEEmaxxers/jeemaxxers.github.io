@@ -1586,22 +1586,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "spectral-line-wavelengths",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If shortest wavelength of hydrogen atom in Lyman series is $x$, then longest wavelength in Balmer series of $\\mathrm{He^{+}}$ is:",
+   "options": [
+    "$\\dfrac{9x}{5}$",
+    "$\\dfrac{36x}{5}$",
+    "$\\dfrac{x}{4}$",
+    "$\\dfrac{5x}{9}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{9x}{5}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The shortest Lyman wavelength of hydrogen.** Shortest wavelength means the largest energy jump, which is the series limit $n = \\infty \\to 1$, with $Z = 1$:\n\n$$ \\frac{1}{x} = R\\left(\\frac{1}{1^{2}} - \\frac{1}{\\infty}\\right) = R \\quad\\Longrightarrow\\quad x = \\frac{1}{R} $$\n\n**The longest Balmer wavelength of $\\mathrm{He^{+}}$.** Longest wavelength means the *smallest* energy jump of the series, and the Balmer series lands on $n = 2$, so it is $n = 3 \\to 2$. For $\\mathrm{He^{+}}$, $Z = 2$ so $Z^{2} = 4$:\n\n$$ \\frac{1}{\\lambda} = R Z^{2}\\left(\\frac{1}{2^{2}} - \\frac{1}{3^{2}}\\right) = 4R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = 4R \\cdot \\frac{5}{36} = \\frac{5R}{9} $$\n\n$$ \\lambda = \\frac{9}{5R} $$\n\n**Write it in terms of $x$.** Since $\\dfrac{1}{R} = x$,\n\n$$ \\lambda = \\frac{9}{5}\\cdot\\frac{1}{R} = \\frac{9x}{5} $$\n\n**Two things to keep straight:** *shortest* wavelength is the $\\infty$ transition while *longest* is the smallest step, and the $Z^2 = 4$ for $\\mathrm{He^{+}}$ must not be forgotten — dropping it would give $\\dfrac{36x}{5}$, which is option 2.\n\n$\\dfrac{9x}{5}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q53",
@@ -1615,22 +1620,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.quantum-numbers-and-orbitals",
+   "pattern_id": "nodes-of-an-orbital",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| | LIST-I (Orbital) | | LIST-II (Radial nodes and nodal plane) |\n| --- | --- | --- | --- |\n| A. | 2s | I. | 1 Radial node + two nodal planes |\n| B. | 3s | II. | 1 Radial node + one nodal plane |\n| C. | 3p | III. | 2 Radial nodes + No nodal plane |\n| D. | 4d | IV. | 1 Radial node + No nodal plane |\n\nChoose the *correct* answer from the options given below:",
+   "options": [
+    "A-IV, B-I, C-III, D-II",
+    "A-IV, B-II, C-III, D-I",
+    "A-III, B-I, C-IV, D-II",
+    "A-IV, B-III, C-II, D-I"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A-IV, B-III, C-II, D-I"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Two counting rules.** For an orbital with quantum numbers $n$ and $l$:\n\n$$ \\text{radial nodes} = n - l - 1, \\qquad \\text{nodal planes (angular nodes)} = l $$\n\n**Apply them to each orbital.**\n\n| orbital | $n$ | $l$ | radial nodes | nodal planes | matches |\n| --- | --- | --- | --- | --- | --- |\n| A. 2s | 2 | 0 | $2-0-1 = 1$ | 0 | **IV** |\n| B. 3s | 3 | 0 | $3-0-1 = 2$ | 0 | **III** |\n| C. 3p | 3 | 1 | $3-1-1 = 1$ | 1 | **II** |\n| D. 4d | 4 | 2 | $4-2-1 = 1$ | 2 | **I** |\n\n**A – IV, B – III, C – II, D – I.**\n\n*A quick way to check each row:* the two counts must add up to $n - 1$ — 1 for 2s, 2 for 3s, 2 for 3p, 3 for 4d. All four rows pass.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q54",
