@@ -2127,11 +2127,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
    "format": "numerical",
-   "question": "",
+   "question": "Number of paramagnetic complexes among the following is $\\underline{\\hphantom{xxxx}}$.\n\n$[\\mathrm{MnBr_4}]^{2-}$, $[\\mathrm{NiCl_4}]^{2-}$, $[\\mathrm{Ni(CN)_4}]^{2-}$, $[\\mathrm{Ni(CO)_4}]$, $[\\mathrm{CoF_6}]^{3-}$, $[\\mathrm{Fe(CN)_6}]^{4-}$, $[\\mathrm{Mn(CN)_6}]^{3-}$, $[\\mathrm{Ti(CN)_6}]^{3-}$, $[\\mathrm{Cu(H_2O)_6}]^{2+}$, $[\\mathrm{Co(C_2O_4)_3}]^{3-}$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2139,10 +2139,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "For each complex: find the oxidation state, write $d^n$, then decide the spin state from the ligand and the geometry.\n\n| Complex | Metal | $d^n$ | Field / geometry | Unpaired |\n|---|---|---|---|---|\n| $[\\mathrm{MnBr_4}]^{2-}$ | $\\mathrm{Mn^{2+}}$ | $d^5$ | weak, tetrahedral | **5** |\n| $[\\mathrm{NiCl_4}]^{2-}$ | $\\mathrm{Ni^{2+}}$ | $d^8$ | weak, tetrahedral | **2** |\n| $[\\mathrm{Ni(CN)_4}]^{2-}$ | $\\mathrm{Ni^{2+}}$ | $d^8$ | strong, square planar | 0 |\n| $[\\mathrm{Ni(CO)_4}]$ | $\\mathrm{Ni^{0}}$ | $d^{10}$ | tetrahedral | 0 |\n| $[\\mathrm{CoF_6}]^{3-}$ | $\\mathrm{Co^{3+}}$ | $d^6$ | weak, high spin | **4** |\n| $[\\mathrm{Fe(CN)_6}]^{4-}$ | $\\mathrm{Fe^{2+}}$ | $d^6$ | strong, low spin $t_{2g}^{6}$ | 0 |\n| $[\\mathrm{Mn(CN)_6}]^{3-}$ | $\\mathrm{Mn^{3+}}$ | $d^4$ | strong, low spin $t_{2g}^{4}$ | **2** |\n| $[\\mathrm{Ti(CN)_6}]^{3-}$ | $\\mathrm{Ti^{3+}}$ | $d^1$ | any | **1** |\n| $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | $\\mathrm{Cu^{2+}}$ | $d^9$ | any | **1** |\n| $[\\mathrm{Co(C_2O_4)_3}]^{3-}$ | $\\mathrm{Co^{3+}}$ | $d^6$ | strong chelate, low spin | 0 |\n\nSix complexes have at least one unpaired electron.\n\n**Answer: $6$.**\n\nThe two worth pausing over are $[\\mathrm{Ni(CO)_4}]$, where the neutral ligand leaves nickel at oxidation state zero and a filled $3d^{10}$ shell, and $[\\mathrm{Mn(CN)_6}]^{3-}$, where even a strong field cannot pair *all* of a $d^4$ set — $t_{2g}^4$ still leaves two electrons unpaired.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q72",

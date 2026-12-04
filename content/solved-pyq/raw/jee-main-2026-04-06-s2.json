@@ -1827,22 +1827,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "hybridisation-geometry-and-spin-from-vbt",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following sequences of hybridisation, geometry and magnetic nature are **correct** for the given coordination compounds ?\n\nA. $[\\mathrm{NiCl_4}]^{2-}$ — $sp^3$, tetrahedral, paramagnetic\n\nB. $[\\mathrm{Ni(NH_3)_6}]^{2+}$ — $sp^3d^2$, octahedral, paramagnetic\n\nC. $[\\mathrm{Ni(CO)_4}]$ — $sp^3$, tetrahedral, paramagnetic\n\nD. $[\\mathrm{Ni(CN)_4}]^{2-}$ — $dsp^2$, square planar, diamagnetic\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A, B, C and D",
+    "B, C and D only",
+    "A, C and D only",
+    "A, B and D only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A, B and D only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Start by fixing the oxidation state in each complex, because that decides the $d$ count before the ligand does anything.\n\n**A. $[\\mathrm{NiCl_4}]^{2-}$ — true.** $\\mathrm{Ni^{2+}}$ is $3d^8$; chloride is weak-field and cannot force pairing, so the four $sp^3$ hybrids give a tetrahedron with two unpaired electrons. **Paramagnetic.**\n\n**B. $[\\mathrm{Ni(NH_3)_6}]^{2+}$ — true.** Again $3d^8$. Ammonia is not strong enough to empty an inner $d$ orbital here, so the metal uses outer orbitals, $4s\\,4p^3\\,4d^2 \\Rightarrow sp^3d^2$, giving an octahedral outer-orbital complex with two unpaired electrons. **Paramagnetic.**\n\n**C. $[\\mathrm{Ni(CO)_4}]$ — false.** Carbonyl is neutral, so nickel here is in the **zero** oxidation state. Carbon monoxide is a very strong field ligand and drives the rearrangement\n\n$$\\mathrm{Ni}(3d^{8}4s^{2})\\longrightarrow 3d^{10}4s^{0}$$\n\nThe $sp^3$ and tetrahedral parts are right, but with a filled $3d^{10}$ shell there are no unpaired electrons at all — $[\\mathrm{Ni(CO)_4}]$ is **diamagnetic**.\n\n**D. $[\\mathrm{Ni(CN)_4}]^{2-}$ — true.** $\\mathrm{Ni^{2+}}$ is $3d^8$ and cyanide *is* strong enough to pair the electrons into four orbitals, freeing one $3d$ orbital for $dsp^2$ hybridisation. Square planar, no unpaired electrons, **diamagnetic**.\n\n**A, B and D only.** The three nickel(II) complexes differ only in the ligand; it is the neutral carbonyl, with its different oxidation state, that breaks the pattern.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q62",
@@ -2117,11 +2122,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.ionisation-of-complexes",
+   "pattern_id": "ionisable-chloride-and-agcl-precipitation",
    "format": "numerical",
-   "question": "",
+   "question": "An excess of $\\mathrm{AgNO_3}$ is added to $100\\ \\mathrm{mL}$ of a $0.05\\ \\mathrm{M}$ solution of tetraaquadichloridochromium (III) chloride. The number of moles of $\\mathrm{AgCl}$ precipitated will be $\\underline{\\hphantom{xxxx}}\\times10^{-3}$. (Nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2129,10 +2134,10 @@
     "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Translate the name into a formula.** Reading the name piece by piece: *tetraaqua* gives four $\\mathrm{H_2O}$, *dichlorido* gives two $\\mathrm{Cl^-}$ inside the coordination sphere, *chromium (III)* fixes the metal at $+3$, and the trailing word *chloride* is the counter-ion:\n\n$$[\\mathrm{Cr(H_2O)_4Cl_2}]\\mathrm{Cl}$$\n\nCheck the charge: $+3$ on chromium, $-2$ from the two coordinated chlorides, so the complex ion is $[\\mathrm{Cr(H_2O)_4Cl_2}]^{+}$ and exactly **one** chloride is left outside.\n\n**Step 2 — Only the ionisable chloride precipitates.** The two chlorides bonded to chromium are not free in solution and $\\mathrm{AgNO_3}$ cannot reach them:\n\n$$[\\mathrm{Cr(H_2O)_4Cl_2}]\\mathrm{Cl}\\longrightarrow[\\mathrm{Cr(H_2O)_4Cl_2}]^{+}+\\mathrm{Cl^-}$$\n\n**Step 3 — Count moles.**\n\n$$n_{\\text{complex}}=0.100\\ \\mathrm{L}\\times0.05\\ \\mathrm{M}=5\\times10^{-3}\\ \\mathrm{mol}$$\n\n$$n_{\\mathrm{AgCl}}=1\\times5\\times10^{-3}=5\\times10^{-3}\\ \\mathrm{mol}$$\n\n**Answer: $5$.** Had the formula been $\\mathrm{CrCl_3\\cdot4H_2O}$ written naively, you might have expected three times as much precipitate — the whole question is about reading the brackets.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q72",

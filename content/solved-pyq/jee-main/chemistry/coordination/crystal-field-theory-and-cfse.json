@@ -1,0 +1,209 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.coordination",
+ "chapterSlug": "coordination",
+ "chapterFullSlug": "che-coordination",
+ "chapterName": "Coordination Compounds",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+ "subtopicSlug": "crystal-field-theory-and-cfse",
+ "subtopicName": "Crystal field theory and CFSE",
+ "patterns": [
+  {
+   "id": "order-complexes-by-delta",
+   "name": "Ordering complexes by the splitting energy",
+   "approach_note": "Three things raise $\\Delta$: a ligand further right in the spectrochemical series ($\\mathrm{I^-<Br^-<Cl^-<F^-<H_2O<NH_3<en<CN^-<CO}$), a higher charge on the metal, and octahedral geometry rather than tetrahedral ($\\Delta_t=\\tfrac49\\Delta_o$). A larger $\\Delta$ means absorption at higher frequency — and the *complementary*, not the absorbed, colour is what you see.",
+   "count": 2
+  },
+  {
+   "id": "energy-order-within-the-split-d-set",
+   "name": "Which orbitals sit where after splitting",
+   "approach_note": "Fix the geometry first. Octahedral: $t_{2g}$ ($d_{xy},d_{yz},d_{xz}$) drops by $0.4\\Delta_o$ and $e_g$ ($d_{z^2},d_{x^2-y^2}$) rises by $0.6\\Delta_o$. Tetrahedral: the labels swap — the $e$ set ($d_{z^2},d_{x^2-y^2}$) is now the **lower** one. Orbitals within a set stay exactly degenerate, so any statement that splits them further is false.",
+   "count": 2
+  },
+  {
+   "id": "compute-cfse-from-the-electron-occupancy",
+   "name": "Adding up the CFSE",
+   "approach_note": "Fill the split $d$ set by Hund's rule — tetrahedral complexes are always high spin — then total the contributions: $-0.4\\Delta_o$ per $t_{2g}$ electron and $+0.6\\Delta_o$ per $e_g$ electron octahedrally, or $-0.6\\Delta_t$ per $e$ electron and $+0.4\\Delta_t$ per $t_2$ electron tetrahedrally.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q62",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "order-complexes-by-delta",
+   "format": "single",
+   "question": "Match **List - I** with **List - II**.\n\n| List - I<br>Chromium (III) Complexes<br>(en = ethylene diamine) | List - II<br>$\\Delta_0\\ (\\mathrm{cm^{-1}})$ |\n|---|---|\n| A. $[\\mathrm{Cr(CN)_6}]^{3-}$ | I. $15{,}060$ |\n| B. $[\\mathrm{CrF_6}]^{3-}$ | II. $17{,}400$ |\n| C. $[\\mathrm{Cr(H_2O)_6}]^{3+}$ | III. $22{,}300$ |\n| D. $[\\mathrm{Cr(en)_3}]^{3+}$ | IV. $26{,}600$ |\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-II, B-III, C-IV, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-IV, B-I, C-II, D-III"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A-IV, B-I, C-II, D-III"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — The metal is the same throughout.** Every complex is chromium(III), so the charge on the metal and the $d^3$ count are identical and the only thing that can change $\\Delta_0$ is the ligand.\n\n**Step 2 — Rank the four ligands by the spectrochemical series.**\n\n$$\\mathrm{F^-}<\\mathrm{H_2O}<\\mathrm{en}<\\mathrm{CN^-}$$\n\nFluoride is a weak-field ligand, water is a little stronger, ethylenediamine is a nitrogen chelate stronger still, and cyanide is the classic strong-field ligand with $\\pi$-acceptor character.\n\n**Step 3 — Match smallest $\\Delta_0$ to the weakest ligand and work up.**\n\n| Complex | Ligand strength | $\\Delta_0\\ (\\mathrm{cm^{-1}})$ | List-II |\n|---|---|---|---|\n| B. $[\\mathrm{CrF_6}]^{3-}$ | weakest | $15{,}060$ | I |\n| C. $[\\mathrm{Cr(H_2O)_6}]^{3+}$ | | $17{,}400$ | II |\n| D. $[\\mathrm{Cr(en)_3}]^{3+}$ | | $22{,}300$ | III |\n| A. $[\\mathrm{Cr(CN)_6}]^{3-}$ | strongest | $26{,}600$ | IV |\n\n**A-IV, B-I, C-II, D-III.** No calculation is needed at all — the whole question is one ordering of the spectrochemical series.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "order-complexes-by-delta",
+   "format": "single",
+   "question": "Consider the metal complexes $[\\mathrm{Ni(en)_3}]^{2+}$ (A), $[\\mathrm{NiCl_4}]^{2-}$ (B) and $[\\mathrm{Ni(NH_3)_6}]^{2+}$ (C). Choose the **CORRECT** option by considering the number of unpaired electrons present in (A), (B) and (C) respectively and the order of frequency of absorption.",
+   "options": [
+    "$2,\\ 2,\\ 2$ and (A) > (C) > (B)",
+    "$0,\\ 2,\\ 0$ and (A) > (C) > (B)",
+    "$2,\\ 2,\\ 0$ and (B) > (C) > (A)",
+    "$2,\\ 2,\\ 2$ and (C) > (A) > (B)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$2,\\ 2,\\ 2$ and (A) > (C) > (B)"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Every complex has the same metal ion.**\n\n$$\\mathrm{Ni^{2+}}:[\\mathrm{Ar}]3d^{8}$$\n\n**Step 2 — Count unpaired electrons.** A $d^8$ ion is the convenient case where the geometry barely matters:\n\n- Octahedral (A and C): $t_{2g}^{6}e_g^{2}$ — the two $e_g$ electrons occupy separate orbitals, so **2 unpaired**, whether the ligand is strong-field or weak-field.\n- Tetrahedral (B): $e^{4}t_2^{4}$ — again **2 unpaired**.\n\nSo the counts are $2,\\ 2,\\ 2$. (Only a *square planar* $d^8$ complex such as $[\\mathrm{Ni(CN)_4}]^{2-}$ would be diamagnetic.)\n\n**Step 3 — Order the absorption frequencies.** Absorbed frequency rises with $\\Delta$:\n\n- **B** is tetrahedral with chloride, the weakest ligand here, and $\\Delta_t=\\tfrac49\\Delta_o$ — by far the smallest splitting.\n- **C** is octahedral with $\\mathrm{NH_3}$.\n- **A** is octahedral with **en**, which sits above $\\mathrm{NH_3}$ in the spectrochemical series and is a chelate.\n\n$$\\text{(A)}>\\text{(C)}>\\text{(B)}$$\n\n**Option 1.** The common trap is assuming the strong-field ligand must give fewer unpaired electrons — for octahedral $d^8$ there is simply no low-spin alternative available.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q62",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "energy-order-within-the-split-d-set",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** Each electron in $e_g$ orbitals destabilizes the orbitals by $+0.6\\,\\Delta_o$ and each electron in the $t_{2g}$ orbitals stabilizes the orbitals by $-0.4\\,\\Delta_o$ in an octahedral field on the basis of crystal field theory.\n\n**Statement II:** All the d-orbitals of the transition metals have the same energy in their free atomic state but when a complex is formed the ligands destroy the degeneracy of these orbitals on the basis of crystal field theory.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are correct"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — check the numbers and the signs.** In an octahedral field the five $d$ orbitals split into a lower $t_{2g}$ set of three and an upper $e_g$ set of two. The splitting is defined to leave the **barycentre** unchanged, so the energies must satisfy\n\n$$3(-0.4\\Delta_o)+2(+0.6\\Delta_o)=-1.2\\Delta_o+1.2\\Delta_o=0$$\n\nThat balance is exactly what forces the figures $-0.4\\Delta_o$ and $+0.6\\Delta_o$. **Statement I is correct.**\n\n**Statement II — the premise of crystal field theory.** In a free gaseous ion the five $d$ orbitals are genuinely degenerate. Bringing six ligands up along the axes raises every $d$ orbital (they all feel the negative ligand charge), but raises $d_{z^2}$ and $d_{x^2-y^2}$ more, because those point straight at the ligands while $d_{xy}$, $d_{yz}$ and $d_{xz}$ point between them. The degeneracy is therefore lifted. **Statement II is correct.**\n\nBoth statements are correct — and the second is the reason the first can be written down at all.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q61",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "compute-cfse-from-the-electron-occupancy",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| List-I<br>Electronic configuration of tetrahedral metal ion | List-II<br>Crystal Field Stabilization Energy $(\\Delta_t)$ |\n|---|---|\n| A. $d^2$ | I. $-0.6$ |\n| B. $d^4$ | II. $-0.8$ |\n| C. $d^6$ | III. $-1.2$ |\n| D. $d^8$ | IV. $-0.4$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-III, B-I, C-IV, D-II",
+    "A-III, B-IV, C-I, D-II",
+    "A-II, B-I, C-IV, D-III"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A-III, B-IV, C-I, D-II"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Set up the tetrahedral field.** The labels are the reverse of the octahedral case: the **$e$** set ($d_{z^2}$, $d_{x^2-y^2}$) is the lower pair and the **$t_2$** set is the upper three.\n\n$$e:\\ -0.6\\Delta_t\\ \\text{each},\\qquad t_2:\\ +0.4\\Delta_t\\ \\text{each}$$\n\nTetrahedral splitting is small ($\\Delta_t=\\tfrac49\\Delta_o$), so these complexes are always **high spin** — fill $e$ singly, then $t_2$ singly, and only then pair.\n\n**Step 2 — Fill and total for each configuration.**\n\n| Config | Filling | CFSE |\n|---|---|---|\n| A. $d^2$ | $e^{2}$ | $2(-0.6)=-1.2\\Delta_t$ |\n| B. $d^4$ | $e^{2}t_2^{2}$ | $2(-0.6)+2(+0.4)=-0.4\\Delta_t$ |\n| C. $d^6$ | $e^{3}t_2^{3}$ | $3(-0.6)+3(+0.4)=-0.6\\Delta_t$ |\n| D. $d^8$ | $e^{4}t_2^{4}$ | $4(-0.6)+4(+0.4)=-0.8\\Delta_t$ |\n\n**A-III, B-IV, C-I, D-II.**\n\nA quick sanity check: $d^5$ and $d^{10}$ would both give exactly zero, since the $e$ and $t_2$ contributions cancel when the two sets are filled in proportion $2:3$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q62",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "energy-order-within-the-split-d-set",
+   "format": "single",
+   "question": "Which of the following are true about the energy of the given d-orbitals of a tetrahedral complex?\n\nA. $d_{xy}=d_{xz}>d_{x^2-y^2}$\n\nB. $d_{xy}=d_{yz}>d_{z^2}$\n\nC. $d_{x^2-y^2}>d_{z^2}>d_{xz}$\n\nD. $d_{x^2-y^2}=d_{z^2}<d_{xz}$\n\nChoose the correct answer from the given below:",
+   "options": [
+    "A, B and D only",
+    "A and B only",
+    "B and D only",
+    "B, C and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A, B and D only"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Which set is which in a tetrahedral field.** None of the $d$ orbitals points directly at a tetrahedral ligand, but $d_{xy}$, $d_{yz}$ and $d_{xz}$ come closer to them than $d_{z^2}$ and $d_{x^2-y^2}$ do. So the ordering is the **opposite** of the octahedral one:\n\n$$\\underbrace{d_{xy}=d_{yz}=d_{xz}}_{t_2,\\ \\text{higher}}\\quad>\\quad\\underbrace{d_{z^2}=d_{x^2-y^2}}_{e,\\ \\text{lower}}$$\n\nWithin each set the orbitals stay exactly degenerate.\n\n**Step 2 — Test each statement against that one picture.**\n\n- **A.** $d_{xy}=d_{xz}>d_{x^2-y^2}$ — two members of $t_2$ equal to each other and above an $e$ orbital. **True.**\n- **B.** $d_{xy}=d_{yz}>d_{z^2}$ — same form. **True.**\n- **C.** $d_{x^2-y^2}>d_{z^2}>d_{xz}$ — this both splits the degenerate $e$ pair *and* puts them above a $t_2$ orbital. **False on both counts.**\n- **D.** $d_{x^2-y^2}=d_{z^2}<d_{xz}$ — the $e$ pair degenerate and below $t_2$. **True.**\n\n**A, B and D only.** Statements A, B and D are three different ways of writing the same fact; C is the only one that contradicts it.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

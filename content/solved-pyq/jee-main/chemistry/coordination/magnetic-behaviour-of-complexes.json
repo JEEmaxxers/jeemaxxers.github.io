@@ -1,0 +1,122 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.coordination",
+ "chapterSlug": "coordination",
+ "chapterFullSlug": "che-coordination",
+ "chapterName": "Coordination Compounds",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+ "subtopicSlug": "magnetic-behaviour-of-complexes",
+ "subtopicName": "Magnetic behaviour of complexes",
+ "patterns": [
+  {
+   "id": "spin-only-moment-and-unpaired-electrons",
+   "name": "Unpaired electrons and the spin-only moment",
+   "approach_note": "Three steps every time: find the metal's $d^n$ count from its oxidation state, decide high or low spin from the ligand's place in the spectrochemical series and the geometry, then count unpaired electrons $n$ and use $\\mu=\\sqrt{n(n+2)}$ BM. Useful anchors: $n=1,2,3,4,5$ give $1.73$, $2.83$, $3.87$, $4.90$ and $5.92$ BM.",
+   "count": 3
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q62",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| List-I<br>Complex ion | List-II<br>Calculated spin only magnetic moment (BM) |\n|---|---|\n| A. $[\\mathrm{Cr(H_2O)_6}]^{2+}$ | I. $3.87$ |\n| B. $[\\mathrm{Co(H_2O)_6}]^{2+}$ | II. $5.92$ |\n| C. $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | III. $4.90$ |\n| D. $[\\mathrm{Mn(H_2O)_6}]^{2+}$ | IV. $1.73$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-I, B-III, C-IV, D-II",
+    "A-II, B-I, C-III, D-IV",
+    "A-IV, B-II, C-I, D-III",
+    "A-III, B-I, C-IV, D-II"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A-III, B-I, C-IV, D-II"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — All four are aqua complexes.** Water is a weak-field ligand, so every one of these is **high spin** and the $d$ electrons stay as unpaired as Hund's rule allows. That removes the hardest decision in one go.\n\n**Step 2 — Write the $d^n$ count and count unpaired electrons.**\n\n| Complex | Metal ion | $d^n$ | Unpaired $n$ | $\\mu=\\sqrt{n(n+2)}$ |\n|---|---|---|---|---|\n| A. $[\\mathrm{Cr(H_2O)_6}]^{2+}$ | $\\mathrm{Cr^{2+}}$ | $d^4$ | 4 | $\\sqrt{24}=4.90$ |\n| B. $[\\mathrm{Co(H_2O)_6}]^{2+}$ | $\\mathrm{Co^{2+}}$ | $d^7$ | 3 | $\\sqrt{15}=3.87$ |\n| C. $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | $\\mathrm{Cu^{2+}}$ | $d^9$ | 1 | $\\sqrt{3}=1.73$ |\n| D. $[\\mathrm{Mn(H_2O)_6}]^{2+}$ | $\\mathrm{Mn^{2+}}$ | $d^5$ | 5 | $\\sqrt{35}=5.92$ |\n\nFor $d^7$ high spin the filling is $t_{2g}^5e_g^2$, which leaves three unpaired; for $d^9$ only one orbital is left half-occupied.\n\n**A-III, B-I, C-IV, D-II.**\n\nThe fastest route is to spot $\\mathrm{Mn^{2+}}$ first: $d^5$ high spin is the only one that can reach $5.92$ BM, and that single match already eliminates three of the four options.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q71",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 71,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
+   "format": "numerical",
+   "question": "The total number of unpaired electrons present in the $d^3$, $d^4$ (low spin), $d^5$ (high spin), $d^6$ (high spin) and $d^7$ (low spin) octahedral complex systems is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 15,
+    "text": "15"
+   },
+   "answer_source": "official",
+   "solution": "In an octahedral field the three $t_{2g}$ orbitals fill before the two $e_g$ orbitals in a **low-spin** complex, while in a **high-spin** complex all five orbitals take one electron each before any pairing begins.\n\n| System | Filling | Unpaired |\n|---|---|---|\n| $d^3$ | $t_{2g}^{3}$ | 3 |\n| $d^4$ low spin | $t_{2g}^{4}$ | 2 |\n| $d^5$ high spin | $t_{2g}^{3}e_g^{2}$ | 5 |\n| $d^6$ high spin | $t_{2g}^{4}e_g^{2}$ | 4 |\n| $d^7$ low spin | $t_{2g}^{6}e_g^{1}$ | 1 |\n\nNotes on the two that catch people out: $d^4$ low spin puts the fourth electron into an already-occupied $t_{2g}$ orbital, leaving $2$ unpaired; $d^7$ low spin fills $t_{2g}$ completely and strands a single electron in $e_g$.\n\n$$3+2+5+4+1=15$$\n\n**Answer: $15$.** $d^3$ needs no spin label at all — with only three electrons and three low-lying orbitals, high and low spin give the same arrangement.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q71",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 71,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
+   "format": "numerical",
+   "question": "Number of paramagnetic complexes among the following is $\\underline{\\hphantom{xxxx}}$.\n\n$[\\mathrm{MnBr_4}]^{2-}$, $[\\mathrm{NiCl_4}]^{2-}$, $[\\mathrm{Ni(CN)_4}]^{2-}$, $[\\mathrm{Ni(CO)_4}]$, $[\\mathrm{CoF_6}]^{3-}$, $[\\mathrm{Fe(CN)_6}]^{4-}$, $[\\mathrm{Mn(CN)_6}]^{3-}$, $[\\mathrm{Ti(CN)_6}]^{3-}$, $[\\mathrm{Cu(H_2O)_6}]^{2+}$, $[\\mathrm{Co(C_2O_4)_3}]^{3-}$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 6,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "For each complex: find the oxidation state, write $d^n$, then decide the spin state from the ligand and the geometry.\n\n| Complex | Metal | $d^n$ | Field / geometry | Unpaired |\n|---|---|---|---|---|\n| $[\\mathrm{MnBr_4}]^{2-}$ | $\\mathrm{Mn^{2+}}$ | $d^5$ | weak, tetrahedral | **5** |\n| $[\\mathrm{NiCl_4}]^{2-}$ | $\\mathrm{Ni^{2+}}$ | $d^8$ | weak, tetrahedral | **2** |\n| $[\\mathrm{Ni(CN)_4}]^{2-}$ | $\\mathrm{Ni^{2+}}$ | $d^8$ | strong, square planar | 0 |\n| $[\\mathrm{Ni(CO)_4}]$ | $\\mathrm{Ni^{0}}$ | $d^{10}$ | tetrahedral | 0 |\n| $[\\mathrm{CoF_6}]^{3-}$ | $\\mathrm{Co^{3+}}$ | $d^6$ | weak, high spin | **4** |\n| $[\\mathrm{Fe(CN)_6}]^{4-}$ | $\\mathrm{Fe^{2+}}$ | $d^6$ | strong, low spin $t_{2g}^{6}$ | 0 |\n| $[\\mathrm{Mn(CN)_6}]^{3-}$ | $\\mathrm{Mn^{3+}}$ | $d^4$ | strong, low spin $t_{2g}^{4}$ | **2** |\n| $[\\mathrm{Ti(CN)_6}]^{3-}$ | $\\mathrm{Ti^{3+}}$ | $d^1$ | any | **1** |\n| $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | $\\mathrm{Cu^{2+}}$ | $d^9$ | any | **1** |\n| $[\\mathrm{Co(C_2O_4)_3}]^{3-}$ | $\\mathrm{Co^{3+}}$ | $d^6$ | strong chelate, low spin | 0 |\n\nSix complexes have at least one unpaired electron.\n\n**Answer: $6$.**\n\nThe two worth pausing over are $[\\mathrm{Ni(CO)_4}]$, where the neutral ligand leaves nickel at oxidation state zero and a filled $3d^{10}$ shell, and $[\\mathrm{Mn(CN)_6}]^{3-}$, where even a strong field cannot pair *all* of a $d^4$ set — $t_{2g}^4$ still leaves two electrons unpaired.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1798,22 +1798,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "order-complexes-by-delta",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the metal complexes $[\\mathrm{Ni(en)_3}]^{2+}$ (A), $[\\mathrm{NiCl_4}]^{2-}$ (B) and $[\\mathrm{Ni(NH_3)_6}]^{2+}$ (C). Choose the **CORRECT** option by considering the number of unpaired electrons present in (A), (B) and (C) respectively and the order of frequency of absorption.",
+   "options": [
+    "$2,\\ 2,\\ 2$ and (A) > (C) > (B)",
+    "$0,\\ 2,\\ 0$ and (A) > (C) > (B)",
+    "$2,\\ 2,\\ 0$ and (B) > (C) > (A)",
+    "$2,\\ 2,\\ 2$ and (C) > (A) > (B)"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$2,\\ 2,\\ 2$ and (A) > (C) > (B)"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Every complex has the same metal ion.**\n\n$$\\mathrm{Ni^{2+}}:[\\mathrm{Ar}]3d^{8}$$\n\n**Step 2 — Count unpaired electrons.** A $d^8$ ion is the convenient case where the geometry barely matters:\n\n- Octahedral (A and C): $t_{2g}^{6}e_g^{2}$ — the two $e_g$ electrons occupy separate orbitals, so **2 unpaired**, whether the ligand is strong-field or weak-field.\n- Tetrahedral (B): $e^{4}t_2^{4}$ — again **2 unpaired**.\n\nSo the counts are $2,\\ 2,\\ 2$. (Only a *square planar* $d^8$ complex such as $[\\mathrm{Ni(CN)_4}]^{2-}$ would be diamagnetic.)\n\n**Step 3 — Order the absorption frequencies.** Absorbed frequency rises with $\\Delta$:\n\n- **B** is tetrahedral with chloride, the weakest ligand here, and $\\Delta_t=\\tfrac49\\Delta_o$ — by far the smallest splitting.\n- **C** is octahedral with $\\mathrm{NH_3}$.\n- **A** is octahedral with **en**, which sits above $\\mathrm{NH_3}$ in the spectrochemical series and is a chelate.\n\n$$\\text{(A)}>\\text{(C)}>\\text{(B)}$$\n\n**Option 1.** The common trap is assuming the strong-field ligand must give fewer unpaired electrons — for octahedral $d^8$ there is simply no low-spin alternative available.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q61",

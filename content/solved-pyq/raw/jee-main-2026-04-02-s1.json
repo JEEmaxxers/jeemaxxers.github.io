@@ -1851,22 +1851,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "order-complexes-by-delta",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List - I** with **List - II**.\n\n| List - I<br>Chromium (III) Complexes<br>(en = ethylene diamine) | List - II<br>$\\Delta_0\\ (\\mathrm{cm^{-1}})$ |\n|---|---|\n| A. $[\\mathrm{Cr(CN)_6}]^{3-}$ | I. $15{,}060$ |\n| B. $[\\mathrm{CrF_6}]^{3-}$ | II. $17{,}400$ |\n| C. $[\\mathrm{Cr(H_2O)_6}]^{3+}$ | III. $22{,}300$ |\n| D. $[\\mathrm{Cr(en)_3}]^{3+}$ | IV. $26{,}600$ |\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-II, B-III, C-IV, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-IV, B-I, C-II, D-III"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A-IV, B-I, C-II, D-III"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — The metal is the same throughout.** Every complex is chromium(III), so the charge on the metal and the $d^3$ count are identical and the only thing that can change $\\Delta_0$ is the ligand.\n\n**Step 2 — Rank the four ligands by the spectrochemical series.**\n\n$$\\mathrm{F^-}<\\mathrm{H_2O}<\\mathrm{en}<\\mathrm{CN^-}$$\n\nFluoride is a weak-field ligand, water is a little stronger, ethylenediamine is a nitrogen chelate stronger still, and cyanide is the classic strong-field ligand with $\\pi$-acceptor character.\n\n**Step 3 — Match smallest $\\Delta_0$ to the weakest ligand and work up.**\n\n| Complex | Ligand strength | $\\Delta_0\\ (\\mathrm{cm^{-1}})$ | List-II |\n|---|---|---|---|\n| B. $[\\mathrm{CrF_6}]^{3-}$ | weakest | $15{,}060$ | I |\n| C. $[\\mathrm{Cr(H_2O)_6}]^{3+}$ | | $17{,}400$ | II |\n| D. $[\\mathrm{Cr(en)_3}]^{3+}$ | | $22{,}300$ | III |\n| A. $[\\mathrm{Cr(CN)_6}]^{3-}$ | strongest | $26{,}600$ | IV |\n\n**A-IV, B-I, C-II, D-III.** No calculation is needed at all — the whole question is one ordering of the spectrochemical series.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q63",
@@ -2112,11 +2117,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.ionisation-of-complexes",
+   "pattern_id": "ionisable-chloride-and-agcl-precipitation",
    "format": "numerical",
-   "question": "",
+   "question": "$5.33\\ \\mathrm{g}$ of $\\mathrm{CrCl_3\\cdot 6H_2O}$, which is a $1:3$ electrolyte, is dissolved in water and is passed through a cation exchanger. The chloride ions in the eluted solution, on treatment with $\\mathrm{AgNO_3}$ results in $8.61\\ \\mathrm{g}$ of $\\mathrm{AgCl}$. The ratio of moles of complex reacted and moles of $\\mathrm{AgCl}$ formed is $\\underline{\\hphantom{xxxx}}\\times10^{-2}$. (Nearest integer)\n\n[Molar mass in $\\mathrm{g\\,mol^{-1}}$ $\\mathrm{Cr}:52$, $\\mathrm{Ag}:108$, $\\mathrm{Cl}:35.5$, $\\mathrm{H}:1$, $\\mathrm{O}:16$]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2124,10 +2129,10 @@
     "text": "33"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Read the electrolyte ratio as a formula.** A $1:3$ electrolyte gives four ions in all: one cation and three anions. With $\\mathrm{CrCl_3\\cdot6H_2O}$ that can only be\n\n$$[\\mathrm{Cr(H_2O)_6}]\\mathrm{Cl_3}\\longrightarrow[\\mathrm{Cr(H_2O)_6}]^{3+}+3\\mathrm{Cl^-}$$\n\nso all three chlorides are ionisable and all six water molecules are coordinated.\n\n**Step 2 — Moles of complex.**\n\n$$M=52+3(35.5)+6(18)=52+106.5+108=266.5\\ \\mathrm{g\\,mol^{-1}}$$\n\n$$n_{\\text{complex}}=\\frac{5.33}{266.5}=0.02\\ \\mathrm{mol}$$\n\n**Step 3 — Moles of $\\mathrm{AgCl}$.**\n\n$$M_{\\mathrm{AgCl}}=108+35.5=143.5\\ \\mathrm{g\\,mol^{-1}}$$\n\n$$n_{\\mathrm{AgCl}}=\\frac{8.61}{143.5}=0.06\\ \\mathrm{mol}$$\n\nThis is exactly $3\\times0.02$, confirming the $[\\mathrm{Cr(H_2O)_6}]\\mathrm{Cl_3}$ formula. The cation exchanger simply swaps the complex cation for $\\mathrm{H^+}$ and leaves the chloride in solution, so it does not change the count.\n\n**Step 4 — Form the ratio.**\n\n$$\\frac{n_{\\text{complex}}}{n_{\\mathrm{AgCl}}}=\\frac{0.02}{0.06}=\\frac{1}{3}=0.3333=33.33\\times10^{-2}$$\n\n**Answer: $33$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q72",

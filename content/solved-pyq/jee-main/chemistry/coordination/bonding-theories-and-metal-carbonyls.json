@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.coordination",
+ "chapterSlug": "coordination",
+ "chapterFullSlug": "che-coordination",
+ "chapterName": "Coordination Compounds",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+ "subtopicSlug": "bonding-theories-and-metal-carbonyls",
+ "subtopicName": "Valence bond theory and metal carbonyls",
+ "patterns": [
+  {
+   "id": "hybridisation-geometry-and-spin-from-vbt",
+   "name": "Hybridisation, geometry and spin together",
+   "approach_note": "Work inwards from the ligand. A strong-field ligand pairs the $d$ electrons first and frees inner $(n-1)d$ orbitals, giving $d^2sp^3$ (octahedral) or $dsp^2$ (square planar); a weak-field ligand leaves them alone, forcing $sp^3d^2$ (octahedral) or $sp^3$ (tetrahedral). The electrons left unpaired after that choice fix the magnetic behaviour, so all three parts of the answer stand or fall together.",
+   "count": 1
+  },
+  {
+   "id": "synergic-bonding-in-metal-carbonyls",
+   "name": "Synergic bonding in metal carbonyls",
+   "approach_note": "Two donations running in opposite directions: carbon's lone pair goes into an empty metal orbital ($\\sigma$), and a filled metal $d$ orbital pushes electron density back into the $\\pi^*$ of $\\mathrm{CO}$ ($\\pi$ back-bonding). Each reinforces the other, so the metal–carbon bond gets **stronger** while the $\\mathrm{C\\equiv O}$ bond gets weaker — any statement claiming the reverse is the wrong one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q61",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "synergic-bonding-in-metal-carbonyls",
+   "format": "single",
+   "question": "The **correct** statements about metal carbonyls are\n\nA. The metal-carbon bonds in metal carbonyls possess both $\\sigma$ and $\\pi$-character.\n\nB. Due to synergic bonding interactions between metal and $\\mathrm{CO}$ ligand, the metal-carbon bond becomes weak.\n\nC. The metal-carbon $\\sigma$ bond is formed by the donation of lone pair of electrons on the carbonyl carbon into a vacant orbital of metal.\n\nD. The metal-carbon $\\pi$ bond is formed by the donation of electrons from filled d-orbital of metal into vacant $\\pi^*$ orbital of $\\mathrm{CO}$.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "A, C and D Only",
+    "B and C Only",
+    "A and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "A, C and D Only"
+   },
+   "answer_source": "official",
+   "solution": "**The mechanism, in two halves.**\n\n1. **$\\sigma$ donation.** Carbon monoxide points its carbon lone pair at the metal and donates it into an empty metal orbital. That is statement **C** — and note it is the *carbon*, not the oxygen, that coordinates.\n2. **$\\pi$ back-donation.** The metal returns the favour: a filled metal $d$ orbital overlaps with the empty antibonding $\\pi^*$ orbital of $\\mathrm{CO}$ and pushes electron density back into it. That is statement **D**.\n\nBecause the metal–carbon bond is built from both of these, it has $\\sigma$ *and* $\\pi$ character — statement **A** is true.\n\n**Why B is false.** The two donations reinforce each other, which is exactly what \"synergic\" means: giving electrons away makes the metal a better $\\pi$ donor, and accepting them back makes $\\mathrm{CO}$ a better $\\sigma$ donor. The result is a **stronger** metal–carbon bond.\n\nWhat *is* weakened is the carbon–oxygen bond, because the electron density goes into a $\\mathrm{C\\text{–}O}$ **antibonding** orbital. That is why the $\\mathrm{C\\equiv O}$ stretching frequency drops when $\\mathrm{CO}$ coordinates — a useful check that you have the direction of the effect right.\n\n**A, C and D only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q61",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "hybridisation-geometry-and-spin-from-vbt",
+   "format": "single",
+   "question": "Which of the following sequences of hybridisation, geometry and magnetic nature are **correct** for the given coordination compounds ?\n\nA. $[\\mathrm{NiCl_4}]^{2-}$ — $sp^3$, tetrahedral, paramagnetic\n\nB. $[\\mathrm{Ni(NH_3)_6}]^{2+}$ — $sp^3d^2$, octahedral, paramagnetic\n\nC. $[\\mathrm{Ni(CO)_4}]$ — $sp^3$, tetrahedral, paramagnetic\n\nD. $[\\mathrm{Ni(CN)_4}]^{2-}$ — $dsp^2$, square planar, diamagnetic\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A, B, C and D",
+    "B, C and D only",
+    "A, C and D only",
+    "A, B and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A, B and D only"
+   },
+   "answer_source": "official",
+   "solution": "Start by fixing the oxidation state in each complex, because that decides the $d$ count before the ligand does anything.\n\n**A. $[\\mathrm{NiCl_4}]^{2-}$ — true.** $\\mathrm{Ni^{2+}}$ is $3d^8$; chloride is weak-field and cannot force pairing, so the four $sp^3$ hybrids give a tetrahedron with two unpaired electrons. **Paramagnetic.**\n\n**B. $[\\mathrm{Ni(NH_3)_6}]^{2+}$ — true.** Again $3d^8$. Ammonia is not strong enough to empty an inner $d$ orbital here, so the metal uses outer orbitals, $4s\\,4p^3\\,4d^2 \\Rightarrow sp^3d^2$, giving an octahedral outer-orbital complex with two unpaired electrons. **Paramagnetic.**\n\n**C. $[\\mathrm{Ni(CO)_4}]$ — false.** Carbonyl is neutral, so nickel here is in the **zero** oxidation state. Carbon monoxide is a very strong field ligand and drives the rearrangement\n\n$$\\mathrm{Ni}(3d^{8}4s^{2})\\longrightarrow 3d^{10}4s^{0}$$\n\nThe $sp^3$ and tetrahedral parts are right, but with a filled $3d^{10}$ shell there are no unpaired electrons at all — $[\\mathrm{Ni(CO)_4}]$ is **diamagnetic**.\n\n**D. $[\\mathrm{Ni(CN)_4}]^{2-}$ — true.** $\\mathrm{Ni^{2+}}$ is $3d^8$ and cyanide *is* strong enough to pair the electrons into four orbitals, freeing one $3d$ orbital for $dsp^2$ hybridisation. Square planar, no unpaired electrons, **diamagnetic**.\n\n**A, B and D only.** The three nickel(II) complexes differ only in the ligand; it is the neutral carbonyl, with its different oxidation state, that breaks the pattern.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

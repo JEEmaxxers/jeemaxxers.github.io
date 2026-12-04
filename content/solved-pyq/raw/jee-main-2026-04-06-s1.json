@@ -1827,22 +1827,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "compute-cfse-from-the-electron-occupancy",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| List-I<br>Electronic configuration of tetrahedral metal ion | List-II<br>Crystal Field Stabilization Energy $(\\Delta_t)$ |\n|---|---|\n| A. $d^2$ | I. $-0.6$ |\n| B. $d^4$ | II. $-0.8$ |\n| C. $d^6$ | III. $-1.2$ |\n| D. $d^8$ | IV. $-0.4$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-III, B-I, C-IV, D-II",
+    "A-III, B-IV, C-I, D-II",
+    "A-II, B-I, C-IV, D-III"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A-III, B-IV, C-I, D-II"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Set up the tetrahedral field.** The labels are the reverse of the octahedral case: the **$e$** set ($d_{z^2}$, $d_{x^2-y^2}$) is the lower pair and the **$t_2$** set is the upper three.\n\n$$e:\\ -0.6\\Delta_t\\ \\text{each},\\qquad t_2:\\ +0.4\\Delta_t\\ \\text{each}$$\n\nTetrahedral splitting is small ($\\Delta_t=\\tfrac49\\Delta_o$), so these complexes are always **high spin** — fill $e$ singly, then $t_2$ singly, and only then pair.\n\n**Step 2 — Fill and total for each configuration.**\n\n| Config | Filling | CFSE |\n|---|---|---|\n| A. $d^2$ | $e^{2}$ | $2(-0.6)=-1.2\\Delta_t$ |\n| B. $d^4$ | $e^{2}t_2^{2}$ | $2(-0.6)+2(+0.4)=-0.4\\Delta_t$ |\n| C. $d^6$ | $e^{3}t_2^{3}$ | $3(-0.6)+3(+0.4)=-0.6\\Delta_t$ |\n| D. $d^8$ | $e^{4}t_2^{4}$ | $4(-0.6)+4(+0.4)=-0.8\\Delta_t$ |\n\n**A-III, B-IV, C-I, D-II.**\n\nA quick sanity check: $d^5$ and $d^{10}$ would both give exactly zero, since the $e$ and $t_2$ contributions cancel when the two sets are filled in proportion $2:3$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q62",
@@ -1856,22 +1861,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "energy-order-within-the-split-d-set",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following are true about the energy of the given d-orbitals of a tetrahedral complex?\n\nA. $d_{xy}=d_{xz}>d_{x^2-y^2}$\n\nB. $d_{xy}=d_{yz}>d_{z^2}$\n\nC. $d_{x^2-y^2}>d_{z^2}>d_{xz}$\n\nD. $d_{x^2-y^2}=d_{z^2}<d_{xz}$\n\nChoose the correct answer from the given below:",
+   "options": [
+    "A, B and D only",
+    "A and B only",
+    "B and D only",
+    "B, C and D only"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A, B and D only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Which set is which in a tetrahedral field.** None of the $d$ orbitals points directly at a tetrahedral ligand, but $d_{xy}$, $d_{yz}$ and $d_{xz}$ come closer to them than $d_{z^2}$ and $d_{x^2-y^2}$ do. So the ordering is the **opposite** of the octahedral one:\n\n$$\\underbrace{d_{xy}=d_{yz}=d_{xz}}_{t_2,\\ \\text{higher}}\\quad>\\quad\\underbrace{d_{z^2}=d_{x^2-y^2}}_{e,\\ \\text{lower}}$$\n\nWithin each set the orbitals stay exactly degenerate.\n\n**Step 2 — Test each statement against that one picture.**\n\n- **A.** $d_{xy}=d_{xz}>d_{x^2-y^2}$ — two members of $t_2$ equal to each other and above an $e$ orbital. **True.**\n- **B.** $d_{xy}=d_{yz}>d_{z^2}$ — same form. **True.**\n- **C.** $d_{x^2-y^2}>d_{z^2}>d_{xz}$ — this both splits the degenerate $e$ pair *and* puts them above a $t_2$ orbital. **False on both counts.**\n- **D.** $d_{x^2-y^2}=d_{z^2}<d_{xz}$ — the $e$ pair degenerate and below $t_2$. **True.**\n\n**A, B and D only.** Statements A, B and D are three different ways of writing the same fact; C is the only one that contradicts it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q63",

@@ -1850,22 +1850,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| List-I<br>Complex ion | List-II<br>Calculated spin only magnetic moment (BM) |\n|---|---|\n| A. $[\\mathrm{Cr(H_2O)_6}]^{2+}$ | I. $3.87$ |\n| B. $[\\mathrm{Co(H_2O)_6}]^{2+}$ | II. $5.92$ |\n| C. $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | III. $4.90$ |\n| D. $[\\mathrm{Mn(H_2O)_6}]^{2+}$ | IV. $1.73$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-I, B-III, C-IV, D-II",
+    "A-II, B-I, C-III, D-IV",
+    "A-IV, B-II, C-I, D-III",
+    "A-III, B-I, C-IV, D-II"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A-III, B-I, C-IV, D-II"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — All four are aqua complexes.** Water is a weak-field ligand, so every one of these is **high spin** and the $d$ electrons stay as unpaired as Hund's rule allows. That removes the hardest decision in one go.\n\n**Step 2 — Write the $d^n$ count and count unpaired electrons.**\n\n| Complex | Metal ion | $d^n$ | Unpaired $n$ | $\\mu=\\sqrt{n(n+2)}$ |\n|---|---|---|---|---|\n| A. $[\\mathrm{Cr(H_2O)_6}]^{2+}$ | $\\mathrm{Cr^{2+}}$ | $d^4$ | 4 | $\\sqrt{24}=4.90$ |\n| B. $[\\mathrm{Co(H_2O)_6}]^{2+}$ | $\\mathrm{Co^{2+}}$ | $d^7$ | 3 | $\\sqrt{15}=3.87$ |\n| C. $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | $\\mathrm{Cu^{2+}}$ | $d^9$ | 1 | $\\sqrt{3}=1.73$ |\n| D. $[\\mathrm{Mn(H_2O)_6}]^{2+}$ | $\\mathrm{Mn^{2+}}$ | $d^5$ | 5 | $\\sqrt{35}=5.92$ |\n\nFor $d^7$ high spin the filling is $t_{2g}^5e_g^2$, which leaves three unpaired; for $d^9$ only one orbital is left half-occupied.\n\n**A-III, B-I, C-IV, D-II.**\n\nThe fastest route is to spot $\\mathrm{Mn^{2+}}$ first: $d^5$ high spin is the only one that can reach $5.92$ BM, and that single match already eliminates three of the four options.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q63",
