@@ -1010,22 +1010,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "y-from-a-graph",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Figure represents the extension ($\\Delta l$) of a wire of length 1 meter, suspended from the ceiling of the room at one end with a load $W$ connected to the other end. If the cross-sectional area of the wire is $10^{-5}$ m$^2$ then the Young's modulus of the wire is ______ N/m$^2$.",
+   "options": [
+    "$1.0 \\times 10^{11}$",
+    "$2.0 \\times 10^{10}$",
+    "$1.0 \\times 10^{10}$",
+    "$2.0 \\times 10^{11}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$1.0 \\times 10^{10}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Read the slope.** The line is straight through the origin, so take the far end of it, where the reading is most accurate: at $W = 60$ N the extension is $\\Delta l = 6 \\times 10^{-4}$ m. So\n\n$$ \\text{slope} = \\frac{\\Delta l}{W} = \\frac{6 \\times 10^{-4}}{60} = 1 \\times 10^{-5}\\ \\text{m/N} $$\n\n(Any point on the line gives the same thing — at 20 N the extension is $2\\times10^{-4}$ m, again $10^{-5}$ m/N.)\n\n**Rearrange the extension formula.**\n\n$$ \\Delta l = \\frac{WL}{AY} \\quad\\Longrightarrow\\quad \\frac{\\Delta l}{W} = \\frac{L}{AY} \\quad\\Longrightarrow\\quad Y = \\frac{L}{A}\\cdot\\frac{1}{\\text{slope}} $$\n\n**Substitute.** $L = 1$ m and $A = 10^{-5}$ m$^2$:\n\n$$ Y = \\frac{1}{10^{-5}} \\times \\frac{1}{10^{-5}} = 10^{5} \\times 10^{5} = 1.0 \\times 10^{10}\\ \\text{N/m}^{2} $$\n\n$Y = 1.0 \\times 10^{10}$ N/m$^2$.",
+   "svg": "<svg viewBox=\"0 0 360 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A straight-line graph of extension against load, passing through the origin and reaching 6 units at 60 N\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A straight-line graph of extension against load, passing through the origin and reaching 6 units at 60 N</title><path d=\"M 70 210 L 330 210\"/><path d=\"M 330 210 L 323 213.6 L 323 206.4 Z\" fill=\"currentColor\"/><path d=\"M 70 228 L 70 28\"/><path d=\"M 70 28 L 73.6 35 L 66.4 35 Z\" fill=\"currentColor\"/><path d=\"M 70 210 L 300 18\" stroke-width=\"2\"/><path d=\"M 70 180 H 106 M 70 150 H 142 M 70 120 H 178 M 70 90 H 214 M 70 60 H 250 M 70 30 H 286\" stroke-dasharray=\"4 3\" opacity=\"0.55\"/><path d=\"M 106 210 V 180 M 142 210 V 150 M 178 210 V 120 M 214 210 V 90 M 250 210 V 60 M 286 210 V 30\" stroke-dasharray=\"4 3\" opacity=\"0.55\"/><text x=\"8\" y=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Δl (×10<tspan font-size=\"8\" dy=\"-4.4\">−4</tspan><tspan dy=\"4.4\"> </tspan> m)</text><text x=\"62\" y=\"218\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"62\" y=\"180\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"62\" y=\"150\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"62\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"62\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"62\" y=\"60\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"62\" y=\"30\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"106\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><text x=\"142\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"178\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">30</text><text x=\"214\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">40</text><text x=\"250\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">50</text><text x=\"286\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">60</text><text x=\"230\" y=\"242\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">W (N)</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q34",

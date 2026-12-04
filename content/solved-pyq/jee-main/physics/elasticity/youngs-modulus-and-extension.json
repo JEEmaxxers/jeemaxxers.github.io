@@ -1,0 +1,215 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.elasticity",
+ "chapterSlug": "elasticity",
+ "chapterFullSlug": "phy-elasticity",
+ "chapterName": "Mechanical Properties of Solids (Elasticity)",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+ "subtopicSlug": "youngs-modulus-and-extension",
+ "subtopicName": "Young's modulus and the extension of a wire",
+ "patterns": [
+  {
+   "id": "extension-from-y",
+   "name": "Extension of a wire from Y, L, A and the load",
+   "approach_note": "Everything comes from $\\Delta L = \\dfrac{FL}{AY}$. Two habits make it quick: write $A = \\pi r^2$ and keep $\\pi$ symbolic for as long as possible (these questions are usually built so it cancels), and when wires are joined end to end the tension is the same in both, so add their extensions.",
+   "count": 1
+  },
+  {
+   "id": "comparing-two-wires",
+   "name": "Comparing two wires with ΔL = FL/AY",
+   "approach_note": "Write $\\Delta L = \\dfrac{FL}{AY}$ for each wire and divide, so every shared factor disappears and you are left with a product of ratios. The only step that needs care is the **tension**: a wire higher up carries all the blocks hanging below it, not just the nearest one.",
+   "count": 2
+  },
+  {
+   "id": "y-as-a-material-constant",
+   "name": "Young's modulus as a property of the material",
+   "approach_note": "$Y$ is defined as stress over strain, and for a given material that ratio is fixed. Changing the geometry — length, radius, shape — changes the force needed and the extension produced, but never $Y$ itself. Only changing the material (or the temperature) changes $Y$.",
+   "count": 1
+  },
+  {
+   "id": "y-from-a-graph",
+   "name": "Young's modulus from a load–extension graph",
+   "approach_note": "Read the **slope** $\\Delta L / W$ off the straight line, using a far-out point so the reading is accurate. Then rearrange $\\Delta L = \\dfrac{WL}{AY}$ into $Y = \\dfrac{L}{A}\\cdot\\dfrac{1}{\\text{slope}}$. Watch the powers of ten on the axis label.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q31",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "comparing-two-wires",
+   "format": "single",
+   "question": "A metal string $A$ is suspended from a rigid support and its free end is attached to a block of mass $M$. Second block having mass $2M$ is suspended at the bottom of the first block using a string $B$. The area of cross sections of strings $A$ and $B$ are same. The ratio of lengths of strings of $A$ to $B$ is 2 and the ratio of their Young's moduli ($Y_A/Y_B$) is 0.5. The ratio of elongations in $A$ to $B$ is ______.",
+   "options": [
+    "1",
+    "4",
+    "8",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Find the tension in each string.** String $B$ carries only the lower block:\n\n$$ T_B = 2Mg $$\n\nString $A$ is above both blocks, so it carries their combined weight:\n\n$$ T_A = (M + 2M)g = 3Mg $$\n\nThis is the step the question is really testing — the upper string does **not** carry just $Mg$.\n\n**Write the elongation formula and divide.**\n\n$$ \\Delta L = \\frac{TL}{AY} \\quad\\Longrightarrow\\quad \\frac{\\Delta L_A}{\\Delta L_B} = \\frac{T_A}{T_B}\\cdot\\frac{L_A}{L_B}\\cdot\\frac{Y_B}{Y_A} $$\n\n(The cross-sections are equal, so they cancel.)\n\n**Put the three ratios in.** $\\dfrac{T_A}{T_B} = \\dfrac{3Mg}{2Mg} = \\dfrac{3}{2}$, $\\dfrac{L_A}{L_B} = 2$, and $\\dfrac{Y_A}{Y_B} = 0.5$ so $\\dfrac{Y_B}{Y_A} = 2$:\n\n$$ \\frac{\\Delta L_A}{\\Delta L_B} = \\frac{3}{2} \\times 2 \\times 2 = 6 $$\n\n$\\Delta L_A : \\Delta L_B = 6$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "extension-from-y",
+   "format": "single",
+   "question": "A string $A$ of length 0.314 m and Young's modulus $2 \\times 10^{10}$ N/m$^2$ is connected to another string $B$ of length and Young's modulus both twice of those of $A$. This series combination of strings is then suspended from a rigid support and its free end is fixed to a load of mass 0.8 kg. The net change in length of the combination is ______ mm.\n\n(radius of both the strings is 0.2 mm and acceleration due to gravity $= 10$ m/s$^2$)\n\n(Mass of both strings is to be neglected as compared to the mass of load)",
+   "options": [
+    "3",
+    "2",
+    "1.9",
+    "1"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Same tension in both strings.** The strings are joined end to end and their own weights are neglected, so each carries the full load:\n\n$$ F = mg = 0.8 \\times 10 = 8\\ \\text{N} $$\n\n**Cross-section.** Both have radius $r = 0.2$ mm $= 2 \\times 10^{-4}$ m, so\n\n$$ A = \\pi r^{2} = \\pi \\times 4 \\times 10^{-8}\\ \\text{m}^{2} $$\n\nKeep the $\\pi$ — it is about to cancel, because $0.314 = 0.1\\pi$.\n\n**String A.**\n\n$$ \\Delta L_A = \\frac{F L_A}{A Y_A} = \\frac{8 \\times 0.1\\pi}{\\left(\\pi \\times 4 \\times 10^{-8}\\right)\\left(2\\times10^{10}\\right)} = \\frac{0.8\\pi}{\\pi \\times 800} = 1 \\times 10^{-3}\\ \\text{m} = 1\\ \\text{mm} $$\n\n**String B.** Its length and its Young's modulus are both doubled, and $\\Delta L \\propto L/Y$, so the two doublings cancel exactly:\n\n$$ \\Delta L_B = \\frac{F(2L_A)}{A(2Y_A)} = \\frac{F L_A}{A Y_A} = 1\\ \\text{mm} $$\n\n**Total.** In series the extensions add:\n\n$$ \\Delta L = 1 + 1 = 2\\ \\text{mm} $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q31",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "y-as-a-material-constant",
+   "format": "single",
+   "question": "The Young's modulus of steel wire of radius $r$ and length $L$ is $Y$.\n\nIf the radius $r$ and length $L$ of the wire are doubled then the value of $Y$",
+   "options": [
+    "increases by two times",
+    "reduces by half",
+    "remains unchanged",
+    "becomes one fourth"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "remains unchanged"
+   },
+   "answer_source": "official",
+   "solution": "**What $Y$ actually is.** Young's modulus is defined as the ratio of stress to strain:\n\n$$ Y = \\frac{F/A}{\\Delta L/L} $$\n\nIt describes how stiff the *material* is, not how stiff a particular piece of it is.\n\n**Why doubling the geometry changes nothing.** Suppose the radius and length are both doubled. For the same applied force, the area is four times larger, so the stress drops to a quarter. Work out the new extension from the same $Y$:\n\n$$ \\Delta L' = \\frac{F(2L)}{(4A)Y} = \\frac{1}{2}\\cdot\\frac{FL}{AY} = \\frac{\\Delta L}{2} $$\n\nThe new strain is $\\dfrac{\\Delta L/2}{2L} = \\dfrac{1}{4}\\dfrac{\\Delta L}{L}$ — also a quarter. Stress and strain fall by the same factor, so their ratio is untouched.\n\n**The general point.** Changing dimensions changes the *force constant* of the wire (it behaves like a different spring), but $Y$ is fixed by the material. Only switching to a different material — or changing the temperature — would change $Y$.\n\n$Y$ **remains unchanged**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "y-from-a-graph",
+   "format": "single",
+   "question": "Figure represents the extension ($\\Delta l$) of a wire of length 1 meter, suspended from the ceiling of the room at one end with a load $W$ connected to the other end. If the cross-sectional area of the wire is $10^{-5}$ m$^2$ then the Young's modulus of the wire is ______ N/m$^2$.",
+   "options": [
+    "$1.0 \\times 10^{11}$",
+    "$2.0 \\times 10^{10}$",
+    "$1.0 \\times 10^{10}$",
+    "$2.0 \\times 10^{11}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$1.0 \\times 10^{10}$"
+   },
+   "answer_source": "official",
+   "solution": "**Read the slope.** The line is straight through the origin, so take the far end of it, where the reading is most accurate: at $W = 60$ N the extension is $\\Delta l = 6 \\times 10^{-4}$ m. So\n\n$$ \\text{slope} = \\frac{\\Delta l}{W} = \\frac{6 \\times 10^{-4}}{60} = 1 \\times 10^{-5}\\ \\text{m/N} $$\n\n(Any point on the line gives the same thing — at 20 N the extension is $2\\times10^{-4}$ m, again $10^{-5}$ m/N.)\n\n**Rearrange the extension formula.**\n\n$$ \\Delta l = \\frac{WL}{AY} \\quad\\Longrightarrow\\quad \\frac{\\Delta l}{W} = \\frac{L}{AY} \\quad\\Longrightarrow\\quad Y = \\frac{L}{A}\\cdot\\frac{1}{\\text{slope}} $$\n\n**Substitute.** $L = 1$ m and $A = 10^{-5}$ m$^2$:\n\n$$ Y = \\frac{1}{10^{-5}} \\times \\frac{1}{10^{-5}} = 10^{5} \\times 10^{5} = 1.0 \\times 10^{10}\\ \\text{N/m}^{2} $$\n\n$Y = 1.0 \\times 10^{10}$ N/m$^2$.",
+   "svg": "<svg viewBox=\"0 0 360 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A straight-line graph of extension against load, passing through the origin and reaching 6 units at 60 N\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A straight-line graph of extension against load, passing through the origin and reaching 6 units at 60 N</title><path d=\"M 70 210 L 330 210\"/><path d=\"M 330 210 L 323 213.6 L 323 206.4 Z\" fill=\"currentColor\"/><path d=\"M 70 228 L 70 28\"/><path d=\"M 70 28 L 73.6 35 L 66.4 35 Z\" fill=\"currentColor\"/><path d=\"M 70 210 L 300 18\" stroke-width=\"2\"/><path d=\"M 70 180 H 106 M 70 150 H 142 M 70 120 H 178 M 70 90 H 214 M 70 60 H 250 M 70 30 H 286\" stroke-dasharray=\"4 3\" opacity=\"0.55\"/><path d=\"M 106 210 V 180 M 142 210 V 150 M 178 210 V 120 M 214 210 V 90 M 250 210 V 60 M 286 210 V 30\" stroke-dasharray=\"4 3\" opacity=\"0.55\"/><text x=\"8\" y=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Δl (×10<tspan font-size=\"8\" dy=\"-4.4\">−4</tspan><tspan dy=\"4.4\"> </tspan> m)</text><text x=\"62\" y=\"218\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"62\" y=\"180\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"62\" y=\"150\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"62\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"62\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"62\" y=\"60\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"62\" y=\"30\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"106\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><text x=\"142\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"178\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">30</text><text x=\"214\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">40</text><text x=\"250\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">50</text><text x=\"286\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">60</text><text x=\"230\" y=\"242\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">W (N)</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "comparing-two-wires",
+   "format": "single",
+   "question": "The two wires $A$ and $B$ of equal cross-section but of different materials are joined together. The ratio of Young's modulus of wire $A$ and wire $B$ is 20/11. When the joined wire is kept under certain tension the elongations in the wires $A$ and $B$ are equal. If the length of wire $A$ is 2.2 m, then the length of wire $B$ is ______ m.",
+   "options": [
+    "1.1",
+    "2.22",
+    "1.21",
+    "4.44"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "1.21"
+   },
+   "answer_source": "official",
+   "solution": "**The two wires share the same tension.** They are joined end to end, so the same force $F$ is transmitted through both, and their cross-sections are equal.\n\n**Set the elongations equal.**\n\n$$ \\Delta L = \\frac{FL}{AY} \\quad\\Longrightarrow\\quad \\frac{F L_A}{A Y_A} = \\frac{F L_B}{A Y_B} $$\n\nEverything except $L$ and $Y$ cancels, leaving\n\n$$ \\frac{L_A}{Y_A} = \\frac{L_B}{Y_B} \\quad\\Longrightarrow\\quad L_B = L_A \\cdot \\frac{Y_B}{Y_A} $$\n\n**Put the numbers in.** $\\dfrac{Y_A}{Y_B} = \\dfrac{20}{11}$, so $\\dfrac{Y_B}{Y_A} = \\dfrac{11}{20}$:\n\n$$ L_B = 2.2 \\times \\frac{11}{20} = \\frac{24.2}{20} = 1.21\\ \\text{m} $$\n\n**Does the direction make sense?** Wire $B$ has the *smaller* Young's modulus, so it stretches more easily; to give the same extension it must be the *shorter* wire. And $1.21 < 2.2$. \n\n$L_B = 1.21$ m.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

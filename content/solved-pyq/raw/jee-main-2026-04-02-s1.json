@@ -1495,11 +1495,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.stress-in-loaded-wires",
+   "pattern_id": "stress-in-a-heavy-wire",
    "format": "numerical",
-   "question": "",
+   "question": "A uniform wire of length $l$ of weight $w$ is suspended from the roof with a weight of $W$ at the other end. The stress in the wire at $\\dfrac{l}{3}$ distance from the top is $\\left(\\dfrac{W}{A} + \\dfrac{2}{\\gamma}\\dfrac{w}{A}\\right)$, where, $A$ is the cross sectional area of the wire. The value of $\\gamma$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1507,10 +1507,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Cut the wire and look below the cut.** The tension at any cross-section equals the total weight it is holding up, which is everything **below** that section.\n\nThe cut is at $l/3$ from the top, so the length of wire hanging below it is\n\n$$ l - \\frac{l}{3} = \\frac{2l}{3} $$\n\n**How much does that piece weigh?** The wire is uniform, so weight is proportional to length. A length $\\dfrac{2l}{3}$ out of $l$ carries\n\n$$ \\frac{2}{3}w $$\n\n**Total force across the cut.** The hanging load plus that piece of wire:\n\n$$ T = W + \\frac{2}{3}w $$\n\n**Stress.**\n\n$$ \\sigma = \\frac{T}{A} = \\frac{W}{A} + \\frac{2}{3}\\cdot\\frac{w}{A} $$\n\n**Compare with the given form.**\n\n$$ \\frac{W}{A} + \\frac{2}{\\gamma}\\cdot\\frac{w}{A} \\quad\\Longrightarrow\\quad \\frac{2}{\\gamma} = \\frac{2}{3} \\quad\\Longrightarrow\\quad \\gamma = 3 $$\n\n**A check at the ends:** at the very top ($0$ from the top) the whole wire hangs below and the stress would be $(W+w)/A$; at the very bottom it would be $W/A$. Our answer sits between them, closer to the bottom value, as it should for a cut in the upper third.\n\n$\\gamma = 3$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q50",

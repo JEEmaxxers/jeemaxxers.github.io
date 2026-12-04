@@ -1417,11 +1417,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.elastic-energy",
+   "pattern_id": "energy-stored-in-a-stretched-wire",
    "format": "numerical",
-   "question": "",
+   "question": "A copper wire of length 3 m is stretched by 3 mm by applying an external force. The volume of the wire is $600 \\times 10^{-6}$ m$^3$. The elastic potential energy stored in the wire in stretched condition would be ______ J.\n\n(Given Young modulus of copper $= 1.1 \\times 10^{11}$ N/m$^2$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1429,10 +1429,10 @@
     "text": "33"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Strain.**\n\n$$ \\text{strain} = \\frac{\\Delta L}{L} = \\frac{3\\times10^{-3}}{3} = 1\\times10^{-3} $$\n\n**Stress**, from Young's modulus:\n\n$$ \\text{stress} = Y \\times \\text{strain} = 1.1\\times10^{11} \\times 10^{-3} = 1.1\\times10^{8}\\ \\text{N/m}^{2} $$\n\n**Energy stored.** The energy per unit volume in a stretched wire is $\\tfrac{1}{2}\\times\\text{stress}\\times\\text{strain}$ — the factor of a half appears because the force grows from zero to its final value as the wire stretches. Multiplying by the volume:\n\n$$ U = \\frac{1}{2}\\times\\text{stress}\\times\\text{strain}\\times V $$\n\n$$ U = \\frac{1}{2} \\times 1.1\\times10^{8} \\times 10^{-3} \\times 600\\times10^{-6} $$\n\n$$ U = \\frac{1}{2} \\times 1.1\\times10^{5} \\times 6\\times10^{-4} = \\frac{1}{2}\\times 66 = 33\\ \\text{J} $$\n\n**Why the volume form is the convenient one here.** The question never gives the cross-sectional area, so $U = \\tfrac12 F\\Delta L$ would need an extra step to find $F$. Writing the energy per unit volume sidesteps that entirely.\n\n$U = 33$ J.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q47",

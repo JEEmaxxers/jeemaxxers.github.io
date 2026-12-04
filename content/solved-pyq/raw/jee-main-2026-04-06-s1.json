@@ -918,22 +918,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.stress-in-loaded-wires",
+   "pattern_id": "breaking-stress-safe-load",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A lift of mass 1600 kg is supported by thick iron wire. If the maximum stress which the wire can withstand is $4 \\times 10^{8}$ N/m$^2$ and its radius is 4 mm, then maximum acceleration the lift can take is ______ m/s$^2$.\n\n(take $g = 10$ m/s$^2$ and $\\pi = 3.14$)",
+   "options": [
+    "2.56",
+    "3.89",
+    "4.32",
+    "5.16"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "2.56"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Largest tension the wire can take.**\n\n$$ A = \\pi r^{2} = 3.14 \\times \\left(4\\times10^{-3}\\right)^{2} = 3.14 \\times 1.6 \\times 10^{-5} = 5.024\\times10^{-5}\\ \\text{m}^{2} $$\n\n$$ T_{\\max} = \\sigma_{\\max} A = 4\\times10^{8} \\times 5.024\\times10^{-5} = 2.0096\\times10^{4}\\ \\text{N} $$\n\n**Newton's second law for the lift.** Taking upward as positive, with the lift accelerating upward at $a$:\n\n$$ T - mg = ma \\quad\\Longrightarrow\\quad T = m(g + a) $$\n\n**Solve for the largest $a$.**\n\n$$ g + a = \\frac{T_{\\max}}{m} = \\frac{2.0096\\times10^{4}}{1600} = 12.56\\ \\text{m/s}^{2} $$\n\n$$ a = 12.56 - 10 = 2.56\\ \\text{m/s}^{2} $$\n\n**Why upward acceleration is the dangerous case:** accelerating *downward* would make the tension $m(g-a)$, which is smaller than $mg$ and so safer. The limit is set by accelerating upward.\n\n$a_{\\max} = 2.56$ m/s$^2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q31",
@@ -1034,22 +1039,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "comparing-two-wires",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The two wires $A$ and $B$ of equal cross-section but of different materials are joined together. The ratio of Young's modulus of wire $A$ and wire $B$ is 20/11. When the joined wire is kept under certain tension the elongations in the wires $A$ and $B$ are equal. If the length of wire $A$ is 2.2 m, then the length of wire $B$ is ______ m.",
+   "options": [
+    "1.1",
+    "2.22",
+    "1.21",
+    "4.44"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "1.21"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two wires share the same tension.** They are joined end to end, so the same force $F$ is transmitted through both, and their cross-sections are equal.\n\n**Set the elongations equal.**\n\n$$ \\Delta L = \\frac{FL}{AY} \\quad\\Longrightarrow\\quad \\frac{F L_A}{A Y_A} = \\frac{F L_B}{A Y_B} $$\n\nEverything except $L$ and $Y$ cancels, leaving\n\n$$ \\frac{L_A}{Y_A} = \\frac{L_B}{Y_B} \\quad\\Longrightarrow\\quad L_B = L_A \\cdot \\frac{Y_B}{Y_A} $$\n\n**Put the numbers in.** $\\dfrac{Y_A}{Y_B} = \\dfrac{20}{11}$, so $\\dfrac{Y_B}{Y_A} = \\dfrac{11}{20}$:\n\n$$ L_B = 2.2 \\times \\frac{11}{20} = \\frac{24.2}{20} = 1.21\\ \\text{m} $$\n\n**Does the direction make sense?** Wire $B$ has the *smaller* Young's modulus, so it stretches more easily; to give the same extension it must be the *shorter* wire. And $1.21 < 2.2$. \n\n$L_B = 1.21$ m.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q35",

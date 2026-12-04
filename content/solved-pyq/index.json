@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 278,
+   "count": 289,
    "years": [
     2026
    ],
@@ -12,8 +12,99 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 50,
+     "count": 61,
      "units": [
+      {
+       "name": "General & Mechanics",
+       "chapters": [
+        {
+         "id": "phy.elasticity",
+         "slug": "elasticity",
+         "fullSlug": "phy-elasticity",
+         "name": "Mechanical Properties of Solids (Elasticity)",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "phy.elasticity.youngs-modulus-and-extension",
+           "slug": "youngs-modulus-and-extension",
+           "name": "Young's modulus and the extension of a wire",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "extension-from-y",
+             "name": "Extension of a wire from Y, L, A and the load",
+             "count": 1
+            },
+            {
+             "id": "comparing-two-wires",
+             "name": "Comparing two wires with ΔL = FL/AY",
+             "count": 2
+            },
+            {
+             "id": "y-as-a-material-constant",
+             "name": "Young's modulus as a property of the material",
+             "count": 1
+            },
+            {
+             "id": "y-from-a-graph",
+             "name": "Young's modulus from a load–extension graph",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.elasticity.stress-in-loaded-wires",
+           "slug": "stress-in-loaded-wires",
+           "name": "Stress, breaking stress and safe loads",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "stress-in-a-heavy-wire",
+             "name": "Stress at a point in a wire that has weight",
+             "count": 1
+            },
+            {
+             "id": "breaking-stress-safe-load",
+             "name": "Largest safe load from the breaking stress",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.elasticity.bulk-and-shear",
+           "slug": "bulk-and-shear",
+           "name": "Bulk modulus and modulus of rigidity",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "bulk-modulus-volume-change",
+             "name": "Volume change from the bulk modulus",
+             "count": 1
+            },
+            {
+             "id": "shear-displacement",
+             "name": "Displacement of a face from the modulus of rigidity",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.elasticity.elastic-energy",
+           "slug": "elastic-energy",
+           "name": "Elastic potential energy",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "energy-stored-in-a-stretched-wire",
+             "name": "Energy stored in a stretched wire",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
       {
        "name": "Optics",
        "chapters": [
@@ -1813,10 +1904,10 @@
   }
  },
  "totals": {
-  "published": 278,
+  "published": 289,
   "held": 1,
-  "notTranscribed": 396,
-  "subtopics": 89,
-  "patterns": 169
+  "notTranscribed": 385,
+  "subtopics": 93,
+  "patterns": 178
  }
 }

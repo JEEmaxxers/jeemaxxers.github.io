@@ -1,0 +1,133 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.elasticity",
+ "chapterSlug": "elasticity",
+ "chapterFullSlug": "phy-elasticity",
+ "chapterName": "Mechanical Properties of Solids (Elasticity)",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.elasticity.stress-in-loaded-wires",
+ "subtopicSlug": "stress-in-loaded-wires",
+ "subtopicName": "Stress, breaking stress and safe loads",
+ "patterns": [
+  {
+   "id": "stress-in-a-heavy-wire",
+   "name": "Stress at a point in a wire that has weight",
+   "approach_note": "Cut the wire at the point in question and support everything **below** the cut: the hanging load plus the weight of the length of wire below. For a uniform wire, a fraction $f$ of the length below carries a fraction $f$ of the wire's weight, so the stress is $\\dfrac{W + f w}{A}$.",
+   "count": 1
+  },
+  {
+   "id": "breaking-stress-safe-load",
+   "name": "Largest safe load from the breaking stress",
+   "approach_note": "Breaking stress times area gives the largest force each wire can take. Work out what each wire actually carries, impose the limit on **every** wire, and take the *smallest* of the allowed loads — the chain breaks at its weakest link. If the system accelerates, the tension is $m(g+a)$, not $mg$.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.stress-in-loaded-wires",
+   "pattern_id": "stress-in-a-heavy-wire",
+   "format": "numerical",
+   "question": "A uniform wire of length $l$ of weight $w$ is suspended from the roof with a weight of $W$ at the other end. The stress in the wire at $\\dfrac{l}{3}$ distance from the top is $\\left(\\dfrac{W}{A} + \\dfrac{2}{\\gamma}\\dfrac{w}{A}\\right)$, where, $A$ is the cross sectional area of the wire. The value of $\\gamma$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Cut the wire and look below the cut.** The tension at any cross-section equals the total weight it is holding up, which is everything **below** that section.\n\nThe cut is at $l/3$ from the top, so the length of wire hanging below it is\n\n$$ l - \\frac{l}{3} = \\frac{2l}{3} $$\n\n**How much does that piece weigh?** The wire is uniform, so weight is proportional to length. A length $\\dfrac{2l}{3}$ out of $l$ carries\n\n$$ \\frac{2}{3}w $$\n\n**Total force across the cut.** The hanging load plus that piece of wire:\n\n$$ T = W + \\frac{2}{3}w $$\n\n**Stress.**\n\n$$ \\sigma = \\frac{T}{A} = \\frac{W}{A} + \\frac{2}{3}\\cdot\\frac{w}{A} $$\n\n**Compare with the given form.**\n\n$$ \\frac{W}{A} + \\frac{2}{\\gamma}\\cdot\\frac{w}{A} \\quad\\Longrightarrow\\quad \\frac{2}{\\gamma} = \\frac{2}{3} \\quad\\Longrightarrow\\quad \\gamma = 3 $$\n\n**A check at the ends:** at the very top ($0$ from the top) the whole wire hangs below and the stress would be $(W+w)/A$; at the very bottom it would be $W/A$. Our answer sits between them, closer to the bottom value, as it should for a cut in the upper third.\n\n$\\gamma = 3$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q43",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.stress-in-loaded-wires",
+   "pattern_id": "breaking-stress-safe-load",
+   "format": "single",
+   "question": "Two wires as shown in the figure below, made of steel and have breaking stress of $12 \\times 10^{8}$ N/m$^2$. Area of cross-section of upper wire is 0.008 cm$^2$ and of lower wire is 0.004 cm$^2$. The maximum mass that can be added to pan without breaking any wire is ______ kg.\n\n(take $g = 10$ m/s$^2$)",
+   "options": [
+    "56",
+    "38",
+    "96",
+    "5.6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "38"
+   },
+   "answer_source": "official",
+   "solution": "**Largest force each wire can stand.** Breaking stress $\\times$ area, with the areas converted to m$^2$ ($1\\ \\text{cm}^2 = 10^{-4}\\ \\text{m}^2$):\n\n*Upper wire:* $A = 0.008\\ \\text{cm}^2 = 8 \\times 10^{-7}\\ \\text{m}^2$\n\n$$ F_{\\text{up}} = 12\\times10^{8} \\times 8\\times10^{-7} = 960\\ \\text{N} \\quad\\Longrightarrow\\quad 96\\ \\text{kg} $$\n\n*Lower wire:* $A = 0.004\\ \\text{cm}^2 = 4 \\times 10^{-7}\\ \\text{m}^2$\n\n$$ F_{\\text{low}} = 12\\times10^{8} \\times 4\\times10^{-7} = 480\\ \\text{N} \\quad\\Longrightarrow\\quad 48\\ \\text{kg} $$\n\n**What each wire actually carries.** Let $m$ be the mass added to the pan (the pan itself is light enough to ignore).\n\n*Lower wire* holds the 10 kg block and the pan below it:\n\n$$ 10 + m \\le 48 \\quad\\Longrightarrow\\quad m \\le 38\\ \\text{kg} $$\n\n*Upper wire* holds everything — both blocks and the pan:\n\n$$ 30 + 10 + m \\le 96 \\quad\\Longrightarrow\\quad m \\le 56\\ \\text{kg} $$\n\n**Take the stricter limit.** Both conditions must hold, so\n\n$$ m_{\\max} = 38\\ \\text{kg} $$\n\nThe lower wire is the weak link: it is half the area, and although it carries less, the halving of area beats the lighter load. The value 56 kg is the trap — it is the limit set by the upper wire alone.\n\n$m_{\\max} = 38$ kg.",
+   "svg": "<svg viewBox=\"0 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 30 kg block hung from the ceiling by an upper wire, a 10 kg block below it on a lower wire, and a pan at the bottom\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 30 kg block hung from the ceiling by an upper wire, a 10 kg block below it on a lower wire, and a pan at the bottom</title><path d=\"M 112 30 L 112 100\"/><path d=\"M 112 130 L 112 180\"/><path d=\"M 112 210 L 112 256\"/><path d=\"M 134 270 L 158 270\"/><path d=\"M 158 270 L 151 273.6 L 151 266.4 Z\" fill=\"currentColor\"/><path d=\"M 70 30 H 164\"/><path d=\"M 76 30 L 70 37 M 88 30 L 82 37 M 100 30 L 94 37 M 112 30 L 106 37 M 124 30 L 118 37 M 136 30 L 130 37 M 148 30 L 142 37 M 160 30 L 154 37\"/><path d=\"M 72 100 H 152 V 130 H 72 Z\"/><path d=\"M 72 180 H 152 V 210 H 72 Z\"/><path d=\"M 112 256 L 127 274 L 97 274 Z\"/><text x=\"112\" y=\"115\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">30 kg</text><text x=\"112\" y=\"195\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">10 kg</text><text x=\"120\" y=\"66\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">upper wire</text><text x=\"120\" y=\"156\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">lower wire</text><text x=\"164\" y=\"270\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Pan</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q30",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.stress-in-loaded-wires",
+   "pattern_id": "breaking-stress-safe-load",
+   "format": "single",
+   "question": "A lift of mass 1600 kg is supported by thick iron wire. If the maximum stress which the wire can withstand is $4 \\times 10^{8}$ N/m$^2$ and its radius is 4 mm, then maximum acceleration the lift can take is ______ m/s$^2$.\n\n(take $g = 10$ m/s$^2$ and $\\pi = 3.14$)",
+   "options": [
+    "2.56",
+    "3.89",
+    "4.32",
+    "5.16"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "2.56"
+   },
+   "answer_source": "official",
+   "solution": "**Largest tension the wire can take.**\n\n$$ A = \\pi r^{2} = 3.14 \\times \\left(4\\times10^{-3}\\right)^{2} = 3.14 \\times 1.6 \\times 10^{-5} = 5.024\\times10^{-5}\\ \\text{m}^{2} $$\n\n$$ T_{\\max} = \\sigma_{\\max} A = 4\\times10^{8} \\times 5.024\\times10^{-5} = 2.0096\\times10^{4}\\ \\text{N} $$\n\n**Newton's second law for the lift.** Taking upward as positive, with the lift accelerating upward at $a$:\n\n$$ T - mg = ma \\quad\\Longrightarrow\\quad T = m(g + a) $$\n\n**Solve for the largest $a$.**\n\n$$ g + a = \\frac{T_{\\max}}{m} = \\frac{2.0096\\times10^{4}}{1600} = 12.56\\ \\text{m/s}^{2} $$\n\n$$ a = 12.56 - 10 = 2.56\\ \\text{m/s}^{2} $$\n\n**Why upward acceleration is the dangerous case:** accelerating *downward* would make the tension $m(g-a)$, which is smaller than $mg$ and so safer. The limit is set by accelerating upward.\n\n$a_{\\max} = 2.56$ m/s$^2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

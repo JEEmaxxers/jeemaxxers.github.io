@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.elasticity",
+ "chapterSlug": "elasticity",
+ "chapterFullSlug": "phy-elasticity",
+ "chapterName": "Mechanical Properties of Solids (Elasticity)",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.elasticity.bulk-and-shear",
+ "subtopicSlug": "bulk-and-shear",
+ "subtopicName": "Bulk modulus and modulus of rigidity",
+ "patterns": [
+  {
+   "id": "bulk-modulus-volume-change",
+   "name": "Volume change from the bulk modulus",
+   "approach_note": "$B = -\\dfrac{\\Delta P}{\\Delta V/V}$, so the fractional volume change is simply $\\Delta P / B$. Multiply by 100 for a percentage, and keep the minus sign in mind only as a reminder that pressure compresses.",
+   "count": 1
+  },
+  {
+   "id": "shear-displacement",
+   "name": "Displacement of a face from the modulus of rigidity",
+   "approach_note": "A tangential force on the top face gives shear stress $F/A$ over the face it acts on, and shear strain $= \\dfrac{\\text{stress}}{\\eta}$. The strain is the *angle* $\\theta \\approx x/L$, so the sideways displacement is $x = \\theta L$ with $L$ the height of the block.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q27",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "bulk-modulus-volume-change",
+   "format": "single",
+   "question": "The increase in the pressure required to decrease the volume ($\\Delta V$) of water is $6.3 \\times 10^{7}$ N/m$^2$. The percentage decrease in the volume is ______.\n\n(Bulk modulus of water $= 2.1 \\times 10^{9}$ N/m$^2$.)",
+   "options": [
+    "2 %",
+    "3 %",
+    "6 %",
+    "4 %"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "3 %"
+   },
+   "answer_source": "official",
+   "solution": "**Definition of the bulk modulus.**\n\n$$ B = -\\frac{\\Delta P}{\\Delta V/V} $$\n\nThe minus sign just records that a rise in pressure shrinks the volume; for the size of the change,\n\n$$ \\frac{\\Delta V}{V} = \\frac{\\Delta P}{B} $$\n\n**Put the numbers in.**\n\n$$ \\frac{\\Delta V}{V} = \\frac{6.3 \\times 10^{7}}{2.1 \\times 10^{9}} = 3 \\times 10^{-2} = 0.03 $$\n\n**As a percentage.**\n\n$$ 0.03 \\times 100 = 3\\ \\% $$\n\n**A sense check.** Water's bulk modulus is large, so it takes a huge pressure to squeeze it much: $6.3\\times10^7$ Pa is over 600 atmospheres, and even that only compresses it by 3 %. That is what \"water is nearly incompressible\" means quantitatively.\n\nThe volume decreases by **3 %**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q46",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "shear-displacement",
+   "format": "numerical",
+   "question": "A cube has side length 5 cm and modulus of rigidity $10^{5}$ N/m$^2$. The displacement produced by a force of 10 N in the upper face of cube is ______ mm.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Shear stress.** The force acts along the top face, whose area is\n\n$$ A = (5\\times10^{-2})^{2} = 2.5\\times10^{-3}\\ \\text{m}^{2} $$\n\n$$ \\text{shear stress} = \\frac{F}{A} = \\frac{10}{2.5\\times10^{-3}} = 4000\\ \\text{N/m}^{2} $$\n\n**Shear strain.** The modulus of rigidity relates the two:\n\n$$ \\eta = \\frac{\\text{shear stress}}{\\text{shear strain}} \\quad\\Longrightarrow\\quad \\theta = \\frac{4000}{10^{5}} = 0.04 $$\n\n**Turn the strain into a displacement.** Shear strain is the angle the vertical faces tilt through, and for a small angle that is the sideways shift of the top face divided by the height of the cube:\n\n$$ \\theta = \\frac{x}{L} \\quad\\Longrightarrow\\quad x = \\theta L = 0.04 \\times 5\\times10^{-2} = 2\\times10^{-3}\\ \\text{m} $$\n\n$$ x = 2\\ \\text{mm} $$\n\n**Note which length is which:** the area in the stress is that of the *face the force acts on*, while the length in the strain is the *height* across which the shear is spread. For a cube both are built from the same 5 cm, which is why the arithmetic is so short here.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

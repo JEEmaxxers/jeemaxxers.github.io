@@ -871,6 +871,59 @@
    "approach_note": "Test each statement against the two facts the experiment actually established: the nucleus is tiny compared with the atom but carries all the positive charge, and the scattering angle is set by the **impact parameter** — a near-zero impact parameter gives a near head-on collision and a large deflection. Statements that blame the alpha particles' energy or charge rather than the geometry are the usual distractors."
   }
  ],
+ "phy.elasticity.bulk-and-shear": [
+  {
+   "id": "bulk-modulus-volume-change",
+   "name": "Volume change from the bulk modulus",
+   "approach_note": "$B = -\\dfrac{\\Delta P}{\\Delta V/V}$, so the fractional volume change is simply $\\Delta P / B$. Multiply by 100 for a percentage, and keep the minus sign in mind only as a reminder that pressure compresses."
+  },
+  {
+   "id": "shear-displacement",
+   "name": "Displacement of a face from the modulus of rigidity",
+   "approach_note": "A tangential force on the top face gives shear stress $F/A$ over the face it acts on, and shear strain $= \\dfrac{\\text{stress}}{\\eta}$. The strain is the *angle* $\\theta \\approx x/L$, so the sideways displacement is $x = \\theta L$ with $L$ the height of the block."
+  }
+ ],
+ "phy.elasticity.elastic-energy": [
+  {
+   "id": "energy-stored-in-a-stretched-wire",
+   "name": "Energy stored in a stretched wire",
+   "approach_note": "Use $U = \\tfrac{1}{2}\\times\\text{stress}\\times\\text{strain}\\times\\text{volume}$, which is the same as $\\tfrac{1}{2}F\\Delta L$ but needs no force. When the question gives the volume instead of the area, this is the form to reach for; the factor $\\tfrac12$ is because the force builds up from zero as the wire stretches."
+  }
+ ],
+ "phy.elasticity.stress-in-loaded-wires": [
+  {
+   "id": "stress-in-a-heavy-wire",
+   "name": "Stress at a point in a wire that has weight",
+   "approach_note": "Cut the wire at the point in question and support everything **below** the cut: the hanging load plus the weight of the length of wire below. For a uniform wire, a fraction $f$ of the length below carries a fraction $f$ of the wire's weight, so the stress is $\\dfrac{W + f w}{A}$."
+  },
+  {
+   "id": "breaking-stress-safe-load",
+   "name": "Largest safe load from the breaking stress",
+   "approach_note": "Breaking stress times area gives the largest force each wire can take. Work out what each wire actually carries, impose the limit on **every** wire, and take the *smallest* of the allowed loads — the chain breaks at its weakest link. If the system accelerates, the tension is $m(g+a)$, not $mg$."
+  }
+ ],
+ "phy.elasticity.youngs-modulus-and-extension": [
+  {
+   "id": "extension-from-y",
+   "name": "Extension of a wire from Y, L, A and the load",
+   "approach_note": "Everything comes from $\\Delta L = \\dfrac{FL}{AY}$. Two habits make it quick: write $A = \\pi r^2$ and keep $\\pi$ symbolic for as long as possible (these questions are usually built so it cancels), and when wires are joined end to end the tension is the same in both, so add their extensions."
+  },
+  {
+   "id": "comparing-two-wires",
+   "name": "Comparing two wires with ΔL = FL/AY",
+   "approach_note": "Write $\\Delta L = \\dfrac{FL}{AY}$ for each wire and divide, so every shared factor disappears and you are left with a product of ratios. The only step that needs care is the **tension**: a wire higher up carries all the blocks hanging below it, not just the nearest one."
+  },
+  {
+   "id": "y-as-a-material-constant",
+   "name": "Young's modulus as a property of the material",
+   "approach_note": "$Y$ is defined as stress over strain, and for a given material that ratio is fixed. Changing the geometry — length, radius, shape — changes the force needed and the extension produced, but never $Y$ itself. Only changing the material (or the temperature) changes $Y$."
+  },
+  {
+   "id": "y-from-a-graph",
+   "name": "Young's modulus from a load–extension graph",
+   "approach_note": "Read the **slope** $\\Delta L / W$ off the straight line, using a far-out point so the reading is accurate. Then rearrange $\\Delta L = \\dfrac{WL}{AY}$ into $Y = \\dfrac{L}{A}\\cdot\\dfrac{1}{\\text{slope}}$. Watch the powers of ten on the axis label."
+  }
+ ],
  "phy.ray-optics.lenses": [
   {
    "id": "lens-makers-formula",

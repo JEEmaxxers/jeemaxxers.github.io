@@ -946,22 +946,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "y-as-a-material-constant",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The Young's modulus of steel wire of radius $r$ and length $L$ is $Y$.\n\nIf the radius $r$ and length $L$ of the wire are doubled then the value of $Y$",
+   "options": [
+    "increases by two times",
+    "reduces by half",
+    "remains unchanged",
+    "becomes one fourth"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "remains unchanged"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What $Y$ actually is.** Young's modulus is defined as the ratio of stress to strain:\n\n$$ Y = \\frac{F/A}{\\Delta L/L} $$\n\nIt describes how stiff the *material* is, not how stiff a particular piece of it is.\n\n**Why doubling the geometry changes nothing.** Suppose the radius and length are both doubled. For the same applied force, the area is four times larger, so the stress drops to a quarter. Work out the new extension from the same $Y$:\n\n$$ \\Delta L' = \\frac{F(2L)}{(4A)Y} = \\frac{1}{2}\\cdot\\frac{FL}{AY} = \\frac{\\Delta L}{2} $$\n\nThe new strain is $\\dfrac{\\Delta L/2}{2L} = \\dfrac{1}{4}\\dfrac{\\Delta L}{L}$ — also a quarter. Stress and strain fall by the same factor, so their ratio is untouched.\n\n**The general point.** Changing dimensions changes the *force constant* of the wire (it behaves like a different spring), but $Y$ is fixed by the material. Only switching to a different material — or changing the temperature — would change $Y$.\n\n$Y$ **remains unchanged**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q32",
@@ -1314,22 +1319,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.stress-in-loaded-wires",
+   "pattern_id": "breaking-stress-safe-load",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two wires as shown in the figure below, made of steel and have breaking stress of $12 \\times 10^{8}$ N/m$^2$. Area of cross-section of upper wire is 0.008 cm$^2$ and of lower wire is 0.004 cm$^2$. The maximum mass that can be added to pan without breaking any wire is ______ kg.\n\n(take $g = 10$ m/s$^2$)",
+   "options": [
+    "56",
+    "38",
+    "96",
+    "5.6"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "38"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Largest force each wire can stand.** Breaking stress $\\times$ area, with the areas converted to m$^2$ ($1\\ \\text{cm}^2 = 10^{-4}\\ \\text{m}^2$):\n\n*Upper wire:* $A = 0.008\\ \\text{cm}^2 = 8 \\times 10^{-7}\\ \\text{m}^2$\n\n$$ F_{\\text{up}} = 12\\times10^{8} \\times 8\\times10^{-7} = 960\\ \\text{N} \\quad\\Longrightarrow\\quad 96\\ \\text{kg} $$\n\n*Lower wire:* $A = 0.004\\ \\text{cm}^2 = 4 \\times 10^{-7}\\ \\text{m}^2$\n\n$$ F_{\\text{low}} = 12\\times10^{8} \\times 4\\times10^{-7} = 480\\ \\text{N} \\quad\\Longrightarrow\\quad 48\\ \\text{kg} $$\n\n**What each wire actually carries.** Let $m$ be the mass added to the pan (the pan itself is light enough to ignore).\n\n*Lower wire* holds the 10 kg block and the pan below it:\n\n$$ 10 + m \\le 48 \\quad\\Longrightarrow\\quad m \\le 38\\ \\text{kg} $$\n\n*Upper wire* holds everything — both blocks and the pan:\n\n$$ 30 + 10 + m \\le 96 \\quad\\Longrightarrow\\quad m \\le 56\\ \\text{kg} $$\n\n**Take the stricter limit.** Both conditions must hold, so\n\n$$ m_{\\max} = 38\\ \\text{kg} $$\n\nThe lower wire is the weak link: it is half the area, and although it carries less, the halving of area beats the lighter load. The value 56 kg is the trap — it is the limit set by the upper wire alone.\n\n$m_{\\max} = 38$ kg.",
+   "svg": "<svg viewBox=\"0 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 30 kg block hung from the ceiling by an upper wire, a 10 kg block below it on a lower wire, and a pan at the bottom\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 30 kg block hung from the ceiling by an upper wire, a 10 kg block below it on a lower wire, and a pan at the bottom</title><path d=\"M 112 30 L 112 100\"/><path d=\"M 112 130 L 112 180\"/><path d=\"M 112 210 L 112 256\"/><path d=\"M 134 270 L 158 270\"/><path d=\"M 158 270 L 151 273.6 L 151 266.4 Z\" fill=\"currentColor\"/><path d=\"M 70 30 H 164\"/><path d=\"M 76 30 L 70 37 M 88 30 L 82 37 M 100 30 L 94 37 M 112 30 L 106 37 M 124 30 L 118 37 M 136 30 L 130 37 M 148 30 L 142 37 M 160 30 L 154 37\"/><path d=\"M 72 100 H 152 V 130 H 72 Z\"/><path d=\"M 72 180 H 152 V 210 H 72 Z\"/><path d=\"M 112 256 L 127 274 L 97 274 Z\"/><text x=\"112\" y=\"115\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">30 kg</text><text x=\"112\" y=\"195\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">10 kg</text><text x=\"120\" y=\"66\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">upper wire</text><text x=\"120\" y=\"156\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">lower wire</text><text x=\"164\" y=\"270\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Pan</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q44",
@@ -1406,11 +1416,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "shear-displacement",
    "format": "numerical",
-   "question": "",
+   "question": "A cube has side length 5 cm and modulus of rigidity $10^{5}$ N/m$^2$. The displacement produced by a force of 10 N in the upper face of cube is ______ mm.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1418,10 +1428,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Shear stress.** The force acts along the top face, whose area is\n\n$$ A = (5\\times10^{-2})^{2} = 2.5\\times10^{-3}\\ \\text{m}^{2} $$\n\n$$ \\text{shear stress} = \\frac{F}{A} = \\frac{10}{2.5\\times10^{-3}} = 4000\\ \\text{N/m}^{2} $$\n\n**Shear strain.** The modulus of rigidity relates the two:\n\n$$ \\eta = \\frac{\\text{shear stress}}{\\text{shear strain}} \\quad\\Longrightarrow\\quad \\theta = \\frac{4000}{10^{5}} = 0.04 $$\n\n**Turn the strain into a displacement.** Shear strain is the angle the vertical faces tilt through, and for a small angle that is the sideways shift of the top face divided by the height of the cube:\n\n$$ \\theta = \\frac{x}{L} \\quad\\Longrightarrow\\quad x = \\theta L = 0.04 \\times 5\\times10^{-2} = 2\\times10^{-3}\\ \\text{m} $$\n\n$$ x = 2\\ \\text{mm} $$\n\n**Note which length is which:** the area in the stress is that of the *face the force acts on*, while the length in the strain is the *height* across which the shear is spread. For a cube both are built from the same 5 cm, which is why the arithmetic is so short here.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q47",

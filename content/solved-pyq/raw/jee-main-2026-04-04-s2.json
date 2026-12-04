@@ -952,22 +952,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "comparing-two-wires",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A metal string $A$ is suspended from a rigid support and its free end is attached to a block of mass $M$. Second block having mass $2M$ is suspended at the bottom of the first block using a string $B$. The area of cross sections of strings $A$ and $B$ are same. The ratio of lengths of strings of $A$ to $B$ is 2 and the ratio of their Young's moduli ($Y_A/Y_B$) is 0.5. The ratio of elongations in $A$ to $B$ is ______.",
+   "options": [
+    "1",
+    "4",
+    "8",
+    "6"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the tension in each string.** String $B$ carries only the lower block:\n\n$$ T_B = 2Mg $$\n\nString $A$ is above both blocks, so it carries their combined weight:\n\n$$ T_A = (M + 2M)g = 3Mg $$\n\nThis is the step the question is really testing — the upper string does **not** carry just $Mg$.\n\n**Write the elongation formula and divide.**\n\n$$ \\Delta L = \\frac{TL}{AY} \\quad\\Longrightarrow\\quad \\frac{\\Delta L_A}{\\Delta L_B} = \\frac{T_A}{T_B}\\cdot\\frac{L_A}{L_B}\\cdot\\frac{Y_B}{Y_A} $$\n\n(The cross-sections are equal, so they cancel.)\n\n**Put the three ratios in.** $\\dfrac{T_A}{T_B} = \\dfrac{3Mg}{2Mg} = \\dfrac{3}{2}$, $\\dfrac{L_A}{L_B} = 2$, and $\\dfrac{Y_A}{Y_B} = 0.5$ so $\\dfrac{Y_B}{Y_A} = 2$:\n\n$$ \\frac{\\Delta L_A}{\\Delta L_B} = \\frac{3}{2} \\times 2 \\times 2 = 6 $$\n\n$\\Delta L_A : \\Delta L_B = 6$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q32",
