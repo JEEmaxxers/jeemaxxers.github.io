@@ -1,0 +1,205 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.equilibrium",
+ "chapterSlug": "equilibrium",
+ "chapterFullSlug": "che-equilibrium",
+ "chapterName": "Chemical & Ionic Equilibrium",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+ "subtopicSlug": "equilibrium-constant-and-ice-tables",
+ "subtopicName": "Equilibrium constant, Kp and Kc",
+ "patterns": [
+  {
+   "id": "rescale-or-combine-equilibria",
+   "name": "Rescaling or combining equilibria",
+   "approach_note": "The question gives you $K$ for one or two reactions and asks for $K$ of a *rearranged* equation. Multiply an equation by $n$ and $K$ becomes $K^n$; reverse it and $K$ becomes $1/K$; add two equations and the constants **multiply**. Never re-derive anything from an ICE table here.",
+   "count": 2
+  },
+  {
+   "id": "ice-table-to-partial-pressures",
+   "name": "ICE table, then convert to partial pressures",
+   "approach_note": "A single gaseous equilibrium with a stated extent of reaction, degree of dissociation or $K_c$. Build the ICE table in moles, divide by the total moles to get mole fractions, multiply by the total pressure, and only then write $K_p$. An inert gas changes the total pressure but never the equilibrium itself.",
+   "count": 2
+  },
+  {
+   "id": "coupled-heterogeneous-equilibria",
+   "name": "Two heterogeneous equilibria sharing a gas",
+   "approach_note": "Solids are left out of $K_p$, so each equilibrium pins down one gas pressure. Solve the simpler one first, then feed that pressure into the second. Recognise it by two solid–gas equilibria that have one gas in common.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "rescale-or-combine-equilibria",
+   "format": "single",
+   "question": "At $\\mathrm{T(K)}$, the equilibrium constant of $\\mathrm{A_2(g)+B_2(g)\\rightleftharpoons C(g)}$ is $2.7\\times10^{-5}$. What is the equilibrium constant for $\\dfrac{1}{3}\\mathrm{A_2(g)}+\\dfrac{1}{3}\\mathrm{B_2(g)}\\rightleftharpoons\\dfrac{1}{3}\\mathrm{C(g)}$ at the same temperature?",
+   "options": [
+    "$(2.7\\times10^{-5})^{3}$",
+    "$6\\times10^{-2}$",
+    "$\\sqrt{2.7\\times10^{-5}}$",
+    "$3\\times10^{-2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$3\\times10^{-2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Identify the scaling factor.** The second equation is the first one multiplied throughout by $\\tfrac13$. Every concentration term in $K$ is then raised to $\\tfrac13$ of its original power, so\n\n$$K'=K^{1/3}$$\n\n**Step 2 — Take the cube root.** Rewrite the number so that both the mantissa and the exponent are perfect cubes:\n\n$$2.7\\times10^{-5}=27\\times10^{-6}$$\n\n$$K'=(27\\times10^{-6})^{1/3}=3\\times10^{-2}$$\n\nThe trap is option 1, which raises $K$ to the power $3$ instead of $\\tfrac13$ — multiplying an equation by a fraction always makes $K$ move *towards* $1$, and $3\\times10^{-2}$ is indeed closer to $1$ than $2.7\\times10^{-5}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
+   "format": "single",
+   "question": "The reaction $\\mathrm{A(g)\\rightleftharpoons B(g)+C(g)}$ was initiated with the amount $'a'$ of $\\mathrm{A(g)}$. At equilibrium it is found that the amount of $\\mathrm{A(g)}$ remaining is $(a-x)$ at a total pressure of $\\mathrm{p}$.\n\nThe equilibrium constant $\\mathrm{K_p}$ of the reaction can be calculated from the expression :",
+   "options": [
+    "$\\dfrac{x^{2}}{a^{2}+x^{2}}\\times \\mathrm{p}$",
+    "$\\dfrac{x^{2}}{a^{2}-x^{2}}\\times \\mathrm{p}$",
+    "$\\dfrac{a+x^{2}}{x^{2}}\\times \\mathrm{p}$",
+    "$\\dfrac{a^{2}-x^{2}}{x^{2}}\\times \\mathrm{p}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{x^{2}}{a^{2}-x^{2}}\\times \\mathrm{p}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — ICE table.** One mole of $\\mathrm{A}$ makes one of $\\mathrm{B}$ and one of $\\mathrm{C}$, and $x$ has reacted:\n\n$$n_{\\mathrm{A}}=a-x,\\qquad n_{\\mathrm{B}}=x,\\qquad n_{\\mathrm{C}}=x$$\n\n$$n_{\\text{total}}=(a-x)+x+x=a+x$$\n\n**Step 2 — Partial pressures.** Multiply each mole fraction by the total pressure $\\mathrm{p}$:\n\n$$p_{\\mathrm{A}}=\\frac{a-x}{a+x}\\,\\mathrm{p},\\qquad p_{\\mathrm{B}}=p_{\\mathrm{C}}=\\frac{x}{a+x}\\,\\mathrm{p}$$\n\n**Step 3 — Write $K_p$.**\n\n$$K_p=\\frac{p_{\\mathrm{B}}\\,p_{\\mathrm{C}}}{p_{\\mathrm{A}}}=\\frac{\\left(\\dfrac{x}{a+x}\\right)^{2}\\mathrm{p}^{2}}{\\dfrac{a-x}{a+x}\\,\\mathrm{p}}=\\frac{x^{2}\\,\\mathrm{p}}{(a+x)(a-x)}$$\n\n**Step 4 — Simplify the denominator.**\n\n$$K_p=\\frac{x^{2}}{a^{2}-x^{2}}\\times \\mathrm{p}$$\n\nThe difference of squares appears because one factor of $(a+x)$ comes from the two product mole fractions and cancels against the one in $p_{\\mathrm{A}}$ — a good check that $\\Delta n_g=+1$, so $K_p$ carries exactly one power of $\\mathrm{p}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
+   "format": "single",
+   "question": "One mole each of $\\mathrm{He}$ and $\\mathrm{A(g)}$ are taken in a $10\\ \\mathrm{L}$ closed flask and heated to $400\\ \\mathrm{K}$ to establish the following equilibrium.\n\n$$\\mathrm{A(g)\\rightleftharpoons B(g)}$$\n\n$\\mathrm{K_c}$ for this reaction at $400\\ \\mathrm{K}$ is $4.0$. The partial pressures (in atm) of $\\mathrm{He}$ and $\\mathrm{B(g)}$ are respectively (at equilibrium)\n\n(Assume $\\mathrm{He}$, $\\mathrm{A(g)}$ and $\\mathrm{B(g)}$ behave as ideal gases)\n\n(Given : $R=0.082\\ \\mathrm{L\\,atm\\,K^{-1}\\,mol^{-1}}$)",
+   "options": [
+    "$3.28,\\ 2.624$",
+    "$2.624,\\ 3.28$",
+    "$3.28,\\ 0.656$",
+    "$0.656,\\ 6.56$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$3.28,\\ 2.624$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Helium is a spectator.** It takes no part in the equilibrium, so its $1$ mol is unchanged and its partial pressure follows straight from the ideal-gas law:\n\n$$p_{\\mathrm{He}}=\\frac{nRT}{V}=\\frac{1\\times0.082\\times400}{10}=3.28\\ \\mathrm{atm}$$\n\n**Step 2 — Solve the equilibrium in concentration terms.** $\\mathrm{A}$ and $\\mathrm{B}$ together always total $1$ mol in $10\\ \\mathrm{L}$, so\n\n$$[\\mathrm{A}]+[\\mathrm{B}]=0.1\\ \\mathrm{M}$$\n\n$$K_c=\\frac{[\\mathrm{B}]}{[\\mathrm{A}]}=4\\;\\Rightarrow\\;[\\mathrm{B}]=4[\\mathrm{A}]\\;\\Rightarrow\\;5[\\mathrm{A}]=0.1$$\n\n$$[\\mathrm{A}]=0.02\\ \\mathrm{M},\\qquad [\\mathrm{B}]=0.08\\ \\mathrm{M}$$\n\nSo $n_{\\mathrm{B}}=0.8$ mol.\n\n**Step 3 — Partial pressure of B.** Same flask, same temperature, so pressures are in the ratio of the moles:\n\n$$p_{\\mathrm{B}}=0.8\\times3.28=2.624\\ \\mathrm{atm}$$\n\n$$p_{\\mathrm{He}}=3.28\\ \\mathrm{atm},\\qquad p_{\\mathrm{B}}=2.624\\ \\mathrm{atm}$$\n\nBecause $\\Delta n_g=0$ for $\\mathrm{A\\rightleftharpoons B}$, $K_p=K_c=4$ and you could equally have worked in pressures throughout.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "rescale-or-combine-equilibria",
+   "format": "single",
+   "question": "Consider the following reactions in which all the reactants and products are present in gaseous state\n\n$$2xy\\rightleftharpoons x_2+y_2\\qquad \\mathrm{K_1}=2.5\\times10^{5}$$\n\n$$xy+\\tfrac{1}{2}z_2\\rightleftharpoons xyz\\qquad \\mathrm{K_2}=5\\times10^{-3}$$\n\nThe value of $\\mathrm{K_3}$ for the equilibrium $\\tfrac{1}{2}x_2+\\tfrac{1}{2}y_2+\\tfrac{1}{2}z_2\\rightleftharpoons xyz$ is :",
+   "options": [
+    "$2.5\\times10^{-3}$",
+    "$2.5\\times10^{3}$",
+    "$1.0\\times10^{-5}$",
+    "$5\\times10^{-3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$1.0\\times10^{-5}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Decide what has to be done to reaction 1.** The target has $\\tfrac12 x_2+\\tfrac12 y_2$ on the **left**, while reaction 1 has $x_2+y_2$ on the right. So reaction 1 must be reversed *and* halved:\n\n$$\\tfrac{1}{2}x_2+\\tfrac{1}{2}y_2\\rightleftharpoons xy,\\qquad K_1'=\\left(\\frac{1}{K_1}\\right)^{1/2}=\\frac{1}{\\sqrt{2.5\\times10^{5}}}$$\n\n$$\\sqrt{2.5\\times10^{5}}=\\sqrt{250000}=500\\;\\Rightarrow\\;K_1'=2\\times10^{-3}$$\n\n**Step 2 — Add reaction 2 as it stands.**\n\n$$xy+\\tfrac{1}{2}z_2\\rightleftharpoons xyz,\\qquad K_2=5\\times10^{-3}$$\n\nAdding the two equations cancels the intermediate $xy$ and gives exactly the target equation.\n\n**Step 3 — Multiply the constants.** Adding equations means multiplying their $K$ values:\n\n$$K_3=K_1'\\times K_2=(2\\times10^{-3})(5\\times10^{-3})=1.0\\times10^{-5}$$\n\nThe only real work is Step 1 — once the reverse-and-halve is right, the rest is arithmetic.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q75",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "coupled-heterogeneous-equilibria",
+   "format": "numerical",
+   "question": "Solid carbon, $\\mathrm{CaO}$ and $\\mathrm{CaCO_3}$ are mixed and allowed to attain equilibrium at $\\mathrm{T\\ K}$.\n\n$$\\mathrm{CaCO_3(s)\\rightleftharpoons CaO(s)+CO_2(g)}\\qquad \\mathrm{K_{p_1}}=0.08\\ \\mathrm{atm}$$\n\n$$\\mathrm{C(s)+CO_2(g)\\rightleftharpoons 2CO(g)}\\qquad \\mathrm{K_{p_2}}=2\\ \\mathrm{atm}$$\n\nThe partial pressure of $\\mathrm{CO}$ is $\\underline{\\hphantom{xxxx}}\\times10^{-1}\\ \\mathrm{atm}$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — The first equilibrium fixes $p_{\\mathrm{CO_2}}$.** Pure solids do not appear in $K_p$, so the expression has a single term:\n\n$$K_{p_1}=p_{\\mathrm{CO_2}}=0.08\\ \\mathrm{atm}$$\n\nThis holds no matter what else is in the flask, as long as both $\\mathrm{CaCO_3}$ and $\\mathrm{CaO}$ are still present.\n\n**Step 2 — Feed that into the second equilibrium.**\n\n$$K_{p_2}=\\frac{p_{\\mathrm{CO}}^{2}}{p_{\\mathrm{CO_2}}}=2\\;\\Rightarrow\\;p_{\\mathrm{CO}}^{2}=2\\times0.08=0.16$$\n\n**Step 3 — Take the square root.**\n\n$$p_{\\mathrm{CO}}=0.4\\ \\mathrm{atm}=4\\times10^{-1}\\ \\mathrm{atm}$$\n\n**Answer: $4$.**\n\nThe point of the question is that the two equilibria are coupled through the shared gas $\\mathrm{CO_2}$, and that the solid-only $K_{p_1}$ hands you its pressure directly.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

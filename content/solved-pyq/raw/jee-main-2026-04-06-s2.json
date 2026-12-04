@@ -1672,22 +1672,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.weak-electrolyte-dissociation",
+   "pattern_id": "solve-the-dissociation-constant-expression",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given is a concentrated solution of a weak electrolyte $\\mathrm{A_xB_y}$ of concentration $'c'$ and dissociation constant $'K'$. The degree of dissociation is given by :",
+   "options": [
+    "$\\left[\\mathrm{K}\\times c^{x+y-1}x^{x}y^{y}\\right]^{x+y}$",
+    "$\\left(\\dfrac{\\mathrm{K}}{c^{x+y-1}\\,x^{x}y^{y}}\\right)^{\\frac{1}{x+y}}$",
+    "$\\left(\\dfrac{c^{x+y-1}\\,x^{x}y^{y}}{\\mathrm{K}}\\right)^{x+y}$",
+    "$\\left(\\dfrac{c^{x+y-1}\\,x^{x}y^{y}}{\\mathrm{K}}\\right)^{\\frac{1}{x+y}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\left(\\dfrac{\\mathrm{K}}{c^{x+y-1}\\,x^{x}y^{y}}\\right)^{\\frac{1}{x+y}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Set up the dissociation.** With degree of dissociation $\\alpha$,\n\n$$\\mathrm{A_xB_y}\\rightleftharpoons x\\mathrm{A}+y\\mathrm{B}$$\n\n$$[\\mathrm{A_xB_y}]=c(1-\\alpha),\\qquad [\\mathrm{A}]=xc\\alpha,\\qquad [\\mathrm{B}]=yc\\alpha$$\n\n**Step 2 — Write $K$ and use the weak-electrolyte approximation.** The solution is concentrated and the electrolyte weak, so $\\alpha\\ll1$ and $1-\\alpha\\approx1$:\n\n$$K=\\frac{(xc\\alpha)^{x}(yc\\alpha)^{y}}{c(1-\\alpha)}\\approx\\frac{x^{x}y^{y}\\,c^{\\,x+y}\\,\\alpha^{\\,x+y}}{c}$$\n\n$$K=x^{x}y^{y}\\,c^{\\,x+y-1}\\,\\alpha^{\\,x+y}$$\n\n**Step 3 — Solve for $\\alpha$.**\n\n$$\\alpha^{\\,x+y}=\\frac{K}{c^{\\,x+y-1}\\,x^{x}y^{y}}\\;\\Rightarrow\\;\\alpha=\\left(\\frac{K}{c^{\\,x+y-1}\\,x^{x}y^{y}}\\right)^{\\frac{1}{x+y}}$$\n\nCheck it against the familiar case $x=y=1$: it collapses to $\\alpha=\\sqrt{K/c}$, Ostwald's dilution law. That check immediately rules out the options with $K$ in the denominator, since $\\alpha$ must grow when $K$ grows.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q57",
@@ -2194,11 +2199,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-gibbs-energy",
+   "pattern_id": "dissociation-to-kp-to-delta-g",
    "format": "numerical",
-   "question": "",
+   "question": "In a closed flask at $600\\ \\mathrm{K}$, one mole of $\\mathrm{X_2Y_4(g)}$ attains equilibrium as given below :\n\n$$\\mathrm{X_2Y_4(g)\\rightleftharpoons 2XY_2(g)}$$\n\nAt equilibrium, $75\\%$ $\\mathrm{X_2Y_4(g)}$ was dissociated and the total pressure is $1\\ \\mathrm{atm}$. The magnitude of $\\Delta_r\\mathrm{G}^\\ominus$ (in $\\mathrm{kJ\\,mol^{-1}}$) at this temperature is $\\underline{\\hphantom{xxxx}}$. (Nearest Integer)\n\n(Given : $R=8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$; $\\ln 10=2.3$, $\\log 2=0.3$, $\\log 3=0.48$, $\\log 5=0.69$, $\\log 7=0.84$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2206,10 +2211,10 @@
     "text": "8"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — ICE table with $\\alpha=0.75$.**\n\n$$n_{\\mathrm{X_2Y_4}}=1-\\alpha=0.25,\\qquad n_{\\mathrm{XY_2}}=2\\alpha=1.5$$\n\n$$n_{\\text{total}}=1+\\alpha=1.75$$\n\n**Step 2 — Partial pressures at $P=1\\ \\mathrm{atm}$.**\n\n$$p_{\\mathrm{X_2Y_4}}=\\frac{0.25}{1.75}=\\frac{1}{7},\\qquad p_{\\mathrm{XY_2}}=\\frac{1.5}{1.75}=\\frac{6}{7}\\ \\mathrm{atm}$$\n\n**Step 3 — Equilibrium constant.**\n\n$$K_p=\\frac{p_{\\mathrm{XY_2}}^{2}}{p_{\\mathrm{X_2Y_4}}}=\\frac{(6/7)^{2}}{1/7}=\\frac{36}{49}\\times7=\\frac{36}{7}$$\n\n**Step 4 — Free-energy change.**\n\n$$\\log K_p=\\log 36-\\log 7=2(\\log 2+\\log 3)-\\log 7=2(0.30+0.48)-0.84=0.72$$\n\n$$\\ln K_p=2.3\\times0.72=1.656$$\n\n$$\\Delta_r G^\\ominus=-RT\\ln K_p=-(8.3)(600)(1.656)=-8247\\ \\mathrm{J\\,mol^{-1}}\\approx-8.2\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nThe reaction is spontaneous ($K_p>1$), so the sign is negative; the magnitude rounded to the nearest integer is $8$.\n\n**Answer: $8$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q75",

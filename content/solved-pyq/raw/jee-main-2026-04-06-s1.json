@@ -1701,22 +1701,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "One mole each of $\\mathrm{He}$ and $\\mathrm{A(g)}$ are taken in a $10\\ \\mathrm{L}$ closed flask and heated to $400\\ \\mathrm{K}$ to establish the following equilibrium.\n\n$$\\mathrm{A(g)\\rightleftharpoons B(g)}$$\n\n$\\mathrm{K_c}$ for this reaction at $400\\ \\mathrm{K}$ is $4.0$. The partial pressures (in atm) of $\\mathrm{He}$ and $\\mathrm{B(g)}$ are respectively (at equilibrium)\n\n(Assume $\\mathrm{He}$, $\\mathrm{A(g)}$ and $\\mathrm{B(g)}$ behave as ideal gases)\n\n(Given : $R=0.082\\ \\mathrm{L\\,atm\\,K^{-1}\\,mol^{-1}}$)",
+   "options": [
+    "$3.28,\\ 2.624$",
+    "$2.624,\\ 3.28$",
+    "$3.28,\\ 0.656$",
+    "$0.656,\\ 6.56$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$3.28,\\ 2.624$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Helium is a spectator.** It takes no part in the equilibrium, so its $1$ mol is unchanged and its partial pressure follows straight from the ideal-gas law:\n\n$$p_{\\mathrm{He}}=\\frac{nRT}{V}=\\frac{1\\times0.082\\times400}{10}=3.28\\ \\mathrm{atm}$$\n\n**Step 2 — Solve the equilibrium in concentration terms.** $\\mathrm{A}$ and $\\mathrm{B}$ together always total $1$ mol in $10\\ \\mathrm{L}$, so\n\n$$[\\mathrm{A}]+[\\mathrm{B}]=0.1\\ \\mathrm{M}$$\n\n$$K_c=\\frac{[\\mathrm{B}]}{[\\mathrm{A}]}=4\\;\\Rightarrow\\;[\\mathrm{B}]=4[\\mathrm{A}]\\;\\Rightarrow\\;5[\\mathrm{A}]=0.1$$\n\n$$[\\mathrm{A}]=0.02\\ \\mathrm{M},\\qquad [\\mathrm{B}]=0.08\\ \\mathrm{M}$$\n\nSo $n_{\\mathrm{B}}=0.8$ mol.\n\n**Step 3 — Partial pressure of B.** Same flask, same temperature, so pressures are in the ratio of the moles:\n\n$$p_{\\mathrm{B}}=0.8\\times3.28=2.624\\ \\mathrm{atm}$$\n\n$$p_{\\mathrm{He}}=3.28\\ \\mathrm{atm},\\qquad p_{\\mathrm{B}}=2.624\\ \\mathrm{atm}$$\n\nBecause $\\Delta n_g=0$ for $\\mathrm{A\\rightleftharpoons B}$, $K_p=K_c=4$ and you could equally have worked in pressures throughout.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q58",

@@ -1667,22 +1667,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.solubility-product",
+   "pattern_id": "ksp-to-molar-solubility",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The solubility product constants of $\\mathrm{Ag_2CrO_4}$ and $\\mathrm{AgBr}$ are $32x$ and $4y$ respectively at $298\\ \\mathrm{K}$.\n\nThe value of $\\left(\\dfrac{\\text{molarity of }\\mathrm{Ag_2CrO_4}}{\\text{molarity of }\\mathrm{AgBr}}\\right)$ can be expressed as :",
+   "options": [
+    "$\\dfrac{2\\sqrt[3]{x}}{y}$",
+    "$2\\sqrt{\\dfrac{x}{y}}$",
+    "$\\sqrt{\\dfrac{x}{y}}$",
+    "$\\dfrac{\\sqrt[3]{x}}{\\sqrt{y}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{\\sqrt[3]{x}}{\\sqrt{y}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Molar solubility of $\\mathrm{Ag_2CrO_4}$.** It is an $\\mathrm{A_2B}$ salt, so with molar solubility $s_1$ the ions are $[\\mathrm{Ag^+}]=2s_1$ and $[\\mathrm{CrO_4^{2-}}]=s_1$:\n\n$$K_{sp}=(2s_1)^2(s_1)=4s_1^{3}=32x\\;\\Rightarrow\\;s_1^{3}=8x\\;\\Rightarrow\\;s_1=2x^{1/3}$$\n\n**Step 2 — Molar solubility of $\\mathrm{AgBr}$.** A $1:1$ salt, so\n\n$$K_{sp}=s_2^{2}=4y\\;\\Rightarrow\\;s_2=2\\sqrt{y}$$\n\n**Step 3 — Take the ratio.** The factors of $2$ cancel:\n\n$$\\frac{s_1}{s_2}=\\frac{2x^{1/3}}{2\\sqrt{y}}=\\frac{\\sqrt[3]{x}}{\\sqrt{y}}$$\n\nThe cube root comes from the $s^3$ of the $2{:}1$ salt and the square root from the $s^2$ of the $1{:}1$ salt — that mismatch of roots is the whole point of the question.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q57",

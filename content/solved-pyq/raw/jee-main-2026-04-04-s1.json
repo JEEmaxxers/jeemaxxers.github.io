@@ -1632,22 +1632,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "rescale-or-combine-equilibria",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "At $\\mathrm{T(K)}$, the equilibrium constant of $\\mathrm{A_2(g)+B_2(g)\\rightleftharpoons C(g)}$ is $2.7\\times10^{-5}$. What is the equilibrium constant for $\\dfrac{1}{3}\\mathrm{A_2(g)}+\\dfrac{1}{3}\\mathrm{B_2(g)}\\rightleftharpoons\\dfrac{1}{3}\\mathrm{C(g)}$ at the same temperature?",
+   "options": [
+    "$(2.7\\times10^{-5})^{3}$",
+    "$6\\times10^{-2}$",
+    "$\\sqrt{2.7\\times10^{-5}}$",
+    "$3\\times10^{-2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$3\\times10^{-2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Identify the scaling factor.** The second equation is the first one multiplied throughout by $\\tfrac13$. Every concentration term in $K$ is then raised to $\\tfrac13$ of its original power, so\n\n$$K'=K^{1/3}$$\n\n**Step 2 — Take the cube root.** Rewrite the number so that both the mantissa and the exponent are perfect cubes:\n\n$$2.7\\times10^{-5}=27\\times10^{-6}$$\n\n$$K'=(27\\times10^{-6})^{1/3}=3\\times10^{-2}$$\n\nThe trap is option 1, which raises $K$ to the power $3$ instead of $\\tfrac13$ — multiplying an equation by a fraction always makes $K$ move *towards* $1$, and $3\\times10^{-2}$ is indeed closer to $1$ than $2.7\\times10^{-5}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q56",
@@ -2183,11 +2188,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+   "pattern_id": "henderson-with-millimoles",
    "format": "numerical",
-   "question": "",
+   "question": "The pH of a solution obtained by mixing $5\\ \\mathrm{mL}$ of $0.1\\ \\mathrm{M}$ $\\mathrm{NH_4OH}$ solution with $250\\ \\mathrm{mL}$ of $0.1\\ \\mathrm{M}$ $\\mathrm{NH_4Cl}$ solution is $\\underline{\\hphantom{xxxx}}\\times10^{-2}$. (Nearest integer)\n\nGiven: $\\mathrm{p}K_b\\,(\\mathrm{NH_4OH})=4.74$\n\n$\\log 2=0.30$, $\\log 3=0.48$, $\\log 5=0.70$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2195,10 +2200,10 @@
     "text": "756"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Recognise the buffer.** A weak base ($\\mathrm{NH_4OH}$) together with its conjugate-acid salt ($\\mathrm{NH_4Cl}$) is a basic buffer, so use the $\\mathrm{pOH}$ form of Henderson–Hasselbalch.\n\n**Step 2 — Count millimoles.** Both solutions are $0.1\\ \\mathrm{M}$, so only the volumes matter:\n\n$$n_{\\text{base}}=5\\times0.1=0.5\\ \\text{mmol},\\qquad n_{\\text{salt}}=250\\times0.1=25\\ \\text{mmol}$$\n\nThe final volume $255\\ \\mathrm{mL}$ is common to both and cancels inside the logarithm, so millimoles can be used directly.\n\n**Step 3 — Apply the equation.**\n\n$$\\mathrm{pOH}=\\mathrm{p}K_b+\\log\\frac{[\\text{salt}]}{[\\text{base}]}=4.74+\\log\\frac{25}{0.5}=4.74+\\log 50$$\n\n$$\\log 50=\\log\\frac{100}{2}=2-\\log 2=2-0.30=1.70$$\n\n$$\\mathrm{pOH}=4.74+1.70=6.44$$\n\n**Step 4 — Convert to pH.**\n\n$$\\mathrm{pH}=14-6.44=7.56=756\\times10^{-2}$$\n\n**Answer: $756$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q75",

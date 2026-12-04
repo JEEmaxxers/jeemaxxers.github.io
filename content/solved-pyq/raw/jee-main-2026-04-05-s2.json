@@ -1677,22 +1677,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The reaction $\\mathrm{A(g)\\rightleftharpoons B(g)+C(g)}$ was initiated with the amount $'a'$ of $\\mathrm{A(g)}$. At equilibrium it is found that the amount of $\\mathrm{A(g)}$ remaining is $(a-x)$ at a total pressure of $\\mathrm{p}$.\n\nThe equilibrium constant $\\mathrm{K_p}$ of the reaction can be calculated from the expression :",
+   "options": [
+    "$\\dfrac{x^{2}}{a^{2}+x^{2}}\\times \\mathrm{p}$",
+    "$\\dfrac{x^{2}}{a^{2}-x^{2}}\\times \\mathrm{p}$",
+    "$\\dfrac{a+x^{2}}{x^{2}}\\times \\mathrm{p}$",
+    "$\\dfrac{a^{2}-x^{2}}{x^{2}}\\times \\mathrm{p}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{x^{2}}{a^{2}-x^{2}}\\times \\mathrm{p}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — ICE table.** One mole of $\\mathrm{A}$ makes one of $\\mathrm{B}$ and one of $\\mathrm{C}$, and $x$ has reacted:\n\n$$n_{\\mathrm{A}}=a-x,\\qquad n_{\\mathrm{B}}=x,\\qquad n_{\\mathrm{C}}=x$$\n\n$$n_{\\text{total}}=(a-x)+x+x=a+x$$\n\n**Step 2 — Partial pressures.** Multiply each mole fraction by the total pressure $\\mathrm{p}$:\n\n$$p_{\\mathrm{A}}=\\frac{a-x}{a+x}\\,\\mathrm{p},\\qquad p_{\\mathrm{B}}=p_{\\mathrm{C}}=\\frac{x}{a+x}\\,\\mathrm{p}$$\n\n**Step 3 — Write $K_p$.**\n\n$$K_p=\\frac{p_{\\mathrm{B}}\\,p_{\\mathrm{C}}}{p_{\\mathrm{A}}}=\\frac{\\left(\\dfrac{x}{a+x}\\right)^{2}\\mathrm{p}^{2}}{\\dfrac{a-x}{a+x}\\,\\mathrm{p}}=\\frac{x^{2}\\,\\mathrm{p}}{(a+x)(a-x)}$$\n\n**Step 4 — Simplify the denominator.**\n\n$$K_p=\\frac{x^{2}}{a^{2}-x^{2}}\\times \\mathrm{p}$$\n\nThe difference of squares appears because one factor of $(a+x)$ comes from the two product mole fractions and cancels against the one in $p_{\\mathrm{A}}$ — a good check that $\\Delta n_g=+1$, so $K_p$ carries exactly one power of $\\mathrm{p}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q57",

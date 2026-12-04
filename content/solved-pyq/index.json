@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 114,
+   "count": 129,
    "years": [
     2026
    ],
@@ -111,6 +111,113 @@
              "id": "two-positions-same-magnification",
              "name": "The same magnification happens at two positions",
              "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "che",
+     "name": "Chemistry",
+     "slug": "chemistry",
+     "count": 15,
+     "units": [
+      {
+       "name": "Physical Chemistry",
+       "chapters": [
+        {
+         "id": "che.equilibrium",
+         "slug": "equilibrium",
+         "fullSlug": "che-equilibrium",
+         "name": "Chemical & Ionic Equilibrium",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "che.equilibrium.equilibrium-constant-and-ice-tables",
+           "slug": "equilibrium-constant-and-ice-tables",
+           "name": "Equilibrium constant, Kp and Kc",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "rescale-or-combine-equilibria",
+             "name": "Rescaling or combining equilibria",
+             "count": 2
+            },
+            {
+             "id": "ice-table-to-partial-pressures",
+             "name": "ICE table, then convert to partial pressures",
+             "count": 2
+            },
+            {
+             "id": "coupled-heterogeneous-equilibria",
+             "name": "Two heterogeneous equilibria sharing a gas",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.equilibrium.acid-base-mixtures-and-buffers",
+           "slug": "acid-base-mixtures-and-buffers",
+           "name": "Acid–base mixtures and buffers",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "half-neutralisation-gives-ph-equals-pka",
+             "name": "Half-neutralisation shortcut",
+             "count": 2
+            },
+            {
+             "id": "henderson-with-millimoles",
+             "name": "Henderson–Hasselbalch from millimoles",
+             "count": 1
+            },
+            {
+             "id": "excess-equivalents-then-ph",
+             "name": "Excess equivalents of a strong acid or base",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.equilibrium.equilibrium-constant-and-gibbs-energy",
+           "slug": "equilibrium-constant-and-gibbs-energy",
+           "name": "Equilibrium constant and Gibbs energy",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "dissociation-to-kp-to-delta-g",
+             "name": "Degree of dissociation to Kp to standard free energy",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.equilibrium.solubility-product",
+           "slug": "solubility-product",
+           "name": "Solubility product and solubility",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "ksp-to-molar-solubility",
+             "name": "Converting between Ksp and solubility",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.equilibrium.weak-electrolyte-dissociation",
+           "slug": "weak-electrolyte-dissociation",
+           "name": "Weak-electrolyte dissociation",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "solve-the-dissociation-constant-expression",
+             "name": "Solve the dissociation expression for the unknown",
+             "count": 2
             }
            ]
           }
@@ -690,10 +797,10 @@
   }
  },
  "totals": {
-  "published": 114,
+  "published": 129,
   "held": 0,
-  "notTranscribed": 561,
-  "subtopics": 33,
-  "patterns": 63
+  "notTranscribed": 546,
+  "subtopics": 38,
+  "patterns": 72
  }
 }

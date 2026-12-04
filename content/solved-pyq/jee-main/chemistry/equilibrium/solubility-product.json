@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.equilibrium",
+ "chapterSlug": "equilibrium",
+ "chapterFullSlug": "che-equilibrium",
+ "chapterName": "Chemical & Ionic Equilibrium",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.equilibrium.solubility-product",
+ "subtopicSlug": "solubility-product",
+ "subtopicName": "Solubility product and solubility",
+ "patterns": [
+  {
+   "id": "ksp-to-molar-solubility",
+   "name": "Converting between Ksp and solubility",
+   "approach_note": "For $\\mathrm{A}_x\\mathrm{B}_y$ with molar solubility $s$, $K_{sp}=x^x y^y s^{x+y}$. Get $s$ from $K_{sp}$ (or the reverse), and convert to or from g L$^{-1}$ with the molar mass when the question is phrased in mass units.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.solubility-product",
+   "pattern_id": "ksp-to-molar-solubility",
+   "format": "single",
+   "question": "The solubility product constants of $\\mathrm{Ag_2CrO_4}$ and $\\mathrm{AgBr}$ are $32x$ and $4y$ respectively at $298\\ \\mathrm{K}$.\n\nThe value of $\\left(\\dfrac{\\text{molarity of }\\mathrm{Ag_2CrO_4}}{\\text{molarity of }\\mathrm{AgBr}}\\right)$ can be expressed as :",
+   "options": [
+    "$\\dfrac{2\\sqrt[3]{x}}{y}$",
+    "$2\\sqrt{\\dfrac{x}{y}}$",
+    "$\\sqrt{\\dfrac{x}{y}}$",
+    "$\\dfrac{\\sqrt[3]{x}}{\\sqrt{y}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{\\sqrt[3]{x}}{\\sqrt{y}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Molar solubility of $\\mathrm{Ag_2CrO_4}$.** It is an $\\mathrm{A_2B}$ salt, so with molar solubility $s_1$ the ions are $[\\mathrm{Ag^+}]=2s_1$ and $[\\mathrm{CrO_4^{2-}}]=s_1$:\n\n$$K_{sp}=(2s_1)^2(s_1)=4s_1^{3}=32x\\;\\Rightarrow\\;s_1^{3}=8x\\;\\Rightarrow\\;s_1=2x^{1/3}$$\n\n**Step 2 — Molar solubility of $\\mathrm{AgBr}$.** A $1:1$ salt, so\n\n$$K_{sp}=s_2^{2}=4y\\;\\Rightarrow\\;s_2=2\\sqrt{y}$$\n\n**Step 3 — Take the ratio.** The factors of $2$ cancel:\n\n$$\\frac{s_1}{s_2}=\\frac{2x^{1/3}}{2\\sqrt{y}}=\\frac{\\sqrt[3]{x}}{\\sqrt{y}}$$\n\nThe cube root comes from the $s^3$ of the $2{:}1$ salt and the square root from the $s^2$ of the $1{:}1$ salt — that mismatch of roots is the whole point of the question.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.solubility-product",
+   "pattern_id": "ksp-to-molar-solubility",
+   "format": "single",
+   "question": "$\\mathrm{M_3A_2}$ is a sparingly soluble salt of molar mass $y\\ \\mathrm{g\\,mol^{-1}}$ and solubility $x\\ \\mathrm{g\\,L^{-1}}$. The ratio of the molar concentration of the anion $(\\mathrm{A^{3-}})$ to the solubility product of the salt is",
+   "options": [
+    "$\\dfrac{1}{54}\\cdot\\dfrac{y^{4}}{x^{4}}$",
+    "$\\dfrac{y^{5}}{108x^{4}}$",
+    "$108\\cdot\\dfrac{x^{5}}{y^{5}}$",
+    "$\\dfrac{1}{108}\\dfrac{y^{4}}{x^{4}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{1}{54}\\cdot\\dfrac{y^{4}}{x^{4}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Convert the mass solubility to a molar solubility.**\n\n$$s=\\frac{x\\ \\mathrm{g\\,L^{-1}}}{y\\ \\mathrm{g\\,mol^{-1}}}=\\frac{x}{y}\\ \\mathrm{mol\\,L^{-1}}$$\n\n**Step 2 — Write $K_{sp}$ for $\\mathrm{M_3A_2}$.** Dissolving gives $3s$ of $\\mathrm{M^{2+}}$ and $2s$ of $\\mathrm{A^{3-}}$:\n\n$$K_{sp}=(3s)^{3}(2s)^{2}=27s^{3}\\cdot4s^{2}=108\\,s^{5}$$\n\n**Step 3 — Form the required ratio.** The anion concentration is $2s$, so\n\n$$\\frac{[\\mathrm{A^{3-}}]}{K_{sp}}=\\frac{2s}{108\\,s^{5}}=\\frac{1}{54\\,s^{4}}$$\n\n**Step 4 — Put $s=x/y$ back in.** Dividing by $s^4$ inverts the fraction:\n\n$$\\frac{[\\mathrm{A^{3-}}]}{K_{sp}}=\\frac{1}{54}\\left(\\frac{y}{x}\\right)^{4}=\\frac{1}{54}\\cdot\\frac{y^{4}}{x^{4}}$$\n\nThe factor $54$ rather than $108$ comes from the $2$ in $[\\mathrm{A^{3-}}]=2s$ cancelling half of the $108$ — missing that step lands you on option 4.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

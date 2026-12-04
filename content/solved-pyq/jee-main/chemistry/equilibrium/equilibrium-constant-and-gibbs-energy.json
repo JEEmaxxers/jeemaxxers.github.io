@@ -1,0 +1,88 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.equilibrium",
+ "chapterSlug": "equilibrium",
+ "chapterFullSlug": "che-equilibrium",
+ "chapterName": "Chemical & Ionic Equilibrium",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.equilibrium.equilibrium-constant-and-gibbs-energy",
+ "subtopicSlug": "equilibrium-constant-and-gibbs-energy",
+ "subtopicName": "Equilibrium constant and Gibbs energy",
+ "patterns": [
+  {
+   "id": "dissociation-to-kp-to-delta-g",
+   "name": "Degree of dissociation to Kp to standard free energy",
+   "approach_note": "A percentage dissociation and a total pressure are given and the standard free-energy change is wanted. Do it in three fixed moves: ICE table to mole fractions, mole fractions and $P$ to $K_p$, then $\\Delta G^\\circ=-RT\\ln K_p$ with $\\ln K_p = 2.303\\log K_p$. Watch that the temperature is in kelvin and the answer's unit (J or kJ).",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-gibbs-energy",
+   "pattern_id": "dissociation-to-kp-to-delta-g",
+   "format": "numerical",
+   "question": "For the following reaction at $50\\,^\\circ\\mathrm{C}$ and at $2\\ \\mathrm{atm}$ pressure,\n\n$$\\mathrm{2N_2O_5(g)\\rightleftharpoons 2N_2O_4(g)+O_2(g)}$$\n\n$\\mathrm{N_2O_5}$ is $50\\%$ dissociated.\n\nThe magnitude of standard free energy change at this temperature is $x$.\n\n$x=\\underline{\\hphantom{xxxx}}\\ \\mathrm{J\\,mol^{-1}}$ [Nearest integer].\n\nGiven : $R=8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, $\\log 2=0.30$, $\\log 3=0.48$, $\\ln 10=2.303$, $^\\circ\\mathrm{C}+273=\\mathrm{K}$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2474,
+    "text": "2474"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — ICE table on a 1 mol basis.** Start with $1$ mol of $\\mathrm{N_2O_5}$ and let $\\alpha=0.5$ be the fraction dissociated. The stoichiometry $2:2:1$ gives\n\n$$n_{\\mathrm{N_2O_5}}=1-\\alpha=0.5,\\qquad n_{\\mathrm{N_2O_4}}=\\alpha=0.5,\\qquad n_{\\mathrm{O_2}}=\\frac{\\alpha}{2}=0.25$$\n\n$$n_{\\text{total}}=1+\\frac{\\alpha}{2}=1.25$$\n\n**Step 2 — Mole fractions and partial pressures ($P=2\\ \\mathrm{atm}$).**\n\n$$p_{\\mathrm{N_2O_5}}=\\frac{0.5}{1.25}(2)=0.8,\\quad p_{\\mathrm{N_2O_4}}=\\frac{0.5}{1.25}(2)=0.8,\\quad p_{\\mathrm{O_2}}=\\frac{0.25}{1.25}(2)=0.4\\ \\mathrm{atm}$$\n\n**Step 3 — Equilibrium constant.**\n\n$$K_p=\\frac{p_{\\mathrm{N_2O_4}}^{2}\\,p_{\\mathrm{O_2}}}{p_{\\mathrm{N_2O_5}}^{2}}=\\frac{(0.8)^2(0.4)}{(0.8)^2}=0.4$$\n\nThe two squared terms are equal because $\\mathrm{N_2O_5}$ and $\\mathrm{N_2O_4}$ are present in equal amounts, so $K_p$ is simply $p_{\\mathrm{O_2}}$.\n\n**Step 4 — Free-energy change.**\n\n$$\\ln K_p=2.303\\log 0.4=2.303\\,(2\\log 2-1)=2.303(0.60-1)=-0.921$$\n\n$$\\Delta G^\\circ=-RT\\ln K_p=-(8.314)(323)(-0.921)=+2474\\ \\mathrm{J\\,mol^{-1}}$$\n\nThe sign is positive ($K_p<1$), and the question asks for the magnitude.\n\n**Answer: $2474$.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q74",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-gibbs-energy",
+   "pattern_id": "dissociation-to-kp-to-delta-g",
+   "format": "numerical",
+   "question": "In a closed flask at $600\\ \\mathrm{K}$, one mole of $\\mathrm{X_2Y_4(g)}$ attains equilibrium as given below :\n\n$$\\mathrm{X_2Y_4(g)\\rightleftharpoons 2XY_2(g)}$$\n\nAt equilibrium, $75\\%$ $\\mathrm{X_2Y_4(g)}$ was dissociated and the total pressure is $1\\ \\mathrm{atm}$. The magnitude of $\\Delta_r\\mathrm{G}^\\ominus$ (in $\\mathrm{kJ\\,mol^{-1}}$) at this temperature is $\\underline{\\hphantom{xxxx}}$. (Nearest Integer)\n\n(Given : $R=8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$; $\\ln 10=2.3$, $\\log 2=0.3$, $\\log 3=0.48$, $\\log 5=0.69$, $\\log 7=0.84$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 8,
+    "text": "8"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — ICE table with $\\alpha=0.75$.**\n\n$$n_{\\mathrm{X_2Y_4}}=1-\\alpha=0.25,\\qquad n_{\\mathrm{XY_2}}=2\\alpha=1.5$$\n\n$$n_{\\text{total}}=1+\\alpha=1.75$$\n\n**Step 2 — Partial pressures at $P=1\\ \\mathrm{atm}$.**\n\n$$p_{\\mathrm{X_2Y_4}}=\\frac{0.25}{1.75}=\\frac{1}{7},\\qquad p_{\\mathrm{XY_2}}=\\frac{1.5}{1.75}=\\frac{6}{7}\\ \\mathrm{atm}$$\n\n**Step 3 — Equilibrium constant.**\n\n$$K_p=\\frac{p_{\\mathrm{XY_2}}^{2}}{p_{\\mathrm{X_2Y_4}}}=\\frac{(6/7)^{2}}{1/7}=\\frac{36}{49}\\times7=\\frac{36}{7}$$\n\n**Step 4 — Free-energy change.**\n\n$$\\log K_p=\\log 36-\\log 7=2(\\log 2+\\log 3)-\\log 7=2(0.30+0.48)-0.84=0.72$$\n\n$$\\ln K_p=2.3\\times0.72=1.656$$\n\n$$\\Delta_r G^\\ominus=-RT\\ln K_p=-(8.3)(600)(1.656)=-8247\\ \\mathrm{J\\,mol^{-1}}\\approx-8.2\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nThe reaction is spontaneous ($K_p>1$), so the sign is negative; the magnitude rounded to the nearest integer is $8$.\n\n**Answer: $8$.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

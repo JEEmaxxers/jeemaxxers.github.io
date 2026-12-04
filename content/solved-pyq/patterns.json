@@ -1,4 +1,59 @@
 {
+ "che.equilibrium.acid-base-mixtures-and-buffers": [
+  {
+   "id": "half-neutralisation-gives-ph-equals-pka",
+   "name": "Half-neutralisation shortcut",
+   "approach_note": "Count millimoles of acid and of base. If the base is exactly **half** the acid, the solution holds equal amounts of acid and its conjugate, so $\\mathrm{pH}=\\mathrm{p}K_a$ with no arithmetic at all. Spot it before reaching for Henderson–Hasselbalch."
+  },
+  {
+   "id": "henderson-with-millimoles",
+   "name": "Henderson–Hasselbalch from millimoles",
+   "approach_note": "A weak acid (or base) is mixed with its salt in unequal amounts. Work in millimoles rather than molarity — the shared final volume cancels inside the log — then apply $\\mathrm{pH}=\\mathrm{p}K_a+\\log\\frac{[\\text{salt}]}{[\\text{acid}]}$, or the $\\mathrm{pOH}$ form for a base."
+  },
+  {
+   "id": "excess-equivalents-then-ph",
+   "name": "Excess equivalents of a strong acid or base",
+   "approach_note": "Strong acid mixed with strong base: convert both to **milliequivalents** (molarity × volume × basicity/acidity), subtract, and divide the excess by the total volume. The sign of the excess tells you whether to take $\\mathrm{pH}$ or $\\mathrm{pOH}$; an exact match gives $\\mathrm{pH}=7$."
+  }
+ ],
+ "che.equilibrium.equilibrium-constant-and-gibbs-energy": [
+  {
+   "id": "dissociation-to-kp-to-delta-g",
+   "name": "Degree of dissociation to Kp to standard free energy",
+   "approach_note": "A percentage dissociation and a total pressure are given and the standard free-energy change is wanted. Do it in three fixed moves: ICE table to mole fractions, mole fractions and $P$ to $K_p$, then $\\Delta G^\\circ=-RT\\ln K_p$ with $\\ln K_p = 2.303\\log K_p$. Watch that the temperature is in kelvin and the answer's unit (J or kJ)."
+  }
+ ],
+ "che.equilibrium.equilibrium-constant-and-ice-tables": [
+  {
+   "id": "rescale-or-combine-equilibria",
+   "name": "Rescaling or combining equilibria",
+   "approach_note": "The question gives you $K$ for one or two reactions and asks for $K$ of a *rearranged* equation. Multiply an equation by $n$ and $K$ becomes $K^n$; reverse it and $K$ becomes $1/K$; add two equations and the constants **multiply**. Never re-derive anything from an ICE table here."
+  },
+  {
+   "id": "ice-table-to-partial-pressures",
+   "name": "ICE table, then convert to partial pressures",
+   "approach_note": "A single gaseous equilibrium with a stated extent of reaction, degree of dissociation or $K_c$. Build the ICE table in moles, divide by the total moles to get mole fractions, multiply by the total pressure, and only then write $K_p$. An inert gas changes the total pressure but never the equilibrium itself."
+  },
+  {
+   "id": "coupled-heterogeneous-equilibria",
+   "name": "Two heterogeneous equilibria sharing a gas",
+   "approach_note": "Solids are left out of $K_p$, so each equilibrium pins down one gas pressure. Solve the simpler one first, then feed that pressure into the second. Recognise it by two solid–gas equilibria that have one gas in common."
+  }
+ ],
+ "che.equilibrium.solubility-product": [
+  {
+   "id": "ksp-to-molar-solubility",
+   "name": "Converting between Ksp and solubility",
+   "approach_note": "For $\\mathrm{A}_x\\mathrm{B}_y$ with molar solubility $s$, $K_{sp}=x^x y^y s^{x+y}$. Get $s$ from $K_{sp}$ (or the reverse), and convert to or from g L$^{-1}$ with the molar mass when the question is phrased in mass units."
+  }
+ ],
+ "che.equilibrium.weak-electrolyte-dissociation": [
+  {
+   "id": "solve-the-dissociation-constant-expression",
+   "name": "Solve the dissociation expression for the unknown",
+   "approach_note": "Write $K$ for the dissociation exactly as the stoichiometry demands, then solve algebraically for whatever is asked — a degree of dissociation $\\alpha$, or the concentration of one species. Use $1-\\alpha\\approx1$ for a weak electrolyte, and if a strong acid or base is also present, treat its ion concentration as fixed and known."
+  }
+ ],
  "mat.3d.distance-point-to-line": [
   {
    "id": "perpendicular-distance-by-projection",

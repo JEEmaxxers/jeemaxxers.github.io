@@ -1648,22 +1648,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "rescale-or-combine-equilibria",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following reactions in which all the reactants and products are present in gaseous state\n\n$$2xy\\rightleftharpoons x_2+y_2\\qquad \\mathrm{K_1}=2.5\\times10^{5}$$\n\n$$xy+\\tfrac{1}{2}z_2\\rightleftharpoons xyz\\qquad \\mathrm{K_2}=5\\times10^{-3}$$\n\nThe value of $\\mathrm{K_3}$ for the equilibrium $\\tfrac{1}{2}x_2+\\tfrac{1}{2}y_2+\\tfrac{1}{2}z_2\\rightleftharpoons xyz$ is :",
+   "options": [
+    "$2.5\\times10^{-3}$",
+    "$2.5\\times10^{3}$",
+    "$1.0\\times10^{-5}$",
+    "$5\\times10^{-3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$1.0\\times10^{-5}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Decide what has to be done to reaction 1.** The target has $\\tfrac12 x_2+\\tfrac12 y_2$ on the **left**, while reaction 1 has $x_2+y_2$ on the right. So reaction 1 must be reversed *and* halved:\n\n$$\\tfrac{1}{2}x_2+\\tfrac{1}{2}y_2\\rightleftharpoons xy,\\qquad K_1'=\\left(\\frac{1}{K_1}\\right)^{1/2}=\\frac{1}{\\sqrt{2.5\\times10^{5}}}$$\n\n$$\\sqrt{2.5\\times10^{5}}=\\sqrt{250000}=500\\;\\Rightarrow\\;K_1'=2\\times10^{-3}$$\n\n**Step 2 — Add reaction 2 as it stands.**\n\n$$xy+\\tfrac{1}{2}z_2\\rightleftharpoons xyz,\\qquad K_2=5\\times10^{-3}$$\n\nAdding the two equations cancels the intermediate $xy$ and gives exactly the target equation.\n\n**Step 3 — Multiply the constants.** Adding equations means multiplying their $K$ values:\n\n$$K_3=K_1'\\times K_2=(2\\times10^{-3})(5\\times10^{-3})=1.0\\times10^{-5}$$\n\nThe only real work is Step 1 — once the reverse-and-halve is right, the rest is arithmetic.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q56",
@@ -2228,11 +2233,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "coupled-heterogeneous-equilibria",
    "format": "numerical",
-   "question": "",
+   "question": "Solid carbon, $\\mathrm{CaO}$ and $\\mathrm{CaCO_3}$ are mixed and allowed to attain equilibrium at $\\mathrm{T\\ K}$.\n\n$$\\mathrm{CaCO_3(s)\\rightleftharpoons CaO(s)+CO_2(g)}\\qquad \\mathrm{K_{p_1}}=0.08\\ \\mathrm{atm}$$\n\n$$\\mathrm{C(s)+CO_2(g)\\rightleftharpoons 2CO(g)}\\qquad \\mathrm{K_{p_2}}=2\\ \\mathrm{atm}$$\n\nThe partial pressure of $\\mathrm{CO}$ is $\\underline{\\hphantom{xxxx}}\\times10^{-1}\\ \\mathrm{atm}$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2240,10 +2245,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — The first equilibrium fixes $p_{\\mathrm{CO_2}}$.** Pure solids do not appear in $K_p$, so the expression has a single term:\n\n$$K_{p_1}=p_{\\mathrm{CO_2}}=0.08\\ \\mathrm{atm}$$\n\nThis holds no matter what else is in the flask, as long as both $\\mathrm{CaCO_3}$ and $\\mathrm{CaO}$ are still present.\n\n**Step 2 — Feed that into the second equilibrium.**\n\n$$K_{p_2}=\\frac{p_{\\mathrm{CO}}^{2}}{p_{\\mathrm{CO_2}}}=2\\;\\Rightarrow\\;p_{\\mathrm{CO}}^{2}=2\\times0.08=0.16$$\n\n**Step 3 — Take the square root.**\n\n$$p_{\\mathrm{CO}}=0.4\\ \\mathrm{atm}=4\\times10^{-1}\\ \\mathrm{atm}$$\n\n**Answer: $4$.**\n\nThe point of the question is that the two equilibria are coupled through the shared gas $\\mathrm{CO_2}$, and that the solid-only $K_{p_1}$ hands you its pressure directly.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

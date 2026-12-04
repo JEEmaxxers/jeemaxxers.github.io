@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.equilibrium",
+ "chapterSlug": "equilibrium",
+ "chapterFullSlug": "che-equilibrium",
+ "chapterName": "Chemical & Ionic Equilibrium",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+ "subtopicSlug": "acid-base-mixtures-and-buffers",
+ "subtopicName": "Acid–base mixtures and buffers",
+ "patterns": [
+  {
+   "id": "half-neutralisation-gives-ph-equals-pka",
+   "name": "Half-neutralisation shortcut",
+   "approach_note": "Count millimoles of acid and of base. If the base is exactly **half** the acid, the solution holds equal amounts of acid and its conjugate, so $\\mathrm{pH}=\\mathrm{p}K_a$ with no arithmetic at all. Spot it before reaching for Henderson–Hasselbalch.",
+   "count": 2
+  },
+  {
+   "id": "henderson-with-millimoles",
+   "name": "Henderson–Hasselbalch from millimoles",
+   "approach_note": "A weak acid (or base) is mixed with its salt in unequal amounts. Work in millimoles rather than molarity — the shared final volume cancels inside the log — then apply $\\mathrm{pH}=\\mathrm{p}K_a+\\log\\frac{[\\text{salt}]}{[\\text{acid}]}$, or the $\\mathrm{pOH}$ form for a base.",
+   "count": 1
+  },
+  {
+   "id": "excess-equivalents-then-ph",
+   "name": "Excess equivalents of a strong acid or base",
+   "approach_note": "Strong acid mixed with strong base: convert both to **milliequivalents** (molarity × volume × basicity/acidity), subtract, and divide the excess by the total volume. The sign of the excess tells you whether to take $\\mathrm{pH}$ or $\\mathrm{pOH}$; an exact match gives $\\mathrm{pH}=7$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+   "pattern_id": "half-neutralisation-gives-ph-equals-pka",
+   "format": "single",
+   "question": "At $25^\\circ\\mathrm{C}$, $20.0\\ \\mathrm{mL}$ of $0.2\\ \\mathrm{M}$ weak monoprotic acid $\\mathrm{HX}$ is titrated against $0.2\\ \\mathrm{M}$ $\\mathrm{NaOH}$. The pH of the solution (a) at the start of the titration (when $\\mathrm{NaOH}$ has not been added) and (b) when $10\\ \\mathrm{mL}$ of $\\mathrm{NaOH}$ is added respectively, are :\n\nGiven : $K_a=5\\times10^{-4}$, $\\mathrm{p}K_a=3.3$, $\\alpha\\ll1$\n\n&nbsp;&nbsp;&nbsp;&nbsp;(a)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(b)",
+   "options": [
+    "$0.7$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$2.0$",
+    "$2.0$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$3.3$",
+    "$1.1$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$2.2$",
+    "$3.0$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$2.2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2.0$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$3.3$"
+   },
+   "answer_source": "official",
+   "solution": "**Step (a) — Before any base is added.** Only the weak acid is present, and $\\alpha\\ll1$ lets us use\n\n$$[\\mathrm{H^+}]=\\sqrt{K_a\\,C}=\\sqrt{5\\times10^{-4}\\times0.2}=\\sqrt{1\\times10^{-4}}=1\\times10^{-2}\\ \\mathrm{M}$$\n\n$$\\mathrm{pH}=2.0$$\n\n**Step (b) — Count millimoles after $10\\ \\mathrm{mL}$ of base.**\n\n$$n_{\\mathrm{HX}}=20.0\\times0.2=4.0\\ \\text{mmol},\\qquad n_{\\mathrm{NaOH}}=10.0\\times0.2=2.0\\ \\text{mmol}$$\n\nThe base is exactly **half** the acid, so $2.0$ mmol of $\\mathrm{HX}$ is converted to $\\mathrm{X^-}$ and $2.0$ mmol of $\\mathrm{HX}$ survives.\n\n**Step 3 — Half-neutralisation.** With $[\\mathrm{HX}]=[\\mathrm{X^-}]$ the log term in Henderson–Hasselbalch vanishes:\n\n$$\\mathrm{pH}=\\mathrm{p}K_a+\\log\\frac{[\\mathrm{X^-}]}{[\\mathrm{HX}]}=\\mathrm{p}K_a+\\log 1=3.3$$\n\nSo the pair is $2.0$ and $3.3$. Note that the $\\mathrm{pH}$ *rises* as base is added — options that fall are wrong on sight.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+   "pattern_id": "half-neutralisation-gives-ph-equals-pka",
+   "format": "single",
+   "question": "$20\\ \\mathrm{mL}$ of a solution of acetic acid required $28.4\\ \\mathrm{mL}$ of $0.1\\ \\mathrm{M}$ $\\mathrm{NaOH}$ for its neutralization. A solution $(\\mathrm{X})$ was prepared by mixing $20\\ \\mathrm{mL}$ of the above acetic acid and $14.2\\ \\mathrm{mL}$ of $0.1\\ \\mathrm{M}$ $\\mathrm{NaOH}$ solution. What is the pH of the solution $(\\mathrm{X})$? ($\\mathrm{p}K_a$ value of acetic acid is $4.75$).",
+   "options": [
+    "$7.0$",
+    "$4.75$",
+    "$3.5$",
+    "$4.82$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4.75$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Read the titration data as a measure of the acid.** Complete neutralisation of the $20\\ \\mathrm{mL}$ of acid needs $28.4\\ \\mathrm{mL}$ of the base. The question never tells you the acid's molarity, and you never need it — the volume $28.4\\ \\mathrm{mL}$ *is* the acid, expressed in base-volume units.\n\n**Step 2 — Compare with what was actually added.**\n\n$$\\frac{14.2}{28.4}=\\frac{1}{2}$$\n\nExactly half the acid has been converted to acetate, and half remains as acetic acid.\n\n**Step 3 — Half-neutralisation.**\n\n$$\\mathrm{pH}=\\mathrm{p}K_a+\\log\\frac{[\\mathrm{CH_3COO^-}]}{[\\mathrm{CH_3COOH}]}=\\mathrm{p}K_a+\\log 1=4.75$$\n\nOption 4 ($4.82$) is there for anyone who miscounts the ratio; option 1 ($7.0$) is the equivalence-point answer, which would need the full $28.4\\ \\mathrm{mL}$ — and even then a salt of a weak acid gives $\\mathrm{pH}>7$, not exactly $7$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q74",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+   "pattern_id": "henderson-with-millimoles",
+   "format": "numerical",
+   "question": "The pH of a solution obtained by mixing $5\\ \\mathrm{mL}$ of $0.1\\ \\mathrm{M}$ $\\mathrm{NH_4OH}$ solution with $250\\ \\mathrm{mL}$ of $0.1\\ \\mathrm{M}$ $\\mathrm{NH_4Cl}$ solution is $\\underline{\\hphantom{xxxx}}\\times10^{-2}$. (Nearest integer)\n\nGiven: $\\mathrm{p}K_b\\,(\\mathrm{NH_4OH})=4.74$\n\n$\\log 2=0.30$, $\\log 3=0.48$, $\\log 5=0.70$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 756,
+    "text": "756"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Recognise the buffer.** A weak base ($\\mathrm{NH_4OH}$) together with its conjugate-acid salt ($\\mathrm{NH_4Cl}$) is a basic buffer, so use the $\\mathrm{pOH}$ form of Henderson–Hasselbalch.\n\n**Step 2 — Count millimoles.** Both solutions are $0.1\\ \\mathrm{M}$, so only the volumes matter:\n\n$$n_{\\text{base}}=5\\times0.1=0.5\\ \\text{mmol},\\qquad n_{\\text{salt}}=250\\times0.1=25\\ \\text{mmol}$$\n\nThe final volume $255\\ \\mathrm{mL}$ is common to both and cancels inside the logarithm, so millimoles can be used directly.\n\n**Step 3 — Apply the equation.**\n\n$$\\mathrm{pOH}=\\mathrm{p}K_b+\\log\\frac{[\\text{salt}]}{[\\text{base}]}=4.74+\\log\\frac{25}{0.5}=4.74+\\log 50$$\n\n$$\\log 50=\\log\\frac{100}{2}=2-\\log 2=2-0.30=1.70$$\n\n$$\\mathrm{pOH}=4.74+1.70=6.44$$\n\n**Step 4 — Convert to pH.**\n\n$$\\mathrm{pH}=14-6.44=7.56=756\\times10^{-2}$$\n\n**Answer: $756$.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+   "pattern_id": "excess-equivalents-then-ph",
+   "format": "single",
+   "question": "Arrange the following resultant mixtures in increasing order of their pH values\n\nA. $10\\ \\mathrm{mL}$ $0.2\\ \\mathrm{M}$ $\\mathrm{Ca(OH)_2}$ + $25\\ \\mathrm{mL}$ $0.1\\ \\mathrm{M}$ $\\mathrm{HCl}$\n\nB. $10\\ \\mathrm{mL}$ $0.01\\ \\mathrm{M}$ $\\mathrm{H_2SO_4}$ + $10\\ \\mathrm{mL}$ $0.01\\ \\mathrm{M}$ $\\mathrm{Ca(OH)_2}$\n\nC. $10\\ \\mathrm{mL}$ $0.1\\ \\mathrm{M}$ $\\mathrm{H_2SO_4}$ + $10\\ \\mathrm{mL}$ $0.1\\ \\mathrm{M}$ $\\mathrm{KOH}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "$\\mathrm{B<C<A}$",
+    "$\\mathrm{C<A<B}$",
+    "$\\mathrm{C<B<A}$",
+    "$\\mathrm{A<C<B}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\mathrm{C<B<A}$"
+   },
+   "answer_source": "official",
+   "solution": "Everything here is strong, so work in **milliequivalents** — molarity $\\times$ volume $\\times$ (basicity or acidity).\n\n**Mixture A.** $\\mathrm{Ca(OH)_2}$ is diacidic: $10\\times0.2\\times2=4$ meq of $\\mathrm{OH^-}$. $\\mathrm{HCl}$: $25\\times0.1\\times1=2.5$ meq of $\\mathrm{H^+}$.\n\n$$\\text{excess }\\mathrm{OH^-}=1.5\\ \\text{meq in }35\\ \\mathrm{mL}\\;\\Rightarrow\\;[\\mathrm{OH^-}]=\\frac{1.5}{35}=4.3\\times10^{-2}\\ \\mathrm{M}$$\n\n$$\\mathrm{pOH}\\approx1.37\\;\\Rightarrow\\;\\mathrm{pH}\\approx12.6$$\n\n**Mixture B.** $\\mathrm{H_2SO_4}$: $10\\times0.01\\times2=0.2$ meq. $\\mathrm{Ca(OH)_2}$: $10\\times0.01\\times2=0.2$ meq. They cancel exactly, leaving a neutral solution of $\\mathrm{CaSO_4}$:\n\n$$\\mathrm{pH}=7$$\n\n**Mixture C.** $\\mathrm{H_2SO_4}$: $10\\times0.1\\times2=2$ meq. $\\mathrm{KOH}$: $10\\times0.1\\times1=1$ meq.\n\n$$\\text{excess }\\mathrm{H^+}=1\\ \\text{meq in }20\\ \\mathrm{mL}\\;\\Rightarrow\\;[\\mathrm{H^+}]=0.05\\ \\mathrm{M}\\;\\Rightarrow\\;\\mathrm{pH}\\approx1.3$$\n\n**Order.** Increasing pH: $\\mathrm{C}\\,(1.3)<\\mathrm{B}\\,(7)<\\mathrm{A}\\,(12.6)$.\n\nThe whole question turns on remembering the factor of $2$ for $\\mathrm{H_2SO_4}$ and $\\mathrm{Ca(OH)_2}$; using molarity alone makes A and C look neutral.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
