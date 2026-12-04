@@ -696,11 +696,11 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-non-differentiable-points",
    "format": "numerical",
-   "question": "",
+   "question": "Let $f(x) = \\begin{cases} e^{\\,x-1} & ,\\; x < 0 \\\\[4pt] x^{2}-5x+6 & ,\\; x \\ge 0 \\end{cases}$ and $g(x) = f(|x|) + |f(x)|$. If the number of points where $g$ is not continuous and is not differentiable are $\\alpha$ and $\\beta$ respectively, then $\\alpha+\\beta$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -708,10 +708,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write out $f(|x|)$.**\n\nSince $|x| \\ge 0$ always, only the second branch of $f$ is ever used:\n\n$$f(|x|) = |x|^{2} - 5|x| + 6 = x^{2} - 5|x| + 6$$\n\nThis is continuous on all of $\\mathbb{R}$. Its only kink is the one $|x|$ brings, at $x=0$: the slope of $-5|x|$ jumps from $+5$ to $-5$ there, so $f(|x|)$ has a corner at $x = 0$ and is smooth elsewhere.\n\n**Step 2 — write out $|f(x)|$.**\n\n- For $x<0$: $f(x) = e^{\\,x-1} > 0$, so $|f(x)| = e^{\\,x-1}$ — smooth.\n- For $x \\ge 0$: $f(x) = x^{2}-5x+6 = (x-2)(x-3)$, so $|f(x)| = |(x-2)(x-3)|$, which has corners where the quadratic changes sign: $x=2$ and $x=3$.\n- At $x=0$ the definition changes over:\n\n$$\\lim_{x\\to 0^{-}} f(x) = e^{-1} = \\tfrac1e, \\qquad f(0) = 6$$\n\n  so $f$ — and therefore $|f|$ — has a **jump** at $x=0$.\n\n**Step 3 — count the discontinuities of $g$.**\n\n$f(|x|)$ is continuous everywhere, so $g$ breaks only where $|f(x)|$ does:\n\n$$\\alpha = 1 \\qquad (\\text{at } x=0)$$\n\n**Step 4 — count the non-differentiable points of $g$.**\n\n- $x = 0$: $g$ is not even continuous there, so certainly not differentiable. (Both pieces misbehave at $0$, but it is still one point.)\n- $x = 2$ and $x = 3$: $|f|$ has corners; $f(|x|)$ is smooth at both, so the corners survive.\n\nNo other candidates exist.\n\n$$\\beta = 3$$\n\n**Step 5 — add.**\n\n$$\\alpha + \\beta = 1 + 3 = 4$$\n\n**Answer: 4.**\n\n**Two things to be careful about.** The $x<0$ branch of $f$ never appears in $f(|x|)$ — a very common slip is to build $f(|x|)$ piecewise from both branches. And $x=0$ must be counted once in $\\beta$, not twice, even though both terms of $g$ fail there.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q23",

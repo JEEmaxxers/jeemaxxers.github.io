@@ -400,22 +400,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "differentiability-and-monotonicity-statements",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For the function $f(x) = e^{\\sin|x|} - |x|$, $x \\in \\mathbb{R}$, consider the following statements :\n\n**Statement I :** $f$ is differentiable for all $x \\in \\mathbb{R}$.\n\n**Statement II :** $f$ is increasing in $\\left(-\\pi,\\ -\\dfrac{\\pi}{2}\\right)$.\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write $f$ without the modulus.**\n\n$$f(x) = \\begin{cases} e^{\\sin x} - x & ,\\; x \\ge 0 \\\\[4pt] e^{-\\sin x} + x & ,\\; x < 0 \\end{cases}$$\n\n(using $\\sin|x| = \\sin(-x) = -\\sin x$ and $|x| = -x$ when $x<0$). Away from $x=0$ both branches are compositions of smooth functions, so the only question is what happens at the origin.\n\n**Step 2 — Statement I: differentiability at $x=0$.**\n\nContinuity first: both branches give $f(0) = e^{0} - 0 = 1$. ✓\n\nNow the one-sided derivatives:\n\n$$f'(x) = \\cos x\\;e^{\\sin x} - 1 \\quad (x>0) \\;\\Longrightarrow\\; f'(0^{+}) = 1\\cdot 1 - 1 = 0$$\n\n$$f'(x) = -\\cos x\\;e^{-\\sin x} + 1 \\quad (x<0) \\;\\Longrightarrow\\; f'(0^{-}) = -1\\cdot 1 + 1 = 0$$\n\nThey agree, so $f$ is differentiable at $0$ as well, and hence on all of $\\mathbb{R}$.\n\n**Statement I is true.** This is the surprise of the question — $|x|$ normally guarantees a corner, but here the $e^{\\sin|x|}$ term produces a matching kink of the opposite sign that cancels it exactly.\n\n**Step 3 — Statement II: monotonicity on $\\left(-\\pi,-\\tfrac{\\pi}{2}\\right)$.**\n\nThis interval is entirely negative, so use the lower branch:\n\n$$f'(x) = 1 - \\cos x\\;e^{-\\sin x}$$\n\nOn $\\left(-\\pi,-\\tfrac{\\pi}{2}\\right)$ the angle lies in the third quadrant, where $\\cos x < 0$. Since $e^{-\\sin x} > 0$ always,\n\n$$-\\cos x\\;e^{-\\sin x} > 0 \\;\\Longrightarrow\\; f'(x) = 1 + \\left(-\\cos x\\;e^{-\\sin x}\\right) > 1 > 0$$\n\nSo $f' > 0$ throughout and $f$ is increasing there.\n\n**Statement II is true.**\n\n**Answer: option 1 — both statements are true.**\n\n**Worth noting.** No numerical estimate was needed for Statement II: the sign of $\\cos x$ alone settles it, because the exponential can never be negative.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q14",

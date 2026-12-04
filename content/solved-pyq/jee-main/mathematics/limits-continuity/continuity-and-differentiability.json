@@ -1,0 +1,190 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.limits-continuity",
+ "chapterSlug": "limits-continuity",
+ "chapterFullSlug": "mat-limits-continuity",
+ "chapterName": "Limits, Continuity & Differentiability",
+ "unit": "Calculus",
+ "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+ "subtopicSlug": "continuity-and-differentiability",
+ "subtopicName": "Continuity and differentiability",
+ "patterns": [
+  {
+   "id": "counting-discontinuities",
+   "name": "Counting points of discontinuity",
+   "approach_note": "List the only places a break can happen: where a piecewise definition changes over, and where an inner function hits a value at which the outer one jumps (an integer for $[\\,\\cdot\\,]$, a sign change for a composite). Then test each candidate separately with one-sided limits.",
+   "count": 2
+  },
+  {
+   "id": "counting-non-differentiable-points",
+   "name": "Counting points of non-differentiability",
+   "approach_note": "Corners come from three sources: $|g(x)|$ at the zeros of $g$ where $g$ changes sign, $\\max\\{f,g\\}$ where the two graphs cross with different slopes, and any point where the function is already discontinuous. Collect all candidates, discard the ones where a vanishing factor smooths the kink away, and do not double-count.",
+   "count": 2
+  },
+  {
+   "id": "differentiability-and-monotonicity-statements",
+   "name": "True-or-false statements about a function",
+   "approach_note": "Each statement needs its own short calculation. For differentiability at a corner candidate, compare the one-sided derivatives; for monotonicity on an interval, work out the sign of $f'$ there rather than sketching.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
+   "format": "numerical",
+   "question": "The number of points in the interval $[2,4]$, at which the function $f(x) = \\left[x^{2}-x-\\dfrac{1}{2}\\right]$, where $[\\,\\cdot\\,]$ denotes the greatest integer function, is discontinuous, is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 10,
+    "text": "10"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — understand where a greatest-integer function breaks.**\n\n$[\\,g(x)\\,]$ is discontinuous exactly where $g(x)$ **passes through an integer**. So the job is to count the integer values that $g(x) = x^{2}-x-\\tfrac12$ takes on $[2,4]$.\n\n**Step 2 — check that $g$ is monotonic on the interval.**\n\n$$g'(x) = 2x-1 > 0 \\quad\\text{for all } x \\ge 2$$\n\nso $g$ is strictly increasing on $[2,4]$ and hits each value in its range exactly once.\n\n**Step 3 — find the range.**\n\n$$g(2) = 4-2-\\tfrac12 = \\tfrac{3}{2}, \\qquad g(4) = 16-4-\\tfrac12 = \\tfrac{23}{2}$$\n\nSo $g$ sweeps continuously from $1.5$ up to $11.5$.\n\n**Step 4 — count the integers crossed.**\n\nAn integer $k$ gives a jump provided $g$ actually reaches it inside the interval, i.e. $1.5 < k \\le 11.5$:\n\n$$k = 2,\\,3,\\,4,\\,5,\\,6,\\,7,\\,8,\\,9,\\,10,\\,11$$\n\nThat is **10** values, and because $g$ is strictly increasing each one is attained at exactly one point of $(2,4]$.\n\n**Answer: 10.**\n\n**Two edge checks.** At $x=2$ the value $1.5$ is not an integer, so the left endpoint contributes nothing; at $x=4$ the value $11.5$ is not an integer either, so nothing is lost at the right end. Had either endpoint landed on an integer, you would have to decide separately whether the one-sided limit inside $[2,4]$ matches.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-non-differentiable-points",
+   "format": "numerical",
+   "question": "Let $f(x) = \\begin{cases} e^{\\,x-1} & ,\\; x < 0 \\\\[4pt] x^{2}-5x+6 & ,\\; x \\ge 0 \\end{cases}$ and $g(x) = f(|x|) + |f(x)|$. If the number of points where $g$ is not continuous and is not differentiable are $\\alpha$ and $\\beta$ respectively, then $\\alpha+\\beta$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write out $f(|x|)$.**\n\nSince $|x| \\ge 0$ always, only the second branch of $f$ is ever used:\n\n$$f(|x|) = |x|^{2} - 5|x| + 6 = x^{2} - 5|x| + 6$$\n\nThis is continuous on all of $\\mathbb{R}$. Its only kink is the one $|x|$ brings, at $x=0$: the slope of $-5|x|$ jumps from $+5$ to $-5$ there, so $f(|x|)$ has a corner at $x = 0$ and is smooth elsewhere.\n\n**Step 2 — write out $|f(x)|$.**\n\n- For $x<0$: $f(x) = e^{\\,x-1} > 0$, so $|f(x)| = e^{\\,x-1}$ — smooth.\n- For $x \\ge 0$: $f(x) = x^{2}-5x+6 = (x-2)(x-3)$, so $|f(x)| = |(x-2)(x-3)|$, which has corners where the quadratic changes sign: $x=2$ and $x=3$.\n- At $x=0$ the definition changes over:\n\n$$\\lim_{x\\to 0^{-}} f(x) = e^{-1} = \\tfrac1e, \\qquad f(0) = 6$$\n\n  so $f$ — and therefore $|f|$ — has a **jump** at $x=0$.\n\n**Step 3 — count the discontinuities of $g$.**\n\n$f(|x|)$ is continuous everywhere, so $g$ breaks only where $|f(x)|$ does:\n\n$$\\alpha = 1 \\qquad (\\text{at } x=0)$$\n\n**Step 4 — count the non-differentiable points of $g$.**\n\n- $x = 0$: $g$ is not even continuous there, so certainly not differentiable. (Both pieces misbehave at $0$, but it is still one point.)\n- $x = 2$ and $x = 3$: $|f|$ has corners; $f(|x|)$ is smooth at both, so the corners survive.\n\nNo other candidates exist.\n\n$$\\beta = 3$$\n\n**Step 5 — add.**\n\n$$\\alpha + \\beta = 1 + 3 = 4$$\n\n**Answer: 4.**\n\n**Two things to be careful about.** The $x<0$ branch of $f$ never appears in $f(|x|)$ — a very common slip is to build $f(|x|)$ piecewise from both branches. And $x=0$ must be counted once in $\\beta$, not twice, even though both terms of $g$ fail there.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-non-differentiable-points",
+   "format": "numerical",
+   "question": "The number of points, at which the function $f(x) = \\max\\{6x,\\; 2+3x^{2}\\} + |x-1|\\cos\\left|x^{2}-\\dfrac{1}{4}\\right|$, $x \\in (-\\pi,\\pi)$, is not differentiable, is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "Treat the two pieces separately — they are added, so a corner in exactly one of them is a corner of $f$.\n\n**Part 1 — the $\\max$ term.**\n\n$\\max\\{6x,\\,2+3x^{2}\\}$ can only have a corner where the two graphs cross:\n\n$$2+3x^{2} = 6x \\;\\Longrightarrow\\; 3x^{2}-6x+2 = 0 \\;\\Longrightarrow\\; x = \\frac{6 \\pm \\sqrt{12}}{6} = 1 \\pm \\frac{1}{\\sqrt{3}}$$\n\nBoth roots, $x \\approx 0.423$ and $x \\approx 1.577$, lie in $(-\\pi,\\pi)$.\n\nAt a crossing the max is non-differentiable **unless the two curves are tangent there**, so compare slopes. The line has slope $6$; the parabola has slope $6x$, which equals $6(1 \\pm \\tfrac{1}{\\sqrt3}) \\ne 6$. The slopes differ at both points, so both are genuine corners.\n\n$$\\text{Part 1 contributes } 2 \\text{ points.}$$\n\n**Part 2 — the term $|x-1|\\cos\\left|x^{2}-\\tfrac14\\right|$.**\n\nFirst simplify. Cosine is an even function, so $\\cos\\left|u\\right| = \\cos u$ and the inner modulus does nothing:\n\n$$|x-1|\\cos\\left|x^{2}-\\tfrac14\\right| = |x-1|\\,\\cos\\!\\left(x^{2}-\\tfrac14\\right)$$\n\nThe factor $\\cos\\!\\left(x^{2}-\\tfrac14\\right)$ is a composition of smooth functions, so it is differentiable everywhere — it contributes no corners of its own.\n\nThat leaves $|x-1|$, which has a corner at $x=1$. It survives only if the other factor is non-zero there:\n\n$$\\cos\\!\\left(1-\\tfrac14\\right) = \\cos(0.75) \\approx 0.732 \\neq 0$$\n\nso $x=1$ is a genuine corner.\n\n$$\\text{Part 2 contributes } 1 \\text{ point.}$$\n\n**Step 3 — combine.**\n\nThe three points $1-\\tfrac{1}{\\sqrt3}$, $1$, $1+\\tfrac{1}{\\sqrt3}$ are distinct, and at each one exactly one of the two terms has a corner while the other is differentiable, so no cancellation occurs.\n\n$$2 + 1 = 3$$\n\n**Answer: 3.**\n\n**The trap.** Reading the expression as $\\left|\\cos\\left(x^{2}-\\tfrac14\\right)\\right|$ instead of $\\cos\\left|x^{2}-\\tfrac14\\right|$ changes everything: the outer modulus would create a corner at every zero of the cosine, adding six more points in $(-\\pi,\\pi)$. The modulus here is **inside** the cosine, where it is harmless.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
+   "format": "numerical",
+   "question": "Let $f(x) = \\begin{cases} x^{3}+8 & ;\\; x<0 \\\\[3pt] x^{2}-4 & ;\\; x \\ge 0 \\end{cases}$ and $g(x) = \\begin{cases} (x-8)^{1/3} & ;\\; x<0 \\\\[3pt] (x+4)^{1/2} & ;\\; x \\ge 0 \\end{cases}$. Then the number of points, where the function $g \\circ f$ is discontinuous, is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — where can $g\\circ f$ break?**\n\nOnly two kinds of place:\n\n1. where $f$ itself is discontinuous, and\n2. where $f(x)$ lands on a value at which $g$ is discontinuous.\n\n**Step 2 — find the break in $f$.**\n\n$$\\lim_{x\\to 0^{-}} f(x) = 0+8 = 8, \\qquad f(0) = -4$$\n\nSo $f$ jumps at $x=0$ and is continuous everywhere else.\n\n**Step 3 — find the break in $g$.**\n\n$$\\lim_{u\\to 0^{-}} g(u) = (0-8)^{1/3} = -2, \\qquad g(0) = (0+4)^{1/2} = 2$$\n\nSo $g$ jumps at $u=0$, and is continuous elsewhere. (Both branches are genuinely defined: the cube root accepts negative arguments, and the square root is only used for $u \\ge 0$, where $u+4 > 0$.)\n\n**Step 4 — where does $f(x) = 0$?**\n\n- On $x<0$: $x^{3}+8 = 0 \\Rightarrow x = -2$. ✓\n- On $x\\ge 0$: $x^{2}-4 = 0 \\Rightarrow x = 2$. ✓ (and $x=-2$ is not in this branch)\n\n**Step 5 — test each candidate.**\n\n**$x=-2$.** $f$ is continuous and strictly increasing through $0$ here, so $f \\to 0^{-}$ on the left and $0^{+}$ on the right:\n\n$$\\lim_{x\\to -2^{-}} g(f(x)) = -2, \\qquad \\lim_{x\\to -2^{+}} g(f(x)) = 2$$\n\nDiscontinuous. ✓\n\n**$x=0$.** Left: $f \\to 8$, so $g(f) \\to (8+4)^{1/2} = 2\\sqrt3$. At $x=0$: $f=-4$, so $g(f) = (-4-8)^{1/3} = -\\sqrt[3]{12}$. Discontinuous. ✓\n\n**$x=2$.** $f$ increases through $0$: left gives $g \\to -2$, right gives $g \\to 2$. Discontinuous. ✓\n\n**Step 6 — count.**\n\nThree points: $x = -2,\\ 0,\\ 2$.\n\n**Answer: 3.**\n\n**What makes this question work.** A composite can be discontinuous even where both the inner function is continuous and the outer function is defined — all that is needed is for the inner function to cross the outer function's own jump. Checking only \"where is $f$ piecewise-defined\" would give the answer 1.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "differentiability-and-monotonicity-statements",
+   "format": "single",
+   "question": "For the function $f(x) = e^{\\sin|x|} - |x|$, $x \\in \\mathbb{R}$, consider the following statements :\n\n**Statement I :** $f$ is differentiable for all $x \\in \\mathbb{R}$.\n\n**Statement II :** $f$ is increasing in $\\left(-\\pi,\\ -\\dfrac{\\pi}{2}\\right)$.\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write $f$ without the modulus.**\n\n$$f(x) = \\begin{cases} e^{\\sin x} - x & ,\\; x \\ge 0 \\\\[4pt] e^{-\\sin x} + x & ,\\; x < 0 \\end{cases}$$\n\n(using $\\sin|x| = \\sin(-x) = -\\sin x$ and $|x| = -x$ when $x<0$). Away from $x=0$ both branches are compositions of smooth functions, so the only question is what happens at the origin.\n\n**Step 2 — Statement I: differentiability at $x=0$.**\n\nContinuity first: both branches give $f(0) = e^{0} - 0 = 1$. ✓\n\nNow the one-sided derivatives:\n\n$$f'(x) = \\cos x\\;e^{\\sin x} - 1 \\quad (x>0) \\;\\Longrightarrow\\; f'(0^{+}) = 1\\cdot 1 - 1 = 0$$\n\n$$f'(x) = -\\cos x\\;e^{-\\sin x} + 1 \\quad (x<0) \\;\\Longrightarrow\\; f'(0^{-}) = -1\\cdot 1 + 1 = 0$$\n\nThey agree, so $f$ is differentiable at $0$ as well, and hence on all of $\\mathbb{R}$.\n\n**Statement I is true.** This is the surprise of the question — $|x|$ normally guarantees a corner, but here the $e^{\\sin|x|}$ term produces a matching kink of the opposite sign that cancels it exactly.\n\n**Step 3 — Statement II: monotonicity on $\\left(-\\pi,-\\tfrac{\\pi}{2}\\right)$.**\n\nThis interval is entirely negative, so use the lower branch:\n\n$$f'(x) = 1 - \\cos x\\;e^{-\\sin x}$$\n\nOn $\\left(-\\pi,-\\tfrac{\\pi}{2}\\right)$ the angle lies in the third quadrant, where $\\cos x < 0$. Since $e^{-\\sin x} > 0$ always,\n\n$$-\\cos x\\;e^{-\\sin x} > 0 \\;\\Longrightarrow\\; f'(x) = 1 + \\left(-\\cos x\\;e^{-\\sin x}\\right) > 1 > 0$$\n\nSo $f' > 0$ throughout and $f$ is increasing there.\n\n**Statement II is true.**\n\n**Answer: option 1 — both statements are true.**\n\n**Worth noting.** No numerical estimate was needed for Statement II: the sign of $\\cos x$ alone settles it, because the exponential can never be negative.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

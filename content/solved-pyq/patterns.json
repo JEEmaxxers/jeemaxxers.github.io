@@ -788,6 +788,40 @@
    "approach_note": "Get every $y$ (with $dy$) on one side and every $x$ (with $dx$) on the other, integrate both sides once, and only then substitute the given point to pin down $C$. Keep an eye out for the two integrals that recur: $\\int \\ln x\\,dx = x\\ln x - x$, and $\\int \\dfrac{dy}{(y-a)^2+b^2} = \\dfrac{1}{b}\\tan^{-1}\\dfrac{y-a}{b}$ after completing the square."
   }
  ],
+ "mat.limits-continuity.continuity-and-differentiability": [
+  {
+   "id": "counting-discontinuities",
+   "name": "Counting points of discontinuity",
+   "approach_note": "List the only places a break can happen: where a piecewise definition changes over, and where an inner function hits a value at which the outer one jumps (an integer for $[\\,\\cdot\\,]$, a sign change for a composite). Then test each candidate separately with one-sided limits."
+  },
+  {
+   "id": "counting-non-differentiable-points",
+   "name": "Counting points of non-differentiability",
+   "approach_note": "Corners come from three sources: $|g(x)|$ at the zeros of $g$ where $g$ changes sign, $\\max\\{f,g\\}$ where the two graphs cross with different slopes, and any point where the function is already discontinuous. Collect all candidates, discard the ones where a vanishing factor smooths the kink away, and do not double-count."
+  },
+  {
+   "id": "differentiability-and-monotonicity-statements",
+   "name": "True-or-false statements about a function",
+   "approach_note": "Each statement needs its own short calculation. For differentiability at a corner candidate, compare the one-sided derivatives; for monotonicity on an interval, work out the sign of $f'$ there rather than sketching."
+  }
+ ],
+ "mat.limits-continuity.evaluating-limits": [
+  {
+   "id": "unknown-constants-from-a-finite-limit",
+   "name": "Unknown constants fixed by a finite limit",
+   "approach_note": "The denominator vanishes to some order, so the numerator must vanish to **at least** that order or the limit blows up. Force the numerator and as many of its derivatives as needed to be zero at the point; that pins the unknown constants, and the leftover ratio gives the limit."
+  },
+  {
+   "id": "standard-expansions-at-zero",
+   "name": "Limits at zero by standard expansions",
+   "approach_note": "Replace every factor by its leading term: $\\sin t \\approx t$, $\\tan t \\approx t$, $1-\\cos t \\approx t^2/2$, $t - \\sin t \\approx t^3/6$. Keep enough terms that the leading terms of the numerator and denominator do not both cancel, then take the ratio of the surviving powers."
+  },
+  {
+   "id": "limit-defines-a-function-then-solve",
+   "name": "A limit that defines a function",
+   "approach_note": "The limit is taken in a *different* variable from the one the answer is about, so treat the other letter as a constant. Evaluate the limit to get a clean formula for $f$, then do whatever the question actually asks — solve, count roots, differentiate."
+  }
+ ],
  "mat.matrices.adjugate-and-inverse": [
   {
    "id": "adjugate-towers",

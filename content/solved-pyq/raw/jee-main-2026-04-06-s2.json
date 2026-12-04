@@ -502,22 +502,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\displaystyle\\lim_{x\\to 2}\\ \\frac{\\left(\\tan(x-2)\\right)\\left(rx^{2}+(p-2)x-2p\\right)}{(x-2)^{2}} = 5$ for some $r,p \\in \\mathbb{R}$. If the set of all possible values of $q$, such that the roots of the equation $rx^{2}-px+q=0$ lie in $(0,2)$, be the interval $(\\alpha,\\beta]$, then $4(\\alpha+\\beta)$ equals :",
+   "options": [
+    "11",
+    "13",
+    "17",
+    "21"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "17"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — cancel one power of $(x-2)$.**\n\nAs $x \\to 2$, $\\tan(x-2) \\approx (x-2)$, so\n\n$$\\lim_{x\\to 2}\\frac{rx^{2}+(p-2)x-2p}{x-2} = 5$$\n\n**Step 2 — the numerator must vanish at $x=2$.**\n\nOtherwise the limit is infinite:\n\n$$4r + 2(p-2) - 2p = 0 \\;\\Longrightarrow\\; 4r - 4 = 0 \\;\\Longrightarrow\\; r = 1$$\n\n**Step 3 — factorise with $r=1$ and read off $p$.**\n\n$$x^{2}+(p-2)x-2p = x^{2}+px-2x-2p = x(x+p)-2(x+p) = (x-2)(x+p)$$\n\n$$\\lim_{x\\to 2}\\frac{(x-2)(x+p)}{x-2} = 2+p = 5 \\;\\Longrightarrow\\; p = 3$$\n\n**Step 4 — the root-location conditions.**\n\nThe second equation is $x^{2}-3x+q = 0$. Write $h(x) = x^{2}-3x+q$; its graph opens upwards. For **both** roots to lie in $(0,2)$ three things must hold at once.\n\n| Condition | Why | Inequality |\n|---|---|---|\n| $D \\ge 0$ | real roots exist | $9-4q \\ge 0 \\Rightarrow q \\le \\tfrac94$ |\n| $h(0) > 0$ | $0$ lies outside the roots | $q > 0$ |\n| $h(2) > 0$ | $2$ lies outside the roots | $4-6+q > 0 \\Rightarrow q > 2$ |\n| vertex in $(0,2)$ | roots straddle the vertex | $x = \\tfrac32 \\in (0,2)$ ✓ automatically |\n\n**Step 5 — intersect them.**\n\n$$q > 2 \\quad\\text{and}\\quad q \\le \\tfrac94 \\;\\Longrightarrow\\; q \\in \\left(2,\\ \\tfrac94\\right]$$\n\n(The condition $q>0$ is implied by $q>2$.) So $\\alpha = 2$ and $\\beta = \\tfrac94$ — and note the bracket shapes match the question's $(\\alpha,\\beta]$, which is a useful sanity check: $D=0$ is allowed (equal roots at $x=\\tfrac32$, still inside), whereas $q=2$ would put a root exactly at $x=2$, which is not.\n\n**Step 6 — the answer.**\n\n$$4(\\alpha+\\beta) = 4\\left(2+\\tfrac94\\right) = 8 + 9 = 17$$\n\n**Answer: option 3 — 17.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q17",
@@ -783,11 +788,11 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
    "format": "numerical",
-   "question": "",
+   "question": "Let $f(x) = \\begin{cases} x^{3}+8 & ;\\; x<0 \\\\[3pt] x^{2}-4 & ;\\; x \\ge 0 \\end{cases}$ and $g(x) = \\begin{cases} (x-8)^{1/3} & ;\\; x<0 \\\\[3pt] (x+4)^{1/2} & ;\\; x \\ge 0 \\end{cases}$. Then the number of points, where the function $g \\circ f$ is discontinuous, is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -795,10 +800,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — where can $g\\circ f$ break?**\n\nOnly two kinds of place:\n\n1. where $f$ itself is discontinuous, and\n2. where $f(x)$ lands on a value at which $g$ is discontinuous.\n\n**Step 2 — find the break in $f$.**\n\n$$\\lim_{x\\to 0^{-}} f(x) = 0+8 = 8, \\qquad f(0) = -4$$\n\nSo $f$ jumps at $x=0$ and is continuous everywhere else.\n\n**Step 3 — find the break in $g$.**\n\n$$\\lim_{u\\to 0^{-}} g(u) = (0-8)^{1/3} = -2, \\qquad g(0) = (0+4)^{1/2} = 2$$\n\nSo $g$ jumps at $u=0$, and is continuous elsewhere. (Both branches are genuinely defined: the cube root accepts negative arguments, and the square root is only used for $u \\ge 0$, where $u+4 > 0$.)\n\n**Step 4 — where does $f(x) = 0$?**\n\n- On $x<0$: $x^{3}+8 = 0 \\Rightarrow x = -2$. ✓\n- On $x\\ge 0$: $x^{2}-4 = 0 \\Rightarrow x = 2$. ✓ (and $x=-2$ is not in this branch)\n\n**Step 5 — test each candidate.**\n\n**$x=-2$.** $f$ is continuous and strictly increasing through $0$ here, so $f \\to 0^{-}$ on the left and $0^{+}$ on the right:\n\n$$\\lim_{x\\to -2^{-}} g(f(x)) = -2, \\qquad \\lim_{x\\to -2^{+}} g(f(x)) = 2$$\n\nDiscontinuous. ✓\n\n**$x=0$.** Left: $f \\to 8$, so $g(f) \\to (8+4)^{1/2} = 2\\sqrt3$. At $x=0$: $f=-4$, so $g(f) = (-4-8)^{1/3} = -\\sqrt[3]{12}$. Discontinuous. ✓\n\n**$x=2$.** $f$ increases through $0$: left gives $g \\to -2$, right gives $g \\to 2$. Discontinuous. ✓\n\n**Step 6 — count.**\n\nThree points: $x = -2,\\ 0,\\ 2$.\n\n**Answer: 3.**\n\n**What makes this question work.** A composite can be discontinuous even where both the inner function is continuous and the outer function is defined — all that is needed is for the inner function to cross the outer function's own jump. Checking only \"where is $f$ piecewise-defined\" would give the answer 1.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q26",

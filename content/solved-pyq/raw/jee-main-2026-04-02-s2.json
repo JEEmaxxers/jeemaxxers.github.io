@@ -773,11 +773,11 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
    "format": "numerical",
-   "question": "",
+   "question": "The number of points in the interval $[2,4]$, at which the function $f(x) = \\left[x^{2}-x-\\dfrac{1}{2}\\right]$, where $[\\,\\cdot\\,]$ denotes the greatest integer function, is discontinuous, is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -785,10 +785,10 @@
     "text": "10"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — understand where a greatest-integer function breaks.**\n\n$[\\,g(x)\\,]$ is discontinuous exactly where $g(x)$ **passes through an integer**. So the job is to count the integer values that $g(x) = x^{2}-x-\\tfrac12$ takes on $[2,4]$.\n\n**Step 2 — check that $g$ is monotonic on the interval.**\n\n$$g'(x) = 2x-1 > 0 \\quad\\text{for all } x \\ge 2$$\n\nso $g$ is strictly increasing on $[2,4]$ and hits each value in its range exactly once.\n\n**Step 3 — find the range.**\n\n$$g(2) = 4-2-\\tfrac12 = \\tfrac{3}{2}, \\qquad g(4) = 16-4-\\tfrac12 = \\tfrac{23}{2}$$\n\nSo $g$ sweeps continuously from $1.5$ up to $11.5$.\n\n**Step 4 — count the integers crossed.**\n\nAn integer $k$ gives a jump provided $g$ actually reaches it inside the interval, i.e. $1.5 < k \\le 11.5$:\n\n$$k = 2,\\,3,\\,4,\\,5,\\,6,\\,7,\\,8,\\,9,\\,10,\\,11$$\n\nThat is **10** values, and because $g$ is strictly increasing each one is attained at exactly one point of $(2,4]$.\n\n**Answer: 10.**\n\n**Two edge checks.** At $x=2$ the value $1.5$ is not an integer, so the left endpoint contributes nothing; at $x=4$ the value $11.5$ is not an integer either, so nothing is lost at the right end. Had either endpoint landed on an integer, you would have to decide separately whether the one-sided limit inside $[2,4]$ matches.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q26",

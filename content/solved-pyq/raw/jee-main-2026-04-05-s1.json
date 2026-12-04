@@ -531,22 +531,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The product of all possible values of $\\alpha$, for which $\\displaystyle\\lim_{x\\to 0}\\left(\\frac{1-\\cos(\\alpha x)\\cos\\left((\\alpha+1)x\\right)\\cos\\left((\\alpha+2)x\\right)}{\\sin^{2}\\left((\\alpha+1)x\\right)}\\right) = 2$, is:",
+   "options": [
+    "$-2$",
+    "$1$",
+    "$-1$",
+    "$\\dfrac{5}{4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$-1$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the standard result for a product of cosines.**\n\nUsing $\\cos t = 1 - \\tfrac{t^{2}}{2} + O(t^{4})$ and multiplying out, the cross terms are $O(x^{4})$, so\n\n$$\\cos(ax)\\cos(bx)\\cos(cx) = 1 - \\frac{(a^{2}+b^{2}+c^{2})x^{2}}{2} + O(x^{4})$$\n\nHence\n\n$$1-\\cos(ax)\\cos(bx)\\cos(cx) \\;\\approx\\; \\frac{a^{2}+b^{2}+c^{2}}{2}\\,x^{2}$$\n\nThis is worth memorising — it generalises $1-\\cos ax \\approx \\tfrac{a^{2}x^{2}}{2}$ to any number of cosine factors.\n\n**Step 2 — the denominator.**\n\n$$\\sin^{2}\\left((\\alpha+1)x\\right) \\approx (\\alpha+1)^{2}x^{2}$$\n\n**Step 3 — take the ratio.**\n\nWith $a = \\alpha$, $b = \\alpha+1$, $c = \\alpha+2$:\n\n$$\\lim_{x\\to 0} = \\frac{\\alpha^{2}+(\\alpha+1)^{2}+(\\alpha+2)^{2}}{2(\\alpha+1)^{2}} = 2$$\n\n**Step 4 — solve, using a symmetric substitution.**\n\nThe three numbers are consecutive, so put $t = \\alpha+1$; then they are $t-1$, $t$, $t+1$ and the cross terms cancel:\n\n$$(t-1)^{2}+t^{2}+(t+1)^{2} = 3t^{2}+2$$\n\n$$\\frac{3t^{2}+2}{2t^{2}} = 2 \\;\\Longrightarrow\\; 3t^{2}+2 = 4t^{2} \\;\\Longrightarrow\\; t^{2} = 2 \\;\\Longrightarrow\\; t = \\pm\\sqrt{2}$$\n\nBoth are non-zero, so the denominator is legitimate in each case. Then\n\n$$\\alpha = t - 1 = -1 \\pm \\sqrt{2}$$\n\n**Step 5 — the product.**\n\n$$(-1+\\sqrt2)(-1-\\sqrt2) = 1 - 2 = -1$$\n\n**Answer: option 3 — $-1$.**\n\n**Shortcut.** Since $\\alpha$ satisfies $\\alpha^{2}+2\\alpha-1=0$ (expand $t^{2}=2$ back), the product of its roots is $\\tfrac{c}{a} = \\tfrac{-1}{1} = -1$ straight from Vieta — no need to find the roots at all.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q18",

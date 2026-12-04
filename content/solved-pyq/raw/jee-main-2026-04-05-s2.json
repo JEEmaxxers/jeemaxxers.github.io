@@ -541,22 +541,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "limit-defines-a-function-then-solve",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f(x) = \\displaystyle\\lim_{y\\to 0}\\ \\frac{\\left(1-\\cos(xy)\\right)\\tan(xy)}{y^{3}}$. Then the number of solutions of the equation $f(x) = \\sin x$, $x \\in \\mathbb{R}$ is :",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — evaluate the limit, treating $x$ as a constant.**\n\nThe limit is in $y$, so $x$ is just a parameter. As $y \\to 0$ the quantity $xy \\to 0$, and\n\n$$1-\\cos(xy) \\approx \\frac{(xy)^{2}}{2} = \\frac{x^{2}y^{2}}{2}, \\qquad \\tan(xy) \\approx xy$$\n\nSo\n\n$$f(x) = \\lim_{y\\to 0}\\frac{\\dfrac{x^{2}y^{2}}{2}\\cdot xy}{y^{3}} = \\lim_{y\\to 0}\\frac{x^{3}y^{3}}{2y^{3}} = \\frac{x^{3}}{2}$$\n\n**Step 2 — set up the equation.**\n\n$$\\frac{x^{3}}{2} = \\sin x \\quad\\Longleftrightarrow\\quad x^{3} = 2\\sin x$$\n\n**Step 3 — use oddness.**\n\nBoth $\\tfrac{x^{3}}{2}$ and $\\sin x$ are odd, so the solution set is symmetric about the origin. Counting the positive roots and doubling, then adding $x=0$, gives the total.\n\n**Step 4 — $x=0$ works.** $0 = 0$. ✓\n\n**Step 5 — count the positive roots.**\n\nCompare $h(x) = \\tfrac{x^{3}}{2}$ with $\\sin x$ for $x>0$.\n\n- For small $x>0$: $\\sin x \\approx x$ while $\\tfrac{x^{3}}{2}$ is much smaller, so $\\sin x > h(x)$.\n- At $x = 1.5$: $h = \\tfrac{3.375}{2} = 1.6875$ while $\\sin 1.5 \\approx 0.997$, so now $h(x) > \\sin x$.\n\nThe difference changes sign, so there is a root between $0$ and $1.5$.\n\n- For $x \\ge 1.5$: $h(x) \\ge 1.6875 > 1 \\ge \\sin x$, and $h$ only grows, so there can be no further crossing.\n\nExactly **one** positive root.\n\n**Step 6 — total.**\n\n$$1 \\text{ (positive)} + 1 \\text{ (its negative)} + 1 \\text{ (at } x=0) = 3$$\n\n**Answer: option 3 — 3.**\n\n**The usual oversight.** It is easy to find the positive crossing, remember the negative one by symmetry, and then forget that $x=0$ is a solution in its own right — which lands you on option 2.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q18",

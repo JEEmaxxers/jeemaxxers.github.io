@@ -1,0 +1,209 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.limits-continuity",
+ "chapterSlug": "limits-continuity",
+ "chapterFullSlug": "mat-limits-continuity",
+ "chapterName": "Limits, Continuity & Differentiability",
+ "unit": "Calculus",
+ "subtopic": "mat.limits-continuity.evaluating-limits",
+ "subtopicSlug": "evaluating-limits",
+ "subtopicName": "Evaluating limits",
+ "patterns": [
+  {
+   "id": "unknown-constants-from-a-finite-limit",
+   "name": "Unknown constants fixed by a finite limit",
+   "approach_note": "The denominator vanishes to some order, so the numerator must vanish to **at least** that order or the limit blows up. Force the numerator and as many of its derivatives as needed to be zero at the point; that pins the unknown constants, and the leftover ratio gives the limit.",
+   "count": 2
+  },
+  {
+   "id": "standard-expansions-at-zero",
+   "name": "Limits at zero by standard expansions",
+   "approach_note": "Replace every factor by its leading term: $\\sin t \\approx t$, $\\tan t \\approx t$, $1-\\cos t \\approx t^2/2$, $t - \\sin t \\approx t^3/6$. Keep enough terms that the leading terms of the numerator and denominator do not both cancel, then take the ratio of the surviving powers.",
+   "count": 2
+  },
+  {
+   "id": "limit-defines-a-function-then-solve",
+   "name": "A limit that defines a function",
+   "approach_note": "The limit is taken in a *different* variable from the one the answer is about, so treat the other letter as a constant. Evaluate the limit to get a clean formula for $f$, then do whatever the question actually asks — solve, count roots, differentiate.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
+   "format": "single",
+   "question": "If $\\displaystyle\\lim_{x\\to 2}\\ \\frac{\\sin\\left(x^{3}-5x^{2}+ax+b\\right)}{\\left(\\sqrt{x-1}-1\\right)\\log_e(x-1)} = m$, then $a+b+m$ is equal to :",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — find the order of the zero in the denominator.**\n\nPut $t = x-2$, so $x-1 = 1+t$ and $t \\to 0$. Using $\\sqrt{1+t} = 1 + \\tfrac{t}{2} - \\tfrac{t^2}{8} + \\cdots$ and $\\log_e(1+t) = t - \\tfrac{t^2}{2} + \\cdots$:\n\n$$\\left(\\sqrt{x-1}-1\\right)\\log_e(x-1) = \\left(\\tfrac{t}{2} + O(t^2)\\right)\\left(t + O(t^2)\\right) = \\frac{t^{2}}{2} + O(t^{3})$$\n\nThe denominator vanishes like $t^{2}$.\n\n**Step 2 — force the numerator to vanish to the same order.**\n\nWrite $P(x) = x^{3}-5x^{2}+ax+b$. Since $\\sin P \\approx P$ when $P \\to 0$, the numerator behaves like $P(x)$. For the limit to be finite (and non-zero) $P$ must have a **double** root at $x=2$:\n\n$$P(2)=0 \\quad\\text{and}\\quad P'(2)=0$$\n\n$$P'(x) = 3x^{2}-10x+a \\;\\Longrightarrow\\; P'(2) = 12-20+a = 0 \\;\\Longrightarrow\\; \\boxed{a=8}$$\n\n$$P(2) = 8-20+2a+b = 0 \\;\\Longrightarrow\\; 2(8)+b = 12 \\;\\Longrightarrow\\; \\boxed{b=-4}$$\n\n**Step 3 — factorise and take the limit.**\n\n$$P(x) = x^{3}-5x^{2}+8x-4 = (x-2)^{2}(x-1) = t^{2}(1+t)$$\n\nso the numerator $\\sin P(x) \\approx t^{2}(1+t) \\to t^{2}$, and\n\n$$m = \\lim_{t\\to 0}\\frac{t^{2}(1+t)}{\\tfrac{t^{2}}{2}} = 2$$\n\n**Step 4 — add up.**\n\n$$a+b+m = 8 + (-4) + 2 = 6$$\n\n**Answer: option 2 — 6.**\n\n**Why both conditions are needed.** If only $P(2)=0$ held, the numerator would vanish like $t$ while the denominator vanishes like $t^{2}$, and the limit would be infinite. Matching the *orders* of vanishing, not just making the numerator zero, is what fixes both constants.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
+   "format": "single",
+   "question": "The product of all possible values of $\\alpha$, for which $\\displaystyle\\lim_{x\\to 0}\\left(\\frac{1-\\cos(\\alpha x)\\cos\\left((\\alpha+1)x\\right)\\cos\\left((\\alpha+2)x\\right)}{\\sin^{2}\\left((\\alpha+1)x\\right)}\\right) = 2$, is:",
+   "options": [
+    "$-2$",
+    "$1$",
+    "$-1$",
+    "$\\dfrac{5}{4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-1$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the standard result for a product of cosines.**\n\nUsing $\\cos t = 1 - \\tfrac{t^{2}}{2} + O(t^{4})$ and multiplying out, the cross terms are $O(x^{4})$, so\n\n$$\\cos(ax)\\cos(bx)\\cos(cx) = 1 - \\frac{(a^{2}+b^{2}+c^{2})x^{2}}{2} + O(x^{4})$$\n\nHence\n\n$$1-\\cos(ax)\\cos(bx)\\cos(cx) \\;\\approx\\; \\frac{a^{2}+b^{2}+c^{2}}{2}\\,x^{2}$$\n\nThis is worth memorising — it generalises $1-\\cos ax \\approx \\tfrac{a^{2}x^{2}}{2}$ to any number of cosine factors.\n\n**Step 2 — the denominator.**\n\n$$\\sin^{2}\\left((\\alpha+1)x\\right) \\approx (\\alpha+1)^{2}x^{2}$$\n\n**Step 3 — take the ratio.**\n\nWith $a = \\alpha$, $b = \\alpha+1$, $c = \\alpha+2$:\n\n$$\\lim_{x\\to 0} = \\frac{\\alpha^{2}+(\\alpha+1)^{2}+(\\alpha+2)^{2}}{2(\\alpha+1)^{2}} = 2$$\n\n**Step 4 — solve, using a symmetric substitution.**\n\nThe three numbers are consecutive, so put $t = \\alpha+1$; then they are $t-1$, $t$, $t+1$ and the cross terms cancel:\n\n$$(t-1)^{2}+t^{2}+(t+1)^{2} = 3t^{2}+2$$\n\n$$\\frac{3t^{2}+2}{2t^{2}} = 2 \\;\\Longrightarrow\\; 3t^{2}+2 = 4t^{2} \\;\\Longrightarrow\\; t^{2} = 2 \\;\\Longrightarrow\\; t = \\pm\\sqrt{2}$$\n\nBoth are non-zero, so the denominator is legitimate in each case. Then\n\n$$\\alpha = t - 1 = -1 \\pm \\sqrt{2}$$\n\n**Step 5 — the product.**\n\n$$(-1+\\sqrt2)(-1-\\sqrt2) = 1 - 2 = -1$$\n\n**Answer: option 3 — $-1$.**\n\n**Shortcut.** Since $\\alpha$ satisfies $\\alpha^{2}+2\\alpha-1=0$ (expand $t^{2}=2$ back), the product of its roots is $\\tfrac{c}{a} = \\tfrac{-1}{1} = -1$ straight from Vieta — no need to find the roots at all.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "limit-defines-a-function-then-solve",
+   "format": "single",
+   "question": "Let $f(x) = \\displaystyle\\lim_{y\\to 0}\\ \\frac{\\left(1-\\cos(xy)\\right)\\tan(xy)}{y^{3}}$. Then the number of solutions of the equation $f(x) = \\sin x$, $x \\in \\mathbb{R}$ is :",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — evaluate the limit, treating $x$ as a constant.**\n\nThe limit is in $y$, so $x$ is just a parameter. As $y \\to 0$ the quantity $xy \\to 0$, and\n\n$$1-\\cos(xy) \\approx \\frac{(xy)^{2}}{2} = \\frac{x^{2}y^{2}}{2}, \\qquad \\tan(xy) \\approx xy$$\n\nSo\n\n$$f(x) = \\lim_{y\\to 0}\\frac{\\dfrac{x^{2}y^{2}}{2}\\cdot xy}{y^{3}} = \\lim_{y\\to 0}\\frac{x^{3}y^{3}}{2y^{3}} = \\frac{x^{3}}{2}$$\n\n**Step 2 — set up the equation.**\n\n$$\\frac{x^{3}}{2} = \\sin x \\quad\\Longleftrightarrow\\quad x^{3} = 2\\sin x$$\n\n**Step 3 — use oddness.**\n\nBoth $\\tfrac{x^{3}}{2}$ and $\\sin x$ are odd, so the solution set is symmetric about the origin. Counting the positive roots and doubling, then adding $x=0$, gives the total.\n\n**Step 4 — $x=0$ works.** $0 = 0$. ✓\n\n**Step 5 — count the positive roots.**\n\nCompare $h(x) = \\tfrac{x^{3}}{2}$ with $\\sin x$ for $x>0$.\n\n- For small $x>0$: $\\sin x \\approx x$ while $\\tfrac{x^{3}}{2}$ is much smaller, so $\\sin x > h(x)$.\n- At $x = 1.5$: $h = \\tfrac{3.375}{2} = 1.6875$ while $\\sin 1.5 \\approx 0.997$, so now $h(x) > \\sin x$.\n\nThe difference changes sign, so there is a root between $0$ and $1.5$.\n\n- For $x \\ge 1.5$: $h(x) \\ge 1.6875 > 1 \\ge \\sin x$, and $h$ only grows, so there can be no further crossing.\n\nExactly **one** positive root.\n\n**Step 6 — total.**\n\n$$1 \\text{ (positive)} + 1 \\text{ (its negative)} + 1 \\text{ (at } x=0) = 3$$\n\n**Answer: option 3 — 3.**\n\n**The usual oversight.** It is easy to find the positive crossing, remember the negative one by symmetry, and then forget that $x=0$ is a solution in its own right — which lands you on option 2.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
+   "format": "single",
+   "question": "Let $\\displaystyle\\lim_{x\\to 2}\\ \\frac{\\left(\\tan(x-2)\\right)\\left(rx^{2}+(p-2)x-2p\\right)}{(x-2)^{2}} = 5$ for some $r,p \\in \\mathbb{R}$. If the set of all possible values of $q$, such that the roots of the equation $rx^{2}-px+q=0$ lie in $(0,2)$, be the interval $(\\alpha,\\beta]$, then $4(\\alpha+\\beta)$ equals :",
+   "options": [
+    "11",
+    "13",
+    "17",
+    "21"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "17"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — cancel one power of $(x-2)$.**\n\nAs $x \\to 2$, $\\tan(x-2) \\approx (x-2)$, so\n\n$$\\lim_{x\\to 2}\\frac{rx^{2}+(p-2)x-2p}{x-2} = 5$$\n\n**Step 2 — the numerator must vanish at $x=2$.**\n\nOtherwise the limit is infinite:\n\n$$4r + 2(p-2) - 2p = 0 \\;\\Longrightarrow\\; 4r - 4 = 0 \\;\\Longrightarrow\\; r = 1$$\n\n**Step 3 — factorise with $r=1$ and read off $p$.**\n\n$$x^{2}+(p-2)x-2p = x^{2}+px-2x-2p = x(x+p)-2(x+p) = (x-2)(x+p)$$\n\n$$\\lim_{x\\to 2}\\frac{(x-2)(x+p)}{x-2} = 2+p = 5 \\;\\Longrightarrow\\; p = 3$$\n\n**Step 4 — the root-location conditions.**\n\nThe second equation is $x^{2}-3x+q = 0$. Write $h(x) = x^{2}-3x+q$; its graph opens upwards. For **both** roots to lie in $(0,2)$ three things must hold at once.\n\n| Condition | Why | Inequality |\n|---|---|---|\n| $D \\ge 0$ | real roots exist | $9-4q \\ge 0 \\Rightarrow q \\le \\tfrac94$ |\n| $h(0) > 0$ | $0$ lies outside the roots | $q > 0$ |\n| $h(2) > 0$ | $2$ lies outside the roots | $4-6+q > 0 \\Rightarrow q > 2$ |\n| vertex in $(0,2)$ | roots straddle the vertex | $x = \\tfrac32 \\in (0,2)$ ✓ automatically |\n\n**Step 5 — intersect them.**\n\n$$q > 2 \\quad\\text{and}\\quad q \\le \\tfrac94 \\;\\Longrightarrow\\; q \\in \\left(2,\\ \\tfrac94\\right]$$\n\n(The condition $q>0$ is implied by $q>2$.) So $\\alpha = 2$ and $\\beta = \\tfrac94$ — and note the bracket shapes match the question's $(\\alpha,\\beta]$, which is a useful sanity check: $D=0$ is allowed (equal roots at $x=\\tfrac32$, still inside), whereas $q=2$ would put a root exactly at $x=2$, which is not.\n\n**Step 6 — the answer.**\n\n$$4(\\alpha+\\beta) = 4\\left(2+\\tfrac94\\right) = 8 + 9 = 17$$\n\n**Answer: option 3 — 17.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
+   "format": "single",
+   "question": "The value of $\\displaystyle\\lim_{x\\to 0}\\left(\\frac{x^{2}\\sin^{2}x}{x^{2}-\\sin^{2}x}\\right)$ is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the numerator.**\n\n$$x^{2}\\sin^{2}x \\approx x^{2}\\cdot x^{2} = x^{4}$$\n\n**Step 2 — the denominator, factored.**\n\nDo **not** expand $\\sin^{2}x$ directly — the leading $x^{2}$ cancels and you are left hunting for the next term. Factor as a difference of squares instead:\n\n$$x^{2}-\\sin^{2}x = (x-\\sin x)(x+\\sin x)$$\n\nNow each factor has a clean leading term:\n\n$$x - \\sin x \\approx \\frac{x^{3}}{6}, \\qquad x + \\sin x \\approx 2x$$\n\nso\n\n$$x^{2}-\\sin^{2}x \\approx \\frac{x^{3}}{6}\\cdot 2x = \\frac{x^{4}}{3}$$\n\n**Step 3 — divide.**\n\n$$\\lim_{x\\to 0}\\frac{x^{4}}{\\dfrac{x^{4}}{3}} = 3$$\n\n**Answer: option 2 — 3.**\n\n**Why $x-\\sin x \\approx \\tfrac{x^{3}}{6}$ matters.** $\\sin x = x - \\tfrac{x^{3}}{6} + \\tfrac{x^{5}}{120} - \\cdots$, so the $x$ terms cancel and the cubic term leads. This is the single most useful \"second-order\" expansion in limit problems; the matching ones are $\\tan x - x \\approx \\tfrac{x^{3}}{3}$ and $x - \\log_e(1+x) \\approx \\tfrac{x^{2}}{2}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

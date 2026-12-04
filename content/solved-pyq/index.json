@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 331,
+   "count": 341,
    "years": [
     2026
    ],
@@ -1403,7 +1403,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 132,
+     "count": 142,
      "units": [
       {
        "name": "Algebra",
@@ -2030,6 +2030,61 @@
        "name": "Calculus",
        "chapters": [
         {
+         "id": "mat.limits-continuity",
+         "slug": "limits-continuity",
+         "fullSlug": "mat-limits-continuity",
+         "name": "Limits, Continuity & Differentiability",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "mat.limits-continuity.continuity-and-differentiability",
+           "slug": "continuity-and-differentiability",
+           "name": "Continuity and differentiability",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "counting-discontinuities",
+             "name": "Counting points of discontinuity",
+             "count": 2
+            },
+            {
+             "id": "counting-non-differentiable-points",
+             "name": "Counting points of non-differentiability",
+             "count": 2
+            },
+            {
+             "id": "differentiability-and-monotonicity-statements",
+             "name": "True-or-false statements about a function",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.limits-continuity.evaluating-limits",
+           "slug": "evaluating-limits",
+           "name": "Evaluating limits",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "unknown-constants-from-a-finite-limit",
+             "name": "Unknown constants fixed by a finite limit",
+             "count": 2
+            },
+            {
+             "id": "standard-expansions-at-zero",
+             "name": "Limits at zero by standard expansions",
+             "count": 2
+            },
+            {
+             "id": "limit-defines-a-function-then-solve",
+             "name": "A limit that defines a function",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.differential-equations",
          "slug": "differential-equations",
          "fullSlug": "mat-differential-equations",
@@ -2212,10 +2267,10 @@
   }
  },
  "totals": {
-  "published": 331,
+  "published": 341,
   "held": 2,
-  "notTranscribed": 342,
-  "subtopics": 107,
-  "patterns": 210
+  "notTranscribed": 332,
+  "subtopics": 109,
+  "patterns": 216
  }
 }
