@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.quadratic",
+ "chapterSlug": "quadratic",
+ "chapterFullSlug": "mat-quadratic",
+ "chapterName": "Quadratic Equations & Theory of Equations",
+ "unit": "Algebra",
+ "subtopic": "mat.quadratic.location-of-roots",
+ "subtopicSlug": "location-of-roots",
+ "subtopicName": "Sign, nature and location of the roots",
+ "patterns": [
+  {
+   "id": "sign-and-interval-conditions",
+   "name": "Both roots positive, or roots either side of a value",
+   "approach_note": "Three things control where the roots sit: the discriminant, the sign of $a\\,f(k)$ at the value $k$ you care about, and the position of the vertex $-b/2a$. For *both roots greater than $k$* you need all three; for *one root on each side of $k$* you need only $a\\,f(k) < 0$, which is much quicker.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.location-of-roots",
+   "pattern_id": "sign-and-interval-conditions",
+   "format": "single",
+   "question": "If the quadratic equation $(\\lambda + 2)x^{2} - 3\\lambda x + 4\\lambda = 0$, $\\lambda \\ne -2$, has two positive roots, then the number of possible integral values of $\\lambda$ is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Three conditions for two positive roots.** The roots must be real, and both their sum and their product must be positive.\n\n**1. Real roots: $D \\ge 0$.**\n\n$$ D = 9\\lambda^{2} - 4(\\lambda+2)(4\\lambda) = 9\\lambda^{2} - 16\\lambda^{2} - 32\\lambda = -7\\lambda^{2} - 32\\lambda $$\n\n$$ D \\ge 0 \\iff 7\\lambda^{2} + 32\\lambda \\le 0 \\iff \\lambda(7\\lambda + 32) \\le 0 \\iff -\\frac{32}{7} \\le \\lambda \\le 0 $$\n\n**2. Product positive.**\n\n$$ \\frac{4\\lambda}{\\lambda + 2} > 0 \\iff \\lambda(\\lambda+2) > 0 \\iff \\lambda < -2 \\ \\text{ or } \\ \\lambda > 0 $$\n\n**3. Sum positive.**\n\n$$ \\frac{3\\lambda}{\\lambda + 2} > 0 $$\n\nwhich gives exactly the same condition as the product.\n\n**Intersect them.** Condition 1 confines $\\lambda$ to $\\left[-\\tfrac{32}{7},\\, 0\\right]$, and within that interval conditions 2 and 3 allow only $\\lambda < -2$. So\n\n$$ -\\frac{32}{7} \\le \\lambda < -2, \\qquad \\text{that is} \\qquad -4.571\\ldots \\le \\lambda < -2 $$\n\n**Count the integers.** They are $\\lambda = -4$ and $\\lambda = -3$: **2 values**. ($\\lambda = -2$ is excluded by the question itself, and $-5$ lies outside the interval.)\n\n*Spot check with $\\lambda = -3$:* the equation is $-x^{2} + 9x - 12 = 0$, i.e. $x^{2} - 9x + 12 = 0$, with roots $\\tfrac{9 \\pm \\sqrt{33}}{2}$ — both positive. ✓\n\n**2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q03",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.location-of-roots",
+   "pattern_id": "sign-and-interval-conditions",
+   "format": "single",
+   "question": "Let $e_1$ and $e_2$ be two distinct roots of the equation $x^{2} - ax + 2 = 0$. Let the sets\n\n$$\\{a \\in \\mathbb{R} : e_1 \\text{ and } e_2 \\text{ are the eccentricities of hyperbolas}\\} = (\\alpha, \\beta),$$\n\nand\n\n$$\\{a \\in \\mathbb{R} : e_1 \\text{ and } e_2 \\text{ are the eccentricities of an ellipse and a hyperbola, respectively}\\} = (\\gamma, \\infty).$$\n\nThen $\\alpha^{2} + \\beta^{2} + \\gamma^{2}$ is equal to:",
+   "options": [
+    "18",
+    "22",
+    "26",
+    "34"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "26"
+   },
+   "answer_source": "official",
+   "solution": "**Set up.** Write $f(x) = x^{2} - ax + 2$, so the roots satisfy $e_1 e_2 = 2$ and $e_1 + e_2 = a$. Since the product is positive, the two roots always have the same sign.\n\nFor *distinct real* roots we need\n\n$$ D = a^{2} - 8 > 0 $$\n\nRecall that a hyperbola has eccentricity $e > 1$ and an ellipse has $0 < e < 1$.\n\n**First set: both roots greater than 1.** Three conditions:\n\n- $D > 0$: $a > 2\\sqrt{2}$ (the roots are positive here, so take the positive branch);\n- $f(1) > 0$: $1 - a + 2 > 0 \\Rightarrow a < 3$;\n- vertex to the right of 1: $\\dfrac{a}{2} > 1 \\Rightarrow a > 2$.\n\nThe binding ones are the first two, giving\n\n$$ 2\\sqrt{2} < a < 3 \\quad\\Longrightarrow\\quad (\\alpha, \\beta) = \\left(2\\sqrt{2},\\, 3\\right) $$\n\n**Second set: one root below 1, one above 1.** For a value to lie strictly between the roots it is enough that\n\n$$ f(1) < 0 \\quad\\Longrightarrow\\quad 3 - a < 0 \\quad\\Longrightarrow\\quad a > 3 $$\n\n(This automatically forces $D > 0$, and the roots stay positive because their product is $2$, so the smaller one really is in $(0,1)$.)\n\n$$ (\\gamma, \\infty) = (3, \\infty) \\quad\\Longrightarrow\\quad \\gamma = 3 $$\n\n**Add the squares.**\n\n$$ \\alpha^{2} + \\beta^{2} + \\gamma^{2} = \\left(2\\sqrt{2}\\right)^{2} + 3^{2} + 3^{2} = 8 + 9 + 9 = 26 $$\n\n*Why both intervals are open:* at $a = 2\\sqrt{2}$ the roots coincide, which the question forbids, and at $a = 3$ one root is exactly 1 — neither an ellipse nor a hyperbola.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

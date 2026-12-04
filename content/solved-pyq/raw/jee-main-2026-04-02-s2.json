@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "two-equations-linked-by-their-roots",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\alpha$, $\\beta$ be the roots of the equation $x^{2} - 3x + r = 0$, and $\\dfrac{\\alpha}{2}$, $2\\beta$ be the roots of the equation $x^{2} + 3x + r = 0$.\n\nIf the roots of the equation $x^{2} + 6x = m$ are $2\\alpha + \\beta + 2r$ and $\\alpha - 2\\beta - \\dfrac{r}{2}$, then $m$ is equal to :",
+   "options": [
+    "$-135$",
+    "$-567$",
+    "$135$",
+    "$567$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$567$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Vieta on the first equation.**\n\n$$ \\alpha + \\beta = 3, \\qquad \\alpha\\beta = r $$\n\n**Vieta on the second equation.** Its roots are $\\dfrac{\\alpha}{2}$ and $2\\beta$:\n\n$$ \\frac{\\alpha}{2} + 2\\beta = -3, \\qquad \\frac{\\alpha}{2}\\cdot 2\\beta = \\alpha\\beta = r $$\n\nThe product relation just repeats $\\alpha\\beta = r$, so it is consistent and adds nothing new. The sum relation is the useful one; doubling it,\n\n$$ \\alpha + 4\\beta = -6 $$\n\n**Solve for $\\alpha$ and $\\beta$.** Subtract $\\alpha + \\beta = 3$ from it:\n\n$$ 3\\beta = -9 \\quad\\Longrightarrow\\quad \\beta = -3, \\qquad \\alpha = 6 $$\n\n$$ r = \\alpha\\beta = -18 $$\n\n**Evaluate the two roots of the third equation.**\n\n$$ 2\\alpha + \\beta + 2r = 12 - 3 - 36 = -27 $$\n\n$$ \\alpha - 2\\beta - \\frac{r}{2} = 6 + 6 + 9 = 21 $$\n\n*A built-in check:* the third equation is $x^{2} + 6x - m = 0$, so its roots must sum to $-6$ — and $-27 + 21 = -6$. ✓\n\n**Read off $m$ from the product.**\n\n$$ (-27)(21) = -m \\quad\\Longrightarrow\\quad -567 = -m \\quad\\Longrightarrow\\quad m = 567 $$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q02",
@@ -371,22 +376,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.quadratic-as-a-function",
+   "pattern_id": "vertex-and-extremum",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the parabola $y = x^{2} + px + q$ passing through the point $(1, -1)$ be such that the distance between its vertex and the $x$-axis is minimum. Then the value of $p^{2} + q^{2}$ is :",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "8"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Use the given point to remove one parameter.** Substituting $(1, -1)$:\n\n$$ 1 + p + q = -1 \\quad\\Longrightarrow\\quad q = -2 - p $$\n\n**Write the vertex.** For $y = x^{2} + px + q$ the vertex is at $x = -\\dfrac{p}{2}$, with\n\n$$ y_{\\text{vertex}} = q - \\frac{p^{2}}{4} $$\n\nThe distance from the vertex to the $x$-axis is $\\left|y_{\\text{vertex}}\\right|$.\n\n**Substitute for $q$.**\n\n$$ y_{\\text{vertex}} = -2 - p - \\frac{p^{2}}{4} = -\\frac{1}{4}\\left(p^{2} + 4p + 8\\right) = -\\frac{1}{4}\\left[(p+2)^{2} + 4\\right] $$\n\n**Minimise the distance.**\n\n$$ \\left|y_{\\text{vertex}}\\right| = \\frac{(p+2)^{2} + 4}{4} $$\n\nThis is always positive — so the vertex never touches the $x$-axis — and it is smallest when $(p+2)^{2} = 0$:\n\n$$ p = -2, \\qquad \\left|y_{\\text{vertex}}\\right|_{\\min} = \\frac{4}{4} = 1 $$\n\n**Then $q$ and the answer.**\n\n$$ q = -2 - (-2) = 0 $$\n\n$$ p^{2} + q^{2} = 4 + 0 = 4 $$\n\n*Check:* the parabola is $y = x^{2} - 2x = x(x-2)$, whose vertex is $(1, -1)$ — which is the given point itself, one unit below the axis.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q13",

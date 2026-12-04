@@ -662,11 +662,11 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "log-equation-by-substitution",
    "format": "numerical",
-   "question": "",
+   "question": "The sum of squares of all the real solutions of the equation\n\n$$\\log_{(x+1)}\\left(2x^{2} + 5x + 3\\right) = 4 - \\log_{(2x+3)}\\left(x^{2} + 2x + 1\\right)$$\n\nis equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -674,10 +674,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Factor both arguments.** They are built from the two bases:\n\n$$ 2x^{2} + 5x + 3 = (2x+3)(x+1), \\qquad x^{2} + 2x + 1 = (x+1)^{2} $$\n\n**Introduce one variable.** Put\n\n$$ a = \\log_{(x+1)}(2x+3) $$\n\nThen the left side splits:\n\n$$ \\log_{(x+1)}\\left[(2x+3)(x+1)\\right] = \\log_{(x+1)}(2x+3) + 1 = a + 1 $$\n\nand the right-hand logarithm becomes, using the change-of-base rule $\\log_{(2x+3)}(x+1) = \\dfrac1a$,\n\n$$ \\log_{(2x+3)}(x+1)^{2} = 2\\log_{(2x+3)}(x+1) = \\frac{2}{a} $$\n\n**Solve the resulting quadratic.**\n\n$$ a + 1 = 4 - \\frac{2}{a} \\quad\\Longrightarrow\\quad a^{2} - 3a + 2 = 0 \\quad\\Longrightarrow\\quad a = 1 \\ \\text{ or } \\ a = 2 $$\n\n**Case $a = 1$:** $2x + 3 = x + 1 \\Rightarrow x = -2$. But then the base $x+1 = -1$, which is not allowed. **Rejected.**\n\n**Case $a = 2$:** $2x + 3 = (x+1)^{2} = x^{2} + 2x + 1 \\Rightarrow x^{2} = 2 \\Rightarrow x = \\pm\\sqrt{2}$.\n\n**Apply the domain conditions.** Both bases must be positive and different from 1:\n\n$$ x + 1 > 0,\\ x+1 \\ne 1 \\quad\\Longrightarrow\\quad x > -1,\\ x \\ne 0 $$\n\n- $x = \\sqrt{2} \\approx 1.414$ satisfies everything. **Accepted.**\n- $x = -\\sqrt{2} \\approx -1.414$ makes $x + 1 < 0$. **Rejected.**\n\n**So the only real solution is $x = \\sqrt{2}$**, and the sum of squares of the solutions is\n\n$$ \\left(\\sqrt{2}\\right)^{2} = 2 $$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q22",

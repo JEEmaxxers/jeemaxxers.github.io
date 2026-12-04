@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "sum-and-product-with-a-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\alpha$, $\\alpha + 2$, $\\alpha \\in \\mathbf{Z}$, be the roots of the quadratic equation\n\n$$x(x+2) + (x+1)(x+3) + (x+2)(x+4) + \\cdots + (x+n-1)(x+n+1) = 4n$$\n\nfor some $n \\in \\mathbf{N}$. Then $n + \\alpha$ is equal to :",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the general term.** The $k$-th bracket pair ($k = 0, 1, \\ldots, n-1$) is $(x+k)(x+k+2)$, so the equation is\n\n$$ \\sum_{k=0}^{n-1}(x+k)(x+k+2) = 4n $$\n\nExpand one term: $(x+k)(x+k+2) = x^{2} + (2k+2)x + (k^{2}+2k)$.\n\n**Sum the three pieces over $k = 0$ to $n-1$.**\n\n$$ \\sum x^{2} = n x^{2} $$\n\n$$ \\sum (2k+2)x = x\\left[2\\cdot\\frac{(n-1)n}{2} + 2n\\right] = n(n+1)\\,x $$\n\n$$ \\sum (k^{2}+2k) = \\frac{(n-1)n(2n-1)}{6} + n(n-1) = n(n-1)\\cdot\\frac{2n+5}{6} $$\n\nSo the equation becomes\n\n$$ n x^{2} + n(n+1)x + \\frac{n(n-1)(2n+5)}{6} - 4n = 0 $$\n\nand dividing by $n$ (which is a natural number, so non-zero):\n\n$$ x^{2} + (n+1)x + \\left[\\frac{(n-1)(2n+5)}{6} - 4\\right] = 0 $$\n\n**Use the fact that the roots differ by 2.** For roots $\\alpha$ and $\\alpha+2$,\n\n$$ (\\text{difference})^{2} = (\\text{sum})^{2} - 4(\\text{product}) = 4 $$\n\n$$ (n+1)^{2} - 4\\left[\\frac{(n-1)(2n+5)}{6} - 4\\right] = 4 $$\n\nMultiply through by 3:\n\n$$ 3(n+1)^{2} - 2(n-1)(2n+5) + 48 = 12 $$\n\n$$ 3n^{2} + 6n + 3 - \\left(4n^{2} + 6n - 10\\right) + 36 = 0 $$\n\n$$ -n^{2} + 49 = 0 \\quad\\Longrightarrow\\quad n = 7 $$\n\n(taking the positive root, since $n \\in \\mathbf{N}$).\n\n**Find $\\alpha$.** With $n = 7$ the sum of the roots is $-(n+1) = -8$:\n\n$$ \\alpha + (\\alpha+2) = -8 \\quad\\Longrightarrow\\quad \\alpha = -5 $$\n\nwhich is indeed an integer. *Check the product:* $\\dfrac{6 \\times 19}{6} - 4 = 15$, and $(-5)(-3) = 15$. ✓\n\n$$ n + \\alpha = 7 + (-5) = 2 $$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q02",

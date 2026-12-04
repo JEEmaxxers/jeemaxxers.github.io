@@ -153,22 +153,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.location-of-roots",
+   "pattern_id": "sign-and-interval-conditions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the quadratic equation $(\\lambda + 2)x^{2} - 3\\lambda x + 4\\lambda = 0$, $\\lambda \\ne -2$, has two positive roots, then the number of possible integral values of $\\lambda$ is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Three conditions for two positive roots.** The roots must be real, and both their sum and their product must be positive.\n\n**1. Real roots: $D \\ge 0$.**\n\n$$ D = 9\\lambda^{2} - 4(\\lambda+2)(4\\lambda) = 9\\lambda^{2} - 16\\lambda^{2} - 32\\lambda = -7\\lambda^{2} - 32\\lambda $$\n\n$$ D \\ge 0 \\iff 7\\lambda^{2} + 32\\lambda \\le 0 \\iff \\lambda(7\\lambda + 32) \\le 0 \\iff -\\frac{32}{7} \\le \\lambda \\le 0 $$\n\n**2. Product positive.**\n\n$$ \\frac{4\\lambda}{\\lambda + 2} > 0 \\iff \\lambda(\\lambda+2) > 0 \\iff \\lambda < -2 \\ \\text{ or } \\ \\lambda > 0 $$\n\n**3. Sum positive.**\n\n$$ \\frac{3\\lambda}{\\lambda + 2} > 0 $$\n\nwhich gives exactly the same condition as the product.\n\n**Intersect them.** Condition 1 confines $\\lambda$ to $\\left[-\\tfrac{32}{7},\\, 0\\right]$, and within that interval conditions 2 and 3 allow only $\\lambda < -2$. So\n\n$$ -\\frac{32}{7} \\le \\lambda < -2, \\qquad \\text{that is} \\qquad -4.571\\ldots \\le \\lambda < -2 $$\n\n**Count the integers.** They are $\\lambda = -4$ and $\\lambda = -3$: **2 values**. ($\\lambda = -2$ is excluded by the question itself, and $-5$ lies outside the interval.)\n\n*Spot check with $\\lambda = -3$:* the equation is $-x^{2} + 9x - 12 = 0$, i.e. $x^{2} - 9x + 12 = 0$, with roots $\\tfrac{9 \\pm \\sqrt{33}}{2}$ — both positive. ✓\n\n**2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q06",

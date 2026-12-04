@@ -51,22 +51,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "sum-and-product-with-a-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let one root of the quadratic equation in $x$:\n\n$$(k^{2} - 15k + 27)x^{2} + 9(k-1)x + 18 = 0$$\n\nbe twice the other. Then the length of the latus rectum of the parabola $y^{2} = 6kx$ is equal to:",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the roots and write Vieta's relations.** Let the roots be $\\alpha$ and $2\\alpha$, and write $A = k^{2} - 15k + 27$ for the leading coefficient.\n\n$$ \\alpha + 2\\alpha = -\\frac{9(k-1)}{A} \\quad\\Longrightarrow\\quad \\alpha = -\\frac{3(k-1)}{A} $$\n\n$$ \\alpha \\cdot 2\\alpha = \\frac{18}{A} \\quad\\Longrightarrow\\quad \\alpha^{2} = \\frac{9}{A} $$\n\n**Eliminate $\\alpha$.** Square the first relation and set it equal to the second:\n\n$$ \\frac{9(k-1)^{2}}{A^{2}} = \\frac{9}{A} \\quad\\Longrightarrow\\quad (k-1)^{2} = A $$\n\n**Solve for $k$.**\n\n$$ k^{2} - 2k + 1 = k^{2} - 15k + 27 $$\n\n$$ 13k = 26 \\quad\\Longrightarrow\\quad k = 2 $$\n\n(With $k=2$, $A = 1 \\ne 0$, so the equation really is quadratic: $x^2 + 9x + 18 = 0$, whose roots are $-3$ and $-6$ — one twice the other. ✓)\n\n**Now the parabola.** With $k = 2$ it is\n\n$$ y^{2} = 6kx = 12x $$\n\nComparing with $y^{2} = 4ax$ gives $4a = 12$, and the latus rectum of $y^2 = 4ax$ has length $4a$.\n\nLength of the latus rectum $= 12$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q03",
@@ -80,22 +85,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.location-of-roots",
+   "pattern_id": "sign-and-interval-conditions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $e_1$ and $e_2$ be two distinct roots of the equation $x^{2} - ax + 2 = 0$. Let the sets\n\n$$\\{a \\in \\mathbb{R} : e_1 \\text{ and } e_2 \\text{ are the eccentricities of hyperbolas}\\} = (\\alpha, \\beta),$$\n\nand\n\n$$\\{a \\in \\mathbb{R} : e_1 \\text{ and } e_2 \\text{ are the eccentricities of an ellipse and a hyperbola, respectively}\\} = (\\gamma, \\infty).$$\n\nThen $\\alpha^{2} + \\beta^{2} + \\gamma^{2}$ is equal to:",
+   "options": [
+    "18",
+    "22",
+    "26",
+    "34"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "26"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up.** Write $f(x) = x^{2} - ax + 2$, so the roots satisfy $e_1 e_2 = 2$ and $e_1 + e_2 = a$. Since the product is positive, the two roots always have the same sign.\n\nFor *distinct real* roots we need\n\n$$ D = a^{2} - 8 > 0 $$\n\nRecall that a hyperbola has eccentricity $e > 1$ and an ellipse has $0 < e < 1$.\n\n**First set: both roots greater than 1.** Three conditions:\n\n- $D > 0$: $a > 2\\sqrt{2}$ (the roots are positive here, so take the positive branch);\n- $f(1) > 0$: $1 - a + 2 > 0 \\Rightarrow a < 3$;\n- vertex to the right of 1: $\\dfrac{a}{2} > 1 \\Rightarrow a > 2$.\n\nThe binding ones are the first two, giving\n\n$$ 2\\sqrt{2} < a < 3 \\quad\\Longrightarrow\\quad (\\alpha, \\beta) = \\left(2\\sqrt{2},\\, 3\\right) $$\n\n**Second set: one root below 1, one above 1.** For a value to lie strictly between the roots it is enough that\n\n$$ f(1) < 0 \\quad\\Longrightarrow\\quad 3 - a < 0 \\quad\\Longrightarrow\\quad a > 3 $$\n\n(This automatically forces $D > 0$, and the roots stay positive because their product is $2$, so the smaller one really is in $(0,1)$.)\n\n$$ (\\gamma, \\infty) = (3, \\infty) \\quad\\Longrightarrow\\quad \\gamma = 3 $$\n\n**Add the squares.**\n\n$$ \\alpha^{2} + \\beta^{2} + \\gamma^{2} = \\left(2\\sqrt{2}\\right)^{2} + 3^{2} + 3^{2} = 8 + 9 + 9 = 26 $$\n\n*Why both intervals are open:* at $a = 2\\sqrt{2}$ the roots coincide, which the question forbids, and at $a = 3$ one root is exactly 1 — neither an ellipse nor a hyperbola.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q04",

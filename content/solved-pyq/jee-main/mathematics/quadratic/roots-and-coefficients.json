@@ -1,0 +1,209 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.quadratic",
+ "chapterSlug": "quadratic",
+ "chapterFullSlug": "mat-quadratic",
+ "chapterName": "Quadratic Equations & Theory of Equations",
+ "unit": "Algebra",
+ "subtopic": "mat.quadratic.roots-and-coefficients",
+ "subtopicSlug": "roots-and-coefficients",
+ "subtopicName": "Relations between roots and coefficients",
+ "patterns": [
+  {
+   "id": "sum-and-product-with-a-relation",
+   "name": "Sum and product with a stated relation between the roots",
+   "approach_note": "When the roots are given as $\\alpha$ and $f(\\alpha)$ — twice it, two more than it — you get two equations ($\\alpha + f(\\alpha) = -b/a$ and $\\alpha f(\\alpha) = c/a$) in two unknowns. Eliminate $\\alpha$ between them. For a fixed *difference* of roots there is a shortcut: $(\\alpha_1-\\alpha_2)^2 = \\left(\\tfrac{b}{a}\\right)^2 - \\tfrac{4c}{a}$.",
+   "count": 2
+  },
+  {
+   "id": "two-equations-linked-by-their-roots",
+   "name": "Two equations linked by their roots",
+   "approach_note": "Write Vieta's two relations for **each** equation, which gives four equations. Then solve for the individual roots rather than trying to juggle the symmetric functions — once you know $\\alpha$ and $\\beta$ numerically, any expression built from them is just arithmetic.",
+   "count": 2
+  },
+  {
+   "id": "extremes-of-sum-and-product",
+   "name": "Largest or smallest value of the sum or product of the roots",
+   "approach_note": "Write the sum and product in terms of the parameter, then find the parameter's own range — usually by completing the square on an expression such as $n^2 - 2n + 2 = (n-1)^2 + 1$. The extremes of the sum and product follow from the extremes of that single quantity.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "sum-and-product-with-a-relation",
+   "format": "single",
+   "question": "Let $\\alpha$, $\\alpha + 2$, $\\alpha \\in \\mathbf{Z}$, be the roots of the quadratic equation\n\n$$x(x+2) + (x+1)(x+3) + (x+2)(x+4) + \\cdots + (x+n-1)(x+n+1) = 4n$$\n\nfor some $n \\in \\mathbf{N}$. Then $n + \\alpha$ is equal to :",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Write the general term.** The $k$-th bracket pair ($k = 0, 1, \\ldots, n-1$) is $(x+k)(x+k+2)$, so the equation is\n\n$$ \\sum_{k=0}^{n-1}(x+k)(x+k+2) = 4n $$\n\nExpand one term: $(x+k)(x+k+2) = x^{2} + (2k+2)x + (k^{2}+2k)$.\n\n**Sum the three pieces over $k = 0$ to $n-1$.**\n\n$$ \\sum x^{2} = n x^{2} $$\n\n$$ \\sum (2k+2)x = x\\left[2\\cdot\\frac{(n-1)n}{2} + 2n\\right] = n(n+1)\\,x $$\n\n$$ \\sum (k^{2}+2k) = \\frac{(n-1)n(2n-1)}{6} + n(n-1) = n(n-1)\\cdot\\frac{2n+5}{6} $$\n\nSo the equation becomes\n\n$$ n x^{2} + n(n+1)x + \\frac{n(n-1)(2n+5)}{6} - 4n = 0 $$\n\nand dividing by $n$ (which is a natural number, so non-zero):\n\n$$ x^{2} + (n+1)x + \\left[\\frac{(n-1)(2n+5)}{6} - 4\\right] = 0 $$\n\n**Use the fact that the roots differ by 2.** For roots $\\alpha$ and $\\alpha+2$,\n\n$$ (\\text{difference})^{2} = (\\text{sum})^{2} - 4(\\text{product}) = 4 $$\n\n$$ (n+1)^{2} - 4\\left[\\frac{(n-1)(2n+5)}{6} - 4\\right] = 4 $$\n\nMultiply through by 3:\n\n$$ 3(n+1)^{2} - 2(n-1)(2n+5) + 48 = 12 $$\n\n$$ 3n^{2} + 6n + 3 - \\left(4n^{2} + 6n - 10\\right) + 36 = 0 $$\n\n$$ -n^{2} + 49 = 0 \\quad\\Longrightarrow\\quad n = 7 $$\n\n(taking the positive root, since $n \\in \\mathbf{N}$).\n\n**Find $\\alpha$.** With $n = 7$ the sum of the roots is $-(n+1) = -8$:\n\n$$ \\alpha + (\\alpha+2) = -8 \\quad\\Longrightarrow\\quad \\alpha = -5 $$\n\nwhich is indeed an integer. *Check the product:* $\\dfrac{6 \\times 19}{6} - 4 = 15$, and $(-5)(-3) = 15$. ✓\n\n$$ n + \\alpha = 7 + (-5) = 2 $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "two-equations-linked-by-their-roots",
+   "format": "single",
+   "question": "Let $\\alpha$, $\\beta$ be the roots of the equation $x^{2} - 3x + r = 0$, and $\\dfrac{\\alpha}{2}$, $2\\beta$ be the roots of the equation $x^{2} + 3x + r = 0$.\n\nIf the roots of the equation $x^{2} + 6x = m$ are $2\\alpha + \\beta + 2r$ and $\\alpha - 2\\beta - \\dfrac{r}{2}$, then $m$ is equal to :",
+   "options": [
+    "$-135$",
+    "$-567$",
+    "$135$",
+    "$567$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$567$"
+   },
+   "answer_source": "official",
+   "solution": "**Vieta on the first equation.**\n\n$$ \\alpha + \\beta = 3, \\qquad \\alpha\\beta = r $$\n\n**Vieta on the second equation.** Its roots are $\\dfrac{\\alpha}{2}$ and $2\\beta$:\n\n$$ \\frac{\\alpha}{2} + 2\\beta = -3, \\qquad \\frac{\\alpha}{2}\\cdot 2\\beta = \\alpha\\beta = r $$\n\nThe product relation just repeats $\\alpha\\beta = r$, so it is consistent and adds nothing new. The sum relation is the useful one; doubling it,\n\n$$ \\alpha + 4\\beta = -6 $$\n\n**Solve for $\\alpha$ and $\\beta$.** Subtract $\\alpha + \\beta = 3$ from it:\n\n$$ 3\\beta = -9 \\quad\\Longrightarrow\\quad \\beta = -3, \\qquad \\alpha = 6 $$\n\n$$ r = \\alpha\\beta = -18 $$\n\n**Evaluate the two roots of the third equation.**\n\n$$ 2\\alpha + \\beta + 2r = 12 - 3 - 36 = -27 $$\n\n$$ \\alpha - 2\\beta - \\frac{r}{2} = 6 + 6 + 9 = 21 $$\n\n*A built-in check:* the third equation is $x^{2} + 6x - m = 0$, so its roots must sum to $-6$ — and $-27 + 21 = -6$. ✓\n\n**Read off $m$ from the product.**\n\n$$ (-27)(21) = -m \\quad\\Longrightarrow\\quad -567 = -m \\quad\\Longrightarrow\\quad m = 567 $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "two-equations-linked-by-their-roots",
+   "format": "single",
+   "question": "Let $\\alpha$, $\\beta$ be the roots of the equation $x^{2} - x + p = 0$ and $\\gamma$, $\\delta$ be the roots the equation $x^{2} - 4x + q = 0$; $p, q \\in \\mathbf{Z}$. If $\\alpha$, $\\beta$, $\\gamma$, $\\delta$ are in G.P., then $|p + q|$ equals :",
+   "options": [
+    "16",
+    "32",
+    "34",
+    "38"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "34"
+   },
+   "answer_source": "official",
+   "solution": "**Write the four numbers as a G.P.** Let them be\n\n$$ \\alpha = a, \\quad \\beta = ar, \\quad \\gamma = ar^{2}, \\quad \\delta = ar^{3} $$\n\n**Use the two sums.**\n\n$$ \\alpha + \\beta = a(1 + r) = 1 $$\n$$ \\gamma + \\delta = ar^{2}(1 + r) = 4 $$\n\n**Divide one by the other.** The factor $a(1+r)$ cancels:\n\n$$ r^{2} = 4 \\quad\\Longrightarrow\\quad r = 2 \\ \\text{ or } \\ r = -2 $$\n\n**Test $r = 2$.** Then $3a = 1$, so $a = \\tfrac13$, and\n\n$$ p = \\alpha\\beta = a^{2}r = \\frac{1}{9}\\times 2 = \\frac{2}{9} $$\n\nwhich is not an integer. Rejected, since $p \\in \\mathbf{Z}$.\n\n**Test $r = -2$.** Then $a(1-2) = 1$, so $a = -1$, giving\n\n$$ \\alpha = -1,\\quad \\beta = 2,\\quad \\gamma = -4,\\quad \\delta = 8 $$\n\n*Check both sums:* $-1 + 2 = 1$ ✓ and $-4 + 8 = 4$ ✓.\n\n**Compute $p$ and $q$.**\n\n$$ p = \\alpha\\beta = -2, \\qquad q = \\gamma\\delta = -32 $$\n\n$$ |p + q| = |-34| = 34 $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "sum-and-product-with-a-relation",
+   "format": "single",
+   "question": "Let one root of the quadratic equation in $x$:\n\n$$(k^{2} - 15k + 27)x^{2} + 9(k-1)x + 18 = 0$$\n\nbe twice the other. Then the length of the latus rectum of the parabola $y^{2} = 6kx$ is equal to:",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "12"
+   },
+   "answer_source": "official",
+   "solution": "**Name the roots and write Vieta's relations.** Let the roots be $\\alpha$ and $2\\alpha$, and write $A = k^{2} - 15k + 27$ for the leading coefficient.\n\n$$ \\alpha + 2\\alpha = -\\frac{9(k-1)}{A} \\quad\\Longrightarrow\\quad \\alpha = -\\frac{3(k-1)}{A} $$\n\n$$ \\alpha \\cdot 2\\alpha = \\frac{18}{A} \\quad\\Longrightarrow\\quad \\alpha^{2} = \\frac{9}{A} $$\n\n**Eliminate $\\alpha$.** Square the first relation and set it equal to the second:\n\n$$ \\frac{9(k-1)^{2}}{A^{2}} = \\frac{9}{A} \\quad\\Longrightarrow\\quad (k-1)^{2} = A $$\n\n**Solve for $k$.**\n\n$$ k^{2} - 2k + 1 = k^{2} - 15k + 27 $$\n\n$$ 13k = 26 \\quad\\Longrightarrow\\quad k = 2 $$\n\n(With $k=2$, $A = 1 \\ne 0$, so the equation really is quadratic: $x^2 + 9x + 18 = 0$, whose roots are $-3$ and $-6$ — one twice the other. ✓)\n\n**Now the parabola.** With $k = 2$ it is\n\n$$ y^{2} = 6kx = 12x $$\n\nComparing with $y^{2} = 4ax$ gives $4a = 12$, and the latus rectum of $y^2 = 4ax$ has length $4a$.\n\nLength of the latus rectum $= 12$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "extremes-of-sum-and-product",
+   "format": "single",
+   "question": "Consider the quadratic equation $(n^{2} - 2n + 2)x^{2} - 3x + (n^{2} - 2n + 2)^{2} = 0$, $n \\in \\mathbf{R}$. Let $\\alpha$ be the minimum value of the product of its roots and $\\beta$ be the maximum value of the sum of its roots. Then the sum of the first six terms of the G.P., whose first term is $\\alpha$ and the common ratio is $\\dfrac{\\alpha}{\\beta}$, is :",
+   "options": [
+    "$\\dfrac{61}{37}$",
+    "$\\dfrac{121}{81}$",
+    "$\\dfrac{364}{243}$",
+    "$\\dfrac{1093}{729}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{364}{243}$"
+   },
+   "answer_source": "official",
+   "solution": "**Name the repeated expression.** Put\n\n$$ t = n^{2} - 2n + 2 = (n-1)^{2} + 1 $$\n\nAs $n$ runs over all reals, $(n-1)^{2} \\ge 0$, so\n\n$$ t \\ge 1 $$\n\nwith $t = 1$ attained at $n = 1$, and $t$ unbounded above.\n\n**Sum and product in terms of $t$.** The equation is $t x^{2} - 3x + t^{2} = 0$, so\n\n$$ \\text{product} = \\frac{t^{2}}{t} = t, \\qquad \\text{sum} = \\frac{3}{t} $$\n\n**Find the two extremes.**\n\n- The product is $t$, which is smallest when $t$ is smallest: $\\alpha = 1$.\n- The sum is $3/t$, which is largest when $t$ is smallest: $\\beta = 3$.\n\nBoth occur at $n = 1$, which is consistent.\n\n**Sum the G.P.** First term $\\alpha = 1$, common ratio $\\dfrac{\\alpha}{\\beta} = \\dfrac{1}{3}$:\n\n$$ S_6 = \\frac{1 - \\left(\\tfrac13\\right)^{6}}{1 - \\tfrac13} = \\frac{1 - \\tfrac{1}{729}}{\\tfrac23} = \\frac{728}{729}\\times\\frac{3}{2} = \\frac{728}{486} = \\frac{364}{243} $$\n\n$\\dfrac{364}{243}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

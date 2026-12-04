@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.quadratic",
+ "chapterSlug": "quadratic",
+ "chapterFullSlug": "mat-quadratic",
+ "chapterName": "Quadratic Equations & Theory of Equations",
+ "unit": "Algebra",
+ "subtopic": "mat.quadratic.quadratic-as-a-function",
+ "subtopicSlug": "quadratic-as-a-function",
+ "subtopicName": "The quadratic as a function",
+ "patterns": [
+  {
+   "id": "vertex-and-extremum",
+   "name": "Vertex of a parabola with an extremum condition",
+   "approach_note": "Use the given point to eliminate one parameter, write the vertex $\\left(-\\tfrac{b}{2a},\\ c - \\tfrac{b^2}{4a}\\right)$ in terms of the one that is left, and then minimise. The expression to minimise is itself a quadratic, so complete the square rather than differentiating.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.quadratic-as-a-function",
+   "pattern_id": "vertex-and-extremum",
+   "format": "single",
+   "question": "Let the parabola $y = x^{2} + px + q$ passing through the point $(1, -1)$ be such that the distance between its vertex and the $x$-axis is minimum. Then the value of $p^{2} + q^{2}$ is :",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Use the given point to remove one parameter.** Substituting $(1, -1)$:\n\n$$ 1 + p + q = -1 \\quad\\Longrightarrow\\quad q = -2 - p $$\n\n**Write the vertex.** For $y = x^{2} + px + q$ the vertex is at $x = -\\dfrac{p}{2}$, with\n\n$$ y_{\\text{vertex}} = q - \\frac{p^{2}}{4} $$\n\nThe distance from the vertex to the $x$-axis is $\\left|y_{\\text{vertex}}\\right|$.\n\n**Substitute for $q$.**\n\n$$ y_{\\text{vertex}} = -2 - p - \\frac{p^{2}}{4} = -\\frac{1}{4}\\left(p^{2} + 4p + 8\\right) = -\\frac{1}{4}\\left[(p+2)^{2} + 4\\right] $$\n\n**Minimise the distance.**\n\n$$ \\left|y_{\\text{vertex}}\\right| = \\frac{(p+2)^{2} + 4}{4} $$\n\nThis is always positive — so the vertex never touches the $x$-axis — and it is smallest when $(p+2)^{2} = 0$:\n\n$$ p = -2, \\qquad \\left|y_{\\text{vertex}}\\right|_{\\min} = \\frac{4}{4} = 1 $$\n\n**Then $q$ and the answer.**\n\n$$ q = -2 - (-2) = 0 $$\n\n$$ p^{2} + q^{2} = 4 + 0 = 4 $$\n\n*Check:* the parabola is $y = x^{2} - 2x = x(x-2)$, whose vertex is $(1, -1)$ — which is the given point itself, one unit below the axis.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

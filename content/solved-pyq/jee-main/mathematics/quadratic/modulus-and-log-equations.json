@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.quadratic",
+ "chapterSlug": "quadratic",
+ "chapterFullSlug": "mat-quadratic",
+ "chapterName": "Quadratic Equations & Theory of Equations",
+ "unit": "Algebra",
+ "subtopic": "mat.quadratic.modulus-and-log-equations",
+ "subtopicSlug": "modulus-and-log-equations",
+ "subtopicName": "Equations with modulus and logarithms",
+ "patterns": [
+  {
+   "id": "modulus-equation-to-a-sign-condition",
+   "name": "A modulus equation turned into a sign condition",
+   "approach_note": "Before splitting into cases, look for the identity $|a + b| = |a| + |b| \\iff ab \\ge 0$ (and $|a - b| = |a| + |b| \\iff ab \\le 0$). Check whether the inside of the left modulus really is the sum of the two on the right — if it is, the whole problem collapses to one sign inequality.",
+   "count": 1
+  },
+  {
+   "id": "log-equation-by-substitution",
+   "name": "A logarithmic equation reduced to a quadratic",
+   "approach_note": "Factor the arguments first: they are usually built from the two bases. Then set $a = \\log_{\\text{base 1}}(\\text{base 2})$, so the other logarithm becomes $1/a$ by the change-of-base rule, and the equation turns into a quadratic in $a$. **Always test each solution against the domain** — a base must be positive and not 1, and that is what rejects most of the roots here.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "modulus-equation-to-a-sign-condition",
+   "format": "single",
+   "question": "If the set of all solutions of $|x^{2} + x - 9| = |x| + |x^{2} - 9|$ is $[\\alpha, \\beta] \\cup [\\gamma, \\infty)$, then $(\\alpha^{2} + \\beta^{2} + \\gamma^{2})$ is equal to:",
+   "options": [
+    "9",
+    "18",
+    "36",
+    "72"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Spot the structure.** Notice that\n\n$$ x^{2} + x - 9 = x + \\left(x^{2} - 9\\right) $$\n\nSo with $u = x$ and $v = x^{2} - 9$ the equation is exactly\n\n$$ |u + v| = |u| + |v| $$\n\n**Use the triangle-equality condition.** $|u+v| = |u| + |v|$ holds precisely when $u$ and $v$ have the same sign or at least one is zero, that is when\n\n$$ uv \\ge 0 \\quad\\Longrightarrow\\quad x\\left(x^{2} - 9\\right) \\ge 0 \\quad\\Longrightarrow\\quad x(x-3)(x+3) \\ge 0 $$\n\n**Sign chart** with critical points $-3$, $0$, $3$:\n\n| interval | $x$ | $x-3$ | $x+3$ | product |\n| --- | --- | --- | --- | --- |\n| $x < -3$ | $-$ | $-$ | $-$ | $-$ |\n| $-3 < x < 0$ | $-$ | $-$ | $+$ | $+$ |\n| $0 < x < 3$ | $+$ | $-$ | $+$ | $-$ |\n| $x > 3$ | $+$ | $+$ | $+$ | $+$ |\n\nThe three critical points themselves make the product zero, so they are included.\n\n**Solution set.**\n\n$$ [-3,\\, 0] \\cup [3,\\, \\infty) $$\n\nMatching with $[\\alpha, \\beta] \\cup [\\gamma, \\infty)$ gives $\\alpha = -3$, $\\beta = 0$, $\\gamma = 3$.\n\n$$ \\alpha^{2} + \\beta^{2} + \\gamma^{2} = 9 + 0 + 9 = 18 $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "log-equation-by-substitution",
+   "format": "numerical",
+   "question": "The sum of squares of all the real solutions of the equation\n\n$$\\log_{(x+1)}\\left(2x^{2} + 5x + 3\\right) = 4 - \\log_{(2x+3)}\\left(x^{2} + 2x + 1\\right)$$\n\nis equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Factor both arguments.** They are built from the two bases:\n\n$$ 2x^{2} + 5x + 3 = (2x+3)(x+1), \\qquad x^{2} + 2x + 1 = (x+1)^{2} $$\n\n**Introduce one variable.** Put\n\n$$ a = \\log_{(x+1)}(2x+3) $$\n\nThen the left side splits:\n\n$$ \\log_{(x+1)}\\left[(2x+3)(x+1)\\right] = \\log_{(x+1)}(2x+3) + 1 = a + 1 $$\n\nand the right-hand logarithm becomes, using the change-of-base rule $\\log_{(2x+3)}(x+1) = \\dfrac1a$,\n\n$$ \\log_{(2x+3)}(x+1)^{2} = 2\\log_{(2x+3)}(x+1) = \\frac{2}{a} $$\n\n**Solve the resulting quadratic.**\n\n$$ a + 1 = 4 - \\frac{2}{a} \\quad\\Longrightarrow\\quad a^{2} - 3a + 2 = 0 \\quad\\Longrightarrow\\quad a = 1 \\ \\text{ or } \\ a = 2 $$\n\n**Case $a = 1$:** $2x + 3 = x + 1 \\Rightarrow x = -2$. But then the base $x+1 = -1$, which is not allowed. **Rejected.**\n\n**Case $a = 2$:** $2x + 3 = (x+1)^{2} = x^{2} + 2x + 1 \\Rightarrow x^{2} = 2 \\Rightarrow x = \\pm\\sqrt{2}$.\n\n**Apply the domain conditions.** Both bases must be positive and different from 1:\n\n$$ x + 1 > 0,\\ x+1 \\ne 1 \\quad\\Longrightarrow\\quad x > -1,\\ x \\ne 0 $$\n\n- $x = \\sqrt{2} \\approx 1.414$ satisfies everything. **Accepted.**\n- $x = -\\sqrt{2} \\approx -1.414$ makes $x + 1 < 0$. **Rejected.**\n\n**So the only real solution is $x = \\sqrt{2}$**, and the sum of squares of the solutions is\n\n$$ \\left(\\sqrt{2}\\right)^{2} = 2 $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

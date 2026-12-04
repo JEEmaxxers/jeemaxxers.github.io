@@ -814,6 +814,49 @@
    "approach_note": "Condition on the game at which the winner's $n$-th win arrives. If the series ends at game $n+k$, the winner must take the last game and exactly $n-1$ of the first $n+k-1$, giving $\\binom{n+k-1}{n-1}$ sequences. Sum over $k = 0, 1, \\dots, n-1$."
   }
  ],
+ "mat.quadratic.location-of-roots": [
+  {
+   "id": "sign-and-interval-conditions",
+   "name": "Both roots positive, or roots either side of a value",
+   "approach_note": "Three things control where the roots sit: the discriminant, the sign of $a\\,f(k)$ at the value $k$ you care about, and the position of the vertex $-b/2a$. For *both roots greater than $k$* you need all three; for *one root on each side of $k$* you need only $a\\,f(k) < 0$, which is much quicker."
+  }
+ ],
+ "mat.quadratic.modulus-and-log-equations": [
+  {
+   "id": "modulus-equation-to-a-sign-condition",
+   "name": "A modulus equation turned into a sign condition",
+   "approach_note": "Before splitting into cases, look for the identity $|a + b| = |a| + |b| \\iff ab \\ge 0$ (and $|a - b| = |a| + |b| \\iff ab \\le 0$). Check whether the inside of the left modulus really is the sum of the two on the right — if it is, the whole problem collapses to one sign inequality."
+  },
+  {
+   "id": "log-equation-by-substitution",
+   "name": "A logarithmic equation reduced to a quadratic",
+   "approach_note": "Factor the arguments first: they are usually built from the two bases. Then set $a = \\log_{\\text{base 1}}(\\text{base 2})$, so the other logarithm becomes $1/a$ by the change-of-base rule, and the equation turns into a quadratic in $a$. **Always test each solution against the domain** — a base must be positive and not 1, and that is what rejects most of the roots here."
+  }
+ ],
+ "mat.quadratic.quadratic-as-a-function": [
+  {
+   "id": "vertex-and-extremum",
+   "name": "Vertex of a parabola with an extremum condition",
+   "approach_note": "Use the given point to eliminate one parameter, write the vertex $\\left(-\\tfrac{b}{2a},\\ c - \\tfrac{b^2}{4a}\\right)$ in terms of the one that is left, and then minimise. The expression to minimise is itself a quadratic, so complete the square rather than differentiating."
+  }
+ ],
+ "mat.quadratic.roots-and-coefficients": [
+  {
+   "id": "sum-and-product-with-a-relation",
+   "name": "Sum and product with a stated relation between the roots",
+   "approach_note": "When the roots are given as $\\alpha$ and $f(\\alpha)$ — twice it, two more than it — you get two equations ($\\alpha + f(\\alpha) = -b/a$ and $\\alpha f(\\alpha) = c/a$) in two unknowns. Eliminate $\\alpha$ between them. For a fixed *difference* of roots there is a shortcut: $(\\alpha_1-\\alpha_2)^2 = \\left(\\tfrac{b}{a}\\right)^2 - \\tfrac{4c}{a}$."
+  },
+  {
+   "id": "two-equations-linked-by-their-roots",
+   "name": "Two equations linked by their roots",
+   "approach_note": "Write Vieta's two relations for **each** equation, which gives four equations. Then solve for the individual roots rather than trying to juggle the symmetric functions — once you know $\\alpha$ and $\\beta$ numerically, any expression built from them is just arithmetic."
+  },
+  {
+   "id": "extremes-of-sum-and-product",
+   "name": "Largest or smallest value of the sum or product of the roots",
+   "approach_note": "Write the sum and product in terms of the parameter, then find the parameter's own range — usually by completing the square on an expression such as $n^2 - 2n + 2 = (n-1)^2 + 1$. The extremes of the sum and product follow from the extremes of that single quantity."
+  }
+ ],
  "mat.sequences.ap-and-gp-together": [
   {
    "id": "two-progressions-one-system",

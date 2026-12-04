@@ -51,22 +51,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "extremes-of-sum-and-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the quadratic equation $(n^{2} - 2n + 2)x^{2} - 3x + (n^{2} - 2n + 2)^{2} = 0$, $n \\in \\mathbf{R}$. Let $\\alpha$ be the minimum value of the product of its roots and $\\beta$ be the maximum value of the sum of its roots. Then the sum of the first six terms of the G.P., whose first term is $\\alpha$ and the common ratio is $\\dfrac{\\alpha}{\\beta}$, is :",
+   "options": [
+    "$\\dfrac{61}{37}$",
+    "$\\dfrac{121}{81}$",
+    "$\\dfrac{364}{243}$",
+    "$\\dfrac{1093}{729}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{364}{243}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the repeated expression.** Put\n\n$$ t = n^{2} - 2n + 2 = (n-1)^{2} + 1 $$\n\nAs $n$ runs over all reals, $(n-1)^{2} \\ge 0$, so\n\n$$ t \\ge 1 $$\n\nwith $t = 1$ attained at $n = 1$, and $t$ unbounded above.\n\n**Sum and product in terms of $t$.** The equation is $t x^{2} - 3x + t^{2} = 0$, so\n\n$$ \\text{product} = \\frac{t^{2}}{t} = t, \\qquad \\text{sum} = \\frac{3}{t} $$\n\n**Find the two extremes.**\n\n- The product is $t$, which is smallest when $t$ is smallest: $\\alpha = 1$.\n- The sum is $3/t$, which is largest when $t$ is smallest: $\\beta = 3$.\n\nBoth occur at $n = 1$, which is consistent.\n\n**Sum the G.P.** First term $\\alpha = 1$, common ratio $\\dfrac{\\alpha}{\\beta} = \\dfrac{1}{3}$:\n\n$$ S_6 = \\frac{1 - \\left(\\tfrac13\\right)^{6}}{1 - \\tfrac13} = \\frac{1 - \\tfrac{1}{729}}{\\tfrac23} = \\frac{728}{729}\\times\\frac{3}{2} = \\frac{728}{486} = \\frac{364}{243} $$\n\n$\\dfrac{364}{243}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q03",
