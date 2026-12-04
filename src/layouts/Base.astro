@@ -4,7 +4,9 @@ import { SITE } from "../lib/site.mjs";
 import { EXAMS } from "../lib/content.mjs";
 
 const { title, description, path = "/", ogType = "website" } = Astro.props;
-const canonical = new URL(path, SITE.url).href;
+// Pages are built as directories, so GitHub Pages serves "/about/" and redirects "/about" to it.
+// The canonical URL therefore carries the trailing slash, matching the served URL and the sitemap.
+const canonical = new URL(path.endsWith("/") ? path : path + "/", SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const nav = [
   ...EXAMS.map((e) => ({ href: `/${e.slug}`, label: e.name })),

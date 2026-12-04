@@ -22,10 +22,19 @@ export function mathText(s) {
     .join("");
 }
 
-/** Markdown → HTML with $…$ / $$…$$ rendered and inline <svg> passed through untouched. */
-export function markdownToHtml(md) {
+function label(block, name) {
+  if (!name || /\brole=|<title>/i.test(block)) return block;
+  const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return block.replace(/^<svg\b/i, `<svg role="img" aria-label="${esc(name)}"`)
+              .replace(/>/, `><title>${esc(name)}</title>`);
+}
+
+/** Markdown → HTML with $…$ / $$…$$ rendered and inline <svg> passed through.
+ *  The hand-drawn chapter diagrams carry no accessible name of their own, so when a label is given
+ *  each one is announced as an image with that name (the SVG equivalent of alt text). */
+export function markdownToHtml(md, svgLabel = "") {
   const svg = [];
-  let src = md.replace(/<svg[\s\S]*?<\/svg>/gi, (m) => `@@SVG${svg.push(m) - 1}@@`);
+  let src = md.replace(/<svg[\s\S]*?<\/svg>/gi, (m) => `@@SVG${svg.push(label(m, svgLabel)) - 1}@@`);
 
   const math = [];
   src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => `@@MATH${math.push(tex(t.trim(), true)) - 1}@@`);

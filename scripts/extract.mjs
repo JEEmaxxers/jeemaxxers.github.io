@@ -44,28 +44,28 @@ function read(rel) {
 // because SVG path data is full of "Q210"-style Bezier commands that are not question citations.
 const BANNED = [
   { name: "markdown image", re: /!\[[^\]]*\]\([^)]*\)/ },
-  { name: "html image", re: /<img/i },
-  { name: "raster or pdf file reference", re: /\.(png|jpe?g|gif|webp|pdf)/i },
+  { name: "html image", re: /<img\b/i },
+  { name: "raster or pdf file reference", re: /\.(png|jpe?g|gif|webp|pdf)\b/i },
   { name: "crop/img directory reference", re: /\/(img|crops?|pages)\//i },
-  { name: "paper id", re: /(jm|ja|cet)-(19|20)\d{2}[a-z0-9-]*/i },
-  { name: "question citation", re: /Q\.?\s?\d{1,3}/ },          // "Q.50", "Q 50", "Q50" — case-sensitive
-  { name: "question citation (words)", re: /question\s+\d{1,3}/i },
-  { name: "answer key reference", re: /answer\s+key|official\s+key|key\s+pdf/i },
+  { name: "paper id", re: /\b(jm|ja|cet)-(19|20)\d{2}[a-z0-9-]*/i },
+  { name: "question citation", re: /\bQ\.?\s?\d{1,3}\b/ },          // "Q.50", "Q 50", "Q50" — case-sensitive
+  { name: "question citation (words)", re: /\bquestion\s+\d{1,3}\b/i },
+  { name: "answer key reference", re: /answer\s+key|official\s+key|\bkey\s+pdf\b/i },
   { name: "option list", re: /^\s*\((?:A|B|C|D|1|2|3|4)\)\s/m },
 ];
 // An inline <svg> the author drew: no external references allowed, and its visible text must pass
 // the same prose rules.
 const SVG_BANNED = [
-  { name: "svg external image", re: /<image|xlink:href|href\s*=/i },
-  { name: "raster or pdf file reference", re: /\.(png|jpe?g|gif|webp|pdf)/i },
+  { name: "svg external image", re: /<image\b|xlink:href|\bhref\s*=/i },
+  { name: "raster or pdf file reference", re: /\.(png|jpe?g|gif|webp|pdf)\b/i },
 ];
 function svgIssue(block) {
   for (const b of SVG_BANNED) if (b.re.test(block)) return b.name;
-  const text = [...block.matchAll(/<text[^>]*>([\s\S]*?)<\/text>/gi)].map((m) => m[1]).join(" ");
+  const text = [...block.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/gi)].map((m) => m[1]).join(" ");
   for (const b of BANNED) if (b.re.test(text)) return `svg label: ${b.name}`;
   return null;
 }
-const isSvg = (block) => /^\s*<svg/i.test(block.trim());
+const isSvg = (block) => /^\s*<svg\b/i.test(block.trim());
 
 const stripped = [];     // blocks removed from otherwise-clean pages
 const excluded = [];     // whole pages dropped

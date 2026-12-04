@@ -9,7 +9,7 @@ export function getStaticPaths() {
 }
 const { p } = Astro.props;
 const md = conceptBody(p.id);
-const html = markdownToHtml(md);
+const html = markdownToHtml(md, `Diagram: ${p.title}`);
 const subj = subjectById(p.subject);
 const exams = EXAMS.filter((e) => p.exams.includes(e.tag));
 // Formula sheets that exist for this chapter, per exam
