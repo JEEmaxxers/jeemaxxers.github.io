@@ -559,6 +559,49 @@
    "approach_note": "A product of two cotangents (or tangents) whose arguments differ by a constant is never integrated directly. The addition formula for that constant difference rewrites the product as a difference of single cotangents, and each of those integrates to a logarithm of a sine."
   }
  ],
+ "mat.differential-equations.from-an-integral-or-functional-equation": [
+  {
+   "id": "differentiate-an-integral-equation",
+   "name": "Differentiating an integral equation",
+   "approach_note": "An unknown function sitting inside $\\int_a^x$ becomes a differential equation the moment you differentiate, using $\\dfrac{d}{dx}\\int_a^x h(t)\\,dt = h(x)$. Differentiate once, solve the resulting first-order equation, and get the initial condition by putting $x = a$ in the **original** relation, where the integral vanishes."
+  },
+  {
+   "id": "equal-higher-derivatives",
+   "name": "Two functions with equal higher derivatives",
+   "approach_note": "If $f''(x) = g''(x)$ everywhere then $(f-g)'' = 0$, so $f - g$ is a straight line: $f(x) - g(x) = ax + b$. Two pieces of data — one on the derivatives to give $a$, one on the values to give $b$ — settle it completely, with no integration at all."
+  }
+ ],
+ "mat.differential-equations.homogeneous-and-exact": [
+  {
+   "id": "homogeneous-substitution",
+   "name": "Homogeneous equation: substitute y = vx",
+   "approach_note": "If every term has the same total degree in $x$ and $y$ — or the equation can be written in terms of $y/x$ alone — put $y = vx$, so $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$. The $v$ terms cancel and what is left separates. When it is $x$ that appears on top, substitute $x = vy$ instead."
+  },
+  {
+   "id": "recognise-an-exact-derivative",
+   "name": "Recognising an exact derivative",
+   "approach_note": "Before reaching for an integrating factor, check whether the whole left side is already the derivative of a product. $x\\,dy + y\\,dx = d(xy)$ is the one to look for; $f(x)\\,dy + f'(x)y\\,dx = d(f(x)\\,y)$ is the general version. The equation then integrates in a single step."
+  }
+ ],
+ "mat.differential-equations.linear-first-order": [
+  {
+   "id": "standard-integrating-factor",
+   "name": "The standard integrating factor",
+   "approach_note": "Put the equation in the form $\\dfrac{dy}{dx} + P(x)\\,y = Q(x)$ first — divide through by whatever multiplies $\\dfrac{dy}{dx}$. Then $\\mu = e^{\\int P\\,dx}$ turns the left side into $\\dfrac{d}{dx}(\\mu y)$, so $\\mu y = \\int \\mu Q\\,dx + C$. Watch for $\\int \\tan x\\,dx = \\ln\\sec x$, which makes $\\mu = \\sec x$."
+  },
+  {
+   "id": "integrating-factor-from-a-disguised-coefficient",
+   "name": "Spotting a logarithmic derivative in P(x)",
+   "approach_note": "When $P(x)$ arrives as an ugly quotient, test whether it is already $\\dfrac{u'}{u}$ for some product or quotient $u$ visible in the denominator. If it is, the integrating factor is simply $u$ — no integration needed — and $\\mu Q$ usually collapses to something elementary."
+  }
+ ],
+ "mat.differential-equations.variables-separable": [
+  {
+   "id": "separate-integrate-and-fix-the-constant",
+   "name": "Separate, integrate, then fix the constant",
+   "approach_note": "Get every $y$ (with $dy$) on one side and every $x$ (with $dx$) on the other, integrate both sides once, and only then substitute the given point to pin down $C$. Keep an eye out for the two integrals that recur: $\\int \\ln x\\,dx = x\\ln x - x$, and $\\int \\dfrac{dy}{(y-a)^2+b^2} = \\dfrac{1}{b}\\tan^{-1}\\dfrac{y-a}{b}$ after completing the square."
+  }
+ ],
  "mat.matrices.adjugate-and-inverse": [
   {
    "id": "adjugate-towers",

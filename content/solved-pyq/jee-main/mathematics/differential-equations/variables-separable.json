@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.differential-equations",
+ "chapterSlug": "differential-equations",
+ "chapterFullSlug": "mat-differential-equations",
+ "chapterName": "Differential Equations",
+ "unit": "Calculus",
+ "subtopic": "mat.differential-equations.variables-separable",
+ "subtopicSlug": "variables-separable",
+ "subtopicName": "Variables separable",
+ "patterns": [
+  {
+   "id": "separate-integrate-and-fix-the-constant",
+   "name": "Separate, integrate, then fix the constant",
+   "approach_note": "Get every $y$ (with $dy$) on one side and every $x$ (with $dx$) on the other, integrate both sides once, and only then substitute the given point to pin down $C$. Keep an eye out for the two integrals that recur: $\\int \\ln x\\,dx = x\\ln x - x$, and $\\int \\dfrac{dy}{(y-a)^2+b^2} = \\dfrac{1}{b}\\tan^{-1}\\dfrac{y-a}{b}$ after completing the square.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "separate-integrate-and-fix-the-constant",
+   "format": "single",
+   "question": "If the curve $y = f(x)$ passes through the point $(1, e)$ and satisfies the differential equation $dy = y\\,(2 + \\log_e x)\\,dx$, $x > 0$, then $f(e)$ is equal to:",
+   "options": [
+    "$e^{e}$",
+    "$e^{e^{2}}$",
+    "$e^{2e}$",
+    "$e^{2^{e}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$e^{2e}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — separate.**\n\n$$\\frac{dy}{y} = (2 + \\ln x)\\,dx$$\n\n**Step 2 — integrate both sides.** The only non-trivial piece is $\\int \\ln x\\,dx = x\\ln x - x$ (integrate by parts with $1$ as the second function):\n\n$$\\ln y = 2x + (x\\ln x - x) + C = x\\ln x + x + C$$\n\n**Step 3 — use the point $(1, e)$.** At $x = 1$, $y = e$:\n\n$$\\ln e = 1\\cdot\\ln 1 + 1 + C \\;\\Longrightarrow\\; 1 = 0 + 1 + C \\;\\Longrightarrow\\; C = 0$$\n\nSo the curve is\n\n$$\\ln y = x\\ln x + x, \\qquad\\text{i.e.}\\qquad y = x^{x}e^{x}$$\n\n**Step 4 — evaluate at $x = e$.**\n\n$$\\ln f(e) = e\\ln e + e = e + e = 2e$$\n\n$$f(e) = \\boxed{e^{2e}}$$\n\nwhich is option **(3)**.\n\n**A check that costs nothing.** Differentiate $y = x^x e^x$ logarithmically: $\\dfrac{y'}{y} = (\\ln x + 1) + 1 = 2 + \\ln x$, which is the equation we started from.\n\n**Don't confuse the last two options.** $e^{2e}$ and $e^{2^{e}}$ look alike but are far apart numerically — $2e \\approx 5.44$ against $2^{e} \\approx 6.58$. Read the exponent carefully.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q20",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "separate-integrate-and-fix-the-constant",
+   "format": "single",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$\\frac{dy}{dx} = (1 + x + x^{2})(1 - y + y^{2}),\\qquad y(0) = \\frac{1}{2}.$$\n\nThen $(2y(1) - 1)$ is equal to:",
+   "options": [
+    "$\\sqrt{3}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{6}\\right)$",
+    "$\\dfrac{\\sqrt{3}}{2}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{12}\\right)$",
+    "$\\sqrt{3}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{12}\\right)$",
+    "$\\dfrac{\\sqrt{3}}{2}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{6}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\sqrt{3}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{12}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — separate.** The right side is already a product of a function of $x$ and a function of $y$:\n\n$$\\frac{dy}{1 - y + y^{2}} = (1 + x + x^{2})\\,dx$$\n\n**Step 2 — complete the square on the left.**\n\n$$1 - y + y^{2} = \\left(y - \\frac12\\right)^{2} + \\frac34 = \\left(y-\\frac12\\right)^{2} + \\left(\\frac{\\sqrt3}{2}\\right)^{2}$$\n\nso, using $\\int\\frac{du}{u^2+a^2} = \\frac1a\\tan^{-1}\\frac{u}{a}$,\n\n$$\\int\\frac{dy}{1-y+y^{2}} = \\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{y - \\tfrac12}{\\tfrac{\\sqrt3}{2}}\\right) = \\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{2y-1}{\\sqrt3}\\right)$$\n\n**Step 3 — integrate the right side and fix $C$.**\n\n$$\\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{2y-1}{\\sqrt3}\\right) = x + \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + C$$\n\nAt $x = 0$, $y = \\tfrac12$, so $2y - 1 = 0$ and $\\tan^{-1}0 = 0$. Hence $C = 0$.\n\n**Step 4 — put $x = 1$.**\n\n$$\\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{2y(1)-1}{\\sqrt3}\\right) = 1 + \\frac12 + \\frac13 = \\frac{11}{6}$$\n\n$$\\tan^{-1}\\!\\left(\\frac{2y(1)-1}{\\sqrt3}\\right) = \\frac{11}{6}\\cdot\\frac{\\sqrt3}{2} = \\frac{11\\sqrt3}{12}$$\n\n**Step 5 — unwrap.**\n\n$$2y(1) - 1 = \\boxed{\\sqrt{3}\\,\\tan\\!\\left(\\frac{11\\sqrt{3}}{12}\\right)}$$\n\noption **(3)**.\n\n**Where the two factors of 2 go.** The $\\frac{2}{\\sqrt3}$ in front of the arctangent moves across as $\\frac{\\sqrt3}{2}$, turning $\\frac{11}{6}$ into $\\frac{11\\sqrt3}{12}$; the $\\sqrt3$ inside the arctangent comes back out as the multiplier on the tangent. Every wrong option misplaces exactly one of these.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

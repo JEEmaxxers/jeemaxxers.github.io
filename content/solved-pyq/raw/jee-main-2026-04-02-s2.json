@@ -608,22 +608,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "homogeneous-substitution",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $x = x(y)$ be the solution of the differential equation\n\n$$2y^{2}\\frac{dx}{dy} - 2xy + x^{2} = 0,\\qquad y > 1,\\quad x(e) = e.$$\n\nThen $x(e^{2})$ is equal to:",
+   "options": [
+    "$\\dfrac{3}{2}e^{2}$",
+    "$\\dfrac{2}{3}e^{2}$",
+    "$e^{2}$",
+    "$2e^{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{2}{3}e^{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — check the degrees.** Every term — $y^2\\frac{dx}{dy}$, $xy$ and $x^2$ — has total degree 2 in $x$ and $y$, so the equation is **homogeneous**. Since $x$ is the dependent variable here, substitute\n\n$$x = vy, \\qquad \\frac{dx}{dy} = v + y\\frac{dv}{dy}$$\n\n**Step 2 — substitute and simplify.**\n\n$$2y^{2}\\left(v + y\\frac{dv}{dy}\\right) - 2(vy)y + (vy)^{2} = 0$$\n\n$$2y^{2}v + 2y^{3}\\frac{dv}{dy} - 2vy^{2} + v^{2}y^{2} = 0$$\n\nThe first and third terms cancel. Dividing by $y^{2}$:\n\n$$2y\\frac{dv}{dy} + v^{2} = 0$$\n\n**Step 3 — separate and integrate.**\n\n$$\\frac{2\\,dv}{v^{2}} = -\\frac{dy}{y} \\;\\Longrightarrow\\; -\\frac{2}{v} = -\\ln y + c \\;\\Longrightarrow\\; \\frac{2}{v} = \\ln y + C$$\n\nAnd since $v = x/y$,\n\n$$\\frac{2y}{x} = \\ln y + C$$\n\n**Step 4 — use $x(e) = e$.** At $y = e$, $x = e$:\n\n$$\\frac{2e}{e} = \\ln e + C \\;\\Longrightarrow\\; 2 = 1 + C \\;\\Longrightarrow\\; C = 1$$\n\n$$\\frac{2y}{x} = \\ln y + 1$$\n\n**Step 5 — evaluate at $y = e^{2}$.**\n\n$$\\frac{2e^{2}}{x} = 2 + 1 = 3 \\;\\Longrightarrow\\; x = \\boxed{\\frac{2}{3}e^{2}}$$\n\noption **(2)**.\n\n**Why $x = vy$ and not $y = vx$.** The equation is given as $\\frac{dx}{dy}$, so $y$ is the independent variable. Substituting the other way round would still work in principle but would leave $\\frac{dy}{dx}$ to invert first — more algebra for the same answer.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q21",

@@ -589,22 +589,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "integrating-factor-from-a-disguised-coefficient",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$\\frac{dy}{dx} + \\left(\\frac{6x^{2} + \\left(3x^{2} + 2x^{3} + 4\\right)e^{-2x}}{\\left(x^{3}+2\\right)\\left(2 + e^{-2x}\\right)}\\right) y \\;=\\; 2 + e^{-2x},$$\n\n$x \\in (-1, 2)$, satisfying $y(0) = \\dfrac{3}{2}$. If $y(1) = \\alpha\\left(2 + e^{-2}\\right)$, then $\\alpha$ is equal to:",
+   "options": [
+    "$\\dfrac{13}{8}$",
+    "$\\dfrac{6}{13}$",
+    "$\\dfrac{12}{13}$",
+    "$\\dfrac{13}{12}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{13}{12}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — guess that $P(x)$ is a logarithmic derivative.** The denominator contains $x^{3}+2$ and $2 + e^{-2x}$, so try\n\n$$u = \\frac{x^{3}+2}{2 + e^{-2x}}$$\n\nand test whether $P = \\dfrac{u'}{u}$.\n\n**Step 2 — compute $u'/u$.** For a quotient, $\\dfrac{u'}{u} = \\dfrac{3x^{2}}{x^{3}+2} - \\dfrac{-2e^{-2x}}{2+e^{-2x}}$, so\n\n$$\\frac{u'}{u} = \\frac{3x^{2}\\left(2+e^{-2x}\\right) + 2e^{-2x}\\left(x^{3}+2\\right)}{\\left(x^{3}+2\\right)\\left(2+e^{-2x}\\right)} = \\frac{6x^{2} + \\left(3x^{2} + 2x^{3} + 4\\right)e^{-2x}}{\\left(x^{3}+2\\right)\\left(2+e^{-2x}\\right)}$$\n\nThat is exactly $P(x)$. So the integrating factor is\n\n$$\\mu = e^{\\int P\\,dx} = e^{\\ln u} = \\frac{x^{3}+2}{2+e^{-2x}}$$\n\n**Step 3 — the right-hand side collapses.**\n\n$$\\frac{d}{dx}(\\mu y) = \\mu\\left(2 + e^{-2x}\\right) = \\frac{x^{3}+2}{2+e^{-2x}}\\cdot\\left(2+e^{-2x}\\right) = x^{3} + 2$$\n\nThe whole point of the question is this cancellation.\n\n**Step 4 — integrate.**\n\n$$\\mu y = \\frac{x^{4}}{4} + 2x + C$$\n\n**Step 5 — use $y(0) = \\tfrac32$.** Here $\\mu(0) = \\dfrac{0+2}{2+1} = \\dfrac23$, so $\\mu(0)\\,y(0) = \\dfrac23\\cdot\\dfrac32 = 1$, and the right side at $x=0$ is $C$. Hence $C = 1$.\n\n**Step 6 — evaluate at $x = 1$.** Now $\\mu(1) = \\dfrac{3}{2+e^{-2}}$ and the right side is $\\dfrac14 + 2 + 1 = \\dfrac{13}{4}$:\n\n$$\\frac{3}{2+e^{-2}}\\,y(1) = \\frac{13}{4} \\;\\Longrightarrow\\; y(1) = \\frac{13}{12}\\left(2 + e^{-2}\\right)$$\n\n$$\\alpha = \\boxed{\\frac{13}{12}}$$\n\noption **(4)**.\n\n**The lesson.** A monstrous $P(x)$ in a JEE question is almost never meant to be integrated term by term. Read the denominator as a hint: it names the function whose logarithmic derivative $P$ is.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q20",

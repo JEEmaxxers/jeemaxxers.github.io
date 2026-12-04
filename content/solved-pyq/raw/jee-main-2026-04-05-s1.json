@@ -773,21 +773,21 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "homogeneous-substitution",
    "format": "numerical",
-   "question": "",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$x\\sin\\!\\left(\\frac{y}{x}\\right)dy = \\left(y\\sin\\!\\left(\\frac{y}{x}\\right) - x\\right)dx, \\qquad y(1) = \\frac{\\pi}{2},$$\n\nand let $\\alpha = \\cos\\!\\left(\\dfrac{y\\left(e^{12}\\right)}{e^{12}}\\right)$. Then the number of integral values of $p$ for which the equation\n\n$$x^{2} + y^{2} - 2px + 2py + \\alpha + 2 = 0$$\n\nrepresents a circle of radius $r \\le 6$, is \\_\\_\\_\\_\\_\\_.",
    "options": [],
    "answer": {
     "kind": "bonus",
-    "text": "Dropped / bonus"
+    "text": "Bonus — marks awarded to all candidates"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the equation is homogeneous.** Every term is degree 1 once $\\sin(y/x)$ is treated as a function of $y/x$, so put\n\n$$y = vx, \\qquad dy = v\\,dx + x\\,dv$$\n\n**Step 2 — substitute.**\n\n$$x\\sin v\\,(v\\,dx + x\\,dv) = (vx\\sin v - x)\\,dx$$\n\n$$vx\\sin v\\,dx + x^{2}\\sin v\\,dv = vx\\sin v\\,dx - x\\,dx$$\n\nThe $vx\\sin v\\,dx$ terms cancel, leaving\n\n$$x^{2}\\sin v\\,dv = -x\\,dx \\;\\Longrightarrow\\; \\sin v\\,dv = -\\frac{dx}{x}$$\n\n**Step 3 — integrate.**\n\n$$-\\cos v = -\\ln x + c \\;\\Longrightarrow\\; \\cos\\!\\left(\\frac{y}{x}\\right) = \\ln x + C$$\n\n**Step 4 — use $y(1) = \\pi/2$.** At $x = 1$, $y/x = \\pi/2$ and $\\cos(\\pi/2) = 0$, while $\\ln 1 = 0$. So $C = 0$ and the solution is\n\n$$\\cos\\!\\left(\\frac{y}{x}\\right) = \\ln x$$\n\n**Step 5 — why the question breaks down.** The quantity asked for is\n\n$$\\alpha = \\cos\\!\\left(\\frac{y\\left(e^{12}\\right)}{e^{12}}\\right) = \\ln e^{12} = 12$$\n\nBut a cosine can never exceed 1. There is no real solution curve passing through $x = e^{12}$ at all — the relation $\\cos(y/x) = \\ln x$ only defines $y$ while $|\\ln x| \\le 1$, that is for $x \\in [e^{-1}, e]$. The point $x = e^{12}$ lies far outside the domain of the solution.\n\n**Step 6 — the consequence.** With $\\alpha$ undefined, the circle condition\n\n$$x^{2}+y^{2}-2px+2py+\\alpha+2 = 0, \\qquad r = \\sqrt{2p^{2} - \\alpha - 2} \\le 6$$\n\nhas no determinate answer. The official key records the question as a **bonus**, with marks awarded to every candidate.\n\n**What it was probably meant to be.** Had the exponent been small enough to keep $\\ln x$ within $[-1,1]$, $\\alpha$ would have been a number in that range and the last step would have been the routine one: $r^{2} = 2p^{2} - \\alpha - 2 \\le 36$ with $r^2>0$, giving a finite band of integers $p$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Marked **bonus** in the official NTA key. The differential equation forces $\\cos(y/x) = \\ln x$, so at $x = e^{12}$ it demands $\\cos(y/e^{12}) = 12$, which no real $y$ satisfies — $\\alpha$ does not exist and the second half of the question cannot be answered."
   },
   {
    "id": "jee-main-2026-04-05-s1-q26",

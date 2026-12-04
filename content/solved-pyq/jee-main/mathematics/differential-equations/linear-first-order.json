@@ -1,0 +1,133 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.differential-equations",
+ "chapterSlug": "differential-equations",
+ "chapterFullSlug": "mat-differential-equations",
+ "chapterName": "Differential Equations",
+ "unit": "Calculus",
+ "subtopic": "mat.differential-equations.linear-first-order",
+ "subtopicSlug": "linear-first-order",
+ "subtopicName": "Linear equations and the integrating factor",
+ "patterns": [
+  {
+   "id": "standard-integrating-factor",
+   "name": "The standard integrating factor",
+   "approach_note": "Put the equation in the form $\\dfrac{dy}{dx} + P(x)\\,y = Q(x)$ first — divide through by whatever multiplies $\\dfrac{dy}{dx}$. Then $\\mu = e^{\\int P\\,dx}$ turns the left side into $\\dfrac{d}{dx}(\\mu y)$, so $\\mu y = \\int \\mu Q\\,dx + C$. Watch for $\\int \\tan x\\,dx = \\ln\\sec x$, which makes $\\mu = \\sec x$.",
+   "count": 2
+  },
+  {
+   "id": "integrating-factor-from-a-disguised-coefficient",
+   "name": "Spotting a logarithmic derivative in P(x)",
+   "approach_note": "When $P(x)$ arrives as an ugly quotient, test whether it is already $\\dfrac{u'}{u}$ for some product or quotient $u$ visible in the denominator. If it is, the integrating factor is simply $u$ — no integration needed — and $\\mu Q$ usually collapses to something elementary.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q19",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 19,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "integrating-factor-from-a-disguised-coefficient",
+   "format": "single",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$\\frac{dy}{dx} + \\left(\\frac{6x^{2} + \\left(3x^{2} + 2x^{3} + 4\\right)e^{-2x}}{\\left(x^{3}+2\\right)\\left(2 + e^{-2x}\\right)}\\right) y \\;=\\; 2 + e^{-2x},$$\n\n$x \\in (-1, 2)$, satisfying $y(0) = \\dfrac{3}{2}$. If $y(1) = \\alpha\\left(2 + e^{-2}\\right)$, then $\\alpha$ is equal to:",
+   "options": [
+    "$\\dfrac{13}{8}$",
+    "$\\dfrac{6}{13}$",
+    "$\\dfrac{12}{13}$",
+    "$\\dfrac{13}{12}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{13}{12}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — guess that $P(x)$ is a logarithmic derivative.** The denominator contains $x^{3}+2$ and $2 + e^{-2x}$, so try\n\n$$u = \\frac{x^{3}+2}{2 + e^{-2x}}$$\n\nand test whether $P = \\dfrac{u'}{u}$.\n\n**Step 2 — compute $u'/u$.** For a quotient, $\\dfrac{u'}{u} = \\dfrac{3x^{2}}{x^{3}+2} - \\dfrac{-2e^{-2x}}{2+e^{-2x}}$, so\n\n$$\\frac{u'}{u} = \\frac{3x^{2}\\left(2+e^{-2x}\\right) + 2e^{-2x}\\left(x^{3}+2\\right)}{\\left(x^{3}+2\\right)\\left(2+e^{-2x}\\right)} = \\frac{6x^{2} + \\left(3x^{2} + 2x^{3} + 4\\right)e^{-2x}}{\\left(x^{3}+2\\right)\\left(2+e^{-2x}\\right)}$$\n\nThat is exactly $P(x)$. So the integrating factor is\n\n$$\\mu = e^{\\int P\\,dx} = e^{\\ln u} = \\frac{x^{3}+2}{2+e^{-2x}}$$\n\n**Step 3 — the right-hand side collapses.**\n\n$$\\frac{d}{dx}(\\mu y) = \\mu\\left(2 + e^{-2x}\\right) = \\frac{x^{3}+2}{2+e^{-2x}}\\cdot\\left(2+e^{-2x}\\right) = x^{3} + 2$$\n\nThe whole point of the question is this cancellation.\n\n**Step 4 — integrate.**\n\n$$\\mu y = \\frac{x^{4}}{4} + 2x + C$$\n\n**Step 5 — use $y(0) = \\tfrac32$.** Here $\\mu(0) = \\dfrac{0+2}{2+1} = \\dfrac23$, so $\\mu(0)\\,y(0) = \\dfrac23\\cdot\\dfrac32 = 1$, and the right side at $x=0$ is $C$. Hence $C = 1$.\n\n**Step 6 — evaluate at $x = 1$.** Now $\\mu(1) = \\dfrac{3}{2+e^{-2}}$ and the right side is $\\dfrac14 + 2 + 1 = \\dfrac{13}{4}$:\n\n$$\\frac{3}{2+e^{-2}}\\,y(1) = \\frac{13}{4} \\;\\Longrightarrow\\; y(1) = \\frac{13}{12}\\left(2 + e^{-2}\\right)$$\n\n$$\\alpha = \\boxed{\\frac{13}{12}}$$\n\noption **(4)**.\n\n**The lesson.** A monstrous $P(x)$ in a JEE question is almost never meant to be integrated term by term. Read the denominator as a hint: it names the function whose logarithmic derivative $P$ is.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
+   "format": "numerical",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$(\\tan x)^{1/2}\\,dy = \\left(\\sec^{3}x - (\\tan x)^{3/2}\\,y\\right)dx, \\qquad 0 < x < \\frac{\\pi}{2},$$\n\nwith $y\\!\\left(\\dfrac{\\pi}{4}\\right) = \\dfrac{6\\sqrt{2}}{5}$. If $y\\!\\left(\\dfrac{\\pi}{3}\\right) = \\dfrac{4}{5}\\alpha$, then $\\alpha^{4}$ equals \\_\\_\\_\\_\\_\\_.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 48,
+    "text": "48"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — put it in standard linear form.** Divide through by $(\\tan x)^{1/2}\\,dx$:\n\n$$\\frac{dy}{dx} + (\\tan x)\\,y = \\frac{\\sec^{3}x}{\\sqrt{\\tan x}}$$\n\n**Step 2 — integrating factor.**\n\n$$\\mu = e^{\\int \\tan x\\,dx} = e^{\\ln\\sec x} = \\sec x$$\n\nso\n\n$$\\frac{d}{dx}\\big(y\\sec x\\big) = \\sec x\\cdot\\frac{\\sec^{3}x}{\\sqrt{\\tan x}} = \\frac{\\sec^{4}x}{\\sqrt{\\tan x}}$$\n\n**Step 3 — integrate with $t = \\tan x$.** Write $\\sec^{4}x = (1+\\tan^{2}x)\\sec^{2}x$, so with $t = \\tan x$, $dt = \\sec^{2}x\\,dx$:\n\n$$\\int\\frac{(1+t^{2})}{\\sqrt{t}}\\,dt = \\int\\left(t^{-1/2} + t^{3/2}\\right)dt = 2\\sqrt{t} + \\frac{2}{5}t^{5/2}$$\n\nTherefore\n\n$$y\\sec x = 2\\sqrt{\\tan x} + \\frac{2}{5}(\\tan x)^{5/2} + C$$\n\n**Step 4 — fix $C$ at $x = \\pi/4$.** There $\\tan x = 1$, $\\sec x = \\sqrt2$, $y = \\dfrac{6\\sqrt2}{5}$:\n\n$$\\frac{6\\sqrt2}{5}\\cdot\\sqrt2 = 2 + \\frac{2}{5} + C \\;\\Longrightarrow\\; \\frac{12}{5} = \\frac{12}{5} + C \\;\\Longrightarrow\\; C = 0$$\n\n**Step 5 — evaluate at $x = \\pi/3$.** There $\\tan x = \\sqrt3$, $\\sec x = 2$:\n\n$$y\\!\\left(\\frac{\\pi}{3}\\right)\\cdot 2 = 2\\cdot 3^{1/4} + \\frac{2}{5}\\cdot 3^{5/4} = 3^{1/4}\\left(2 + \\frac{6}{5}\\right) = \\frac{16}{5}\\,3^{1/4}$$\n\n$$y\\!\\left(\\frac{\\pi}{3}\\right) = \\frac{8}{5}\\,3^{1/4}$$\n\n**Step 6 — compare and raise to the fourth power.** We are told $y(\\pi/3) = \\dfrac{4}{5}\\alpha$, so\n\n$$\\frac{4}{5}\\alpha = \\frac{8}{5}\\,3^{1/4} \\;\\Longrightarrow\\; \\alpha = 2\\cdot 3^{1/4}$$\n\n$$\\alpha^{4} = 2^{4}\\cdot 3 = \\boxed{48}$$\n\n**Why the question asks for $\\alpha^4$.** The answer $\\alpha = 2\\cdot3^{1/4}$ is irrational; raising it to the fourth power clears the quarter-power and turns it into an integer that can be typed into the answer box.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
+   "format": "single",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$x\\sqrt{1-x^{2}}\\,dy + \\left(y\\sqrt{1-x^{2}} - x\\cos^{-1}x\\right)dx = 0,\\qquad x \\in (0,1),$$\n\nwith $\\displaystyle\\lim_{x\\to 1^{-}} y(x) = 1$. Then $y\\!\\left(\\dfrac12\\right)$ equals:",
+   "options": [
+    "$3 - \\dfrac{\\pi}{\\sqrt3}$",
+    "$4 - \\sqrt3\\,\\pi$",
+    "$4 - \\dfrac{2\\pi}{\\sqrt3}$",
+    "$3 - \\dfrac{\\pi}{2\\sqrt3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$3 - \\dfrac{\\pi}{\\sqrt3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — put it in standard form.** Divide through by $x\\sqrt{1-x^{2}}\\,dx$:\n\n$$\\frac{dy}{dx} + \\frac{y}{x} = \\frac{\\cos^{-1}x}{\\sqrt{1-x^{2}}}$$\n\n**Step 2 — integrating factor.** $P = \\dfrac1x$, so $\\mu = e^{\\ln x} = x$ and\n\n$$\\frac{d}{dx}(xy) = \\frac{x\\cos^{-1}x}{\\sqrt{1-x^{2}}}$$\n\n(Equivalently: the original left side was already $d(xy)$ in disguise.)\n\n**Step 3 — integrate by the substitution $x = \\cos u$.** Then $u = \\cos^{-1}x$, $\\sqrt{1-x^{2}} = \\sin u$ and $dx = -\\sin u\\,du$:\n\n$$\\int\\frac{x\\cos^{-1}x}{\\sqrt{1-x^{2}}}\\,dx = \\int\\frac{\\cos u\\cdot u}{\\sin u}\\left(-\\sin u\\,du\\right) = -\\int u\\cos u\\,du$$\n\n$$= -\\left(u\\sin u + \\cos u\\right) = -\\left(\\cos^{-1}x\\,\\sqrt{1-x^{2}} + x\\right)$$\n\nSo\n\n$$xy = -\\cos^{-1}x\\,\\sqrt{1-x^{2}} - x + C$$\n\n**Step 4 — use the limit at $x \\to 1^{-}$.** As $x \\to 1^{-}$ both $\\cos^{-1}x \\to 0$ and $\\sqrt{1-x^{2}} \\to 0$, so the first term vanishes and $xy \\to -1 + C$. Since $y \\to 1$ and $x \\to 1$, the left side tends to 1:\n\n$$1 = -1 + C \\;\\Longrightarrow\\; C = 2$$\n\n**Step 5 — evaluate at $x = \\tfrac12$.** Here $\\cos^{-1}\\tfrac12 = \\dfrac{\\pi}{3}$ and $\\sqrt{1-\\tfrac14} = \\dfrac{\\sqrt3}{2}$:\n\n$$\\frac12\\,y = -\\frac{\\pi}{3}\\cdot\\frac{\\sqrt3}{2} - \\frac12 + 2 = \\frac32 - \\frac{\\pi\\sqrt3}{6}$$\n\n$$y\\!\\left(\\frac12\\right) = 3 - \\frac{\\pi\\sqrt3}{3} = \\boxed{3 - \\frac{\\pi}{\\sqrt3}}$$\n\noption **(1)**.\n\n**On the boundary condition.** The point $x = 1$ is not in the domain $(0,1)$ — that is why the condition is given as a one-sided limit rather than a value. The limit still determines $C$, because both $\\cos^{-1}x$ and $\\sqrt{1-x^2}$ are continuous up to the endpoint.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 221,
+   "count": 233,
    "years": [
     2026
    ],
@@ -853,7 +853,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 99,
+     "count": 111,
      "units": [
       {
        "name": "Algebra",
@@ -1313,6 +1313,82 @@
        "name": "Calculus",
        "chapters": [
         {
+         "id": "mat.differential-equations",
+         "slug": "differential-equations",
+         "fullSlug": "mat-differential-equations",
+         "name": "Differential Equations",
+         "count": 12,
+         "subtopics": [
+          {
+           "id": "mat.differential-equations.homogeneous-and-exact",
+           "slug": "homogeneous-and-exact",
+           "name": "Homogeneous and exact equations",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "homogeneous-substitution",
+             "name": "Homogeneous equation: substitute y = vx",
+             "count": 2
+            },
+            {
+             "id": "recognise-an-exact-derivative",
+             "name": "Recognising an exact derivative",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.from-an-integral-or-functional-equation",
+           "slug": "from-an-integral-or-functional-equation",
+           "name": "Equations built from an integral or functional equation",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "differentiate-an-integral-equation",
+             "name": "Differentiating an integral equation",
+             "count": 2
+            },
+            {
+             "id": "equal-higher-derivatives",
+             "name": "Two functions with equal higher derivatives",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.linear-first-order",
+           "slug": "linear-first-order",
+           "name": "Linear equations and the integrating factor",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "standard-integrating-factor",
+             "name": "The standard integrating factor",
+             "count": 2
+            },
+            {
+             "id": "integrating-factor-from-a-disguised-coefficient",
+             "name": "Spotting a logarithmic derivative in P(x)",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.variables-separable",
+           "slug": "variables-separable",
+           "name": "Variables separable",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "separate-integrate-and-fix-the-constant",
+             "name": "Separate, integrate, then fix the constant",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.definite-integration",
          "slug": "definite-integration",
          "fullSlug": "mat-definite-integration",
@@ -1419,10 +1495,10 @@
   }
  },
  "totals": {
-  "published": 221,
+  "published": 233,
   "held": 1,
-  "notTranscribed": 453,
-  "subtopics": 71,
-  "patterns": 129
+  "notTranscribed": 441,
+  "subtopics": 75,
+  "patterns": 136
  }
 }

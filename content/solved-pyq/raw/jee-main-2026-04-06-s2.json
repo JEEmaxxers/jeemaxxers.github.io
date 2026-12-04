@@ -555,22 +555,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.from-an-integral-or-functional-equation",
+   "pattern_id": "differentiate-an-integral-equation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f : \\mathbf{R} \\to \\mathbf{R}$ be such that $f(xy) = f(x)f(y)$ for all $x, y \\in \\mathbf{R}$ and $f(0) \\ne 0$. Let $g : [1, \\infty) \\to \\mathbf{R}$ be a differentiable function such that\n\n$$x^{2}g(x) = \\int_{1}^{x}\\left(t^{2}f(t) - t\\,g(t)\\right)dt.$$\n\nThen $g(2)$ is equal to:",
+   "options": [
+    "$\\dfrac{13}{8}$",
+    "$\\dfrac{11}{16}$",
+    "$\\dfrac{15}{32}$",
+    "$\\dfrac{17}{64}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{15}{32}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — pin down $f$ from the functional equation.** Put $y = 0$ in $f(xy) = f(x)f(y)$:\n\n$$f(0) = f(x)\\,f(0)$$\n\nSince $f(0) \\ne 0$ we may cancel it, giving $f(x) = 1$ for every $x$. So $f \\equiv 1$ — the condition $f(0) \\ne 0$ exists precisely to force this.\n\n**Step 2 — read off $g(1)$.** Putting $x = 1$ in the integral relation makes the right side $\\int_1^1 = 0$, so $1^{2}g(1) = 0$ and\n\n$$g(1) = 0$$\n\n**Step 3 — differentiate.** With $f \\equiv 1$ the relation is $x^{2}g(x) = \\int_1^x\\left(t^{2} - t\\,g(t)\\right)dt$. Differentiating both sides:\n\n$$2x\\,g(x) + x^{2}g'(x) = x^{2} - x\\,g(x)$$\n\n$$x^{2}g' + 3x\\,g = x^{2} \\;\\Longrightarrow\\; g' + \\frac{3}{x}g = 1$$\n\n**Step 4 — solve the linear equation.**\n\n$$\\mu = e^{\\int 3/x\\,dx} = x^{3}, \\qquad \\frac{d}{dx}\\left(x^{3}g\\right) = x^{3}$$\n\n$$x^{3}g = \\frac{x^{4}}{4} + C$$\n\n**Step 5 — fit $g(1) = 0$.**\n\n$$0 = \\frac14 + C \\;\\Longrightarrow\\; C = -\\frac14, \\qquad g(x) = \\frac{x}{4} - \\frac{1}{4x^{3}}$$\n\n**Step 6 — evaluate.**\n\n$$g(2) = \\frac{2}{4} - \\frac{1}{4\\cdot 8} = \\frac12 - \\frac{1}{32} = \\frac{16-1}{32} = \\boxed{\\frac{15}{32}}$$\n\noption **(3)**.\n\n**Two traps.** The usual multiplicative functions $f(x) = x^{n}$ also satisfy $f(xy)=f(x)f(y)$ — but every one of them has $f(0) = 0$, so the stated condition rules them all out and leaves only the constant 1. And the initial condition is not given separately: it has to be extracted by setting $x = 1$ in the original relation.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q19",

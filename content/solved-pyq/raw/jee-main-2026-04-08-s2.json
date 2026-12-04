@@ -521,22 +521,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$x\\sqrt{1-x^{2}}\\,dy + \\left(y\\sqrt{1-x^{2}} - x\\cos^{-1}x\\right)dx = 0,\\qquad x \\in (0,1),$$\n\nwith $\\displaystyle\\lim_{x\\to 1^{-}} y(x) = 1$. Then $y\\!\\left(\\dfrac12\\right)$ equals:",
+   "options": [
+    "$3 - \\dfrac{\\pi}{\\sqrt3}$",
+    "$4 - \\sqrt3\\,\\pi$",
+    "$4 - \\dfrac{2\\pi}{\\sqrt3}$",
+    "$3 - \\dfrac{\\pi}{2\\sqrt3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$3 - \\dfrac{\\pi}{\\sqrt3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — put it in standard form.** Divide through by $x\\sqrt{1-x^{2}}\\,dx$:\n\n$$\\frac{dy}{dx} + \\frac{y}{x} = \\frac{\\cos^{-1}x}{\\sqrt{1-x^{2}}}$$\n\n**Step 2 — integrating factor.** $P = \\dfrac1x$, so $\\mu = e^{\\ln x} = x$ and\n\n$$\\frac{d}{dx}(xy) = \\frac{x\\cos^{-1}x}{\\sqrt{1-x^{2}}}$$\n\n(Equivalently: the original left side was already $d(xy)$ in disguise.)\n\n**Step 3 — integrate by the substitution $x = \\cos u$.** Then $u = \\cos^{-1}x$, $\\sqrt{1-x^{2}} = \\sin u$ and $dx = -\\sin u\\,du$:\n\n$$\\int\\frac{x\\cos^{-1}x}{\\sqrt{1-x^{2}}}\\,dx = \\int\\frac{\\cos u\\cdot u}{\\sin u}\\left(-\\sin u\\,du\\right) = -\\int u\\cos u\\,du$$\n\n$$= -\\left(u\\sin u + \\cos u\\right) = -\\left(\\cos^{-1}x\\,\\sqrt{1-x^{2}} + x\\right)$$\n\nSo\n\n$$xy = -\\cos^{-1}x\\,\\sqrt{1-x^{2}} - x + C$$\n\n**Step 4 — use the limit at $x \\to 1^{-}$.** As $x \\to 1^{-}$ both $\\cos^{-1}x \\to 0$ and $\\sqrt{1-x^{2}} \\to 0$, so the first term vanishes and $xy \\to -1 + C$. Since $y \\to 1$ and $x \\to 1$, the left side tends to 1:\n\n$$1 = -1 + C \\;\\Longrightarrow\\; C = 2$$\n\n**Step 5 — evaluate at $x = \\tfrac12$.** Here $\\cos^{-1}\\tfrac12 = \\dfrac{\\pi}{3}$ and $\\sqrt{1-\\tfrac14} = \\dfrac{\\sqrt3}{2}$:\n\n$$\\frac12\\,y = -\\frac{\\pi}{3}\\cdot\\frac{\\sqrt3}{2} - \\frac12 + 2 = \\frac32 - \\frac{\\pi\\sqrt3}{6}$$\n\n$$y\\!\\left(\\frac12\\right) = 3 - \\frac{\\pi\\sqrt3}{3} = \\boxed{3 - \\frac{\\pi}{\\sqrt3}}$$\n\noption **(1)**.\n\n**On the boundary condition.** The point $x = 1$ is not in the domain $(0,1)$ — that is why the condition is given as a one-sided limit rather than a value. The limit still determines $C$, because both $\\cos^{-1}x$ and $\\sqrt{1-x^2}$ are continuous up to the endpoint.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q18",

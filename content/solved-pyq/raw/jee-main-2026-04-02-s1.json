@@ -521,22 +521,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "separate-integrate-and-fix-the-constant",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the curve $y = f(x)$ passes through the point $(1, e)$ and satisfies the differential equation $dy = y\\,(2 + \\log_e x)\\,dx$, $x > 0$, then $f(e)$ is equal to:",
+   "options": [
+    "$e^{e}$",
+    "$e^{e^{2}}$",
+    "$e^{2e}$",
+    "$e^{2^{e}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$e^{2e}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — separate.**\n\n$$\\frac{dy}{y} = (2 + \\ln x)\\,dx$$\n\n**Step 2 — integrate both sides.** The only non-trivial piece is $\\int \\ln x\\,dx = x\\ln x - x$ (integrate by parts with $1$ as the second function):\n\n$$\\ln y = 2x + (x\\ln x - x) + C = x\\ln x + x + C$$\n\n**Step 3 — use the point $(1, e)$.** At $x = 1$, $y = e$:\n\n$$\\ln e = 1\\cdot\\ln 1 + 1 + C \\;\\Longrightarrow\\; 1 = 0 + 1 + C \\;\\Longrightarrow\\; C = 0$$\n\nSo the curve is\n\n$$\\ln y = x\\ln x + x, \\qquad\\text{i.e.}\\qquad y = x^{x}e^{x}$$\n\n**Step 4 — evaluate at $x = e$.**\n\n$$\\ln f(e) = e\\ln e + e = e + e = 2e$$\n\n$$f(e) = \\boxed{e^{2e}}$$\n\nwhich is option **(3)**.\n\n**A check that costs nothing.** Differentiate $y = x^x e^x$ logarithmically: $\\dfrac{y'}{y} = (\\ln x + 1) + 1 = 2 + \\ln x$, which is the equation we started from.\n\n**Don't confuse the last two options.** $e^{2e}$ and $e^{2^{e}}$ look alike but are far apart numerically — $2e \\approx 5.44$ against $2^{e} \\approx 6.58$. Read the exponent carefully.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q18",
@@ -613,22 +618,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "recognise-an-exact-derivative",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $y = y(x)$ be the solution curve of the differential equation\n\n$$(1 + \\sin x)\\frac{dy}{dx} + (y+1)\\cos x = 0,\\qquad y(0) = 0.$$\n\nIf the curve $y = y(x)$ passes through the point $\\left(\\alpha, -\\tfrac{1}{2}\\right)$, then a value of $\\alpha$ is:",
+   "options": [
+    "$\\dfrac{\\pi}{6}$",
+    "$\\dfrac{\\pi}{4}$",
+    "$\\dfrac{\\pi}{3}$",
+    "$\\dfrac{\\pi}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{\\pi}{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — spot the product rule.** Write $u = y+1$ and $v = 1 + \\sin x$. Then $v' = \\cos x$, and the left-hand side is exactly\n\n$$v\\,u' + u\\,v' = \\frac{d}{dx}\\Big[(y+1)(1+\\sin x)\\Big]$$\n\nSo the whole equation says that this product has zero derivative:\n\n$$(y+1)(1+\\sin x) = C$$\n\n**Step 2 — fix $C$ from $y(0) = 0$.**\n\n$$(0+1)(1 + \\sin 0) = 1 \\;\\Longrightarrow\\; C = 1$$\n\nThe solution curve is\n\n$$(y+1)(1+\\sin x) = 1$$\n\n**Step 3 — impose $y = -\\tfrac12$.**\n\n$$\\left(-\\frac12 + 1\\right)(1+\\sin\\alpha) = 1 \\;\\Longrightarrow\\; \\frac{1}{2}(1+\\sin\\alpha) = 1 \\;\\Longrightarrow\\; \\sin\\alpha = 1$$\n\n$$\\alpha = \\frac{\\pi}{2}$$\n\nwhich is option **(4)**.\n\n**If the product rule is not spotted.** Divide by $(1+\\sin x)(y+1)$ to separate:\n\n$$\\frac{dy}{y+1} = -\\frac{\\cos x}{1+\\sin x}\\,dx \\;\\Longrightarrow\\; \\ln|y+1| = -\\ln|1+\\sin x| + c$$\n\nwhich exponentiates back to the same relation. Spotting the exact derivative just saves two lines.\n\n**Note the boundary.** $\\sin\\alpha = 1$ forces $\\alpha$ to the single value $\\pi/2$ in $[0, \\pi]$ — the other three options all give $\\sin\\alpha < 1$ and so a value of $y$ strictly above $-\\tfrac12$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q21",

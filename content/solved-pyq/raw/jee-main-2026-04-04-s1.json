@@ -613,22 +613,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "separate-integrate-and-fix-the-constant",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$\\frac{dy}{dx} = (1 + x + x^{2})(1 - y + y^{2}),\\qquad y(0) = \\frac{1}{2}.$$\n\nThen $(2y(1) - 1)$ is equal to:",
+   "options": [
+    "$\\sqrt{3}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{6}\\right)$",
+    "$\\dfrac{\\sqrt{3}}{2}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{12}\\right)$",
+    "$\\sqrt{3}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{12}\\right)$",
+    "$\\dfrac{\\sqrt{3}}{2}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{6}\\right)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\sqrt{3}\\,\\tan\\!\\left(\\dfrac{11\\sqrt{3}}{12}\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — separate.** The right side is already a product of a function of $x$ and a function of $y$:\n\n$$\\frac{dy}{1 - y + y^{2}} = (1 + x + x^{2})\\,dx$$\n\n**Step 2 — complete the square on the left.**\n\n$$1 - y + y^{2} = \\left(y - \\frac12\\right)^{2} + \\frac34 = \\left(y-\\frac12\\right)^{2} + \\left(\\frac{\\sqrt3}{2}\\right)^{2}$$\n\nso, using $\\int\\frac{du}{u^2+a^2} = \\frac1a\\tan^{-1}\\frac{u}{a}$,\n\n$$\\int\\frac{dy}{1-y+y^{2}} = \\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{y - \\tfrac12}{\\tfrac{\\sqrt3}{2}}\\right) = \\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{2y-1}{\\sqrt3}\\right)$$\n\n**Step 3 — integrate the right side and fix $C$.**\n\n$$\\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{2y-1}{\\sqrt3}\\right) = x + \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + C$$\n\nAt $x = 0$, $y = \\tfrac12$, so $2y - 1 = 0$ and $\\tan^{-1}0 = 0$. Hence $C = 0$.\n\n**Step 4 — put $x = 1$.**\n\n$$\\frac{2}{\\sqrt3}\\tan^{-1}\\!\\left(\\frac{2y(1)-1}{\\sqrt3}\\right) = 1 + \\frac12 + \\frac13 = \\frac{11}{6}$$\n\n$$\\tan^{-1}\\!\\left(\\frac{2y(1)-1}{\\sqrt3}\\right) = \\frac{11}{6}\\cdot\\frac{\\sqrt3}{2} = \\frac{11\\sqrt3}{12}$$\n\n**Step 5 — unwrap.**\n\n$$2y(1) - 1 = \\boxed{\\sqrt{3}\\,\\tan\\!\\left(\\frac{11\\sqrt{3}}{12}\\right)}$$\n\noption **(3)**.\n\n**Where the two factors of 2 go.** The $\\frac{2}{\\sqrt3}$ in front of the arctangent moves across as $\\frac{\\sqrt3}{2}$, turning $\\frac{11}{6}$ into $\\frac{11\\sqrt3}{12}$; the $\\sqrt3$ inside the arctangent comes back out as the multiplier on the tangent. Every wrong option misplaces exactly one of these.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q21",

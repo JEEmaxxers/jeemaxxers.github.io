@@ -1,0 +1,160 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.differential-equations",
+ "chapterSlug": "differential-equations",
+ "chapterFullSlug": "mat-differential-equations",
+ "chapterName": "Differential Equations",
+ "unit": "Calculus",
+ "subtopic": "mat.differential-equations.homogeneous-and-exact",
+ "subtopicSlug": "homogeneous-and-exact",
+ "subtopicName": "Homogeneous and exact equations",
+ "patterns": [
+  {
+   "id": "homogeneous-substitution",
+   "name": "Homogeneous equation: substitute y = vx",
+   "approach_note": "If every term has the same total degree in $x$ and $y$ — or the equation can be written in terms of $y/x$ alone — put $y = vx$, so $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$. The $v$ terms cancel and what is left separates. When it is $x$ that appears on top, substitute $x = vy$ instead.",
+   "count": 2
+  },
+  {
+   "id": "recognise-an-exact-derivative",
+   "name": "Recognising an exact derivative",
+   "approach_note": "Before reaching for an integrating factor, check whether the whole left side is already the derivative of a product. $x\\,dy + y\\,dx = d(xy)$ is the one to look for; $f(x)\\,dy + f'(x)y\\,dx = d(f(x)\\,y)$ is the general version. The equation then integrates in a single step.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q20",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "recognise-an-exact-derivative",
+   "format": "single",
+   "question": "Let $y = y(x)$ be the solution curve of the differential equation\n\n$$(1 + \\sin x)\\frac{dy}{dx} + (y+1)\\cos x = 0,\\qquad y(0) = 0.$$\n\nIf the curve $y = y(x)$ passes through the point $\\left(\\alpha, -\\tfrac{1}{2}\\right)$, then a value of $\\alpha$ is:",
+   "options": [
+    "$\\dfrac{\\pi}{6}$",
+    "$\\dfrac{\\pi}{4}$",
+    "$\\dfrac{\\pi}{3}$",
+    "$\\dfrac{\\pi}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{\\pi}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — spot the product rule.** Write $u = y+1$ and $v = 1 + \\sin x$. Then $v' = \\cos x$, and the left-hand side is exactly\n\n$$v\\,u' + u\\,v' = \\frac{d}{dx}\\Big[(y+1)(1+\\sin x)\\Big]$$\n\nSo the whole equation says that this product has zero derivative:\n\n$$(y+1)(1+\\sin x) = C$$\n\n**Step 2 — fix $C$ from $y(0) = 0$.**\n\n$$(0+1)(1 + \\sin 0) = 1 \\;\\Longrightarrow\\; C = 1$$\n\nThe solution curve is\n\n$$(y+1)(1+\\sin x) = 1$$\n\n**Step 3 — impose $y = -\\tfrac12$.**\n\n$$\\left(-\\frac12 + 1\\right)(1+\\sin\\alpha) = 1 \\;\\Longrightarrow\\; \\frac{1}{2}(1+\\sin\\alpha) = 1 \\;\\Longrightarrow\\; \\sin\\alpha = 1$$\n\n$$\\alpha = \\frac{\\pi}{2}$$\n\nwhich is option **(4)**.\n\n**If the product rule is not spotted.** Divide by $(1+\\sin x)(y+1)$ to separate:\n\n$$\\frac{dy}{y+1} = -\\frac{\\cos x}{1+\\sin x}\\,dx \\;\\Longrightarrow\\; \\ln|y+1| = -\\ln|1+\\sin x| + c$$\n\nwhich exponentiates back to the same relation. Spotting the exact derivative just saves two lines.\n\n**Note the boundary.** $\\sin\\alpha = 1$ forces $\\alpha$ to the single value $\\pi/2$ in $[0, \\pi]$ — the other three options all give $\\sin\\alpha < 1$ and so a value of $y$ strictly above $-\\tfrac12$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q20",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "homogeneous-substitution",
+   "format": "single",
+   "question": "Let $x = x(y)$ be the solution of the differential equation\n\n$$2y^{2}\\frac{dx}{dy} - 2xy + x^{2} = 0,\\qquad y > 1,\\quad x(e) = e.$$\n\nThen $x(e^{2})$ is equal to:",
+   "options": [
+    "$\\dfrac{3}{2}e^{2}$",
+    "$\\dfrac{2}{3}e^{2}$",
+    "$e^{2}$",
+    "$2e^{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{2}{3}e^{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — check the degrees.** Every term — $y^2\\frac{dx}{dy}$, $xy$ and $x^2$ — has total degree 2 in $x$ and $y$, so the equation is **homogeneous**. Since $x$ is the dependent variable here, substitute\n\n$$x = vy, \\qquad \\frac{dx}{dy} = v + y\\frac{dv}{dy}$$\n\n**Step 2 — substitute and simplify.**\n\n$$2y^{2}\\left(v + y\\frac{dv}{dy}\\right) - 2(vy)y + (vy)^{2} = 0$$\n\n$$2y^{2}v + 2y^{3}\\frac{dv}{dy} - 2vy^{2} + v^{2}y^{2} = 0$$\n\nThe first and third terms cancel. Dividing by $y^{2}$:\n\n$$2y\\frac{dv}{dy} + v^{2} = 0$$\n\n**Step 3 — separate and integrate.**\n\n$$\\frac{2\\,dv}{v^{2}} = -\\frac{dy}{y} \\;\\Longrightarrow\\; -\\frac{2}{v} = -\\ln y + c \\;\\Longrightarrow\\; \\frac{2}{v} = \\ln y + C$$\n\nAnd since $v = x/y$,\n\n$$\\frac{2y}{x} = \\ln y + C$$\n\n**Step 4 — use $x(e) = e$.** At $y = e$, $x = e$:\n\n$$\\frac{2e}{e} = \\ln e + C \\;\\Longrightarrow\\; 2 = 1 + C \\;\\Longrightarrow\\; C = 1$$\n\n$$\\frac{2y}{x} = \\ln y + 1$$\n\n**Step 5 — evaluate at $y = e^{2}$.**\n\n$$\\frac{2e^{2}}{x} = 2 + 1 = 3 \\;\\Longrightarrow\\; x = \\boxed{\\frac{2}{3}e^{2}}$$\n\noption **(2)**.\n\n**Why $x = vy$ and not $y = vx$.** The equation is given as $\\frac{dx}{dy}$, so $y$ is the independent variable. Substituting the other way round would still work in principle but would leave $\\frac{dy}{dx}$ to invert first — more algebra for the same answer.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "homogeneous-substitution",
+   "format": "numerical",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$x\\sin\\!\\left(\\frac{y}{x}\\right)dy = \\left(y\\sin\\!\\left(\\frac{y}{x}\\right) - x\\right)dx, \\qquad y(1) = \\frac{\\pi}{2},$$\n\nand let $\\alpha = \\cos\\!\\left(\\dfrac{y\\left(e^{12}\\right)}{e^{12}}\\right)$. Then the number of integral values of $p$ for which the equation\n\n$$x^{2} + y^{2} - 2px + 2py + \\alpha + 2 = 0$$\n\nrepresents a circle of radius $r \\le 6$, is \\_\\_\\_\\_\\_\\_.",
+   "options": [],
+   "answer": {
+    "kind": "bonus",
+    "text": "Bonus — marks awarded to all candidates"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the equation is homogeneous.** Every term is degree 1 once $\\sin(y/x)$ is treated as a function of $y/x$, so put\n\n$$y = vx, \\qquad dy = v\\,dx + x\\,dv$$\n\n**Step 2 — substitute.**\n\n$$x\\sin v\\,(v\\,dx + x\\,dv) = (vx\\sin v - x)\\,dx$$\n\n$$vx\\sin v\\,dx + x^{2}\\sin v\\,dv = vx\\sin v\\,dx - x\\,dx$$\n\nThe $vx\\sin v\\,dx$ terms cancel, leaving\n\n$$x^{2}\\sin v\\,dv = -x\\,dx \\;\\Longrightarrow\\; \\sin v\\,dv = -\\frac{dx}{x}$$\n\n**Step 3 — integrate.**\n\n$$-\\cos v = -\\ln x + c \\;\\Longrightarrow\\; \\cos\\!\\left(\\frac{y}{x}\\right) = \\ln x + C$$\n\n**Step 4 — use $y(1) = \\pi/2$.** At $x = 1$, $y/x = \\pi/2$ and $\\cos(\\pi/2) = 0$, while $\\ln 1 = 0$. So $C = 0$ and the solution is\n\n$$\\cos\\!\\left(\\frac{y}{x}\\right) = \\ln x$$\n\n**Step 5 — why the question breaks down.** The quantity asked for is\n\n$$\\alpha = \\cos\\!\\left(\\frac{y\\left(e^{12}\\right)}{e^{12}}\\right) = \\ln e^{12} = 12$$\n\nBut a cosine can never exceed 1. There is no real solution curve passing through $x = e^{12}$ at all — the relation $\\cos(y/x) = \\ln x$ only defines $y$ while $|\\ln x| \\le 1$, that is for $x \\in [e^{-1}, e]$. The point $x = e^{12}$ lies far outside the domain of the solution.\n\n**Step 6 — the consequence.** With $\\alpha$ undefined, the circle condition\n\n$$x^{2}+y^{2}-2px+2py+\\alpha+2 = 0, \\qquad r = \\sqrt{2p^{2} - \\alpha - 2} \\le 6$$\n\nhas no determinate answer. The official key records the question as a **bonus**, with marks awarded to every candidate.\n\n**What it was probably meant to be.** Had the exponent been small enough to keep $\\ln x$ within $[-1,1]$, $\\alpha$ would have been a number in that range and the last step would have been the routine one: $r^{2} = 2p^{2} - \\alpha - 2 \\le 36$ with $r^2>0$, giving a finite band of integers $p$.",
+   "svg": null,
+   "status": "published",
+   "notes": "Marked **bonus** in the official NTA key. The differential equation forces $\\cos(y/x) = \\ln x$, so at $x = e^{12}$ it demands $\\cos(y/e^{12}) = 12$, which no real $y$ satisfies — $\\alpha$ does not exist and the second half of the question cannot be answered."
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "recognise-an-exact-derivative",
+   "format": "numerical",
+   "question": "Let $y = y(x)$ be the solution of the differential equation\n\n$$\\left(x^{2} - x\\sqrt{x^{2}-1}\\right)dy + \\left(y\\left(x - \\sqrt{x^{2}-1}\\right) - x\\right)dx = 0,\\qquad x \\ge 1.$$\n\nIf $y(1) = 1$, then the greatest integer less than $y\\!\\left(\\sqrt{5}\\right)$ is \\_\\_\\_\\_\\_\\_.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — factor out the common bracket.** Write $u = x - \\sqrt{x^{2}-1}$. Then $x^{2} - x\\sqrt{x^{2}-1} = x\\,u$, and the equation reads\n\n$$x\\,u\\,dy + \\left(y\\,u - x\\right)dx = 0$$\n\nDividing by $u$:\n\n$$x\\,dy + y\\,dx = \\frac{x}{u}\\,dx$$\n\n**Step 2 — recognise the left side.** $x\\,dy + y\\,dx = d(xy)$ exactly. So the whole equation is\n\n$$d(xy) = \\frac{x}{x - \\sqrt{x^{2}-1}}\\,dx$$\n\n**Step 3 — rationalise the right side.** Multiply above and below by $x + \\sqrt{x^{2}-1}$; the denominator becomes $x^{2}-(x^{2}-1) = 1$:\n\n$$\\frac{x}{x-\\sqrt{x^{2}-1}} = x\\left(x + \\sqrt{x^{2}-1}\\right) = x^{2} + x\\sqrt{x^{2}-1}$$\n\n**Step 4 — integrate.** The second piece integrates by the substitution $w = x^{2}-1$, $dw = 2x\\,dx$:\n\n$$xy = \\frac{x^{3}}{3} + \\frac{1}{3}\\left(x^{2}-1\\right)^{3/2} + C$$\n\n**Step 5 — use $y(1) = 1$.** At $x = 1$ the middle term vanishes:\n\n$$1 = \\frac{1}{3} + 0 + C \\;\\Longrightarrow\\; C = \\frac{2}{3}$$\n\n**Step 6 — evaluate at $x = \\sqrt5$.** Here $x^{2}-1 = 4$, so $\\left(x^{2}-1\\right)^{3/2} = 8$, and $x^{3} = 5\\sqrt5$:\n\n$$\\sqrt5\\,y = \\frac{5\\sqrt5}{3} + \\frac{8}{3} + \\frac{2}{3} = \\frac{5\\sqrt5 + 10}{3}$$\n\n$$y\\!\\left(\\sqrt5\\right) = \\frac{5\\sqrt5 + 10}{3\\sqrt5} = \\frac{5 + 2\\sqrt5}{3}$$\n\n**Step 7 — take the greatest integer.** With $\\sqrt5 \\approx 2.236$,\n\n$$y\\!\\left(\\sqrt5\\right) \\approx \\frac{5 + 4.472}{3} = \\frac{9.472}{3} \\approx 3.157$$\n\n$$\\left\\lfloor y\\!\\left(\\sqrt5\\right)\\right\\rfloor = \\boxed{3}$$\n\n**The move that unlocks it.** Dividing by the bracket $x - \\sqrt{x^{2}-1}$ is what exposes $d(xy)$; rationalising afterwards turns an awkward quotient into two elementary integrals.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
