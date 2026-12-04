@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 401,
+   "count": 411,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 100,
+     "count": 110,
      "units": [
       {
        "name": "General & Mechanics",
@@ -84,6 +84,87 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.fluids",
+         "slug": "fluids",
+         "fullSlug": "phy-fluids",
+         "name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "phy.fluids.surface-tension-and-energy",
+           "slug": "surface-tension-and-energy",
+           "name": "Surface tension and surface energy",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "energy-when-a-drop-splits-or-merges",
+             "name": "Energy when a drop splits or merges",
+             "count": 2
+            },
+            {
+             "id": "work-to-blow-up-a-soap-bubble",
+             "name": "Work done in expanding a soap bubble",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.fluids.flow-continuity-and-bernoulli",
+           "slug": "flow-continuity-and-bernoulli",
+           "name": "Fluid flow: continuity and Bernoulli",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "continuity-through-several-outlets",
+             "name": "Continuity through several outlets",
+             "count": 1
+            },
+            {
+             "id": "bernoulli-pressure-difference-in-a-horizontal-tube",
+             "name": "Pressure difference in a horizontal tube",
+             "count": 1
+            },
+            {
+             "id": "range-of-a-jet-from-a-hole",
+             "name": "Range of a jet from a hole in a tank",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.fluids.viscosity-and-terminal-velocity",
+           "slug": "viscosity-and-terminal-velocity",
+           "name": "Viscosity and terminal velocity",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "viscosity-from-a-rising-bubble",
+             "name": "Viscosity from a rising bubble",
+             "count": 1
+            },
+            {
+             "id": "terminal-velocity-when-a-drop-splits",
+             "name": "Terminal velocity when a drop splits",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.fluids.buoyancy-and-pressure",
+           "slug": "buoyancy-and-pressure",
+           "name": "Buoyancy and fluid pressure",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "extra-load-on-a-floating-body",
+             "name": "Extra load on a floating body",
              "count": 1
             }
            ]
@@ -2743,10 +2824,10 @@
   }
  },
  "totals": {
-  "published": 401,
+  "published": 411,
   "held": 2,
-  "notTranscribed": 272,
-  "subtopics": 128,
-  "patterns": 269
+  "notTranscribed": 262,
+  "subtopics": 132,
+  "patterns": 277
  }
 }

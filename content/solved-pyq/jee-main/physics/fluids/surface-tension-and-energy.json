@@ -1,0 +1,166 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.fluids",
+ "chapterSlug": "fluids",
+ "chapterFullSlug": "phy-fluids",
+ "chapterName": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.fluids.surface-tension-and-energy",
+ "subtopicSlug": "surface-tension-and-energy",
+ "subtopicName": "Surface tension and surface energy",
+ "patterns": [
+  {
+   "id": "energy-when-a-drop-splits-or-merges",
+   "name": "Energy when a drop splits or merges",
+   "approach_note": "Volume is conserved, so $n$ droplets of radius $r$ from one drop of radius $R$ means $nr^3=R^3$, i.e. $r=\\dfrac{R}{n^{1/3}}$. Surface energy is $T\\times(\\text{area})$, so the change is $T\\,4\\pi\\left(nr^2-R^2\\right)=4\\pi R^2T\\left(n^{1/3}-1\\right)$. Splitting **costs** energy, merging **releases** it.",
+   "count": 2
+  },
+  {
+   "id": "work-to-blow-up-a-soap-bubble",
+   "name": "Work done in expanding a soap bubble",
+   "approach_note": "A soap bubble has **two** surfaces, inner and outer, so its area is $2\\times4\\pi r^2$ and the work is $W=8\\pi T\\left(r_2^2-r_1^2\\right)$. Forgetting the factor of $2$, or using diameters where the formula wants radii, accounts for most of the wrong options.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.surface-tension-and-energy",
+   "pattern_id": "work-to-blow-up-a-soap-bubble",
+   "format": "single",
+   "question": "The surface tension of a soap bubble is $0.03$ N/m. The work done in increasing the diameter of bubble from $2$ cm to $6$ cm is $\\alpha\\pi\\times10^{-4}$ J. The value of $\\alpha$ is ________. (Take $\\pi=3.14$)",
+   "options": [
+    "$0.86$",
+    "$0.64$",
+    "$1.92$",
+    "$7.68$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$1.92$"
+   },
+   "answer_source": "official",
+   "solution": "**A soap bubble has two surfaces.**\n\n$$W=T\\,\\Delta A=T\\cdot2\\cdot4\\pi\\left(r_2^{2}-r_1^{2}\\right)=8\\pi T\\left(r_2^{2}-r_1^{2}\\right).$$\n\n**Convert diameters to radii.**\n\n$$r_1=1\\ \\mathrm{cm}=10^{-2}\\ \\mathrm m,\\qquad r_2=3\\ \\mathrm{cm}=3\\times10^{-2}\\ \\mathrm m,$$\n\n$$r_2^{2}-r_1^{2}=\\left(9-1\\right)\\times10^{-4}=8\\times10^{-4}\\ \\mathrm{m^2}.$$\n\n**Substitute.**\n\n$$W=8\\pi\\times0.03\\times8\\times10^{-4}=1.92\\,\\pi\\times10^{-4}\\ \\mathrm J.$$\n\n$$\\alpha=1.92.$$\n\nUsing the diameters directly instead of the radii would give exactly $4$ times this — which is option 4.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q45",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 45,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.surface-tension-and-energy",
+   "pattern_id": "energy-when-a-drop-splits-or-merges",
+   "format": "single",
+   "question": "A liquid drop of diameter $2$ mm breaks into $512$ droplets. The change in surface energy is $\\alpha\\times10^{-6}$ J. The value of $\\alpha$ is ________. (Take surface tension of liquid $=0.08$ N/m)",
+   "options": [
+    "$10$",
+    "$7$",
+    "$8$",
+    "$11$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$7$"
+   },
+   "answer_source": "official",
+   "solution": "**Radius of each droplet from volume conservation.**\n\nThe parent drop has $R=1$ mm $=10^{-3}$ m. Splitting into $n=512$ droplets:\n\n$$\\frac43\\pi R^{3}=512\\cdot\\frac43\\pi r^{3}\\quad\\Longrightarrow\\quad r=\\frac{R}{512^{1/3}}=\\frac{R}{8}.$$\n\n**Change in surface area.**\n\n$$\\Delta A=512\\left(4\\pi r^{2}\\right)-4\\pi R^{2}=4\\pi R^{2}\\left(\\frac{512}{64}-1\\right)=4\\pi R^{2}(8-1)=28\\pi R^{2}.$$\n\nIn general the bracket is $n^{1/3}-1$, here $8-1=7$.\n\n**Energy.**\n\n$$\\Delta E=T\\,\\Delta A=0.08\\times28\\pi\\times\\left(10^{-3}\\right)^{2}=0.08\\times28\\times3.1416\\times10^{-6},$$\n\n$$\\Delta E\\approx7.04\\times10^{-6}\\ \\mathrm J\\quad\\Longrightarrow\\quad\\alpha\\approx7.$$\n\nThe energy is **absorbed**, not released — breaking a drop up creates new surface, and surface costs energy.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.surface-tension-and-energy",
+   "pattern_id": "work-to-blow-up-a-soap-bubble",
+   "format": "numerical",
+   "question": "The surface tension of a soap solution is $3.5\\times10^{-2}$ N/m. The work required to increase the radius of a soap bubble from $1$ cm to $2$ cm is $\\alpha\\times10^{-6}$ J. The value of $\\alpha$ is ________.\n\n$(\\pi=22/7)$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 264,
+    "text": "264"
+   },
+   "answer_source": "official",
+   "solution": "**Two surfaces again.**\n\n$$W=8\\pi T\\left(r_2^{2}-r_1^{2}\\right).$$\n\nThis time the question gives radii directly, so no halving is needed.\n\n**Numbers.**\n\n$$r_2^{2}-r_1^{2}=\\left(4-1\\right)\\times10^{-4}=3\\times10^{-4}\\ \\mathrm{m^2}.$$\n\n$$W=8\\times\\frac{22}{7}\\times\\left(3.5\\times10^{-2}\\right)\\times\\left(3\\times10^{-4}\\right).$$\n\nTaking it in order: $8\\times\\dfrac{22}{7}\\times3.5\\times10^{-2}=\\dfrac{176}{7}\\times3.5\\times10^{-2}=0.88$; then $0.88\\times3\\times10^{-4}=2.64\\times10^{-4}$ J.\n\n**Match the given form.**\n\n$$W=2.64\\times10^{-4}\\ \\mathrm J=264\\times10^{-6}\\ \\mathrm J\\quad\\Longrightarrow\\quad\\alpha=264.$$\n\nThe $\\pi=22/7$ is given because $7$ divides the $3.5$ cleanly — a hint that the arithmetic is meant to come out exact.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.surface-tension-and-energy",
+   "pattern_id": "energy-when-a-drop-splits-or-merges",
+   "format": "single",
+   "question": "Eight mercury drops, each of radius $r$, coalesce to form a bigger drop. The surface energy released in this process is ________. ($S$ is the surface tension of mercury).",
+   "options": [
+    "$8\\pi r^{2}S$",
+    "$16\\pi r^{2}S$",
+    "$64\\pi r^{2}S$",
+    "$4\\pi r^{2}S$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$16\\pi r^{2}S$"
+   },
+   "answer_source": "official",
+   "solution": "**Radius of the big drop.**\n\nVolume is conserved:\n\n$$8\\cdot\\frac43\\pi r^{3}=\\frac43\\pi R^{3}\\quad\\Longrightarrow\\quad R^{3}=8r^{3}\\quad\\Longrightarrow\\quad R=2r.$$\n\n**Areas before and after.**\n\n$$A_{\\text{before}}=8\\times4\\pi r^{2}=32\\pi r^{2},\\qquad A_{\\text{after}}=4\\pi R^{2}=4\\pi\\left(2r\\right)^{2}=16\\pi r^{2}.$$\n\n**Energy released.**\n\nThe surface area halves, so energy is given out:\n\n$$\\Delta E=S\\left(A_{\\text{before}}-A_{\\text{after}}\\right)=S\\left(32\\pi r^{2}-16\\pi r^{2}\\right)=16\\pi r^{2}S.$$\n\nThis released energy is what makes coalescing drops warm up slightly — the mirror image of the previous pattern, where splitting a drop had to be paid for.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

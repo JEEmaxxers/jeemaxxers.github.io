@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.fluids",
+ "chapterSlug": "fluids",
+ "chapterFullSlug": "phy-fluids",
+ "chapterName": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.fluids.buoyancy-and-pressure",
+ "subtopicSlug": "buoyancy-and-pressure",
+ "subtopicName": "Buoyancy and fluid pressure",
+ "patterns": [
+  {
+   "id": "extra-load-on-a-floating-body",
+   "name": "Extra load on a floating body",
+   "approach_note": "A floating body displaces its own weight. Adding a load sinks it further, and the **extra** displaced volume alone supports the **extra** weight: $m_{\\text{load}}=\\rho_{\\text{liquid}}\\,A\\,\\Delta h$. The density of the body and how deep it floated to begin with never enter the calculation.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q50",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.buoyancy-and-pressure",
+   "pattern_id": "extra-load-on-a-floating-body",
+   "format": "numerical",
+   "question": "A tub is filled with water and a wooden cube $10$ cm $\\times$ $10$ cm $\\times$ $10$ cm is placed in the water. The wooden cube is found to float on the water with a part of it submerged in water. When a metal coin is placed on the wooden cube, the submerged part is increased by $3.87$ cm. The mass of the metal coin is ________ gram.\n\n(Take water density as $1\\ \\mathrm{g/cm^3}$ and density of wood as $0.4\\ \\mathrm{g/cm^3}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 387,
+    "text": "387"
+   },
+   "answer_source": "official",
+   "solution": "**Only the extra displacement matters.**\n\nBefore the coin, the cube already floats in equilibrium — its weight is exactly balanced by the upthrust from the part already submerged. Adding the coin must therefore be balanced by the **extra** upthrust alone:\n\n$$m_{\\text{coin}}\\,g=\\rho_w\\,\\Delta V\\,g.$$\n\n**Extra submerged volume.**\n\nThe cross-section is $10\\times10=100\\ \\mathrm{cm^2}$ and it sinks a further $3.87$ cm:\n\n$$\\Delta V=100\\times3.87=387\\ \\mathrm{cm^3}.$$\n\n**Mass of the coin.**\n\n$$m_{\\text{coin}}=\\rho_w\\,\\Delta V=1\\times387=387\\ \\mathrm g.$$\n\nThe density of the wood is a decoy — it only tells you how deep the cube floated to begin with ($4$ cm), which the question never asks for.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

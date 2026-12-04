@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.fluids",
+ "chapterSlug": "fluids",
+ "chapterFullSlug": "phy-fluids",
+ "chapterName": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.fluids.viscosity-and-terminal-velocity",
+ "subtopicSlug": "viscosity-and-terminal-velocity",
+ "subtopicName": "Viscosity and terminal velocity",
+ "patterns": [
+  {
+   "id": "viscosity-from-a-rising-bubble",
+   "name": "Viscosity from a rising bubble",
+   "approach_note": "At steady speed the net force is zero. For a gas bubble the weight is negligible, so upthrust balances drag: $\\tfrac43\\pi r^3\\rho g=6\\pi\\eta rv$, giving $\\eta=\\dfrac{2r^2\\rho g}{9v}$. Finish by converting: $1\\ \\mathrm{Pa\\,s}=10$ poise.",
+   "count": 1
+  },
+  {
+   "id": "terminal-velocity-when-a-drop-splits",
+   "name": "Terminal velocity when a drop splits",
+   "approach_note": "Terminal velocity goes as the square of the radius, $v_t=\\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$, so $v_t\\propto r^2$. Combine with volume conservation, $r=\\dfrac{R}{n^{1/3}}$, to get $\\dfrac{v_{\\text{big}}}{v_{\\text{small}}}=n^{2/3}$ — everything else cancels.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q35",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.viscosity-and-terminal-velocity",
+   "pattern_id": "viscosity-from-a-rising-bubble",
+   "format": "single",
+   "question": "If an air bubble of diameter $2$ mm rises steadily through a liquid of density $2000\\ \\mathrm{kg/m^3}$ at a rate of $0.5$ cm/s, then the coefficient of viscosity of liquid is ________ Poise. (Take $g=10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$0.88$",
+    "$8.8$",
+    "$88.8$",
+    "$0.088$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$8.8$"
+   },
+   "answer_source": "official",
+   "solution": "**Force balance at steady speed.**\n\n\"Rises steadily\" means zero acceleration. For an air bubble the weight of the air inside is negligible, so\n\n$$\\underbrace{\\frac43\\pi r^{3}\\rho g}_{\\text{upthrust}}=\\underbrace{6\\pi\\eta rv}_{\\text{Stokes drag}}.$$\n\n**Solve for $\\eta$.**\n\n$$\\eta=\\frac{2r^{2}\\rho g}{9v}.$$\n\n**Substitute, in SI.**\n\n$r=1\\ \\mathrm{mm}=10^{-3}$ m, $\\rho=2000\\ \\mathrm{kg/m^3}$, $g=10$, $v=0.5\\ \\mathrm{cm/s}=5\\times10^{-3}$ m/s:\n\n$$\\eta=\\frac{2\\left(10^{-6}\\right)(2000)(10)}{9\\left(5\\times10^{-3}\\right)}=\\frac{0.04}{0.045}=0.889\\ \\mathrm{Pa\\,s}.$$\n\n**Convert to poise.**\n\n$$1\\ \\mathrm{Pa\\,s}=10\\ \\text{poise}\\quad\\Longrightarrow\\quad\\eta=8.89\\approx8.8\\ \\text{poise}.$$\n\nThe conversion at the end is the whole point of the four options, which differ only by factors of ten.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.viscosity-and-terminal-velocity",
+   "pattern_id": "terminal-velocity-when-a-drop-splits",
+   "format": "single",
+   "question": "A spherical liquid drop of radius $R$ acquires the terminal velocity $v_1$ when falls through a gas of viscosity $\\eta$. Now the drop is broken into $64$ identical droplets and each droplet acquires terminal velocity $v_2$ falling through the same gas. The ratio of terminal velocities $v_1/v_2$ is ________.",
+   "options": [
+    "$4$",
+    "$0.25$",
+    "$32$",
+    "$16$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$16$"
+   },
+   "answer_source": "official",
+   "solution": "**Terminal velocity depends on the square of the radius.**\n\nBalancing weight against buoyancy and Stokes drag,\n\n$$v_t=\\frac{2r^{2}\\left(\\rho-\\sigma\\right)g}{9\\eta}\\quad\\Longrightarrow\\quad v_t\\propto r^{2},$$\n\nsince the densities, $g$ and $\\eta$ are all unchanged.\n\n**Radius of each droplet.**\n\n$$64\\cdot\\frac43\\pi r^{3}=\\frac43\\pi R^{3}\\quad\\Longrightarrow\\quad r=\\frac{R}{4}.$$\n\n**Ratio.**\n\n$$\\frac{v_1}{v_2}=\\frac{R^{2}}{r^{2}}=\\frac{R^{2}}{\\left(R/4\\right)^{2}}=16.$$\n\nIn general the ratio is $n^{2/3}$, here $64^{2/3}=16$. Answering $4$ would be using $n^{1/3}$ — the radius ratio rather than the velocity ratio.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

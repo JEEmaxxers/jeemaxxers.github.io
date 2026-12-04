@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.fluids",
+ "chapterSlug": "fluids",
+ "chapterFullSlug": "phy-fluids",
+ "chapterName": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.fluids.flow-continuity-and-bernoulli",
+ "subtopicSlug": "flow-continuity-and-bernoulli",
+ "subtopicName": "Fluid flow: continuity and Bernoulli",
+ "patterns": [
+  {
+   "id": "continuity-through-several-outlets",
+   "name": "Continuity through several outlets",
+   "approach_note": "Volume flow rate is conserved: $A_1v_1=\\left(nA_2\\right)v_2$ when the stream splits into $n$ identical holes. The only real work is converting areas — $\\mathrm{cm^2}=10^{-4}\\ \\mathrm{m^2}$ and $\\mathrm{mm^2}=10^{-6}\\ \\mathrm{m^2}$ — and remembering to multiply the small area by how many holes there are.",
+   "count": 1
+  },
+  {
+   "id": "bernoulli-pressure-difference-in-a-horizontal-tube",
+   "name": "Pressure difference in a horizontal tube",
+   "approach_note": "At the same height Bernoulli's equation reduces to $P+\\tfrac12\\rho v^2=\\text{constant}$, so $\\Delta P=\\tfrac12\\rho\\left(v_2^2-v_1^2\\right)$. Get the second speed from continuity first. Where the tube is narrower the liquid is faster and the pressure is **lower**.",
+   "count": 1
+  },
+  {
+   "id": "range-of-a-jet-from-a-hole",
+   "name": "Range of a jet from a hole in a tank",
+   "approach_note": "Torricelli gives the efflux speed $v=\\sqrt{2gh_1}$ with $h_1$ the depth of the hole below the free surface. The jet is then a horizontal projectile falling a height $h_2$ to the ground, so $R=v\\sqrt{\\dfrac{2h_2}{g}}=2\\sqrt{h_1h_2}$. The two heights are different things — read carefully which is measured from where.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q32",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.flow-continuity-and-bernoulli",
+   "pattern_id": "continuity-through-several-outlets",
+   "format": "single",
+   "question": "A water spray gun is attached to a hose of cross sectional area $30\\ \\mathrm{cm^2}$. The gun comprises of $10$ perforations each of cross sectional area of $15\\ \\mathrm{mm^2}$. If the water flows in the hose with the speed of $50$ cm/s, calculate the speed at which the water flows out from each perforation. (Neglect any edge effects)",
+   "options": [
+    "$100$ m/s",
+    "$10$ m/s",
+    "$1000$ m/s",
+    "$15\\times10^{2}$ m/s"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$10$ m/s"
+   },
+   "answer_source": "official",
+   "solution": "**Equation of continuity.**\n\nAll the water entering the hose leaves through the ten holes, so\n\n$$A_{\\text{hose}}\\,v_{\\text{hose}}=\\left(10\\,A_{\\text{hole}}\\right)v_{\\text{hole}}.$$\n\n**Convert the areas carefully.**\n\n$$A_{\\text{hose}}=30\\ \\mathrm{cm^2}=30\\times10^{-4}=3\\times10^{-3}\\ \\mathrm{m^2},$$\n\n$$A_{\\text{hole}}=15\\ \\mathrm{mm^2}=15\\times10^{-6}\\ \\mathrm{m^2}\\quad\\Longrightarrow\\quad 10A_{\\text{hole}}=1.5\\times10^{-4}\\ \\mathrm{m^2}.$$\n\n**Volume flow rate.**\n\nWith $v_{\\text{hose}}=50\\ \\mathrm{cm/s}=0.5$ m/s,\n\n$$Q=3\\times10^{-3}\\times0.5=1.5\\times10^{-3}\\ \\mathrm{m^3/s}.$$\n\n**Speed at each hole.**\n\n$$v_{\\text{hole}}=\\frac{1.5\\times10^{-3}}{1.5\\times10^{-4}}=10\\ \\mathrm{m/s}.$$\n\nLeaving out the factor of $10$ for the number of holes would give $100$ m/s — option 1, and the trap.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.flow-continuity-and-bernoulli",
+   "pattern_id": "range-of-a-jet-from-a-hole",
+   "format": "single",
+   "question": "A cylindrical vessel of $40$ cm radius is completely filled with water and its capacity is $528\\ \\mathrm{dm^3}$ (dm : decimeter). The vessel is placed on a solid block of exactly same height as vessel. If a small hole is made at $70$ cm below the top of water level, then horizontal range of water falling on the ground in the beginning is ________ cm.",
+   "options": [
+    "$120\\sqrt2$",
+    "$140\\sqrt2$",
+    "$140\\sqrt3$",
+    "$120\\sqrt3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$140\\sqrt2$"
+   },
+   "answer_source": "official",
+   "solution": "**Height of the vessel.**\n\n$$V=\\pi R^{2}H,\\qquad V=528\\ \\mathrm{dm^3}=528000\\ \\mathrm{cm^3},\\quad R=40\\ \\mathrm{cm}.$$\n\n$$H=\\frac{528000}{\\pi\\times1600}=\\frac{528000}{\\frac{22}{7}\\times1600}=\\frac{528000\\times7}{35200}=105\\ \\mathrm{cm}.$$\n\n**Locate the hole.**\n\nThe vessel is full, so the water surface is at the top. The hole is $70$ cm below it, i.e. $105-70=35$ cm above the base of the vessel. The vessel stands on a block of the same height $105$ cm, so above the **ground** the hole is at\n\n$$h_2=35+105=140\\ \\mathrm{cm}.$$\n\nThe depth of the hole below the water surface is $h_1=70$ cm.\n\n**Efflux speed and flight time.**\n\n$$v=\\sqrt{2gh_1},\\qquad t=\\sqrt{\\frac{2h_2}{g}}.$$\n\n**Range.**\n\n$$R_{\\text{jet}}=vt=\\sqrt{2gh_1}\\sqrt{\\frac{2h_2}{g}}=2\\sqrt{h_1h_2}=2\\sqrt{70\\times140}=2\\sqrt{9800}.$$\n\n$$2\\sqrt{9800}=2\\times70\\sqrt2=140\\sqrt2\\ \\mathrm{cm}.$$\n\nThe two heights are measured from different places — $h_1$ down from the water surface, $h_2$ up from the ground — and swapping them is the mistake the other options are waiting for.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.fluids",
+   "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
+   "subtopic": "phy.fluids.flow-continuity-and-bernoulli",
+   "pattern_id": "bernoulli-pressure-difference-in-a-horizontal-tube",
+   "format": "single",
+   "question": "A liquid of density $600\\ \\mathrm{kg/m^3}$ flowing steadily in a tube of varying cross-section. The cross-section at a point $A$ is $1.0\\ \\mathrm{cm^2}$ and that at $B$ is $20\\ \\mathrm{mm^2}$. Both the points $A$ and $B$ are in same horizontal plane, the speed of the liquid at $A$ is $10$ cm/s. The difference in pressures at $A$ and $B$ points is ________ Pa.",
+   "options": [
+    "$18$",
+    "$144$",
+    "$36$",
+    "$72$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$72$"
+   },
+   "answer_source": "official",
+   "solution": "**Speed at $B$ from continuity.**\n\n$$A_A=1.0\\ \\mathrm{cm^2}=10^{-4}\\ \\mathrm{m^2},\\qquad A_B=20\\ \\mathrm{mm^2}=2\\times10^{-5}\\ \\mathrm{m^2}.$$\n\n$$v_B=\\frac{A_Av_A}{A_B}=\\frac{10^{-4}\\times0.1}{2\\times10^{-5}}=0.5\\ \\mathrm{m/s}.$$\n\n**Bernoulli at the same height.**\n\nThe $\\rho gh$ terms are equal and cancel:\n\n$$P_A+\\frac12\\rho v_A^{2}=P_B+\\frac12\\rho v_B^{2},$$\n\n$$P_A-P_B=\\frac12\\rho\\left(v_B^{2}-v_A^{2}\\right).$$\n\n**Substitute.**\n\n$$P_A-P_B=\\frac12\\times600\\times\\left(0.5^{2}-0.1^{2}\\right)=300\\times\\left(0.25-0.01\\right)=300\\times0.24=72\\ \\mathrm{Pa}.$$\n\n$B$ is the narrow end, so the liquid is faster there and the pressure is lower — the difference comes out positive, as expected.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

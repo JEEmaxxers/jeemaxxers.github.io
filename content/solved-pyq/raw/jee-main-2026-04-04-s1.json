@@ -1485,11 +1485,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.fluids",
    "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.fluids.surface-tension-and-energy",
+   "pattern_id": "work-to-blow-up-a-soap-bubble",
    "format": "numerical",
-   "question": "",
+   "question": "The surface tension of a soap solution is $3.5\\times10^{-2}$ N/m. The work required to increase the radius of a soap bubble from $1$ cm to $2$ cm is $\\alpha\\times10^{-6}$ J. The value of $\\alpha$ is ________.\n\n$(\\pi=22/7)$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1497,10 +1497,10 @@
     "text": "264"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Two surfaces again.**\n\n$$W=8\\pi T\\left(r_2^{2}-r_1^{2}\\right).$$\n\nThis time the question gives radii directly, so no halving is needed.\n\n**Numbers.**\n\n$$r_2^{2}-r_1^{2}=\\left(4-1\\right)\\times10^{-4}=3\\times10^{-4}\\ \\mathrm{m^2}.$$\n\n$$W=8\\times\\frac{22}{7}\\times\\left(3.5\\times10^{-2}\\right)\\times\\left(3\\times10^{-4}\\right).$$\n\nTaking it in order: $8\\times\\dfrac{22}{7}\\times3.5\\times10^{-2}=\\dfrac{176}{7}\\times3.5\\times10^{-2}=0.88$; then $0.88\\times3\\times10^{-4}=2.64\\times10^{-4}$ J.\n\n**Match the given form.**\n\n$$W=2.64\\times10^{-4}\\ \\mathrm J=264\\times10^{-6}\\ \\mathrm J\\quad\\Longrightarrow\\quad\\alpha=264.$$\n\nThe $\\pi=22/7$ is given because $7$ divides the $3.5$ cleanly — a hint that the arithmetic is meant to come out exact.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q48",
