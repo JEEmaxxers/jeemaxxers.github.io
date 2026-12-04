@@ -26,11 +26,11 @@ chapter counts. No official text is reproduced.
 
 ## 2. Denylist — never published, at any size
 
-- Question images and crops (`app/data/*/img/**`), paper PDFs (`papers/**`), page renders and OCR
-  (`build/**`), the whole `_excluded/**` and `_staging/**` trees.
+- Question images and their cut-outs, paper PDFs, page renders and text-recognition output, plus the
+  private repo's excluded-material and staging trees in full.
 - Question text, options, official answer keys, derived answers, worked solutions
   (`app/data/*/solutions/**`, `app/data/*/papers/*.json`).
-- The Test Center zone and its runner entirely.
+- The private platform's practice-test zone and its runner entirely.
 - `pyq.json` → `questions[]` (per-question rows: paper id, question number, topic, source, confidence) and
   `answers` (correct-option position counts, numeric-answer buckets, bonus count — these are derived from
   official answer keys).
