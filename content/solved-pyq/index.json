@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 183,
+   "count": 196,
    "years": [
     2026
    ],
@@ -208,7 +208,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 56,
+     "count": 69,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -302,6 +302,105 @@
              "id": "solve-the-dissociation-constant-expression",
              "name": "Solve the dissociation expression for the unknown",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.kinetics",
+         "slug": "kinetics",
+         "fullSlug": "che-kinetics",
+         "name": "Chemical Kinetics",
+         "count": 13,
+         "subtopics": [
+          {
+           "id": "che.kinetics.first-order-integrated-law",
+           "slug": "first-order-integrated-law",
+           "name": "The first-order integrated rate law",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "time-for-a-given-conversion",
+             "name": "Time for a given percentage conversion",
+             "count": 3
+            },
+            {
+             "id": "fraction-decomposed-expression",
+             "name": "Fraction decomposed written as an exponential",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.kinetics.arrhenius-and-activation-energy",
+           "slug": "arrhenius-and-activation-energy",
+           "name": "Arrhenius equation and activation energy",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "arrhenius-between-two-temperatures",
+             "name": "Arrhenius equation between two temperatures",
+             "count": 2
+            },
+            {
+             "id": "activation-energy-from-arrhenius-form",
+             "name": "Activation energy read off an Arrhenius expression",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.kinetics.gas-phase-pressure-kinetics",
+           "slug": "gas-phase-pressure-kinetics",
+           "name": "Gas-phase kinetics followed by pressure",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "total-pressure-to-partial-pressure",
+             "name": "Total pressure converted to a partial pressure",
+             "count": 1
+            },
+            {
+             "id": "rate-constant-from-total-pressure",
+             "name": "Rate constant written in terms of total pressure",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.kinetics.half-life-and-order",
+           "slug": "half-life-and-order",
+           "name": "Half-life and how it depends on order",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "half-life-versus-initial-concentration",
+             "name": "Half-life against initial concentration",
+             "count": 1
+            },
+            {
+             "id": "completion-time-versus-half-life",
+             "name": "Completion time compared with half-life",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.kinetics.rate-law-and-order",
+           "slug": "rate-law-and-order",
+           "name": "Rate law and order of reaction",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "order-from-rate-constant-units",
+             "name": "Order from the units of the rate constant",
+             "count": 1
+            },
+            {
+             "id": "order-from-concentration-time-curve",
+             "name": "Order and rate constant from a concentration time curve",
+             "count": 1
             }
            ]
           }
@@ -1150,10 +1249,10 @@
   }
  },
  "totals": {
-  "published": 183,
+  "published": 196,
   "held": 0,
-  "notTranscribed": 492,
-  "subtopics": 57,
-  "patterns": 103
+  "notTranscribed": 479,
+  "subtopics": 62,
+  "patterns": 113
  }
 }

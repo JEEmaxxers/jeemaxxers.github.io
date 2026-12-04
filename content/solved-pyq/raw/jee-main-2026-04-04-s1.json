@@ -1710,22 +1710,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.first-order-integrated-law",
+   "pattern_id": "fraction-decomposed-expression",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the first order reaction $\\mathrm{R \\rightarrow P}$.\n\nThe fraction of molecules decomposed in the given first order reaction can be expressed as",
+   "options": [
+    "$1 - e^{k_1 t}$",
+    "$1 + e^{k_1 t}$",
+    "$1 + e^{-k_1 t}$",
+    "$1 - e^{-k_1 t}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$1 - e^{-k_1 t}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — start from the integrated first-order law.**\n\n$$\\ln\\frac{[R]_0}{[R]} = k_1 t \\quad\\Longleftrightarrow\\quad [R] = [R]_0\\,e^{-k_1 t}$$\n\n**Step 2 — the fraction remaining.**\n\n$$\\frac{[R]}{[R]_0} = e^{-k_1 t}$$\n\n**Step 3 — the fraction decomposed is what is left over from 1.**\n\n$$\\text{fraction decomposed} = 1 - \\frac{[R]}{[R]_0} = 1 - e^{-k_1 t}$$\n\nThis is option **(4)**.\n\n**How to spot the three wrong ones instantly.** Put $t = 0$ and $t \\to \\infty$ into each. A legitimate fraction must start at $0$ and climb to $1$. Only $1 - e^{-k_1 t}$ does: the two options with $e^{+k_1 t}$ run off to $-\\infty$ or $+\\infty$, and $1 + e^{-k_1 t}$ starts at $2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q58",

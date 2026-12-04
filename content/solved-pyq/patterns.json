@@ -202,6 +202,66 @@
    "approach_note": "Write $K$ for the dissociation exactly as the stoichiometry demands, then solve algebraically for whatever is asked — a degree of dissociation $\\alpha$, or the concentration of one species. Use $1-\\alpha\\approx1$ for a weak electrolyte, and if a strong acid or base is also present, treat its ion concentration as fixed and known."
   }
  ],
+ "che.kinetics.arrhenius-and-activation-energy": [
+  {
+   "id": "arrhenius-between-two-temperatures",
+   "name": "Arrhenius equation between two temperatures",
+   "approach_note": "Subtract the two Arrhenius equations to clear $A$: $\\ln\\dfrac{k_2}{k_1} = \\dfrac{E_a}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$. Keep all temperatures in kelvin, and convert back to $^\\circ\\mathrm{C}$ only at the very end if the answer is asked for in those units."
+  },
+  {
+   "id": "activation-energy-from-arrhenius-form",
+   "name": "Activation energy read off an Arrhenius expression",
+   "approach_note": "Compare the given expression with $k = A e^{-E_a/RT}$ term by term. The constant sitting in the exponent beside $1/T$ is $E_a/R$ in kelvin, so multiply it by $R$ to get $E_a$ — then divide by 1000 if kilojoules are wanted."
+  }
+ ],
+ "che.kinetics.first-order-integrated-law": [
+  {
+   "id": "time-for-a-given-conversion",
+   "name": "Time for a given percentage conversion",
+   "approach_note": "Use $k = \\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]}$ in one of two directions. Given $t_{1/2}$ get $k = 0.693/t_{1/2}$ and then $t$; or given two concentrations read the number of ten-fold (or two-fold) drops directly, since each factor of 10 costs the same amount of time."
+  },
+  {
+   "id": "fraction-decomposed-expression",
+   "name": "Fraction decomposed written as an exponential",
+   "approach_note": "Start from $[A] = [A]_0 e^{-kt}$. The fraction *left* is $[A]/[A]_0 = e^{-kt}$, so the fraction *decomposed* is $1 - e^{-kt}$. Check the sign by sending $t \\to \\infty$: the fraction decomposed must rise to $1$, not blow up."
+  }
+ ],
+ "che.kinetics.gas-phase-pressure-kinetics": [
+  {
+   "id": "total-pressure-to-partial-pressure",
+   "name": "Total pressure converted to a partial pressure",
+   "approach_note": "Set up a pressure table. Let the reactant fall by one stoichiometric unit $y$, write every partial pressure in terms of $p_0$ and $y$, and add them to get the measured total. Two readings — usually one at time $t$ and one at $t = \\infty$ — are enough to pin down both $p_0$ and $y$."
+  },
+  {
+   "id": "rate-constant-from-total-pressure",
+   "name": "Rate constant written in terms of total pressure",
+   "approach_note": "The first-order law needs the reactant's own partial pressure, but the experiment measures the total. Build the pressure table, express $p_{\\text{reactant}}$ through $p_i$ and $p_t$, and substitute into $k = \\dfrac{1}{t}\\ln\\dfrac{p_i}{p_{\\text{reactant}}}$."
+  }
+ ],
+ "che.kinetics.half-life-and-order": [
+  {
+   "id": "half-life-versus-initial-concentration",
+   "name": "Half-life against initial concentration",
+   "approach_note": "The shape of the plot gives the order away: $t_{1/2}$ constant means first order, $t_{1/2} \\propto [A]_0$ (a straight line through the origin) means zero order, and $t_{1/2} \\propto 1/[A]_0$ means second order. For the zero-order line, read an unknown off by simple proportion."
+  },
+  {
+   "id": "completion-time-versus-half-life",
+   "name": "Completion time compared with half-life",
+   "approach_note": "A zero-order reaction really does finish: $[A]$ falls linearly to zero at $t = [A]_0/k$, which is exactly twice its half-life. A first-order reaction decays exponentially and never reaches zero concentration, so its time for 100% completion is infinite."
+  }
+ ],
+ "che.kinetics.rate-law-and-order": [
+  {
+   "id": "order-from-rate-constant-units",
+   "name": "Order from the units of the rate constant",
+   "approach_note": "The units of $k$ fix the order on their own: for an $n$-th order reaction $k$ carries $\\mathrm{(mol\\,L^{-1})^{1-n}\\,s^{-1}}$. So $\\mathrm{s^{-1}}$ means first order, $\\mathrm{mol^{-1}\\,L\\,s^{-1}}$ means second order, $\\mathrm{mol\\,L^{-1}\\,s^{-1}}$ means zero order. Once the order is known, judge each statement against the standard results for that order."
+  },
+  {
+   "id": "order-from-concentration-time-curve",
+   "name": "Order and rate constant from a concentration time curve",
+   "approach_note": "A zero-order plot of $[R]$ against $t$ is a straight line; any curve that bends is of higher order. With the same starting concentration, the curve that falls fastest belongs to the largest $k$ — but only if the two curves have the same order, since otherwise $k$ carries different units and cannot be compared at all."
+  }
+ ],
  "mat.3d.distance-point-to-line": [
   {
    "id": "perpendicular-distance-by-projection",

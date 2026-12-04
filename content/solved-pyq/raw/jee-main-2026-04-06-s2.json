@@ -2253,11 +2253,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.arrhenius-and-activation-energy",
+   "pattern_id": "activation-energy-from-arrhenius-form",
    "format": "numerical",
-   "question": "",
+   "question": "Decomposition of a hydrocarbon follows the equation\n\n$$k = (5.5 \\times 10^{11}\\ \\mathrm{s^{-1}})\\, e^{-28000\\,\\mathrm{K}/T}$$\n\nThe activation energy of the reaction is \\_\\_\\_\\_\\_\\_ $\\mathrm{kJ\\ mol^{-1}}$. (Nearest Integer)\n\nGiven: $R = 8.3\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2265,10 +2265,10 @@
     "text": "232"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — line the expression up with the Arrhenius equation.**\n\n$$k = A\\,e^{-E_a/RT} \\qquad\\text{versus}\\qquad k = (5.5 \\times 10^{11}\\ \\mathrm{s^{-1}})\\,e^{-28000\\,\\mathrm{K}/T}$$\n\nComparing the exponents term by term:\n\n$$\\frac{E_a}{RT} = \\frac{28000\\ \\mathrm{K}}{T} \\;\\Rightarrow\\; \\frac{E_a}{R} = 28000\\ \\mathrm{K}$$\n\n**Step 2 — multiply by $R$.**\n\n$$E_a = 28000 \\times 8.3 = 232\\,400\\ \\mathrm{J\\ mol^{-1}}$$\n\n**Step 3 — convert to kilojoules.**\n\n$$E_a = 232.4\\ \\mathrm{kJ\\ mol^{-1}} \\approx \\boxed{232}\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Two things to notice.** The pre-exponential factor $5.5 \\times 10^{11}\\ \\mathrm{s^{-1}}$ is a decoy here — it only tells us the reaction is first order. And the \"K\" written beside 28000 is the giveaway that the number is $E_a/R$ in kelvin rather than an energy.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

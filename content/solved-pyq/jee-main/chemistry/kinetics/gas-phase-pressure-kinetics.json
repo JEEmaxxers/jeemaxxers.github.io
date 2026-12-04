@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.kinetics",
+ "chapterSlug": "kinetics",
+ "chapterFullSlug": "che-kinetics",
+ "chapterName": "Chemical Kinetics",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.kinetics.gas-phase-pressure-kinetics",
+ "subtopicSlug": "gas-phase-pressure-kinetics",
+ "subtopicName": "Gas-phase kinetics followed by pressure",
+ "patterns": [
+  {
+   "id": "total-pressure-to-partial-pressure",
+   "name": "Total pressure converted to a partial pressure",
+   "approach_note": "Set up a pressure table. Let the reactant fall by one stoichiometric unit $y$, write every partial pressure in terms of $p_0$ and $y$, and add them to get the measured total. Two readings — usually one at time $t$ and one at $t = \\infty$ — are enough to pin down both $p_0$ and $y$.",
+   "count": 1
+  },
+  {
+   "id": "rate-constant-from-total-pressure",
+   "name": "Rate constant written in terms of total pressure",
+   "approach_note": "The first-order law needs the reactant's own partial pressure, but the experiment measures the total. Build the pressure table, express $p_{\\text{reactant}}$ through $p_i$ and $p_t$, and substitute into $k = \\dfrac{1}{t}\\ln\\dfrac{p_i}{p_{\\text{reactant}}}$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.gas-phase-pressure-kinetics",
+   "pattern_id": "total-pressure-to-partial-pressure",
+   "format": "numerical",
+   "question": "Consider the following gas phase reaction being carried out in a closed vessel at $25^\\circ\\mathrm{C}$.\n\n$$\\mathrm{2A(g) \\longrightarrow 4B(g) + C(g)}$$\n\n| time / min | total pressure of the system / mm Hg |\n|---|---|\n| 30 | 300 |\n| $\\infty$ | 600 |\n\nThe pressure of $\\mathrm{C(g)}$ at the 30 minute time interval would be \\_\\_\\_\\_\\_\\_ mm Hg. (nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 20,
+    "text": "20"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — build the pressure table.** Let the initial pressure of $\\mathrm{A}$ be $p_0$ and let $y$ be the extent of reaction in pressure units, so that $2y$ of $\\mathrm{A}$ has been consumed:\n\n| | $\\mathrm{A}$ | $\\mathrm{B}$ | $\\mathrm{C}$ |\n|---|---|---|---|\n| start | $p_0$ | $0$ | $0$ |\n| time $t$ | $p_0 - 2y$ | $4y$ | $y$ |\n\nThe measured total is\n\n$$p_{\\text{total}} = (p_0 - 2y) + 4y + y = p_0 + 3y$$\n\nNote the total *rises*: three moles of gas replace two.\n\n**Step 2 — use the reading at $t = \\infty$.** By then all of $\\mathrm{A}$ is gone, so $p_0 - 2y = 0$, i.e. $y = p_0/2$:\n\n$$p_\\infty = p_0 + 3 \\cdot \\frac{p_0}{2} = \\frac{5p_0}{2} = 600 \\;\\Rightarrow\\; p_0 = 240\\ \\mathrm{mm\\ Hg}$$\n\n**Step 3 — use the reading at $t = 30$ min.**\n\n$$p_0 + 3y = 300 \\;\\Rightarrow\\; 240 + 3y = 300 \\;\\Rightarrow\\; y = 20$$\n\n**Step 4 — read off the answer.** The partial pressure of $\\mathrm{C}$ is exactly $y$:\n\n$$p_{\\mathrm{C}} = \\boxed{20}\\ \\mathrm{mm\\ Hg}$$\n\n**Check.** At 30 min, $p_\\mathrm{A} = 240 - 40 = 200$, $p_\\mathrm{B} = 80$, $p_\\mathrm{C} = 20$; these sum to $300\\ \\mathrm{mm\\ Hg}$, as given. Notice that the order of the reaction was never needed — the two pressure readings alone fix the answer.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.gas-phase-pressure-kinetics",
+   "pattern_id": "rate-constant-from-total-pressure",
+   "format": "single",
+   "question": "For the first order gas phase reaction\n\n$$\\mathrm{A \\rightarrow B + C}$$\n\nlet $p_i$ = initial pressure of gas $\\mathrm{A}$ and $p_t$ = total pressure of the reaction mixture at time $t$.\n\nThe expression for the rate constant $k$ is",
+   "options": [
+    "$\\dfrac{1}{t}\\ln\\dfrac{p_i}{2p_i - p_t}$",
+    "$\\dfrac{1}{t}\\ln\\dfrac{2p_i}{p_i - p_t}$",
+    "$\\dfrac{1}{t}\\ln\\dfrac{p_i}{3p_i - 2p_t}$",
+    "$\\dfrac{1}{t}\\ln\\dfrac{3p_i}{4p_i - p_t}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{1}{t}\\ln\\dfrac{p_i}{2p_i - p_t}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — build the pressure table.** Let $x$ be the pressure of $\\mathrm{A}$ that has reacted by time $t$:\n\n| | $\\mathrm{A}$ | $\\mathrm{B}$ | $\\mathrm{C}$ |\n|---|---|---|---|\n| start | $p_i$ | $0$ | $0$ |\n| time $t$ | $p_i - x$ | $x$ | $x$ |\n\n**Step 2 — relate $x$ to the measured total.**\n\n$$p_t = (p_i - x) + x + x = p_i + x \\;\\Rightarrow\\; x = p_t - p_i$$\n\n**Step 3 — get the reactant's own partial pressure.**\n\n$$p_{\\mathrm{A}} = p_i - x = p_i - (p_t - p_i) = 2p_i - p_t$$\n\n**Step 4 — substitute into the first-order law.** For a first-order reaction the pressure of the reactant may stand in for its concentration:\n\n$$k = \\frac{1}{t}\\ln\\frac{p_i}{p_{\\mathrm{A}}} = \\frac{1}{t}\\ln\\frac{p_i}{2p_i - p_t}$$\n\nThis is option **(1)**.\n\n**Check the limits.** At $t = 0$, $p_t = p_i$ and the ratio is $p_i/p_i = 1$, giving $\\ln 1 = 0$ — correct. When the reaction is complete, $p_t = 2p_i$ and the denominator goes to zero, sending the logarithm to infinity — also correct, since a first-order reaction finishes only after infinite time.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1696,22 +1696,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.rate-law-and-order",
+   "pattern_id": "order-from-rate-constant-units",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the reaction $\\mathrm{aX \\rightarrow bY}$, for which the rate constant at $30^\\circ\\mathrm{C}$ is $1 \\times 10^{-3}\\ \\mathrm{mol^{-1}\\ L\\ s^{-1}}$. Which of the following statements are true?\n\n**A.** When the concentration of $\\mathrm{X}$ is increased to four times, the rate of reaction becomes 16 times.\n\n**B.** The reaction is a second order reaction.\n\n**C.** The half-life period is independent of the concentration of $\\mathrm{X}$.\n\n**D.** Decomposition of $\\mathrm{N_2O_5}$ is an example of the above reaction.\n\n**E.** A plot of $\\ln\\dfrac{[R_0]}{[R]}$ against time is a straight line through the origin (shown below) is valid for the above reaction.\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "A, B and C Only",
+    "A, B, D and E Only",
+    "C and D Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A and B Only"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — read the order off the units.** For an $n$-th order reaction $k$ has units $\\mathrm{(mol\\ L^{-1})^{1-n}\\,s^{-1}}$. Here $k$ is in $\\mathrm{mol^{-1}\\ L\\ s^{-1}} = \\mathrm{(mol\\ L^{-1})^{-1}\\,s^{-1}}$, so $1 - n = -1$ and\n\n$$n = 2$$\n\nThe reaction is **second order**, with rate $= k[X]^2$.\n\n**Step 2 — test each statement.**\n\n**A.** Rate $\\propto [X]^2$, so $[X] \\to 4[X]$ multiplies the rate by $4^2 = 16$. **True.**\n\n**B.** Established in Step 1. **True.**\n\n**C.** For second order, $t_{1/2} = \\dfrac{1}{k[X]_0}$ — it falls as the starting concentration rises. Independence of concentration is the signature of *first* order. **False.**\n\n**D.** The thermal decomposition of $\\mathrm{N_2O_5}$ is the textbook **first**-order reaction. **False.**\n\n**E.** $\\ln\\dfrac{[R]_0}{[R]} = kt$ is the integrated *first*-order law; a second-order reaction gives a straight line for $\\dfrac{1}{[R]}$ against $t$ instead. **False.**\n\n**Step 3 — collect.** Only **A and B** survive, which is option **(1)**.\n\n**Why C, D and E are the trap.** All three are true statements — about a first-order reaction. The whole question turns on noticing that the units given are second order, not first.",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A straight line through the origin on a plot of ln of R-zero over R against time\"><title>Plot of ln([R0]/[R]) against time</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 20 V170 H290\"/><path d=\"M70 170 L250 35\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"20\" y=\"90\">ln</text><text x=\"38\" y=\"84\">[R</text><text x=\"58\" y=\"87\" font-size=\"9\">0</text><text x=\"64\" y=\"84\">]</text><text x=\"41\" y=\"102\">[R]</text><text x=\"170\" y=\"192\" text-anchor=\"middle\">time</text></g><line x1=\"36\" y1=\"88\" x2=\"68\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q58",
@@ -2151,11 +2156,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.gas-phase-pressure-kinetics",
+   "pattern_id": "total-pressure-to-partial-pressure",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following gas phase reaction being carried out in a closed vessel at $25^\\circ\\mathrm{C}$.\n\n$$\\mathrm{2A(g) \\longrightarrow 4B(g) + C(g)}$$\n\n| time / min | total pressure of the system / mm Hg |\n|---|---|\n| 30 | 300 |\n| $\\infty$ | 600 |\n\nThe pressure of $\\mathrm{C(g)}$ at the 30 minute time interval would be \\_\\_\\_\\_\\_\\_ mm Hg. (nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2163,10 +2168,10 @@
     "text": "20"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — build the pressure table.** Let the initial pressure of $\\mathrm{A}$ be $p_0$ and let $y$ be the extent of reaction in pressure units, so that $2y$ of $\\mathrm{A}$ has been consumed:\n\n| | $\\mathrm{A}$ | $\\mathrm{B}$ | $\\mathrm{C}$ |\n|---|---|---|---|\n| start | $p_0$ | $0$ | $0$ |\n| time $t$ | $p_0 - 2y$ | $4y$ | $y$ |\n\nThe measured total is\n\n$$p_{\\text{total}} = (p_0 - 2y) + 4y + y = p_0 + 3y$$\n\nNote the total *rises*: three moles of gas replace two.\n\n**Step 2 — use the reading at $t = \\infty$.** By then all of $\\mathrm{A}$ is gone, so $p_0 - 2y = 0$, i.e. $y = p_0/2$:\n\n$$p_\\infty = p_0 + 3 \\cdot \\frac{p_0}{2} = \\frac{5p_0}{2} = 600 \\;\\Rightarrow\\; p_0 = 240\\ \\mathrm{mm\\ Hg}$$\n\n**Step 3 — use the reading at $t = 30$ min.**\n\n$$p_0 + 3y = 300 \\;\\Rightarrow\\; 240 + 3y = 300 \\;\\Rightarrow\\; y = 20$$\n\n**Step 4 — read off the answer.** The partial pressure of $\\mathrm{C}$ is exactly $y$:\n\n$$p_{\\mathrm{C}} = \\boxed{20}\\ \\mathrm{mm\\ Hg}$$\n\n**Check.** At 30 min, $p_\\mathrm{A} = 240 - 40 = 200$, $p_\\mathrm{B} = 80$, $p_\\mathrm{C} = 20$; these sum to $300\\ \\mathrm{mm\\ Hg}$, as given. Notice that the order of the reaction was never needed — the two pressure readings alone fix the answer.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q73",

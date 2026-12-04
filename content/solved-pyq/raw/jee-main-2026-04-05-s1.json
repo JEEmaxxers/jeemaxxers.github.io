@@ -1725,22 +1725,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.gas-phase-pressure-kinetics",
+   "pattern_id": "rate-constant-from-total-pressure",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For the first order gas phase reaction\n\n$$\\mathrm{A \\rightarrow B + C}$$\n\nlet $p_i$ = initial pressure of gas $\\mathrm{A}$ and $p_t$ = total pressure of the reaction mixture at time $t$.\n\nThe expression for the rate constant $k$ is",
+   "options": [
+    "$\\dfrac{1}{t}\\ln\\dfrac{p_i}{2p_i - p_t}$",
+    "$\\dfrac{1}{t}\\ln\\dfrac{2p_i}{p_i - p_t}$",
+    "$\\dfrac{1}{t}\\ln\\dfrac{p_i}{3p_i - 2p_t}$",
+    "$\\dfrac{1}{t}\\ln\\dfrac{3p_i}{4p_i - p_t}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{1}{t}\\ln\\dfrac{p_i}{2p_i - p_t}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — build the pressure table.** Let $x$ be the pressure of $\\mathrm{A}$ that has reacted by time $t$:\n\n| | $\\mathrm{A}$ | $\\mathrm{B}$ | $\\mathrm{C}$ |\n|---|---|---|---|\n| start | $p_i$ | $0$ | $0$ |\n| time $t$ | $p_i - x$ | $x$ | $x$ |\n\n**Step 2 — relate $x$ to the measured total.**\n\n$$p_t = (p_i - x) + x + x = p_i + x \\;\\Rightarrow\\; x = p_t - p_i$$\n\n**Step 3 — get the reactant's own partial pressure.**\n\n$$p_{\\mathrm{A}} = p_i - x = p_i - (p_t - p_i) = 2p_i - p_t$$\n\n**Step 4 — substitute into the first-order law.** For a first-order reaction the pressure of the reactant may stand in for its concentration:\n\n$$k = \\frac{1}{t}\\ln\\frac{p_i}{p_{\\mathrm{A}}} = \\frac{1}{t}\\ln\\frac{p_i}{2p_i - p_t}$$\n\nThis is option **(1)**.\n\n**Check the limits.** At $t = 0$, $p_t = p_i$ and the ratio is $p_i/p_i = 1$, giving $\\ln 1 = 0$ — correct. When the reaction is complete, $p_t = 2p_i$ and the denominator goes to zero, sending the logarithm to infinity — also correct, since a first-order reaction finishes only after infinite time.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q58",
@@ -2272,11 +2277,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.first-order-integrated-law",
+   "pattern_id": "time-for-a-given-conversion",
    "format": "numerical",
-   "question": "",
+   "question": "If the half life of a first order reaction is $6.93$ minutes then the time required for completion of 99% of the reaction will be \\_\\_\\_\\_\\_\\_ minutes.\n\n(Given: $\\log 2 = 0.3010$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2284,10 +2289,10 @@
     "text": "46"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — get the rate constant from the half-life.**\n\n$$k = \\frac{0.693}{t_{1/2}} = \\frac{0.693}{6.93} = 0.1\\ \\mathrm{min^{-1}}$$\n\n**Step 2 — set up the 99% condition.** If 99% has reacted, 1% is left, so $[A]_0/[A] = 100$:\n\n$$t = \\frac{2.303}{k}\\log\\frac{[A]_0}{[A]} = \\frac{2.303}{0.1}\\log 100$$\n\n**Step 3 — evaluate.**\n\n$$t = 23.03 \\times 2 = 46.06 \\approx \\boxed{46}\\ \\mathrm{min}$$\n\n**A faster route worth knowing.** 99% complete means the concentration has dropped by two factors of ten, and one ten-fold drop takes $3.32$ half-lives. So\n\n$$t_{99\\%} = 2 \\times 3.32 \\times t_{1/2} = 6.64 \\times 6.93 = 46.0\\ \\mathrm{min}$$\n\nThe shortcuts worth memorising: $t_{90\\%} = 3.32\\,t_{1/2}$, $t_{99\\%} = 6.64\\,t_{1/2}$, $t_{99.9\\%} = 9.97\\,t_{1/2}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

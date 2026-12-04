@@ -1711,22 +1711,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.arrhenius-and-activation-energy",
+   "pattern_id": "arrhenius-between-two-temperatures",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements. ($R = 8.314\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$ and $1\\ \\mathrm{cal} = 4.2\\ \\mathrm{J}$)\n\n**Statement I:** When $E_a = 12.6\\ \\mathrm{kcal/mol}$, the room temperature rate constant is doubled by a $10\\,^\\circ\\mathrm{C}$ increase in temperature (298 K to 308 K).\n\n**Statement II:** For a first order reaction $\\mathrm{A \\rightarrow B}$, the half life $t_{1/2}$ varies with the initial concentration $[A]_0$ as shown in the graph below.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — test Statement I with the Arrhenius equation.**\n\n$$E_a = 12.6\\ \\mathrm{kcal\\ mol^{-1}} = 12.6 \\times 4.2 = 52.92\\ \\mathrm{kJ\\ mol^{-1}} = 52\\,920\\ \\mathrm{J\\ mol^{-1}}$$\n\n$$\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right) = \\frac{52\\,920}{8.314}\\left(\\frac{1}{298} - \\frac{1}{308}\\right)$$\n\n$$= 6365 \\times \\frac{308 - 298}{298 \\times 308} = 6365 \\times \\frac{10}{91\\,784} = 0.6935$$\n\n$$\\frac{k_2}{k_1} = e^{0.6935} = 2.00$$\n\nThe rate constant is indeed doubled. **Statement I is true** — this is the arithmetic behind the familiar rule of thumb that reaction rates roughly double for every $10\\,^\\circ\\mathrm{C}$ rise near room temperature.\n\n**Step 2 — test Statement II against the first-order law.** For a first-order reaction\n\n$$t_{1/2} = \\frac{0.693}{k}$$\n\nwhich contains no concentration at all. The correct graph is therefore a **horizontal line**. The graph shown rises linearly with $[A]_0$, which belongs to a **zero**-order reaction ($t_{1/2} = [A]_0/2k$). **Statement II is false.**\n\n**Step 3 — choose.** Statement I true, Statement II false — option **(3)**.\n\n**Worth filing away.** Concentration-independent half-life is the defining experimental test for first order; it is exactly what makes radioactive decay quotable as a single number.",
+   "svg": "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Half life rising as a straight line with initial concentration\"><title>Half life against initial concentration</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M80 20 V180 H330\"/><path d=\"M80 180 L285 40\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"34\" y=\"92\">t</text><text x=\"42\" y=\"96\" font-size=\"9\">1/2</text><text x=\"38\" y=\"112\">s</text><text x=\"200\" y=\"208\" text-anchor=\"middle\">[A]₀ / mol L⁻¹</text></g><line x1=\"30\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q58",

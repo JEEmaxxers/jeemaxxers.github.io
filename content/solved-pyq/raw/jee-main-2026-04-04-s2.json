@@ -1900,22 +1900,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.rate-law-and-order",
+   "pattern_id": "order-from-concentration-time-curve",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the given graph showing the variation of reactant concentration with time.\n\nThree different reactions were started with identical initial concentration of reactants. Which of the following statements is correct?",
+   "options": [
+    "The order of all the three reactions is same.",
+    "The rate constant of reaction 3 is larger than the rate constant of reaction 2 if the order of reaction is same for both.",
+    "The SI unit of rate constant of reaction 1 is $\\mathrm{s^{-1}}$.",
+    "Thermal decomposition of HI on gold surface is an example of reaction 2."
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "The rate constant of reaction 3 is larger than the rate constant of reaction 2 if the order of reaction is same for both."
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — what the graph actually tells us.** All three curves start at the same $[R]_0$ and all three bend — none is a straight line. Curve 3 falls fastest, curve 1 slowest. Nothing in the picture identifies any individual order, because many different orders produce qualitatively similar decaying curves.\n\n**Step 2 — test each statement.**\n\n**(1)** \"The order of all three is the same.\" Three curves of different steepness are perfectly consistent with three *different* orders, so the graph cannot establish this. **Not correct.**\n\n**(2)** \"$k_3 > k_2$ **if the order is the same for both**.\" This is the one statement that carries its own condition. Once the orders match, $k$ has the same units in both cases and a direct comparison is meaningful; from the same $[R]_0$ the faster-falling curve is the one with the larger $k$. Curve 3 falls faster than curve 2, so $k_3 > k_2$. **Correct.**\n\n**(3)** \"The SI unit of $k$ for reaction 1 is $\\mathrm{s^{-1}}$.\" That would require reaction 1 to be first order, which the graph never establishes. **Not correct.**\n\n**(4)** \"Thermal decomposition of HI on a gold surface is an example of reaction 2.\" HI on gold is the standard **zero-order** surface reaction — the metal surface saturates, so the rate stops depending on $[\\mathrm{HI}]$ and $[R]$ falls along a **straight line**. Curve 2 is curved, so it cannot be this reaction. **Not correct.**\n\n**Answer: option (2).**\n\n**The habit to take away.** Comparing two rate constants is only meaningful when their orders — and therefore their units — agree. Option (2) is right precisely because it states that condition out loud.",
+   "svg": "<svg viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three decreasing concentration versus time curves from the same starting concentration, labelled 1, 2 and 3, with curve 3 falling fastest\"><title>Concentration of reactant against time for three reactions</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 25 V205 H370\"/><path d=\"M70 40 C 150 70, 240 110, 340 148\"/><path d=\"M70 40 C 130 95, 200 145, 310 168\"/><path d=\"M70 40 C 110 115, 160 165, 275 184\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"76\" y=\"34\" font-size=\"12\">[R]₀</text><text x=\"20\" y=\"108\">[R]</text><text x=\"8\" y=\"128\" font-size=\"11\">mol L⁻¹</text><text x=\"348\" y=\"142\" font-weight=\"600\">1</text><text x=\"318\" y=\"166\" font-weight=\"600\">2</text><text x=\"283\" y=\"184\" font-weight=\"600\">3</text><text x=\"220\" y=\"228\" text-anchor=\"middle\">t / s</text></g><line x1=\"18\" y1=\"114\" x2=\"56\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q64",
@@ -2230,11 +2235,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.first-order-integrated-law",
+   "pattern_id": "time-for-a-given-conversion",
    "format": "numerical",
-   "question": "",
+   "question": "For a first order reaction $\\mathrm{A \\rightarrow B}$:\n\n| $t$ / min | $[A]$ / M |\n|---|---|\n| 0 | 0.6500 |\n| $x$ | 0.0650 |\n| 20 | 0.00065 |\n\n$x = $ \\_\\_\\_\\_\\_\\_ min. (Nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2242,10 +2247,10 @@
     "text": "7"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — notice that every entry is a power of ten apart.**\n\n$$0.6500 \\;\\xrightarrow{\\ \\div 10\\ }\\; 0.0650 \\;\\xrightarrow{\\ \\div 10\\ }\\; 0.00650 \\;\\xrightarrow{\\ \\div 10\\ }\\; 0.00065$$\n\nSo the concentration falls by **three** factors of ten between $t = 0$ and $t = 20$ min, and by **one** factor of ten between $t = 0$ and $t = x$.\n\n**Step 2 — use the key property of first order: equal fractional drops take equal times.** From\n\n$$k = \\frac{2.303}{t}\\log\\frac{[A]_0}{[A]}$$\n\nthe time for each ten-fold drop is the same, $t_{10} = \\dfrac{2.303}{k}$.\n\n**Step 3 — share out the 20 minutes.** Three ten-fold drops take 20 min, so one takes\n\n$$x = t_{10} = \\frac{20}{3} = 6.67\\ \\mathrm{min} \\approx \\boxed{7}\\ \\mathrm{min}$$\n\n**Step 4 — confirm with the rate constant, if you prefer the formula.**\n\n$$k = \\frac{2.303}{20}\\log\\frac{0.6500}{0.00065} = \\frac{2.303}{20} \\times 3 = 0.345\\ \\mathrm{min^{-1}}$$\n\n$$x = \\frac{2.303}{0.345}\\log\\frac{0.6500}{0.0650} = \\frac{2.303}{0.345} = 6.67\\ \\mathrm{min}$$\n\nSame answer, more arithmetic. Spotting the powers of ten is the fast route.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q75",

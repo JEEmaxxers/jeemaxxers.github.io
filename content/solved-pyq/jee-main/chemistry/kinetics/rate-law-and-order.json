@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.kinetics",
+ "chapterSlug": "kinetics",
+ "chapterFullSlug": "che-kinetics",
+ "chapterName": "Chemical Kinetics",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.kinetics.rate-law-and-order",
+ "subtopicSlug": "rate-law-and-order",
+ "subtopicName": "Rate law and order of reaction",
+ "patterns": [
+  {
+   "id": "order-from-rate-constant-units",
+   "name": "Order from the units of the rate constant",
+   "approach_note": "The units of $k$ fix the order on their own: for an $n$-th order reaction $k$ carries $\\mathrm{(mol\\,L^{-1})^{1-n}\\,s^{-1}}$. So $\\mathrm{s^{-1}}$ means first order, $\\mathrm{mol^{-1}\\,L\\,s^{-1}}$ means second order, $\\mathrm{mol\\,L^{-1}\\,s^{-1}}$ means zero order. Once the order is known, judge each statement against the standard results for that order.",
+   "count": 1
+  },
+  {
+   "id": "order-from-concentration-time-curve",
+   "name": "Order and rate constant from a concentration time curve",
+   "approach_note": "A zero-order plot of $[R]$ against $t$ is a straight line; any curve that bends is of higher order. With the same starting concentration, the curve that falls fastest belongs to the largest $k$ — but only if the two curves have the same order, since otherwise $k$ carries different units and cannot be compared at all.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.rate-law-and-order",
+   "pattern_id": "order-from-rate-constant-units",
+   "format": "single",
+   "question": "Consider the reaction $\\mathrm{aX \\rightarrow bY}$, for which the rate constant at $30^\\circ\\mathrm{C}$ is $1 \\times 10^{-3}\\ \\mathrm{mol^{-1}\\ L\\ s^{-1}}$. Which of the following statements are true?\n\n**A.** When the concentration of $\\mathrm{X}$ is increased to four times, the rate of reaction becomes 16 times.\n\n**B.** The reaction is a second order reaction.\n\n**C.** The half-life period is independent of the concentration of $\\mathrm{X}$.\n\n**D.** Decomposition of $\\mathrm{N_2O_5}$ is an example of the above reaction.\n\n**E.** A plot of $\\ln\\dfrac{[R_0]}{[R]}$ against time is a straight line through the origin (shown below) is valid for the above reaction.\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "A, B and C Only",
+    "A, B, D and E Only",
+    "C and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A and B Only"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — read the order off the units.** For an $n$-th order reaction $k$ has units $\\mathrm{(mol\\ L^{-1})^{1-n}\\,s^{-1}}$. Here $k$ is in $\\mathrm{mol^{-1}\\ L\\ s^{-1}} = \\mathrm{(mol\\ L^{-1})^{-1}\\,s^{-1}}$, so $1 - n = -1$ and\n\n$$n = 2$$\n\nThe reaction is **second order**, with rate $= k[X]^2$.\n\n**Step 2 — test each statement.**\n\n**A.** Rate $\\propto [X]^2$, so $[X] \\to 4[X]$ multiplies the rate by $4^2 = 16$. **True.**\n\n**B.** Established in Step 1. **True.**\n\n**C.** For second order, $t_{1/2} = \\dfrac{1}{k[X]_0}$ — it falls as the starting concentration rises. Independence of concentration is the signature of *first* order. **False.**\n\n**D.** The thermal decomposition of $\\mathrm{N_2O_5}$ is the textbook **first**-order reaction. **False.**\n\n**E.** $\\ln\\dfrac{[R]_0}{[R]} = kt$ is the integrated *first*-order law; a second-order reaction gives a straight line for $\\dfrac{1}{[R]}$ against $t$ instead. **False.**\n\n**Step 3 — collect.** Only **A and B** survive, which is option **(1)**.\n\n**Why C, D and E are the trap.** All three are true statements — about a first-order reaction. The whole question turns on noticing that the units given are second order, not first.",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A straight line through the origin on a plot of ln of R-zero over R against time\"><title>Plot of ln([R0]/[R]) against time</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 20 V170 H290\"/><path d=\"M70 170 L250 35\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"20\" y=\"90\">ln</text><text x=\"38\" y=\"84\">[R</text><text x=\"58\" y=\"87\" font-size=\"9\">0</text><text x=\"64\" y=\"84\">]</text><text x=\"41\" y=\"102\">[R]</text><text x=\"170\" y=\"192\" text-anchor=\"middle\">time</text></g><line x1=\"36\" y1=\"88\" x2=\"68\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.rate-law-and-order",
+   "pattern_id": "order-from-concentration-time-curve",
+   "format": "single",
+   "question": "Consider the given graph showing the variation of reactant concentration with time.\n\nThree different reactions were started with identical initial concentration of reactants. Which of the following statements is correct?",
+   "options": [
+    "The order of all the three reactions is same.",
+    "The rate constant of reaction 3 is larger than the rate constant of reaction 2 if the order of reaction is same for both.",
+    "The SI unit of rate constant of reaction 1 is $\\mathrm{s^{-1}}$.",
+    "Thermal decomposition of HI on gold surface is an example of reaction 2."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "The rate constant of reaction 3 is larger than the rate constant of reaction 2 if the order of reaction is same for both."
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — what the graph actually tells us.** All three curves start at the same $[R]_0$ and all three bend — none is a straight line. Curve 3 falls fastest, curve 1 slowest. Nothing in the picture identifies any individual order, because many different orders produce qualitatively similar decaying curves.\n\n**Step 2 — test each statement.**\n\n**(1)** \"The order of all three is the same.\" Three curves of different steepness are perfectly consistent with three *different* orders, so the graph cannot establish this. **Not correct.**\n\n**(2)** \"$k_3 > k_2$ **if the order is the same for both**.\" This is the one statement that carries its own condition. Once the orders match, $k$ has the same units in both cases and a direct comparison is meaningful; from the same $[R]_0$ the faster-falling curve is the one with the larger $k$. Curve 3 falls faster than curve 2, so $k_3 > k_2$. **Correct.**\n\n**(3)** \"The SI unit of $k$ for reaction 1 is $\\mathrm{s^{-1}}$.\" That would require reaction 1 to be first order, which the graph never establishes. **Not correct.**\n\n**(4)** \"Thermal decomposition of HI on a gold surface is an example of reaction 2.\" HI on gold is the standard **zero-order** surface reaction — the metal surface saturates, so the rate stops depending on $[\\mathrm{HI}]$ and $[R]$ falls along a **straight line**. Curve 2 is curved, so it cannot be this reaction. **Not correct.**\n\n**Answer: option (2).**\n\n**The habit to take away.** Comparing two rate constants is only meaningful when their orders — and therefore their units — agree. Option (2) is right precisely because it states that condition out loud.",
+   "svg": "<svg viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three decreasing concentration versus time curves from the same starting concentration, labelled 1, 2 and 3, with curve 3 falling fastest\"><title>Concentration of reactant against time for three reactions</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 25 V205 H370\"/><path d=\"M70 40 C 150 70, 240 110, 340 148\"/><path d=\"M70 40 C 130 95, 200 145, 310 168\"/><path d=\"M70 40 C 110 115, 160 165, 275 184\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"76\" y=\"34\" font-size=\"12\">[R]₀</text><text x=\"20\" y=\"108\">[R]</text><text x=\"8\" y=\"128\" font-size=\"11\">mol L⁻¹</text><text x=\"348\" y=\"142\" font-weight=\"600\">1</text><text x=\"318\" y=\"166\" font-weight=\"600\">2</text><text x=\"283\" y=\"184\" font-weight=\"600\">3</text><text x=\"220\" y=\"228\" text-anchor=\"middle\">t / s</text></g><line x1=\"18\" y1=\"114\" x2=\"56\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

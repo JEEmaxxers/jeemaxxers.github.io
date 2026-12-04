@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.kinetics",
+ "chapterSlug": "kinetics",
+ "chapterFullSlug": "che-kinetics",
+ "chapterName": "Chemical Kinetics",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.kinetics.half-life-and-order",
+ "subtopicSlug": "half-life-and-order",
+ "subtopicName": "Half-life and how it depends on order",
+ "patterns": [
+  {
+   "id": "half-life-versus-initial-concentration",
+   "name": "Half-life against initial concentration",
+   "approach_note": "The shape of the plot gives the order away: $t_{1/2}$ constant means first order, $t_{1/2} \\propto [A]_0$ (a straight line through the origin) means zero order, and $t_{1/2} \\propto 1/[A]_0$ means second order. For the zero-order line, read an unknown off by simple proportion.",
+   "count": 1
+  },
+  {
+   "id": "completion-time-versus-half-life",
+   "name": "Completion time compared with half-life",
+   "approach_note": "A zero-order reaction really does finish: $[A]$ falls linearly to zero at $t = [A]_0/k$, which is exactly twice its half-life. A first-order reaction decays exponentially and never reaches zero concentration, so its time for 100% completion is infinite.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q58",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.half-life-and-order",
+   "pattern_id": "completion-time-versus-half-life",
+   "format": "single",
+   "question": "$t_{100\\%}$ is the time required for the 100% completion of the reaction while $t_{1/2}$ is the time required for 50% of the reaction to be completed. Which of the following options correctly represents the relation between $t_{100\\%}$ and $t_{1/2}$ for **zero** and **first** order reactions respectively?",
+   "options": [
+    "$t_{100\\%} = (t_{1/2})^2$ and $t_{100\\%} = (t_{1/2})^{-\\infty}$",
+    "$t_{100\\%} = 2t_{1/2}$ and $t_{100\\%} = (t_{1/2})^{\\infty}$",
+    "$t_{100\\%} = 2t_{1/2}$ and $t_{100\\%} = (2t_{1/2})^2$",
+    "$t_{100\\%} = (t_{1/2})^{\\infty}$ and $t_{100\\%} = 2t_{1/2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$t_{100\\%} = 2t_{1/2}$ and $t_{100\\%} = (t_{1/2})^{\\infty}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the zero-order reaction.** Its integrated law is linear:\n\n$$[A] = [A]_0 - kt$$\n\nThe reaction is 100% complete when $[A] = 0$, which happens at a finite time\n\n$$t_{100\\%} = \\frac{[A]_0}{k}$$\n\nIt is half complete when $[A] = [A]_0/2$:\n\n$$\\frac{[A]_0}{2} = [A]_0 - k\\,t_{1/2} \\;\\Rightarrow\\; t_{1/2} = \\frac{[A]_0}{2k}$$\n\nDividing the two, $t_{100\\%} = 2\\,t_{1/2}$. A zero-order reaction genuinely stops, and it stops at exactly twice its half-life.\n\n**Step 2 — the first-order reaction.** Here the decay is exponential:\n\n$$[A] = [A]_0 e^{-kt}$$\n\nThis is never zero for any finite $t$; the concentration only approaches zero. So 100% completion needs\n\n$$t_{100\\%} = \\infty$$\n\n**Step 3 — matching the options.** The options write that infinite time as $(t_{1/2})^{\\infty}$, a shorthand for \"unbounded\". The pair that says $t_{100\\%} = 2t_{1/2}$ for zero order and $t_{100\\%} = (t_{1/2})^{\\infty}$ for first order is option **(2)**.\n\n**The catch to remember.** Half-life questions on first-order reactions are routine precisely *because* the reaction never finishes — every fixed fraction takes the same time, so we quote half-lives instead of completion times.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q75",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.half-life-and-order",
+   "pattern_id": "half-life-versus-initial-concentration",
+   "format": "numerical",
+   "question": "For a reaction $\\mathrm{A \\rightarrow P}$ at $T$ K, the half life $(t_{1/2})$ is plotted as a function of the initial concentration $[A]_0$ of $\\mathrm{A}$ as given below.\n\nThe value of $x$ in the given figure is \\_\\_\\_\\_\\_\\_ s. (Nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 90,
+    "text": "90"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — read the order off the shape of the plot.** The graph is a straight line **through the origin**, so\n\n$$t_{1/2} \\propto [A]_0$$\n\nThat proportionality is the signature of a **zero-order** reaction, for which\n\n$$t_{1/2} = \\frac{[A]_0}{2k}$$\n\n(For comparison: first order gives a horizontal line, second order gives a $1/[A]_0$ curve.)\n\n**Step 2 — use the proportionality directly.** Because the line passes through the origin, the ratio of the two half-lives equals the ratio of the two concentrations:\n\n$$\\frac{x}{240} = \\frac{1.5 \\times 10^{-3}}{4 \\times 10^{-3}}$$\n\n**Step 3 — solve.**\n\n$$x = 240 \\times \\frac{1.5}{4} = 240 \\times 0.375 = \\boxed{90}\\ \\mathrm{s}$$\n\n**Cross-check through $k$.** From the labelled point, $240 = \\dfrac{4 \\times 10^{-3}}{2k}$, so $k = 8.33 \\times 10^{-6}\\ \\mathrm{mol\\ L^{-1}\\ s^{-1}}$. Then $x = \\dfrac{1.5 \\times 10^{-3}}{2 \\times 8.33 \\times 10^{-6}} = 90\\ \\mathrm{s}$ — the same value.",
+   "svg": "<svg viewBox=\"0 0 400 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Half life plotted against initial concentration as a straight line through the origin, with the value x at 1.5 times ten to the minus three and 240 seconds at 4 times ten to the minus three\"><title>Half life against initial concentration</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M80 25 V205 H375\"/><path d=\"M80 205 L350 55\"/></g><g stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 4\" fill=\"none\"><path d=\"M80 80 H305 V205\"/><path d=\"M80 155 H170 V205\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"50\" y=\"90\" text-anchor=\"end\">240</text><text x=\"68\" y=\"157\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"26\" y=\"110\">t</text><text x=\"34\" y=\"114\" font-size=\"9\">1/2</text><text x=\"28\" y=\"130\">s</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">1.5×10⁻³</text><text x=\"312\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">4×10⁻³</text><text x=\"230\" y=\"246\" text-anchor=\"middle\">[A]₀ / mol L⁻¹</text></g><line x1=\"22\" y1=\"117\" x2=\"46\" y2=\"117\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
