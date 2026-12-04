@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 320,
+   "count": 331,
    "years": [
     2026
    ],
@@ -458,7 +458,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 127,
+     "count": 138,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -1321,6 +1321,79 @@
            ]
           }
          ]
+        },
+        {
+         "id": "che.hydrocarbons",
+         "slug": "hydrocarbons",
+         "fullSlug": "che-hydrocarbons",
+         "name": "Hydrocarbons",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "che.hydrocarbons.alkanes",
+           "slug": "alkanes",
+           "name": "Alkanes — preparation, combustion and halogenation",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "monochloro-product-count",
+             "name": "Counting monochlorination products",
+             "count": 1
+            },
+            {
+             "id": "alkane-from-combustion-stoichiometry",
+             "name": "Finding an alkane from its oxygen demand",
+             "count": 2
+            },
+            {
+             "id": "identifying-an-alkane-from-its-reactions",
+             "name": "Naming a compound from a list of its reactions",
+             "count": 1
+            },
+            {
+             "id": "which-route-gives-which-alkane",
+             "name": "Which preparation actually gives the alkane",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.hydrocarbons.alkenes-and-alkynes",
+           "slug": "alkenes-and-alkynes",
+           "name": "Alkenes and alkynes",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "alkene-from-ozonolysis-products",
+             "name": "Rebuilding an alkene from its ozonolysis products",
+             "count": 2
+            },
+            {
+             "id": "reaction-sequence-to-product",
+             "name": "Following a multi-step sequence to the final product",
+             "count": 2
+            },
+            {
+             "id": "alkene-stability-order",
+             "name": "Stability order of alkenes",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.hydrocarbons.aromatic-substitution",
+           "slug": "aromatic-substitution",
+           "name": "Aromatic substitution",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "friedel-crafts-limitations",
+             "name": "Limitations of Friedel–Crafts alkylation",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       }
@@ -2139,10 +2212,10 @@
   }
  },
  "totals": {
-  "published": 320,
+  "published": 331,
   "held": 2,
-  "notTranscribed": 353,
-  "subtopics": 104,
-  "patterns": 202
+  "notTranscribed": 342,
+  "subtopics": 107,
+  "patterns": 210
  }
 }

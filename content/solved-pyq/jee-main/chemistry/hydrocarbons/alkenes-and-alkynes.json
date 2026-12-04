@@ -1,0 +1,221 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.hydrocarbons",
+ "chapterSlug": "hydrocarbons",
+ "chapterFullSlug": "che-hydrocarbons",
+ "chapterName": "Hydrocarbons",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+ "subtopicSlug": "alkenes-and-alkynes",
+ "subtopicName": "Alkenes and alkynes",
+ "patterns": [
+  {
+   "id": "alkene-from-ozonolysis-products",
+   "name": "Rebuilding an alkene from its ozonolysis products",
+   "approach_note": "Reductive ozonolysis snips every $\\mathrm{C}{=}\\mathrm{C}$ and caps both ends with $\\mathrm{O}$. Work backwards: count the carbonyl carbons (that is twice the number of double bonds), then stitch the fragments back together by replacing pairs of $\\mathrm{C}{=}\\mathrm{O}$ with $\\mathrm{C}{=}\\mathrm{C}$.",
+   "count": 2
+  },
+  {
+   "id": "reaction-sequence-to-product",
+   "name": "Following a multi-step sequence to the final product",
+   "approach_note": "Carry one structure through the arrows, writing each intermediate out. Watch for the standard pairs: $\\mathrm{Br_2}$ then excess $\\mathrm{NaNH_2}$ builds an alkyne, $\\mathrm{Na/NH_3(l)}$ gives the *trans* alkene, and $\\mathrm{H_2O/H_2SO_4/HgSO_4}$ hydrates an alkyne to a carbonyl by Markovnikov's rule.",
+   "count": 2
+  },
+  {
+   "id": "alkene-stability-order",
+   "name": "Stability order of alkenes",
+   "approach_note": "Count the alkyl groups on the two doubly bonded carbons — more alkyl substituents means more hyperconjugation and a more stable alkene. Use *cis* versus *trans* only to separate alkenes that tie on substituent count.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q64",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "alkene-from-ozonolysis-products",
+   "format": "single",
+   "question": "An alkene (X) on ozonolysis followed by reduction gives the following products:\n\n$\\mathrm{HCHO}$ (2 moles), $\\quad \\mathrm{OHC{-}CO{-}CHO}$, $\\quad \\mathrm{CH_3CO{-}CO{-}COCH_3}$\n\nThe alkene (X) is:",
+   "options": [
+    "1,4-Dimethyl-3,5-dimethylenecyclohex-1-ene",
+    "4-Methyl-3,5,6-trimethylenecyclohex-1-ene",
+    "1,4,5-Trimethyl-3,6-dimethylenecyclohexa-1,4-diene",
+    "1,5-Dimethyl-3,6-dimethylenecyclohexa-1,4-diene"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "1,5-Dimethyl-3,6-dimethylenecyclohexa-1,4-diene"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — count the double bonds from the carbonyls.**\n\nReductive ozonolysis cuts each $\\mathrm{C}{=}\\mathrm{C}$ in two and caps both halves with $\\mathrm{O}$, so **every carbonyl carbon in the products was half of a double bond**. Counting them:\n\n- $2\\,\\mathrm{HCHO}$: 2 carbonyl carbons\n- $\\mathrm{OHC{-}CO{-}CHO}$: 3 carbonyl carbons\n- $\\mathrm{CH_3CO{-}CO{-}COCH_3}$: 3 carbonyl carbons\n\nThat is 8 carbonyl carbons, hence $8/2 = 4$ double bonds in (X).\n\n**Step 2 — count the carbons.**\n\n$$2(1) + 3 + 5 = 10 \\quad\\Longrightarrow\\quad \\text{(X) is } \\mathrm{C_{10}}$$\n\n**Step 3 — decide what is in the ring.**\n\nEach $\\mathrm{HCHO}$ is a lone carbon, so two of the four double bonds are **exocyclic** $\\mathrm{=CH_2}$ groups. The other two must lie *inside* a ring, because cutting them produced exactly two fragments rather than opening the molecule into separate pieces. Those two fragments supply $3 + 3 = 6$ ring carbons — a six-membered ring, with two methyls and two $\\mathrm{=CH_2}$ hanging off it. $6 + 2 + 2 = 10$ ✓\n\n**Step 4 — put the pieces back.**\n\nLabel the ring carbons $\\mathrm{C1}$–$\\mathrm{C6}$ and re-join each fragment's end carbonyls into ring double bonds.\n\n- Fragment $\\mathrm{OHC{-}CO{-}CHO}$: its two end carbons carry an $\\mathrm{H}$, so those ring carbons bear **hydrogen**; its middle carbonyl came from an exocyclic $\\mathrm{=CH_2}$.\n- Fragment $\\mathrm{CH_3CO{-}CO{-}COCH_3}$: its two end carbons carry a $\\mathrm{CH_3}$, so those ring carbons bear **methyl**; its middle carbonyl again came from an exocyclic $\\mathrm{=CH_2}$.\n\nSo around the ring the pattern is: methyl-bearing $sp^2$ carbon, $\\mathrm{=CH_2}$ carbon, hydrogen-bearing $sp^2$ carbon, and the two ring double bonds join a methyl carbon to a hydrogen carbon on each side. That is exactly structure (4): the two methyls end up at $\\mathrm{C1}$ and $\\mathrm{C5}$, the two methylene groups at $\\mathrm{C3}$ and $\\mathrm{C6}$, and the ring double bonds at $\\mathrm{C1}{=}\\mathrm{C2}$ and $\\mathrm{C4}{=}\\mathrm{C5}$.\n\n**Check it forwards.** Cutting $\\mathrm{C1}{=}\\mathrm{C2}$ and $\\mathrm{C4}{=}\\mathrm{C5}$ splits the ring into $\\{\\mathrm{C2},\\mathrm{C3},\\mathrm{C4}\\}$ and $\\{\\mathrm{C5},\\mathrm{C6},\\mathrm{C1}\\}$. The first gives $\\mathrm{OHC{-}CO{-}CHO}$, the second $\\mathrm{CH_3CO{-}CO{-}COCH_3}$, and the two exocyclic methylenes give $2\\,\\mathrm{HCHO}$. ✓\n\n**Answer: option 4.**\n\n**Why the others fail.** Options 1 and 2 have only three double bonds, so they could give at most three fragments, not four. Option 3 has eleven carbons and three methyls, which would put a $\\mathrm{CH_3CO}$ group on the three-carbon fragment as well.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 145 128\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene ring with one ring double bond, two methyl groups and two exocyclic methylene groups\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene ring with one ring double bond, two methyl groups and two exocyclic methylene groups</title><line x1=\"72\" y1=\"40\" x2=\"94.52\" y2=\"53\"/><line x1=\"94.52\" y1=\"53\" x2=\"94.52\" y2=\"79\"/><line x1=\"94.52\" y1=\"79\" x2=\"72\" y2=\"92\"/><line x1=\"72\" y1=\"92\" x2=\"49.48\" y2=\"79\"/><line x1=\"49.48\" y1=\"79\" x2=\"49.48\" y2=\"53\"/><line x1=\"52.68\" y1=\"74.32\" x2=\"52.68\" y2=\"57.68\"/><line x1=\"49.48\" y1=\"53\" x2=\"72\" y2=\"40\"/><line x1=\"73.6\" y1=\"40\" x2=\"73.6\" y2=\"18\"/><line x1=\"70.4\" y1=\"18\" x2=\"70.4\" y2=\"40\"/><line x1=\"94.52\" y1=\"53\" x2=\"116\" y2=\"40\"/><line x1=\"93.69\" y1=\"80.37\" x2=\"115.17\" y2=\"93.37\"/><line x1=\"116.83\" y1=\"90.63\" x2=\"95.35\" y2=\"77.63\"/><line x1=\"49.48\" y1=\"79\" x2=\"28\" y2=\"92\"/></svg>",
+    "<svg viewBox=\"0 0 145 128\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene ring with one ring double bond, one methyl group and three exocyclic methylene groups\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene ring with one ring double bond, one methyl group and three exocyclic methylene groups</title><line x1=\"72\" y1=\"40\" x2=\"94.52\" y2=\"53\"/><line x1=\"94.52\" y1=\"53\" x2=\"94.52\" y2=\"79\"/><line x1=\"94.52\" y1=\"79\" x2=\"72\" y2=\"92\"/><line x1=\"72\" y1=\"92\" x2=\"49.48\" y2=\"79\"/><line x1=\"49.48\" y1=\"79\" x2=\"49.48\" y2=\"53\"/><line x1=\"52.68\" y1=\"74.32\" x2=\"52.68\" y2=\"57.68\"/><line x1=\"49.48\" y1=\"53\" x2=\"72\" y2=\"40\"/><line x1=\"73.6\" y1=\"40\" x2=\"73.6\" y2=\"18\"/><line x1=\"70.4\" y1=\"18\" x2=\"70.4\" y2=\"40\"/><line x1=\"94.52\" y1=\"53\" x2=\"116\" y2=\"40\"/><line x1=\"93.69\" y1=\"80.37\" x2=\"115.17\" y2=\"93.37\"/><line x1=\"116.83\" y1=\"90.63\" x2=\"95.35\" y2=\"77.63\"/><line x1=\"70.4\" y1=\"92\" x2=\"70.4\" y2=\"114\"/><line x1=\"73.6\" y1=\"114\" x2=\"73.6\" y2=\"92\"/></svg>",
+    "<svg viewBox=\"0 0 145 128\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexadiene ring with three methyl groups and two exocyclic methylene groups\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexadiene ring with three methyl groups and two exocyclic methylene groups</title><line x1=\"72\" y1=\"40\" x2=\"94.52\" y2=\"53\"/><line x1=\"94.52\" y1=\"53\" x2=\"94.52\" y2=\"79\"/><line x1=\"94.52\" y1=\"79\" x2=\"72\" y2=\"92\"/><line x1=\"88.86\" y1=\"78.57\" x2=\"74.45\" y2=\"86.89\"/><line x1=\"72\" y1=\"92\" x2=\"49.48\" y2=\"79\"/><line x1=\"49.48\" y1=\"79\" x2=\"49.48\" y2=\"53\"/><line x1=\"49.48\" y1=\"53\" x2=\"72\" y2=\"40\"/><line x1=\"55.14\" y1=\"53.43\" x2=\"69.55\" y2=\"45.11\"/><line x1=\"49.48\" y1=\"53\" x2=\"28\" y2=\"40\"/><line x1=\"95.35\" y1=\"54.37\" x2=\"116.83\" y2=\"41.37\"/><line x1=\"115.17\" y1=\"38.63\" x2=\"93.69\" y2=\"51.63\"/><line x1=\"94.52\" y1=\"79\" x2=\"116\" y2=\"92\"/><line x1=\"72\" y1=\"92\" x2=\"72\" y2=\"114\"/><line x1=\"48.65\" y1=\"77.63\" x2=\"27.17\" y2=\"90.63\"/><line x1=\"28.83\" y1=\"93.37\" x2=\"50.31\" y2=\"80.37\"/></svg>",
+    "<svg viewBox=\"0 0 145 128\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexadiene ring with two methyl groups and two exocyclic methylene groups\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexadiene ring with two methyl groups and two exocyclic methylene groups</title><line x1=\"72\" y1=\"40\" x2=\"94.52\" y2=\"53\"/><line x1=\"94.52\" y1=\"53\" x2=\"94.52\" y2=\"79\"/><line x1=\"94.52\" y1=\"79\" x2=\"72\" y2=\"92\"/><line x1=\"88.86\" y1=\"78.57\" x2=\"74.45\" y2=\"86.89\"/><line x1=\"72\" y1=\"92\" x2=\"49.48\" y2=\"79\"/><line x1=\"49.48\" y1=\"79\" x2=\"49.48\" y2=\"53\"/><line x1=\"49.48\" y1=\"53\" x2=\"72\" y2=\"40\"/><line x1=\"55.14\" y1=\"53.43\" x2=\"69.55\" y2=\"45.11\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"18\"/><line x1=\"95.35\" y1=\"54.37\" x2=\"116.83\" y2=\"41.37\"/><line x1=\"115.17\" y1=\"38.63\" x2=\"93.69\" y2=\"51.63\"/><line x1=\"94.52\" y1=\"79\" x2=\"116\" y2=\"92\"/><line x1=\"48.65\" y1=\"77.63\" x2=\"27.17\" y2=\"90.63\"/><line x1=\"28.83\" y1=\"93.37\" x2=\"50.31\" y2=\"80.37\"/></svg>"
+   ]
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q64",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "reaction-sequence-to-product",
+   "format": "single",
+   "question": "Compound (X), styrene $\\mathrm{C_6H_5{-}CH{=}CH_2}$, is subjected to the following sequence of reactions:\n\n(i) $\\mathrm{Br_2}$ / $\\mathrm{CHCl_3}$\n\n(ii) $\\mathrm{NaNH_2}$ excess\n\n(iii) $\\mathrm{CH_3I}$\n\n(iv) $\\mathrm{H_2}$, $\\mathrm{Na/NH_3}\\,(l)$\n\nMolar mass of the major product (Y) formed is __________ $\\mathrm{g\\ mol^{-1}}$.\n\n(Given molar mass in $\\mathrm{g\\ mol^{-1}}$ — C: 12, H: 1, O: 16)",
+   "options": [
+    "90",
+    "118",
+    "160",
+    "125"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "118"
+   },
+   "answer_source": "official",
+   "solution": "**Step (i) — bromination of the double bond.**\n\n$\\mathrm{Br_2}$ in an inert solvent adds across the alkene:\n\n$$\\mathrm{C_6H_5{-}CH{=}CH_2} \\;\\xrightarrow{\\;\\mathrm{Br_2}/\\mathrm{CHCl_3}\\;}\\; \\mathrm{C_6H_5{-}CHBr{-}CH_2Br}$$\n\n**Step (ii) — double dehydrohalogenation.**\n\nExcess $\\mathrm{NaNH_2}$ removes $\\mathrm{HBr}$ twice, turning the vicinal dibromide into an alkyne. With the base in excess, the terminal alkyne is then deprotonated to its sodium acetylide:\n\n$$\\mathrm{C_6H_5{-}CHBr{-}CH_2Br} \\;\\xrightarrow{\\;2\\,\\mathrm{NaNH_2}\\;}\\; \\mathrm{C_6H_5{-}C}{\\equiv}\\mathrm{CH} \\;\\xrightarrow{\\;\\mathrm{NaNH_2}\\;}\\; \\mathrm{C_6H_5{-}C}{\\equiv}\\mathrm{C^-Na^+}$$\n\nThis is the reason the question says *excess* — one equivalent would stop at phenylacetylene.\n\n**Step (iii) — alkylation.**\n\nThe acetylide is a strong nucleophile and displaces iodide from $\\mathrm{CH_3I}$ by $S_N2$:\n\n$$\\mathrm{C_6H_5{-}C}{\\equiv}\\mathrm{C^-} + \\mathrm{CH_3I} \\longrightarrow \\mathrm{C_6H_5{-}C}{\\equiv}\\mathrm{C{-}CH_3}$$\n\n**Step (iv) — dissolving-metal reduction.**\n\n$\\mathrm{Na}$ in liquid $\\mathrm{NH_3}$ reduces an internal alkyne to the **trans** alkene (a radical-anion mechanism, which places the two bulky groups on opposite sides):\n\n$$\\mathrm{C_6H_5{-}C}{\\equiv}\\mathrm{C{-}CH_3} \\;\\xrightarrow{\\;\\mathrm{Na/NH_3}(l)\\;}\\; \\textit{trans}\\text{-}\\mathrm{C_6H_5{-}CH{=}CH{-}CH_3}$$\n\nSo (Y) is *trans*-1-phenylpropene.\n\n**Step 5 — molar mass.**\n\n$\\mathrm{C_6H_5{-}CH{=}CH{-}CH_3}$ is $\\mathrm{C_9H_{10}}$:\n\n$$M = 9(12) + 10(1) = 108 + 10 = 118\\ \\mathrm{g\\ mol^{-1}}$$\n\n**Answer: option 2 — 118.**\n\n**The usual slip.** Reaching for $\\mathrm{H_2}$ with $\\mathrm{Pd/C}$ instead would reduce the alkyne all the way to propylbenzene, $\\mathrm{C_9H_{12}}$, $M = 120$ — and reading step (iv) as Lindlar's catalyst gives the *cis* alkene, which has the same mass but the wrong stereochemistry. $\\mathrm{Na/NH_3}(l)$ always means *trans*.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "alkene-stability-order",
+   "format": "single",
+   "question": "IUPAC name of the some alkenes are given below. Find out the correct stability order.\n\nA. 2-Methylbut-2-ene\n\nB. *cis*-But-2-ene\n\nC. 2, 3-Dimethylbut-2-ene\n\nD. Prop-1-ene\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "$C > A > B > D$",
+    "$C > A > D > B$",
+    "$B > D > A > C$",
+    "$A > B > C > D$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$C > A > B > D$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — draw each one and count the alkyl groups on the $\\mathrm{C}{=}\\mathrm{C}$.**\n\nAlkene stability rises with the number of alkyl substituents on the two doubly bonded carbons, because each $\\mathrm{C{-}H}$ bond on an adjacent $sp^3$ carbon can hyperconjugate with the $\\pi$ system.\n\n| | Alkene | Structure | Alkyl groups on the $\\mathrm{C}{=}\\mathrm{C}$ |\n|---|---|---|---|\n| C | 2,3-dimethylbut-2-ene | $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{C}(\\mathrm{CH_3})_2$ | **4** (tetrasubstituted) |\n| A | 2-methylbut-2-ene | $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH{-}CH_3}$ | **3** (trisubstituted) |\n| B | *cis*-but-2-ene | $\\mathrm{CH_3{-}CH}{=}\\mathrm{CH{-}CH_3}$ | **2** (disubstituted) |\n| D | prop-1-ene | $\\mathrm{CH_3{-}CH}{=}\\mathrm{CH_2}$ | **1** (monosubstituted) |\n\n**Step 2 — read off the order.**\n\n$$C \\;>\\; A \\;>\\; B \\;>\\; D$$\n\n**Answer: option 1.**\n\n**Where the *cis* label matters — and where it does not.** Being *cis* costs **B** some stability relative to *trans*-but-2-ene, but it is still disubstituted, so it stays ahead of monosubstituted prop-1-ene. Option 2 is the trap for anyone who lets the *cis* penalty push B below D; the substituent count always wins over the geometry when the counts differ.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q64",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "alkene-from-ozonolysis-products",
+   "format": "single",
+   "question": "\"P\" is a hydrocarbon of molecular formula $\\mathrm{C_8H_{14}}$. On ozonolysis, \"P\" forms \"Q\". \"Q\" on treatment with alkali under reflux condition produces \"R\", which on treatment with $\\mathrm{I_2/NaOH}$ gives a yellow precipitate. Acidification of the solution gives \"S\". The structure of \"S\" is given below:",
+   "options": [
+    "3,6-Dimethylcyclohex-1-ene",
+    "1-Ethylcyclohex-1-ene",
+    "1-Ethyl-2-methylcyclopent-1-ene",
+    "1,2-Dimethylcyclohex-1-ene"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "1,2-Dimethylcyclohex-1-ene"
+   },
+   "answer_source": "official",
+   "solution": "Work backwards from \"S\".\n\n**Step 1 — what the iodoform test tells you.**\n\n$\\mathrm{I_2/NaOH}$ gives a yellow precipitate of $\\mathrm{CHI_3}$ only with a $\\mathrm{CH_3CO{-}}$ group (or a $\\mathrm{CH_3CH(OH)-}$ group). The reaction replaces that acetyl group with a carboxylate, and acidification gives the acid \"S\". So \"R\" is \"S\" with its $\\mathrm{COOH}$ swapped back for $\\mathrm{COCH_3}$:\n\n$$\\text{\"R\"} = 1\\text{-acetyl-}2\\text{-methylcyclopent-1-ene}$$\n\n**Step 2 — undo the aldol condensation.**\n\n\"R\" is a cyclic $\\alpha,\\beta$-unsaturated ketone, which is the signature of an **intramolecular aldol condensation** under alkali and reflux. Running it backwards — add water across the $\\mathrm{C}{=}\\mathrm{C}$ and split the ring at the bond the aldol formed — opens \"R\" into a straight-chain diketone:\n\n$$\\text{\"Q\"} = \\mathrm{CH_3{-}CO{-}CH_2CH_2CH_2CH_2{-}CO{-}CH_3} \\quad(\\text{octane-2,7-dione})$$\n\nCheck it forwards: the enolate at $\\mathrm{C3}$ attacks the $\\mathrm{C7}$ carbonyl, closing a five-membered ring ($\\mathrm{C3}$–$\\mathrm{C7}$), and loss of water gives exactly 1-acetyl-2-methylcyclopentene. ✓\n\n**Step 3 — undo the ozonolysis.**\n\n\"Q\" has two carbonyl carbons, so \"P\" had one $\\mathrm{C}{=}\\mathrm{C}$. Because \"Q\" is a single chain rather than two fragments, that double bond was **inside a ring**. Rejoin $\\mathrm{C2}$ and $\\mathrm{C7}$ with a double bond:\n\n$$\\text{\"P\"} = 1,2\\text{-dimethylcyclohex-1-ene}$$\n\nThe six ring carbons are the old $\\mathrm{C2}$–$\\mathrm{C7}$; the old $\\mathrm{C1}$ and $\\mathrm{C8}$ methyls stay as the two methyl substituents.\n\n**Step 4 — check the formula.**\n\nA cyclohexene ring is $\\mathrm{C_6H_{10}}$ as a unit; adding two methyls gives $\\mathrm{C_8H_{14}}$ ✓, and the degree of unsaturation is 2 (one ring, one double bond) ✓.\n\n**Answer: option 4 — 1,2-dimethylcyclohex-1-ene.**\n\n**Why not the others.** All four options are $\\mathrm{C_8H_{14}}$, so the formula alone does not decide it. Option 1 ozonolyses to a dialdehyde, which has no methyl ketone and so fails the iodoform test. Option 2 gives a keto-aldehyde. Option 3 is a five-ring, which on ring-opening gives a $\\mathrm{C_8}$ diketone whose aldol closure would give a four- or six-membered ring, not the five-membered \"S\".",
+   "svg": "<svg viewBox=\"0 0 190 152\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"2-methylcyclopent-1-ene-1-carboxylic acid\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>2-methylcyclopent-1-ene-1-carboxylic acid</title><line x1=\"70\" y1=\"40\" x2=\"98.5\" y2=\"60.7\"/><line x1=\"96.98\" y1=\"60.21\" x2=\"86.08\" y2=\"93.81\"/><line x1=\"89.12\" y1=\"94.79\" x2=\"100.02\" y2=\"61.19\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"52.4\" y2=\"94.3\"/><line x1=\"52.4\" y1=\"94.3\" x2=\"41.5\" y2=\"60.7\"/><line x1=\"41.5\" y1=\"60.7\" x2=\"70\" y2=\"40\"/><line x1=\"98.5\" y1=\"60.7\" x2=\"128\" y2=\"60.7\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"87.6\" y2=\"120\"/><text x=\"132\" y=\"60.7\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"87.6\" y=\"131\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">COOH</text></svg>",
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 175 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene with a methyl group on each of the two carbons next to the double bond\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene with a methyl group on each of the two carbons next to the double bond</title><line x1=\"111\" y1=\"66\" x2=\"98\" y2=\"88.52\"/><line x1=\"98\" y1=\"88.52\" x2=\"72\" y2=\"88.52\"/><line x1=\"93.32\" y1=\"85.32\" x2=\"76.68\" y2=\"85.32\"/><line x1=\"72\" y1=\"88.52\" x2=\"59\" y2=\"66\"/><line x1=\"59\" y1=\"66\" x2=\"72\" y2=\"43.48\"/><line x1=\"72\" y1=\"43.48\" x2=\"98\" y2=\"43.48\"/><line x1=\"98\" y1=\"43.48\" x2=\"111\" y2=\"66\"/><line x1=\"111\" y1=\"66\" x2=\"137\" y2=\"66\"/><line x1=\"59\" y1=\"66\" x2=\"33\" y2=\"66\"/><text x=\"141\" y=\"66\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"29\" y=\"66\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>",
+    "<svg viewBox=\"0 0 170 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene carrying an ethyl group on one of the doubly bonded carbons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene carrying an ethyl group on one of the doubly bonded carbons</title><line x1=\"70\" y1=\"44\" x2=\"92.52\" y2=\"57\"/><line x1=\"92.52\" y1=\"57\" x2=\"92.52\" y2=\"83\"/><line x1=\"92.52\" y1=\"83\" x2=\"70\" y2=\"96\"/><line x1=\"70\" y1=\"96\" x2=\"47.48\" y2=\"83\"/><line x1=\"47.48\" y1=\"83\" x2=\"47.48\" y2=\"57\"/><line x1=\"47.48\" y1=\"57\" x2=\"70\" y2=\"44\"/><line x1=\"53.14\" y1=\"57.43\" x2=\"67.55\" y2=\"49.11\"/><line x1=\"70\" y1=\"44\" x2=\"94\" y2=\"31\"/><text x=\"98\" y=\"31\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂CH₃</text></svg>",
+    "<svg viewBox=\"0 0 200 152\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclopentene carrying a methyl group and an ethyl group on the two doubly bonded carbons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclopentene carrying a methyl group and an ethyl group on the two doubly bonded carbons</title><line x1=\"70\" y1=\"40\" x2=\"98.5\" y2=\"60.7\"/><line x1=\"96.98\" y1=\"60.21\" x2=\"86.08\" y2=\"93.81\"/><line x1=\"89.12\" y1=\"94.79\" x2=\"100.02\" y2=\"61.19\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"52.4\" y2=\"94.3\"/><line x1=\"52.4\" y1=\"94.3\" x2=\"41.5\" y2=\"60.7\"/><line x1=\"41.5\" y1=\"60.7\" x2=\"70\" y2=\"40\"/><line x1=\"98.5\" y1=\"60.7\" x2=\"128\" y2=\"60.7\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"87.6\" y2=\"120\"/><text x=\"132\" y=\"60.7\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"87.6\" y=\"131\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂CH₃</text></svg>",
+    "<svg viewBox=\"0 0 165 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene with a methyl group on each of the two doubly bonded carbons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene with a methyl group on each of the two doubly bonded carbons</title><line x1=\"70\" y1=\"48\" x2=\"92.52\" y2=\"61\"/><line x1=\"92.52\" y1=\"61\" x2=\"92.52\" y2=\"87\"/><line x1=\"92.52\" y1=\"87\" x2=\"70\" y2=\"100\"/><line x1=\"70\" y1=\"100\" x2=\"47.48\" y2=\"87\"/><line x1=\"47.48\" y1=\"87\" x2=\"47.48\" y2=\"61\"/><line x1=\"47.48\" y1=\"61\" x2=\"70\" y2=\"48\"/><line x1=\"53.14\" y1=\"61.43\" x2=\"67.55\" y2=\"53.11\"/><line x1=\"70\" y1=\"48\" x2=\"70\" y2=\"30\"/><line x1=\"47.48\" y1=\"61\" x2=\"25\" y2=\"48\"/><text x=\"70\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"21\" y=\"48\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>"
+   ]
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q65",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "reaction-sequence-to-product",
+   "format": "single",
+   "question": "An optically active alkyl bromide $\\mathrm{C_4H_9Br}$, reacts with ethanolic $\\mathrm{KOH}$ to form major compound [A] which reacts with bromine to give compound [B]. Compound [B] reacts with **ethanolic KOH and sodamide** to give compound [C]. One molecule of water adds to compound [C] on warming with mercuric sulphate and dilute sulphuric acid at 333 K to form compound [D]. The functional group in compound D will be confirmed by :",
+   "options": [
+    "Haloform test",
+    "Lucas test",
+    "Silver mirror test",
+    "Benedict test"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Haloform test"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — identify the starting bromide from \"optically active\".**\n\nThe four $\\mathrm{C_4H_9Br}$ isomers are 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane and 2-bromo-2-methylpropane. Only **2-bromobutane** has a carbon bearing four different groups ($\\mathrm{H}$, $\\mathrm{Br}$, $\\mathrm{CH_3}$, $\\mathrm{C_2H_5}$), so only it can be optically active.\n\n**Step 2 — [A], elimination.**\n\nEthanolic $\\mathrm{KOH}$ favours elimination over substitution. By Saytzeff's rule the more substituted alkene wins:\n\n$$\\mathrm{CH_3{-}CHBr{-}CH_2CH_3} \\;\\xrightarrow{\\;\\text{alc. }\\mathrm{KOH}\\;}\\; \\mathrm{CH_3{-}CH}{=}\\mathrm{CH{-}CH_3} \\quad [\\mathrm{A}] = \\text{but-2-ene}$$\n\n**Step 3 — [B], bromination.**\n\n$$\\mathrm{CH_3{-}CH}{=}\\mathrm{CH{-}CH_3} + \\mathrm{Br_2} \\longrightarrow \\mathrm{CH_3{-}CHBr{-}CHBr{-}CH_3} \\quad [\\mathrm{B}] = \\text{2,3-dibromobutane}$$\n\n**Step 4 — [C], double dehydrohalogenation.**\n\nAlcoholic $\\mathrm{KOH}$ removes the first $\\mathrm{HBr}$ to give a vinyl bromide; the stronger base $\\mathrm{NaNH_2}$ is needed for the second:\n\n$$\\mathrm{CH_3{-}CHBr{-}CHBr{-}CH_3} \\;\\xrightarrow{\\;\\text{alc. }\\mathrm{KOH},\\ \\mathrm{NaNH_2}\\;}\\; \\mathrm{CH_3{-}C}{\\equiv}\\mathrm{C{-}CH_3} \\quad [\\mathrm{C}] = \\text{but-2-yne}$$\n\n**Step 5 — [D], hydration.**\n\n$\\mathrm{H_2O}/\\mathrm{H_2SO_4}/\\mathrm{HgSO_4}$ at 333 K adds water across the triple bond by Markovnikov's rule; the enol tautomerises to the carbonyl. But-2-yne is symmetrical, so either way round gives the same product:\n\n$$\\mathrm{CH_3{-}C}{\\equiv}\\mathrm{C{-}CH_3} \\;\\xrightarrow{\\;\\mathrm{H_2O},\\ \\mathrm{HgSO_4},\\ \\mathrm{H_2SO_4}\\;}\\; \\mathrm{CH_3{-}CO{-}CH_2{-}CH_3} \\quad [\\mathrm{D}] = \\text{butan-2-one}$$\n\n**Step 6 — pick the confirming test.**\n\n[D] is a **methyl ketone**. The haloform (iodoform) test — $\\mathrm{I_2/NaOH}$ giving a yellow $\\mathrm{CHI_3}$ precipitate — is the test for a $\\mathrm{CH_3CO{-}}$ group, so it confirms the functional group here.\n\n**Answer: option 1 — Haloform test.**\n\n**Why the others are out.** The Lucas test ($\\mathrm{ZnCl_2}/\\mathrm{conc.\\ HCl}$) distinguishes $1^\\circ$, $2^\\circ$ and $3^\\circ$ **alcohols**. The silver mirror (Tollens') and Benedict's tests detect **aldehydes** — a ketone gives a negative result with both, which is precisely how aldehydes and ketones are told apart.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

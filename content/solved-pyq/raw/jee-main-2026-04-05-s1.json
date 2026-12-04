@@ -1983,22 +1983,33 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "alkene-from-ozonolysis-products",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "\"P\" is a hydrocarbon of molecular formula $\\mathrm{C_8H_{14}}$. On ozonolysis, \"P\" forms \"Q\". \"Q\" on treatment with alkali under reflux condition produces \"R\", which on treatment with $\\mathrm{I_2/NaOH}$ gives a yellow precipitate. Acidification of the solution gives \"S\". The structure of \"S\" is given below:",
+   "options": [
+    "3,6-Dimethylcyclohex-1-ene",
+    "1-Ethylcyclohex-1-ene",
+    "1-Ethyl-2-methylcyclopent-1-ene",
+    "1,2-Dimethylcyclohex-1-ene"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "1,2-Dimethylcyclohex-1-ene"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "Work backwards from \"S\".\n\n**Step 1 — what the iodoform test tells you.**\n\n$\\mathrm{I_2/NaOH}$ gives a yellow precipitate of $\\mathrm{CHI_3}$ only with a $\\mathrm{CH_3CO{-}}$ group (or a $\\mathrm{CH_3CH(OH)-}$ group). The reaction replaces that acetyl group with a carboxylate, and acidification gives the acid \"S\". So \"R\" is \"S\" with its $\\mathrm{COOH}$ swapped back for $\\mathrm{COCH_3}$:\n\n$$\\text{\"R\"} = 1\\text{-acetyl-}2\\text{-methylcyclopent-1-ene}$$\n\n**Step 2 — undo the aldol condensation.**\n\n\"R\" is a cyclic $\\alpha,\\beta$-unsaturated ketone, which is the signature of an **intramolecular aldol condensation** under alkali and reflux. Running it backwards — add water across the $\\mathrm{C}{=}\\mathrm{C}$ and split the ring at the bond the aldol formed — opens \"R\" into a straight-chain diketone:\n\n$$\\text{\"Q\"} = \\mathrm{CH_3{-}CO{-}CH_2CH_2CH_2CH_2{-}CO{-}CH_3} \\quad(\\text{octane-2,7-dione})$$\n\nCheck it forwards: the enolate at $\\mathrm{C3}$ attacks the $\\mathrm{C7}$ carbonyl, closing a five-membered ring ($\\mathrm{C3}$–$\\mathrm{C7}$), and loss of water gives exactly 1-acetyl-2-methylcyclopentene. ✓\n\n**Step 3 — undo the ozonolysis.**\n\n\"Q\" has two carbonyl carbons, so \"P\" had one $\\mathrm{C}{=}\\mathrm{C}$. Because \"Q\" is a single chain rather than two fragments, that double bond was **inside a ring**. Rejoin $\\mathrm{C2}$ and $\\mathrm{C7}$ with a double bond:\n\n$$\\text{\"P\"} = 1,2\\text{-dimethylcyclohex-1-ene}$$\n\nThe six ring carbons are the old $\\mathrm{C2}$–$\\mathrm{C7}$; the old $\\mathrm{C1}$ and $\\mathrm{C8}$ methyls stay as the two methyl substituents.\n\n**Step 4 — check the formula.**\n\nA cyclohexene ring is $\\mathrm{C_6H_{10}}$ as a unit; adding two methyls gives $\\mathrm{C_8H_{14}}$ ✓, and the degree of unsaturation is 2 (one ring, one double bond) ✓.\n\n**Answer: option 4 — 1,2-dimethylcyclohex-1-ene.**\n\n**Why not the others.** All four options are $\\mathrm{C_8H_{14}}$, so the formula alone does not decide it. Option 1 ozonolyses to a dialdehyde, which has no methyl ketone and so fails the iodoform test. Option 2 gives a keto-aldehyde. Option 3 is a five-ring, which on ring-opening gives a $\\mathrm{C_8}$ diketone whose aldol closure would give a four- or six-membered ring, not the five-membered \"S\".",
+   "svg": "<svg viewBox=\"0 0 190 152\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"2-methylcyclopent-1-ene-1-carboxylic acid\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>2-methylcyclopent-1-ene-1-carboxylic acid</title><line x1=\"70\" y1=\"40\" x2=\"98.5\" y2=\"60.7\"/><line x1=\"96.98\" y1=\"60.21\" x2=\"86.08\" y2=\"93.81\"/><line x1=\"89.12\" y1=\"94.79\" x2=\"100.02\" y2=\"61.19\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"52.4\" y2=\"94.3\"/><line x1=\"52.4\" y1=\"94.3\" x2=\"41.5\" y2=\"60.7\"/><line x1=\"41.5\" y1=\"60.7\" x2=\"70\" y2=\"40\"/><line x1=\"98.5\" y1=\"60.7\" x2=\"128\" y2=\"60.7\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"87.6\" y2=\"120\"/><text x=\"132\" y=\"60.7\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"87.6\" y=\"131\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">COOH</text></svg>",
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 175 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene with a methyl group on each of the two carbons next to the double bond\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene with a methyl group on each of the two carbons next to the double bond</title><line x1=\"111\" y1=\"66\" x2=\"98\" y2=\"88.52\"/><line x1=\"98\" y1=\"88.52\" x2=\"72\" y2=\"88.52\"/><line x1=\"93.32\" y1=\"85.32\" x2=\"76.68\" y2=\"85.32\"/><line x1=\"72\" y1=\"88.52\" x2=\"59\" y2=\"66\"/><line x1=\"59\" y1=\"66\" x2=\"72\" y2=\"43.48\"/><line x1=\"72\" y1=\"43.48\" x2=\"98\" y2=\"43.48\"/><line x1=\"98\" y1=\"43.48\" x2=\"111\" y2=\"66\"/><line x1=\"111\" y1=\"66\" x2=\"137\" y2=\"66\"/><line x1=\"59\" y1=\"66\" x2=\"33\" y2=\"66\"/><text x=\"141\" y=\"66\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"29\" y=\"66\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>",
+    "<svg viewBox=\"0 0 170 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene carrying an ethyl group on one of the doubly bonded carbons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene carrying an ethyl group on one of the doubly bonded carbons</title><line x1=\"70\" y1=\"44\" x2=\"92.52\" y2=\"57\"/><line x1=\"92.52\" y1=\"57\" x2=\"92.52\" y2=\"83\"/><line x1=\"92.52\" y1=\"83\" x2=\"70\" y2=\"96\"/><line x1=\"70\" y1=\"96\" x2=\"47.48\" y2=\"83\"/><line x1=\"47.48\" y1=\"83\" x2=\"47.48\" y2=\"57\"/><line x1=\"47.48\" y1=\"57\" x2=\"70\" y2=\"44\"/><line x1=\"53.14\" y1=\"57.43\" x2=\"67.55\" y2=\"49.11\"/><line x1=\"70\" y1=\"44\" x2=\"94\" y2=\"31\"/><text x=\"98\" y=\"31\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂CH₃</text></svg>",
+    "<svg viewBox=\"0 0 200 152\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclopentene carrying a methyl group and an ethyl group on the two doubly bonded carbons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclopentene carrying a methyl group and an ethyl group on the two doubly bonded carbons</title><line x1=\"70\" y1=\"40\" x2=\"98.5\" y2=\"60.7\"/><line x1=\"96.98\" y1=\"60.21\" x2=\"86.08\" y2=\"93.81\"/><line x1=\"89.12\" y1=\"94.79\" x2=\"100.02\" y2=\"61.19\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"52.4\" y2=\"94.3\"/><line x1=\"52.4\" y1=\"94.3\" x2=\"41.5\" y2=\"60.7\"/><line x1=\"41.5\" y1=\"60.7\" x2=\"70\" y2=\"40\"/><line x1=\"98.5\" y1=\"60.7\" x2=\"128\" y2=\"60.7\"/><line x1=\"87.6\" y1=\"94.3\" x2=\"87.6\" y2=\"120\"/><text x=\"132\" y=\"60.7\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"87.6\" y=\"131\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂CH₃</text></svg>",
+    "<svg viewBox=\"0 0 165 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclohexene with a methyl group on each of the two doubly bonded carbons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclohexene with a methyl group on each of the two doubly bonded carbons</title><line x1=\"70\" y1=\"48\" x2=\"92.52\" y2=\"61\"/><line x1=\"92.52\" y1=\"61\" x2=\"92.52\" y2=\"87\"/><line x1=\"92.52\" y1=\"87\" x2=\"70\" y2=\"100\"/><line x1=\"70\" y1=\"100\" x2=\"47.48\" y2=\"87\"/><line x1=\"47.48\" y1=\"87\" x2=\"47.48\" y2=\"61\"/><line x1=\"47.48\" y1=\"61\" x2=\"70\" y2=\"48\"/><line x1=\"53.14\" y1=\"61.43\" x2=\"67.55\" y2=\"53.11\"/><line x1=\"70\" y1=\"48\" x2=\"70\" y2=\"30\"/><line x1=\"47.48\" y1=\"61\" x2=\"25\" y2=\"48\"/><text x=\"70\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"21\" y=\"48\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>"
+   ]
   },
   {
    "id": "jee-main-2026-04-05-s1-q65",
@@ -2012,22 +2023,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.aromatic-substitution",
+   "pattern_id": "friedel-crafts-limitations",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For the following Friedel Craft's alkylation reaction, which of the statements are **correct**?\n\n$$\\mathrm{C_6H_6} \\;+\\; \\mathrm{CH_3CH_2CH_2Cl} \\;\\xrightarrow[\\text{Anhydrous}]{\\;\\mathrm{AlCl_3}\\;}\\; \\text{Alkyl benzene}$$\n\nA. Major product is n-propyl benzene.\n\nB. iso-propyl carbocation intermediate is also generated.\n\nC. Multiple substitution is inevitable.\n\nD. Introducing electron-donating substituent on benzene will not produce any alkyl benzene.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and D only",
+    "B and C only",
+    "A and C only",
+    "B and D only"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "B and C only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement A — false.**\n\n$\\mathrm{AlCl_3}$ pulls the chloride off 1-chloropropane to give the *primary* propyl cation. Primary cations are far too unstable to survive, so a 1,2-hydride shift converts it to the secondary isopropyl cation before it ever reaches the ring:\n\n$$\\mathrm{CH_3CH_2CH_2^+} \\;\\xrightarrow{\\;\\text{1,2-H shift}\\;}\\; (\\mathrm{CH_3})_2\\mathrm{CH^+}$$\n\nThe major product is therefore **isopropylbenzene (cumene)**, not $n$-propylbenzene.\n\n**Statement B — true.**\n\nThat same shift is exactly what Statement B asserts: the isopropyl carbocation is generated along the way.\n\n**Statement C — true.**\n\nAn alkyl group is electron-donating, so the monoalkylated product is *more* nucleophilic than benzene itself and reacts faster than the starting material. Polyalkylation is therefore unavoidable, and it is the standard reason Friedel–Crafts alkylation is a poor synthetic method (acylation, where the $\\mathrm{C}{=}\\mathrm{O}$ deactivates the ring, does not have this problem).\n\n**Statement D — false.**\n\nIt has the electronics backwards. An **electron-donating** substituent activates the ring and makes alkylation easier. What kills the reaction is a strongly **deactivating** group — $\\mathrm{NO_2}$, $\\mathrm{CN}$, $\\mathrm{SO_3H}$, $\\mathrm{COR}$ — or a basic amino group that ties up the $\\mathrm{AlCl_3}$.\n\n**So B and C are correct.**\n\n**Answer: option 2 — B and C only.**\n\n**Memory hook.** The three standard limitations of Friedel–Crafts alkylation are *rearrangement*, *polyalkylation* and *no reaction on deactivated rings*. Statements B and C name the first two; Statement D mangles the third.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q66",

@@ -2003,22 +2003,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "reaction-sequence-to-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An optically active alkyl bromide $\\mathrm{C_4H_9Br}$, reacts with ethanolic $\\mathrm{KOH}$ to form major compound [A] which reacts with bromine to give compound [B]. Compound [B] reacts with **ethanolic KOH and sodamide** to give compound [C]. One molecule of water adds to compound [C] on warming with mercuric sulphate and dilute sulphuric acid at 333 K to form compound [D]. The functional group in compound D will be confirmed by :",
+   "options": [
+    "Haloform test",
+    "Lucas test",
+    "Silver mirror test",
+    "Benedict test"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Haloform test"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — identify the starting bromide from \"optically active\".**\n\nThe four $\\mathrm{C_4H_9Br}$ isomers are 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane and 2-bromo-2-methylpropane. Only **2-bromobutane** has a carbon bearing four different groups ($\\mathrm{H}$, $\\mathrm{Br}$, $\\mathrm{CH_3}$, $\\mathrm{C_2H_5}$), so only it can be optically active.\n\n**Step 2 — [A], elimination.**\n\nEthanolic $\\mathrm{KOH}$ favours elimination over substitution. By Saytzeff's rule the more substituted alkene wins:\n\n$$\\mathrm{CH_3{-}CHBr{-}CH_2CH_3} \\;\\xrightarrow{\\;\\text{alc. }\\mathrm{KOH}\\;}\\; \\mathrm{CH_3{-}CH}{=}\\mathrm{CH{-}CH_3} \\quad [\\mathrm{A}] = \\text{but-2-ene}$$\n\n**Step 3 — [B], bromination.**\n\n$$\\mathrm{CH_3{-}CH}{=}\\mathrm{CH{-}CH_3} + \\mathrm{Br_2} \\longrightarrow \\mathrm{CH_3{-}CHBr{-}CHBr{-}CH_3} \\quad [\\mathrm{B}] = \\text{2,3-dibromobutane}$$\n\n**Step 4 — [C], double dehydrohalogenation.**\n\nAlcoholic $\\mathrm{KOH}$ removes the first $\\mathrm{HBr}$ to give a vinyl bromide; the stronger base $\\mathrm{NaNH_2}$ is needed for the second:\n\n$$\\mathrm{CH_3{-}CHBr{-}CHBr{-}CH_3} \\;\\xrightarrow{\\;\\text{alc. }\\mathrm{KOH},\\ \\mathrm{NaNH_2}\\;}\\; \\mathrm{CH_3{-}C}{\\equiv}\\mathrm{C{-}CH_3} \\quad [\\mathrm{C}] = \\text{but-2-yne}$$\n\n**Step 5 — [D], hydration.**\n\n$\\mathrm{H_2O}/\\mathrm{H_2SO_4}/\\mathrm{HgSO_4}$ at 333 K adds water across the triple bond by Markovnikov's rule; the enol tautomerises to the carbonyl. But-2-yne is symmetrical, so either way round gives the same product:\n\n$$\\mathrm{CH_3{-}C}{\\equiv}\\mathrm{C{-}CH_3} \\;\\xrightarrow{\\;\\mathrm{H_2O},\\ \\mathrm{HgSO_4},\\ \\mathrm{H_2SO_4}\\;}\\; \\mathrm{CH_3{-}CO{-}CH_2{-}CH_3} \\quad [\\mathrm{D}] = \\text{butan-2-one}$$\n\n**Step 6 — pick the confirming test.**\n\n[D] is a **methyl ketone**. The haloform (iodoform) test — $\\mathrm{I_2/NaOH}$ giving a yellow $\\mathrm{CHI_3}$ precipitate — is the test for a $\\mathrm{CH_3CO{-}}$ group, so it confirms the functional group here.\n\n**Answer: option 1 — Haloform test.**\n\n**Why the others are out.** The Lucas test ($\\mathrm{ZnCl_2}/\\mathrm{conc.\\ HCl}$) distinguishes $1^\\circ$, $2^\\circ$ and $3^\\circ$ **alcohols**. The silver mirror (Tollens') and Benedict's tests detect **aldehydes** — a ketone gives a negative result with both, which is precisely how aldehydes and ketones are told apart.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q66",
@@ -2221,11 +2226,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "alkane-from-combustion-stoichiometry",
    "format": "numerical",
-   "question": "",
+   "question": "An alkane (Y) requires 8 moles of oxygen for complete combustion and on chlorination with $\\mathrm{Cl_2/h\\nu}$, (Y) gives only one monochlorinated product (Z). The total number of primary carbon atoms in (Y) is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2233,10 +2238,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — get the formula from the oxygen demand.**\n\nFor $\\mathrm{C_nH_{2n+2}}$ the balanced combustion needs $\\tfrac{3n+1}{2}$ moles of $\\mathrm{O_2}$:\n\n$$\\frac{3n+1}{2} = 8 \\;\\Longrightarrow\\; n = 5$$\n\nSo (Y) is $\\mathrm{C_5H_{12}}$.\n\n**Step 2 — use the chlorination clue to pick the isomer.**\n\nOnly one monochloro product means **all twelve hydrogens are equivalent**. Check the three isomers:\n\n| Isomer | Kinds of H | Monochloro products |\n|---|---|---|\n| $n$-pentane | C1, C2, C3 | 3 |\n| 2-methylbutane | $\\mathrm{CH_3}$ (C1/branch), C2–H, C3–$\\mathrm{H_2}$, C4 | 4 |\n| 2,2-dimethylpropane | four identical $\\mathrm{CH_3}$ | **1** |\n\nSo (Y) is **2,2-dimethylpropane (neopentane)**, $\\mathrm{C(CH_3)_4}$, and (Z) is 1-chloro-2,2-dimethylpropane.\n\n**Step 3 — count the primary carbons.**\n\nA primary carbon is bonded to exactly one other carbon. Neopentane is a central quaternary carbon surrounded by four methyls, so every one of those four methyls is primary.\n\n**Answer: 4.**\n\n**Note.** The central carbon is *quaternary*, not primary — it is attached to four other carbons and carries no hydrogen at all, which is exactly why neopentane has only one kind of hydrogen.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q73",

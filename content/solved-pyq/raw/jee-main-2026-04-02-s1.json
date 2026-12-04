@@ -2227,11 +2227,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "monochloro-product-count",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the isomers of hydrocarbon with molecular formula $\\mathrm{C_5H_{10}}$. These isomers do not decolourise $\\mathrm{KMnO_4}$ solution. These isomers are subjected to chlorination with chlorine in presence of light to give monochloro compounds. The total number of monochloro compounds (structural isomers only) formed is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2239,10 +2239,10 @@
     "text": "14"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — read the clue about $\\mathrm{KMnO_4}$.**\n\n$\\mathrm{C_5H_{10}}$ has one degree of unsaturation, so each isomer is either an alkene or a cycloalkane. Alkenes decolourise cold alkaline $\\mathrm{KMnO_4}$ (Baeyer's test); cycloalkanes do not. So the isomers in question are the **cycloalkanes** of $\\mathrm{C_5H_{10}}$.\n\n**Step 2 — list them.**\n\nThere are five constitutional cycloalkanes:\n\n1. cyclopentane\n2. methylcyclobutane\n3. ethylcyclopropane\n4. 1,1-dimethylcyclopropane\n5. 1,2-dimethylcyclopropane\n\n**Step 3 — count distinct hydrogens in each.**\n\nFree-radical chlorination swaps one $\\mathrm{H}$ for $\\mathrm{Cl}$, so the number of *structural* monochloro products equals the number of symmetry-distinct kinds of hydrogen.\n\n| Isomer | Kinds of H | Products |\n|---|---|---|\n| Cyclopentane | all ten H equivalent | **1** |\n| Methylcyclobutane | $\\mathrm{CH_3}$, C1–H, C2/C4–H, C3–H | **4** |\n| Ethylcyclopropane | $\\mathrm{CH_3}$, $\\mathrm{CH_2}$ of the ethyl, C1–H, C2/C3–H | **4** |\n| 1,1-Dimethylcyclopropane | the two equivalent $\\mathrm{CH_3}$, ring $\\mathrm{CH_2}$ | **2** |\n| 1,2-Dimethylcyclopropane | the two equivalent $\\mathrm{CH_3}$, C1/C2–H, C3–$\\mathrm{H_2}$ | **3** |\n\n**Step 4 — add up.**\n\n$$1 + 4 + 4 + 2 + 3 = 14$$\n\n**Answer: 14.**\n\n**Two things to watch.** The question says *structural isomers only*, so cis/trans pairs (1,2-dimethylcyclopropane, and the chlorinated products that become chiral) are counted once. And methylcyclobutane is the one most people under-count — its four ring positions are not all alike, because C1 carries the methyl and C2/C4 are a mirror pair distinct from C3.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q73",
@@ -2256,11 +2256,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "alkane-from-combustion-stoichiometry",
    "format": "numerical",
-   "question": "",
+   "question": "One mole of an alkane $(x)$ requires 8 mole oxygen for complete combustion. Sum of number of carbon and hydrogen atoms in the alkane $(x)$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2268,10 +2268,10 @@
     "text": "17"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write the general combustion equation.**\n\nFor $\\mathrm{C_nH_{2n+2}}$:\n\n$$\\mathrm{C_nH_{2n+2}} + \\left(\\frac{3n+1}{2}\\right)\\mathrm{O_2} \\longrightarrow n\\,\\mathrm{CO_2} + (n+1)\\,\\mathrm{H_2O}$$\n\nThe oxygen balance is easy to re-derive if you forget it: $n$ molecules of $\\mathrm{CO_2}$ need $2n$ oxygen atoms, $(n+1)$ molecules of $\\mathrm{H_2O}$ need $(n+1)$ more, giving $3n+1$ oxygen atoms, i.e. $\\tfrac{3n+1}{2}$ molecules of $\\mathrm{O_2}$.\n\n**Step 2 — solve for $n$.**\n\n$$\\frac{3n+1}{2} = 8 \\;\\Longrightarrow\\; 3n + 1 = 16 \\;\\Longrightarrow\\; n = 5$$\n\nSo $(x)$ is $\\mathrm{C_5H_{12}}$.\n\n**Step 3 — add the atoms.**\n\n$$5 + 12 = 17$$\n\n**Answer: 17.**\n\n**Note.** The question deliberately does not ask *which* $\\mathrm{C_5H_{12}}$ isomer it is — pentane, 2-methylbutane and 2,2-dimethylpropane all burn identically, and all give the same total of 17.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q74",

@@ -1,0 +1,201 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.hydrocarbons",
+ "chapterSlug": "hydrocarbons",
+ "chapterFullSlug": "che-hydrocarbons",
+ "chapterName": "Hydrocarbons",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.hydrocarbons.alkanes",
+ "subtopicSlug": "alkanes",
+ "subtopicName": "Alkanes — preparation, combustion and halogenation",
+ "patterns": [
+  {
+   "id": "monochloro-product-count",
+   "name": "Counting monochlorination products",
+   "approach_note": "Free-radical chlorination replaces one hydrogen at a time, so the number of structural products equals the number of **distinct kinds of hydrogen**. List the isomers the question allows, then group each one's hydrogens by symmetry and count the groups.",
+   "count": 1
+  },
+  {
+   "id": "alkane-from-combustion-stoichiometry",
+   "name": "Finding an alkane from its oxygen demand",
+   "approach_note": "For $\\mathrm{C_nH_{2n+2}}$ complete combustion needs $\\tfrac{3n+1}{2}$ moles of $\\mathrm{O_2}$ per mole of alkane. Set that equal to the number given, solve for $n$, then use any extra clue (number of monochloro products, carbon types) to pick the isomer.",
+   "count": 2
+  },
+  {
+   "id": "identifying-an-alkane-from-its-reactions",
+   "name": "Naming a compound from a list of its reactions",
+   "approach_note": "Reforming reactions keep the carbon count: isomerisation, aromatisation and cyclisation all turn a straight-chain alkane into something with the *same* number of carbons. Count the carbons in any one product and the substrate names itself.",
+   "count": 1
+  },
+  {
+   "id": "which-route-gives-which-alkane",
+   "name": "Which preparation actually gives the alkane",
+   "approach_note": "Check the carbon count of each route. Wurtz coupling doubles the carbons, Kolbe electrolysis couples two alkyl fragments, and hydrogenation of an alkene or alkyne keeps them — so none of these can ever produce methane. Decarboxylation and Grignard hydrolysis lose a carbon or keep one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q64",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "identifying-an-alkane-from-its-reactions",
+   "format": "single",
+   "question": "The compound (X) on\n\n(i) on heating in the presence of anhydrous $\\mathrm{AlCl_3}$ and $\\mathrm{HCl}$ gas gives 2,4-dimethyl pentane\n\n(ii) aromatization gives toluene and\n\n(iii) cyclisation gives methyl cyclohexane\n\nThe correct name of compound (X) is :",
+   "options": [
+    "Hept-2-ene",
+    "Hept-1,3,5-triene",
+    "Heptane",
+    "Hept-2,4,6-triene"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Heptane"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — count the carbons in each product.**\n\n- 2,4-dimethylpentane: a five-carbon chain with two methyls → $\\mathrm{C_7H_{16}}$\n- toluene: a benzene ring plus a methyl → $\\mathrm{C_7H_8}$\n- methylcyclohexane: a six-ring plus a methyl → $\\mathrm{C_7H_{14}}$\n\nAll three are **seven-carbon** compounds. Isomerisation, aromatisation and cyclisation are reforming reactions — they rearrange or close the skeleton but never add or remove carbon. So (X) has seven carbons, which is why every option is a \"hept-\" compound.\n\n**Step 2 — use reaction (i) to fix the degree of unsaturation.**\n\nIsomerisation over anhydrous $\\mathrm{AlCl_3}/\\mathrm{HCl}$ converts a straight-chain **alkane** into its branched isomers. It needs a saturated substrate, and 2,4-dimethylpentane, $\\mathrm{C_7H_{16}}$, is saturated. An isomerisation cannot change the molecular formula, so (X) must also be $\\mathrm{C_7H_{16}}$ — i.e. $n$-heptane.\n\nThat rules out the alkene and the two trienes immediately: hept-2-ene is $\\mathrm{C_7H_{14}}$ and the trienes are $\\mathrm{C_7H_{10}}$.\n\n**Step 3 — check the other two reactions against heptane.**\n\n- Aromatisation (catalytic reforming over $\\mathrm{Cr_2O_3}/\\mathrm{Al_2O_3}$, 773 K, 10–20 atm) converts $n$-heptane to toluene, losing four $\\mathrm{H_2}$. ✓\n- The same conditions, stopped earlier, cyclise $n$-heptane to methylcyclohexane, losing one $\\mathrm{H_2}$. ✓\n\nAll three reactions are the standard reforming chemistry of $n$-heptane.\n\n**Answer: option 3 — Heptane.**\n\n**Worth remembering.** $n$-Hexane → benzene and $n$-heptane → toluene are the two aromatisations that appear again and again; both need six carbons to close the ring, with any extra carbons left as side chains.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "monochloro-product-count",
+   "format": "numerical",
+   "question": "Consider the isomers of hydrocarbon with molecular formula $\\mathrm{C_5H_{10}}$. These isomers do not decolourise $\\mathrm{KMnO_4}$ solution. These isomers are subjected to chlorination with chlorine in presence of light to give monochloro compounds. The total number of monochloro compounds (structural isomers only) formed is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 14,
+    "text": "14"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — read the clue about $\\mathrm{KMnO_4}$.**\n\n$\\mathrm{C_5H_{10}}$ has one degree of unsaturation, so each isomer is either an alkene or a cycloalkane. Alkenes decolourise cold alkaline $\\mathrm{KMnO_4}$ (Baeyer's test); cycloalkanes do not. So the isomers in question are the **cycloalkanes** of $\\mathrm{C_5H_{10}}$.\n\n**Step 2 — list them.**\n\nThere are five constitutional cycloalkanes:\n\n1. cyclopentane\n2. methylcyclobutane\n3. ethylcyclopropane\n4. 1,1-dimethylcyclopropane\n5. 1,2-dimethylcyclopropane\n\n**Step 3 — count distinct hydrogens in each.**\n\nFree-radical chlorination swaps one $\\mathrm{H}$ for $\\mathrm{Cl}$, so the number of *structural* monochloro products equals the number of symmetry-distinct kinds of hydrogen.\n\n| Isomer | Kinds of H | Products |\n|---|---|---|\n| Cyclopentane | all ten H equivalent | **1** |\n| Methylcyclobutane | $\\mathrm{CH_3}$, C1–H, C2/C4–H, C3–H | **4** |\n| Ethylcyclopropane | $\\mathrm{CH_3}$, $\\mathrm{CH_2}$ of the ethyl, C1–H, C2/C3–H | **4** |\n| 1,1-Dimethylcyclopropane | the two equivalent $\\mathrm{CH_3}$, ring $\\mathrm{CH_2}$ | **2** |\n| 1,2-Dimethylcyclopropane | the two equivalent $\\mathrm{CH_3}$, C1/C2–H, C3–$\\mathrm{H_2}$ | **3** |\n\n**Step 4 — add up.**\n\n$$1 + 4 + 4 + 2 + 3 = 14$$\n\n**Answer: 14.**\n\n**Two things to watch.** The question says *structural isomers only*, so cis/trans pairs (1,2-dimethylcyclopropane, and the chlorinated products that become chiral) are counted once. And methylcyclobutane is the one most people under-count — its four ring positions are not all alike, because C1 carries the methyl and C2/C4 are a mirror pair distinct from C3.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "alkane-from-combustion-stoichiometry",
+   "format": "numerical",
+   "question": "One mole of an alkane $(x)$ requires 8 mole oxygen for complete combustion. Sum of number of carbon and hydrogen atoms in the alkane $(x)$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 17,
+    "text": "17"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write the general combustion equation.**\n\nFor $\\mathrm{C_nH_{2n+2}}$:\n\n$$\\mathrm{C_nH_{2n+2}} + \\left(\\frac{3n+1}{2}\\right)\\mathrm{O_2} \\longrightarrow n\\,\\mathrm{CO_2} + (n+1)\\,\\mathrm{H_2O}$$\n\nThe oxygen balance is easy to re-derive if you forget it: $n$ molecules of $\\mathrm{CO_2}$ need $2n$ oxygen atoms, $(n+1)$ molecules of $\\mathrm{H_2O}$ need $(n+1)$ more, giving $3n+1$ oxygen atoms, i.e. $\\tfrac{3n+1}{2}$ molecules of $\\mathrm{O_2}$.\n\n**Step 2 — solve for $n$.**\n\n$$\\frac{3n+1}{2} = 8 \\;\\Longrightarrow\\; 3n + 1 = 16 \\;\\Longrightarrow\\; n = 5$$\n\nSo $(x)$ is $\\mathrm{C_5H_{12}}$.\n\n**Step 3 — add the atoms.**\n\n$$5 + 12 = 17$$\n\n**Answer: 17.**\n\n**Note.** The question deliberately does not ask *which* $\\mathrm{C_5H_{12}}$ isomer it is — pentane, 2-methylbutane and 2,2-dimethylpropane all burn identically, and all give the same total of 17.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q65",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "which-route-gives-which-alkane",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** Methane can be prepared by decarboxylation of sodium ethanoate, Kolbe's electrolysis of sodium acetate and reaction of $\\mathrm{CH_3MgBr}$ with water.\n\n**Statement II:** Methane cannot be prepared from unsaturated hydrocarbons and by Wurtz reaction.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — test the three routes in Statement I.**\n\n- **Decarboxylation of sodium ethanoate.** Heating $\\mathrm{CH_3COONa}$ with soda lime ($\\mathrm{NaOH}+\\mathrm{CaO}$) strips off $\\mathrm{CO_2}$:\n\n$$\\mathrm{CH_3COONa} + \\mathrm{NaOH} \\;\\xrightarrow{\\;\\mathrm{CaO},\\;\\Delta\\;}\\; \\mathrm{CH_4} + \\mathrm{Na_2CO_3}$$\n\n  Gives methane. ✓\n\n- **Kolbe's electrolysis of sodium acetate.** At the anode the acetate loses $\\mathrm{CO_2}$ to give methyl **radicals**, which then couple in pairs:\n\n$$2\\,\\mathrm{CH_3COO^-} \\longrightarrow 2\\,\\mathrm{CH_3^{\\bullet}} + 2\\,\\mathrm{CO_2} \\longrightarrow \\mathrm{CH_3{-}CH_3}$$\n\n  The product is **ethane**, not methane. ✗\n\n- **$\\mathrm{CH_3MgBr}$ with water.** The Grignard carbanion is instantly protonated: $\\mathrm{CH_3MgBr} + \\mathrm{H_2O} \\to \\mathrm{CH_4} + \\mathrm{Mg(OH)Br}$. Gives methane. ✓\n\nOne of the three is wrong, so **Statement I is false**.\n\n**Step 2 — test Statement II.**\n\n- **From unsaturated hydrocarbons.** Hydrogenating an alkene or alkyne keeps every carbon, and the smallest alkene ($\\mathrm{C_2H_4}$) and alkyne ($\\mathrm{C_2H_2}$) already have two. The smallest alkane obtainable this way is ethane — methane is impossible. ✓\n\n- **By Wurtz reaction.** $2\\,\\mathrm{R{-}X} + 2\\,\\mathrm{Na} \\to \\mathrm{R{-}R}$ couples two alkyl groups, so the product has at least two carbons. Methane is impossible. ✓\n\nBoth claims hold, so **Statement II is true**.\n\n**Answer: option 4 — Statement I is false but Statement II is true.**\n\n**The one fact that decides it.** Kolbe's electrolysis *doubles* the alkyl group: sodium acetate gives ethane, sodium propanoate gives butane. If you remember that, Statement I collapses on its second clause and only option 4 survives.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "alkane-from-combustion-stoichiometry",
+   "format": "numerical",
+   "question": "An alkane (Y) requires 8 moles of oxygen for complete combustion and on chlorination with $\\mathrm{Cl_2/h\\nu}$, (Y) gives only one monochlorinated product (Z). The total number of primary carbon atoms in (Y) is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — get the formula from the oxygen demand.**\n\nFor $\\mathrm{C_nH_{2n+2}}$ the balanced combustion needs $\\tfrac{3n+1}{2}$ moles of $\\mathrm{O_2}$:\n\n$$\\frac{3n+1}{2} = 8 \\;\\Longrightarrow\\; n = 5$$\n\nSo (Y) is $\\mathrm{C_5H_{12}}$.\n\n**Step 2 — use the chlorination clue to pick the isomer.**\n\nOnly one monochloro product means **all twelve hydrogens are equivalent**. Check the three isomers:\n\n| Isomer | Kinds of H | Monochloro products |\n|---|---|---|\n| $n$-pentane | C1, C2, C3 | 3 |\n| 2-methylbutane | $\\mathrm{CH_3}$ (C1/branch), C2–H, C3–$\\mathrm{H_2}$, C4 | 4 |\n| 2,2-dimethylpropane | four identical $\\mathrm{CH_3}$ | **1** |\n\nSo (Y) is **2,2-dimethylpropane (neopentane)**, $\\mathrm{C(CH_3)_4}$, and (Z) is 1-chloro-2,2-dimethylpropane.\n\n**Step 3 — count the primary carbons.**\n\nA primary carbon is bonded to exactly one other carbon. Neopentane is a central quaternary carbon surrounded by four methyls, so every one of those four methyls is primary.\n\n**Answer: 4.**\n\n**Note.** The central carbon is *quaternary*, not primary — it is attached to four other carbons and carries no hydrogen at all, which is exactly why neopentane has only one kind of hydrogen.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

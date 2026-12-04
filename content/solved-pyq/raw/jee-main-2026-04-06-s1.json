@@ -2013,22 +2013,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "which-route-gives-which-alkane",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** Methane can be prepared by decarboxylation of sodium ethanoate, Kolbe's electrolysis of sodium acetate and reaction of $\\mathrm{CH_3MgBr}$ with water.\n\n**Statement II:** Methane cannot be prepared from unsaturated hydrocarbons and by Wurtz reaction.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — test the three routes in Statement I.**\n\n- **Decarboxylation of sodium ethanoate.** Heating $\\mathrm{CH_3COONa}$ with soda lime ($\\mathrm{NaOH}+\\mathrm{CaO}$) strips off $\\mathrm{CO_2}$:\n\n$$\\mathrm{CH_3COONa} + \\mathrm{NaOH} \\;\\xrightarrow{\\;\\mathrm{CaO},\\;\\Delta\\;}\\; \\mathrm{CH_4} + \\mathrm{Na_2CO_3}$$\n\n  Gives methane. ✓\n\n- **Kolbe's electrolysis of sodium acetate.** At the anode the acetate loses $\\mathrm{CO_2}$ to give methyl **radicals**, which then couple in pairs:\n\n$$2\\,\\mathrm{CH_3COO^-} \\longrightarrow 2\\,\\mathrm{CH_3^{\\bullet}} + 2\\,\\mathrm{CO_2} \\longrightarrow \\mathrm{CH_3{-}CH_3}$$\n\n  The product is **ethane**, not methane. ✗\n\n- **$\\mathrm{CH_3MgBr}$ with water.** The Grignard carbanion is instantly protonated: $\\mathrm{CH_3MgBr} + \\mathrm{H_2O} \\to \\mathrm{CH_4} + \\mathrm{Mg(OH)Br}$. Gives methane. ✓\n\nOne of the three is wrong, so **Statement I is false**.\n\n**Step 2 — test Statement II.**\n\n- **From unsaturated hydrocarbons.** Hydrogenating an alkene or alkyne keeps every carbon, and the smallest alkene ($\\mathrm{C_2H_4}$) and alkyne ($\\mathrm{C_2H_2}$) already have two. The smallest alkane obtainable this way is ethane — methane is impossible. ✓\n\n- **By Wurtz reaction.** $2\\,\\mathrm{R{-}X} + 2\\,\\mathrm{Na} \\to \\mathrm{R{-}R}$ couples two alkyl groups, so the product has at least two carbons. Methane is impossible. ✓\n\nBoth claims hold, so **Statement II is true**.\n\n**Answer: option 4 — Statement I is false but Statement II is true.**\n\n**The one fact that decides it.** Kolbe's electrolysis *doubles* the alkyl group: sodium acetate gives ethane, sodium propanoate gives butane. If you remember that, Statement I collapses on its second clause and only option 4 survives.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q66",

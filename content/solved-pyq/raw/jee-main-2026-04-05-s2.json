@@ -1945,22 +1945,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "alkene-stability-order",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "IUPAC name of the some alkenes are given below. Find out the correct stability order.\n\nA. 2-Methylbut-2-ene\n\nB. *cis*-But-2-ene\n\nC. 2, 3-Dimethylbut-2-ene\n\nD. Prop-1-ene\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "$C > A > B > D$",
+    "$C > A > D > B$",
+    "$B > D > A > C$",
+    "$A > B > C > D$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$C > A > B > D$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — draw each one and count the alkyl groups on the $\\mathrm{C}{=}\\mathrm{C}$.**\n\nAlkene stability rises with the number of alkyl substituents on the two doubly bonded carbons, because each $\\mathrm{C{-}H}$ bond on an adjacent $sp^3$ carbon can hyperconjugate with the $\\pi$ system.\n\n| | Alkene | Structure | Alkyl groups on the $\\mathrm{C}{=}\\mathrm{C}$ |\n|---|---|---|---|\n| C | 2,3-dimethylbut-2-ene | $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{C}(\\mathrm{CH_3})_2$ | **4** (tetrasubstituted) |\n| A | 2-methylbut-2-ene | $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH{-}CH_3}$ | **3** (trisubstituted) |\n| B | *cis*-but-2-ene | $\\mathrm{CH_3{-}CH}{=}\\mathrm{CH{-}CH_3}$ | **2** (disubstituted) |\n| D | prop-1-ene | $\\mathrm{CH_3{-}CH}{=}\\mathrm{CH_2}$ | **1** (monosubstituted) |\n\n**Step 2 — read off the order.**\n\n$$C \\;>\\; A \\;>\\; B \\;>\\; D$$\n\n**Answer: option 1.**\n\n**Where the *cis* label matters — and where it does not.** Being *cis* costs **B** some stability relative to *trans*-but-2-ene, but it is still disubstituted, so it stays ahead of monosubstituted prop-1-ene. Option 2 is the trap for anyone who lets the *cis* penalty push B below D; the substituent count always wins over the geometry when the counts differ.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q64",

@@ -1959,22 +1959,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "identifying-an-alkane-from-its-reactions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The compound (X) on\n\n(i) on heating in the presence of anhydrous $\\mathrm{AlCl_3}$ and $\\mathrm{HCl}$ gas gives 2,4-dimethyl pentane\n\n(ii) aromatization gives toluene and\n\n(iii) cyclisation gives methyl cyclohexane\n\nThe correct name of compound (X) is :",
+   "options": [
+    "Hept-2-ene",
+    "Hept-1,3,5-triene",
+    "Heptane",
+    "Hept-2,4,6-triene"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Heptane"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — count the carbons in each product.**\n\n- 2,4-dimethylpentane: a five-carbon chain with two methyls → $\\mathrm{C_7H_{16}}$\n- toluene: a benzene ring plus a methyl → $\\mathrm{C_7H_8}$\n- methylcyclohexane: a six-ring plus a methyl → $\\mathrm{C_7H_{14}}$\n\nAll three are **seven-carbon** compounds. Isomerisation, aromatisation and cyclisation are reforming reactions — they rearrange or close the skeleton but never add or remove carbon. So (X) has seven carbons, which is why every option is a \"hept-\" compound.\n\n**Step 2 — use reaction (i) to fix the degree of unsaturation.**\n\nIsomerisation over anhydrous $\\mathrm{AlCl_3}/\\mathrm{HCl}$ converts a straight-chain **alkane** into its branched isomers. It needs a saturated substrate, and 2,4-dimethylpentane, $\\mathrm{C_7H_{16}}$, is saturated. An isomerisation cannot change the molecular formula, so (X) must also be $\\mathrm{C_7H_{16}}$ — i.e. $n$-heptane.\n\nThat rules out the alkene and the two trienes immediately: hept-2-ene is $\\mathrm{C_7H_{14}}$ and the trienes are $\\mathrm{C_7H_{10}}$.\n\n**Step 3 — check the other two reactions against heptane.**\n\n- Aromatisation (catalytic reforming over $\\mathrm{Cr_2O_3}/\\mathrm{Al_2O_3}$, 773 K, 10–20 atm) converts $n$-heptane to toluene, losing four $\\mathrm{H_2}$. ✓\n- The same conditions, stopped earlier, cyclise $n$-heptane to methylcyclohexane, losing one $\\mathrm{H_2}$. ✓\n\nAll three reactions are the standard reforming chemistry of $n$-heptane.\n\n**Answer: option 3 — Heptane.**\n\n**Worth remembering.** $n$-Hexane → benzene and $n$-heptane → toluene are the two aromatisations that appear again and again; both need six carbons to close the ring, with any extra carbons left as side chains.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q65",

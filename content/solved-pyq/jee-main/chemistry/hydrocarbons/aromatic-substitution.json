@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.hydrocarbons",
+ "chapterSlug": "hydrocarbons",
+ "chapterFullSlug": "che-hydrocarbons",
+ "chapterName": "Hydrocarbons",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.hydrocarbons.aromatic-substitution",
+ "subtopicSlug": "aromatic-substitution",
+ "subtopicName": "Aromatic substitution",
+ "patterns": [
+  {
+   "id": "friedel-crafts-limitations",
+   "name": "Limitations of Friedel–Crafts alkylation",
+   "approach_note": "Three things always go wrong with Friedel–Crafts alkylation: the carbocation rearranges, the product is more reactive than the substrate so polyalkylation follows, and strongly deactivated rings refuse to react at all. Test each statement against that list.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q65",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.aromatic-substitution",
+   "pattern_id": "friedel-crafts-limitations",
+   "format": "single",
+   "question": "For the following Friedel Craft's alkylation reaction, which of the statements are **correct**?\n\n$$\\mathrm{C_6H_6} \\;+\\; \\mathrm{CH_3CH_2CH_2Cl} \\;\\xrightarrow[\\text{Anhydrous}]{\\;\\mathrm{AlCl_3}\\;}\\; \\text{Alkyl benzene}$$\n\nA. Major product is n-propyl benzene.\n\nB. iso-propyl carbocation intermediate is also generated.\n\nC. Multiple substitution is inevitable.\n\nD. Introducing electron-donating substituent on benzene will not produce any alkyl benzene.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and D only",
+    "B and C only",
+    "A and C only",
+    "B and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "B and C only"
+   },
+   "answer_source": "official",
+   "solution": "**Statement A — false.**\n\n$\\mathrm{AlCl_3}$ pulls the chloride off 1-chloropropane to give the *primary* propyl cation. Primary cations are far too unstable to survive, so a 1,2-hydride shift converts it to the secondary isopropyl cation before it ever reaches the ring:\n\n$$\\mathrm{CH_3CH_2CH_2^+} \\;\\xrightarrow{\\;\\text{1,2-H shift}\\;}\\; (\\mathrm{CH_3})_2\\mathrm{CH^+}$$\n\nThe major product is therefore **isopropylbenzene (cumene)**, not $n$-propylbenzene.\n\n**Statement B — true.**\n\nThat same shift is exactly what Statement B asserts: the isopropyl carbocation is generated along the way.\n\n**Statement C — true.**\n\nAn alkyl group is electron-donating, so the monoalkylated product is *more* nucleophilic than benzene itself and reacts faster than the starting material. Polyalkylation is therefore unavoidable, and it is the standard reason Friedel–Crafts alkylation is a poor synthetic method (acylation, where the $\\mathrm{C}{=}\\mathrm{O}$ deactivates the ring, does not have this problem).\n\n**Statement D — false.**\n\nIt has the electronics backwards. An **electron-donating** substituent activates the ring and makes alkylation easier. What kills the reaction is a strongly **deactivating** group — $\\mathrm{NO_2}$, $\\mathrm{CN}$, $\\mathrm{SO_3H}$, $\\mathrm{COR}$ — or a basic amino group that ties up the $\\mathrm{AlCl_3}$.\n\n**So B and C are correct.**\n\n**Answer: option 2 — B and C only.**\n\n**Memory hook.** The three standard limitations of Friedel–Crafts alkylation are *rearrangement*, *polyalkylation* and *no reaction on deactivated rings*. Statements B and C name the first two; Statement D mangles the third.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

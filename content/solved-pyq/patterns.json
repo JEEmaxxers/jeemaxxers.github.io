@@ -354,6 +354,52 @@
    "approach_note": "Draw the first carbocation the reagents can give, then compare its skeleton with the product's. If the product's carbon framework or the position of the charge has moved, a hydride or alkyl shift happened; if the first cation is already tertiary and the skeleton is unchanged, it did not."
   }
  ],
+ "che.hydrocarbons.alkanes": [
+  {
+   "id": "monochloro-product-count",
+   "name": "Counting monochlorination products",
+   "approach_note": "Free-radical chlorination replaces one hydrogen at a time, so the number of structural products equals the number of **distinct kinds of hydrogen**. List the isomers the question allows, then group each one's hydrogens by symmetry and count the groups."
+  },
+  {
+   "id": "alkane-from-combustion-stoichiometry",
+   "name": "Finding an alkane from its oxygen demand",
+   "approach_note": "For $\\mathrm{C_nH_{2n+2}}$ complete combustion needs $\\tfrac{3n+1}{2}$ moles of $\\mathrm{O_2}$ per mole of alkane. Set that equal to the number given, solve for $n$, then use any extra clue (number of monochloro products, carbon types) to pick the isomer."
+  },
+  {
+   "id": "identifying-an-alkane-from-its-reactions",
+   "name": "Naming a compound from a list of its reactions",
+   "approach_note": "Reforming reactions keep the carbon count: isomerisation, aromatisation and cyclisation all turn a straight-chain alkane into something with the *same* number of carbons. Count the carbons in any one product and the substrate names itself."
+  },
+  {
+   "id": "which-route-gives-which-alkane",
+   "name": "Which preparation actually gives the alkane",
+   "approach_note": "Check the carbon count of each route. Wurtz coupling doubles the carbons, Kolbe electrolysis couples two alkyl fragments, and hydrogenation of an alkene or alkyne keeps them — so none of these can ever produce methane. Decarboxylation and Grignard hydrolysis lose a carbon or keep one."
+  }
+ ],
+ "che.hydrocarbons.alkenes-and-alkynes": [
+  {
+   "id": "alkene-from-ozonolysis-products",
+   "name": "Rebuilding an alkene from its ozonolysis products",
+   "approach_note": "Reductive ozonolysis snips every $\\mathrm{C}{=}\\mathrm{C}$ and caps both ends with $\\mathrm{O}$. Work backwards: count the carbonyl carbons (that is twice the number of double bonds), then stitch the fragments back together by replacing pairs of $\\mathrm{C}{=}\\mathrm{O}$ with $\\mathrm{C}{=}\\mathrm{C}$."
+  },
+  {
+   "id": "reaction-sequence-to-product",
+   "name": "Following a multi-step sequence to the final product",
+   "approach_note": "Carry one structure through the arrows, writing each intermediate out. Watch for the standard pairs: $\\mathrm{Br_2}$ then excess $\\mathrm{NaNH_2}$ builds an alkyne, $\\mathrm{Na/NH_3(l)}$ gives the *trans* alkene, and $\\mathrm{H_2O/H_2SO_4/HgSO_4}$ hydrates an alkyne to a carbonyl by Markovnikov's rule."
+  },
+  {
+   "id": "alkene-stability-order",
+   "name": "Stability order of alkenes",
+   "approach_note": "Count the alkyl groups on the two doubly bonded carbons — more alkyl substituents means more hyperconjugation and a more stable alkene. Use *cis* versus *trans* only to separate alkenes that tie on substituent count."
+  }
+ ],
+ "che.hydrocarbons.aromatic-substitution": [
+  {
+   "id": "friedel-crafts-limitations",
+   "name": "Limitations of Friedel–Crafts alkylation",
+   "approach_note": "Three things always go wrong with Friedel–Crafts alkylation: the carbocation rearranges, the product is more reactive than the substrate so polyalkylation follows, and strongly deactivated rings refuse to react at all. Test each statement against that list."
+  }
+ ],
  "che.kinetics.arrhenius-and-activation-energy": [
   {
    "id": "arrhenius-between-two-temperatures",
