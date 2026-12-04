@@ -1,0 +1,156 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.thermodynamics",
+ "chapterSlug": "thermodynamics",
+ "chapterFullSlug": "che-thermodynamics",
+ "chapterName": "Chemical Thermodynamics",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+ "subtopicSlug": "gibbs-energy-and-spontaneity",
+ "subtopicName": "Gibbs energy, equilibrium and spontaneity",
+ "patterns": [
+  {
+   "id": "gibbs-energy-from-enthalpy-and-entropy",
+   "name": "Gibbs energy from enthalpy and entropy",
+   "approach_note": "$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$, and $\\Delta G^\\circ = -RT\\ln K$ links it to equilibrium. Two warnings that catch most slips: $\\Delta H$ is usually quoted in $\\mathrm{kJ}$ while $\\Delta S$ is in $\\mathrm{J}$, and at a transition or equilibrium temperature $\\Delta G^\\circ = 0$, which turns the relation into $T = \\Delta H^\\circ/\\Delta S^\\circ$.",
+   "count": 3
+  },
+  {
+   "id": "vant-hoff-plot-slope",
+   "name": "Enthalpy from the slope of a van't Hoff plot",
+   "approach_note": "The van't Hoff equation in base-10 form is $\\log K = -\\dfrac{\\Delta H^\\circ}{2.303\\,R}\\cdot\\dfrac1T + \\text{constant}$. So a plot of $\\log K$ against $1/T$ is a straight line whose slope is $-\\Delta H^\\circ/(2.303R)$: read the slope off any two rows of the table and multiply by $-2.303$ to get $\\Delta H^\\circ/R$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q75",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
+   "format": "numerical",
+   "question": "At the transition temperature $T$, $\\mathrm{A \\rightleftharpoons B}$ and $\\Delta G^\\circ = 105 - 35\\log T$, where A and B are two states of substance X. The transition temperature in $^\\circ\\mathrm{C}$ when the pressure is 1 atm is \\_\\_\\_\\_\\_\\_. (Nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 727,
+    "text": "727"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — what defines a transition temperature.** At the transition temperature the two states A and B are in equilibrium with each other, so neither is favoured:\n\n$$\\Delta G^\\circ = 0$$\n\n**Step 2 — set the given expression to zero.**\n\n$$105 - 35\\log T = 0 \\;\\Longrightarrow\\; \\log T = \\frac{105}{35} = 3$$\n\n**Step 3 — solve for $T$.**\n\n$$T = 10^{3} = 1000\\ \\mathrm{K}$$\n\n**Step 4 — convert to degrees Celsius, as the question asks.**\n\n$$T = 1000 - 273 = \\boxed{727\\,^\\circ\\mathrm{C}}$$\n\n**Why the answer is in Celsius.** All thermodynamic relations need kelvin, so the calculation must be done in kelvin and converted only at the last step. Reading \"transition temperature\" and writing 1000 is the single commonest way to lose this mark.\n\n**What the expression is telling you.** Comparing $\\Delta G^\\circ = 105 - 35\\log T$ with $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$ shows this is an empirical fit rather than the textbook linear form — the question only ever needs the condition $\\Delta G^\\circ = 0$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q54",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
+   "format": "single",
+   "question": "Consider the following data for the reaction\n\n$$\\mathrm{X_2(g) + Y_2(g) \\rightleftharpoons 2XY(g)}$$\n\nat 600 K. The $\\Delta_r G^\\circ$ (in $\\mathrm{kJ\\ mol^{-1}}$) for the reaction is:\n\n| Compound | $\\Delta_f H^\\circ_{600\\,\\mathrm{K}}$ ($\\mathrm{kJ\\ mol^{-1}}$) | $S^\\circ_{600\\,\\mathrm{K}}$ ($\\mathrm{J\\ mol^{-1}\\ K^{-1}}$) |\n|---|---|---|\n| $\\mathrm{XY(g)}$ | 42 | 200 |\n| $\\mathrm{X_2(g)}$ | 8 | 140 |\n| $\\mathrm{Y_2(g)}$ | 80 | 250 |",
+   "options": [
+    "$-21000$",
+    "$-10$",
+    "$-1000$",
+    "$-9.012$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$-10$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — enthalpy change of the reaction.** Products minus reactants, with the stoichiometric coefficients:\n\n$$\\Delta_r H^\\circ = 2(42) - (8) - (80) = 84 - 88 = -4\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 2 — entropy change of the reaction.** Same rule, using absolute entropies:\n\n$$\\Delta_r S^\\circ = 2(200) - (140) - (250) = 400 - 390 = +10\\ \\mathrm{J\\ mol^{-1}\\ K^{-1}}$$\n\n**Step 3 — put both into the same units before combining.** This is where the question is won or lost:\n\n$$\\Delta_r H^\\circ = -4000\\ \\mathrm{J\\ mol^{-1}}, \\qquad \\Delta_r S^\\circ = 10\\ \\mathrm{J\\ mol^{-1}\\ K^{-1}}$$\n\n**Step 4 — apply the Gibbs relation at $T = 600$ K.**\n\n$$\\Delta_r G^\\circ = \\Delta_r H^\\circ - T\\Delta_r S^\\circ = -4000 - 600(10) = -10\\,000\\ \\mathrm{J\\ mol^{-1}}$$\n\n**Step 5 — report in the units asked for.**\n\n$$\\Delta_r G^\\circ = \\boxed{-10\\ \\mathrm{kJ\\ mol^{-1}}}$$\n\noption **(2)**.\n\n**Where the other options come from.** $-21000$ treats the entropies as if they were in $\\mathrm{kJ}$; $-1000$ drops a factor of ten in the conversion. Only one option is both negative and of a size that a $-4\\ \\mathrm{kJ}$ enthalpy with a modestly positive entropy change could produce.\n\n**What the answer means.** $\\Delta_r G^\\circ < 0$, so $K > 1$ at 600 K and the reaction favours $\\mathrm{XY}$ — and since $\\Delta S^\\circ > 0$ as well, raising the temperature favours it further.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q74",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "vant-hoff-plot-slope",
+   "format": "numerical",
+   "question": "The values of the pressure equilibrium constant recorded at different temperatures for the following equilibrium reaction are given below.\n\n$$\\mathrm{A(g) \\rightleftharpoons B(g) + C(g)}$$\n\n| $\\dfrac{1}{T}\\ (\\mathrm{K^{-1}})$ | $\\log_{10} K_p$ |\n|---|---|\n| 0.05 | 3.5 |\n| 0.06 | 2.5 |\n| 0.07 | 1.5 |\n\nThe magnitude of $\\dfrac{\\Delta H^\\circ}{R}$ calculated from the above data is \\_\\_\\_\\_\\_\\_. (Nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 230,
+    "text": "230"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write the van't Hoff equation in the form the table uses.** From $\\Delta G^\\circ = -RT\\ln K$ and $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$,\n\n$$\\ln K_p = -\\frac{\\Delta H^\\circ}{R}\\cdot\\frac{1}{T} + \\frac{\\Delta S^\\circ}{R}$$\n\nand converting to base 10,\n\n$$\\log_{10} K_p = -\\frac{\\Delta H^\\circ}{2.303\\,R}\\cdot\\frac{1}{T} + \\frac{\\Delta S^\\circ}{2.303\\,R}$$\n\nSo $\\log_{10}K_p$ against $1/T$ is a straight line of slope $-\\dfrac{\\Delta H^\\circ}{2.303\\,R}$.\n\n**Step 2 — read the slope from the table.** The data is exactly linear — each step of $0.01$ in $1/T$ drops $\\log K_p$ by $1.0$:\n\n$$\\text{slope} = \\frac{2.5 - 3.5}{0.06 - 0.05} = \\frac{-1.0}{0.01} = -100$$\n\n(The third row confirms it: $\\dfrac{1.5-2.5}{0.07-0.06} = -100$ as well.)\n\n**Step 3 — solve for $\\Delta H^\\circ/R$.**\n\n$$-\\frac{\\Delta H^\\circ}{2.303\\,R} = -100 \\;\\Longrightarrow\\; \\frac{\\Delta H^\\circ}{R} = 100 \\times 2.303 = 230.3$$\n\n$$\\left|\\frac{\\Delta H^\\circ}{R}\\right| \\approx \\boxed{230}$$\n\n**What the sign tells you.** A negative slope means $\\Delta H^\\circ$ is positive: the reaction is **endothermic**, so $K_p$ grows as the temperature rises — consistent with the table, where larger $1/T$ (colder) goes with smaller $K_p$.\n\n**Don't convert to $\\ln$ twice.** The factor 2.303 appears exactly once, in moving between $\\log_{10}$ and $\\ln$. Applying it to both the slope and the answer gives 100 or 530, neither of which is right.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q75",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
+   "format": "numerical",
+   "question": "Consider the reaction $\\mathrm{X \\rightleftharpoons Y}$ at 300 K. If $\\Delta H^\\circ$ and $K$ are $28.40\\ \\mathrm{kJ\\ mol^{-1}}$ and $1.8 \\times 10^{-7}$ at the same temperature, then the magnitude of $\\Delta S^\\circ$ for the reaction in $\\mathrm{J\\ K^{-1}\\ mol^{-1}}$ is \\_\\_\\_\\_\\_\\_. (Nearest integer)\n\n(Given: $R = 8.3\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$, $\\ln 10 = 2.3$, $\\log 3 = 0.48$, $\\log 2 = 0.30$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 34,
+    "text": "34"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — get $\\Delta G^\\circ$ from the equilibrium constant.**\n\n$$\\Delta G^\\circ = -RT\\ln K$$\n\n**Step 2 — evaluate $\\ln K$ with the logarithms supplied.**\n\n$$\\log(1.8 \\times 10^{-7}) = \\log 1.8 - 7$$\n\n$$\\log 1.8 = \\log\\frac{18}{10} = \\log 2 + 2\\log 3 - 1 = 0.30 + 0.96 - 1 = 0.26$$\n\n$$\\log K = 0.26 - 7 = -6.74, \\qquad \\ln K = 2.3 \\times (-6.74) = -15.50$$\n\n**Step 3 — compute $\\Delta G^\\circ$.**\n\n$$\\Delta G^\\circ = -(8.3)(300)(-15.50) = 2490 \\times 15.50 = 38\\,600\\ \\mathrm{J\\ mol^{-1}} = 38.60\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n(Positive, as it must be: $K \\ll 1$ means the reaction is non-spontaneous as written.)\n\n**Step 4 — extract $\\Delta S^\\circ$ from the Gibbs relation.** Work in joules throughout:\n\n$$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$$\n\n$$38\\,600 = 28\\,400 - 300\\,\\Delta S^\\circ$$\n\n$$300\\,\\Delta S^\\circ = 28\\,400 - 38\\,600 = -10\\,200$$\n\n$$\\Delta S^\\circ = -34\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$$\n\n**Step 5 — the question asks for the magnitude.**\n\n$$\\left|\\Delta S^\\circ\\right| = \\boxed{34}$$\n\n**Why the entropy comes out negative.** $\\Delta H^\\circ$ is positive (endothermic) *and* $K$ is tiny, so $\\Delta G^\\circ$ is even more positive than $\\Delta H^\\circ$ — which can only happen if $-T\\Delta S^\\circ$ adds to it, i.e. if $\\Delta S^\\circ < 0$. The reaction is unfavourable on both counts, which is why $K$ is of order $10^{-7}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

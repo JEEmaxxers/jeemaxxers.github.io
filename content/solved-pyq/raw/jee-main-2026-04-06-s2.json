@@ -1624,22 +1624,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.first-law-and-work",
+   "pattern_id": "comparing-work-along-different-paths",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List-I** with **List-II**. Given that $V_1$ and $V_2$ are the initial and final volumes respectively.\n\n| | List-I — Isothermal process | | List-II — Expression |\n|---|---|---|---|\n| A. | Reversible expansion | I. | $q = 0$ |\n| B. | Free expansion | II. | $q = nRT\\ln\\dfrac{V_2}{V_1}$ |\n| C. | Irreversible compression | III. | $w = -p_{\\text{ext}}(V_1 - V_2)$ |\n| D. | Cyclic reversible | IV. | $\\dfrac{q_{\\text{rev}}}{T} = 0$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-I, D-IV",
+    "A-II, B-I, C-IV, D-III",
+    "A-II, B-I, C-III, D-IV",
+    "A-I, B-II, C-III, D-IV"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A-II, B-I, C-III, D-IV"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — Reversible isothermal expansion → II.** For an ideal gas held at constant temperature, $\\Delta U = 0$, so the first law gives $q = -w$. The reversible work is\n\n$$w = -nRT\\ln\\frac{V_2}{V_1} \\;\\Longrightarrow\\; q = nRT\\ln\\frac{V_2}{V_1}$$\n\nAll the heat absorbed leaves again as work.\n\n**B — Free expansion → I.** Expansion into a vacuum means $p_{\\text{ext}} = 0$, so $w = 0$; and since the temperature of an ideal gas does not change, $\\Delta U = 0$ as well. The first law then forces\n\n$$q = 0$$\n\nFree expansion is both isothermal **and** adiabatic — a point worth remembering on its own.\n\n**C — Irreversible compression → III.** When the external pressure is held constant, the work is $-p_{\\text{ext}}$ times the volume change; III is the only expression in the list built from $p_{\\text{ext}}$ and the two volumes, so it is the one that belongs to an irreversible, constant-pressure path.\n\n**D — Cyclic reversible → IV.** Entropy is a state function, so around a closed reversible path\n\n$$\\oint \\frac{q_{\\text{rev}}}{T} = \\Delta S = 0$$\n\n**Answer: A-II, B-I, C-III, D-IV — option (3).**\n\n**A note on the sign in III.** The usual convention writes $w = -p_{\\text{ext}}(V_2 - V_1)$, so that compression ($V_2 < V_1$) gives positive work done on the gas. The entry as printed on the paper has the two volumes the other way round; for the matching it makes no difference, since III is still the only $p_{\\text{ext}}$ expression, but the standard form is the one to carry into other questions.\n\n**How to do it fast.** B is the giveaway — $q = 0$ can only be the free expansion — and A is the one formula everyone knows. Those two alone leave a single option standing.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q55",

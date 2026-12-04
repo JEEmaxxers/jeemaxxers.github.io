@@ -360,6 +360,47 @@
    "approach_note": "Carius estimation always reduces to one line: the whole of the element sits in the weighed precipitate, so take its mass fraction in the precipitate ($\\mathrm{S}$ in $\\mathrm{BaSO_4}$, $\\mathrm{Br}$ in $\\mathrm{AgBr}$), multiply by the precipitate mass, and divide by the mass of organic compound taken. If an empirical formula is wanted, convert every percentage to moles and scale to the smallest."
   }
  ],
+ "che.thermodynamics.first-law-and-work": [
+  {
+   "id": "first-law-around-a-cycle",
+   "name": "First law applied around a cycle",
+   "approach_note": "$\\Delta U$ is a state function, so for the return leg it is just the negative of the forward leg. Fix a sign convention and keep it: with $\\Delta U = q - w_{\\text{by}}$, heat absorbed is $q>0$ and work done **by** the gas is $w_{\\text{by}}>0$. Compute $\\Delta U$ for the forward path, flip its sign, and solve for the missing quantity on the way back."
+  },
+  {
+   "id": "comparing-work-along-different-paths",
+   "name": "Comparing work along reversible and irreversible paths",
+   "approach_note": "Between the same two states the magnitudes always rank the same way: compression in one stage costs the most, then multi-stage compression, then multi-stage expansion, then single-stage expansion. Reversible work is the maximum obtainable on expansion and the minimum required on compression, and more stages always move you towards it."
+  },
+  {
+   "id": "heat-capacities-cp-and-cv",
+   "name": "Heat capacities at constant pressure and volume",
+   "approach_note": "$C_p = C_V + R$ for an ideal gas, so $C_p$ is always the larger — at constant pressure part of the heat goes into expansion work rather than into raising the temperature. Across phases, molar heat capacity rises with the number of ways a molecule can store energy, so a polyatomic liquid beats a monatomic solid, which beats a monatomic gas."
+  }
+ ],
+ "che.thermodynamics.gibbs-energy-and-spontaneity": [
+  {
+   "id": "gibbs-energy-from-enthalpy-and-entropy",
+   "name": "Gibbs energy from enthalpy and entropy",
+   "approach_note": "$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$, and $\\Delta G^\\circ = -RT\\ln K$ links it to equilibrium. Two warnings that catch most slips: $\\Delta H$ is usually quoted in $\\mathrm{kJ}$ while $\\Delta S$ is in $\\mathrm{J}$, and at a transition or equilibrium temperature $\\Delta G^\\circ = 0$, which turns the relation into $T = \\Delta H^\\circ/\\Delta S^\\circ$."
+  },
+  {
+   "id": "vant-hoff-plot-slope",
+   "name": "Enthalpy from the slope of a van't Hoff plot",
+   "approach_note": "The van't Hoff equation in base-10 form is $\\log K = -\\dfrac{\\Delta H^\\circ}{2.303\\,R}\\cdot\\dfrac1T + \\text{constant}$. So a plot of $\\log K$ against $1/T$ is a straight line whose slope is $-\\Delta H^\\circ/(2.303R)$: read the slope off any two rows of the table and multiply by $-2.303$ to get $\\Delta H^\\circ/R$."
+  }
+ ],
+ "che.thermodynamics.thermochemistry": [
+  {
+   "id": "combining-thermochemical-equations",
+   "name": "Combining thermochemical equations",
+   "approach_note": "Hess's law: write the target equation, then add multiples of the given equations (reversing one flips the sign of its $\\Delta H$) until everything else cancels. When data is given as standard enthalpies of formation, the same idea collapses to $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$, with elements in their standard states taken as zero."
+  },
+  {
+   "id": "bomb-calorimeter-internal-energy-to-enthalpy",
+   "name": "From bomb calorimeter heat to enthalpy",
+   "approach_note": "A bomb calorimeter is a rigid vessel, so the heat it measures is $q_V = \\Delta U$, not $\\Delta H$. Convert with $\\Delta H = \\Delta U + \\Delta n_g RT$, counting $\\Delta n_g$ over **gaseous** species only, and keep $R$ in $\\mathrm{kJ}$ if the rest of the data is in $\\mathrm{kJ}$."
+  }
+ ],
  "mat.3d.distance-point-to-line": [
   {
    "id": "perpendicular-distance-by-projection",

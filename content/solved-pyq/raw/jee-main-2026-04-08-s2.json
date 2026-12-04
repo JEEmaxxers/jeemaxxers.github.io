@@ -2244,11 +2244,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "combining-thermochemical-equations",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the reaction\n\n$$\\mathrm{2H_2S(g) + 3O_2(g) \\longrightarrow 2H_2O(l) + 2SO_2(g)}$$\n\nThe magnitude of the enthalpy change for the reaction in $\\mathrm{kJ\\ mol^{-1}}$ is \\_\\_\\_\\_\\_\\_. (Nearest integer)\n\nGiven:\n- $\\Delta_f H^\\circ(\\mathrm{H_2S}) = -20.1\\ \\mathrm{kJ\\ mol^{-1}}$\n- $\\Delta_f H^\\circ(\\mathrm{H_2O}) = -286.0\\ \\mathrm{kJ\\ mol^{-1}}$\n- $\\Delta_f H^\\circ(\\mathrm{SO_2}) = -297.0\\ \\mathrm{kJ\\ mol^{-1}}$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2256,10 +2256,10 @@
     "text": "1126"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write the standard relation.**\n\n$$\\Delta_r H^\\circ = \\sum n\\,\\Delta_f H^\\circ(\\text{products}) - \\sum n\\,\\Delta_f H^\\circ(\\text{reactants})$$\n\n**Step 2 — products.**\n\n$$2\\Delta_f H^\\circ(\\mathrm{H_2O}) + 2\\Delta_f H^\\circ(\\mathrm{SO_2}) = 2(-286.0) + 2(-297.0) = -572.0 - 594.0 = -1166.0$$\n\n**Step 3 — reactants.** Oxygen is an element in its standard state, so $\\Delta_f H^\\circ(\\mathrm{O_2}) = 0$ and the three moles of it contribute nothing:\n\n$$2\\Delta_f H^\\circ(\\mathrm{H_2S}) + 3(0) = 2(-20.1) = -40.2$$\n\n**Step 4 — subtract.**\n\n$$\\Delta_r H^\\circ = -1166.0 - (-40.2) = -1125.8\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 5 — the question asks for the magnitude.**\n\n$$\\left|\\Delta_r H^\\circ\\right| = 1125.8 \\approx \\boxed{1126}$$\n\n**Three things to keep right.** Multiply each formation enthalpy by its stoichiometric coefficient (the 2s matter); set $\\Delta_f H^\\circ = 0$ for $\\mathrm{O_2}$ rather than looking for a value that is not given; and watch the double negative in Step 4 — subtracting $-40.2$ *raises* the result.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q75",

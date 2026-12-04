@@ -1609,22 +1609,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.first-law-and-work",
+   "pattern_id": "first-law-around-a-cycle",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Gas 'A' undergoes a change from state 'X' to state 'Y'. In this process, the heat absorbed and the work done by the gas are 10 J and 18 J respectively. The gas is now brought back to state 'X' by another process, during which 6 J of heat is evolved. In the reverse process from 'Y' to 'X',",
+   "options": [
+    "18 J of the work is done by the gas 'A'.",
+    "2 J of the work is done by the gas 'A'.",
+    "12 J of the work is done on the gas 'A' by the surrounding.",
+    "14 J of the work is done on the gas 'A' by the surrounding."
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "14 J of the work is done on the gas 'A' by the surrounding."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — fix the convention.** Use\n\n$$\\Delta U = q - w_{\\text{by}}$$\n\nwhere $q>0$ means heat absorbed and $w_{\\text{by}}>0$ means work done **by** the gas.\n\n**Step 2 — the forward path $X \\to Y$.** Heat absorbed $q = +10$ J, work done by the gas $w_{\\text{by}} = +18$ J:\n\n$$\\Delta U_{X \\to Y} = 10 - 18 = -8\\ \\mathrm{J}$$\n\n**Step 3 — use the fact that $U$ is a state function.** Returning to the same state X must undo that change exactly, whatever path is taken:\n\n$$\\Delta U_{Y \\to X} = +8\\ \\mathrm{J}$$\n\n**Step 4 — the return path.** Here 6 J of heat is **evolved**, so $q = -6$ J:\n\n$$8 = -6 - w_{\\text{by}} \\;\\Longrightarrow\\; w_{\\text{by}} = -14\\ \\mathrm{J}$$\n\n**Step 5 — interpret the sign.** A negative $w_{\\text{by}}$ means the gas did not do work; work was done **on** it:\n\n$$\\boxed{14\\ \\mathrm{J\\ of\\ work\\ is\\ done\\ on\\ the\\ gas\\ by\\ the\\ surroundings}}$$\n\noption **(4)**.\n\n**Sanity check on the cycle.** Round the whole cycle $\\Delta U = 0$, so $q_{\\text{net}} = w_{\\text{by,net}}$. Here $q_{\\text{net}} = 10 - 6 = 4$ J and $w_{\\text{by,net}} = 18 - 14 = 4$ J. They agree.\n\n**The distractors.** Option (3) comes from forgetting the sign on the evolved heat; option (1) from assuming the return path must mirror the forward one, which is exactly what a *different* process need not do.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q55",

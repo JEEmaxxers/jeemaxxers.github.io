@@ -1634,22 +1634,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following data for the reaction\n\n$$\\mathrm{X_2(g) + Y_2(g) \\rightleftharpoons 2XY(g)}$$\n\nat 600 K. The $\\Delta_r G^\\circ$ (in $\\mathrm{kJ\\ mol^{-1}}$) for the reaction is:\n\n| Compound | $\\Delta_f H^\\circ_{600\\,\\mathrm{K}}$ ($\\mathrm{kJ\\ mol^{-1}}$) | $S^\\circ_{600\\,\\mathrm{K}}$ ($\\mathrm{J\\ mol^{-1}\\ K^{-1}}$) |\n|---|---|---|\n| $\\mathrm{XY(g)}$ | 42 | 200 |\n| $\\mathrm{X_2(g)}$ | 8 | 140 |\n| $\\mathrm{Y_2(g)}$ | 80 | 250 |",
+   "options": [
+    "$-21000$",
+    "$-10$",
+    "$-1000$",
+    "$-9.012$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$-10$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — enthalpy change of the reaction.** Products minus reactants, with the stoichiometric coefficients:\n\n$$\\Delta_r H^\\circ = 2(42) - (8) - (80) = 84 - 88 = -4\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 2 — entropy change of the reaction.** Same rule, using absolute entropies:\n\n$$\\Delta_r S^\\circ = 2(200) - (140) - (250) = 400 - 390 = +10\\ \\mathrm{J\\ mol^{-1}\\ K^{-1}}$$\n\n**Step 3 — put both into the same units before combining.** This is where the question is won or lost:\n\n$$\\Delta_r H^\\circ = -4000\\ \\mathrm{J\\ mol^{-1}}, \\qquad \\Delta_r S^\\circ = 10\\ \\mathrm{J\\ mol^{-1}\\ K^{-1}}$$\n\n**Step 4 — apply the Gibbs relation at $T = 600$ K.**\n\n$$\\Delta_r G^\\circ = \\Delta_r H^\\circ - T\\Delta_r S^\\circ = -4000 - 600(10) = -10\\,000\\ \\mathrm{J\\ mol^{-1}}$$\n\n**Step 5 — report in the units asked for.**\n\n$$\\Delta_r G^\\circ = \\boxed{-10\\ \\mathrm{kJ\\ mol^{-1}}}$$\n\noption **(2)**.\n\n**Where the other options come from.** $-21000$ treats the entropies as if they were in $\\mathrm{kJ}$; $-1000$ drops a factor of ten in the conversion. Only one option is both negative and of a size that a $-4\\ \\mathrm{kJ}$ enthalpy with a modestly positive entropy change could produce.\n\n**What the answer means.** $\\Delta_r G^\\circ < 0$, so $K > 1$ at 600 K and the reaction favours $\\mathrm{XY}$ — and since $\\Delta S^\\circ > 0$ as well, raising the temperature favours it further.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q55",
@@ -1663,22 +1668,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.first-law-and-work",
+   "pattern_id": "heat-capacities-cp-and-cv",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The **correct** order of molar heat capacities measured at 298 K and 1 bar is:",
+   "options": [
+    "Copper(s) > Bromine(l) > Helium(g)",
+    "Bromine(l) > Copper(s) > Helium(g)",
+    "Helium(g) > Bromine(l) > Copper(s)",
+    "Helium(g) > Bromine(l) = Copper(s)"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "Bromine(l) > Copper(s) > Helium(g)"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — recall the three values.** At 298 K and 1 bar the molar heat capacities are\n\n| substance | $C_{p,m}$ ($\\mathrm{J\\ mol^{-1}\\ K^{-1}}$) |\n|---|---|\n| Bromine $(l)$ | $\\approx 75.7$ |\n| Copper $(s)$ | $\\approx 24.4$ |\n| Helium $(g)$ | $\\approx 20.8$ |\n\n$$\\text{Bromine}(l) > \\text{Copper}(s) > \\text{Helium}(g)$$\n\nwhich is option **(2)**.\n\n**Step 2 — the reasoning, so the numbers need not be memorised exactly.** Molar heat capacity measures how many ways a mole of the substance can absorb energy.\n\n- **Helium** is a monatomic gas: it has only three translational degrees of freedom, giving $C_{p,m} = \\tfrac52 R \\approx 20.8$. There is nothing else for the energy to go into — this is the floor.\n- **Copper** is a monatomic solid: each atom vibrates in three directions, and by the Dulong–Petit rule $C_m \\approx 3R \\approx 25$.\n- **Bromine** is a **liquid of diatomic molecules**: translation, rotation, vibration *and* the energy needed to work against intermolecular forces in the liquid all contribute, so it is far higher than either.\n\n**The trap in option (3).** Gases feel \"energetic\", which tempts the ordering helium first. But a monatomic gas is the simplest possible energy store — being a gas lowers the molar heat capacity here rather than raising it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q56",

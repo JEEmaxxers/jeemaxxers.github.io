@@ -1,0 +1,128 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.thermodynamics",
+ "chapterSlug": "thermodynamics",
+ "chapterFullSlug": "che-thermodynamics",
+ "chapterName": "Chemical Thermodynamics",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.thermodynamics.thermochemistry",
+ "subtopicSlug": "thermochemistry",
+ "subtopicName": "Thermochemistry and Hess's law",
+ "patterns": [
+  {
+   "id": "combining-thermochemical-equations",
+   "name": "Combining thermochemical equations",
+   "approach_note": "Hess's law: write the target equation, then add multiples of the given equations (reversing one flips the sign of its $\\Delta H$) until everything else cancels. When data is given as standard enthalpies of formation, the same idea collapses to $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$, with elements in their standard states taken as zero.",
+   "count": 2
+  },
+  {
+   "id": "bomb-calorimeter-internal-energy-to-enthalpy",
+   "name": "From bomb calorimeter heat to enthalpy",
+   "approach_note": "A bomb calorimeter is a rigid vessel, so the heat it measures is $q_V = \\Delta U$, not $\\Delta H$. Convert with $\\Delta H = \\Delta U + \\Delta n_g RT$, counting $\\Delta n_g$ over **gaseous** species only, and keep $R$ in $\\mathrm{kJ}$ if the rest of the data is in $\\mathrm{kJ}$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q54",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "combining-thermochemical-equations",
+   "format": "single",
+   "question": "Consider the following data.\n\n(i) $\\mathrm{2Al(s) + 6HCl(aq) \\rightarrow Al_2Cl_6(aq) + 3H_2(g)} + 1200\\ \\mathrm{kJ/mol}$\n\n(ii) $\\mathrm{H_2(g) + Cl_2(g) \\rightarrow 2HCl(g)} + 164\\ \\mathrm{kJ/mol}$\n\n(iii) $\\mathrm{HCl(g) + aq \\rightarrow HCl(aq)} + 83\\ \\mathrm{kJ/mol}$\n\n(iv) $\\mathrm{Al_2Cl_6(s) + aq \\rightarrow Al_2Cl_6(aq)} + 663\\ \\mathrm{kJ/mol}$\n\nThe enthalpy of formation of anhydrous solid $\\mathrm{Al_2Cl_6}$ is:",
+   "options": [
+    "$-648\\ \\mathrm{kJ\\ mol^{-1}}$",
+    "$-1350\\ \\mathrm{kJ\\ mol^{-1}}$",
+    "$-2002\\ \\mathrm{kJ\\ mol^{-1}}$",
+    "$-1527\\ \\mathrm{kJ\\ mol^{-1}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$-1527\\ \\mathrm{kJ\\ mol^{-1}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — read the sign convention.** Heat written on the **product** side is heat released, so each reaction is exothermic and its $\\Delta H$ is the stated number with a **minus** sign:\n\n$$\\Delta H_1 = -1200,\\quad \\Delta H_2 = -164,\\quad \\Delta H_3 = -83,\\quad \\Delta H_4 = -663 \\ \\ (\\mathrm{kJ\\ mol^{-1}})$$\n\n**Step 2 — write the target.** The enthalpy of formation of solid $\\mathrm{Al_2Cl_6}$ is for\n\n$$\\mathrm{2Al(s) + 3Cl_2(g) \\longrightarrow Al_2Cl_6(s)}$$\n\n**Step 3 — assemble it from the four given equations.**\n\n$$\\text{(i)} + 3\\times\\text{(ii)} + 6\\times\\text{(iii)} - \\text{(iv)}$$\n\nWriting them out:\n\n| | equation |\n|---|---|\n| (i) | $\\mathrm{2Al + 6HCl(aq) \\rightarrow Al_2Cl_6(aq) + 3H_2}$ |\n| 3(ii) | $\\mathrm{3H_2 + 3Cl_2 \\rightarrow 6HCl(g)}$ |\n| 6(iii) | $\\mathrm{6HCl(g) \\rightarrow 6HCl(aq)}$ |\n| $-$(iv) | $\\mathrm{Al_2Cl_6(aq) \\rightarrow Al_2Cl_6(s)}$ |\n\nEvery species cancels except $\\mathrm{2Al}$, $\\mathrm{3Cl_2}$ and $\\mathrm{Al_2Cl_6(s)}$ — exactly the target.\n\n**Step 4 — add the enthalpies the same way.**\n\n$$\\Delta_f H = \\Delta H_1 + 3\\Delta H_2 + 6\\Delta H_3 - \\Delta H_4$$\n\n$$= (-1200) + 3(-164) + 6(-83) - (-663)$$\n\n$$= -1200 - 492 - 498 + 663 = \\boxed{-1527\\ \\mathrm{kJ\\ mol^{-1}}}$$\n\noption **(4)**.\n\n**The one step that must be reversed.** Equation (iv) dissolves the solid; the formation reaction needs the solid, so (iv) is subtracted. Forgetting to flip it gives $-2853$, and flipping it but keeping the sign gives $-2002$ — which is option (3), put there for exactly that slip.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q71",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 71,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "bomb-calorimeter-internal-energy-to-enthalpy",
+   "format": "numerical",
+   "question": "If $3.365$ g of ethanol $(l)$ is burnt completely in a bomb calorimeter at $298.15$ K, the heat produced is $99.472$ kJ. The $\\left|\\Delta H_f^\\circ\\right|$ of ethanol at $298.15$ K is \\_\\_\\_\\_\\_\\_ $\\times 10^{2}\\ \\mathrm{kJ\\ mol^{-1}}$. (Nearest integer)\n\nGiven:\n- Standard enthalpy for combustion of graphite $= -393.5\\ \\mathrm{kJ\\ mol^{-1}}$\n- Standard enthalpy of formation of water $(l) = -285.8\\ \\mathrm{kJ\\ mol^{-1}}$\n- Molar masses in $\\mathrm{g\\ mol^{-1}}$ of C, H, O are 12, 1 and 16 respectively",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — moles of ethanol.** $\\mathrm{C_2H_5OH}$ has $M = 2(12) + 6(1) + 16 = 46\\ \\mathrm{g\\ mol^{-1}}$:\n\n$$n = \\frac{3.365}{46} = 0.07315\\ \\mathrm{mol}$$\n\n**Step 2 — the calorimeter measures $\\Delta U$, not $\\Delta H$.** A bomb is rigid, so the heat released is $q_V$:\n\n$$\\Delta U_{\\text{comb}} = -\\frac{99.472}{0.07315} = -1359.8\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 3 — convert to $\\Delta H$.** The combustion is\n\n$$\\mathrm{C_2H_5OH(l) + 3O_2(g) \\longrightarrow 2CO_2(g) + 3H_2O(l)}$$\n\nCounting gases only, $\\Delta n_g = 2 - 3 = -1$, so\n\n$$\\Delta H_{\\text{comb}} = \\Delta U + \\Delta n_g RT = -1359.8 + (-1)(8.314\\times10^{-3})(298.15) = -1362.3\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 4 — apply Hess's law to get $\\Delta_f H^\\circ$.** The combustion of graphite *is* the formation of $\\mathrm{CO_2}$, so $\\Delta_f H^\\circ(\\mathrm{CO_2}) = -393.5$:\n\n$$\\Delta H_{\\text{comb}} = 2\\Delta_f H^\\circ(\\mathrm{CO_2}) + 3\\Delta_f H^\\circ(\\mathrm{H_2O}) - \\Delta_f H^\\circ(\\mathrm{C_2H_5OH})$$\n\n$$-1362.3 = 2(-393.5) + 3(-285.8) - \\Delta_f H^\\circ$$\n\n$$-1362.3 = -787.0 - 857.4 - \\Delta_f H^\\circ = -1644.4 - \\Delta_f H^\\circ$$\n\n$$\\Delta_f H^\\circ = -1644.4 + 1362.3 = -282.1\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 5 — match the units on the answer line.**\n\n$$\\left|\\Delta_f H^\\circ\\right| = 282.1\\ \\mathrm{kJ\\ mol^{-1}} = 2.821 \\times 10^{2}\\ \\mathrm{kJ\\ mol^{-1}} \\approx \\boxed{3}$$\n\n**Two places to be careful.** The $\\Delta n_g RT$ correction is only $2.5\\ \\mathrm{kJ}$ here — small, but the question gives data to four figures, so skipping it is sloppy. And the answer blank asks for a multiple of $10^2$, so the number typed is $3$, not $282$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q74",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "combining-thermochemical-equations",
+   "format": "numerical",
+   "question": "Consider the reaction\n\n$$\\mathrm{2H_2S(g) + 3O_2(g) \\longrightarrow 2H_2O(l) + 2SO_2(g)}$$\n\nThe magnitude of the enthalpy change for the reaction in $\\mathrm{kJ\\ mol^{-1}}$ is \\_\\_\\_\\_\\_\\_. (Nearest integer)\n\nGiven:\n- $\\Delta_f H^\\circ(\\mathrm{H_2S}) = -20.1\\ \\mathrm{kJ\\ mol^{-1}}$\n- $\\Delta_f H^\\circ(\\mathrm{H_2O}) = -286.0\\ \\mathrm{kJ\\ mol^{-1}}$\n- $\\Delta_f H^\\circ(\\mathrm{SO_2}) = -297.0\\ \\mathrm{kJ\\ mol^{-1}}$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1126,
+    "text": "1126"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write the standard relation.**\n\n$$\\Delta_r H^\\circ = \\sum n\\,\\Delta_f H^\\circ(\\text{products}) - \\sum n\\,\\Delta_f H^\\circ(\\text{reactants})$$\n\n**Step 2 — products.**\n\n$$2\\Delta_f H^\\circ(\\mathrm{H_2O}) + 2\\Delta_f H^\\circ(\\mathrm{SO_2}) = 2(-286.0) + 2(-297.0) = -572.0 - 594.0 = -1166.0$$\n\n**Step 3 — reactants.** Oxygen is an element in its standard state, so $\\Delta_f H^\\circ(\\mathrm{O_2}) = 0$ and the three moles of it contribute nothing:\n\n$$2\\Delta_f H^\\circ(\\mathrm{H_2S}) + 3(0) = 2(-20.1) = -40.2$$\n\n**Step 4 — subtract.**\n\n$$\\Delta_r H^\\circ = -1166.0 - (-40.2) = -1125.8\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 5 — the question asks for the magnitude.**\n\n$$\\left|\\Delta_r H^\\circ\\right| = 1125.8 \\approx \\boxed{1126}$$\n\n**Three things to keep right.** Multiply each formation enthalpy by its stoichiometric coefficient (the 2s matter); set $\\Delta_f H^\\circ = 0$ for $\\mathrm{O_2}$ rather than looking for a value that is not given; and watch the double negative in Step 4 — subtracting $-40.2$ *raises* the result.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1619,22 +1619,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "combining-thermochemical-equations",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following data.\n\n(i) $\\mathrm{2Al(s) + 6HCl(aq) \\rightarrow Al_2Cl_6(aq) + 3H_2(g)} + 1200\\ \\mathrm{kJ/mol}$\n\n(ii) $\\mathrm{H_2(g) + Cl_2(g) \\rightarrow 2HCl(g)} + 164\\ \\mathrm{kJ/mol}$\n\n(iii) $\\mathrm{HCl(g) + aq \\rightarrow HCl(aq)} + 83\\ \\mathrm{kJ/mol}$\n\n(iv) $\\mathrm{Al_2Cl_6(s) + aq \\rightarrow Al_2Cl_6(aq)} + 663\\ \\mathrm{kJ/mol}$\n\nThe enthalpy of formation of anhydrous solid $\\mathrm{Al_2Cl_6}$ is:",
+   "options": [
+    "$-648\\ \\mathrm{kJ\\ mol^{-1}}$",
+    "$-1350\\ \\mathrm{kJ\\ mol^{-1}}$",
+    "$-2002\\ \\mathrm{kJ\\ mol^{-1}}$",
+    "$-1527\\ \\mathrm{kJ\\ mol^{-1}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$-1527\\ \\mathrm{kJ\\ mol^{-1}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — read the sign convention.** Heat written on the **product** side is heat released, so each reaction is exothermic and its $\\Delta H$ is the stated number with a **minus** sign:\n\n$$\\Delta H_1 = -1200,\\quad \\Delta H_2 = -164,\\quad \\Delta H_3 = -83,\\quad \\Delta H_4 = -663 \\ \\ (\\mathrm{kJ\\ mol^{-1}})$$\n\n**Step 2 — write the target.** The enthalpy of formation of solid $\\mathrm{Al_2Cl_6}$ is for\n\n$$\\mathrm{2Al(s) + 3Cl_2(g) \\longrightarrow Al_2Cl_6(s)}$$\n\n**Step 3 — assemble it from the four given equations.**\n\n$$\\text{(i)} + 3\\times\\text{(ii)} + 6\\times\\text{(iii)} - \\text{(iv)}$$\n\nWriting them out:\n\n| | equation |\n|---|---|\n| (i) | $\\mathrm{2Al + 6HCl(aq) \\rightarrow Al_2Cl_6(aq) + 3H_2}$ |\n| 3(ii) | $\\mathrm{3H_2 + 3Cl_2 \\rightarrow 6HCl(g)}$ |\n| 6(iii) | $\\mathrm{6HCl(g) \\rightarrow 6HCl(aq)}$ |\n| $-$(iv) | $\\mathrm{Al_2Cl_6(aq) \\rightarrow Al_2Cl_6(s)}$ |\n\nEvery species cancels except $\\mathrm{2Al}$, $\\mathrm{3Cl_2}$ and $\\mathrm{Al_2Cl_6(s)}$ — exactly the target.\n\n**Step 4 — add the enthalpies the same way.**\n\n$$\\Delta_f H = \\Delta H_1 + 3\\Delta H_2 + 6\\Delta H_3 - \\Delta H_4$$\n\n$$= (-1200) + 3(-164) + 6(-83) - (-663)$$\n\n$$= -1200 - 492 - 498 + 663 = \\boxed{-1527\\ \\mathrm{kJ\\ mol^{-1}}}$$\n\noption **(4)**.\n\n**The one step that must be reversed.** Equation (iv) dissolves the solid; the formation reaction needs the solid, so (iv) is subtracted. Forgetting to flip it gives $-2853$, and flipping it but keeping the sign gives $-2002$ — which is option (3), put there for exactly that slip.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q55",
@@ -2273,11 +2278,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
    "format": "numerical",
-   "question": "",
+   "question": "At the transition temperature $T$, $\\mathrm{A \\rightleftharpoons B}$ and $\\Delta G^\\circ = 105 - 35\\log T$, where A and B are two states of substance X. The transition temperature in $^\\circ\\mathrm{C}$ when the pressure is 1 atm is \\_\\_\\_\\_\\_\\_. (Nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2285,10 +2290,10 @@
     "text": "727"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — what defines a transition temperature.** At the transition temperature the two states A and B are in equilibrium with each other, so neither is favoured:\n\n$$\\Delta G^\\circ = 0$$\n\n**Step 2 — set the given expression to zero.**\n\n$$105 - 35\\log T = 0 \\;\\Longrightarrow\\; \\log T = \\frac{105}{35} = 3$$\n\n**Step 3 — solve for $T$.**\n\n$$T = 10^{3} = 1000\\ \\mathrm{K}$$\n\n**Step 4 — convert to degrees Celsius, as the question asks.**\n\n$$T = 1000 - 273 = \\boxed{727\\,^\\circ\\mathrm{C}}$$\n\n**Why the answer is in Celsius.** All thermodynamic relations need kelvin, so the calculation must be done in kelvin and converted only at the last step. Reading \"transition temperature\" and writing 1000 is the single commonest way to lose this mark.\n\n**What the expression is telling you.** Comparing $\\Delta G^\\circ = 105 - 35\\log T$ with $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$ shows this is an empirical fit rather than the textbook linear form — the question only ever needs the condition $\\Delta G^\\circ = 0$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

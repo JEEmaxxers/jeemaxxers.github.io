@@ -2258,11 +2258,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "vant-hoff-plot-slope",
    "format": "numerical",
-   "question": "",
+   "question": "The values of the pressure equilibrium constant recorded at different temperatures for the following equilibrium reaction are given below.\n\n$$\\mathrm{A(g) \\rightleftharpoons B(g) + C(g)}$$\n\n| $\\dfrac{1}{T}\\ (\\mathrm{K^{-1}})$ | $\\log_{10} K_p$ |\n|---|---|\n| 0.05 | 3.5 |\n| 0.06 | 2.5 |\n| 0.07 | 1.5 |\n\nThe magnitude of $\\dfrac{\\Delta H^\\circ}{R}$ calculated from the above data is \\_\\_\\_\\_\\_\\_. (Nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2270,10 +2270,10 @@
     "text": "230"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write the van't Hoff equation in the form the table uses.** From $\\Delta G^\\circ = -RT\\ln K$ and $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$,\n\n$$\\ln K_p = -\\frac{\\Delta H^\\circ}{R}\\cdot\\frac{1}{T} + \\frac{\\Delta S^\\circ}{R}$$\n\nand converting to base 10,\n\n$$\\log_{10} K_p = -\\frac{\\Delta H^\\circ}{2.303\\,R}\\cdot\\frac{1}{T} + \\frac{\\Delta S^\\circ}{2.303\\,R}$$\n\nSo $\\log_{10}K_p$ against $1/T$ is a straight line of slope $-\\dfrac{\\Delta H^\\circ}{2.303\\,R}$.\n\n**Step 2 — read the slope from the table.** The data is exactly linear — each step of $0.01$ in $1/T$ drops $\\log K_p$ by $1.0$:\n\n$$\\text{slope} = \\frac{2.5 - 3.5}{0.06 - 0.05} = \\frac{-1.0}{0.01} = -100$$\n\n(The third row confirms it: $\\dfrac{1.5-2.5}{0.07-0.06} = -100$ as well.)\n\n**Step 3 — solve for $\\Delta H^\\circ/R$.**\n\n$$-\\frac{\\Delta H^\\circ}{2.303\\,R} = -100 \\;\\Longrightarrow\\; \\frac{\\Delta H^\\circ}{R} = 100 \\times 2.303 = 230.3$$\n\n$$\\left|\\frac{\\Delta H^\\circ}{R}\\right| \\approx \\boxed{230}$$\n\n**What the sign tells you.** A negative slope means $\\Delta H^\\circ$ is positive: the reaction is **endothermic**, so $K_p$ grows as the temperature rises — consistent with the table, where larger $1/T$ (colder) goes with smaller $K_p$.\n\n**Don't convert to $\\ln$ twice.** The factor 2.303 appears exactly once, in moving between $\\log_{10}$ and $\\ln$. Applying it to both the slope and the answer gives 100 or 530, neither of which is right.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q75",

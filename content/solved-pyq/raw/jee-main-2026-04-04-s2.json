@@ -2169,11 +2169,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "bomb-calorimeter-internal-energy-to-enthalpy",
    "format": "numerical",
-   "question": "",
+   "question": "If $3.365$ g of ethanol $(l)$ is burnt completely in a bomb calorimeter at $298.15$ K, the heat produced is $99.472$ kJ. The $\\left|\\Delta H_f^\\circ\\right|$ of ethanol at $298.15$ K is \\_\\_\\_\\_\\_\\_ $\\times 10^{2}\\ \\mathrm{kJ\\ mol^{-1}}$. (Nearest integer)\n\nGiven:\n- Standard enthalpy for combustion of graphite $= -393.5\\ \\mathrm{kJ\\ mol^{-1}}$\n- Standard enthalpy of formation of water $(l) = -285.8\\ \\mathrm{kJ\\ mol^{-1}}$\n- Molar masses in $\\mathrm{g\\ mol^{-1}}$ of C, H, O are 12, 1 and 16 respectively",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2181,10 +2181,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — moles of ethanol.** $\\mathrm{C_2H_5OH}$ has $M = 2(12) + 6(1) + 16 = 46\\ \\mathrm{g\\ mol^{-1}}$:\n\n$$n = \\frac{3.365}{46} = 0.07315\\ \\mathrm{mol}$$\n\n**Step 2 — the calorimeter measures $\\Delta U$, not $\\Delta H$.** A bomb is rigid, so the heat released is $q_V$:\n\n$$\\Delta U_{\\text{comb}} = -\\frac{99.472}{0.07315} = -1359.8\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 3 — convert to $\\Delta H$.** The combustion is\n\n$$\\mathrm{C_2H_5OH(l) + 3O_2(g) \\longrightarrow 2CO_2(g) + 3H_2O(l)}$$\n\nCounting gases only, $\\Delta n_g = 2 - 3 = -1$, so\n\n$$\\Delta H_{\\text{comb}} = \\Delta U + \\Delta n_g RT = -1359.8 + (-1)(8.314\\times10^{-3})(298.15) = -1362.3\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 4 — apply Hess's law to get $\\Delta_f H^\\circ$.** The combustion of graphite *is* the formation of $\\mathrm{CO_2}$, so $\\Delta_f H^\\circ(\\mathrm{CO_2}) = -393.5$:\n\n$$\\Delta H_{\\text{comb}} = 2\\Delta_f H^\\circ(\\mathrm{CO_2}) + 3\\Delta_f H^\\circ(\\mathrm{H_2O}) - \\Delta_f H^\\circ(\\mathrm{C_2H_5OH})$$\n\n$$-1362.3 = 2(-393.5) + 3(-285.8) - \\Delta_f H^\\circ$$\n\n$$-1362.3 = -787.0 - 857.4 - \\Delta_f H^\\circ = -1644.4 - \\Delta_f H^\\circ$$\n\n$$\\Delta_f H^\\circ = -1644.4 + 1362.3 = -282.1\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 5 — match the units on the answer line.**\n\n$$\\left|\\Delta_f H^\\circ\\right| = 282.1\\ \\mathrm{kJ\\ mol^{-1}} = 2.821 \\times 10^{2}\\ \\mathrm{kJ\\ mol^{-1}} \\approx \\boxed{3}$$\n\n**Two places to be careful.** The $\\Delta n_g RT$ correction is only $2.5\\ \\mathrm{kJ}$ here — small, but the question gives data to four figures, so skipping it is sloppy. And the answer blank asks for a multiple of $10^2$, so the number typed is $3$, not $282$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q72",

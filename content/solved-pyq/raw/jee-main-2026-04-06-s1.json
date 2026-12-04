@@ -1648,22 +1648,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.first-law-and-work",
+   "pattern_id": "comparing-work-along-different-paths",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Arrange the following isothermal processes in order of the magnitude of the work $(p\\text{–}V)$ involved between states 1 and 2.\n\n**A.** Expansion in a single stage, $w_A$\n\n**B.** Expansion in multiple stages, $w_B$\n\n**C.** Compression in a single stage, $w_C$\n\n**D.** Compression in multiple stages, $w_D$\n\nChoose the correct option.",
+   "options": [
+    "$|w_B| > |w_A| > |w_C| > |w_D|$",
+    "$|w_C| > |w_D| > |w_A| > |w_B|$",
+    "$|w_C| > |w_D| > |w_B| > |w_A|$",
+    "$|w_B| > |w_A| > |w_D| > |w_C|$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$|w_C| > |w_D| > |w_B| > |w_A|$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — picture the work as an area under the $p$–$V$ curve.** The magnitude of the work is the area swept out by $p_{\\text{ext}}$ between $V_1$ and $V_2$. The *same* two states are the endpoints every time; only the external pressure along the way changes.\n\n**Step 2 — compressions beat expansions.** To **compress** a gas the external pressure must exceed the gas pressure throughout, so the area lies **above** the isotherm. To **expand** it, $p_{\\text{ext}}$ must be below the gas pressure, so the area lies **below**. Hence every compression between these states costs more work than any expansion yields:\n\n$$|w_{\\text{compression}}| > |w_{\\text{expansion}}|$$\n\n**Step 3 — within compressions, fewer stages is worse.** A single-stage compression holds $p_{\\text{ext}}$ at the high final value for the whole journey — the largest possible rectangle. Splitting it into stages lets $p_{\\text{ext}}$ start lower, shrinking the area towards the reversible minimum:\n\n$$|w_C| > |w_D|$$\n\n**Step 4 — within expansions, more stages is better.** A single-stage expansion pushes against the low final pressure throughout — the smallest rectangle. Multi-stage expansion starts against a higher pressure and so extracts more work, climbing towards the reversible maximum:\n\n$$|w_B| > |w_A|$$\n\n**Step 5 — put the four together.**\n\n$$\\boxed{|w_C| > |w_D| > |w_B| > |w_A|}$$\n\noption **(3)**.\n\n**The principle in one line.** Reversible work is the **maximum** a gas can deliver on expansion and the **minimum** needed to compress it; every irreversible path falls short on expansion and overspends on compression, and adding stages moves it closer to reversible from whichever side it is on.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q56",
@@ -2268,11 +2273,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the reaction $\\mathrm{X \\rightleftharpoons Y}$ at 300 K. If $\\Delta H^\\circ$ and $K$ are $28.40\\ \\mathrm{kJ\\ mol^{-1}}$ and $1.8 \\times 10^{-7}$ at the same temperature, then the magnitude of $\\Delta S^\\circ$ for the reaction in $\\mathrm{J\\ K^{-1}\\ mol^{-1}}$ is \\_\\_\\_\\_\\_\\_. (Nearest integer)\n\n(Given: $R = 8.3\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$, $\\ln 10 = 2.3$, $\\log 3 = 0.48$, $\\log 2 = 0.30$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2280,10 +2285,10 @@
     "text": "34"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — get $\\Delta G^\\circ$ from the equilibrium constant.**\n\n$$\\Delta G^\\circ = -RT\\ln K$$\n\n**Step 2 — evaluate $\\ln K$ with the logarithms supplied.**\n\n$$\\log(1.8 \\times 10^{-7}) = \\log 1.8 - 7$$\n\n$$\\log 1.8 = \\log\\frac{18}{10} = \\log 2 + 2\\log 3 - 1 = 0.30 + 0.96 - 1 = 0.26$$\n\n$$\\log K = 0.26 - 7 = -6.74, \\qquad \\ln K = 2.3 \\times (-6.74) = -15.50$$\n\n**Step 3 — compute $\\Delta G^\\circ$.**\n\n$$\\Delta G^\\circ = -(8.3)(300)(-15.50) = 2490 \\times 15.50 = 38\\,600\\ \\mathrm{J\\ mol^{-1}} = 38.60\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n(Positive, as it must be: $K \\ll 1$ means the reaction is non-spontaneous as written.)\n\n**Step 4 — extract $\\Delta S^\\circ$ from the Gibbs relation.** Work in joules throughout:\n\n$$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$$\n\n$$38\\,600 = 28\\,400 - 300\\,\\Delta S^\\circ$$\n\n$$300\\,\\Delta S^\\circ = 28\\,400 - 38\\,600 = -10\\,200$$\n\n$$\\Delta S^\\circ = -34\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$$\n\n**Step 5 — the question asks for the magnitude.**\n\n$$\\left|\\Delta S^\\circ\\right| = \\boxed{34}$$\n\n**Why the entropy comes out negative.** $\\Delta H^\\circ$ is positive (endothermic) *and* $K$ is tiny, so $\\Delta G^\\circ$ is even more positive than $\\Delta H^\\circ$ — which can only happen if $-T\\Delta S^\\circ$ adds to it, i.e. if $\\Delta S^\\circ < 0$. The reaction is unfavourable on both counts, which is why $K$ is of order $10^{-7}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }
