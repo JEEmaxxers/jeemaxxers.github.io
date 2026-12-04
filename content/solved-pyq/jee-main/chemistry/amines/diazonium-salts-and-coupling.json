@@ -1,0 +1,166 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.amines",
+ "chapterSlug": "amines",
+ "chapterFullSlug": "che-amines",
+ "chapterName": "Amines & Nitrogen Compounds",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.amines.diazonium-salts-and-coupling",
+ "subtopicSlug": "diazonium-salts-and-coupling",
+ "subtopicName": "Diazonium salts and coupling",
+ "patterns": [
+  {
+   "id": "diazonium-substitution-sequences",
+   "name": "Replacing the diazonium group",
+   "approach_note": "Diazotise at $273\\text{–}278\\ \\mathrm{K}$, then pick the reagent for what should replace $\\mathrm{N_2}$: $\\mathrm{CuCl/CuBr}$ or $\\mathrm{KI}$ for halide, $\\mathrm{HBF_4}$ then heat for fluoride, $\\mathrm{HBF_4}$ then $\\mathrm{NaNO_2/Cu}$ for a nitro group, warm water for $\\mathrm{OH}$, $\\mathrm{H_3PO_2}$ or ethanol for plain $\\mathrm{H}$. Work the sequence one arrow at a time and keep track of the substitution pattern set earlier.",
+   "count": 2
+  },
+  {
+   "id": "coupling-and-the-ring-that-reacts",
+   "name": "Azo coupling and the ring that reacts",
+   "approach_note": "The diazonium ion is a weak electrophile, so it only attacks a **strongly activated** ring (phenol or an arylamine), and it attacks para to the activating group. Anything that twists the $\\mathrm{NR_2}$ group out of the ring plane — an ortho substituent, for instance — breaks the conjugation that supplies the electron density and kills the reactivity.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "coupling-and-the-ring-that-reacts",
+   "format": "single",
+   "question": "Consider the three aromatic molecules (P, Q and R) whose structures have been given below :",
+   "options": [
+    "P > Q > R",
+    "R > P > Q",
+    "R > Q > P",
+    "P > R > Q"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "P > Q > R"
+   },
+   "answer_source": "official",
+   "solution": "The question continues: *the correct order regarding the reactivity of these compounds with $\\mathrm{Ph\\text{–}\\overset{+}{N}\\equiv N\\ Cl^{-}}$ under optimum but slightly acidic medium is*.\n\n**Step 1 — What the reaction needs.** This is azo coupling. The benzenediazonium ion is a **weak** electrophile, so it can only attack a ring that is strongly activated. In $N,N$-dimethylaniline the activation comes from the nitrogen lone pair being delocalised into the ring, and that delocalisation requires the $\\mathrm{N(CH_3)_2}$ group to lie roughly **in the plane** of the ring so the lone-pair orbital can overlap with the $\\pi$ system.\n\n**Step 2 — Count the ortho crowding.**\n\n- **P** has no ortho substituent. The $\\mathrm{N(CH_3)_2}$ group is coplanar, the ring is fully activated — couples readily.\n- **Q** has one ortho methyl. It pushes the two $N$-methyl groups out of plane, overlap drops, and the ring is less activated.\n- **R** has methyls on **both** ortho positions. The $\\mathrm{N(CH_3)_2}$ group is forced almost perpendicular to the ring, so essentially no lone-pair density reaches it.\n\nThis is **steric inhibition of resonance**, and it costs far more reactivity than the methyl groups' weak inductive donation can repay.\n\n$$\\mathrm{P}>\\mathrm{Q}>\\mathrm{R}$$\n\nNote the trap: judged on inductive effects alone R would look like the *most* activated ring, which is exactly what options 2 and 3 assume.",
+   "svg": "<svg viewBox=\"0 0 510 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"N,N-dimethylaniline and its mono- and di-ortho-methylated analogues\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>N,N-dimethylaniline and its mono- and di-ortho-methylated analogues</title><line x1=\"98\" y1=\"70\" x2=\"84\" y2=\"94.25\"/><line x1=\"92.71\" y1=\"72.76\" x2=\"83.75\" y2=\"88.28\"/><line x1=\"84\" y1=\"94.25\" x2=\"56\" y2=\"94.25\"/><line x1=\"56\" y1=\"94.25\" x2=\"42\" y2=\"70\"/><line x1=\"56.25\" y1=\"88.28\" x2=\"47.29\" y2=\"72.76\"/><line x1=\"42\" y1=\"70\" x2=\"56\" y2=\"45.75\"/><line x1=\"56\" y1=\"45.75\" x2=\"84\" y2=\"45.75\"/><line x1=\"61.04\" y1=\"48.95\" x2=\"78.96\" y2=\"48.95\"/><line x1=\"84\" y1=\"45.75\" x2=\"98\" y2=\"70\"/><line x1=\"268\" y1=\"70\" x2=\"254\" y2=\"94.25\"/><line x1=\"262.71\" y1=\"72.76\" x2=\"253.75\" y2=\"88.28\"/><line x1=\"254\" y1=\"94.25\" x2=\"226\" y2=\"94.25\"/><line x1=\"226\" y1=\"94.25\" x2=\"212\" y2=\"70\"/><line x1=\"226.25\" y1=\"88.28\" x2=\"217.29\" y2=\"72.76\"/><line x1=\"212\" y1=\"70\" x2=\"226\" y2=\"45.75\"/><line x1=\"226\" y1=\"45.75\" x2=\"254\" y2=\"45.75\"/><line x1=\"231.04\" y1=\"48.95\" x2=\"248.96\" y2=\"48.95\"/><line x1=\"254\" y1=\"45.75\" x2=\"268\" y2=\"70\"/><line x1=\"428\" y1=\"70\" x2=\"414\" y2=\"94.25\"/><line x1=\"422.71\" y1=\"72.76\" x2=\"413.75\" y2=\"88.28\"/><line x1=\"414\" y1=\"94.25\" x2=\"386\" y2=\"94.25\"/><line x1=\"386\" y1=\"94.25\" x2=\"372\" y2=\"70\"/><line x1=\"386.25\" y1=\"88.28\" x2=\"377.29\" y2=\"72.76\"/><line x1=\"372\" y1=\"70\" x2=\"386\" y2=\"45.75\"/><line x1=\"386\" y1=\"45.75\" x2=\"414\" y2=\"45.75\"/><line x1=\"391.04\" y1=\"48.95\" x2=\"408.96\" y2=\"48.95\"/><line x1=\"414\" y1=\"45.75\" x2=\"428\" y2=\"70\"/><line x1=\"98\" y1=\"70\" x2=\"106\" y2=\"70\"/><line x1=\"268\" y1=\"70\" x2=\"276\" y2=\"70\"/><line x1=\"254\" y1=\"94.25\" x2=\"268\" y2=\"112\"/><line x1=\"428\" y1=\"70\" x2=\"436\" y2=\"70\"/><line x1=\"414\" y1=\"94.25\" x2=\"428\" y2=\"112\"/><line x1=\"414\" y1=\"45.75\" x2=\"428\" y2=\"28\"/><text x=\"108\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N(CH₃)₂</text><text x=\"278\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N(CH₃)₂</text><text x=\"270\" y=\"118\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"438\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N(CH₃)₂</text><text x=\"430\" y=\"118\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"430\" y=\"24\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"30\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P.</text><text x=\"200\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q.</text><text x=\"360\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R.</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q67",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 67,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "diazonium-substitution-sequences",
+   "format": "single",
+   "question": "Product C of the following reaction sequence will be\n\n$$\\text{aniline}\\ \\xrightarrow[\\text{Major Product}]{\\mathrm{Br_2/water}}\\ \\mathbf{A}\\ \\xrightarrow[273-278\\ \\mathrm{K}]{\\mathrm{NaNO_2\\,/\\,HCl}}\\ \\mathbf{B}\\ \\xrightarrow[\\mathrm{(ii)\\ NaNO_2,\\ Cu,\\ \\Delta}]{\\mathrm{(i)\\ HBF_4}}\\ \\mathbf{C}$$",
+   "options": [
+    "1-Bromo-4-nitrobenzene",
+    "1, 3, 5-Tribromo-2-nitrobenzene",
+    "4-Bromo-1-nitrobenzene",
+    "1, 3, 5-Tribromobenzene"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "1, 3, 5-Tribromo-2-nitrobenzene"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — $\\mathrm{Br_2}$ in water gives A.** Aniline is extremely strongly activated, and in water there is no Lewis acid to moderate it. Bromination therefore does not stop at one substitution: all three available ortho and para positions react.\n\n$$\\mathbf{A}=2,4,6\\text{-tribromoaniline}$$\n\n**Step 2 — Diazotisation gives B.** $\\mathrm{NaNO_2/HCl}$ at $273\\text{–}278\\ \\mathrm{K}$ converts the $\\mathrm{\\text{–}NH_2}$ to $\\mathrm{\\text{–}\\overset{+}{N_2}}$, giving 2,4,6-tribromobenzenediazonium chloride.\n\n**Step 3 — $\\mathrm{HBF_4}$, then $\\mathrm{NaNO_2}$ with copper and heat, gives C.** This pair of reagents is the standard way of putting a **nitro** group where the diazonium group was: the tetrafluoroborate is isolated, then decomposed with sodium nitrite over copper.\n\nSo the amine nitrogen is replaced by $\\mathrm{NO_2}$ on the carbon it occupied, which is the carbon **between** two of the bromines:\n\n$$\\mathbf{C}=1,3,5\\text{-tribromo-2-nitrobenzene}$$\n\nThe trap is option 4, which assumes the diazonium group is simply removed; that would need $\\mathrm{H_3PO_2}$ or ethanol instead. Options 1 and 3 forget that water-phase bromination of aniline is a *tri*bromination.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q67",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 67,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "diazonium-substitution-sequences",
+   "format": "single",
+   "question": "Consider the following organic reaction sequence. Choose the final product (X) from the following (consider the major product in all intermediate reactions)\n\n$$\\mathrm{CH_3CH_2COOH}\\ \\xrightarrow[\\begin{subarray}{l}\\mathrm{(ii)\\ NaOH/Br_2}\\\\ \\mathrm{(iii)\\ HNO_2/H_2O,\\ 0^\\circ C}\\\\ \\mathrm{(iv)\\ C_6H_5N_2Cl,\\ 0^\\circ C}\\end{subarray}]{\\mathrm{(i)\\ NH_3/\\Delta}}\\ \\textbf{(X) Major Product}$$",
+   "options": [
+    "Benzene",
+    "Phenol",
+    "Propanol",
+    "Chlorobenzene"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Benzene"
+   },
+   "answer_source": "official",
+   "solution": "**Step (i) — $\\mathrm{NH_3}$ then heat.** The acid forms its ammonium salt, which loses water on heating:\n\n$$\\mathrm{CH_3CH_2COOH}\\longrightarrow\\mathrm{CH_3CH_2CONH_2}\\ \\text{(propanamide)}$$\n\n**Step (ii) — $\\mathrm{NaOH/Br_2}$.** Hofmann bromamide degradation, losing the carbonyl carbon:\n\n$$\\mathrm{CH_3CH_2CONH_2}\\longrightarrow\\mathrm{CH_3CH_2NH_2}\\ \\text{(ethanamine)}$$\n\n**Step (iii) — $\\mathrm{HNO_2}$ in water at $0^\\circ\\mathrm{C}$.** This is where aliphatic and aromatic amines part company. An *aliphatic* diazonium ion is far too unstable to survive even at $0^\\circ\\mathrm{C}$: it loses nitrogen at once and the cation is captured by water.\n\n$$\\mathrm{CH_3CH_2NH_2}\\ \\xrightarrow{\\mathrm{HNO_2}}\\ \\mathrm{CH_3CH_2OH}+\\mathrm{N_2}\\uparrow$$\n\nThe brisk evolution of nitrogen is the standard laboratory test that tells a primary aliphatic amine from a primary aromatic one.\n\n**Step (iv) — benzenediazonium chloride at $0^\\circ\\mathrm{C}$.** So the species the diazonium salt actually meets is **ethanol**. Ethanol is not an activated aromatic ring, so no azo coupling is possible; instead the alcohol acts as a reducing agent, handing over a hydrogen and being oxidised to ethanal:\n\n$$\\mathrm{C_6H_5\\overset{+}{N_2}Cl^-}+\\mathrm{CH_3CH_2OH}\\longrightarrow\\mathrm{C_6H_6}+\\mathrm{CH_3CHO}+\\mathrm{N_2}\\uparrow+\\mathrm{HCl}$$\n\n**X = benzene.**\n\nThe sequence is really a chain of three well-known single steps, and the only decision that needs thought is the last one. Phenol (option 2) would need the diazonium salt to be **warmed with water** rather than treated with an alcohol in the cold — that is the comparison the question is built around.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "coupling-and-the-ring-that-reacts",
+   "format": "numerical",
+   "question": "Consider the following sequence of reactions.\n\n$$\\mathrm{C_6H_5\\text{–}N{=}N\\text{–}NH\\text{–}C_6H_5}\\ \\xrightarrow[\\begin{subarray}{l}\\mathrm{(ii)\\ Aniline\\ (in\\ excess)}\\\\ \\mathrm{(iii)\\ Warm\\ 40-45^\\circ C}\\\\ \\mathrm{(iv)\\ Cool,\\ acetic\\ acid}\\end{subarray}]{\\mathrm{(i)\\ HCl}}\\ \\textbf{Yellow Product (X)}$$\n\nThe percentage of nitrogen in the yellow product (X) formed is $\\underline{\\hphantom{xxxx}}$ %. (Nearest Integer)\n\n(Given Molar mass in $\\mathrm{g\\,mol^{-1}}$ $\\mathrm{H}:1$, $\\mathrm{C}:12$, $\\mathrm{N}:14$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 21,
+    "text": "21"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Recognise the starting material and the reaction.** $\\mathrm{C_6H_5\\text{–}N{=}N\\text{–}NH\\text{–}C_6H_5}$ is diazoaminobenzene, the product of coupling benzenediazonium chloride with aniline **through nitrogen**. The conditions given — acid, excess aniline, gentle warming — are the classical conditions for its rearrangement to the carbon-coupled isomer.\n\nThe acid regenerates a little diazonium ion, which then attacks aniline at the position where coupling is actually favoured: the **para** carbon of the activated ring.\n\n$$\\mathbf{X}=p\\text{-aminoazobenzene},\\quad \\mathrm{C_6H_5\\text{–}N{=}N\\text{–}C_6H_4\\text{–}NH_2}$$\n\nIt is an azo dye, which is why the product is described as yellow.\n\n**Step 2 — Molecular formula and molar mass.** The rearrangement is an isomerisation, so the formula is unchanged:\n\n$$\\mathrm{C_{12}H_{11}N_3}$$\n\n$$M=12(12)+11(1)+3(14)=144+11+42=197\\ \\mathrm{g\\,mol^{-1}}$$\n\n**Step 3 — Percentage of nitrogen.**\n\n$$\\%\\mathrm{N}=\\frac{3\\times14}{197}\\times100=\\frac{42}{197}\\times100=21.3\\%$$\n\n**Answer: $21$.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

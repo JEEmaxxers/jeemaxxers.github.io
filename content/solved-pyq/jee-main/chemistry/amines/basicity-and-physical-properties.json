@@ -1,0 +1,110 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.amines",
+ "chapterSlug": "amines",
+ "chapterFullSlug": "che-amines",
+ "chapterName": "Amines & Nitrogen Compounds",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.amines.basicity-and-physical-properties",
+ "subtopicSlug": "basicity-and-physical-properties",
+ "subtopicName": "Basicity and physical properties",
+ "patterns": [
+  {
+   "id": "weakest-base-strongest-conjugate-acid",
+   "name": "Weakest base, strongest conjugate acid",
+   "approach_note": "The two are inverses: whichever amine is the **weakest** base gives the **strongest** conjugate acid. So rank the amines by how available the nitrogen lone pair is — electron-withdrawing groups ($\\mathrm{NO_2}$, $\\mathrm{CN}$) pull it away and weaken the base, electron-donating groups ($\\mathrm{CH_3}$, $\\mathrm{OCH_3}$) push it back and strengthen it.",
+   "count": 1
+  },
+  {
+   "id": "h-bonding-and-boiling-point-order",
+   "name": "Boiling point from hydrogen bonding",
+   "approach_note": "At similar molar mass the order is set by how well the molecules hydrogen bond: $\\mathrm{O\\text{–}H}$ beats $\\mathrm{N\\text{–}H}$ (oxygen is more electronegative), a primary amine beats a secondary one (two $\\mathrm{N\\text{–}H}$ bonds instead of one), and a hydrocarbon with no polar hydrogen comes last.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q67",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 67,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.basicity-and-physical-properties",
+   "pattern_id": "weakest-base-strongest-conjugate-acid",
+   "format": "single",
+   "question": "The strongest conjugate acid will result from:",
+   "options": [
+    "Aniline",
+    "4-Methoxyaniline",
+    "4-Nitroaniline",
+    "4-Methylaniline"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "4-Nitroaniline"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Turn the question around.** The conjugate acid of an arylamine is its anilinium ion $\\mathrm{ArNH_3^+}$. A strong conjugate acid gives up its proton easily, which means the amine it leaves behind holds that proton **weakly** — so the strongest conjugate acid comes from the **weakest** base.\n\n$$\\text{weakest base}\\;\\Longleftrightarrow\\;\\text{strongest conjugate acid}$$\n\n**Step 2 — Rank the four amines as bases.** Basicity rises with how available the nitrogen lone pair is:\n\n| Compound | Para substituent | Effect on the lone pair |\n|---|---|---|\n| 4-Methoxyaniline | $\\mathrm{OCH_3}$ | donates by resonance — most basic |\n| 4-Methylaniline | $\\mathrm{CH_3}$ | donates weakly by induction |\n| Aniline | $\\mathrm{H}$ | reference |\n| 4-Nitroaniline | $\\mathrm{NO_2}$ | withdraws by resonance *and* induction — least basic |\n\n**Step 3 — Pick the weakest base.** The nitro group is powerfully electron-withdrawing and is conjugated to the amine through the ring, so it drains the lone pair most effectively.\n\n**Answer: 4-nitroaniline.** Its conjugate acid, the 4-nitroanilinium ion, is the strongest acid of the four — and the one whose positive charge is hardest for the ring to help stabilise.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"aniline\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>aniline</title><line x1=\"60\" y1=\"40\" x2=\"82.52\" y2=\"53\"/><line x1=\"62.45\" y1=\"45.11\" x2=\"76.86\" y2=\"53.43\"/><line x1=\"82.52\" y1=\"53\" x2=\"82.52\" y2=\"79\"/><line x1=\"82.52\" y1=\"79\" x2=\"60\" y2=\"92\"/><line x1=\"76.86\" y1=\"78.57\" x2=\"62.45\" y2=\"86.89\"/><line x1=\"60\" y1=\"92\" x2=\"37.48\" y2=\"79\"/><line x1=\"37.48\" y1=\"79\" x2=\"37.48\" y2=\"53\"/><line x1=\"40.68\" y1=\"74.32\" x2=\"40.68\" y2=\"57.68\"/><line x1=\"37.48\" y1=\"53\" x2=\"60\" y2=\"40\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"24\"/><text x=\"60\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NH₂</text></svg>",
+    "<svg viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"4-methoxyaniline\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>4-methoxyaniline</title><line x1=\"60\" y1=\"36\" x2=\"82.52\" y2=\"49\"/><line x1=\"62.45\" y1=\"41.11\" x2=\"76.86\" y2=\"49.43\"/><line x1=\"82.52\" y1=\"49\" x2=\"82.52\" y2=\"75\"/><line x1=\"82.52\" y1=\"75\" x2=\"60\" y2=\"88\"/><line x1=\"76.86\" y1=\"74.57\" x2=\"62.45\" y2=\"82.89\"/><line x1=\"60\" y1=\"88\" x2=\"37.48\" y2=\"75\"/><line x1=\"37.48\" y1=\"75\" x2=\"37.48\" y2=\"49\"/><line x1=\"40.68\" y1=\"70.32\" x2=\"40.68\" y2=\"53.68\"/><line x1=\"37.48\" y1=\"49\" x2=\"60\" y2=\"36\"/><line x1=\"60\" y1=\"36\" x2=\"60\" y2=\"20\"/><line x1=\"60\" y1=\"88\" x2=\"60\" y2=\"104\"/><text x=\"60\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NH₂</text><text x=\"60\" y=\"108\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OCH₃</text></svg>",
+    "<svg viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"4-nitroaniline\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>4-nitroaniline</title><line x1=\"60\" y1=\"36\" x2=\"82.52\" y2=\"49\"/><line x1=\"62.45\" y1=\"41.11\" x2=\"76.86\" y2=\"49.43\"/><line x1=\"82.52\" y1=\"49\" x2=\"82.52\" y2=\"75\"/><line x1=\"82.52\" y1=\"75\" x2=\"60\" y2=\"88\"/><line x1=\"76.86\" y1=\"74.57\" x2=\"62.45\" y2=\"82.89\"/><line x1=\"60\" y1=\"88\" x2=\"37.48\" y2=\"75\"/><line x1=\"37.48\" y1=\"75\" x2=\"37.48\" y2=\"49\"/><line x1=\"40.68\" y1=\"70.32\" x2=\"40.68\" y2=\"53.68\"/><line x1=\"37.48\" y1=\"49\" x2=\"60\" y2=\"36\"/><line x1=\"60\" y1=\"36\" x2=\"60\" y2=\"20\"/><line x1=\"60\" y1=\"88\" x2=\"60\" y2=\"104\"/><text x=\"60\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NH₂</text><text x=\"60\" y=\"108\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NO₂</text></svg>",
+    "<svg viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"4-methylaniline\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>4-methylaniline</title><line x1=\"60\" y1=\"36\" x2=\"82.52\" y2=\"49\"/><line x1=\"62.45\" y1=\"41.11\" x2=\"76.86\" y2=\"49.43\"/><line x1=\"82.52\" y1=\"49\" x2=\"82.52\" y2=\"75\"/><line x1=\"82.52\" y1=\"75\" x2=\"60\" y2=\"88\"/><line x1=\"76.86\" y1=\"74.57\" x2=\"62.45\" y2=\"82.89\"/><line x1=\"60\" y1=\"88\" x2=\"37.48\" y2=\"75\"/><line x1=\"37.48\" y1=\"75\" x2=\"37.48\" y2=\"49\"/><line x1=\"40.68\" y1=\"70.32\" x2=\"40.68\" y2=\"53.68\"/><line x1=\"37.48\" y1=\"49\" x2=\"60\" y2=\"36\"/><line x1=\"60\" y1=\"36\" x2=\"60\" y2=\"20\"/><line x1=\"60\" y1=\"88\" x2=\"60\" y2=\"104\"/><text x=\"60\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NH₂</text><text x=\"60\" y=\"108\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>"
+   ]
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.basicity-and-physical-properties",
+   "pattern_id": "h-bonding-and-boiling-point-order",
+   "format": "single",
+   "question": "Arrange the following compounds according to increasing order of boiling points.\n\n$n\\text{-}\\mathrm{C_4H_9OH}$ (A), $n\\text{-}\\mathrm{C_4H_9NH_2}$ (B), $n\\text{-}\\mathrm{C_4H_{10}}$ (C) and $\\mathrm{C_2H_5NHC_2H_5}$ (D).",
+   "options": [
+    "C < B < A < D",
+    "D < C < B < A",
+    "C < D < B < A",
+    "D < B < A < C"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "C < D < B < A"
+   },
+   "answer_source": "official",
+   "solution": "All four have four carbons, so molar masses are close and the order is decided almost entirely by hydrogen bonding.\n\n**C — butane.** No electronegative atom at all, so only weak dispersion forces. **Lowest**, boiling below room temperature.\n\n**D — diethylamine.** A *secondary* amine with just **one** $\\mathrm{N\\text{–}H}$ bond per molecule, and the two ethyl groups shield the nitrogen. Weakest hydrogen bonding of the three polar compounds.\n\n**B — butan-1-amine.** A *primary* amine with **two** $\\mathrm{N\\text{–}H}$ bonds, so it forms more hydrogen bonds per molecule than D.\n\n**A — butan-1-ol.** Oxygen is more electronegative than nitrogen, so the $\\mathrm{O\\text{–}H}$ bond is more polar and its hydrogen bonds are the strongest. **Highest.**\n\n$$\\mathrm{C}<\\mathrm{D}<\\mathrm{B}<\\mathrm{A}$$\n\nNote that B and D are **isomers** — same formula $\\mathrm{C_4H_{11}N}$, same molar mass — so the gap between them is purely the number of $\\mathrm{N\\text{–}H}$ bonds available for hydrogen bonding. That pair is the whole point of the question.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

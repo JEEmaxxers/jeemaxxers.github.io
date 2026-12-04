@@ -1,4 +1,52 @@
 {
+ "che.amines.basicity-and-physical-properties": [
+  {
+   "id": "weakest-base-strongest-conjugate-acid",
+   "name": "Weakest base, strongest conjugate acid",
+   "approach_note": "The two are inverses: whichever amine is the **weakest** base gives the **strongest** conjugate acid. So rank the amines by how available the nitrogen lone pair is — electron-withdrawing groups ($\\mathrm{NO_2}$, $\\mathrm{CN}$) pull it away and weaken the base, electron-donating groups ($\\mathrm{CH_3}$, $\\mathrm{OCH_3}$) push it back and strengthen it."
+  },
+  {
+   "id": "h-bonding-and-boiling-point-order",
+   "name": "Boiling point from hydrogen bonding",
+   "approach_note": "At similar molar mass the order is set by how well the molecules hydrogen bond: $\\mathrm{O\\text{–}H}$ beats $\\mathrm{N\\text{–}H}$ (oxygen is more electronegative), a primary amine beats a secondary one (two $\\mathrm{N\\text{–}H}$ bonds instead of one), and a hydrocarbon with no polar hydrogen comes last."
+  }
+ ],
+ "che.amines.diazonium-salts-and-coupling": [
+  {
+   "id": "diazonium-substitution-sequences",
+   "name": "Replacing the diazonium group",
+   "approach_note": "Diazotise at $273\\text{–}278\\ \\mathrm{K}$, then pick the reagent for what should replace $\\mathrm{N_2}$: $\\mathrm{CuCl/CuBr}$ or $\\mathrm{KI}$ for halide, $\\mathrm{HBF_4}$ then heat for fluoride, $\\mathrm{HBF_4}$ then $\\mathrm{NaNO_2/Cu}$ for a nitro group, warm water for $\\mathrm{OH}$, $\\mathrm{H_3PO_2}$ or ethanol for plain $\\mathrm{H}$. Work the sequence one arrow at a time and keep track of the substitution pattern set earlier."
+  },
+  {
+   "id": "coupling-and-the-ring-that-reacts",
+   "name": "Azo coupling and the ring that reacts",
+   "approach_note": "The diazonium ion is a weak electrophile, so it only attacks a **strongly activated** ring (phenol or an arylamine), and it attacks para to the activating group. Anything that twists the $\\mathrm{NR_2}$ group out of the ring plane — an ortho substituent, for instance — breaks the conjugation that supplies the electron density and kills the reactivity."
+  }
+ ],
+ "che.amines.preparation-of-amines": [
+  {
+   "id": "hofmann-bromamide-scope-and-stoichiometry",
+   "name": "Hofmann bromamide: what it needs and what it gives",
+   "approach_note": "The reaction only works on an **unsubstituted** primary amide $\\mathrm{R\\text{–}CONH_2}$, and the product always has **one carbon fewer** than the amide. Memorise the balanced equation, because questions test it directly: $\\mathrm{RCONH_2+Br_2+4NaOH\\to RNH_2+Na_2CO_3+2NaBr+2H_2O}$."
+  },
+  {
+   "id": "choose-the-right-route-to-a-named-amine",
+   "name": "Which route actually reaches the target",
+   "approach_note": "Check two things for every proposed route: does the **carbon skeleton** come out right (Hofmann loses a carbon, nitrile addition gains one), and is the substrate of the right class? Gabriel phthalimide synthesis and $\\mathrm{S_N2}$ cyanide chemistry both need an alkyl halide and fail on aryl halides; the carbylamine test needs a primary amine; $\\mathrm{AgCN}$ gives isocyanides while $\\mathrm{KCN}$ gives nitriles."
+  }
+ ],
+ "che.amines.reactions-of-aromatic-amines": [
+  {
+   "id": "where-does-the-electrophile-attack",
+   "name": "Picking the ring and the position",
+   "approach_note": "With two rings in one molecule, decide first which ring is **activated**: the one bearing a nitrogen lone pair wins over one bearing a carbonyl. Then within that ring take the ortho/para positions, and prefer para when the ortho positions are crowded."
+  },
+  {
+   "id": "multi-step-aromatic-synthesis",
+   "name": "Walking a multi-step aromatic sequence",
+   "approach_note": "Track the ring's substitution pattern after every arrow, and at each step ask which group is directing. Two standard moves dominate: reduce $\\mathrm{NO_2}$ to $\\mathrm{NH_2}$ with $\\mathrm{Sn/HCl}$, and protect a strongly activating $\\mathrm{NH_2}$ as its acetamide before halogenation or nitration, removing it again with aqueous acid at the end."
+  }
+ ],
  "che.coordination.bonding-theories-and-metal-carbonyls": [
   {
    "id": "hybridisation-geometry-and-spin-from-vbt",

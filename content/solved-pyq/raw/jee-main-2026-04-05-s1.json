@@ -1996,22 +1996,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "choose-the-right-route-to-a-named-amine",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Benzyl isocyanide can be obtained from\n\nA. $\\mathrm{C_6H_5CH_2Br}\\ \\xrightarrow{\\mathrm{AgCN}}$\n\nB. $\\mathrm{C_6H_5CH_2NH_2}\\ \\xrightarrow[\\mathrm{Aq\\ NaOH}]{\\mathrm{CHCl_3}}$\n\nC. $\\mathrm{C_6H_5Br}\\ \\xrightarrow{\\mathrm{AgCN}}$\n\nD. $\\mathrm{C_6H_5NH_2}\\ \\xrightarrow[\\mathrm{Aq\\ NaOH}]{\\mathrm{CHCl_3}}$\n\nE. $\\mathrm{C_6H_5CH_2CH_2Br}\\ \\xrightarrow{\\mathrm{KCN}}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "A and C Only",
+    "B and D Only",
+    "D and E Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A and B Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The target is **benzyl isocyanide**, $\\mathrm{C_6H_5CH_2\\overset{+}{N}\\equiv C^-}$ — seven carbons in the ring-plus-$\\mathrm{CH_2}$ skeleton, with nitrogen attached to the $\\mathrm{CH_2}$.\n\n**A — works.** Silver cyanide is largely covalent, so the nitrogen lone pair is the available nucleophilic site and the **isocyanide** forms. Benzyl bromide is a reactive primary (benzylic) halide, so the substitution goes cleanly.\n\n$$\\mathrm{C_6H_5CH_2Br}+\\mathrm{AgCN}\\longrightarrow\\mathrm{C_6H_5CH_2NC}$$\n\n**B — works.** This is the carbylamine reaction: a primary amine with chloroform and alcoholic or aqueous alkali gives the isocyanide with the same carbon skeleton.\n\n$$\\mathrm{C_6H_5CH_2NH_2}+\\mathrm{CHCl_3}+3\\mathrm{NaOH}\\longrightarrow\\mathrm{C_6H_5CH_2NC}+3\\mathrm{NaCl}+3\\mathrm{H_2O}$$\n\n**C — fails.** Bromobenzene is an aryl halide. The $\\mathrm{C\\text{–}Br}$ bond has partial double-bond character and the ring blocks backside attack, so it does not undergo this substitution.\n\n**D — fails on the skeleton.** Aniline does give the carbylamine reaction, but the product is **phenyl** isocyanide, $\\mathrm{C_6H_5NC}$ — the nitrogen is on the ring, not on a $\\mathrm{CH_2}$.\n\n**E — fails twice.** $\\mathrm{KCN}$ is ionic, so carbon attacks and a **nitrile** forms rather than an isocyanide; and the chain is one carbon too long.\n\n**A and B only.** The two failure modes worth remembering are the $\\mathrm{AgCN}$ / $\\mathrm{KCN}$ split, and checking that the carbon skeleton of the product actually matches the name.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q67",
@@ -2054,22 +2059,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "choose-the-right-route-to-a-named-amine",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the **incorrect** statements.\n\nA. $\\mathrm{C_6H_5CH_2NH_2}$ is a stronger base than $\\mathrm{C_6H_5NH_2}$.\n\nB. 4-Methoxyaniline can be synthesized by Gabriel phthalimide synthesis.\n\nC. $\\mathrm{C_6H_5CH_2CONH_2}\\ \\xrightarrow{\\mathrm{Br_2,\\ NaOH}}$ primary aromatic amine\n\nD. 4-Nitroaniline $\\xrightarrow[\\mathrm{(ii)}\\ \\Delta]{\\mathrm{(i)\\ NaNO_2,\\ HCl,\\ 0^\\circ C}}$ product will dissolve in $\\mathrm{NaOH}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and D Only",
+    "A and C Only",
+    "B and C Only",
+    "A and B Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "B and C Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — correct, so not an answer.** In benzylamine the $\\mathrm{CH_2}$ insulates the nitrogen from the ring, so the lone pair stays on nitrogen. In aniline it is delocalised into the ring and much less available. Benzylamine is indeed the stronger base.\n\n**B — incorrect.** Gabriel phthalimide synthesis goes through an $\\mathrm{S_N2}$ attack of the phthalimide anion on an alkyl halide. An **aryl** halide cannot do that, so aromatic amines such as 4-methoxyaniline are outside the method's scope. This is the single most-tested limitation of the Gabriel synthesis.\n\n**C — incorrect.** The Hofmann bromamide degradation of $\\mathrm{C_6H_5CH_2CONH_2}$ loses the carbonyl carbon and gives\n\n$$\\mathrm{C_6H_5CH_2CONH_2}\\ \\xrightarrow{\\mathrm{Br_2,\\ NaOH}}\\ \\mathrm{C_6H_5CH_2NH_2}$$\n\nBenzylamine has its nitrogen on a $\\mathrm{CH_2}$, not on the ring, so it is a primary **aliphatic** amine. Calling it aromatic is the error.\n\n**D — correct, so not an answer.** Diazotisation followed by warming hydrolyses the diazonium salt to 4-nitrophenol. A phenol is acidic enough to dissolve in sodium hydroxide as its phenoxide, and the nitro group makes it more acidic still.\n\n**B and C only.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q69",

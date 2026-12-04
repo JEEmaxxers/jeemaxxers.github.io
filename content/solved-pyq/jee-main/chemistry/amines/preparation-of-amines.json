@@ -1,0 +1,203 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.amines",
+ "chapterSlug": "amines",
+ "chapterFullSlug": "che-amines",
+ "chapterName": "Amines & Nitrogen Compounds",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.amines.preparation-of-amines",
+ "subtopicSlug": "preparation-of-amines",
+ "subtopicName": "Preparation of amines",
+ "patterns": [
+  {
+   "id": "hofmann-bromamide-scope-and-stoichiometry",
+   "name": "Hofmann bromamide: what it needs and what it gives",
+   "approach_note": "The reaction only works on an **unsubstituted** primary amide $\\mathrm{R\\text{–}CONH_2}$, and the product always has **one carbon fewer** than the amide. Memorise the balanced equation, because questions test it directly: $\\mathrm{RCONH_2+Br_2+4NaOH\\to RNH_2+Na_2CO_3+2NaBr+2H_2O}$.",
+   "count": 3
+  },
+  {
+   "id": "choose-the-right-route-to-a-named-amine",
+   "name": "Which route actually reaches the target",
+   "approach_note": "Check two things for every proposed route: does the **carbon skeleton** come out right (Hofmann loses a carbon, nitrile addition gains one), and is the substrate of the right class? Gabriel phthalimide synthesis and $\\mathrm{S_N2}$ cyanide chemistry both need an alkyl halide and fail on aryl halides; the carbylamine test needs a primary amine; $\\mathrm{AgCN}$ gives isocyanides while $\\mathrm{KCN}$ gives nitriles.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q66",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "choose-the-right-route-to-a-named-amine",
+   "format": "single",
+   "question": "Benzyl isocyanide can be obtained from\n\nA. $\\mathrm{C_6H_5CH_2Br}\\ \\xrightarrow{\\mathrm{AgCN}}$\n\nB. $\\mathrm{C_6H_5CH_2NH_2}\\ \\xrightarrow[\\mathrm{Aq\\ NaOH}]{\\mathrm{CHCl_3}}$\n\nC. $\\mathrm{C_6H_5Br}\\ \\xrightarrow{\\mathrm{AgCN}}$\n\nD. $\\mathrm{C_6H_5NH_2}\\ \\xrightarrow[\\mathrm{Aq\\ NaOH}]{\\mathrm{CHCl_3}}$\n\nE. $\\mathrm{C_6H_5CH_2CH_2Br}\\ \\xrightarrow{\\mathrm{KCN}}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "A and C Only",
+    "B and D Only",
+    "D and E Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A and B Only"
+   },
+   "answer_source": "official",
+   "solution": "The target is **benzyl isocyanide**, $\\mathrm{C_6H_5CH_2\\overset{+}{N}\\equiv C^-}$ — seven carbons in the ring-plus-$\\mathrm{CH_2}$ skeleton, with nitrogen attached to the $\\mathrm{CH_2}$.\n\n**A — works.** Silver cyanide is largely covalent, so the nitrogen lone pair is the available nucleophilic site and the **isocyanide** forms. Benzyl bromide is a reactive primary (benzylic) halide, so the substitution goes cleanly.\n\n$$\\mathrm{C_6H_5CH_2Br}+\\mathrm{AgCN}\\longrightarrow\\mathrm{C_6H_5CH_2NC}$$\n\n**B — works.** This is the carbylamine reaction: a primary amine with chloroform and alcoholic or aqueous alkali gives the isocyanide with the same carbon skeleton.\n\n$$\\mathrm{C_6H_5CH_2NH_2}+\\mathrm{CHCl_3}+3\\mathrm{NaOH}\\longrightarrow\\mathrm{C_6H_5CH_2NC}+3\\mathrm{NaCl}+3\\mathrm{H_2O}$$\n\n**C — fails.** Bromobenzene is an aryl halide. The $\\mathrm{C\\text{–}Br}$ bond has partial double-bond character and the ring blocks backside attack, so it does not undergo this substitution.\n\n**D — fails on the skeleton.** Aniline does give the carbylamine reaction, but the product is **phenyl** isocyanide, $\\mathrm{C_6H_5NC}$ — the nitrogen is on the ring, not on a $\\mathrm{CH_2}$.\n\n**E — fails twice.** $\\mathrm{KCN}$ is ionic, so carbon attacks and a **nitrile** forms rather than an isocyanide; and the chain is one carbon too long.\n\n**A and B only.** The two failure modes worth remembering are the $\\mathrm{AgCN}$ / $\\mathrm{KCN}$ split, and checking that the carbon skeleton of the product actually matches the name.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q67",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 67,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "hofmann-bromamide-scope-and-stoichiometry",
+   "format": "single",
+   "question": "Given below are two statements :\n\n**Statement I :** Heating benzamide with bromine in an ethanolic solution of sodium hydroxide will give benzylamine.\n\n**Statement II :** Nitration of aniline with $\\mathrm{HNO_3/H_2SO_4}$ at $288\\ \\mathrm{K}$ produces $m$-nitroaniline in higher amount than $o$-nitroaniline (pH adjusted).\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — false, and by exactly one carbon.** The reagents describe Hofmann bromamide degradation, which always gives an amine with **one carbon fewer** than the amide:\n\n$$\\mathrm{C_6H_5CONH_2}\\ \\xrightarrow{\\mathrm{Br_2,\\ NaOH}}\\ \\mathrm{C_6H_5NH_2}$$\n\nThe product is **aniline**, not benzylamine. Benzylamine would need the amide with one more carbon, phenylacetamide $\\mathrm{C_6H_5CH_2CONH_2}$.\n\n**Statement II — true, and the reason matters.** In the strongly acidic nitrating mixture, aniline's nitrogen is protonated:\n\n$$\\mathrm{C_6H_5NH_2}+\\mathrm{H^+}\\longrightarrow\\mathrm{C_6H_5\\overset{+}{N}H_3}$$\n\nThe anilinium ion carries a full positive charge on nitrogen, which makes it strongly electron-withdrawing and therefore **meta directing** — the opposite of the free amine's ortho/para behaviour. The nitration therefore delivers a substantial amount of the meta isomer, far more than the ortho isomer, which is also sterically disfavoured. (The para product is formed from the small amount of unprotonated aniline present.)\n\n**Statement I is false but Statement II is true.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "choose-the-right-route-to-a-named-amine",
+   "format": "single",
+   "question": "Identify the **incorrect** statements.\n\nA. $\\mathrm{C_6H_5CH_2NH_2}$ is a stronger base than $\\mathrm{C_6H_5NH_2}$.\n\nB. 4-Methoxyaniline can be synthesized by Gabriel phthalimide synthesis.\n\nC. $\\mathrm{C_6H_5CH_2CONH_2}\\ \\xrightarrow{\\mathrm{Br_2,\\ NaOH}}$ primary aromatic amine\n\nD. 4-Nitroaniline $\\xrightarrow[\\mathrm{(ii)}\\ \\Delta]{\\mathrm{(i)\\ NaNO_2,\\ HCl,\\ 0^\\circ C}}$ product will dissolve in $\\mathrm{NaOH}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and D Only",
+    "A and C Only",
+    "B and C Only",
+    "A and B Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "B and C Only"
+   },
+   "answer_source": "official",
+   "solution": "**A — correct, so not an answer.** In benzylamine the $\\mathrm{CH_2}$ insulates the nitrogen from the ring, so the lone pair stays on nitrogen. In aniline it is delocalised into the ring and much less available. Benzylamine is indeed the stronger base.\n\n**B — incorrect.** Gabriel phthalimide synthesis goes through an $\\mathrm{S_N2}$ attack of the phthalimide anion on an alkyl halide. An **aryl** halide cannot do that, so aromatic amines such as 4-methoxyaniline are outside the method's scope. This is the single most-tested limitation of the Gabriel synthesis.\n\n**C — incorrect.** The Hofmann bromamide degradation of $\\mathrm{C_6H_5CH_2CONH_2}$ loses the carbonyl carbon and gives\n\n$$\\mathrm{C_6H_5CH_2CONH_2}\\ \\xrightarrow{\\mathrm{Br_2,\\ NaOH}}\\ \\mathrm{C_6H_5CH_2NH_2}$$\n\nBenzylamine has its nitrogen on a $\\mathrm{CH_2}$, not on the ring, so it is a primary **aliphatic** amine. Calling it aromatic is the error.\n\n**D — correct, so not an answer.** Diazotisation followed by warming hydrolyses the diazonium salt to 4-nitrophenol. A phenol is acidic enough to dissolve in sodium hydroxide as its phenoxide, and the nitro group makes it more acidic still.\n\n**B and C only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "hofmann-bromamide-scope-and-stoichiometry",
+   "format": "single",
+   "question": "The number of compounds from the following which can undergo reaction with $\\mathrm{Br_2/KOH}$ (alcoholic) to give respective products and these respective products can also be obtained separately by Gabriel phthalimide reaction is :\n\n$\\mathrm{C_6H_5CONH_2}$, $\\mathrm{C_6H_5CH_2CONH_2}$, $\\mathrm{CH_3CONH_2}$, $\\mathrm{C_6H_{11}CONHCH_2CH_3}$, $\\mathrm{(CH_3)_3C\\text{–}CONHCH_3}$, $\\mathrm{C_6H_{11}CONH_2}$",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "Two filters have to be passed, in order.\n\n**Filter 1 — does Hofmann bromamide degradation work at all?** It needs an **unsubstituted** primary amide, $\\mathrm{R\\text{–}CONH_2}$. That immediately removes the two $N$-substituted amides:\n\n- $\\mathrm{C_6H_{11}CONHCH_2CH_3}$ — secondary amide, no reaction.\n- $\\mathrm{(CH_3)_3C\\text{–}CONHCH_3}$ — secondary amide, no reaction.\n\n**Filter 2 — can the resulting amine also be made by the Gabriel synthesis?** Gabriel goes by $\\mathrm{S_N2}$ on an alkyl halide, so the amine must be **aliphatic**. Work out each product, remembering that Hofmann loses one carbon:\n\n| Amide | Hofmann product | Gabriel? |\n|---|---|---|\n| $\\mathrm{C_6H_5CONH_2}$ | aniline, $\\mathrm{C_6H_5NH_2}$ | **no** — aromatic amine |\n| $\\mathrm{C_6H_5CH_2CONH_2}$ | benzylamine, $\\mathrm{C_6H_5CH_2NH_2}$ | yes, from $\\mathrm{C_6H_5CH_2Br}$ |\n| $\\mathrm{CH_3CONH_2}$ | methylamine, $\\mathrm{CH_3NH_2}$ | yes, from $\\mathrm{CH_3I}$ |\n| $\\mathrm{C_6H_{11}CONH_2}$ | cyclohexylamine, $\\mathrm{C_6H_{11}NH_2}$ | yes, from cyclohexyl halide |\n\nAniline fails because the phthalimide anion cannot displace halide from an aryl halide — the same limitation that appears again and again in this chapter.\n\nThree compounds pass both filters.\n\n**Answer: $3$.** Note how benzamide and phenylacetamide differ by a single $\\mathrm{CH_2}$ and end up on opposite sides of the aliphatic/aromatic line.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.amines",
+   "chapter_name": "Amines & Nitrogen Compounds",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "hofmann-bromamide-scope-and-stoichiometry",
+   "format": "single",
+   "question": "Which statements are **True** ?\n\nA. In Hoffmann bromamide degradation, 4 moles of $\\mathrm{NaOH}$ and 2 moles of $\\mathrm{Br_2}$ are consumed per mole of an amide\n\nB. Hoffmann bromamide reaction is not given by alkyl amides.\n\nC. Primary amines can be synthesized by Hoffmann bromamide degradation.\n\nD. Secondary amide on reaction with $\\mathrm{Br_2}$ and $\\mathrm{NaOH}$ will give secondary amine.\n\nE. The by-products of Hoffmann degradation are $\\mathrm{Na_2CO_3}$, $\\mathrm{NaBr}$ and $\\mathrm{H_2O}$.\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A, C and E only",
+    "B, C and D only",
+    "C and E only",
+    "C, D and E only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "C and E only"
+   },
+   "answer_source": "official",
+   "solution": "Everything here follows from one balanced equation, so write it down first:\n\n$$\\mathrm{R\\text{–}CONH_2}+\\mathrm{Br_2}+4\\mathrm{NaOH}\\longrightarrow\\mathrm{R\\text{–}NH_2}+\\mathrm{Na_2CO_3}+2\\mathrm{NaBr}+2\\mathrm{H_2O}$$\n\n**A — false.** The sodium hydroxide figure is right, but only **one** mole of bromine is needed, not two. One bromine substitutes on nitrogen; the second equivalent has nothing to do.\n\n**B — false.** Both alkyl and aryl primary amides undergo the reaction. What matters is that the amide nitrogen is unsubstituted, not whether the $\\mathrm{R}$ group is aliphatic or aromatic.\n\n**C — true.** The product is always $\\mathrm{R\\text{–}NH_2}$ — a primary amine, uncontaminated by secondary or tertiary amine. That cleanliness is the method's main selling point over direct ammonolysis of an alkyl halide.\n\n**D — false.** A secondary amide $\\mathrm{R\\text{–}CONHR'}$ has no second $\\mathrm{N\\text{–}H}$ for bromination, so the rearrangement cannot start at all. The reaction does not give a secondary amine; it gives nothing.\n\n**E — true.** Read them straight off the equation: $\\mathrm{Na_2CO_3}$, $\\mathrm{NaBr}$ and $\\mathrm{H_2O}$. The carbonate carries away the carbon that the amide lost.\n\n**C and E only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1972,22 +1972,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.reactions-of-aromatic-amines",
+   "pattern_id": "where-does-the-electrophile-attack",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For the given molecule, \"$x$\", the preferred site for the attack of the electrophile is :",
+   "options": [
+    "Predominantly at \"r\"",
+    "\"r\" and \"u\"",
+    "\"p\" and \"s\"",
+    "Predominantly at \"u\""
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Predominantly at \"u\""
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "The molecule is $N$-phenylbenzamide, and the two rings are in completely different electronic situations.\n\n**Step 1 — Which ring is activated?** The left-hand ring is attached to a carbonyl group, which withdraws electron density from it; that ring is **deactivated** towards electrophiles, so positions \"r\" and \"p\" are both poor.\n\nThe right-hand ring is attached to nitrogen. Even though the nitrogen lone pair is partly pulled into the $\\mathrm{C{=}O}$, enough of it still reaches the ring to leave it **activated** — the same reason acetanilide is brominated far faster than benzene. So the electrophile goes to the right-hand ring.\n\n**Step 2 — Which position on that ring?** The $\\mathrm{\\text{–}NHCO\\text{–}}$ group is ortho/para directing. Position \"s\" is ortho and sits right next to a bulky amide group; position \"u\" is para and completely clear.\n\n**Step 3 — Steric hindrance decides.** With a large ortho substituent the para product dominates, so attack is **predominantly at \"u\"**.\n\nThe same reasoning explains why acetylation is used to protect aniline before bromination: it moderates the activation and steers the incoming group to para.",
+   "svg": "<svg viewBox=\"0 0 290 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"N-phenylbenzamide with four ring positions labelled r, p, s and u\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>N-phenylbenzamide with four ring positions labelled r, p, s and u</title><line x1=\"70\" y1=\"98\" x2=\"97.71\" y2=\"114\"/><line x1=\"73.39\" y1=\"103.65\" x2=\"91.12\" y2=\"113.89\"/><line x1=\"97.71\" y1=\"114\" x2=\"97.71\" y2=\"146\"/><line x1=\"97.71\" y1=\"146\" x2=\"70\" y2=\"162\"/><line x1=\"91.12\" y1=\"146.11\" x2=\"73.39\" y2=\"156.35\"/><line x1=\"70\" y1=\"162\" x2=\"42.29\" y2=\"146\"/><line x1=\"42.29\" y1=\"146\" x2=\"42.29\" y2=\"114\"/><line x1=\"45.49\" y1=\"140.24\" x2=\"45.49\" y2=\"119.76\"/><line x1=\"42.29\" y1=\"114\" x2=\"70\" y2=\"98\"/><line x1=\"210\" y1=\"60\" x2=\"237.71\" y2=\"76\"/><line x1=\"213.39\" y1=\"65.65\" x2=\"231.12\" y2=\"75.89\"/><line x1=\"237.71\" y1=\"76\" x2=\"237.71\" y2=\"108\"/><line x1=\"237.71\" y1=\"108\" x2=\"210\" y2=\"124\"/><line x1=\"231.12\" y1=\"108.11\" x2=\"213.39\" y2=\"118.35\"/><line x1=\"210\" y1=\"124\" x2=\"182.29\" y2=\"108\"/><line x1=\"182.29\" y1=\"108\" x2=\"182.29\" y2=\"76\"/><line x1=\"185.49\" y1=\"102.24\" x2=\"185.49\" y2=\"81.76\"/><line x1=\"182.29\" y1=\"76\" x2=\"210\" y2=\"60\"/><line x1=\"97.71\" y1=\"114\" x2=\"126\" y2=\"98\"/><line x1=\"127.6\" y1=\"98\" x2=\"127.6\" y2=\"79.1\"/><line x1=\"124.4\" y1=\"79.1\" x2=\"124.4\" y2=\"98\"/><line x1=\"126\" y1=\"98\" x2=\"146.1\" y2=\"109.49\"/><line x1=\"154\" y1=\"123.1\" x2=\"154\" y2=\"130.9\"/><line x1=\"162.9\" y1=\"112.11\" x2=\"182.29\" y2=\"108\"/><text x=\"126\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"154\" y=\"114\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"154\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"28\" y=\"152\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">r</text><text x=\"110\" y=\"156\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">p</text><text x=\"220\" y=\"138\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">s</text><text x=\"252\" y=\"68\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">u</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q67",
@@ -2030,22 +2035,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "coupling-and-the-ring-that-reacts",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the three aromatic molecules (P, Q and R) whose structures have been given below :",
+   "options": [
+    "P > Q > R",
+    "R > P > Q",
+    "R > Q > P",
+    "P > R > Q"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "P > Q > R"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "The question continues: *the correct order regarding the reactivity of these compounds with $\\mathrm{Ph\\text{–}\\overset{+}{N}\\equiv N\\ Cl^{-}}$ under optimum but slightly acidic medium is*.\n\n**Step 1 — What the reaction needs.** This is azo coupling. The benzenediazonium ion is a **weak** electrophile, so it can only attack a ring that is strongly activated. In $N,N$-dimethylaniline the activation comes from the nitrogen lone pair being delocalised into the ring, and that delocalisation requires the $\\mathrm{N(CH_3)_2}$ group to lie roughly **in the plane** of the ring so the lone-pair orbital can overlap with the $\\pi$ system.\n\n**Step 2 — Count the ortho crowding.**\n\n- **P** has no ortho substituent. The $\\mathrm{N(CH_3)_2}$ group is coplanar, the ring is fully activated — couples readily.\n- **Q** has one ortho methyl. It pushes the two $N$-methyl groups out of plane, overlap drops, and the ring is less activated.\n- **R** has methyls on **both** ortho positions. The $\\mathrm{N(CH_3)_2}$ group is forced almost perpendicular to the ring, so essentially no lone-pair density reaches it.\n\nThis is **steric inhibition of resonance**, and it costs far more reactivity than the methyl groups' weak inductive donation can repay.\n\n$$\\mathrm{P}>\\mathrm{Q}>\\mathrm{R}$$\n\nNote the trap: judged on inductive effects alone R would look like the *most* activated ring, which is exactly what options 2 and 3 assume.",
+   "svg": "<svg viewBox=\"0 0 510 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"N,N-dimethylaniline and its mono- and di-ortho-methylated analogues\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>N,N-dimethylaniline and its mono- and di-ortho-methylated analogues</title><line x1=\"98\" y1=\"70\" x2=\"84\" y2=\"94.25\"/><line x1=\"92.71\" y1=\"72.76\" x2=\"83.75\" y2=\"88.28\"/><line x1=\"84\" y1=\"94.25\" x2=\"56\" y2=\"94.25\"/><line x1=\"56\" y1=\"94.25\" x2=\"42\" y2=\"70\"/><line x1=\"56.25\" y1=\"88.28\" x2=\"47.29\" y2=\"72.76\"/><line x1=\"42\" y1=\"70\" x2=\"56\" y2=\"45.75\"/><line x1=\"56\" y1=\"45.75\" x2=\"84\" y2=\"45.75\"/><line x1=\"61.04\" y1=\"48.95\" x2=\"78.96\" y2=\"48.95\"/><line x1=\"84\" y1=\"45.75\" x2=\"98\" y2=\"70\"/><line x1=\"268\" y1=\"70\" x2=\"254\" y2=\"94.25\"/><line x1=\"262.71\" y1=\"72.76\" x2=\"253.75\" y2=\"88.28\"/><line x1=\"254\" y1=\"94.25\" x2=\"226\" y2=\"94.25\"/><line x1=\"226\" y1=\"94.25\" x2=\"212\" y2=\"70\"/><line x1=\"226.25\" y1=\"88.28\" x2=\"217.29\" y2=\"72.76\"/><line x1=\"212\" y1=\"70\" x2=\"226\" y2=\"45.75\"/><line x1=\"226\" y1=\"45.75\" x2=\"254\" y2=\"45.75\"/><line x1=\"231.04\" y1=\"48.95\" x2=\"248.96\" y2=\"48.95\"/><line x1=\"254\" y1=\"45.75\" x2=\"268\" y2=\"70\"/><line x1=\"428\" y1=\"70\" x2=\"414\" y2=\"94.25\"/><line x1=\"422.71\" y1=\"72.76\" x2=\"413.75\" y2=\"88.28\"/><line x1=\"414\" y1=\"94.25\" x2=\"386\" y2=\"94.25\"/><line x1=\"386\" y1=\"94.25\" x2=\"372\" y2=\"70\"/><line x1=\"386.25\" y1=\"88.28\" x2=\"377.29\" y2=\"72.76\"/><line x1=\"372\" y1=\"70\" x2=\"386\" y2=\"45.75\"/><line x1=\"386\" y1=\"45.75\" x2=\"414\" y2=\"45.75\"/><line x1=\"391.04\" y1=\"48.95\" x2=\"408.96\" y2=\"48.95\"/><line x1=\"414\" y1=\"45.75\" x2=\"428\" y2=\"70\"/><line x1=\"98\" y1=\"70\" x2=\"106\" y2=\"70\"/><line x1=\"268\" y1=\"70\" x2=\"276\" y2=\"70\"/><line x1=\"254\" y1=\"94.25\" x2=\"268\" y2=\"112\"/><line x1=\"428\" y1=\"70\" x2=\"436\" y2=\"70\"/><line x1=\"414\" y1=\"94.25\" x2=\"428\" y2=\"112\"/><line x1=\"414\" y1=\"45.75\" x2=\"428\" y2=\"28\"/><text x=\"108\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N(CH₃)₂</text><text x=\"278\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N(CH₃)₂</text><text x=\"270\" y=\"118\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"438\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N(CH₃)₂</text><text x=\"430\" y=\"118\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"430\" y=\"24\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"30\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P.</text><text x=\"200\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q.</text><text x=\"360\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R.</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q69",

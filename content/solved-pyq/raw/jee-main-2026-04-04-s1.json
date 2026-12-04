@@ -2000,22 +2000,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "diazonium-substitution-sequences",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Product C of the following reaction sequence will be\n\n$$\\text{aniline}\\ \\xrightarrow[\\text{Major Product}]{\\mathrm{Br_2/water}}\\ \\mathbf{A}\\ \\xrightarrow[273-278\\ \\mathrm{K}]{\\mathrm{NaNO_2\\,/\\,HCl}}\\ \\mathbf{B}\\ \\xrightarrow[\\mathrm{(ii)\\ NaNO_2,\\ Cu,\\ \\Delta}]{\\mathrm{(i)\\ HBF_4}}\\ \\mathbf{C}$$",
+   "options": [
+    "1-Bromo-4-nitrobenzene",
+    "1, 3, 5-Tribromo-2-nitrobenzene",
+    "4-Bromo-1-nitrobenzene",
+    "1, 3, 5-Tribromobenzene"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "1, 3, 5-Tribromo-2-nitrobenzene"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — $\\mathrm{Br_2}$ in water gives A.** Aniline is extremely strongly activated, and in water there is no Lewis acid to moderate it. Bromination therefore does not stop at one substitution: all three available ortho and para positions react.\n\n$$\\mathbf{A}=2,4,6\\text{-tribromoaniline}$$\n\n**Step 2 — Diazotisation gives B.** $\\mathrm{NaNO_2/HCl}$ at $273\\text{–}278\\ \\mathrm{K}$ converts the $\\mathrm{\\text{–}NH_2}$ to $\\mathrm{\\text{–}\\overset{+}{N_2}}$, giving 2,4,6-tribromobenzenediazonium chloride.\n\n**Step 3 — $\\mathrm{HBF_4}$, then $\\mathrm{NaNO_2}$ with copper and heat, gives C.** This pair of reagents is the standard way of putting a **nitro** group where the diazonium group was: the tetrafluoroborate is isolated, then decomposed with sodium nitrite over copper.\n\nSo the amine nitrogen is replaced by $\\mathrm{NO_2}$ on the carbon it occupied, which is the carbon **between** two of the bromines:\n\n$$\\mathbf{C}=1,3,5\\text{-tribromo-2-nitrobenzene}$$\n\nThe trap is option 4, which assumes the diazonium group is simply removed; that would need $\\mathrm{H_3PO_2}$ or ethanol instead. Options 1 and 3 forget that water-phase bromination of aniline is a *tri*bromination.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q68",

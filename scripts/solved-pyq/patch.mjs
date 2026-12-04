@@ -18,6 +18,7 @@
  */
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { renderSpec } from "./chem-svg.mjs";
 
 const RAW = "content/solved-pyq/raw";
 const patchPath = process.argv[2];
@@ -60,6 +61,7 @@ for (const f of files) {
 
 const unknown = [];
 let applied = 0, published = 0, held = 0;
+const answers = [];
 
 for (const [id, p] of Object.entries(patch)) {
   const hit = index.get(id);
@@ -72,6 +74,10 @@ for (const [id, p] of Object.entries(patch)) {
   if (p.subtopic !== undefined) q.subtopic = p.subtopic;
   if (p.pattern_id !== undefined) q.pattern_id = p.pattern_id;
   if (p.svg !== undefined) q.svg = p.svg;
+  // Skeletal structures are declared as a spec and drawn here, so the record still holds plain
+  // generated SVG and nothing downstream has to know about the shorthand.
+  if (p.svg_spec !== undefined) q.svg = renderSpec(p.svg_spec);
+  if (p.option_svg_specs !== undefined) q.option_svgs = p.option_svg_specs.map((s) => (s ? renderSpec(s) : ""));
   if (p.notes !== undefined) q.notes = p.notes;
   if (p.format !== undefined) q.format = p.format;
   if (p.chapter !== undefined) {
@@ -102,6 +108,11 @@ for (const [id, p] of Object.entries(patch)) {
 
   applied++;
   q.status === "published" ? published++ : held++;
+  // Echo the keyed answer back. Transcribing an option list in the wrong order, or writing the
+  // solution for the wrong choice, is the one mistake this pipeline cannot catch by itself, so the
+  // answer the official key actually selects is printed for a read-back against the solution.
+  if (q.status === "published" && p.solution !== undefined)
+    answers.push(`  ${id}  →  ${String(q.answer.text).replace(/\s+/g, " ").slice(0, 90)}`);
 }
 
 for (const [f, doc] of docs) writeFileSync(join(RAW, f), JSON.stringify(doc, null, 1) + "\n");
@@ -110,6 +121,7 @@ if (unknown.length) {
   console.error(`unknown question ids (nothing written for these): ${unknown.join(", ")}`);
   process.exit(1);
 }
+if (answers.length) { console.log("answers from the official key — read these back against each solution:"); for (const a of answers) console.log(a); }
 console.log(`patched ${applied} questions: ${published} published, ${held} held`);
 
 const totals = { total: 0, published: 0, held: 0, untouched: 0 };

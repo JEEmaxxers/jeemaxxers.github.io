@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 156,
+   "count": 170,
    "years": [
     2026
    ],
@@ -124,7 +124,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 42,
+     "count": 56,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -400,6 +400,92 @@
             {
              "id": "synergic-bonding-in-metal-carbonyls",
              "name": "Synergic bonding in metal carbonyls",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Organic Chemistry",
+       "chapters": [
+        {
+         "id": "che.amines",
+         "slug": "amines",
+         "fullSlug": "che-amines",
+         "name": "Amines & Nitrogen Compounds",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "che.amines.preparation-of-amines",
+           "slug": "preparation-of-amines",
+           "name": "Preparation of amines",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "hofmann-bromamide-scope-and-stoichiometry",
+             "name": "Hofmann bromamide: what it needs and what it gives",
+             "count": 3
+            },
+            {
+             "id": "choose-the-right-route-to-a-named-amine",
+             "name": "Which route actually reaches the target",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.amines.diazonium-salts-and-coupling",
+           "slug": "diazonium-salts-and-coupling",
+           "name": "Diazonium salts and coupling",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "diazonium-substitution-sequences",
+             "name": "Replacing the diazonium group",
+             "count": 2
+            },
+            {
+             "id": "coupling-and-the-ring-that-reacts",
+             "name": "Azo coupling and the ring that reacts",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.amines.reactions-of-aromatic-amines",
+           "slug": "reactions-of-aromatic-amines",
+           "name": "Reactions of aromatic amines",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "where-does-the-electrophile-attack",
+             "name": "Picking the ring and the position",
+             "count": 1
+            },
+            {
+             "id": "multi-step-aromatic-synthesis",
+             "name": "Walking a multi-step aromatic sequence",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.amines.basicity-and-physical-properties",
+           "slug": "basicity-and-physical-properties",
+           "name": "Basicity and physical properties",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "weakest-base-strongest-conjugate-acid",
+             "name": "Weakest base, strongest conjugate acid",
+             "count": 1
+            },
+            {
+             "id": "h-bonding-and-boiling-point-order",
+             "name": "Boiling point from hydrogen bonding",
              "count": 1
             }
            ]
@@ -980,10 +1066,10 @@
   }
  },
  "totals": {
-  "published": 156,
+  "published": 170,
   "held": 0,
-  "notTranscribed": 519,
-  "subtopics": 48,
-  "patterns": 88
+  "notTranscribed": 505,
+  "subtopics": 52,
+  "patterns": 96
  }
 }

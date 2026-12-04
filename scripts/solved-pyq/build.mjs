@@ -64,7 +64,10 @@ for (const q of published) {
     else if (!list.some((p) => p.id === q.pattern_id)) problems.push(`${where}: pattern ${q.pattern_id} is not defined for ${q.subtopic}`);
   }
   if (q.format === "single" && (q.options?.length || 0) < 2) problems.push(`${where}: single-correct with fewer than two options`);
-  if (q.svg && /<image\b|base64/i.test(q.svg)) problems.push(`${where}: svg embeds a raster image`);
+  for (const g of [q.svg, ...(q.option_svgs ?? [])])
+    if (g && /<image\b|base64/i.test(g)) problems.push(`${where}: svg embeds a raster image`);
+  if (q.option_svgs && q.option_svgs.length !== (q.options?.length || 0))
+    problems.push(`${where}: option_svgs does not line up with the options`);
 }
 if (problems.length) {
   console.error(`solved-pyq build failed — ${problems.length} problem(s):`);

@@ -130,6 +130,7 @@ const answerBadge = (q) =>
                           : "border-slate-200 dark:border-slate-800"}`}>
                         <span class="mr-1 text-slate-500 dark:text-slate-400">({i + 1})</span>
                         <span set:html={mathText(o)} />
+                        {q.option_svgs?.[i] && <div class="qfig qfig-sm mt-1" set:html={q.option_svgs[i]} />}
                       </li>
                     ))}
                   </ol>

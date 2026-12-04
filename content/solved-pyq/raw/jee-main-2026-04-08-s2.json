@@ -2040,22 +2040,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "hofmann-bromamide-scope-and-stoichiometry",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which statements are **True** ?\n\nA. In Hoffmann bromamide degradation, 4 moles of $\\mathrm{NaOH}$ and 2 moles of $\\mathrm{Br_2}$ are consumed per mole of an amide\n\nB. Hoffmann bromamide reaction is not given by alkyl amides.\n\nC. Primary amines can be synthesized by Hoffmann bromamide degradation.\n\nD. Secondary amide on reaction with $\\mathrm{Br_2}$ and $\\mathrm{NaOH}$ will give secondary amine.\n\nE. The by-products of Hoffmann degradation are $\\mathrm{Na_2CO_3}$, $\\mathrm{NaBr}$ and $\\mathrm{H_2O}$.\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A, C and E only",
+    "B, C and D only",
+    "C and E only",
+    "C, D and E only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "C and E only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Everything here follows from one balanced equation, so write it down first:\n\n$$\\mathrm{R\\text{–}CONH_2}+\\mathrm{Br_2}+4\\mathrm{NaOH}\\longrightarrow\\mathrm{R\\text{–}NH_2}+\\mathrm{Na_2CO_3}+2\\mathrm{NaBr}+2\\mathrm{H_2O}$$\n\n**A — false.** The sodium hydroxide figure is right, but only **one** mole of bromine is needed, not two. One bromine substitutes on nitrogen; the second equivalent has nothing to do.\n\n**B — false.** Both alkyl and aryl primary amides undergo the reaction. What matters is that the amide nitrogen is unsubstituted, not whether the $\\mathrm{R}$ group is aliphatic or aromatic.\n\n**C — true.** The product is always $\\mathrm{R\\text{–}NH_2}$ — a primary amine, uncontaminated by secondary or tertiary amine. That cleanliness is the method's main selling point over direct ammonolysis of an alkyl halide.\n\n**D — false.** A secondary amide $\\mathrm{R\\text{–}CONHR'}$ has no second $\\mathrm{N\\text{–}H}$ for bromination, so the rearrangement cannot start at all. The reaction does not give a secondary amine; it gives nothing.\n\n**E — true.** Read them straight off the equation: $\\mathrm{Na_2CO_3}$, $\\mathrm{NaBr}$ and $\\mathrm{H_2O}$. The carbonate carries away the carbon that the amide lost.\n\n**C and E only.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q69",

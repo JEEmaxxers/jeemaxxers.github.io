@@ -2040,22 +2040,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.basicity-and-physical-properties",
+   "pattern_id": "h-bonding-and-boiling-point-order",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Arrange the following compounds according to increasing order of boiling points.\n\n$n\\text{-}\\mathrm{C_4H_9OH}$ (A), $n\\text{-}\\mathrm{C_4H_9NH_2}$ (B), $n\\text{-}\\mathrm{C_4H_{10}}$ (C) and $\\mathrm{C_2H_5NHC_2H_5}$ (D).",
+   "options": [
+    "C < B < A < D",
+    "D < C < B < A",
+    "C < D < B < A",
+    "D < B < A < C"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "C < D < B < A"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "All four have four carbons, so molar masses are close and the order is decided almost entirely by hydrogen bonding.\n\n**C — butane.** No electronegative atom at all, so only weak dispersion forces. **Lowest**, boiling below room temperature.\n\n**D — diethylamine.** A *secondary* amine with just **one** $\\mathrm{N\\text{–}H}$ bond per molecule, and the two ethyl groups shield the nitrogen. Weakest hydrogen bonding of the three polar compounds.\n\n**B — butan-1-amine.** A *primary* amine with **two** $\\mathrm{N\\text{–}H}$ bonds, so it forms more hydrogen bonds per molecule than D.\n\n**A — butan-1-ol.** Oxygen is more electronegative than nitrogen, so the $\\mathrm{O\\text{–}H}$ bond is more polar and its hydrogen bonds are the strongest. **Highest.**\n\n$$\\mathrm{C}<\\mathrm{D}<\\mathrm{B}<\\mathrm{A}$$\n\nNote that B and D are **isomers** — same formula $\\mathrm{C_4H_{11}N}$, same molar mass — so the gap between them is purely the number of $\\mathrm{N\\text{–}H}$ bonds available for hydrogen bonding. That pair is the whole point of the question.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q69",
@@ -2156,11 +2161,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "coupling-and-the-ring-that-reacts",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following sequence of reactions.\n\n$$\\mathrm{C_6H_5\\text{–}N{=}N\\text{–}NH\\text{–}C_6H_5}\\ \\xrightarrow[\\begin{subarray}{l}\\mathrm{(ii)\\ Aniline\\ (in\\ excess)}\\\\ \\mathrm{(iii)\\ Warm\\ 40-45^\\circ C}\\\\ \\mathrm{(iv)\\ Cool,\\ acetic\\ acid}\\end{subarray}]{\\mathrm{(i)\\ HCl}}\\ \\textbf{Yellow Product (X)}$$\n\nThe percentage of nitrogen in the yellow product (X) formed is $\\underline{\\hphantom{xxxx}}$ %. (Nearest Integer)\n\n(Given Molar mass in $\\mathrm{g\\,mol^{-1}}$ $\\mathrm{H}:1$, $\\mathrm{C}:12$, $\\mathrm{N}:14$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2168,10 +2173,10 @@
     "text": "21"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Recognise the starting material and the reaction.** $\\mathrm{C_6H_5\\text{–}N{=}N\\text{–}NH\\text{–}C_6H_5}$ is diazoaminobenzene, the product of coupling benzenediazonium chloride with aniline **through nitrogen**. The conditions given — acid, excess aniline, gentle warming — are the classical conditions for its rearrangement to the carbon-coupled isomer.\n\nThe acid regenerates a little diazonium ion, which then attacks aniline at the position where coupling is actually favoured: the **para** carbon of the activated ring.\n\n$$\\mathbf{X}=p\\text{-aminoazobenzene},\\quad \\mathrm{C_6H_5\\text{–}N{=}N\\text{–}C_6H_4\\text{–}NH_2}$$\n\nIt is an azo dye, which is why the product is described as yellow.\n\n**Step 2 — Molecular formula and molar mass.** The rearrangement is an isomerisation, so the formula is unchanged:\n\n$$\\mathrm{C_{12}H_{11}N_3}$$\n\n$$M=12(12)+11(1)+3(14)=144+11+42=197\\ \\mathrm{g\\,mol^{-1}}$$\n\n**Step 3 — Percentage of nitrogen.**\n\n$$\\%\\mathrm{N}=\\frac{3\\times14}{197}\\times100=\\frac{42}{197}\\times100=21.3\\%$$\n\n**Answer: $21$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q73",

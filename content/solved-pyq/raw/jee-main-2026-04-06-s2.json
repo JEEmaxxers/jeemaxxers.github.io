@@ -2006,22 +2006,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.diazonium-salts-and-coupling",
+   "pattern_id": "diazonium-substitution-sequences",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following organic reaction sequence. Choose the final product (X) from the following (consider the major product in all intermediate reactions)\n\n$$\\mathrm{CH_3CH_2COOH}\\ \\xrightarrow[\\begin{subarray}{l}\\mathrm{(ii)\\ NaOH/Br_2}\\\\ \\mathrm{(iii)\\ HNO_2/H_2O,\\ 0^\\circ C}\\\\ \\mathrm{(iv)\\ C_6H_5N_2Cl,\\ 0^\\circ C}\\end{subarray}]{\\mathrm{(i)\\ NH_3/\\Delta}}\\ \\textbf{(X) Major Product}$$",
+   "options": [
+    "Benzene",
+    "Phenol",
+    "Propanol",
+    "Chlorobenzene"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Benzene"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step (i) — $\\mathrm{NH_3}$ then heat.** The acid forms its ammonium salt, which loses water on heating:\n\n$$\\mathrm{CH_3CH_2COOH}\\longrightarrow\\mathrm{CH_3CH_2CONH_2}\\ \\text{(propanamide)}$$\n\n**Step (ii) — $\\mathrm{NaOH/Br_2}$.** Hofmann bromamide degradation, losing the carbonyl carbon:\n\n$$\\mathrm{CH_3CH_2CONH_2}\\longrightarrow\\mathrm{CH_3CH_2NH_2}\\ \\text{(ethanamine)}$$\n\n**Step (iii) — $\\mathrm{HNO_2}$ in water at $0^\\circ\\mathrm{C}$.** This is where aliphatic and aromatic amines part company. An *aliphatic* diazonium ion is far too unstable to survive even at $0^\\circ\\mathrm{C}$: it loses nitrogen at once and the cation is captured by water.\n\n$$\\mathrm{CH_3CH_2NH_2}\\ \\xrightarrow{\\mathrm{HNO_2}}\\ \\mathrm{CH_3CH_2OH}+\\mathrm{N_2}\\uparrow$$\n\nThe brisk evolution of nitrogen is the standard laboratory test that tells a primary aliphatic amine from a primary aromatic one.\n\n**Step (iv) — benzenediazonium chloride at $0^\\circ\\mathrm{C}$.** So the species the diazonium salt actually meets is **ethanol**. Ethanol is not an activated aromatic ring, so no azo coupling is possible; instead the alcohol acts as a reducing agent, handing over a hydrogen and being oxidised to ethanal:\n\n$$\\mathrm{C_6H_5\\overset{+}{N_2}Cl^-}+\\mathrm{CH_3CH_2OH}\\longrightarrow\\mathrm{C_6H_6}+\\mathrm{CH_3CHO}+\\mathrm{N_2}\\uparrow+\\mathrm{HCl}$$\n\n**X = benzene.**\n\nThe sequence is really a chain of three well-known single steps, and the only decision that needs thought is the last one. Phenol (option 2) would need the diazonium salt to be **warmed with water** rather than treated with an alcohol in the cold — that is the comparison the question is built around.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q68",
@@ -2035,22 +2040,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.amines",
    "chapter_name": "Amines & Nitrogen Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.amines.preparation-of-amines",
+   "pattern_id": "hofmann-bromamide-scope-and-stoichiometry",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The number of compounds from the following which can undergo reaction with $\\mathrm{Br_2/KOH}$ (alcoholic) to give respective products and these respective products can also be obtained separately by Gabriel phthalimide reaction is :\n\n$\\mathrm{C_6H_5CONH_2}$, $\\mathrm{C_6H_5CH_2CONH_2}$, $\\mathrm{CH_3CONH_2}$, $\\mathrm{C_6H_{11}CONHCH_2CH_3}$, $\\mathrm{(CH_3)_3C\\text{–}CONHCH_3}$, $\\mathrm{C_6H_{11}CONH_2}$",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Two filters have to be passed, in order.\n\n**Filter 1 — does Hofmann bromamide degradation work at all?** It needs an **unsubstituted** primary amide, $\\mathrm{R\\text{–}CONH_2}$. That immediately removes the two $N$-substituted amides:\n\n- $\\mathrm{C_6H_{11}CONHCH_2CH_3}$ — secondary amide, no reaction.\n- $\\mathrm{(CH_3)_3C\\text{–}CONHCH_3}$ — secondary amide, no reaction.\n\n**Filter 2 — can the resulting amine also be made by the Gabriel synthesis?** Gabriel goes by $\\mathrm{S_N2}$ on an alkyl halide, so the amine must be **aliphatic**. Work out each product, remembering that Hofmann loses one carbon:\n\n| Amide | Hofmann product | Gabriel? |\n|---|---|---|\n| $\\mathrm{C_6H_5CONH_2}$ | aniline, $\\mathrm{C_6H_5NH_2}$ | **no** — aromatic amine |\n| $\\mathrm{C_6H_5CH_2CONH_2}$ | benzylamine, $\\mathrm{C_6H_5CH_2NH_2}$ | yes, from $\\mathrm{C_6H_5CH_2Br}$ |\n| $\\mathrm{CH_3CONH_2}$ | methylamine, $\\mathrm{CH_3NH_2}$ | yes, from $\\mathrm{CH_3I}$ |\n| $\\mathrm{C_6H_{11}CONH_2}$ | cyclohexylamine, $\\mathrm{C_6H_{11}NH_2}$ | yes, from cyclohexyl halide |\n\nAniline fails because the phthalimide anion cannot displace halide from an aryl halide — the same limitation that appears again and again in this chapter.\n\nThree compounds pass both filters.\n\n**Answer: $3$.** Note how benzamide and phenylacetamide differ by a single $\\mathrm{CH_2}$ and end up on opposite sides of the aliphatic/aromatic line.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q69",
