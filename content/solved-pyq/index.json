@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 351,
+   "count": 361,
    "years": [
     2026
    ],
@@ -1403,7 +1403,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 152,
+     "count": 162,
      "units": [
       {
        "name": "Algebra",
@@ -2096,6 +2096,84 @@
            ]
           }
          ]
+        },
+        {
+         "id": "mat.circles",
+         "slug": "circles",
+         "fullSlug": "mat-circles",
+         "name": "Circles",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "mat.circles.chords-and-points",
+           "slug": "chords-and-points",
+           "name": "Chords, midpoints and loci",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "chord-with-a-given-midpoint",
+             "name": "Chord whose midpoint is constrained",
+             "count": 1
+            },
+            {
+             "id": "extreme-value-of-a-chord-expression",
+             "name": "Maximising a length built from a chord",
+             "count": 1
+            },
+            {
+             "id": "equidistant-point-on-a-circle",
+             "name": "A point of the circle equidistant from two others",
+             "count": 1
+            },
+            {
+             "id": "locus-of-the-foot-of-a-perpendicular",
+             "name": "Locus of the foot of a perpendicular",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.circles.equation-of-a-circle",
+           "slug": "equation-of-a-circle",
+           "name": "Finding the equation of a circle",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "circle-from-intercept-conditions",
+             "name": "Circle from its behaviour on the axes",
+             "count": 2
+            },
+            {
+             "id": "centre-from-two-lines",
+             "name": "Centre as the meeting point of two lines",
+             "count": 1
+            },
+            {
+             "id": "circle-from-an-inscribed-figure",
+             "name": "Radius from an inscribed figure",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.circles.circles-with-other-curves",
+           "slug": "circles-with-other-curves",
+           "name": "Circles together with other curves",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "max-distance-from-a-fixed-point",
+             "name": "Greatest distance from a fixed point to a circle",
+             "count": 1
+            },
+            {
+             "id": "centroid-condition-across-three-curves",
+             "name": "A centroid condition linking three curves",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       },
@@ -2340,10 +2418,10 @@
   }
  },
  "totals": {
-  "published": 351,
+  "published": 361,
   "held": 2,
-  "notTranscribed": 322,
-  "subtopics": 112,
-  "patterns": 224
+  "notTranscribed": 312,
+  "subtopics": 115,
+  "patterns": 233
  }
 }

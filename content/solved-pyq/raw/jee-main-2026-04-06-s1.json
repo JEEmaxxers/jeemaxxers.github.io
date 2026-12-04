@@ -706,11 +706,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "circle-from-an-inscribed-figure",
    "format": "numerical",
-   "question": "",
+   "question": "Let the centre of the circle $x^{2}+y^{2}+2gx+2fy+25=0$ be in the first quadrant and lie on the line $2x-y=4$. Let the area of an equilateral triangle inscribed in the circle be $27\\sqrt3$. Then the square of the length of the chord of the circle on the line $x=1$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -718,10 +718,10 @@
     "text": "80"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — get $R$ from the inscribed triangle.**\n\nAn equilateral triangle inscribed in a circle of radius $R$ has side $R\\sqrt3$, so its area is\n\n$$\\frac{\\sqrt3}{4}\\left(R\\sqrt3\\right)^{2} = \\frac{3\\sqrt3}{4}R^{2}$$\n\nSetting this equal to $27\\sqrt3$:\n\n$$\\frac{3\\sqrt3}{4}R^{2} = 27\\sqrt3 \\;\\Longrightarrow\\; R^{2} = 36 \\;\\Longrightarrow\\; R = 6$$\n\n**Step 2 — write the two conditions on $(g,f)$.**\n\nFor $x^{2}+y^{2}+2gx+2fy+25=0$ the centre is $(-g,-f)$ and\n\n$$R^{2} = g^{2}+f^{2}-25 = 36 \\;\\Longrightarrow\\; g^{2}+f^{2} = 61$$\n\nThe centre lies on $2x-y=4$:\n\n$$2(-g)-(-f) = 4 \\;\\Longrightarrow\\; f = 4+2g$$\n\n**Step 3 — solve.**\n\n$$g^{2}+(4+2g)^{2} = 61 \\;\\Longrightarrow\\; 5g^{2}+16g-45 = 0$$\n\n$$g = \\frac{-16 \\pm \\sqrt{256+900}}{10} = \\frac{-16 \\pm 34}{10} = \\frac95 \\ \\text{ or } -5$$\n\nThe centre $(-g,-f)$ must be in the **first quadrant**, so $g<0$: take $g=-5$, giving $f = 4-10 = -6$.\n\n$$\\text{Centre} = (5,\\ 6), \\qquad R = 6 \\;\\checkmark \\text{ (first quadrant)}$$\n\n**Step 4 — the chord on $x=1$.**\n\nDistance from $(5,6)$ to the vertical line $x=1$ is $d = 4$.\n\n$$\\left(\\frac{\\text{chord}}{2}\\right)^{2} = R^{2}-d^{2} = 36-16 = 20$$\n\n$$(\\text{chord})^{2} = 4(20) = 80$$\n\n**Answer: 80.**\n\n**Where the other root goes.** $g = \\tfrac95$ gives $f = \\tfrac{38}{5}$ and the centre $\\left(-\\tfrac95,\\ -\\tfrac{38}{5}\\right)$ — a perfectly good circle on the same line, but in the third quadrant. The \"first quadrant\" clause is there precisely to pick between them.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q23",

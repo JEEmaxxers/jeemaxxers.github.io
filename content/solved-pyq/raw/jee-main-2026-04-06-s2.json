@@ -318,22 +318,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "circle-from-intercept-conditions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $C$ be a circle having centre in the first quadrant and touching the $x$-axis at a distance of 3 units from the origin. If the circle $C$ has an intercept of length $6\\sqrt3$ on $y$-axis, then the length of the chord of the circle $C$ on the line $x-y=3$ is :",
+   "options": [
+    "8",
+    "6",
+    "$6\\sqrt2$",
+    "$8\\sqrt2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$6\\sqrt2$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the touching condition.**\n\nThe circle touches the $x$-axis at a point $3$ units from the origin; with the centre in the first quadrant that point is $(3,0)$. The centre sits directly above it, and the radius equals the vertical distance:\n\n$$\\text{Centre} = (3,\\ k), \\qquad r = k \\quad (k>0)$$\n\n**Step 2 — the $y$-intercept.**\n\nThe chord cut on the $y$-axis has length $2\\sqrt{r^{2}-h^{2}}$, where $h=3$ is the distance from the centre to that axis:\n\n$$2\\sqrt{k^{2}-9} = 6\\sqrt3 \\;\\Longrightarrow\\; k^{2}-9 = 27 \\;\\Longrightarrow\\; k^{2} = 36 \\;\\Longrightarrow\\; k = 6$$\n\nSo the centre is $(3,6)$ and $r = 6$.\n\n**Step 3 — the chord on $x-y=3$.**\n\n$$d = \\frac{|3-6-3|}{\\sqrt{1^{2}+(-1)^{2}}} = \\frac{6}{\\sqrt2} = 3\\sqrt2, \\qquad d^{2} = 18$$\n\n$$\\left(\\frac{\\text{chord}}{2}\\right)^{2} = r^{2}-d^{2} = 36-18 = 18 \\;\\Longrightarrow\\; \\frac{\\text{chord}}{2} = 3\\sqrt2$$\n\n$$\\text{chord} = 6\\sqrt2$$\n\n**Answer: option 3 — $6\\sqrt2$.**\n\n**Two checks.** $d = 3\\sqrt2 \\approx 4.24 < 6$, so the line really does cut the circle. And the circle is $(x-3)^{2}+(y-6)^{2}=36$, which touches $y=0$ at $(3,0)$ and meets $x=0$ at $y = 6 \\pm 3\\sqrt3$ — an intercept of $6\\sqrt3$ ✓",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q11",
@@ -735,11 +740,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "equidistant-point-on-a-circle",
    "format": "numerical",
-   "question": "",
+   "question": "Let the line $x-y=4$ intersect the circle $C:(x-4)^{2}+(y+3)^{2}=9$ at the points $Q$ and $R$. If $P(\\alpha,\\beta)$ is a point on $C$ such that $PQ=PR$, then $(6\\alpha+8\\beta)^{2}$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -747,10 +752,10 @@
     "text": "18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — check the line really cuts the circle.**\n\nCentre $C_0=(4,-3)$, radius $3$. Distance to $x-y-4=0$:\n\n$$d = \\frac{|4-(-3)-4|}{\\sqrt2} = \\frac{3}{\\sqrt2} \\approx 2.12 < 3 \\;\\checkmark$$\n\n**Step 2 — $PQ=PR$ puts $P$ on the perpendicular bisector of $QR$.**\n\nFor a chord of a circle, the perpendicular bisector is simply the line through the **centre** perpendicular to the chord. The chord has slope $1$, so the bisector has slope $-1$ and passes through $(4,-3)$:\n\n$$y+3 = -(x-4) \\;\\Longrightarrow\\; x+y = 1$$\n\n**Step 3 — intersect that line with the circle.**\n\nPut $y = 1-x$ into $(x-4)^{2}+(y+3)^{2}=9$:\n\n$$(x-4)^{2}+(4-x)^{2} = 9 \\;\\Longrightarrow\\; 2(x-4)^{2} = 9 \\;\\Longrightarrow\\; x = 4 \\pm \\frac{3}{\\sqrt2}$$\n\n$$P = \\left(4+\\tfrac{3}{\\sqrt2},\\ -3-\\tfrac{3}{\\sqrt2}\\right) \\quad\\text{or}\\quad \\left(4-\\tfrac{3}{\\sqrt2},\\ -3+\\tfrac{3}{\\sqrt2}\\right)$$\n\nThese are the two ends of the diameter perpendicular to $QR$ — geometrically, the midpoints of the two arcs $QR$.\n\n**Step 4 — evaluate $6\\alpha+8\\beta$.**\n\nWrite $t = \\tfrac{3}{\\sqrt2}$, so $\\alpha = 4 \\pm t$ and $\\beta = -3 \\mp t$:\n\n$$6\\alpha+8\\beta = 6(4 \\pm t) + 8(-3 \\mp t) = 24 - 24 \\pm 6t \\mp 8t = \\mp 2t$$\n\n$$\\left(6\\alpha+8\\beta\\right)^{2} = 4t^{2} = 4 \\cdot \\frac{9}{2} = 18$$\n\nBoth choices of $P$ give the same value, which is why the question can ask for a single number.\n\n**Answer: 18.**\n\n**The useful idea.** \"Equidistant from two points of the circle\" never needs coordinates of $Q$ and $R$ at all — the perpendicular bisector of any chord goes through the centre, so $P$ is just an end of the diameter perpendicular to the given line.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q24",

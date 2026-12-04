@@ -313,22 +313,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.circles-with-other-curves",
+   "pattern_id": "max-distance-from-a-fixed-point",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $P$ be a moving point on the circle $x^{2}+y^{2}-6x-8y+21=0$. Then, the maximum distance of $P$ from the vertex of the parabola $x^{2}+6x+y+13=0$ is equal to:",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "9"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the circle.**\n\n$$x^{2}+y^{2}-6x-8y+21=0 \\;\\Longrightarrow\\; (x-3)^{2}+(y-4)^{2} = 9+16-21 = 4$$\n\nCentre $C=(3,4)$, radius $r = 2$.\n\n**Step 2 — the parabola's vertex.**\n\nComplete the square in $x$:\n\n$$x^{2}+6x+y+13=0 \\;\\Longrightarrow\\; y = -\\left(x^{2}+6x+13\\right) = -\\left[(x+3)^{2}+4\\right]$$\n\n$$y + 4 = -(x+3)^{2}$$\n\nso the vertex is $V = (-3,-4)$ (a downward parabola, but only the vertex matters here).\n\n**Step 3 — distance from $V$ to the centre.**\n\n$$VC = \\sqrt{(3-(-3))^{2}+(4-(-4))^{2}} = \\sqrt{6^{2}+8^{2}} = \\sqrt{100} = 10$$\n\n**Step 4 — the extremes.**\n\n$V$ is outside the circle ($10 > 2$), so as $P$ runs around the circle,\n\n$$VP_{\\min} = VC - r = 8, \\qquad VP_{\\max} = VC + r = 10 + 2 = 12$$\n\n**Answer: option 3 — 12.**\n\n**Note the decoys.** Option 1 is $VC-r$, the *minimum*, and option 2 is $VC$ itself — both are what you get by stopping one step early.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q11",

@@ -1,0 +1,173 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.circles",
+ "chapterSlug": "circles",
+ "chapterFullSlug": "mat-circles",
+ "chapterName": "Circles",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.circles.chords-and-points",
+ "subtopicSlug": "chords-and-points",
+ "subtopicName": "Chords, midpoints and loci",
+ "patterns": [
+  {
+   "id": "chord-with-a-given-midpoint",
+   "name": "Chord whose midpoint is constrained",
+   "approach_note": "Write the midpoint of the chord joining the fixed point to an unknown point on the circle, impose the condition on it, and you get one coordinate of the unknown point outright. Substituting that back into the circle gives both endpoints at once.",
+   "count": 1
+  },
+  {
+   "id": "extreme-value-of-a-chord-expression",
+   "name": "Maximising a length built from a chord",
+   "approach_note": "From an external point $P$ the two intercepts satisfy $PR\\cdot PS = \\text{power of } P$ (a constant) and $PR+PS = 2\\,PM$, where $M$ is the chord's midpoint. So the sum is largest when $PM$ is largest — that is, when the chord passes through the centre.",
+   "count": 1
+  },
+  {
+   "id": "equidistant-point-on-a-circle",
+   "name": "A point of the circle equidistant from two others",
+   "approach_note": "Equal distances put the point on the perpendicular bisector of the chord — and for a chord of a circle, that bisector is simply the line through the centre perpendicular to the chord. Intersect it with the circle.",
+   "count": 1
+  },
+  {
+   "id": "locus-of-the-foot-of-a-perpendicular",
+   "name": "Locus of the foot of a perpendicular",
+   "approach_note": "Call the foot $(h,k)$ and find one metric relation it must satisfy. The right-angle-at-a-point condition plus the altitude relation $OM^{2} = MA\\cdot MB$, with $MA\\cdot MB$ read off as the power of $M$, turns into an equation in $h,k$ straight away.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "chord-with-a-given-midpoint",
+   "format": "single",
+   "question": "Suppose that two chords, drawn from the point $(1,2)$ on the circle $x^{2}+y^{2}+x-3y=0$, are bisected by the $y$-axis. If the other ends of these chords are $R$ and $S$, and the mid point of the line segment $RS$ is $(\\alpha,\\beta)$, then $6(\\alpha+\\beta)$ is equal to:",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 0 — check the given point is on the circle.**\n\n$$1 + 4 + 1 - 6 = 0 \\;\\checkmark$$\n\n**Step 1 — use the bisection condition to fix one coordinate.**\n\nLet the other end be $Q=(x,y)$, also on the circle. The midpoint of $PQ$ with $P=(1,2)$ is\n\n$$\\left(\\frac{1+x}{2},\\ \\frac{2+y}{2}\\right)$$\n\n\"Bisected by the $y$-axis\" means this midpoint has abscissa $0$:\n\n$$\\frac{1+x}{2} = 0 \\;\\Longrightarrow\\; x = -1$$\n\nSo both $R$ and $S$ have $x = -1$ — they are the two points where the vertical line $x=-1$ cuts the circle. The problem is already solved in one line.\n\n**Step 2 — find them.**\n\nPut $x=-1$ into $x^{2}+y^{2}+x-3y=0$:\n\n$$1 + y^{2} - 1 - 3y = 0 \\;\\Longrightarrow\\; y^{2}-3y = 0 \\;\\Longrightarrow\\; y = 0 \\text{ or } y = 3$$\n\n$$R = (-1,0), \\qquad S = (-1,3)$$\n\n(Two distinct points, so two chords really do exist — as the question promised.)\n\n**Step 3 — midpoint of $RS$ and the answer.**\n\n$$(\\alpha,\\beta) = \\left(-1,\\ \\tfrac32\\right)$$\n\n$$6(\\alpha+\\beta) = 6\\left(-1+\\tfrac32\\right) = 6 \\cdot \\tfrac12 = 3$$\n\n**Answer: option 2 — 3.**\n\n**Why no chord-of-midpoint formula was needed.** The usual tool here is $T = S_1$, the equation of the chord with a given midpoint. But because one endpoint of each chord is *known*, the midpoint condition translates directly into a coordinate of the other endpoint, which is far quicker.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "extreme-value-of-a-chord-expression",
+   "format": "single",
+   "question": "Let the point $P$ be the vertex of the parabola $y = x^{2}-6x+12$. If a line passing through the point $P$ intersects the circle $x^{2}+y^{2}-2x-4y+3=0$ at the points $R$ and $S$, then the maximum value of $(PR+PS)^{2}$ is :",
+   "options": [
+    "10",
+    "20",
+    "25",
+    "5"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "20"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — locate $P$.**\n\n$$y = x^{2}-6x+12 = (x-3)^{2}+3 \\;\\Longrightarrow\\; P = (3,\\ 3)$$\n\n**Step 2 — the circle.**\n\n$$x^{2}+y^{2}-2x-4y+3=0 \\;\\Longrightarrow\\; (x-1)^{2}+(y-2)^{2} = 1+4-3 = 2$$\n\nCentre $C=(1,2)$, $r^{2}=2$.\n\n**Step 3 — is $P$ inside or outside?**\n\n$$PC^{2} = (3-1)^{2}+(3-2)^{2} = 5 > 2 = r^{2}$$\n\nso $P$ is outside, and both $R$ and $S$ lie on the *same* side of $P$ along the line.\n\n**Step 4 — express $PR+PS$.**\n\nLet $M$ be the midpoint of the chord $RS$ and $L = \\tfrac{RS}{2}$. Then $PR = PM - L$ and $PS = PM + L$, so\n\n$$PR+PS = 2\\,PM$$\n\nSince $CM \\perp RS$, the right triangle $PMC$ gives\n\n$$PM^{2} = PC^{2} - CM^{2} = 5 - d^{2}$$\n\nwhere $d = CM$ is the distance from the centre to the line.\n\n**Step 5 — maximise.**\n\n$$(PR+PS)^{2} = 4\\,PM^{2} = 4\\left(5-d^{2}\\right)$$\n\nThis is largest when $d = 0$, i.e. when the line passes through the centre:\n\n$$(PR+PS)^{2}_{\\max} = 4(5) = 20$$\n\n**Answer: option 2 — 20.**\n\n**A check with the actual numbers.** When the line is the one through $P$ and $C$, the chord is a diameter, so $PR = PC - r = \\sqrt5-\\sqrt2$ and $PS = PC + r = \\sqrt5+\\sqrt2$. Their sum is $2\\sqrt5$, whose square is $20$ ✓ — and their product is $5-2=3$, the power of $P$, which stays the same for every line through $P$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "equidistant-point-on-a-circle",
+   "format": "numerical",
+   "question": "Let the line $x-y=4$ intersect the circle $C:(x-4)^{2}+(y+3)^{2}=9$ at the points $Q$ and $R$. If $P(\\alpha,\\beta)$ is a point on $C$ such that $PQ=PR$, then $(6\\alpha+8\\beta)^{2}$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — check the line really cuts the circle.**\n\nCentre $C_0=(4,-3)$, radius $3$. Distance to $x-y-4=0$:\n\n$$d = \\frac{|4-(-3)-4|}{\\sqrt2} = \\frac{3}{\\sqrt2} \\approx 2.12 < 3 \\;\\checkmark$$\n\n**Step 2 — $PQ=PR$ puts $P$ on the perpendicular bisector of $QR$.**\n\nFor a chord of a circle, the perpendicular bisector is simply the line through the **centre** perpendicular to the chord. The chord has slope $1$, so the bisector has slope $-1$ and passes through $(4,-3)$:\n\n$$y+3 = -(x-4) \\;\\Longrightarrow\\; x+y = 1$$\n\n**Step 3 — intersect that line with the circle.**\n\nPut $y = 1-x$ into $(x-4)^{2}+(y+3)^{2}=9$:\n\n$$(x-4)^{2}+(4-x)^{2} = 9 \\;\\Longrightarrow\\; 2(x-4)^{2} = 9 \\;\\Longrightarrow\\; x = 4 \\pm \\frac{3}{\\sqrt2}$$\n\n$$P = \\left(4+\\tfrac{3}{\\sqrt2},\\ -3-\\tfrac{3}{\\sqrt2}\\right) \\quad\\text{or}\\quad \\left(4-\\tfrac{3}{\\sqrt2},\\ -3+\\tfrac{3}{\\sqrt2}\\right)$$\n\nThese are the two ends of the diameter perpendicular to $QR$ — geometrically, the midpoints of the two arcs $QR$.\n\n**Step 4 — evaluate $6\\alpha+8\\beta$.**\n\nWrite $t = \\tfrac{3}{\\sqrt2}$, so $\\alpha = 4 \\pm t$ and $\\beta = -3 \\mp t$:\n\n$$6\\alpha+8\\beta = 6(4 \\pm t) + 8(-3 \\mp t) = 24 - 24 \\pm 6t \\mp 8t = \\mp 2t$$\n\n$$\\left(6\\alpha+8\\beta\\right)^{2} = 4t^{2} = 4 \\cdot \\frac{9}{2} = 18$$\n\nBoth choices of $P$ give the same value, which is why the question can ask for a single number.\n\n**Answer: 18.**\n\n**The useful idea.** \"Equidistant from two points of the circle\" never needs coordinates of $Q$ and $R$ at all — the perpendicular bisector of any chord goes through the centre, so $P$ is just an end of the diameter perpendicular to the given line.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "locus-of-the-foot-of-a-perpendicular",
+   "format": "numerical",
+   "question": "Consider the circle $C : x^{2}+y^{2}-6x-8y-11=0$. Let a variable chord $AB$ of the circle $C$ subtend a right angle at the origin. If the locus of the foot of the perpendicular drawn from the origin on the chord $AB$ is the circle $x^{2}+y^{2}-\\alpha x-\\beta y-\\gamma = 0$, then $\\alpha+\\beta+2\\gamma$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the circle.**\n\n$$(x-3)^{2}+(y-4)^{2} = 9+16+11 = 36$$\n\nCentre $C_0 = (3,4)$, radius $6$.\n\n**Step 2 — the altitude relation.**\n\nLet $M=(h,k)$ be the foot of the perpendicular from the origin $O$ to the chord $AB$. Since $\\angle AOB = 90^{\\circ}$, triangle $AOB$ is right-angled at $O$ and $OM$ is the altitude to the hypotenuse. The standard altitude relation gives\n\n$$OM^{2} = MA \\cdot MB$$\n\n**Step 3 — rewrite $MA\\cdot MB$ as a power.**\n\n$M$ lies inside the circle, and for a point inside, the product of the two segments of any chord through it equals $r^{2} - C_0M^{2}$:\n\n$$MA \\cdot MB = 36 - \\left[(h-3)^{2}+(k-4)^{2}\\right]$$\n\n**Step 4 — equate.**\n\n$$h^{2}+k^{2} = 36 - (h-3)^{2}-(k-4)^{2}$$\n\n$$h^{2}+k^{2} = 36 - h^{2}+6h-9-k^{2}+8k-16$$\n\n$$2h^{2}+2k^{2}-6h-8k-11 = 0$$\n\n$$h^{2}+k^{2}-3h-4k-\\frac{11}{2} = 0$$\n\n**Step 5 — read off the constants.**\n\nComparing with $x^{2}+y^{2}-\\alpha x-\\beta y-\\gamma=0$:\n\n$$\\alpha = 3, \\qquad \\beta = 4, \\qquad \\gamma = \\frac{11}{2}$$\n\n$$\\alpha+\\beta+2\\gamma = 3+4+11 = 18$$\n\n**Answer: 18.**\n\n**Reading the result.** The locus is a circle with centre $\\left(\\tfrac32,2\\right)$ — the midpoint of $O$ and $C_0$ — which is exactly what you would expect: the foot of a perpendicular from $O$ traces a circle on the segment joining $O$ to the centre, scaled by the right-angle condition. Note also that the $2\\gamma$ in the question is there to clear the halving, a hint that $\\gamma$ will not be an integer.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

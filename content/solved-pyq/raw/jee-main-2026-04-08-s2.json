@@ -759,11 +759,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "locus-of-the-foot-of-a-perpendicular",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the circle $C : x^{2}+y^{2}-6x-8y-11=0$. Let a variable chord $AB$ of the circle $C$ subtend a right angle at the origin. If the locus of the foot of the perpendicular drawn from the origin on the chord $AB$ is the circle $x^{2}+y^{2}-\\alpha x-\\beta y-\\gamma = 0$, then $\\alpha+\\beta+2\\gamma$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -771,10 +771,10 @@
     "text": "18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the circle.**\n\n$$(x-3)^{2}+(y-4)^{2} = 9+16+11 = 36$$\n\nCentre $C_0 = (3,4)$, radius $6$.\n\n**Step 2 — the altitude relation.**\n\nLet $M=(h,k)$ be the foot of the perpendicular from the origin $O$ to the chord $AB$. Since $\\angle AOB = 90^{\\circ}$, triangle $AOB$ is right-angled at $O$ and $OM$ is the altitude to the hypotenuse. The standard altitude relation gives\n\n$$OM^{2} = MA \\cdot MB$$\n\n**Step 3 — rewrite $MA\\cdot MB$ as a power.**\n\n$M$ lies inside the circle, and for a point inside, the product of the two segments of any chord through it equals $r^{2} - C_0M^{2}$:\n\n$$MA \\cdot MB = 36 - \\left[(h-3)^{2}+(k-4)^{2}\\right]$$\n\n**Step 4 — equate.**\n\n$$h^{2}+k^{2} = 36 - (h-3)^{2}-(k-4)^{2}$$\n\n$$h^{2}+k^{2} = 36 - h^{2}+6h-9-k^{2}+8k-16$$\n\n$$2h^{2}+2k^{2}-6h-8k-11 = 0$$\n\n$$h^{2}+k^{2}-3h-4k-\\frac{11}{2} = 0$$\n\n**Step 5 — read off the constants.**\n\nComparing with $x^{2}+y^{2}-\\alpha x-\\beta y-\\gamma=0$:\n\n$$\\alpha = 3, \\qquad \\beta = 4, \\qquad \\gamma = \\frac{11}{2}$$\n\n$$\\alpha+\\beta+2\\gamma = 3+4+11 = 18$$\n\n**Answer: 18.**\n\n**Reading the result.** The locus is a circle with centre $\\left(\\tfrac32,2\\right)$ — the midpoint of $O$ and $C_0$ — which is exactly what you would expect: the foot of a perpendicular from $O$ traces a circle on the segment joining $O$ to the centre, scaled by the right-angle condition. Note also that the $2\\gamma$ in the question is there to clear the halving, a hint that $\\gamma$ will not be an integer.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q25",

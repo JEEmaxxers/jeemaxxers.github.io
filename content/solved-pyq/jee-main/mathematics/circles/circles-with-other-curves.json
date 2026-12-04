@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.circles",
+ "chapterSlug": "circles",
+ "chapterFullSlug": "mat-circles",
+ "chapterName": "Circles",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.circles.circles-with-other-curves",
+ "subtopicSlug": "circles-with-other-curves",
+ "subtopicName": "Circles together with other curves",
+ "patterns": [
+  {
+   "id": "max-distance-from-a-fixed-point",
+   "name": "Greatest distance from a fixed point to a circle",
+   "approach_note": "For a point outside the circle the extremes are $d + r$ and $d - r$, where $d$ is the distance from that point to the centre. Reduce both curves to centre-and-vertex form first; the rest is one distance calculation.",
+   "count": 1
+  },
+  {
+   "id": "centroid-condition-across-three-curves",
+   "name": "A centroid condition linking three curves",
+   "approach_note": "Multiply the centroid by $3$ and subtract the point you already know in parametric form — the parameter cancels, leaving a fixed value for the sum of the other two points. Adding the coordinates of that vector then gives a line the unknown point must lie on.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q10",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.circles-with-other-curves",
+   "pattern_id": "centroid-condition-across-three-curves",
+   "format": "single",
+   "question": "Let $P(3\\cos\\alpha,\\ 2\\sin\\alpha)$, $\\alpha \\ne 0$, be a point on the ellipse $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$, $Q$ be a point on the circle $x^{2}+y^{2}-14x-14y+82=0$ and $R$ be a point on the line $x+y=5$ such that the centroid of the triangle $PQR$ is $\\left(2+\\cos\\alpha,\\ 3+\\dfrac{2}{3}\\sin\\alpha\\right)$. Then the sum of the ordinates of all possible points $R$ is:",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "8"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — multiply the centroid by 3; the parameter cancels.**\n\n$$P+Q+R = 3 \\times \\text{centroid} = \\left(6+3\\cos\\alpha,\\ 9+2\\sin\\alpha\\right)$$\n\nSince $P = (3\\cos\\alpha,\\ 2\\sin\\alpha)$, subtracting gives\n\n$$Q + R = (6,\\ 9)$$\n\n— completely free of $\\alpha$. That is the whole trick of the question.\n\n**Step 2 — turn this into a line for $Q$.**\n\n$R$ lies on $x+y=5$, so $R_x + R_y = 5$. Adding the two coordinates of $Q+R=(6,9)$:\n\n$$\\left(Q_x+Q_y\\right) + \\left(R_x+R_y\\right) = 6+9 = 15 \\;\\Longrightarrow\\; Q_x+Q_y = 10$$\n\nSo $Q$ lies on the line $x+y=10$ **and** on the given circle.\n\n**Step 3 — find $Q$.**\n\nThe circle $x^{2}+y^{2}-14x-14y+82=0$ has centre $(7,7)$ and $r^{2} = 49+49-82 = 16$, so $r=4$. Distance from $(7,7)$ to $x+y=10$ is $\\tfrac{|14-10|}{\\sqrt2} = 2\\sqrt2 < 4$, so there are two intersection points.\n\nSubstituting $y = 10-x$:\n\n$$(x-7)^{2}+(3-x)^{2} = 16 \\;\\Longrightarrow\\; 2x^{2}-20x+42 = 0 \\;\\Longrightarrow\\; x^{2}-10x+21=0$$\n\n$$x = 3 \\text{ or } 7 \\;\\Longrightarrow\\; Q = (3,7) \\text{ or } (7,3)$$\n\n**Step 4 — recover $R = (6,9) - Q$.**\n\n| $Q$ | $R = (6-Q_x,\\ 9-Q_y)$ | on $x+y=5$? |\n|---|---|---|\n| $(3,7)$ | $(3,\\ 2)$ | $3+2=5$ ✓ |\n| $(7,3)$ | $(-1,\\ 6)$ | $-1+6=5$ ✓ |\n\n**Step 5 — add the ordinates.**\n\n$$2 + 6 = 8$$\n\n**Answer: option 4 — 8.**\n\n**Why the ellipse barely matters.** $P$ is given in the exact parametric form that the centroid expression was built from, so it cancels completely; the ellipse and the restriction $\\alpha\\neq0$ are scenery. Spotting that $3\\times$(centroid)$ - P$ is constant turns a three-curve problem into a line-meets-circle problem.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q10",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.circles-with-other-curves",
+   "pattern_id": "max-distance-from-a-fixed-point",
+   "format": "single",
+   "question": "Let $P$ be a moving point on the circle $x^{2}+y^{2}-6x-8y+21=0$. Then, the maximum distance of $P$ from the vertex of the parabola $x^{2}+6x+y+13=0$ is equal to:",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "12"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the circle.**\n\n$$x^{2}+y^{2}-6x-8y+21=0 \\;\\Longrightarrow\\; (x-3)^{2}+(y-4)^{2} = 9+16-21 = 4$$\n\nCentre $C=(3,4)$, radius $r = 2$.\n\n**Step 2 — the parabola's vertex.**\n\nComplete the square in $x$:\n\n$$x^{2}+6x+y+13=0 \\;\\Longrightarrow\\; y = -\\left(x^{2}+6x+13\\right) = -\\left[(x+3)^{2}+4\\right]$$\n\n$$y + 4 = -(x+3)^{2}$$\n\nso the vertex is $V = (-3,-4)$ (a downward parabola, but only the vertex matters here).\n\n**Step 3 — distance from $V$ to the centre.**\n\n$$VC = \\sqrt{(3-(-3))^{2}+(4-(-4))^{2}} = \\sqrt{6^{2}+8^{2}} = \\sqrt{100} = 10$$\n\n**Step 4 — the extremes.**\n\n$V$ is outside the circle ($10 > 2$), so as $P$ runs around the circle,\n\n$$VP_{\\min} = VC - r = 8, \\qquad VP_{\\max} = VC + r = 10 + 2 = 12$$\n\n**Answer: option 3 — 12.**\n\n**Note the decoys.** Option 1 is $VC-r$, the *minimum*, and option 2 is $VC$ itself — both are what you get by stopping one step early.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

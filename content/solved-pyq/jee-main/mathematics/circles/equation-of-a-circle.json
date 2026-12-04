@@ -1,0 +1,167 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.circles",
+ "chapterSlug": "circles",
+ "chapterFullSlug": "mat-circles",
+ "chapterName": "Circles",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.circles.equation-of-a-circle",
+ "subtopicSlug": "equation-of-a-circle",
+ "subtopicName": "Finding the equation of a circle",
+ "patterns": [
+  {
+   "id": "circle-from-intercept-conditions",
+   "name": "Circle from its behaviour on the axes",
+   "approach_note": "Translate each phrase into a condition on the centre $(h,k)$ and radius $r$: touching an axis fixes $r = |k|$ or $r = |h|$, an intercept of length $\\ell$ on the $y$-axis gives $\\ell = 2\\sqrt{r^{2}-h^{2}}$, and *exactly three* axis points means the circle passes through the origin.",
+   "count": 2
+  },
+  {
+   "id": "centre-from-two-lines",
+   "name": "Centre as the meeting point of two lines",
+   "approach_note": "Use the perpendicularity (or other) condition on the two lines to pin the parameter first, then solve the pair simultaneously for the centre. The radius usually comes from one extra fact such as \"passes through the origin\".",
+   "count": 1
+  },
+  {
+   "id": "circle-from-an-inscribed-figure",
+   "name": "Radius from an inscribed figure",
+   "approach_note": "An equilateral triangle inscribed in a circle of radius $R$ has area $\\tfrac{3\\sqrt3}{4}R^{2}$ and side $R\\sqrt3$. Use the given area or side to get $R$, then combine $R^{2} = g^{2}+f^{2}-c$ with whatever locates the centre.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q10",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "centre-from-two-lines",
+   "format": "single",
+   "question": "Let a circle pass through the origin and its centre be the point of intersection of two mutually perpendicular lines $x+(k-1)y+3=0$ and $2x+k^{2}y-4=0$. If the line $x-y+2=0$ intersects the circle at the points $A$ and $B$, then $(AB)^{2}$ is equal to :",
+   "options": [
+    "10",
+    "27",
+    "18",
+    "34"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — use perpendicularity to find $k$.**\n\nFor lines $a_1x+b_1y+c_1=0$ and $a_2x+b_2y+c_2=0$, perpendicularity means $a_1a_2+b_1b_2=0$:\n\n$$(1)(2) + (k-1)\\left(k^{2}\\right) = 0 \\;\\Longrightarrow\\; k^{3}-k^{2}+2 = 0$$\n\nTry $k=-1$: $-1-1+2=0$ ✓. Factor it out:\n\n$$k^{3}-k^{2}+2 = (k+1)\\left(k^{2}-2k+2\\right)$$\n\nThe quadratic has discriminant $4-8<0$, so $k=-1$ is the only real value.\n\n**Step 2 — find the centre.**\n\nWith $k=-1$ the lines become\n\n$$x-2y+3=0 \\qquad\\text{and}\\qquad 2x+y-4=0$$\n\n(and indeed $(1)(2)+(-2)(1)=0$ ✓). Solving: from the second, $y = 4-2x$; substituting,\n\n$$x - 2(4-2x) + 3 = 0 \\;\\Longrightarrow\\; 5x = 5 \\;\\Longrightarrow\\; x = 1,\\ y = 2$$\n\nCentre $C = (1,2)$.\n\n**Step 3 — the radius.**\n\nThe circle passes through the origin, so\n\n$$r^{2} = 1^{2}+2^{2} = 5$$\n\n**Step 4 — the chord on $x-y+2=0$.**\n\n$$d = \\frac{|1-2+2|}{\\sqrt{1^{2}+(-1)^{2}}} = \\frac{1}{\\sqrt2}, \\qquad d^{2} = \\frac12$$\n\n$$\\left(\\frac{AB}{2}\\right)^{2} = r^{2}-d^{2} = 5 - \\frac12 = \\frac92$$\n\n$$(AB)^{2} = 4 \\cdot \\frac92 = 18$$\n\n**Answer: option 3 — 18.**\n\n**Shortcut worth keeping.** $(AB)^{2} = 4\\left(r^{2}-d^{2}\\right)$ saves a square root every time — compute $r^{2}$ and $d^{2}$ and never take the root at all, especially when the question asks for $(AB)^{2}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "circle-from-intercept-conditions",
+   "format": "numerical",
+   "question": "Let a circle $C$ have its centre in the first quadrant, intersect the coordinate axes at exactly three points and cut off equal intercepts from the coordinate axes. If the length of the chord of $C$ on the line $x+y=1$ is $\\sqrt{14}$, then the square of the radius of $C$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 8,
+    "text": "8"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — equal intercepts forces the centre onto $y=x$.**\n\nFor $x^{2}+y^{2}+2gx+2fy+c=0$ the intercept lengths are $2\\sqrt{g^{2}-c}$ on the $x$-axis and $2\\sqrt{f^{2}-c}$ on the $y$-axis. Equal intercepts give $g^{2}=f^{2}$. The centre $(-g,-f)$ is in the first quadrant, so $g<0$ and $f<0$, which forces $g=f$.\n\nSo the centre is $(h,h)$ with $h>0$.\n\n**Step 2 — \"exactly three points\" means the circle passes through the origin.**\n\nA circle can meet the two axes in up to four points. With the centre on $y=x$ the picture is symmetric about that line, so the circle either misses both axes, touches both (two points), or cuts both (four points) — *unless* one of the intersection points is shared. The only point lying on both axes is the origin.\n\nSo $C$ passes through $O$, and the count is $2 + 2 - 1 = 3$. ✓\n\nThat fixes the radius:\n\n$$r^{2} = h^{2}+h^{2} = 2h^{2}$$\n\n**Step 3 — use the chord length on $x+y=1$.**\n\nDistance from the centre $(h,h)$ to $x+y-1=0$:\n\n$$d = \\frac{|2h-1|}{\\sqrt2}$$\n\nThe half-chord is $\\tfrac{\\sqrt{14}}{2}$, so\n\n$$r^{2} = d^{2} + \\left(\\frac{\\sqrt{14}}{2}\\right)^{2} \\;\\Longrightarrow\\; 2h^{2} = \\frac{(2h-1)^{2}}{2} + \\frac{14}{4}$$\n\n**Step 4 — solve for $h$.**\n\n$$2h^{2} = \\frac{4h^{2}-4h+1}{2} + \\frac72 = 2h^{2}-2h+\\frac12+\\frac72$$\n\n$$0 = -2h + 4 \\;\\Longrightarrow\\; h = 2$$\n\nThe $h^{2}$ terms cancel, which is why this comes out so cleanly.\n\n**Step 5 — the radius.**\n\n$$r^{2} = 2h^{2} = 2(4) = 8$$\n\n**Answer: 8.**\n\n**Sanity check.** The circle is $(x-2)^{2}+(y-2)^{2}=8$, i.e. $x^{2}+y^{2}-4x-4y=0$. It cuts the $x$-axis at $(0,0)$ and $(4,0)$, the $y$-axis at $(0,0)$ and $(0,4)$ — three distinct points, equal intercepts of length 4. Distance from $(2,2)$ to $x+y=1$ is $\\tfrac{3}{\\sqrt2}$, and $2\\sqrt{8-\\tfrac92} = 2\\sqrt{\\tfrac72} = \\sqrt{14}$ ✓",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q10",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "circle-from-intercept-conditions",
+   "format": "single",
+   "question": "Let $C$ be a circle having centre in the first quadrant and touching the $x$-axis at a distance of 3 units from the origin. If the circle $C$ has an intercept of length $6\\sqrt3$ on $y$-axis, then the length of the chord of the circle $C$ on the line $x-y=3$ is :",
+   "options": [
+    "8",
+    "6",
+    "$6\\sqrt2$",
+    "$8\\sqrt2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$6\\sqrt2$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the touching condition.**\n\nThe circle touches the $x$-axis at a point $3$ units from the origin; with the centre in the first quadrant that point is $(3,0)$. The centre sits directly above it, and the radius equals the vertical distance:\n\n$$\\text{Centre} = (3,\\ k), \\qquad r = k \\quad (k>0)$$\n\n**Step 2 — the $y$-intercept.**\n\nThe chord cut on the $y$-axis has length $2\\sqrt{r^{2}-h^{2}}$, where $h=3$ is the distance from the centre to that axis:\n\n$$2\\sqrt{k^{2}-9} = 6\\sqrt3 \\;\\Longrightarrow\\; k^{2}-9 = 27 \\;\\Longrightarrow\\; k^{2} = 36 \\;\\Longrightarrow\\; k = 6$$\n\nSo the centre is $(3,6)$ and $r = 6$.\n\n**Step 3 — the chord on $x-y=3$.**\n\n$$d = \\frac{|3-6-3|}{\\sqrt{1^{2}+(-1)^{2}}} = \\frac{6}{\\sqrt2} = 3\\sqrt2, \\qquad d^{2} = 18$$\n\n$$\\left(\\frac{\\text{chord}}{2}\\right)^{2} = r^{2}-d^{2} = 36-18 = 18 \\;\\Longrightarrow\\; \\frac{\\text{chord}}{2} = 3\\sqrt2$$\n\n$$\\text{chord} = 6\\sqrt2$$\n\n**Answer: option 3 — $6\\sqrt2$.**\n\n**Two checks.** $d = 3\\sqrt2 \\approx 4.24 < 6$, so the line really does cut the circle. And the circle is $(x-3)^{2}+(y-6)^{2}=36$, which touches $y=0$ at $(3,0)$ and meets $x=0$ at $y = 6 \\pm 3\\sqrt3$ — an intercept of $6\\sqrt3$ ✓",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "circle-from-an-inscribed-figure",
+   "format": "numerical",
+   "question": "Let the centre of the circle $x^{2}+y^{2}+2gx+2fy+25=0$ be in the first quadrant and lie on the line $2x-y=4$. Let the area of an equilateral triangle inscribed in the circle be $27\\sqrt3$. Then the square of the length of the chord of the circle on the line $x=1$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 80,
+    "text": "80"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — get $R$ from the inscribed triangle.**\n\nAn equilateral triangle inscribed in a circle of radius $R$ has side $R\\sqrt3$, so its area is\n\n$$\\frac{\\sqrt3}{4}\\left(R\\sqrt3\\right)^{2} = \\frac{3\\sqrt3}{4}R^{2}$$\n\nSetting this equal to $27\\sqrt3$:\n\n$$\\frac{3\\sqrt3}{4}R^{2} = 27\\sqrt3 \\;\\Longrightarrow\\; R^{2} = 36 \\;\\Longrightarrow\\; R = 6$$\n\n**Step 2 — write the two conditions on $(g,f)$.**\n\nFor $x^{2}+y^{2}+2gx+2fy+25=0$ the centre is $(-g,-f)$ and\n\n$$R^{2} = g^{2}+f^{2}-25 = 36 \\;\\Longrightarrow\\; g^{2}+f^{2} = 61$$\n\nThe centre lies on $2x-y=4$:\n\n$$2(-g)-(-f) = 4 \\;\\Longrightarrow\\; f = 4+2g$$\n\n**Step 3 — solve.**\n\n$$g^{2}+(4+2g)^{2} = 61 \\;\\Longrightarrow\\; 5g^{2}+16g-45 = 0$$\n\n$$g = \\frac{-16 \\pm \\sqrt{256+900}}{10} = \\frac{-16 \\pm 34}{10} = \\frac95 \\ \\text{ or } -5$$\n\nThe centre $(-g,-f)$ must be in the **first quadrant**, so $g<0$: take $g=-5$, giving $f = 4-10 = -6$.\n\n$$\\text{Centre} = (5,\\ 6), \\qquad R = 6 \\;\\checkmark \\text{ (first quadrant)}$$\n\n**Step 4 — the chord on $x=1$.**\n\nDistance from $(5,6)$ to the vertical line $x=1$ is $d = 4$.\n\n$$\\left(\\frac{\\text{chord}}{2}\\right)^{2} = R^{2}-d^{2} = 36-16 = 20$$\n\n$$(\\text{chord})^{2} = 4(20) = 80$$\n\n**Answer: 80.**\n\n**Where the other root goes.** $g = \\tfrac95$ gives $f = \\tfrac{38}{5}$ and the centre $\\left(-\\tfrac95,\\ -\\tfrac{38}{5}\\right)$ — a perfectly good circle on the same line, but in the third quadrant. The \"first quadrant\" clause is there precisely to pick between them.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

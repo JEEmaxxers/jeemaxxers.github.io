@@ -313,22 +313,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "centre-from-two-lines",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let a circle pass through the origin and its centre be the point of intersection of two mutually perpendicular lines $x+(k-1)y+3=0$ and $2x+k^{2}y-4=0$. If the line $x-y+2=0$ intersects the circle at the points $A$ and $B$, then $(AB)^{2}$ is equal to :",
+   "options": [
+    "10",
+    "27",
+    "18",
+    "34"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — use perpendicularity to find $k$.**\n\nFor lines $a_1x+b_1y+c_1=0$ and $a_2x+b_2y+c_2=0$, perpendicularity means $a_1a_2+b_1b_2=0$:\n\n$$(1)(2) + (k-1)\\left(k^{2}\\right) = 0 \\;\\Longrightarrow\\; k^{3}-k^{2}+2 = 0$$\n\nTry $k=-1$: $-1-1+2=0$ ✓. Factor it out:\n\n$$k^{3}-k^{2}+2 = (k+1)\\left(k^{2}-2k+2\\right)$$\n\nThe quadratic has discriminant $4-8<0$, so $k=-1$ is the only real value.\n\n**Step 2 — find the centre.**\n\nWith $k=-1$ the lines become\n\n$$x-2y+3=0 \\qquad\\text{and}\\qquad 2x+y-4=0$$\n\n(and indeed $(1)(2)+(-2)(1)=0$ ✓). Solving: from the second, $y = 4-2x$; substituting,\n\n$$x - 2(4-2x) + 3 = 0 \\;\\Longrightarrow\\; 5x = 5 \\;\\Longrightarrow\\; x = 1,\\ y = 2$$\n\nCentre $C = (1,2)$.\n\n**Step 3 — the radius.**\n\nThe circle passes through the origin, so\n\n$$r^{2} = 1^{2}+2^{2} = 5$$\n\n**Step 4 — the chord on $x-y+2=0$.**\n\n$$d = \\frac{|1-2+2|}{\\sqrt{1^{2}+(-1)^{2}}} = \\frac{1}{\\sqrt2}, \\qquad d^{2} = \\frac12$$\n\n$$\\left(\\frac{AB}{2}\\right)^{2} = r^{2}-d^{2} = 5 - \\frac12 = \\frac92$$\n\n$$(AB)^{2} = 4 \\cdot \\frac92 = 18$$\n\n**Answer: option 3 — 18.**\n\n**Shortcut worth keeping.** $(AB)^{2} = 4\\left(r^{2}-d^{2}\\right)$ saves a square root every time — compute $r^{2}$ and $d^{2}$ and never take the root at all, especially when the question asks for $(AB)^{2}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q11",
