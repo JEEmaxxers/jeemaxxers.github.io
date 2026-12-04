@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.solutions",
+ "chapterSlug": "solutions",
+ "chapterFullSlug": "che-solutions",
+ "chapterName": "Solutions & Colligative Properties",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.solutions.concentration-and-raoults-law",
+ "subtopicSlug": "concentration-and-raoults-law",
+ "subtopicName": "Concentration terms and Raoult's law",
+ "patterns": [
+  {
+   "id": "mole-fraction-from-a-weight-percentage",
+   "name": "Mole fraction from a weight percentage",
+   "approach_note": "Take a convenient $100$ g of solution: a $w/w$ percentage then reads straight off as grams. Divide each mass by its molar mass to get moles, and form the required mole fraction. The $100$ g basis is legitimate because mole fraction does not depend on how much solution you took.",
+   "count": 1
+  },
+  {
+   "id": "vapour-pressure-from-raoults-law",
+   "name": "Vapour pressure of a solution from Raoult's law",
+   "approach_note": "For a non-volatile solute only the solvent contributes vapour: $P=x_{\\text{solvent}}P^\\circ$. So the solution's vapour pressure as a fraction of the pure solvent's is just $x_{\\text{solvent}}$, and the relative lowering $\\dfrac{P^\\circ-P}{P^\\circ}$ equals $x_{\\text{solute}}$.",
+   "count": 1
+  },
+  {
+   "id": "deviation-from-raoults-law",
+   "name": "Judging deviation from Raoult's law",
+   "approach_note": "Compare the A–B interaction in the mixture with the A–A and B–B interactions in the pure liquids. Weaker in the mixture — typically because one component's hydrogen bonds get broken up — means the molecules escape more easily, giving a **positive** deviation; stronger new interactions give a negative one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q54",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "mole-fraction-from-a-weight-percentage",
+   "format": "single",
+   "question": "What is the mole fraction of water in $10\\%$ by weight (w/w) of aqueous urea solution?\n\n[Given: Molar mass of H, O, C and N are $1$, $16$, $12$ and $14\\ \\mathrm{g\\,mol^{-1}}$ respectively.]",
+   "options": [
+    "$0.825$",
+    "$0.032$",
+    "$0.867$",
+    "$0.967$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$0.967$"
+   },
+   "answer_source": "official",
+   "solution": "**Take $100$ g of solution.**\n\nA $10\\%$ $w/w$ solution then contains $10$ g of urea and $90$ g of water.\n\n**Molar mass of urea, $\\mathrm{NH_2CONH_2}$.**\n\n$$M=2(14)+4(1)+12+16=28+4+28=60\\ \\mathrm{g\\,mol^{-1}}.$$\n\n**Moles of each.**\n\n$$n_{\\text{urea}}=\\frac{10}{60}=0.1667\\ \\mathrm{mol},\\qquad n_{\\text{water}}=\\frac{90}{18}=5\\ \\mathrm{mol}.$$\n\n**Mole fraction of water.**\n\n$$x_{\\text{water}}=\\frac{5}{5+0.1667}=\\frac{5}{5.1667}=0.9677\\approx0.967.$$\n\nOption 2, $0.032$, is the mole fraction of the **urea** — read the question's wording carefully before picking.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "vapour-pressure-from-raoults-law",
+   "format": "single",
+   "question": "When $0.25$ moles of a non-volatile, non-ionizable solute was dissolved in $1$ mole of a solvent the vapor pressure of solution was $x\\%$ of vapor pressure of pure solvent. What is $x\\%$?",
+   "options": [
+    "$50\\%$",
+    "$60\\%$",
+    "$70\\%$",
+    "$80\\%$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$80\\%$"
+   },
+   "answer_source": "official",
+   "solution": "**Raoult's law for a non-volatile solute.**\n\nOnly the solvent contributes vapour, so\n\n$$P=x_{\\text{solvent}}\\,P^\\circ\\quad\\Longrightarrow\\quad\\frac{P}{P^\\circ}=x_{\\text{solvent}}.$$\n\n**Mole fraction of the solvent.**\n\n$$x_{\\text{solvent}}=\\frac{1}{1+0.25}=\\frac{1}{1.25}=0.8.$$\n\n**Percentage.**\n\n$$\\frac{P}{P^\\circ}=0.8\\quad\\Longrightarrow\\quad x=80\\%.$$\n\nThe vapour pressure has fallen by $20\\%$, which is the solute's mole fraction $0.25/1.25=0.2$ — the relative lowering, exactly as Raoult's law requires.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q52",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "deviation-from-raoults-law",
+   "format": "single",
+   "question": "Given below are two statements:\n\nGiven: Molar mass of C, H, O, Cl are $12$, $1$, $16$ and $35.5\\ \\mathrm{g\\,mol^{-1}}$, respectively\n\n**Statement I:** In $30\\%$ (w/w) solution of methanol in $\\mathrm{CCl_4}$ (at $T$ K), the mole fraction of $\\mathrm{CCl_4}$ is equal to $0.33$.\n\n**Statement II:** Mixture of methanol and $\\mathrm{CCl_4}$ shows positive deviation from Raoult's law.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — check the mole fraction.**\n\nTake $100$ g of solution: $30$ g methanol and $70$ g $\\mathrm{CCl_4}$.\n\n$$M_{\\mathrm{CH_3OH}}=12+4(1)+16=32,\\qquad M_{\\mathrm{CCl_4}}=12+4(35.5)=154.$$\n\n$$n_{\\mathrm{CH_3OH}}=\\frac{30}{32}=0.9375,\\qquad n_{\\mathrm{CCl_4}}=\\frac{70}{154}=0.4545.$$\n\n$$x_{\\mathrm{CCl_4}}=\\frac{0.4545}{0.9375+0.4545}=\\frac{0.4545}{1.3920}=0.327\\approx0.33.$$\n\n**Statement I is true.**\n\n**Statement II — the deviation.**\n\nPure methanol is extensively hydrogen bonded. Adding $\\mathrm{CCl_4}$, which cannot hydrogen bond, pushes between the methanol molecules and **breaks** those hydrogen bonds. The new methanol–$\\mathrm{CCl_4}$ interactions are weaker than the methanol–methanol ones they replace, so molecules escape into the vapour more easily than Raoult's law predicts.\n\nThat is a **positive** deviation, with $\\Delta H_{\\text{mix}}>0$ and $\\Delta V_{\\text{mix}}>0$. **Statement II is true.**\n\nBoth statements are true.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

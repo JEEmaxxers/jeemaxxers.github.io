@@ -1747,22 +1747,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "vapour-pressure-from-raoults-law",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "When $0.25$ moles of a non-volatile, non-ionizable solute was dissolved in $1$ mole of a solvent the vapor pressure of solution was $x\\%$ of vapor pressure of pure solvent. What is $x\\%$?",
+   "options": [
+    "$50\\%$",
+    "$60\\%$",
+    "$70\\%$",
+    "$80\\%$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$80\\%$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Raoult's law for a non-volatile solute.**\n\nOnly the solvent contributes vapour, so\n\n$$P=x_{\\text{solvent}}\\,P^\\circ\\quad\\Longrightarrow\\quad\\frac{P}{P^\\circ}=x_{\\text{solvent}}.$$\n\n**Mole fraction of the solvent.**\n\n$$x_{\\text{solvent}}=\\frac{1}{1+0.25}=\\frac{1}{1.25}=0.8.$$\n\n**Percentage.**\n\n$$\\frac{P}{P^\\circ}=0.8\\quad\\Longrightarrow\\quad x=80\\%.$$\n\nThe vapour pressure has fallen by $20\\%$, which is the solute's mole fraction $0.25/1.25=0.2$ — the relative lowering, exactly as Raoult's law requires.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q57",

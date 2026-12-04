@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.solutions",
+ "chapterSlug": "solutions",
+ "chapterFullSlug": "che-solutions",
+ "chapterName": "Solutions & Colligative Properties",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.solutions.freezing-and-boiling-point",
+ "subtopicSlug": "freezing-and-boiling-point",
+ "subtopicName": "Freezing point depression and boiling point elevation",
+ "patterns": [
+  {
+   "id": "van-t-hoff-factor-and-dissociation",
+   "name": "Van't Hoff factor and the degree of dissociation",
+   "approach_note": "Get $i$ from the measured colligative effect, $\\Delta T_f=i\\,K_f\\,m$. For a weak monobasic acid $i=1+\\alpha$, so $\\alpha$ follows at once, and then $K_a=\\dfrac{C\\alpha^2}{1-\\alpha}$. Keep $\\alpha$ to several digits — it is small, and rounding it early moves $K_a$ by a whole power of ten.",
+   "count": 1
+  },
+  {
+   "id": "combining-two-colligative-properties",
+   "name": "Combining two colligative properties",
+   "approach_note": "When one solution is described by both a boiling point elevation and a vapour pressure lowering, use the first to get the molality (hence the moles of solute) and the second to get the mole fraction. Setting the two against each other gives whatever was missing — usually the moles of solvent.",
+   "count": 1
+  },
+  {
+   "id": "comparing-kf-and-kb",
+   "name": "Comparing the freezing and boiling constants",
+   "approach_note": "For water $K_f=1.86$ and $K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}$, so $K_f$ is the larger by more than a factor of three. For the same solution that makes the **depression in freezing point** bigger than the elevation in boiling point — the opposite of what the statement form of this question usually asserts.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "van-t-hoff-factor-and-dissociation",
+   "format": "single",
+   "question": "$19.5$ g of fluoro acetic acid (molar mass $=78\\ \\mathrm{g\\,mol^{-1}}$) is dissolved in $500$ g of water at $298$ K. The depression in the freezing point of water was $1\\,^\\circ$C. What is $K_a$ of fluoro acetic acid?\n\n(For water, $K_f=1.86\\ \\mathrm{K\\,kg\\,mol^{-1}}$). Assume molarity and molality to have same values.",
+   "options": [
+    "$10^{-6}$",
+    "$4\\times10^{-4}$",
+    "$3\\times10^{-5}$",
+    "$3\\times10^{-3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$3\\times10^{-3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Molality.**\n\n$$n=\\frac{19.5}{78}=0.25\\ \\mathrm{mol},\\qquad m=\\frac{0.25}{0.5\\ \\mathrm{kg}}=0.5\\ \\mathrm{mol\\,kg^{-1}}.$$\n\n**Van't Hoff factor from the freezing point.**\n\n$$\\Delta T_f=i\\,K_f\\,m\\quad\\Longrightarrow\\quad 1=i\\times1.86\\times0.5=0.93\\,i,$$\n\n$$i=\\frac{1}{0.93}=1.0753.$$\n\n**Degree of dissociation.**\n\nFluoroacetic acid is monobasic, $\\mathrm{FCH_2COOH\\rightleftharpoons FCH_2COO^-+H^+}$, so one particle becomes $1+\\alpha$:\n\n$$i=1+\\alpha\\quad\\Longrightarrow\\quad\\alpha=0.0753.$$\n\n**Acid dissociation constant.**\n\nWith molarity taken equal to molality, $C=0.5$ M:\n\n$$K_a=\\frac{C\\alpha^{2}}{1-\\alpha}=\\frac{0.5\\times(0.0753)^{2}}{1-0.0753}=\\frac{0.5\\times5.67\\times10^{-3}}{0.9247}.$$\n\n$$K_a=\\frac{2.83\\times10^{-3}}{0.9247}=3.06\\times10^{-3}\\approx3\\times10^{-3}.$$\n\nFluoroacetic acid really is a much stronger acid than acetic acid ($K_a\\approx1.8\\times10^{-5}$) because of the electron-withdrawing fluorine — a useful check that the order of magnitude is sensible.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q75",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "combining-two-colligative-properties",
+   "format": "numerical",
+   "question": "A non-volatile, non-electrolyte solid solute when dissolved in $40$ g of a solvent, the vapour pressure of the solvent decreased from $760$ mm Hg to $750$ mm Hg. If the same solution boils at $320$ K, then the number of moles of the solvent present in the solution is ________. (Nearest integer)\n\n[Given: boiling point of the pure solvent $=319.5$ K, $K_b$ of the solvent $=0.3\\ \\mathrm{K\\,kg\\,mol^{-1}}$]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Moles of solute, from the boiling point.**\n\n$$\\Delta T_b=320-319.5=0.5\\ \\mathrm K=K_b\\,m\\quad\\Longrightarrow\\quad m=\\frac{0.5}{0.3}=\\frac53\\ \\mathrm{mol\\,kg^{-1}}.$$\n\nThe solvent mass is $40$ g $=0.04$ kg, so\n\n$$n_{\\text{solute}}=\\frac53\\times0.04=\\frac{1}{15}\\ \\mathrm{mol}.$$\n\n**Mole fraction of solute, from the vapour pressure.**\n\nFor a non-volatile solute the relative lowering of vapour pressure equals the solute mole fraction:\n\n$$x_{\\text{solute}}=\\frac{P^\\circ-P}{P^\\circ}=\\frac{760-750}{760}=\\frac{10}{760}=\\frac{1}{76}.$$\n\n**Put the two together.**\n\n$$\\frac{n_{\\text{solute}}}{n_{\\text{solute}}+n_{\\text{solvent}}}=\\frac{1}{76}\\quad\\Longrightarrow\\quad n_{\\text{solute}}+n_{\\text{solvent}}=76\\,n_{\\text{solute}},$$\n\n$$n_{\\text{solvent}}=75\\,n_{\\text{solute}}=75\\times\\frac{1}{15}=5.$$\n\n$$\\textbf{Answer: }5\\ \\text{moles}.$$\n\nNote the exact relative lowering formula was needed, not the dilute approximation $x\\approx n_{\\text{solute}}/n_{\\text{solvent}}$ — that would have given $n_{\\text{solvent}}=76/15\\approx5.07$, which still rounds to $5$ here but need not in general.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q54",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "comparing-kf-and-kb",
+   "format": "single",
+   "question": "Which of the following statements are **not correct**?\n\nA. For water, magnitude of $K_b$ is more than the magnitude of $K_f$.\n\nB. The elevation in boiling point of water when a non-volatile solute is added to it is larger in magnitude than its depression in freezing point.\n\nC. Osmotic pressure measurement is preferred over any other colligative property to determine molar mass of proteins and polymers.\n\nD. The dimerised form of benzoic acid in benzene is the structure drawn below, with a single hydrogen bond joining the two molecules.\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A and B only",
+    "A and D only",
+    "A, B and D only",
+    "A, C and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A, B and D only"
+   },
+   "answer_source": "official",
+   "solution": "**A — compare $K_b$ and $K_f$ for water.**\n\n$$K_f=1.86\\ \\mathrm{K\\,kg\\,mol^{-1}},\\qquad K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}.$$\n\n$K_f$ is the larger by more than a factor of three, so the claim that $K_b>K_f$ is wrong. **A is not correct.**\n\n**B — compare the two effects for one solution.**\n\nBoth follow $\\Delta T=K\\,m$ with the **same** molality, so the one with the bigger constant wins:\n\n$$\\Delta T_f=1.86\\,m>\\Delta T_b=0.52\\,m.$$\n\nThe depression in freezing point is the larger, so B has it backwards. **B is not correct.**\n\n**C — molar masses of proteins.**\n\nProteins have enormous molar masses, so their solutions are extremely dilute and the freezing and boiling point changes are far too small to measure reliably. Osmotic pressure is measurable at these concentrations and is used at room temperature, which also avoids denaturing the protein. **C is correct**, so it is not part of the answer.\n\n**D — the benzoic acid dimer.**\n\nBenzoic acid does dimerise in benzene, which is why its van't Hoff factor there is about $0.5$. But the dimer is held together by **two** hydrogen bonds, not one: each $\\mathrm{O{-}H}$ donates to the carbonyl oxygen of the other molecule, closing an eight-membered ring. The structure drawn shows a single hydrogen bond and so does not represent the dimer. **D is not correct.**\n\nThe statements that are not correct are **A, B and D**.",
+   "svg": "<svg viewBox=\"0 0 420 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 74 78 L 100 78\"/><path d=\"M 105 62 L 105 48\"/><path d=\"M 111 62 L 111 48\"/><path d=\"M 120 78 L 142 78\"/><path d=\"M 182 78 L 238 78\" stroke-dasharray=\"2 5\"/><path d=\"M 258 74 L 276 74\"/><path d=\"M 258 82 L 276 82\"/><path d=\"M 290 62 L 290 48\"/><path d=\"M 300 78 L 322 78\"/><text x=\"50\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">6</tspan><tspan dy=\"-3.38\"> </tspan>H<tspan font-size=\"10\" dy=\"3.38\">5</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"108\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"108\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"160\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"248\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"290\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"290\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"348\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">6</tspan><tspan dy=\"-3.38\"> </tspan>H<tspan font-size=\"10\" dy=\"3.38\">5</tspan><tspan dy=\"-3.38\"> </tspan></text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

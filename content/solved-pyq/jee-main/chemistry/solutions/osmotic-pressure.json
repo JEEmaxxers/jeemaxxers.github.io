@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.solutions",
+ "chapterSlug": "solutions",
+ "chapterFullSlug": "che-solutions",
+ "chapterName": "Solutions & Colligative Properties",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.solutions.osmotic-pressure",
+ "subtopicSlug": "osmotic-pressure",
+ "subtopicName": "Osmotic pressure",
+ "patterns": [
+  {
+   "id": "osmotic-pressure-on-mixing-two-solutions",
+   "name": "Osmotic pressure on mixing two solutions",
+   "approach_note": "$\\pi=\\dfrac{n}{V}RT$ depends only on the concentration, so work in moles and litres. On mixing, add the moles and add the volumes; if the two solutions already had the same concentration, so does the mixture, and all three pressures come out equal.",
+   "count": 1
+  },
+  {
+   "id": "molar-mass-from-osmotic-pressure",
+   "name": "Molar mass from osmotic pressure",
+   "approach_note": "When the osmotic pressure is read as a liquid column, convert it first with $\\pi=\\rho gh$, watching the units ($\\mathrm{Pa}\\to\\mathrm{kPa}$ to match $R$). Then $\\pi=\\dfrac{w}{MV}RT$ gives $M=\\dfrac{wRT}{\\pi V}$. This is the standard route for proteins, whose molar masses are far too large for any other colligative property to measure.",
+   "count": 1
+  },
+  {
+   "id": "comparing-tonicity-across-a-membrane",
+   "name": "Comparing tonicity across a membrane",
+   "approach_note": "Compare the **effective** concentrations $iC$, counting every ion a fully dissociated salt produces. The side with the larger $iC$ is hypertonic and draws solvent across; the other is hypotonic. Reversing that flow needs a pressure on the hypertonic side **greater than** the osmotic pressure difference — not just any pressure.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "osmotic-pressure-on-mixing-two-solutions",
+   "format": "single",
+   "question": "Solution A is prepared by dissolving $1$ g of a protein (molar mass $=50000\\ \\mathrm{g\\,mol^{-1}}$) in $0.5$ L of water at $300$ K. Its osmotic pressure is $x$ bar. Solution B is made by dissolving $2$ g of same protein in $1$ L of water at $300$ K. Osmotic pressure of solution B is $y$ bar. Entire solution of A is mixed with entire solution of B at same temperature. The osmotic pressure of resultant solution is $z$ bar. $x$, $y$ and $z$ respectively are:\n\n($R=0.083\\ \\mathrm{L\\,bar\\,mol^{-1}\\,K^{-1}}$)",
+   "options": [
+    "$9.96\\times10^{-4};\\ 9.96\\times10^{-4};\\ 9.96\\times10^{-4}$",
+    "$9.96\\times10^{-4};\\ 9.96\\times10^{-4};\\ 19.92\\times10^{-4}$",
+    "$4.98\\times10^{-4};\\ 4.98\\times10^{-4};\\ 9.96\\times10^{-4}$",
+    "$4.98\\times10^{-4};\\ 4.98\\times10^{-4};\\ 4.98\\times10^{-4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$9.96\\times10^{-4};\\ 9.96\\times10^{-4};\\ 9.96\\times10^{-4}$"
+   },
+   "answer_source": "official",
+   "solution": "**Solution A.**\n\n$$n_A=\\frac{1}{50000}=2\\times10^{-5}\\ \\mathrm{mol},\\qquad C_A=\\frac{2\\times10^{-5}}{0.5}=4\\times10^{-5}\\ \\mathrm M.$$\n\n$$x=C_ART=4\\times10^{-5}\\times0.083\\times300=4\\times10^{-5}\\times24.9=9.96\\times10^{-4}\\ \\text{bar}.$$\n\n**Solution B.**\n\n$$n_B=\\frac{2}{50000}=4\\times10^{-5}\\ \\mathrm{mol},\\qquad C_B=\\frac{4\\times10^{-5}}{1}=4\\times10^{-5}\\ \\mathrm M.$$\n\nThe concentration is the same as A, so\n\n$$y=9.96\\times10^{-4}\\ \\text{bar}.$$\n\n**The mixture.**\n\nAdd the moles and add the volumes:\n\n$$n=2\\times10^{-5}+4\\times10^{-5}=6\\times10^{-5}\\ \\mathrm{mol},\\qquad V=0.5+1=1.5\\ \\mathrm L,$$\n\n$$C=\\frac{6\\times10^{-5}}{1.5}=4\\times10^{-5}\\ \\mathrm M\\quad\\Longrightarrow\\quad z=9.96\\times10^{-4}\\ \\text{bar}.$$\n\nMixing two solutions of equal concentration cannot change the concentration, so all three are the same. Osmotic pressure is not additive — adding $x$ and $y$ to get $z$ is the trap in option 2.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q54",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "comparing-tonicity-across-a-membrane",
+   "format": "single",
+   "question": "At $27\\,^\\circ$C, $0.1$ M, $1$ L $\\mathrm{K_4[Fe(CN)_6]}$ aqueous solution and $0.1$ M, $1$ L $\\mathrm{FeCl_3}$ aqueous solution are placed in a container separated by a semi permeable membrane AB. Assume complete dissociation of both the solutes. Which of the following statement is *correct*?",
+   "options": [
+    "Blue color is formed on both sides.",
+    "Ionic solutes in aqueous solution can pass through semi-permeable membrane.",
+    "Solution on side 'y' is hypotonic.",
+    "To cause the reverse flow of solvent during osmosis, external pressure (any value) should be applied to side 'x'."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Solution on side 'y' is hypotonic."
+   },
+   "answer_source": "official",
+   "solution": "**Work out the effective concentration on each side.**\n\nOsmosis responds to the **total particle** concentration, so multiply by the van't Hoff factor.\n\nSide $x$: $\\mathrm{K_4[Fe(CN)_6]\\to4K^++[Fe(CN)_6]^{4-}}$, five ions, $i=5$:\n\n$$iC=5\\times0.1=0.5\\ \\mathrm M.$$\n\nSide $y$: $\\mathrm{FeCl_3\\to Fe^{3+}+3Cl^-}$, four ions, $i=4$:\n\n$$iC=4\\times0.1=0.4\\ \\mathrm M.$$\n\n**Compare.**\n\n$0.5>0.4$, so side $x$ is **hypertonic** and side $y$ is **hypotonic**. Water will flow from $y$ to $x$. Option 3 says exactly this — **correct**.\n\n**Why the others fail.**\n\n*Option 1:* Prussian blue needs $\\mathrm{Fe^{3+}}$ and $\\mathrm{[Fe(CN)_6]^{4-}}$ to meet. A semi-permeable membrane passes only solvent, so the ions never mix and no blue colour forms anywhere.\n\n*Option 2:* That is precisely what a semi-permeable membrane does **not** allow — only solvent molecules cross.\n\n*Option 4:* Reverse osmosis does require the pressure on the hypertonic side $x$, but it must **exceed** the osmotic pressure difference. \"Any value\" is wrong; a small pressure merely slows the natural flow.",
+   "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 40 40 L 40 175 L 380 175 L 380 40\"/><path d=\"M 40 88 L 380 88\" stroke-dasharray=\"6 5\"/><path d=\"M 210 30 L 210 186\" stroke-dasharray=\"4 5\"/><text x=\"210\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"60\" y=\"110\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">0.1 M, 1 L</text><text x=\"60\" y=\"132\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">K<tspan font-size=\"9\" dy=\"3.12\">4</tspan><tspan dy=\"-3.12\"> </tspan>[Fe(CN)<tspan font-size=\"9\" dy=\"3.12\">6</tspan><tspan dy=\"-3.12\"> </tspan>]</text><text x=\"60\" y=\"154\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">side 'x'</text><text x=\"240\" y=\"110\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">0.1 M, 1 L</text><text x=\"240\" y=\"132\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">FeCl<tspan font-size=\"9\" dy=\"3.12\">3</tspan><tspan dy=\"-3.12\"> </tspan></text><text x=\"240\" y=\"154\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">side 'y'</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "molar-mass-from-osmotic-pressure",
+   "format": "numerical",
+   "question": "$20$ g hemoglobin in a $1$ L aqueous solution (A) at $300$ K is separated from pure water by semi permeable membrane. At equilibrium the height of solution in a tube dipped in a solution (A) is found to be $80.0$ mm higher than the tube dipped in water.\n\nThe molar mass of hemoglobin is ________ $\\mathrm{kg\\,mol^{-1}}$. (Nearest integer)\n\n(Given: $g=10\\ \\mathrm{m\\,s^{-2}}$, $R=8.3\\ \\mathrm{kPa\\,dm^3\\,K^{-1}\\,mol^{-1}}$, density of solution $=1000\\ \\mathrm{kg\\,m^{-3}}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 62,
+    "text": "62"
+   },
+   "answer_source": "official",
+   "solution": "**The liquid column measures the osmotic pressure.**\n\nAt equilibrium the extra height of the solution column exerts exactly the osmotic pressure:\n\n$$\\pi=\\rho gh=1000\\times10\\times\\left(80.0\\times10^{-3}\\right)=800\\ \\mathrm{Pa}=0.8\\ \\mathrm{kPa}.$$\n\nThe conversion to kPa matters, because $R$ is given in $\\mathrm{kPa\\,dm^3\\,K^{-1}\\,mol^{-1}}$.\n\n**Moles of hemoglobin.**\n\n$$\\pi=\\frac{n}{V}RT\\quad\\Longrightarrow\\quad n=\\frac{\\pi V}{RT}=\\frac{0.8\\times1}{8.3\\times300}=\\frac{0.8}{2490}=3.213\\times10^{-4}\\ \\mathrm{mol}.$$\n\n**Molar mass.**\n\n$$M=\\frac{w}{n}=\\frac{20\\ \\mathrm g}{3.213\\times10^{-4}\\ \\mathrm{mol}}=6.22\\times10^{4}\\ \\mathrm{g\\,mol^{-1}}.$$\n\nThe answer is asked in $\\mathrm{kg\\,mol^{-1}}$:\n\n$$M=62.2\\ \\mathrm{kg\\,mol^{-1}}\\approx62.$$\n\nThis is close to the real value for haemoglobin, about $64.5\\ \\mathrm{kg\\,mol^{-1}}$ — osmotic pressure is the only colligative property sensitive enough to measure a molar mass this large.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q55",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "comparing-tonicity-across-a-membrane",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** $\\mathrm{H_2O}$ molecules move from the chamber 1 to chamber 2.\n\n**Statement II:** The osmotic pressure of a solution prepared by dissolving $50$ mg of potassium sulphate (molar mass $=174$ g/mol) in $2$ L of water (at $27\\,^\\circ$C) is $0.0107$ bar. (Given: $R=0.083\\ \\mathrm{dm^3\\,bar\\,K^{-1}\\,mol^{-1}}$ and assume complete dissociation of electrolyte)\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — which way does water go?**\n\nGlucose has molar mass $180\\ \\mathrm{g\\,mol^{-1}}$ and does not dissociate, so $i=1$ on both sides.\n\nChamber 1: $\\dfrac{18}{180}=0.1$ mol in $0.100$ L $\\Rightarrow C_1=1.0$ M.\n\nChamber 2: $\\dfrac{30}{180}=0.1\\overline{6}$ mol in $0.250$ L $\\Rightarrow C_2=0.667$ M.\n\nChamber 1 is the **more** concentrated side, so solvent flows **into** it: water moves from chamber 2 to chamber 1, not the other way. **Statement I is false.**\n\nThe larger mass of glucose in chamber 2 is the distraction — what matters is moles per litre.\n\n**Statement II — check the number.**\n\n$$n=\\frac{50\\times10^{-3}}{174}=2.874\\times10^{-4}\\ \\mathrm{mol},\\qquad C=\\frac{2.874\\times10^{-4}}{2}=1.437\\times10^{-4}\\ \\mathrm M.$$\n\n$\\mathrm{K_2SO_4\\to2K^++SO_4^{2-}}$ gives $i=3$, and $T=300$ K:\n\n$$\\pi=iCRT=3\\times1.437\\times10^{-4}\\times0.083\\times300=3\\times3.578\\times10^{-3}=0.0107\\ \\text{bar}.$$\n\nThe quoted value is right. **Statement II is true.**\n\nStatement I is false but Statement II is true.",
+   "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 30 30 L 170 30 L 170 175 L 30 175 Z\"/><path d=\"M 216 30 L 386 30 L 386 175 L 216 175 Z\"/><path d=\"M 180 30 L 206 30 L 206 175 L 180 175 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M 30 56 L 170 56\"/><path d=\"M 216 56 L 386 56\"/><text x=\"100\" y=\"43\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Chamber 1</text><text x=\"301\" y=\"43\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Chamber 2</text><text x=\"42\" y=\"82\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">18 g glucose</text><text x=\"42\" y=\"104\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">in 100 mL</text><text x=\"42\" y=\"126\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">aqueous solution</text><text x=\"228\" y=\"82\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">30 g glucose</text><text x=\"228\" y=\"104\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">in 250 mL</text><text x=\"228\" y=\"126\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">aqueous solution</text><text x=\"193\" y=\"191\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">semi-permeable membrane</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

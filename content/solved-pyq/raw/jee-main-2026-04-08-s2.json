@@ -1637,22 +1637,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "deviation-from-raoults-law",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\nGiven: Molar mass of C, H, O, Cl are $12$, $1$, $16$ and $35.5\\ \\mathrm{g\\,mol^{-1}}$, respectively\n\n**Statement I:** In $30\\%$ (w/w) solution of methanol in $\\mathrm{CCl_4}$ (at $T$ K), the mole fraction of $\\mathrm{CCl_4}$ is equal to $0.33$.\n\n**Statement II:** Mixture of methanol and $\\mathrm{CCl_4}$ shows positive deviation from Raoult's law.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I — check the mole fraction.**\n\nTake $100$ g of solution: $30$ g methanol and $70$ g $\\mathrm{CCl_4}$.\n\n$$M_{\\mathrm{CH_3OH}}=12+4(1)+16=32,\\qquad M_{\\mathrm{CCl_4}}=12+4(35.5)=154.$$\n\n$$n_{\\mathrm{CH_3OH}}=\\frac{30}{32}=0.9375,\\qquad n_{\\mathrm{CCl_4}}=\\frac{70}{154}=0.4545.$$\n\n$$x_{\\mathrm{CCl_4}}=\\frac{0.4545}{0.9375+0.4545}=\\frac{0.4545}{1.3920}=0.327\\approx0.33.$$\n\n**Statement I is true.**\n\n**Statement II — the deviation.**\n\nPure methanol is extensively hydrogen bonded. Adding $\\mathrm{CCl_4}$, which cannot hydrogen bond, pushes between the methanol molecules and **breaks** those hydrogen bonds. The new methanol–$\\mathrm{CCl_4}$ interactions are weaker than the methanol–methanol ones they replace, so molecules escape into the vapour more easily than Raoult's law predicts.\n\nThat is a **positive** deviation, with $\\Delta H_{\\text{mix}}>0$ and $\\Delta V_{\\text{mix}}>0$. **Statement II is true.**\n\nBoth statements are true.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q53",
@@ -1700,22 +1705,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "comparing-kf-and-kb",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following statements are **not correct**?\n\nA. For water, magnitude of $K_b$ is more than the magnitude of $K_f$.\n\nB. The elevation in boiling point of water when a non-volatile solute is added to it is larger in magnitude than its depression in freezing point.\n\nC. Osmotic pressure measurement is preferred over any other colligative property to determine molar mass of proteins and polymers.\n\nD. The dimerised form of benzoic acid in benzene is the structure drawn below, with a single hydrogen bond joining the two molecules.\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A and B only",
+    "A and D only",
+    "A, B and D only",
+    "A, C and D only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A, B and D only"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**A — compare $K_b$ and $K_f$ for water.**\n\n$$K_f=1.86\\ \\mathrm{K\\,kg\\,mol^{-1}},\\qquad K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}.$$\n\n$K_f$ is the larger by more than a factor of three, so the claim that $K_b>K_f$ is wrong. **A is not correct.**\n\n**B — compare the two effects for one solution.**\n\nBoth follow $\\Delta T=K\\,m$ with the **same** molality, so the one with the bigger constant wins:\n\n$$\\Delta T_f=1.86\\,m>\\Delta T_b=0.52\\,m.$$\n\nThe depression in freezing point is the larger, so B has it backwards. **B is not correct.**\n\n**C — molar masses of proteins.**\n\nProteins have enormous molar masses, so their solutions are extremely dilute and the freezing and boiling point changes are far too small to measure reliably. Osmotic pressure is measurable at these concentrations and is used at room temperature, which also avoids denaturing the protein. **C is correct**, so it is not part of the answer.\n\n**D — the benzoic acid dimer.**\n\nBenzoic acid does dimerise in benzene, which is why its van't Hoff factor there is about $0.5$. But the dimer is held together by **two** hydrogen bonds, not one: each $\\mathrm{O{-}H}$ donates to the carbonyl oxygen of the other molecule, closing an eight-membered ring. The structure drawn shows a single hydrogen bond and so does not represent the dimer. **D is not correct.**\n\nThe statements that are not correct are **A, B and D**.",
+   "svg": "<svg viewBox=\"0 0 420 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 74 78 L 100 78\"/><path d=\"M 105 62 L 105 48\"/><path d=\"M 111 62 L 111 48\"/><path d=\"M 120 78 L 142 78\"/><path d=\"M 182 78 L 238 78\" stroke-dasharray=\"2 5\"/><path d=\"M 258 74 L 276 74\"/><path d=\"M 258 82 L 276 82\"/><path d=\"M 290 62 L 290 48\"/><path d=\"M 300 78 L 322 78\"/><text x=\"50\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">6</tspan><tspan dy=\"-3.38\"> </tspan>H<tspan font-size=\"10\" dy=\"3.38\">5</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"108\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"108\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"160\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"248\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"290\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"290\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"348\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">6</tspan><tspan dy=\"-3.38\"> </tspan>H<tspan font-size=\"10\" dy=\"3.38\">5</tspan><tspan dy=\"-3.38\"> </tspan></text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q55",

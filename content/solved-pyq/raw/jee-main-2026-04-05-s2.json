@@ -2295,11 +2295,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "molar-mass-from-osmotic-pressure",
    "format": "numerical",
-   "question": "",
+   "question": "$20$ g hemoglobin in a $1$ L aqueous solution (A) at $300$ K is separated from pure water by semi permeable membrane. At equilibrium the height of solution in a tube dipped in a solution (A) is found to be $80.0$ mm higher than the tube dipped in water.\n\nThe molar mass of hemoglobin is ________ $\\mathrm{kg\\,mol^{-1}}$. (Nearest integer)\n\n(Given: $g=10\\ \\mathrm{m\\,s^{-2}}$, $R=8.3\\ \\mathrm{kPa\\,dm^3\\,K^{-1}\\,mol^{-1}}$, density of solution $=1000\\ \\mathrm{kg\\,m^{-3}}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2307,10 +2307,10 @@
     "text": "62"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The liquid column measures the osmotic pressure.**\n\nAt equilibrium the extra height of the solution column exerts exactly the osmotic pressure:\n\n$$\\pi=\\rho gh=1000\\times10\\times\\left(80.0\\times10^{-3}\\right)=800\\ \\mathrm{Pa}=0.8\\ \\mathrm{kPa}.$$\n\nThe conversion to kPa matters, because $R$ is given in $\\mathrm{kPa\\,dm^3\\,K^{-1}\\,mol^{-1}}$.\n\n**Moles of hemoglobin.**\n\n$$\\pi=\\frac{n}{V}RT\\quad\\Longrightarrow\\quad n=\\frac{\\pi V}{RT}=\\frac{0.8\\times1}{8.3\\times300}=\\frac{0.8}{2490}=3.213\\times10^{-4}\\ \\mathrm{mol}.$$\n\n**Molar mass.**\n\n$$M=\\frac{w}{n}=\\frac{20\\ \\mathrm g}{3.213\\times10^{-4}\\ \\mathrm{mol}}=6.22\\times10^{4}\\ \\mathrm{g\\,mol^{-1}}.$$\n\nThe answer is asked in $\\mathrm{kg\\,mol^{-1}}$:\n\n$$M=62.2\\ \\mathrm{kg\\,mol^{-1}}\\approx62.$$\n\nThis is close to the real value for haemoglobin, about $64.5\\ \\mathrm{kg\\,mol^{-1}}$ — osmotic pressure is the only colligative property sensitive enough to measure a molar mass this large.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q74",

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 421,
+   "count": 431,
    "years": [
     2026
    ],
@@ -859,7 +859,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 149,
+     "count": 159,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -1004,6 +1004,84 @@
             {
              "id": "bomb-calorimeter-internal-energy-to-enthalpy",
              "name": "From bomb calorimeter heat to enthalpy",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.solutions",
+         "slug": "solutions",
+         "fullSlug": "che-solutions",
+         "name": "Solutions & Colligative Properties",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "che.solutions.osmotic-pressure",
+           "slug": "osmotic-pressure",
+           "name": "Osmotic pressure",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "osmotic-pressure-on-mixing-two-solutions",
+             "name": "Osmotic pressure on mixing two solutions",
+             "count": 1
+            },
+            {
+             "id": "molar-mass-from-osmotic-pressure",
+             "name": "Molar mass from osmotic pressure",
+             "count": 1
+            },
+            {
+             "id": "comparing-tonicity-across-a-membrane",
+             "name": "Comparing tonicity across a membrane",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.solutions.concentration-and-raoults-law",
+           "slug": "concentration-and-raoults-law",
+           "name": "Concentration terms and Raoult's law",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "mole-fraction-from-a-weight-percentage",
+             "name": "Mole fraction from a weight percentage",
+             "count": 1
+            },
+            {
+             "id": "vapour-pressure-from-raoults-law",
+             "name": "Vapour pressure of a solution from Raoult's law",
+             "count": 1
+            },
+            {
+             "id": "deviation-from-raoults-law",
+             "name": "Judging deviation from Raoult's law",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.solutions.freezing-and-boiling-point",
+           "slug": "freezing-and-boiling-point",
+           "name": "Freezing point depression and boiling point elevation",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "van-t-hoff-factor-and-dissociation",
+             "name": "Van't Hoff factor and the degree of dissociation",
+             "count": 1
+            },
+            {
+             "id": "combining-two-colligative-properties",
+             "name": "Combining two colligative properties",
+             "count": 1
+            },
+            {
+             "id": "comparing-kf-and-kb",
+             "name": "Comparing the freezing and boiling constants",
              "count": 1
             }
            ]
@@ -2907,10 +2985,10 @@
   }
  },
  "totals": {
-  "published": 421,
+  "published": 431,
   "held": 2,
-  "notTranscribed": 252,
-  "subtopics": 135,
-  "patterns": 287
+  "notTranscribed": 242,
+  "subtopics": 138,
+  "patterns": 296
  }
 }

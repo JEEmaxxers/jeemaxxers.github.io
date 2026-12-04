@@ -1724,22 +1724,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "van-t-hoff-factor-and-dissociation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$19.5$ g of fluoro acetic acid (molar mass $=78\\ \\mathrm{g\\,mol^{-1}}$) is dissolved in $500$ g of water at $298$ K. The depression in the freezing point of water was $1\\,^\\circ$C. What is $K_a$ of fluoro acetic acid?\n\n(For water, $K_f=1.86\\ \\mathrm{K\\,kg\\,mol^{-1}}$). Assume molarity and molality to have same values.",
+   "options": [
+    "$10^{-6}$",
+    "$4\\times10^{-4}$",
+    "$3\\times10^{-5}$",
+    "$3\\times10^{-3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$3\\times10^{-3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Molality.**\n\n$$n=\\frac{19.5}{78}=0.25\\ \\mathrm{mol},\\qquad m=\\frac{0.25}{0.5\\ \\mathrm{kg}}=0.5\\ \\mathrm{mol\\,kg^{-1}}.$$\n\n**Van't Hoff factor from the freezing point.**\n\n$$\\Delta T_f=i\\,K_f\\,m\\quad\\Longrightarrow\\quad 1=i\\times1.86\\times0.5=0.93\\,i,$$\n\n$$i=\\frac{1}{0.93}=1.0753.$$\n\n**Degree of dissociation.**\n\nFluoroacetic acid is monobasic, $\\mathrm{FCH_2COOH\\rightleftharpoons FCH_2COO^-+H^+}$, so one particle becomes $1+\\alpha$:\n\n$$i=1+\\alpha\\quad\\Longrightarrow\\quad\\alpha=0.0753.$$\n\n**Acid dissociation constant.**\n\nWith molarity taken equal to molality, $C=0.5$ M:\n\n$$K_a=\\frac{C\\alpha^{2}}{1-\\alpha}=\\frac{0.5\\times(0.0753)^{2}}{1-0.0753}=\\frac{0.5\\times5.67\\times10^{-3}}{0.9247}.$$\n\n$$K_a=\\frac{2.83\\times10^{-3}}{0.9247}=3.06\\times10^{-3}\\approx3\\times10^{-3}.$$\n\nFluoroacetic acid really is a much stronger acid than acetic acid ($K_a\\approx1.8\\times10^{-5}$) because of the electron-withdrawing fluorine — a useful check that the order of magnitude is sensible.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q56",

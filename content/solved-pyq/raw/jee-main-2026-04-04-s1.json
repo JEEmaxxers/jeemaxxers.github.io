@@ -2373,11 +2373,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "combining-two-colligative-properties",
    "format": "numerical",
-   "question": "",
+   "question": "A non-volatile, non-electrolyte solid solute when dissolved in $40$ g of a solvent, the vapour pressure of the solvent decreased from $760$ mm Hg to $750$ mm Hg. If the same solution boils at $320$ K, then the number of moles of the solvent present in the solution is ________. (Nearest integer)\n\n[Given: boiling point of the pure solvent $=319.5$ K, $K_b$ of the solvent $=0.3\\ \\mathrm{K\\,kg\\,mol^{-1}}$]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2385,10 +2385,10 @@
     "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Moles of solute, from the boiling point.**\n\n$$\\Delta T_b=320-319.5=0.5\\ \\mathrm K=K_b\\,m\\quad\\Longrightarrow\\quad m=\\frac{0.5}{0.3}=\\frac53\\ \\mathrm{mol\\,kg^{-1}}.$$\n\nThe solvent mass is $40$ g $=0.04$ kg, so\n\n$$n_{\\text{solute}}=\\frac53\\times0.04=\\frac{1}{15}\\ \\mathrm{mol}.$$\n\n**Mole fraction of solute, from the vapour pressure.**\n\nFor a non-volatile solute the relative lowering of vapour pressure equals the solute mole fraction:\n\n$$x_{\\text{solute}}=\\frac{P^\\circ-P}{P^\\circ}=\\frac{760-750}{760}=\\frac{10}{760}=\\frac{1}{76}.$$\n\n**Put the two together.**\n\n$$\\frac{n_{\\text{solute}}}{n_{\\text{solute}}+n_{\\text{solvent}}}=\\frac{1}{76}\\quad\\Longrightarrow\\quad n_{\\text{solute}}+n_{\\text{solvent}}=76\\,n_{\\text{solute}},$$\n\n$$n_{\\text{solvent}}=75\\,n_{\\text{solute}}=75\\times\\frac{1}{15}=5.$$\n\n$$\\textbf{Answer: }5\\ \\text{moles}.$$\n\nNote the exact relative lowering formula was needed, not the dilute approximation $x\\approx n_{\\text{solute}}/n_{\\text{solvent}}$ — that would have given $n_{\\text{solvent}}=76/15\\approx5.07$, which still rounds to $5$ here but need not in general.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

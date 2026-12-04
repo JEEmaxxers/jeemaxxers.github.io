@@ -1703,22 +1703,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "osmotic-pressure-on-mixing-two-solutions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Solution A is prepared by dissolving $1$ g of a protein (molar mass $=50000\\ \\mathrm{g\\,mol^{-1}}$) in $0.5$ L of water at $300$ K. Its osmotic pressure is $x$ bar. Solution B is made by dissolving $2$ g of same protein in $1$ L of water at $300$ K. Osmotic pressure of solution B is $y$ bar. Entire solution of A is mixed with entire solution of B at same temperature. The osmotic pressure of resultant solution is $z$ bar. $x$, $y$ and $z$ respectively are:\n\n($R=0.083\\ \\mathrm{L\\,bar\\,mol^{-1}\\,K^{-1}}$)",
+   "options": [
+    "$9.96\\times10^{-4};\\ 9.96\\times10^{-4};\\ 9.96\\times10^{-4}$",
+    "$9.96\\times10^{-4};\\ 9.96\\times10^{-4};\\ 19.92\\times10^{-4}$",
+    "$4.98\\times10^{-4};\\ 4.98\\times10^{-4};\\ 9.96\\times10^{-4}$",
+    "$4.98\\times10^{-4};\\ 4.98\\times10^{-4};\\ 4.98\\times10^{-4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$9.96\\times10^{-4};\\ 9.96\\times10^{-4};\\ 9.96\\times10^{-4}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Solution A.**\n\n$$n_A=\\frac{1}{50000}=2\\times10^{-5}\\ \\mathrm{mol},\\qquad C_A=\\frac{2\\times10^{-5}}{0.5}=4\\times10^{-5}\\ \\mathrm M.$$\n\n$$x=C_ART=4\\times10^{-5}\\times0.083\\times300=4\\times10^{-5}\\times24.9=9.96\\times10^{-4}\\ \\text{bar}.$$\n\n**Solution B.**\n\n$$n_B=\\frac{2}{50000}=4\\times10^{-5}\\ \\mathrm{mol},\\qquad C_B=\\frac{4\\times10^{-5}}{1}=4\\times10^{-5}\\ \\mathrm M.$$\n\nThe concentration is the same as A, so\n\n$$y=9.96\\times10^{-4}\\ \\text{bar}.$$\n\n**The mixture.**\n\nAdd the moles and add the volumes:\n\n$$n=2\\times10^{-5}+4\\times10^{-5}=6\\times10^{-5}\\ \\mathrm{mol},\\qquad V=0.5+1=1.5\\ \\mathrm L,$$\n\n$$C=\\frac{6\\times10^{-5}}{1.5}=4\\times10^{-5}\\ \\mathrm M\\quad\\Longrightarrow\\quad z=9.96\\times10^{-4}\\ \\text{bar}.$$\n\nMixing two solutions of equal concentration cannot change the concentration, so all three are the same. Osmotic pressure is not additive — adding $x$ and $y$ to get $z$ is the trap in option 2.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q56",

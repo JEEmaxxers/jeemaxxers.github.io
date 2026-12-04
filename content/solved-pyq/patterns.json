@@ -566,6 +566,57 @@
    "approach_note": "Carius estimation always reduces to one line: the whole of the element sits in the weighed precipitate, so take its mass fraction in the precipitate ($\\mathrm{S}$ in $\\mathrm{BaSO_4}$, $\\mathrm{Br}$ in $\\mathrm{AgBr}$), multiply by the precipitate mass, and divide by the mass of organic compound taken. If an empirical formula is wanted, convert every percentage to moles and scale to the smallest."
   }
  ],
+ "che.solutions.concentration-and-raoults-law": [
+  {
+   "id": "mole-fraction-from-a-weight-percentage",
+   "name": "Mole fraction from a weight percentage",
+   "approach_note": "Take a convenient $100$ g of solution: a $w/w$ percentage then reads straight off as grams. Divide each mass by its molar mass to get moles, and form the required mole fraction. The $100$ g basis is legitimate because mole fraction does not depend on how much solution you took."
+  },
+  {
+   "id": "vapour-pressure-from-raoults-law",
+   "name": "Vapour pressure of a solution from Raoult's law",
+   "approach_note": "For a non-volatile solute only the solvent contributes vapour: $P=x_{\\text{solvent}}P^\\circ$. So the solution's vapour pressure as a fraction of the pure solvent's is just $x_{\\text{solvent}}$, and the relative lowering $\\dfrac{P^\\circ-P}{P^\\circ}$ equals $x_{\\text{solute}}$."
+  },
+  {
+   "id": "deviation-from-raoults-law",
+   "name": "Judging deviation from Raoult's law",
+   "approach_note": "Compare the A–B interaction in the mixture with the A–A and B–B interactions in the pure liquids. Weaker in the mixture — typically because one component's hydrogen bonds get broken up — means the molecules escape more easily, giving a **positive** deviation; stronger new interactions give a negative one."
+  }
+ ],
+ "che.solutions.freezing-and-boiling-point": [
+  {
+   "id": "van-t-hoff-factor-and-dissociation",
+   "name": "Van't Hoff factor and the degree of dissociation",
+   "approach_note": "Get $i$ from the measured colligative effect, $\\Delta T_f=i\\,K_f\\,m$. For a weak monobasic acid $i=1+\\alpha$, so $\\alpha$ follows at once, and then $K_a=\\dfrac{C\\alpha^2}{1-\\alpha}$. Keep $\\alpha$ to several digits — it is small, and rounding it early moves $K_a$ by a whole power of ten."
+  },
+  {
+   "id": "combining-two-colligative-properties",
+   "name": "Combining two colligative properties",
+   "approach_note": "When one solution is described by both a boiling point elevation and a vapour pressure lowering, use the first to get the molality (hence the moles of solute) and the second to get the mole fraction. Setting the two against each other gives whatever was missing — usually the moles of solvent."
+  },
+  {
+   "id": "comparing-kf-and-kb",
+   "name": "Comparing the freezing and boiling constants",
+   "approach_note": "For water $K_f=1.86$ and $K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}$, so $K_f$ is the larger by more than a factor of three. For the same solution that makes the **depression in freezing point** bigger than the elevation in boiling point — the opposite of what the statement form of this question usually asserts."
+  }
+ ],
+ "che.solutions.osmotic-pressure": [
+  {
+   "id": "osmotic-pressure-on-mixing-two-solutions",
+   "name": "Osmotic pressure on mixing two solutions",
+   "approach_note": "$\\pi=\\dfrac{n}{V}RT$ depends only on the concentration, so work in moles and litres. On mixing, add the moles and add the volumes; if the two solutions already had the same concentration, so does the mixture, and all three pressures come out equal."
+  },
+  {
+   "id": "molar-mass-from-osmotic-pressure",
+   "name": "Molar mass from osmotic pressure",
+   "approach_note": "When the osmotic pressure is read as a liquid column, convert it first with $\\pi=\\rho gh$, watching the units ($\\mathrm{Pa}\\to\\mathrm{kPa}$ to match $R$). Then $\\pi=\\dfrac{w}{MV}RT$ gives $M=\\dfrac{wRT}{\\pi V}$. This is the standard route for proteins, whose molar masses are far too large for any other colligative property to measure."
+  },
+  {
+   "id": "comparing-tonicity-across-a-membrane",
+   "name": "Comparing tonicity across a membrane",
+   "approach_note": "Compare the **effective** concentrations $iC$, counting every ion a fully dissociated salt produces. The side with the larger $iC$ is hypertonic and draws solvent across; the other is hypotonic. Reversing that flow needs a pressure on the hypertonic side **greater than** the osmotic pressure difference — not just any pressure."
+  }
+ ],
  "che.thermodynamics.first-law-and-work": [
   {
    "id": "first-law-around-a-cycle",

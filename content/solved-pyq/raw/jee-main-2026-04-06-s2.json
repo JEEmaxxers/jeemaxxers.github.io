@@ -1723,22 +1723,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "comparing-tonicity-across-a-membrane",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** $\\mathrm{H_2O}$ molecules move from the chamber 1 to chamber 2.\n\n**Statement II:** The osmotic pressure of a solution prepared by dissolving $50$ mg of potassium sulphate (molar mass $=174$ g/mol) in $2$ L of water (at $27\\,^\\circ$C) is $0.0107$ bar. (Given: $R=0.083\\ \\mathrm{dm^3\\,bar\\,K^{-1}\\,mol^{-1}}$ and assume complete dissociation of electrolyte)\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Statement I — which way does water go?**\n\nGlucose has molar mass $180\\ \\mathrm{g\\,mol^{-1}}$ and does not dissociate, so $i=1$ on both sides.\n\nChamber 1: $\\dfrac{18}{180}=0.1$ mol in $0.100$ L $\\Rightarrow C_1=1.0$ M.\n\nChamber 2: $\\dfrac{30}{180}=0.1\\overline{6}$ mol in $0.250$ L $\\Rightarrow C_2=0.667$ M.\n\nChamber 1 is the **more** concentrated side, so solvent flows **into** it: water moves from chamber 2 to chamber 1, not the other way. **Statement I is false.**\n\nThe larger mass of glucose in chamber 2 is the distraction — what matters is moles per litre.\n\n**Statement II — check the number.**\n\n$$n=\\frac{50\\times10^{-3}}{174}=2.874\\times10^{-4}\\ \\mathrm{mol},\\qquad C=\\frac{2.874\\times10^{-4}}{2}=1.437\\times10^{-4}\\ \\mathrm M.$$\n\n$\\mathrm{K_2SO_4\\to2K^++SO_4^{2-}}$ gives $i=3$, and $T=300$ K:\n\n$$\\pi=iCRT=3\\times1.437\\times10^{-4}\\times0.083\\times300=3\\times3.578\\times10^{-3}=0.0107\\ \\text{bar}.$$\n\nThe quoted value is right. **Statement II is true.**\n\nStatement I is false but Statement II is true.",
+   "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 30 30 L 170 30 L 170 175 L 30 175 Z\"/><path d=\"M 216 30 L 386 30 L 386 175 L 216 175 Z\"/><path d=\"M 180 30 L 206 30 L 206 175 L 180 175 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M 30 56 L 170 56\"/><path d=\"M 216 56 L 386 56\"/><text x=\"100\" y=\"43\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Chamber 1</text><text x=\"301\" y=\"43\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Chamber 2</text><text x=\"42\" y=\"82\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">18 g glucose</text><text x=\"42\" y=\"104\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">in 100 mL</text><text x=\"42\" y=\"126\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">aqueous solution</text><text x=\"228\" y=\"82\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">30 g glucose</text><text x=\"228\" y=\"104\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">in 250 mL</text><text x=\"228\" y=\"126\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">aqueous solution</text><text x=\"193\" y=\"191\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">semi-permeable membrane</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q56",

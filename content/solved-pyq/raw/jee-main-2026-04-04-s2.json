@@ -1710,22 +1710,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.osmotic-pressure",
+   "pattern_id": "comparing-tonicity-across-a-membrane",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "At $27\\,^\\circ$C, $0.1$ M, $1$ L $\\mathrm{K_4[Fe(CN)_6]}$ aqueous solution and $0.1$ M, $1$ L $\\mathrm{FeCl_3}$ aqueous solution are placed in a container separated by a semi permeable membrane AB. Assume complete dissociation of both the solutes. Which of the following statement is *correct*?",
+   "options": [
+    "Blue color is formed on both sides.",
+    "Ionic solutes in aqueous solution can pass through semi-permeable membrane.",
+    "Solution on side 'y' is hypotonic.",
+    "To cause the reverse flow of solvent during osmosis, external pressure (any value) should be applied to side 'x'."
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Solution on side 'y' is hypotonic."
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Work out the effective concentration on each side.**\n\nOsmosis responds to the **total particle** concentration, so multiply by the van't Hoff factor.\n\nSide $x$: $\\mathrm{K_4[Fe(CN)_6]\\to4K^++[Fe(CN)_6]^{4-}}$, five ions, $i=5$:\n\n$$iC=5\\times0.1=0.5\\ \\mathrm M.$$\n\nSide $y$: $\\mathrm{FeCl_3\\to Fe^{3+}+3Cl^-}$, four ions, $i=4$:\n\n$$iC=4\\times0.1=0.4\\ \\mathrm M.$$\n\n**Compare.**\n\n$0.5>0.4$, so side $x$ is **hypertonic** and side $y$ is **hypotonic**. Water will flow from $y$ to $x$. Option 3 says exactly this — **correct**.\n\n**Why the others fail.**\n\n*Option 1:* Prussian blue needs $\\mathrm{Fe^{3+}}$ and $\\mathrm{[Fe(CN)_6]^{4-}}$ to meet. A semi-permeable membrane passes only solvent, so the ions never mix and no blue colour forms anywhere.\n\n*Option 2:* That is precisely what a semi-permeable membrane does **not** allow — only solvent molecules cross.\n\n*Option 4:* Reverse osmosis does require the pressure on the hypertonic side $x$, but it must **exceed** the osmotic pressure difference. \"Any value\" is wrong; a small pressure merely slows the natural flow.",
+   "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 40 40 L 40 175 L 380 175 L 380 40\"/><path d=\"M 40 88 L 380 88\" stroke-dasharray=\"6 5\"/><path d=\"M 210 30 L 210 186\" stroke-dasharray=\"4 5\"/><text x=\"210\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"60\" y=\"110\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">0.1 M, 1 L</text><text x=\"60\" y=\"132\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">K<tspan font-size=\"9\" dy=\"3.12\">4</tspan><tspan dy=\"-3.12\"> </tspan>[Fe(CN)<tspan font-size=\"9\" dy=\"3.12\">6</tspan><tspan dy=\"-3.12\"> </tspan>]</text><text x=\"60\" y=\"154\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">side 'x'</text><text x=\"240\" y=\"110\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">0.1 M, 1 L</text><text x=\"240\" y=\"132\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">FeCl<tspan font-size=\"9\" dy=\"3.12\">3</tspan><tspan dy=\"-3.12\"> </tspan></text><text x=\"240\" y=\"154\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">side 'y'</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q55",

@@ -1678,22 +1678,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "mole-fraction-from-a-weight-percentage",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "What is the mole fraction of water in $10\\%$ by weight (w/w) of aqueous urea solution?\n\n[Given: Molar mass of H, O, C and N are $1$, $16$, $12$ and $14\\ \\mathrm{g\\,mol^{-1}}$ respectively.]",
+   "options": [
+    "$0.825$",
+    "$0.032$",
+    "$0.867$",
+    "$0.967$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$0.967$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Take $100$ g of solution.**\n\nA $10\\%$ $w/w$ solution then contains $10$ g of urea and $90$ g of water.\n\n**Molar mass of urea, $\\mathrm{NH_2CONH_2}$.**\n\n$$M=2(14)+4(1)+12+16=28+4+28=60\\ \\mathrm{g\\,mol^{-1}}.$$\n\n**Moles of each.**\n\n$$n_{\\text{urea}}=\\frac{10}{60}=0.1667\\ \\mathrm{mol},\\qquad n_{\\text{water}}=\\frac{90}{18}=5\\ \\mathrm{mol}.$$\n\n**Mole fraction of water.**\n\n$$x_{\\text{water}}=\\frac{5}{5+0.1667}=\\frac{5}{5.1667}=0.9677\\approx0.967.$$\n\nOption 2, $0.032$, is the mole fraction of the **urea** — read the question's wording carefully before picking.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q55",
