@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.goc",
+ "chapterSlug": "goc",
+ "chapterFullSlug": "che-goc",
+ "chapterName": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.goc.reaction-types-and-mechanisms",
+ "subtopicSlug": "reaction-types-and-mechanisms",
+ "subtopicName": "Classifying organic reactions",
+ "patterns": [
+  {
+   "id": "name-reaction-to-mechanism-match",
+   "name": "Matching a named reaction to its mechanism",
+   "approach_note": "For each reaction ask two questions: does the attacking species bring electrons (nucleophile), want them (electrophile) or is it a radical, and does the substrate end up substituted or added to. Those two answers name the mechanism.",
+   "count": 1
+  },
+  {
+   "id": "spotting-a-rearrangement",
+   "name": "Spotting a rearrangement in the product",
+   "approach_note": "Draw the first carbocation the reagents can give, then compare its skeleton with the product's. If the product's carbon framework or the position of the charge has moved, a hydride or alkyl shift happened; if the first cation is already tertiary and the skeleton is unchanged, it did not.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.reaction-types-and-mechanisms",
+   "pattern_id": "name-reaction-to-mechanism-match",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| | List-I — Reaction | | List-II — Mechanism |\n|---|---|---|---|\n| A. | Williamson Synthesis | I. | Electrophilic addition |\n| B. | Friedel Craft Reaction | II. | Free radical substitution |\n| C. | Bromination of vinyl benzene | III. | Nucleophilic substitution |\n| D. | Chlorination of toluene in light | IV. | Electrophilic substitution |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-I, C-II, D-IV",
+    "A-III, B-IV, C-II, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-I, B-III, C-IV, D-II"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A-III, B-IV, C-I, D-II"
+   },
+   "answer_source": "official",
+   "solution": "For each reaction ask two questions — what attacks, and is something replaced or added?\n\n**A. Williamson synthesis.** An alkoxide attacks an alkyl halide and displaces the halide:\n\n$$\\mathrm{R{-}O^-} + \\mathrm{R'{-}X} \\longrightarrow \\mathrm{R{-}O{-}R'} + \\mathrm{X^-}$$\n\nThe alkoxide brings electrons, so it is a nucleophile, and a leaving group departs. → **III, nucleophilic substitution** ($S_N2$).\n\n**B. Friedel–Crafts reaction.** $\\mathrm{AlCl_3}$ generates $\\mathrm{R^+}$ or $\\mathrm{RCO^+}$, which the benzene $\\pi$ cloud attacks; a ring hydrogen is then lost and the aromatic ring is restored. An electrophile replaces an H. → **IV, electrophilic substitution**.\n\n**C. Bromination of vinyl benzene.** The reactive site here is the side-chain $\\mathrm{C}{=}\\mathrm{C}$, not the ring. $\\mathrm{Br_2}$ adds across the double bond through a bromonium ion to give the vicinal dibromide — nothing is replaced, the two bromines are simply added. → **I, electrophilic addition**.\n\n**D. Chlorination of toluene in light.** Light homolyses $\\mathrm{Cl_2}$ into chlorine radicals. These abstract a benzylic hydrogen (the resulting benzyl radical is resonance stabilised), giving $\\mathrm{C_6H_5CH_2Cl}$. A hydrogen is replaced, and the chain carriers are radicals. → **II, free radical substitution**.\n\nSo A-III, B-IV, C-I, D-II.\n\n**Answer: option 3.**\n\n**The deciding pair.** C and D are the two that separate the options. Both involve toluene-like substrates and a halogen, but the *conditions* tell them apart: light (or peroxides, or heat) means radicals and the side chain; a Lewis acid means an electrophile and the ring.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.reaction-types-and-mechanisms",
+   "pattern_id": "spotting-a-rearrangement",
+   "format": "single",
+   "question": "The major product of which of the following reaction is **not** obtained by rearrangement reaction ?\n\n*(In the paper each option is drawn as a reaction scheme; they are retyped here as condensed formulae.)*",
+   "options": [
+    "Benzene $+\\ \\mathrm{CH_3CH_2CH_2Cl}$, anhydrous $\\mathrm{AlCl_3}$ $\\rightarrow$ isopropylbenzene",
+    "$(\\mathrm{CH_3})_3\\mathrm{C}-\\mathrm{OH}$, $\\mathrm{H_3O^+}$ $\\rightarrow$ $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH_2}$",
+    "$\\mathrm{CH_3(CH_2)_4CH_3}$, anhydrous $\\mathrm{AlCl_3}/\\mathrm{HCl}$ $\\rightarrow$ $\\mathrm{CH_3}-\\mathrm{CH(CH_3)}-(\\mathrm{CH_2})_2\\mathrm{CH_3}$",
+    "$(\\mathrm{CH_3})_3\\mathrm{C}-\\mathrm{CH_2}-\\mathrm{OH}$, $\\mathrm{H_3O^+}$ $\\rightarrow$ $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH}-\\mathrm{CH_3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$(\\mathrm{CH_3})_3\\mathrm{C}-\\mathrm{OH}$, $\\mathrm{H_3O^+}$ $\\rightarrow$ $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH_2}$"
+   },
+   "answer_source": "official",
+   "solution": "The test in every case is the same: draw the **first** carbocation the reagents can produce, then ask whether the stated product can come from it without moving a group.\n\n**Option 1 — Friedel–Crafts alkylation with 1-chloropropane.**\n\n$\\mathrm{AlCl_3}$ pulls off the chloride to give the *primary* propyl cation $\\mathrm{CH_3CH_2CH_2^+}$. Primary cations are far too unstable to survive, so a **hydride shift** converts it to the secondary isopropyl cation, which then attacks benzene:\n\n$$\\mathrm{CH_3CH_2CH_2^+} \\;\\xrightarrow{\\;\\text{1,2-H shift}\\;}\\; (\\mathrm{CH_3})_2\\mathrm{CH^+}$$\n\nThat is why the product is isopropylbenzene (cumene) and not $n$-propylbenzene. **Rearrangement.**\n\n**Option 2 — dehydration of tert-butyl alcohol.**\n\nProtonate the $\\mathrm{OH}$, lose water, and the cation formed is already **tertiary**:\n\n$$(\\mathrm{CH_3})_3\\mathrm{C}{-}\\mathrm{OH_2^+} \\;\\longrightarrow\\; (\\mathrm{CH_3})_3\\mathrm{C^+} \\;\\xrightarrow{-\\mathrm{H^+}}\\; (\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH_2}$$\n\nThere is nothing to gain by shifting anything — a hydride or methyl shift would only produce another tertiary or a worse cation. The product follows by straightforward $E1$ loss of a $\\beta$-proton. **No rearrangement.**\n\n**Option 3 — isomerisation of $n$-hexane.**\n\n$\\mathrm{AlCl_3}/\\mathrm{HCl}$ converts the straight chain into 2-methylpentane. The carbon skeleton itself is different in the product, which is rearrangement in its most literal form. **Rearrangement.**\n\n**Option 4 — dehydration of neopentyl alcohol.**\n\nLoss of water would give the *primary* neopentyl cation. A **1,2-methyl shift** turns it into the tertiary cation, which then eliminates:\n\n$$(\\mathrm{CH_3})_3\\mathrm{C}{-}\\mathrm{CH_2^+} \\;\\xrightarrow{\\;\\text{1,2-Me shift}\\;}\\; (\\mathrm{CH_3})_2\\overset{+}{\\mathrm{C}}{-}\\mathrm{CH_2CH_3} \\;\\xrightarrow{-\\mathrm{H^+}}\\; (\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH}{-}\\mathrm{CH_3}$$\n\nThe product has a different skeleton from the starting alcohol. **Rearrangement.**\n\n**Answer: option 2.**\n\n**The quick check.** A rearrangement is needed whenever the first cation is primary (options 1 and 4) or whenever the product's skeleton differs from the substrate's (option 3). Option 2 fails both tests, so it is the one that proceeds without any shift.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1964,22 +1964,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "inductive-strength-order",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Increasing order of electron withdrawing power of following functional groups is:\n\n- a. $-\\mathrm{CN}$\n- b. $-\\mathrm{COOH}$\n- c. $-\\mathrm{NO_2}$\n- d. $-\\mathrm{I}$",
+   "options": [
+    "$c < b < d < a$",
+    "$c < a < b < d$",
+    "$d < b < a < c$",
+    "$a < b < c < d$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$d < b < a < c$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — rank the four groups by $-I$ strength.**\n\n- $-\\mathrm{NO_2}$ (**c**) is the strongest. Its nitrogen carries a full formal positive charge, which drags electron density along the $\\sigma$ bond hard, and it is a strong $-R$ acceptor on top of that.\n- $-\\mathrm{CN}$ (**a**) comes next. The carbon is $sp$ hybridised, so it holds its bonding electrons unusually close, and the nitrogen is very electronegative. Strong, but there is no formal positive charge to match the nitro group.\n- $-\\mathrm{COOH}$ (**b**) is weaker again. The carbonyl carbon is only $sp^2$, so it is less electronegative than the $sp$ carbon of a nitrile.\n- $-\\mathrm{I}$ (**d**) is the weakest. Iodine is the least electronegative halogen, and its orbitals are so large and diffuse that it overlaps poorly with carbon.\n\n**Step 2 — write the order the question asks for.**\n\nDecreasing power is\n\n$$\\mathrm{NO_2} > \\mathrm{CN} > \\mathrm{COOH} > \\mathrm{I}, \\qquad \\text{i.e.}\\quad c > a > b > d$$\n\nThe question asks for **increasing** power, so reverse it:\n\n$$d < b < a < c$$\n\n**Answer: option 3.**\n\n**Worth remembering.** The two easy places to slip are reading \"increasing\" as \"decreasing\" — option 2 is the reversal trap — and ranking $-\\mathrm{I}$ high because iodine *looks* like a strong halogen. Among the halogens the $-I$ effect runs $\\mathrm{F} > \\mathrm{Cl} > \\mathrm{Br} > \\mathrm{I}$, so iodine is the bottom of the bottom.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q64",

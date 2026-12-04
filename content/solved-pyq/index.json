@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 310,
+   "count": 320,
    "years": [
     2026
    ],
@@ -458,7 +458,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 117,
+     "count": 127,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -1063,6 +1063,92 @@
             {
              "id": "rf-after-a-change-in-polarity",
              "name": "R_f after a change in polarity",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.goc",
+         "slug": "goc",
+         "fullSlug": "che-goc",
+         "name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "che.goc.electronic-effects",
+           "slug": "electronic-effects",
+           "name": "Inductive and resonance effects",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "inductive-strength-order",
+             "name": "Ranking groups by electron-withdrawing power",
+             "count": 1
+            },
+            {
+             "id": "stabilising-a-charge-by-r-effect",
+             "name": "Which group stabilises which charge",
+             "count": 1
+            },
+            {
+             "id": "bond-length-from-delocalisation",
+             "name": "Bond length from delocalisation",
+             "count": 2
+            },
+            {
+             "id": "carbanion-stability-from-induction",
+             "name": "Stability of alkyl carbanions",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.goc.reaction-types-and-mechanisms",
+           "slug": "reaction-types-and-mechanisms",
+           "name": "Classifying organic reactions",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "name-reaction-to-mechanism-match",
+             "name": "Matching a named reaction to its mechanism",
+             "count": 1
+            },
+            {
+             "id": "spotting-a-rearrangement",
+             "name": "Spotting a rearrangement in the product",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.goc.nomenclature-and-priority",
+           "slug": "nomenclature-and-priority",
+           "name": "IUPAC nomenclature and group priority",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "functional-group-seniority-order",
+             "name": "Seniority order of functional groups",
+             "count": 1
+            },
+            {
+             "id": "structure-from-formula-and-carbon-count",
+             "name": "Naming an isomer from molar mass and carbon types",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.goc.acidity-and-basicity-orders",
+           "slug": "acidity-and-basicity-orders",
+           "name": "Acidity and basicity orders",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "acidity-order-of-phenols-and-acids",
+             "name": "Acidity order across acids and phenols",
              "count": 1
             }
            ]
@@ -2053,10 +2139,10 @@
   }
  },
  "totals": {
-  "published": 310,
-  "held": 1,
-  "notTranscribed": 364,
-  "subtopics": 100,
-  "patterns": 193
+  "published": 320,
+  "held": 2,
+  "notTranscribed": 353,
+  "subtopics": 104,
+  "patterns": 202
  }
 }

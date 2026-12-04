@@ -1,0 +1,215 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.goc",
+ "chapterSlug": "goc",
+ "chapterFullSlug": "che-goc",
+ "chapterName": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.goc.electronic-effects",
+ "subtopicSlug": "electronic-effects",
+ "subtopicName": "Inductive and resonance effects",
+ "patterns": [
+  {
+   "id": "inductive-strength-order",
+   "name": "Ranking groups by electron-withdrawing power",
+   "approach_note": "A list of substituents with \"increasing/decreasing $-I$ power\". Rank by how hard the group pulls electron density: a group with a formal positive charge on its first atom ($\\mathrm{NO_2}$) beats a neutral but highly electronegative one ($\\mathrm{CN}$, $\\mathrm{COOH}$), and the halogens sit lowest, weakening down the group.",
+   "count": 1
+  },
+  {
+   "id": "stabilising-a-charge-by-r-effect",
+   "name": "Which group stabilises which charge",
+   "approach_note": "A cation or anion sits next to a ring carrying $\\mathrm{OCH_3}$, $\\mathrm{NH_2}$, $\\mathrm{NO_2}$ or $\\mathrm{CN}$. Match the charge to the effect: a $+R$ donor pushes electron density in and stabilises a **positive** charge; a $-R$ acceptor pulls it away and stabilises a **negative** charge.",
+   "count": 1
+  },
+  {
+   "id": "bond-length-from-delocalisation",
+   "name": "Bond length from delocalisation",
+   "approach_note": "Compare a bond across several species. More delocalisation means lower bond order means a longer bond, so look for resonance forms that drain double-bond character — especially one that is aromatic, because those contribute heavily.",
+   "count": 2
+  },
+  {
+   "id": "carbanion-stability-from-induction",
+   "name": "Stability of alkyl carbanions",
+   "approach_note": "A carbanion carbon is already electron rich, so $+I$ alkyl groups make it worse, not better — the order runs opposite to carbocations. Watch for a second statement that swaps induction for resonance on allyl or benzyl systems.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "stabilising-a-charge-by-r-effect",
+   "format": "single",
+   "question": "Given below are two statements :\n\n**Statement I :** In the upper species drawn below, the carbocation is stabilised by the $+\\mathrm{R}$ effect of the $-\\mathrm{OCH_3}$ group.\n\n**Statement II :** In the lower species drawn below, the carbanion is stabilised by the $-\\mathrm{R}$ effect of the $-\\mathrm{NO_2}$ group.\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "Both charges sit on the same benzylic carbon, the one squeezed between the two rings. The question is only whether each ring is carrying the charge it is suited to.\n\n**Step 1 — the carbocation (Statement I).**\n\nThe $-\\mathrm{OCH_3}$ group is para to the benzylic carbon. Oxygen has lone pairs and can push one into the ring ($+R$), and the ring passes that density on to the benzylic position. The best resonance form has the positive charge parked on oxygen:\n\n$$\\mathrm{CH_3\\overset{..}{O}}\\text{–}\\mathrm{C_6H_4}\\text{–}\\overset{+}{\\mathrm{C}}\\mathrm{H}\\mathrm{R} \\;\\longleftrightarrow\\; \\mathrm{CH_3\\overset{+}{O}}{=}\\mathrm{C_6H_4}{=}\\mathrm{CHR}$$\n\nEvery atom in that form has a complete octet, so it contributes strongly. The $+R$ donor is doing exactly what a cation needs. **Statement I is true.**\n\n**Step 2 — the carbanion (Statement II).**\n\nNow put a lone pair on the same carbon instead. The $-\\mathrm{NO_2}$ group, also para, is a powerful $-R$ acceptor: it can take that lone pair through the ring and end up with the negative charge on a nitro oxygen, where it is very comfortable. An anion wants its charge pulled away, and the nitro group pulls. **Statement II is true.**\n\n**Step 3 — check they are not in conflict.**\n\nThe two statements talk about two different species, so there is no contradiction in both being right. The methoxy ring is the one that helps the cation; the nitro ring is the one that helps the anion. Each statement names the correct partner.\n\n**Answer: option 1 — both statements are true.**\n\n**The trap.** If you read the two statements as describing one molecule, it looks as though they must disagree, and option 3 or 4 becomes tempting. Check which species each statement is about before comparing them.",
+   "svg": "<svg viewBox=\"0 0 300 186\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A benzylic carbocation and the matching carbanion, each flanked by a p-nitrophenyl and a p-methoxyphenyl ring\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>A benzylic carbocation and the matching carbanion, each flanked by a p-nitrophenyl and a p-methoxyphenyl ring</title><line x1=\"110\" y1=\"56\" x2=\"97\" y2=\"78.52\"/><line x1=\"104.89\" y1=\"58.45\" x2=\"96.57\" y2=\"72.86\"/><line x1=\"97\" y1=\"78.52\" x2=\"71\" y2=\"78.52\"/><line x1=\"71\" y1=\"78.52\" x2=\"58\" y2=\"56\"/><line x1=\"71.43\" y1=\"72.86\" x2=\"63.11\" y2=\"58.45\"/><line x1=\"58\" y1=\"56\" x2=\"71\" y2=\"33.48\"/><line x1=\"71\" y1=\"33.48\" x2=\"97\" y2=\"33.48\"/><line x1=\"75.68\" y1=\"36.68\" x2=\"92.32\" y2=\"36.68\"/><line x1=\"97\" y1=\"33.48\" x2=\"110\" y2=\"56\"/><line x1=\"222\" y1=\"56\" x2=\"209\" y2=\"78.52\"/><line x1=\"216.89\" y1=\"58.45\" x2=\"208.57\" y2=\"72.86\"/><line x1=\"209\" y1=\"78.52\" x2=\"183\" y2=\"78.52\"/><line x1=\"183\" y1=\"78.52\" x2=\"170\" y2=\"56\"/><line x1=\"183.43\" y1=\"72.86\" x2=\"175.11\" y2=\"58.45\"/><line x1=\"170\" y1=\"56\" x2=\"183\" y2=\"33.48\"/><line x1=\"183\" y1=\"33.48\" x2=\"209\" y2=\"33.48\"/><line x1=\"187.68\" y1=\"36.68\" x2=\"204.32\" y2=\"36.68\"/><line x1=\"209\" y1=\"33.48\" x2=\"222\" y2=\"56\"/><line x1=\"110\" y1=\"130\" x2=\"97\" y2=\"152.52\"/><line x1=\"104.89\" y1=\"132.45\" x2=\"96.57\" y2=\"146.86\"/><line x1=\"97\" y1=\"152.52\" x2=\"71\" y2=\"152.52\"/><line x1=\"71\" y1=\"152.52\" x2=\"58\" y2=\"130\"/><line x1=\"71.43\" y1=\"146.86\" x2=\"63.11\" y2=\"132.45\"/><line x1=\"58\" y1=\"130\" x2=\"71\" y2=\"107.48\"/><line x1=\"71\" y1=\"107.48\" x2=\"97\" y2=\"107.48\"/><line x1=\"75.68\" y1=\"110.68\" x2=\"92.32\" y2=\"110.68\"/><line x1=\"97\" y1=\"107.48\" x2=\"110\" y2=\"130\"/><line x1=\"222\" y1=\"130\" x2=\"209\" y2=\"152.52\"/><line x1=\"216.89\" y1=\"132.45\" x2=\"208.57\" y2=\"146.86\"/><line x1=\"209\" y1=\"152.52\" x2=\"183\" y2=\"152.52\"/><line x1=\"183\" y1=\"152.52\" x2=\"170\" y2=\"130\"/><line x1=\"183.43\" y1=\"146.86\" x2=\"175.11\" y2=\"132.45\"/><line x1=\"170\" y1=\"130\" x2=\"183\" y2=\"107.48\"/><line x1=\"183\" y1=\"107.48\" x2=\"209\" y2=\"107.48\"/><line x1=\"187.68\" y1=\"110.68\" x2=\"204.32\" y2=\"110.68\"/><line x1=\"209\" y1=\"107.48\" x2=\"222\" y2=\"130\"/><line x1=\"40\" y1=\"56\" x2=\"58\" y2=\"56\"/><line x1=\"110\" y1=\"56\" x2=\"136\" y2=\"56\"/><line x1=\"154\" y1=\"56\" x2=\"170\" y2=\"56\"/><line x1=\"222\" y1=\"56\" x2=\"248\" y2=\"56\"/><line x1=\"40\" y1=\"130\" x2=\"58\" y2=\"130\"/><line x1=\"110\" y1=\"130\" x2=\"136\" y2=\"130\"/><line x1=\"154\" y1=\"130\" x2=\"170\" y2=\"130\"/><line x1=\"222\" y1=\"130\" x2=\"248\" y2=\"130\"/><text x=\"36\" y=\"56\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O₂N</text><text x=\"145\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH</text><text x=\"157\" y=\"40\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">⊕</text><text x=\"252\" y=\"56\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OCH₃</text><text x=\"36\" y=\"130\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O₂N</text><text x=\"145\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH</text><text x=\"157\" y=\"114\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">⊖</text><text x=\"252\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OCH₃</text><text x=\"145\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">carbocation</text><text x=\"145\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">carbanion</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q61",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "bond-length-from-delocalisation",
+   "format": "single",
+   "question": "Consider the following molecules/species:",
+   "options": [
+    "$x > y > z$",
+    "$y > z > x$",
+    "$z > x > y$",
+    "$x > z > y$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$x > z > y$"
+   },
+   "answer_source": "official",
+   "solution": "A carbon–oxygen bond gets **longer** as its bond order drops, so the question is really: in which species is the $\\mathrm{C}{=}\\mathrm{O}$ double-bond character most diluted by delocalisation?\n\n**Step 1 — (y) acetone, the reference.**\n\nAcetone's carbonyl is as close to a pure localised $\\mathrm{C}{=}\\mathrm{O}$ as these three get. The only resonance form available is the charge-separated $\\mathrm{C^+}{-}\\mathrm{O^-}$, and that one is poor (it puts a positive charge on carbon with nothing to stabilise it). Bond order stays near 2, so this is the **shortest**.\n\n**Step 2 — (z) the acetate ion.**\n\nHere the negative charge is shared equally between the two oxygens:\n\n$$\\mathrm{CH_3{-}C}({=}\\mathrm{O}){-}\\mathrm{O^-} \\;\\longleftrightarrow\\; \\mathrm{CH_3{-}C}(\\mathrm{O^-}){=}\\mathrm{O}$$\n\nThe two forms are identical in energy, so each $\\mathrm{C}{-}\\mathrm{O}$ bond is a genuine 1.5-order bond. That is clearly longer than acetone's double bond.\n\n**Step 3 — (x) tropone.**\n\nTropone is a seven-membered ring with three $\\mathrm{C}{=}\\mathrm{C}$ bonds and one $\\mathrm{C}{=}\\mathrm{O}$. Push the carbonyl $\\pi$ pair onto oxygen and the ring is left with a positive charge spread over seven carbons — that is the **tropylium cation**, $6\\,\\pi$ electrons in a planar cyclic conjugated ring, fully aromatic:\n\n$$\\text{tropone} \\;\\longleftrightarrow\\; \\text{tropylium cation} + \\mathrm{O^-}$$\n\nBecause that second form buys aromatic stabilisation, it contributes heavily — far more than the poor $\\mathrm{C^+}{-}\\mathrm{O^-}$ form of acetone. The real carbon–oxygen bond therefore has a large share of single-bond character, more even than acetate's 1.5. So tropone's is the **longest**.\n\n**Step 4 — assemble.**\n\n$$x > z > y$$\n\n**Answer: option 4.**\n\n**Why tropone beats acetate.** Acetate's delocalisation stops at 1.5 bond order because it is an even split between two identical forms. Tropone's charge-separated form is favoured by aromaticity, so it is weighted more than half — which is also why tropone has an unusually low carbonyl stretching frequency and a large dipole moment.",
+   "svg": "<svg viewBox=\"0 0 500 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tropone, acetone and the acetate ion\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Tropone, acetone and the acetate ion</title><line x1=\"128\" y1=\"96\" x2=\"114.4\" y2=\"124.1\"/><line x1=\"114.04\" y1=\"122.54\" x2=\"83.64\" y2=\"129.54\"/><line x1=\"84.36\" y1=\"132.66\" x2=\"114.76\" y2=\"125.66\"/><line x1=\"84\" y1=\"131.1\" x2=\"59.6\" y2=\"111.6\"/><line x1=\"61.2\" y1=\"111.6\" x2=\"61.2\" y2=\"80.4\"/><line x1=\"58\" y1=\"80.4\" x2=\"58\" y2=\"111.6\"/><line x1=\"59.6\" y1=\"80.4\" x2=\"84\" y2=\"60.9\"/><line x1=\"83.64\" y1=\"62.46\" x2=\"114.04\" y2=\"69.46\"/><line x1=\"114.76\" y1=\"66.34\" x2=\"84.36\" y2=\"59.34\"/><line x1=\"114.4\" y1=\"67.9\" x2=\"128\" y2=\"96\"/><line x1=\"128\" y1=\"97.6\" x2=\"152\" y2=\"97.6\"/><line x1=\"152\" y1=\"94.4\" x2=\"128\" y2=\"94.4\"/><line x1=\"214\" y1=\"74\" x2=\"240\" y2=\"90\"/><line x1=\"214\" y1=\"118\" x2=\"240\" y2=\"102\"/><line x1=\"258\" y1=\"97.6\" x2=\"284\" y2=\"97.6\"/><line x1=\"284\" y1=\"94.4\" x2=\"258\" y2=\"94.4\"/><line x1=\"366\" y1=\"96\" x2=\"400\" y2=\"96\"/><line x1=\"409.6\" y1=\"84\" x2=\"409.6\" y2=\"62\"/><line x1=\"406.4\" y1=\"62\" x2=\"406.4\" y2=\"84\"/><line x1=\"418\" y1=\"96\" x2=\"448\" y2=\"96\"/><text x=\"160\" y=\"96\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"92\" y=\"160\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">(x)</text><text x=\"200\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"200\" y=\"122\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"248\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"292\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"248\" y=\"160\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">(y)</text><text x=\"350\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"408\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"408\" y=\"52\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"458\" y=\"96\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"470\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">⊖</text><text x=\"408\" y=\"160\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">(z)</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "inductive-strength-order",
+   "format": "single",
+   "question": "Increasing order of electron withdrawing power of following functional groups is:\n\n- a. $-\\mathrm{CN}$\n- b. $-\\mathrm{COOH}$\n- c. $-\\mathrm{NO_2}$\n- d. $-\\mathrm{I}$",
+   "options": [
+    "$c < b < d < a$",
+    "$c < a < b < d$",
+    "$d < b < a < c$",
+    "$a < b < c < d$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$d < b < a < c$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — rank the four groups by $-I$ strength.**\n\n- $-\\mathrm{NO_2}$ (**c**) is the strongest. Its nitrogen carries a full formal positive charge, which drags electron density along the $\\sigma$ bond hard, and it is a strong $-R$ acceptor on top of that.\n- $-\\mathrm{CN}$ (**a**) comes next. The carbon is $sp$ hybridised, so it holds its bonding electrons unusually close, and the nitrogen is very electronegative. Strong, but there is no formal positive charge to match the nitro group.\n- $-\\mathrm{COOH}$ (**b**) is weaker again. The carbonyl carbon is only $sp^2$, so it is less electronegative than the $sp$ carbon of a nitrile.\n- $-\\mathrm{I}$ (**d**) is the weakest. Iodine is the least electronegative halogen, and its orbitals are so large and diffuse that it overlaps poorly with carbon.\n\n**Step 2 — write the order the question asks for.**\n\nDecreasing power is\n\n$$\\mathrm{NO_2} > \\mathrm{CN} > \\mathrm{COOH} > \\mathrm{I}, \\qquad \\text{i.e.}\\quad c > a > b > d$$\n\nThe question asks for **increasing** power, so reverse it:\n\n$$d < b < a < c$$\n\n**Answer: option 3.**\n\n**Worth remembering.** The two easy places to slip are reading \"increasing\" as \"decreasing\" — option 2 is the reversal trap — and ranking $-\\mathrm{I}$ high because iodine *looks* like a strong halogen. Among the halogens the $-I$ effect runs $\\mathrm{F} > \\mathrm{Cl} > \\mathrm{Br} > \\mathrm{I}$, so iodine is the bottom of the bottom.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "carbanion-stability-from-induction",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** On the basis of inductive effect, the order of stability of alkyl carbanions is $\\mathrm{CH_3^-} > \\mathrm{CH_3{-}CH_2^-} > (\\mathrm{CH_3})_2\\mathrm{CH^-} > (\\mathrm{CH_3})_3\\mathrm{C^-}$.\n\n**Statement II:** Allyl and benzyl carbanions are more stabilised by inductive effect and not by resonance effect.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Statement I is correct but Statement II is incorrect"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Statement I.**\n\nA carbanion carbon already carries a lone pair and a negative charge; it is electron **rich**. Alkyl groups are $+I$ — they push electron density towards whatever they are attached to. Pushing more electron density onto an already negative centre makes things worse, so each extra alkyl group *destabilises* the carbanion.\n\nCounting alkyl groups on the anionic carbon:\n\n$$\\mathrm{CH_3^-}\\,(0) \\;>\\; \\mathrm{CH_3CH_2^-}\\,(1) \\;>\\; (\\mathrm{CH_3})_2\\mathrm{CH^-}\\,(2) \\;>\\; (\\mathrm{CH_3})_3\\mathrm{C^-}\\,(3)$$\n\nThat is exactly the order given. **Statement I is correct.**\n\nNotice this runs *opposite* to carbocations, where $+I$ alkyl groups help and $3^\\circ > 2^\\circ > 1^\\circ > \\mathrm{CH_3^+}$. Same effect, opposite charge, opposite conclusion.\n\n**Step 2 — Statement II.**\n\nIn an allyl carbanion the lone pair sits on a carbon next to a $\\mathrm{C}{=}\\mathrm{C}$, so it conjugates with the $\\pi$ system and the charge is shared over both terminal carbons:\n\n$$\\mathrm{CH_2}{=}\\mathrm{CH}{-}\\mathrm{CH_2^-} \\;\\longleftrightarrow\\; {}^-\\mathrm{CH_2}{-}\\mathrm{CH}{=}\\mathrm{CH_2}$$\n\nIn a benzyl carbanion it is delocalised into the ring, reaching the ortho and para positions. This **resonance** delocalisation is the dominant stabilisation — the inductive contribution of the attached $sp^2$ carbon is minor by comparison. Statement II asserts the reverse, so **Statement II is incorrect.**\n\n**Answer: option 3 — Statement I is correct but Statement II is incorrect.**\n\n**Worth remembering.** Spreading a charge over several atoms (resonance) almost always outweighs tugging it along a $\\sigma$ bond (induction), because induction dies away sharply with distance while resonance does not.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "bond-length-from-delocalisation",
+   "format": "single",
+   "question": "Shown below is the structure of methyl acetate with three different $\\alpha$, $\\beta$ and $\\gamma$ carbon–oxygen bonds. The correct order of bond lengths of these bonds is :",
+   "options": [
+    "$\\alpha > \\beta > \\gamma$",
+    "$\\alpha < \\beta < \\gamma$",
+    "$\\alpha = \\beta = \\gamma$",
+    "$\\alpha < \\beta = \\gamma$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\alpha < \\beta < \\gamma$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — $\\alpha$, the carbonyl bond.**\n\nThis is a genuine $\\mathrm{C}{=}\\mathrm{O}$ double bond, about $1.20\\ \\text{Å}$. A double bond is always shorter than a single one between the same two elements, so $\\alpha$ is the **shortest**. That alone kills options 1 and 3.\n\n**Step 2 — $\\beta$, the acyl carbon to ester oxygen bond.**\n\nOn paper this is a single bond, but the ester oxygen's lone pair is delocalised into the carbonyl:\n\n$$\\mathrm{CH_3{-}C}({=}\\mathrm{O}){-}\\mathrm{O{-}CH_3} \\;\\longleftrightarrow\\; \\mathrm{CH_3{-}C}(\\mathrm{O^-}){=}\\overset{+}{\\mathrm{O}}{-}\\mathrm{CH_3}$$\n\nThat second form gives $\\beta$ real double-bond character, so $\\beta$ is **shorter than an ordinary $\\mathrm{C}{-}\\mathrm{O}$ single bond** — roughly $1.34\\ \\text{Å}$. It is the same resonance that makes esters planar about the $\\mathrm{C}{-}\\mathrm{O}$ bond and makes them poor at losing the $\\mathrm{OR}$ group.\n\n**Step 3 — $\\gamma$, the ester oxygen to methyl bond.**\n\nThe methyl carbon is $sp^3$ and has no $\\pi$ system to share with. $\\gamma$ stays a plain $\\mathrm{C}{-}\\mathrm{O}$ single bond, about $1.43\\ \\text{Å}$ — the **longest** of the three.\n\n**Step 4 — assemble.**\n\n$$\\alpha\\,(1.20) \\;<\\; \\beta\\,(1.34) \\;<\\; \\gamma\\,(1.43)\\ \\text{Å}$$\n\n**Answer: option 2 — $\\alpha < \\beta < \\gamma$.**\n\n**The trap is option 4.** Writing $\\beta = \\gamma$ treats both as ordinary single bonds, which ignores the lone-pair donation from the ester oxygen into the carbonyl. The whole point of the question is that the two \"single\" $\\mathrm{C}{-}\\mathrm{O}$ bonds of an ester are *not* equivalent.",
+   "svg": "<svg viewBox=\"0 0 240 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Methyl acetate, with the carbonyl bond marked alpha, the acyl carbon to ester oxygen bond beta, and the ester oxygen to methyl bond gamma\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Methyl acetate, with the carbonyl bond marked alpha, the acyl carbon to ester oxygen bond beta, and the ester oxygen to methyl bond gamma</title><line x1=\"62\" y1=\"80\" x2=\"94\" y2=\"80\"/><line x1=\"105.6\" y1=\"68\" x2=\"105.6\" y2=\"46\"/><line x1=\"102.4\" y1=\"46\" x2=\"102.4\" y2=\"68\"/><line x1=\"114\" y1=\"80\" x2=\"142\" y2=\"80\"/><line x1=\"160\" y1=\"80\" x2=\"188\" y2=\"80\"/><text x=\"42\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"104\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"104\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"122\" y=\"54\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">α</text><text x=\"151\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"196\" y=\"80\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"128\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">β</text><text x=\"174\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">γ</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

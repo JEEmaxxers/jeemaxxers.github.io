@@ -1974,22 +1974,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.nomenclature-and-priority",
+   "pattern_id": "structure-from-formula-and-carbon-count",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the correct IUPAC name of hydrocarbon $(x)$ containing three primary carbon atoms and with molar mass $72\\ \\mathrm{g\\ mol^{-1}}$.",
+   "options": [
+    "1, 1 - Dimethylcyclopropane",
+    "2, 2 - Dimethylpropane",
+    "2 - Methylbutane",
+    "n-pentane"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "2 - Methylbutane"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — turn the molar mass into a formula.**\n\nFor an acyclic saturated hydrocarbon $\\mathrm{C_nH_{2n+2}}$:\n\n$$12n + (2n+2) = 72 \\;\\Longrightarrow\\; 14n = 70 \\;\\Longrightarrow\\; n = 5$$\n\nSo $(x)$ is $\\mathrm{C_5H_{12}}$, $M = 72\\ \\mathrm{g\\ mol^{-1}}$.\n\nThat eliminates option 1 straight away: 1,1-dimethylcyclopropane is a ring, $\\mathrm{C_5H_{10}}$, with $M = 70\\ \\mathrm{g\\ mol^{-1}}$.\n\n**Step 2 — count primary carbons in each remaining isomer.**\n\nA **primary** carbon is bonded to exactly one other carbon — in a saturated hydrocarbon that means every terminal $\\mathrm{CH_3}$.\n\n| Isomer | Structure | $\\mathrm{CH_3}$ groups | Primary carbons |\n|---|---|---|---|\n| n-pentane | $\\mathrm{CH_3CH_2CH_2CH_2CH_3}$ | 2 | **2** |\n| 2-methylbutane | $\\mathrm{CH_3CH(CH_3)CH_2CH_3}$ | 3 | **3** |\n| 2,2-dimethylpropane | $\\mathrm{C(CH_3)_4}$ | 4 | **4** |\n\n**Step 3 — match the requirement.**\n\nThree primary carbons picks out 2-methylbutane: the chain-end $\\mathrm{C1}$, the chain-end $\\mathrm{C4}$, and the branch methyl on $\\mathrm{C2}$. Its $\\mathrm{C2}$ is tertiary and its $\\mathrm{C3}$ is secondary.\n\n**Answer: option 3 — 2-methylbutane.**\n\n**Shortcut.** For $\\mathrm{C_5H_{12}}$ the three isomers have 2, 3 and 4 primary carbons respectively, so the primary-carbon count alone names the isomer. The molar mass is there mainly to rule out the cyclic decoy.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q65",

@@ -1931,22 +1931,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.reaction-types-and-mechanisms",
+   "pattern_id": "spotting-a-rearrangement",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The major product of which of the following reaction is **not** obtained by rearrangement reaction ?\n\n*(In the paper each option is drawn as a reaction scheme; they are retyped here as condensed formulae.)*",
+   "options": [
+    "Benzene $+\\ \\mathrm{CH_3CH_2CH_2Cl}$, anhydrous $\\mathrm{AlCl_3}$ $\\rightarrow$ isopropylbenzene",
+    "$(\\mathrm{CH_3})_3\\mathrm{C}-\\mathrm{OH}$, $\\mathrm{H_3O^+}$ $\\rightarrow$ $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH_2}$",
+    "$\\mathrm{CH_3(CH_2)_4CH_3}$, anhydrous $\\mathrm{AlCl_3}/\\mathrm{HCl}$ $\\rightarrow$ $\\mathrm{CH_3}-\\mathrm{CH(CH_3)}-(\\mathrm{CH_2})_2\\mathrm{CH_3}$",
+    "$(\\mathrm{CH_3})_3\\mathrm{C}-\\mathrm{CH_2}-\\mathrm{OH}$, $\\mathrm{H_3O^+}$ $\\rightarrow$ $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH}-\\mathrm{CH_3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$(\\mathrm{CH_3})_3\\mathrm{C}-\\mathrm{OH}$, $\\mathrm{H_3O^+}$ $\\rightarrow$ $(\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH_2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The test in every case is the same: draw the **first** carbocation the reagents can produce, then ask whether the stated product can come from it without moving a group.\n\n**Option 1 — Friedel–Crafts alkylation with 1-chloropropane.**\n\n$\\mathrm{AlCl_3}$ pulls off the chloride to give the *primary* propyl cation $\\mathrm{CH_3CH_2CH_2^+}$. Primary cations are far too unstable to survive, so a **hydride shift** converts it to the secondary isopropyl cation, which then attacks benzene:\n\n$$\\mathrm{CH_3CH_2CH_2^+} \\;\\xrightarrow{\\;\\text{1,2-H shift}\\;}\\; (\\mathrm{CH_3})_2\\mathrm{CH^+}$$\n\nThat is why the product is isopropylbenzene (cumene) and not $n$-propylbenzene. **Rearrangement.**\n\n**Option 2 — dehydration of tert-butyl alcohol.**\n\nProtonate the $\\mathrm{OH}$, lose water, and the cation formed is already **tertiary**:\n\n$$(\\mathrm{CH_3})_3\\mathrm{C}{-}\\mathrm{OH_2^+} \\;\\longrightarrow\\; (\\mathrm{CH_3})_3\\mathrm{C^+} \\;\\xrightarrow{-\\mathrm{H^+}}\\; (\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH_2}$$\n\nThere is nothing to gain by shifting anything — a hydride or methyl shift would only produce another tertiary or a worse cation. The product follows by straightforward $E1$ loss of a $\\beta$-proton. **No rearrangement.**\n\n**Option 3 — isomerisation of $n$-hexane.**\n\n$\\mathrm{AlCl_3}/\\mathrm{HCl}$ converts the straight chain into 2-methylpentane. The carbon skeleton itself is different in the product, which is rearrangement in its most literal form. **Rearrangement.**\n\n**Option 4 — dehydration of neopentyl alcohol.**\n\nLoss of water would give the *primary* neopentyl cation. A **1,2-methyl shift** turns it into the tertiary cation, which then eliminates:\n\n$$(\\mathrm{CH_3})_3\\mathrm{C}{-}\\mathrm{CH_2^+} \\;\\xrightarrow{\\;\\text{1,2-Me shift}\\;}\\; (\\mathrm{CH_3})_2\\overset{+}{\\mathrm{C}}{-}\\mathrm{CH_2CH_3} \\;\\xrightarrow{-\\mathrm{H^+}}\\; (\\mathrm{CH_3})_2\\mathrm{C}{=}\\mathrm{CH}{-}\\mathrm{CH_3}$$\n\nThe product has a different skeleton from the starting alcohol. **Rearrangement.**\n\n**Answer: option 2.**\n\n**The quick check.** A rearrangement is needed whenever the first cation is primary (options 1 and 4) or whenever the product's skeleton differs from the substrate's (option 3). Option 2 fails both tests, so it is the one that proceeds without any shift.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q64",
@@ -1960,22 +1965,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
+   "chapter_source": "verified",
    "subtopic": null,
    "pattern_id": null,
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The total number of aromatic compounds/species from the following is: (the paper draws six species — p-benzoquinone, the tropylium cation, phenanthrene, 1,2-dihydronaphthalene, the cyclobutadiene dication and the cyclohexadienyl anion.)",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "3"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD — our derivation does not agree with the official key. Reading the six drawn species as p-benzoquinone (cross-conjugated, non-aromatic), the tropylium cation (6 pi over seven carbons, aromatic), phenanthrene (aromatic), 1,2-dihydronaphthalene (one intact benzene ring fused to a ring carrying two sp3 carbons, so an aromatic compound), the cyclobutadiene dication (2 pi electrons, aromatic) and the cyclohexadienyl anion (one sp3 ring carbon breaks the conjugation, non-aromatic), the count is 4 — option 2. The official key selects option 3, i.e. a count of 3, which requires excluding one of those four. Not published while the discrepancy is unresolved."
   },
   {
    "id": "jee-main-2026-04-08-s2-q65",

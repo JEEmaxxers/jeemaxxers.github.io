@@ -1999,22 +1999,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.nomenclature-and-priority",
+   "pattern_id": "functional-group-seniority-order",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In IUPAC nomenclature, the **correct** order of decreasing priority of functional group is :",
+   "options": [
+    "$-\\mathrm{CONH_2}$, $>\\mathrm{C}{=}\\mathrm{O}$, $-\\mathrm{CHO}$, $-\\mathrm{NH_2}$, $-\\mathrm{C}{\\equiv}\\mathrm{C}-$",
+    "$-\\mathrm{CONH_2}$, $-\\mathrm{COOCH_3}$, $-\\mathrm{CHO}$, $-\\mathrm{NH_2}$, $-\\mathrm{OH}$",
+    "$-\\mathrm{CONH_2}$, $-\\mathrm{CHO}$, $>\\mathrm{C}{=}\\mathrm{O}$, $-\\mathrm{NH_2}$, $-\\mathrm{C}{\\equiv}\\mathrm{C}-$",
+    "$-\\mathrm{CONH_2}$, $-\\mathrm{CHO}$, $-\\mathrm{CN}$, $-\\mathrm{NH_2}$, $-\\mathrm{C}{\\equiv}\\mathrm{C}-$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$-\\mathrm{CONH_2}$, $-\\mathrm{CHO}$, $>\\mathrm{C}{=}\\mathrm{O}$, $-\\mathrm{NH_2}$, $-\\mathrm{C}{\\equiv}\\mathrm{C}-$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write down the ladder.**\n\nIUPAC fixes the seniority of characteristic groups. The stretch of it that these options use is\n\n$$\\text{acid} \\;>\\; \\text{anhydride} \\;>\\; \\text{ester} \\;>\\; \\text{acid halide} \\;>\\; \\text{amide} \\;>\\; \\text{nitrile} \\;>\\; \\text{aldehyde} \\;>\\; \\text{ketone} \\;>\\; \\text{alcohol} \\;>\\; \\text{amine}$$\n\nand below all of them come the unsaturations, $-\\mathrm{C}{\\equiv}\\mathrm{C}-$ and $\\mathrm{C}{=}\\mathrm{C}$, which are never the principal characteristic group at all — they only ever show up as the *-yne* / *-ene* part of the name.\n\n**Step 2 — test each option on one neighbouring pair.**\n\nAn option only has to get one adjacent pair wrong to be eliminated, so there is no need to check whole lists.\n\n- Option 1 puts the ketone $>\\mathrm{C}{=}\\mathrm{O}$ **above** $-\\mathrm{CHO}$. An aldehyde always outranks a ketone. Out.\n- Option 2 puts the ester $-\\mathrm{COOCH_3}$ **below** the amide $-\\mathrm{CONH_2}$, and $-\\mathrm{OH}$ **below** $-\\mathrm{NH_2}$. Both pairs are the wrong way round. Out.\n- Option 4 puts the nitrile $-\\mathrm{CN}$ **below** the aldehyde $-\\mathrm{CHO}$. Nitrile is senior to aldehyde. Out.\n- Option 3 reads amide $>$ aldehyde $>$ ketone $>$ amine $>$ alkyne, which matches the ladder at every step.\n\n**Answer: option 3**, $-\\mathrm{CONH_2}$, $-\\mathrm{CHO}$, $>\\mathrm{C}{=}\\mathrm{O}$, $-\\mathrm{NH_2}$, $-\\mathrm{C}{\\equiv}\\mathrm{C}-$.\n\n**Worth remembering.** The two pairs that are tested over and over are *nitrile above aldehyde* and *alcohol above amine*. Both are easy to invert under time pressure, and three of the four options here are built on exactly those slips.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q66",

@@ -301,6 +301,59 @@
    "approach_note": "Write $K$ for the dissociation exactly as the stoichiometry demands, then solve algebraically for whatever is asked — a degree of dissociation $\\alpha$, or the concentration of one species. Use $1-\\alpha\\approx1$ for a weak electrolyte, and if a strong acid or base is also present, treat its ion concentration as fixed and known."
   }
  ],
+ "che.goc.acidity-and-basicity-orders": [
+  {
+   "id": "acidity-order-of-phenols-and-acids",
+   "name": "Acidity order across acids and phenols",
+   "approach_note": "Sort into families first — every carboxylic acid beats every phenol, because a carboxylate spreads the charge over two equivalent oxygens. Only then rank inside each family by the substituent: $-R$/$-I$ groups raise acidity, $+R$ donors lower it."
+  }
+ ],
+ "che.goc.electronic-effects": [
+  {
+   "id": "inductive-strength-order",
+   "name": "Ranking groups by electron-withdrawing power",
+   "approach_note": "A list of substituents with \"increasing/decreasing $-I$ power\". Rank by how hard the group pulls electron density: a group with a formal positive charge on its first atom ($\\mathrm{NO_2}$) beats a neutral but highly electronegative one ($\\mathrm{CN}$, $\\mathrm{COOH}$), and the halogens sit lowest, weakening down the group."
+  },
+  {
+   "id": "stabilising-a-charge-by-r-effect",
+   "name": "Which group stabilises which charge",
+   "approach_note": "A cation or anion sits next to a ring carrying $\\mathrm{OCH_3}$, $\\mathrm{NH_2}$, $\\mathrm{NO_2}$ or $\\mathrm{CN}$. Match the charge to the effect: a $+R$ donor pushes electron density in and stabilises a **positive** charge; a $-R$ acceptor pulls it away and stabilises a **negative** charge."
+  },
+  {
+   "id": "bond-length-from-delocalisation",
+   "name": "Bond length from delocalisation",
+   "approach_note": "Compare a bond across several species. More delocalisation means lower bond order means a longer bond, so look for resonance forms that drain double-bond character — especially one that is aromatic, because those contribute heavily."
+  },
+  {
+   "id": "carbanion-stability-from-induction",
+   "name": "Stability of alkyl carbanions",
+   "approach_note": "A carbanion carbon is already electron rich, so $+I$ alkyl groups make it worse, not better — the order runs opposite to carbocations. Watch for a second statement that swaps induction for resonance on allyl or benzyl systems."
+  }
+ ],
+ "che.goc.nomenclature-and-priority": [
+  {
+   "id": "functional-group-seniority-order",
+   "name": "Seniority order of functional groups",
+   "approach_note": "Read each option against the fixed IUPAC ladder: acid, anhydride, ester, acid halide, amide, nitrile, aldehyde, ketone, alcohol, amine, then the unsaturations. One misplaced pair kills an option, so compare neighbouring entries rather than whole lists."
+  },
+  {
+   "id": "structure-from-formula-and-carbon-count",
+   "name": "Naming an isomer from molar mass and carbon types",
+   "approach_note": "Turn the molar mass into a molecular formula first, which usually removes one or two options outright. Then count primary, secondary and tertiary carbons in each surviving isomer and pick the one that matches."
+  }
+ ],
+ "che.goc.reaction-types-and-mechanisms": [
+  {
+   "id": "name-reaction-to-mechanism-match",
+   "name": "Matching a named reaction to its mechanism",
+   "approach_note": "For each reaction ask two questions: does the attacking species bring electrons (nucleophile), want them (electrophile) or is it a radical, and does the substrate end up substituted or added to. Those two answers name the mechanism."
+  },
+  {
+   "id": "spotting-a-rearrangement",
+   "name": "Spotting a rearrangement in the product",
+   "approach_note": "Draw the first carbocation the reagents can give, then compare its skeleton with the product's. If the product's carbon framework or the position of the charge has moved, a hydride or alkyl shift happened; if the first cation is already tertiary and the skeleton is unchanged, it did not."
+  }
+ ],
  "che.kinetics.arrhenius-and-activation-energy": [
   {
    "id": "arrhenius-between-two-temperatures",

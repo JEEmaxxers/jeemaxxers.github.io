@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.goc",
+ "chapterSlug": "goc",
+ "chapterFullSlug": "che-goc",
+ "chapterName": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.goc.acidity-and-basicity-orders",
+ "subtopicSlug": "acidity-and-basicity-orders",
+ "subtopicName": "Acidity and basicity orders",
+ "patterns": [
+  {
+   "id": "acidity-order-of-phenols-and-acids",
+   "name": "Acidity order across acids and phenols",
+   "approach_note": "Sort into families first — every carboxylic acid beats every phenol, because a carboxylate spreads the charge over two equivalent oxygens. Only then rank inside each family by the substituent: $-R$/$-I$ groups raise acidity, $+R$ donors lower it.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q66",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.acidity-and-basicity-orders",
+   "pattern_id": "acidity-order-of-phenols-and-acids",
+   "format": "single",
+   "question": "The descending order of acidity among the following compounds is:",
+   "options": [
+    "$B > D > E > A > C$",
+    "$D > B > E > A > C$",
+    "$C > A > B > D > E$",
+    "$D > E > B > A > C$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$D > E > B > A > C$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — split into two families before ranking anything.**\n\n- **D** and **E** are carboxylic acids.\n- **A**, **B** and **C** are phenols.\n\nA carboxylate ion spreads its negative charge over **two equivalent oxygens**, so both resonance forms are identical and the stabilisation is large. A phenoxide can only push the charge into the ring, where it lands on carbon — much less comfortable for a negative charge. So *every* carboxylic acid here is more acidic than *every* phenol:\n\n$$\\{D,\\,E\\} \\;>\\; \\{A,\\,B,\\,C\\}$$\n\nThat single step already removes options 1 and 3.\n\n**Step 2 — rank inside the acids.**\n\n**D** carries a para $-\\mathrm{NO_2}$. It withdraws by both $-I$ and $-R$, pulling density away from the carboxylate and stabilising it, so D loses its proton more readily than plain benzoic acid **E**.\n\n$$D > E$$\n\n**Step 3 — rank inside the phenols.**\n\n- **B** (para $-\\mathrm{NO_2}$): the phenoxide's negative charge can be delocalised all the way onto the nitro oxygens. Strongly stabilised → most acidic phenol.\n- **A** (plain phenol): the reference.\n- **C** (para $-\\mathrm{OCH_3}$): methoxy is a $+R$ donor, pushing electron density *into* a ring that is already carrying a negative charge. That destabilises the phenoxide → least acidic.\n\n$$B > A > C$$\n\n**Step 4 — join the two blocks.**\n\n$$D > E > B > A > C$$\n\n**Answer: option 4.**\n\n**Where option 2 comes from.** $D > B$ is true, but option 2 then places $B$ above $E$ — it mixes the families instead of finishing the acids first. Settle the family order before touching substituent effects and that mistake cannot happen.",
+   "svg": "<svg viewBox=\"0 0 660 192\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Phenol, 4-nitrophenol, 4-methoxyphenol, 4-nitrobenzoic acid and benzoic acid\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Phenol, 4-nitrophenol, 4-methoxyphenol, 4-nitrobenzoic acid and benzoic acid</title><line x1=\"70\" y1=\"72\" x2=\"90.78\" y2=\"84\"/><line x1=\"72.14\" y1=\"76.93\" x2=\"85.44\" y2=\"84.61\"/><line x1=\"90.78\" y1=\"84\" x2=\"90.78\" y2=\"108\"/><line x1=\"90.78\" y1=\"108\" x2=\"70\" y2=\"120\"/><line x1=\"85.44\" y1=\"107.39\" x2=\"72.14\" y2=\"115.07\"/><line x1=\"70\" y1=\"120\" x2=\"49.22\" y2=\"108\"/><line x1=\"49.22\" y1=\"108\" x2=\"49.22\" y2=\"84\"/><line x1=\"52.42\" y1=\"103.68\" x2=\"52.42\" y2=\"88.32\"/><line x1=\"49.22\" y1=\"84\" x2=\"70\" y2=\"72\"/><line x1=\"200\" y1=\"72\" x2=\"220.78\" y2=\"84\"/><line x1=\"202.14\" y1=\"76.93\" x2=\"215.44\" y2=\"84.61\"/><line x1=\"220.78\" y1=\"84\" x2=\"220.78\" y2=\"108\"/><line x1=\"220.78\" y1=\"108\" x2=\"200\" y2=\"120\"/><line x1=\"215.44\" y1=\"107.39\" x2=\"202.14\" y2=\"115.07\"/><line x1=\"200\" y1=\"120\" x2=\"179.22\" y2=\"108\"/><line x1=\"179.22\" y1=\"108\" x2=\"179.22\" y2=\"84\"/><line x1=\"182.42\" y1=\"103.68\" x2=\"182.42\" y2=\"88.32\"/><line x1=\"179.22\" y1=\"84\" x2=\"200\" y2=\"72\"/><line x1=\"330\" y1=\"72\" x2=\"350.78\" y2=\"84\"/><line x1=\"332.14\" y1=\"76.93\" x2=\"345.44\" y2=\"84.61\"/><line x1=\"350.78\" y1=\"84\" x2=\"350.78\" y2=\"108\"/><line x1=\"350.78\" y1=\"108\" x2=\"330\" y2=\"120\"/><line x1=\"345.44\" y1=\"107.39\" x2=\"332.14\" y2=\"115.07\"/><line x1=\"330\" y1=\"120\" x2=\"309.22\" y2=\"108\"/><line x1=\"309.22\" y1=\"108\" x2=\"309.22\" y2=\"84\"/><line x1=\"312.42\" y1=\"103.68\" x2=\"312.42\" y2=\"88.32\"/><line x1=\"309.22\" y1=\"84\" x2=\"330\" y2=\"72\"/><line x1=\"460\" y1=\"72\" x2=\"480.78\" y2=\"84\"/><line x1=\"462.14\" y1=\"76.93\" x2=\"475.44\" y2=\"84.61\"/><line x1=\"480.78\" y1=\"84\" x2=\"480.78\" y2=\"108\"/><line x1=\"480.78\" y1=\"108\" x2=\"460\" y2=\"120\"/><line x1=\"475.44\" y1=\"107.39\" x2=\"462.14\" y2=\"115.07\"/><line x1=\"460\" y1=\"120\" x2=\"439.22\" y2=\"108\"/><line x1=\"439.22\" y1=\"108\" x2=\"439.22\" y2=\"84\"/><line x1=\"442.42\" y1=\"103.68\" x2=\"442.42\" y2=\"88.32\"/><line x1=\"439.22\" y1=\"84\" x2=\"460\" y2=\"72\"/><line x1=\"590\" y1=\"72\" x2=\"610.78\" y2=\"84\"/><line x1=\"592.14\" y1=\"76.93\" x2=\"605.44\" y2=\"84.61\"/><line x1=\"610.78\" y1=\"84\" x2=\"610.78\" y2=\"108\"/><line x1=\"610.78\" y1=\"108\" x2=\"590\" y2=\"120\"/><line x1=\"605.44\" y1=\"107.39\" x2=\"592.14\" y2=\"115.07\"/><line x1=\"590\" y1=\"120\" x2=\"569.22\" y2=\"108\"/><line x1=\"569.22\" y1=\"108\" x2=\"569.22\" y2=\"84\"/><line x1=\"572.42\" y1=\"103.68\" x2=\"572.42\" y2=\"88.32\"/><line x1=\"569.22\" y1=\"84\" x2=\"590\" y2=\"72\"/><line x1=\"70\" y1=\"72\" x2=\"70\" y2=\"54\"/><line x1=\"200\" y1=\"72\" x2=\"200\" y2=\"54\"/><line x1=\"200\" y1=\"120\" x2=\"200\" y2=\"138\"/><line x1=\"330\" y1=\"72\" x2=\"330\" y2=\"54\"/><line x1=\"330\" y1=\"120\" x2=\"330\" y2=\"138\"/><line x1=\"460\" y1=\"72\" x2=\"460\" y2=\"54\"/><line x1=\"460\" y1=\"120\" x2=\"460\" y2=\"138\"/><line x1=\"590\" y1=\"72\" x2=\"590\" y2=\"54\"/><text x=\"70\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"70\" y=\"170\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"200\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"200\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NO₂</text><text x=\"200\" y=\"170\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"330\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"330\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OCH₃</text><text x=\"330\" y=\"170\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"460\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">COOH</text><text x=\"460\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NO₂</text><text x=\"460\" y=\"170\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"590\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">COOH</text><text x=\"590\" y=\"170\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">E</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

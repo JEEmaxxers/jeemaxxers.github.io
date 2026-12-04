@@ -1949,22 +1949,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "carbanion-stability-from-induction",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** On the basis of inductive effect, the order of stability of alkyl carbanions is $\\mathrm{CH_3^-} > \\mathrm{CH_3{-}CH_2^-} > (\\mathrm{CH_3})_2\\mathrm{CH^-} > (\\mathrm{CH_3})_3\\mathrm{C^-}$.\n\n**Statement II:** Allyl and benzyl carbanions are more stabilised by inductive effect and not by resonance effect.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is correct but Statement II is incorrect"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Statement I.**\n\nA carbanion carbon already carries a lone pair and a negative charge; it is electron **rich**. Alkyl groups are $+I$ — they push electron density towards whatever they are attached to. Pushing more electron density onto an already negative centre makes things worse, so each extra alkyl group *destabilises* the carbanion.\n\nCounting alkyl groups on the anionic carbon:\n\n$$\\mathrm{CH_3^-}\\,(0) \\;>\\; \\mathrm{CH_3CH_2^-}\\,(1) \\;>\\; (\\mathrm{CH_3})_2\\mathrm{CH^-}\\,(2) \\;>\\; (\\mathrm{CH_3})_3\\mathrm{C^-}\\,(3)$$\n\nThat is exactly the order given. **Statement I is correct.**\n\nNotice this runs *opposite* to carbocations, where $+I$ alkyl groups help and $3^\\circ > 2^\\circ > 1^\\circ > \\mathrm{CH_3^+}$. Same effect, opposite charge, opposite conclusion.\n\n**Step 2 — Statement II.**\n\nIn an allyl carbanion the lone pair sits on a carbon next to a $\\mathrm{C}{=}\\mathrm{C}$, so it conjugates with the $\\pi$ system and the charge is shared over both terminal carbons:\n\n$$\\mathrm{CH_2}{=}\\mathrm{CH}{-}\\mathrm{CH_2^-} \\;\\longleftrightarrow\\; {}^-\\mathrm{CH_2}{-}\\mathrm{CH}{=}\\mathrm{CH_2}$$\n\nIn a benzyl carbanion it is delocalised into the ring, reaching the ortho and para positions. This **resonance** delocalisation is the dominant stabilisation — the inductive contribution of the attached $sp^2$ carbon is minor by comparison. Statement II asserts the reverse, so **Statement II is incorrect.**\n\n**Answer: option 3 — Statement I is correct but Statement II is incorrect.**\n\n**Worth remembering.** Spreading a charge over several atoms (resonance) almost always outweighs tugging it along a $\\sigma$ bond (induction), because induction dies away sharply with distance while resonance does not.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q64",
