@@ -2257,11 +2257,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.lewis-structures-and-bond-parameters",
+   "pattern_id": "counting-sigma-bond-pairs-and-lone-pairs",
    "format": "numerical",
-   "question": "",
+   "question": "According to Lewis theory, the total number of $\\sigma$ bond-pairs and lone pair of electrons around the central atom of $\\mathrm{XeO_6^{4-}}$ ion is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2269,10 +2269,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Electron count on xenon.**\n\nXe brings $8$ valence electrons and the $4-$ charge adds $4$ more, giving $12$ electrons to place.\n\n**Bonds to the six oxygens.**\n\nSix oxygen atoms are attached, so there are six $\\sigma$ bond pairs. Those six $\\sigma$ bonds use all $12$ of the electrons available on xenon ($6\\times2$).\n\n**Lone pairs left on xenon.**\n\n$$12-12=0\\quad\\Longrightarrow\\quad\\text{no lone pair on Xe}.$$\n\n**Total.**\n\n$$6\\ \\sigma\\ \\text{bond pairs}+0\\ \\text{lone pairs}=6.$$\n\nThe steric number $6$ is consistent with the known **octahedral** perxenate ion, $sp^3d^2$ — a useful check that the count is right.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q72",

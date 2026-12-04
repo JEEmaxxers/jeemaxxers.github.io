@@ -1635,22 +1635,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.vsepr-shapes-and-hybridisation",
+   "pattern_id": "isostructural-species",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$\\mathrm{SF_4}$ is isostructural with:\n\nA. $\\mathrm{BrF_4^-}$\n\nB. $\\mathrm{CH_4}$\n\nC. $\\mathrm{IF_4^+}$\n\nD. $\\mathrm{XeF_4}$\n\nE. $\\mathrm{XeO_2F_2}$\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "C Only",
+    "C and E Only",
+    "A and D Only",
+    "B and E Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "C and E Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Fix the reference shape.**\n\n$\\mathrm{SF_4}$: sulphur has $6$ valence electrons, $4$ go into bonds, leaving $2$ as one lone pair.\n\n$$\\text{SN}=4\\ \\text{bond pairs}+1\\ \\text{lone pair}=5\\quad\\Longrightarrow\\quad sp^3d,\\ \\textbf{see-saw}.$$\n\nSo we are looking for species that are also $4$ bond pairs $+\\ 1$ lone pair.\n\n**A. $\\mathrm{BrF_4^-}$:** $7+1=8$ electrons on Br, $4$ used in bonds, $4$ left $=2$ lone pairs. $\\text{SN}=6$, square planar. **No.**\n\n**B. $\\mathrm{CH_4}$:** $4$ bond pairs, no lone pair. $\\text{SN}=4$, tetrahedral. **No.**\n\n**C. $\\mathrm{IF_4^+}$:** $7-1=6$ electrons on I, $4$ used in bonds, $2$ left $=1$ lone pair. $\\text{SN}=5$, see-saw. **Yes.**\n\n**D. $\\mathrm{XeF_4}$:** $8$ electrons on Xe, $4$ in bonds, $4$ left $=2$ lone pairs. $\\text{SN}=6$, square planar. **No.**\n\n**E. $\\mathrm{XeO_2F_2}$:** four atoms are attached, so four $\\sigma$ bonds; the two $\\mathrm{Xe{=}O}$ double bonds still count once each. Xe keeps one lone pair. $\\text{SN}=5$, see-saw. **Yes.**\n\nSo $\\mathrm{SF_4}$ is isostructural with **C and E only**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q54",

@@ -2242,11 +2242,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.vsepr-shapes-and-hybridisation",
+   "pattern_id": "counting-species-by-hybridisation",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following species:\n\n$$\\mathrm{BrF_5},\\ \\mathrm{XeF_5^-},\\ \\mathrm{BF_4^-},\\ \\mathrm{ICl_4^-},\\ \\mathrm{XeF_4},\\ \\mathrm{SF_4},\\ \\mathrm{NH_4^+},\\ \\mathrm{ClF_3},\\ \\mathrm{XeF_2},\\ \\mathrm{ICl_2^-}$$\n\nNumber of species having $sp^3d$ hybridized central atom is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2254,10 +2254,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The rule.**\n\nHybridisation follows the steric number $\\text{SN}=\\sigma\\text{-bonds}+\\text{lone pairs}$, and $sp^3d$ means $\\text{SN}=5$. For the central atom: take its valence electrons, adjust for the charge, subtract one for each bonded atom, and halve the remainder to get the lone pairs.\n\n**Species by species.**\n\n| Species | Valence $e^-$ on centre | Bonds | Lone pairs | SN | Hybridisation |\n|---|---|---|---|---|---|\n| $\\mathrm{BrF_5}$ | 7 | 5 | 1 | 6 | $sp^3d^2$ |\n| $\\mathrm{XeF_5^-}$ | $8+1=9$ | 5 | 2 | 7 | $sp^3d^3$ |\n| $\\mathrm{BF_4^-}$ | $3+1=4$ | 4 | 0 | 4 | $sp^3$ |\n| $\\mathrm{ICl_4^-}$ | $7+1=8$ | 4 | 2 | 6 | $sp^3d^2$ |\n| $\\mathrm{XeF_4}$ | 8 | 4 | 2 | 6 | $sp^3d^2$ |\n| $\\mathrm{SF_4}$ | 6 | 4 | 1 | 5 | $\\mathbf{sp^3d}$ |\n| $\\mathrm{NH_4^+}$ | $5-1=4$ | 4 | 0 | 4 | $sp^3$ |\n| $\\mathrm{ClF_3}$ | 7 | 3 | 2 | 5 | $\\mathbf{sp^3d}$ |\n| $\\mathrm{XeF_2}$ | 8 | 2 | 3 | 5 | $\\mathbf{sp^3d}$ |\n| $\\mathrm{ICl_2^-}$ | $7+1=8$ | 2 | 3 | 5 | $\\mathbf{sp^3d}$ |\n\n**Count.**\n\n$\\mathrm{SF_4}$, $\\mathrm{ClF_3}$, $\\mathrm{XeF_2}$ and $\\mathrm{ICl_2^-}$ — the four trigonal-bipyramidal-based species, giving see-saw, T-shape and linear geometries.\n\n$$\\textbf{Answer: }4.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q72",

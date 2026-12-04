@@ -1656,22 +1656,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "bond-order-and-unpaired-electrons-of-o2-species",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement (I):** The correct sequence of bond lengths in the following species is:\n\n$$\\mathrm{O_2^+}<\\mathrm{O_2}<\\mathrm{O_2^-}<\\mathrm{O_2^{2-}}$$\n\n**Statement (II):** The correct sequence of number of unpaired electrons in the following species is:\n\n$$\\mathrm{O_2}>\\mathrm{O_2^+}>\\mathrm{O_2^-}>\\mathrm{O_2^{2-}}$$\n\nIn the light of the above statements, choose the **correct answer** from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Start from the MO configuration of $\\mathrm{O_2}$.**\n\nThe last electrons go into the two degenerate antibonding orbitals $\\pi^*_{2p_x}$ and $\\pi^*_{2p_y}$. In neutral $\\mathrm{O_2}$ these hold $2$ electrons, one in each, both unpaired.\n\nAdding or removing electrons changes only this $\\pi^*$ level:\n\n| Species | $\\pi^*$ electrons | Bond order | Unpaired |\n|---|---|---|---|\n| $\\mathrm{O_2^+}$ | 1 | 2.5 | 1 |\n| $\\mathrm{O_2}$ | 2 | 2.0 | 2 |\n| $\\mathrm{O_2^-}$ | 3 | 1.5 | 1 |\n| $\\mathrm{O_2^{2-}}$ | 4 | 1.0 | 0 |\n\n**Statement I — bond lengths.**\n\nBond length falls as bond order rises, so the order of increasing bond length is the order of decreasing bond order:\n\n$$\\mathrm{O_2^+}<\\mathrm{O_2}<\\mathrm{O_2^-}<\\mathrm{O_2^{2-}}.$$\n\nThis is exactly what Statement I says — **true**.\n\n**Statement II — unpaired electrons.**\n\nFrom the table the counts are $2,1,1,0$. So $\\mathrm{O_2}$ does come first and $\\mathrm{O_2^{2-}}$ last, but $\\mathrm{O_2^+}$ and $\\mathrm{O_2^-}$ both have exactly **one** unpaired electron — they tie. Writing $\\mathrm{O_2^+}>\\mathrm{O_2^-}$ is therefore wrong, and Statement II is **false**.\n\nStatement I is true but Statement II is false.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q54",

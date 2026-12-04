@@ -1,0 +1,110 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.bonding",
+ "chapterSlug": "bonding",
+ "chapterFullSlug": "che-bonding",
+ "chapterName": "Chemical Bonding & Molecular Structure",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.bonding.molecular-orbital-theory",
+ "subtopicSlug": "molecular-orbital-theory",
+ "subtopicName": "Molecular orbital theory",
+ "patterns": [
+  {
+   "id": "bond-order-and-unpaired-electrons-of-o2-species",
+   "name": "Bond order and unpaired electrons of the oxygen family",
+   "approach_note": "Fill the MO diagram once for $\\mathrm{O_2}$ and then add or remove electrons from the $\\pi^*$ level. Bond order falls as you add electrons, so bond length rises; the unpaired count is whatever the $\\pi^*$ pair of orbitals holds — $2,1,1,0$ for $\\mathrm{O_2},\\mathrm{O_2^+},\\mathrm{O_2^-},\\mathrm{O_2^{2-}}$. Note the two middle species **tie**, which is what order-based statements usually get wrong.",
+   "count": 1
+  },
+  {
+   "id": "recognising-a-molecular-orbital-picture",
+   "name": "Recognising a molecular orbital from its picture",
+   "approach_note": "Decide two things from the drawing. First the **type**: lobes overlapping head-on along the internuclear axis are $\\sigma$, lobes overlapping sideways above and below it are $\\pi$. Then the **phase**: shading that matches across the two atoms is bonding, shading that is reversed (a node between the nuclei) is antibonding.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q53",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 53,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.bonding",
+   "chapter_name": "Chemical Bonding & Molecular Structure",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "bond-order-and-unpaired-electrons-of-o2-species",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement (I):** The correct sequence of bond lengths in the following species is:\n\n$$\\mathrm{O_2^+}<\\mathrm{O_2}<\\mathrm{O_2^-}<\\mathrm{O_2^{2-}}$$\n\n**Statement (II):** The correct sequence of number of unpaired electrons in the following species is:\n\n$$\\mathrm{O_2}>\\mathrm{O_2^+}>\\mathrm{O_2^-}>\\mathrm{O_2^{2-}}$$\n\nIn the light of the above statements, choose the **correct answer** from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Statement I is true but Statement II is false"
+   },
+   "answer_source": "official",
+   "solution": "**Start from the MO configuration of $\\mathrm{O_2}$.**\n\nThe last electrons go into the two degenerate antibonding orbitals $\\pi^*_{2p_x}$ and $\\pi^*_{2p_y}$. In neutral $\\mathrm{O_2}$ these hold $2$ electrons, one in each, both unpaired.\n\nAdding or removing electrons changes only this $\\pi^*$ level:\n\n| Species | $\\pi^*$ electrons | Bond order | Unpaired |\n|---|---|---|---|\n| $\\mathrm{O_2^+}$ | 1 | 2.5 | 1 |\n| $\\mathrm{O_2}$ | 2 | 2.0 | 2 |\n| $\\mathrm{O_2^-}$ | 3 | 1.5 | 1 |\n| $\\mathrm{O_2^{2-}}$ | 4 | 1.0 | 0 |\n\n**Statement I — bond lengths.**\n\nBond length falls as bond order rises, so the order of increasing bond length is the order of decreasing bond order:\n\n$$\\mathrm{O_2^+}<\\mathrm{O_2}<\\mathrm{O_2^-}<\\mathrm{O_2^{2-}}.$$\n\nThis is exactly what Statement I says — **true**.\n\n**Statement II — unpaired electrons.**\n\nFrom the table the counts are $2,1,1,0$. So $\\mathrm{O_2}$ does come first and $\\mathrm{O_2^{2-}}$ last, but $\\mathrm{O_2^+}$ and $\\mathrm{O_2^-}$ both have exactly **one** unpaired electron — they tie. Writing $\\mathrm{O_2^+}>\\mathrm{O_2^-}$ is therefore wrong, and Statement II is **false**.\n\nStatement I is true but Statement II is false.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q53",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 53,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.bonding",
+   "chapter_name": "Chemical Bonding & Molecular Structure",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "recognising-a-molecular-orbital-picture",
+   "format": "single",
+   "question": "Which of the following pictorial diagram most correctly represents the $\\pi^*$ ($\\pi$-antibonding) molecular orbital between two atoms if the internuclear axis is taken to be in the $z$-direction (the $z$-axis is drawn horizontally, pointing to the right)?\n\n*(Shaded and unshaded lobes mark the two opposite phases of the wavefunction; the dots are the nuclei.)*",
+   "options": [
+    "Merged lobes above and below the axis, one phase above and the other below",
+    "Two side-by-side p orbitals with matching phases above the axis",
+    "Two side-by-side p orbitals with reversed phases across the axis",
+    "Four lobes in a row along the internuclear axis"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Two side-by-side p orbitals with reversed phases across the axis"
+   },
+   "answer_source": "official",
+   "solution": "**Decide the type first: $\\sigma$ or $\\pi$?**\n\nThe internuclear axis is $z$. A $\\pi$ molecular orbital is built from $p$ orbitals that point **perpendicular** to that axis ($p_x$ or $p_y$), so its lobes sit above and below the axis and overlap sideways. A $\\sigma$ orbital comes from head-on overlap **along** the axis.\n\nOption 4 shows four lobes strung out along the horizontal axis — that is head-on, $p_z$ with $p_z$, so it is a $\\sigma$-type orbital. Rule it out.\n\n**Now the phase: bonding or antibonding?**\n\nIn a **bonding** orbital the two atomic orbitals combine in phase, so the shading above the axis matches on both atoms and electron density builds up between the nuclei. In an **antibonding** orbital the phases are reversed, which puts a node between the two nuclei.\n\n- Option 1 shows the lobes merged into a single bonding $\\pi$ cloud, one phase above and the other below — in phase, so $\\pi$, not $\\pi^*$.\n- Option 2 has both upper lobes shaded and both lower lobes unshaded: the phases match across the two atoms, so this is the bonding $\\pi$ orbital.\n- Option 3 has the left atom shaded above and the right atom shaded below. The phases are **reversed** between the atoms, creating a nodal plane between the nuclei perpendicular to the axis, while the lobes still lie above and below the axis.\n\nSideways overlap plus a node between the nuclei is exactly the definition of $\\pi^*$, so **option 3** is the correct picture.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 180 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"72\" cy=\"96\" r=\"3\" fill=\"currentColor\"/><circle cx=\"108\" cy=\"96\" r=\"3\" fill=\"currentColor\"/><path d=\"M 26 90 C 30 36 150 36 154 90 C 132 108 48 108 26 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 24 102 C 46 84 134 84 156 102 C 150 158 30 158 24 102 Z\"/></svg>",
+    "<svg viewBox=\"0 0 170 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><circle cx=\"112\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><path d=\"M 60 90 C 32 78 30 34 60 28 C 90 34 88 78 60 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 60 90 C 32 102 30 146 60 152 C 90 146 88 102 60 90 Z\"/><path d=\"M 112 90 C 84 78 82 34 112 28 C 142 34 140 78 112 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 112 90 C 84 102 82 146 112 152 C 142 146 140 102 112 90 Z\"/></svg>",
+    "<svg viewBox=\"0 0 170 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><circle cx=\"112\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><path d=\"M 60 90 C 32 78 30 34 60 28 C 90 34 88 78 60 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 60 90 C 32 102 30 146 60 152 C 90 146 88 102 60 90 Z\"/><path d=\"M 112 90 C 84 78 82 34 112 28 C 142 34 140 78 112 90 Z\"/><path d=\"M 112 90 C 84 102 82 146 112 152 C 142 146 140 102 112 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/></svg>",
+    "<svg viewBox=\"0 0 230 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"72\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"150\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><path d=\"M 72 60 C 60 32 26 30 14 60 C 26 90 60 88 72 60 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 72 60 C 82 36 104 34 114 60 C 104 86 82 84 72 60 Z\"/><path d=\"M 150 60 C 140 36 118 34 108 60 C 118 86 140 84 150 60 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 150 60 C 162 32 196 30 208 60 C 196 90 162 88 150 60 Z\"/></svg>"
+   ]
+  }
+ ]
+}

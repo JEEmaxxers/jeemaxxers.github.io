@@ -1655,22 +1655,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.vsepr-shapes-and-hybridisation",
+   "pattern_id": "octet-rule-and-lone-pair-counting",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** The number of compounds among $\\mathrm{SO_2}$, $\\mathrm{SO_3}$, $\\mathrm{SF_4}$, $\\mathrm{SF_6}$ and $\\mathrm{H_2S}$ in which sulphur does not obey the Octet rule is 3.\n\n**Statement II:** Among $[\\mathrm{H_2O},\\ \\mathrm{ClF_3},\\ \\mathrm{SF_4}]$, $[\\mathrm{NH_3},\\ \\mathrm{BrF_5},\\ \\mathrm{SF_4}]$, $[\\mathrm{BrF_5},\\ \\mathrm{ClF_3},\\ \\mathrm{XeF_4}]$ and $[\\mathrm{XeF_4},\\ \\mathrm{ClF_3},\\ \\mathrm{H_2O}]$, the number of sets in which all the molecules have one lone pair of electrons on the central atom is 1.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I — count the electrons around sulphur.**\n\n| Compound | Electrons around S | Octet? |\n|---|---|---|\n| $\\mathrm{SO_2}$ | 10 (two double bonds + one lone pair) | expanded |\n| $\\mathrm{SO_3}$ | 12 (three double bonds) | expanded |\n| $\\mathrm{SF_4}$ | 10 (four bonds + one lone pair) | expanded |\n| $\\mathrm{SF_6}$ | 12 (six bonds) | expanded |\n| $\\mathrm{H_2S}$ | 8 (two bonds + two lone pairs) | obeys |\n\nFour compounds break the octet rule, not three. **Statement I is false.**\n\n**Statement II — lone pairs on the central atom.**\n\n$$\\mathrm{H_2O}:2,\\quad \\mathrm{NH_3}:1,\\quad \\mathrm{ClF_3}:2,\\quad \\mathrm{SF_4}:1,\\quad \\mathrm{BrF_5}:1,\\quad \\mathrm{XeF_4}:2.$$\n\nNow test each set, rejecting it as soon as one member has the wrong count:\n\n- $[\\mathrm{H_2O},\\mathrm{ClF_3},\\mathrm{SF_4}]=(2,2,1)$ — no.\n- $[\\mathrm{NH_3},\\mathrm{BrF_5},\\mathrm{SF_4}]=(1,1,1)$ — **yes**.\n- $[\\mathrm{BrF_5},\\mathrm{ClF_3},\\mathrm{XeF_4}]=(1,2,2)$ — no.\n- $[\\mathrm{XeF_4},\\mathrm{ClF_3},\\mathrm{H_2O}]=(2,2,2)$ — no.\n\nExactly one set qualifies. **Statement II is true.**\n\nStatement I is false but Statement II is true.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q54",
@@ -1839,22 +1844,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.lewis-structures-and-bond-parameters",
+   "pattern_id": "bond-angle-trends-and-ionic-character",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** $\\mathrm{F_2O}<\\mathrm{H_2O}<\\mathrm{Cl_2O}$ is the correct trend in terms of bond angle.\n\n**Statement II:** $\\mathrm{SiF_4}$, $\\mathrm{SnF_4}$ and $\\mathrm{PbF_4}$ are ionic in nature.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I — bond angles.**\n\nAll three are bent molecules with two lone pairs on oxygen, so the comparison is settled by where the bond pairs sit.\n\nFluorine is **more** electronegative than oxygen, so in $\\mathrm{F_2O}$ the bond pairs are pulled away from the central oxygen; they are further apart from each other, repel less, and the angle closes up to about $103^\\circ$.\n\nChlorine is **less** electronegative than oxygen, so in $\\mathrm{Cl_2O}$ the bond pairs stay close to oxygen and repel strongly, pushing the angle out to about $111^\\circ$. The large size of the chlorine atoms adds further steric widening.\n\nWater sits between them at about $104.5^\\circ$:\n\n$$\\mathrm{F_2O}\\ (103^\\circ)<\\mathrm{H_2O}\\ (104.5^\\circ)<\\mathrm{Cl_2O}\\ (111^\\circ).$$\n\n**Statement I is true.**\n\n**Statement II — ionic character.**\n\nGoing down group 14 the $+4$ centre gets larger and less polarising, so the tetrafluorides become more ionic: $\\mathrm{SnF_4}$ and $\\mathrm{PbF_4}$ are indeed ionic solids. But $\\mathrm{SiF_4}$ is a small, highly charged centre — by Fajans' rules it is strongly covalent, and in fact it is a molecular **gas** at room temperature.\n\nSince one of the three is covalent, **Statement II is false.**\n\nStatement I is true but Statement II is false.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q60",

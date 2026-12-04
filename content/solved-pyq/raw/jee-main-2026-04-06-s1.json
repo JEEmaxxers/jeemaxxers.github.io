@@ -1679,22 +1679,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.lewis-structures-and-bond-parameters",
+   "pattern_id": "comparing-lewis-structures-of-two-species",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The pairs among $A=\\left[\\mathrm{SO_3^{2-}},\\mathrm{CO_3^{2-}}\\right]$, $B=\\left[\\mathrm{O_2^{2-}},\\mathrm{F_2}\\right]$, $C=\\left[\\mathrm{CN^-},\\mathrm{CO}\\right]$, $D=\\left[\\mathrm{NH_3},\\mathrm{H_3O^+}\\right]$ and $E=\\left[\\mathrm{MnO_4^-},\\mathrm{CrO_4^{2-}}\\right]$ that do not have similar Lewis dot structure are",
+   "options": [
+    "A, B and E",
+    "A and E",
+    "B, C and D",
+    "C and D"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "A and E"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Pair A — $\\mathrm{SO_3^{2-}}$ and $\\mathrm{CO_3^{2-}}$.**\n\nIn $\\mathrm{CO_3^{2-}}$ carbon has $4+2=6$ electrons to share among three oxygens and keeps **no** lone pair: $\\text{SN}=3$, trigonal planar.\n\nIn $\\mathrm{SO_3^{2-}}$ sulphur has $6+2=8$ electrons, uses six in bonding and keeps **one lone pair**: $\\text{SN}=4$, pyramidal.\n\nDifferent dot structures — **A qualifies.**\n\n**Pair B — $\\mathrm{O_2^{2-}}$ and $\\mathrm{F_2}$.**\n\nValence electrons: $6+6+2=14$ and $7+7=14$. Both are drawn as a single bond with three lone pairs on each atom. **Similar.**\n\n**Pair C — $\\mathrm{CN^-}$ and $\\mathrm{CO}$.**\n\nBoth have $10$ valence electrons: a triple bond and one lone pair on each atom. Classic isoelectronic pair. **Similar.**\n\n**Pair D — $\\mathrm{NH_3}$ and $\\mathrm{H_3O^+}$.**\n\n$5+3=8$ and $6+3-1=8$ valence electrons: three bond pairs and one lone pair, pyramidal in both cases. **Similar.**\n\n**Pair E — $\\mathrm{MnO_4^-}$ and $\\mathrm{CrO_4^{2-}}$.**\n\nBoth are tetrahedral, but the dot structures are not the same. Manganese is $+7$ here and needs **three** $\\mathrm{Mn{=}O}$ double bonds plus one $\\mathrm{Mn{-}O^-}$ single bond; chromium is $+6$ and needs only **two** $\\mathrm{Cr{=}O}$ double bonds plus two $\\mathrm{Cr{-}O^-}$ single bonds. Different numbers of double bonds and of negatively charged oxygens — **E qualifies.**\n\nSo the pairs that do *not* have similar Lewis dot structures are **A and E**.\n\nThe trap is reading \"similar structure\" as \"same shape\": E is the same *shape* in both cases, and is still a correct answer because the **dot** structures differ.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q55",

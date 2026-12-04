@@ -1666,22 +1666,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.vsepr-shapes-and-hybridisation",
+   "pattern_id": "shapes-of-autoionisation-ions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Bromine trifluoride autoionizes to form $\\mathrm{BrF_2^+}$ and $\\mathrm{BrF_4^-}$. The shapes of the cation and anion are respectively ________ and ________.",
+   "options": [
+    "bent, square planar",
+    "linear, square planar",
+    "bent, see-saw",
+    "linear, tetrahedral"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "bent, square planar"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The autoionisation.**\n\n$$2\\,\\mathrm{BrF_3}\\rightleftharpoons\\mathrm{BrF_2^+}+\\mathrm{BrF_4^-}$$\n\nOne molecule hands a fluoride to the other, so the cation ends up with one fewer F and the anion with one more.\n\n**Cation $\\mathrm{BrF_2^+}$.**\n\nBromine has $7$ valence electrons; the $+$ charge removes one, leaving $6$. Two go into the two $\\mathrm{Br{-}F}$ bonds, leaving $4$ electrons $=2$ lone pairs.\n\n$$\\text{SN}=2+2=4\\quad\\Longrightarrow\\quad sp^3,\\ \\text{tetrahedral electron geometry},\\ \\textbf{bent shape}.$$\n\n**Anion $\\mathrm{BrF_4^-}$.**\n\nBromine has $7$ valence electrons; the $-$ charge adds one, giving $8$. Four go into the four bonds, leaving $4$ electrons $=2$ lone pairs.\n\n$$\\text{SN}=4+2=6\\quad\\Longrightarrow\\quad sp^3d^2,\\ \\text{octahedral electron geometry}.$$\n\nThe two lone pairs take the axial positions, as far from each other as possible, leaving the four fluorines in a plane: **square planar**.\n\nSo the shapes are **bent** and **square planar**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q54",

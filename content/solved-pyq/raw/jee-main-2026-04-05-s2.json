@@ -1660,22 +1660,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.lewis-structures-and-bond-parameters",
+   "pattern_id": "covalent-radius-and-bond-length",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The covalent radii of atoms $A$ and $B$ are $r_A$ and $r_B$, respectively. The covalent bond length and total length of $AB$ molecule are respectively",
+   "options": [
+    "$(r_A+r_B),\\ 2(r_A+r_B)$",
+    "$\\dfrac12(r_A+r_B),\\ (r_A+r_B)$",
+    "$(r_A+r_B),\\ (r_A+r_B)$",
+    "$2(r_A+r_B),\\ \\dfrac12(r_A+r_B)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$(r_A+r_B),\\ 2(r_A+r_B)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the covalent radius measures.**\n\nThe covalent radius of an atom is the distance from its nucleus out to the point where it meets its bonding partner. Picture the two atoms as overlapping spheres touching along the bond.\n\n**Bond length.**\n\nThe bond length is the internuclear distance, nucleus of $A$ to nucleus of $B$:\n\n$$d_{A-B}=r_A+r_B.$$\n\n**Total length of the molecule.**\n\nThe molecule extends one further radius beyond each nucleus, out to the outer edge of each atom:\n\n$$L=\\underbrace{r_A}_{\\text{left edge to A}}+\\underbrace{\\left(r_A+r_B\\right)}_{\\text{A to B}}+\\underbrace{r_B}_{\\text{B to right edge}}=2\\left(r_A+r_B\\right).$$\n\nSo the pair is $(r_A+r_B)$ and $2(r_A+r_B)$ — the total length is exactly twice the bond length.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q54",

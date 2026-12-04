@@ -1670,22 +1670,33 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "recognising-a-molecular-orbital-picture",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following pictorial diagram most correctly represents the $\\pi^*$ ($\\pi$-antibonding) molecular orbital between two atoms if the internuclear axis is taken to be in the $z$-direction (the $z$-axis is drawn horizontally, pointing to the right)?\n\n*(Shaded and unshaded lobes mark the two opposite phases of the wavefunction; the dots are the nuclei.)*",
+   "options": [
+    "Merged lobes above and below the axis, one phase above and the other below",
+    "Two side-by-side p orbitals with matching phases above the axis",
+    "Two side-by-side p orbitals with reversed phases across the axis",
+    "Four lobes in a row along the internuclear axis"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Two side-by-side p orbitals with reversed phases across the axis"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Decide the type first: $\\sigma$ or $\\pi$?**\n\nThe internuclear axis is $z$. A $\\pi$ molecular orbital is built from $p$ orbitals that point **perpendicular** to that axis ($p_x$ or $p_y$), so its lobes sit above and below the axis and overlap sideways. A $\\sigma$ orbital comes from head-on overlap **along** the axis.\n\nOption 4 shows four lobes strung out along the horizontal axis — that is head-on, $p_z$ with $p_z$, so it is a $\\sigma$-type orbital. Rule it out.\n\n**Now the phase: bonding or antibonding?**\n\nIn a **bonding** orbital the two atomic orbitals combine in phase, so the shading above the axis matches on both atoms and electron density builds up between the nuclei. In an **antibonding** orbital the phases are reversed, which puts a node between the two nuclei.\n\n- Option 1 shows the lobes merged into a single bonding $\\pi$ cloud, one phase above and the other below — in phase, so $\\pi$, not $\\pi^*$.\n- Option 2 has both upper lobes shaded and both lower lobes unshaded: the phases match across the two atoms, so this is the bonding $\\pi$ orbital.\n- Option 3 has the left atom shaded above and the right atom shaded below. The phases are **reversed** between the atoms, creating a nodal plane between the nuclei perpendicular to the axis, while the lobes still lie above and below the axis.\n\nSideways overlap plus a node between the nuclei is exactly the definition of $\\pi^*$, so **option 3** is the correct picture.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 180 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"72\" cy=\"96\" r=\"3\" fill=\"currentColor\"/><circle cx=\"108\" cy=\"96\" r=\"3\" fill=\"currentColor\"/><path d=\"M 26 90 C 30 36 150 36 154 90 C 132 108 48 108 26 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 24 102 C 46 84 134 84 156 102 C 150 158 30 158 24 102 Z\"/></svg>",
+    "<svg viewBox=\"0 0 170 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><circle cx=\"112\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><path d=\"M 60 90 C 32 78 30 34 60 28 C 90 34 88 78 60 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 60 90 C 32 102 30 146 60 152 C 90 146 88 102 60 90 Z\"/><path d=\"M 112 90 C 84 78 82 34 112 28 C 142 34 140 78 112 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 112 90 C 84 102 82 146 112 152 C 142 146 140 102 112 90 Z\"/></svg>",
+    "<svg viewBox=\"0 0 170 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><circle cx=\"112\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><path d=\"M 60 90 C 32 78 30 34 60 28 C 90 34 88 78 60 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 60 90 C 32 102 30 146 60 152 C 90 146 88 102 60 90 Z\"/><path d=\"M 112 90 C 84 78 82 34 112 28 C 142 34 140 78 112 90 Z\"/><path d=\"M 112 90 C 84 102 82 146 112 152 C 142 146 140 102 112 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/></svg>",
+    "<svg viewBox=\"0 0 230 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"72\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"150\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><path d=\"M 72 60 C 60 32 26 30 14 60 C 26 90 60 88 72 60 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 72 60 C 82 36 104 34 114 60 C 104 86 82 84 72 60 Z\"/><path d=\"M 150 60 C 140 36 118 34 108 60 C 118 86 140 84 150 60 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 150 60 C 162 32 196 30 208 60 C 196 90 162 88 150 60 Z\"/></svg>"
+   ]
   },
   {
    "id": "jee-main-2026-04-04-s2-q54",

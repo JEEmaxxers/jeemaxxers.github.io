@@ -151,6 +151,62 @@
    "approach_note": "Keep two parallel lists. Chemical names: $\\mathrm{B_1}$ thiamine, $\\mathrm{B_2}$ riboflavin, $\\mathrm{B_6}$ pyridoxine, $\\mathrm{B_{12}}$ cyanocobalamin, C ascorbic acid. Deficiencies: A → xerophthalmia and night blindness, $\\mathrm{B_1}$ → beri-beri, $\\mathrm{B_2}$ → cheilosis, $\\mathrm{B_6}$ → convulsions, $\\mathrm{B_{12}}$ → pernicious anaemia, C → scurvy, D → rickets, E → sterility, K → poor blood clotting."
   }
  ],
+ "che.bonding.lewis-structures-and-bond-parameters": [
+  {
+   "id": "comparing-lewis-structures-of-two-species",
+   "name": "Comparing the Lewis structures of two species",
+   "approach_note": "Count valence electrons for each member of the pair. Equal totals with the same number of atoms usually means the same dot structure, but check the arrangement too — the same formula type can still differ in lone pairs on the central atom or in how many double bonds the structure needs."
+  },
+  {
+   "id": "counting-sigma-bond-pairs-and-lone-pairs",
+   "name": "Counting sigma bond pairs and lone pairs",
+   "approach_note": "The quantity asked for is the steric number: one $\\sigma$ pair per bonded atom, however many bonds the pair shares, plus the lone pairs left on the central atom. Build the Lewis structure first, then count — guessing from the formula alone is where this goes wrong."
+  },
+  {
+   "id": "covalent-radius-and-bond-length",
+   "name": "Covalent radius and bond length",
+   "approach_note": "The covalent radius is measured from the nucleus to where the bond is shared, so the **bond length** of A–B is $r_A+r_B$. The **total length** of the molecule runs from one outer edge to the other, which adds one more radius at each end: $r_A+(r_A+r_B)+r_B=2(r_A+r_B)$."
+  },
+  {
+   "id": "bond-angle-trends-and-ionic-character",
+   "name": "Bond angle trends and ionic character",
+   "approach_note": "Bond angle at a central atom widens when the bonded atoms are less electronegative, because the bond pairs stay closer in and repel each other more. For ionic character use Fajans' rules: the larger, more easily polarised metal centre lower down a group gives the more ionic halide, while a small, highly charged centre gives a covalent molecular one."
+  }
+ ],
+ "che.bonding.molecular-orbital-theory": [
+  {
+   "id": "bond-order-and-unpaired-electrons-of-o2-species",
+   "name": "Bond order and unpaired electrons of the oxygen family",
+   "approach_note": "Fill the MO diagram once for $\\mathrm{O_2}$ and then add or remove electrons from the $\\pi^*$ level. Bond order falls as you add electrons, so bond length rises; the unpaired count is whatever the $\\pi^*$ pair of orbitals holds — $2,1,1,0$ for $\\mathrm{O_2},\\mathrm{O_2^+},\\mathrm{O_2^-},\\mathrm{O_2^{2-}}$. Note the two middle species **tie**, which is what order-based statements usually get wrong."
+  },
+  {
+   "id": "recognising-a-molecular-orbital-picture",
+   "name": "Recognising a molecular orbital from its picture",
+   "approach_note": "Decide two things from the drawing. First the **type**: lobes overlapping head-on along the internuclear axis are $\\sigma$, lobes overlapping sideways above and below it are $\\pi$. Then the **phase**: shading that matches across the two atoms is bonding, shading that is reversed (a node between the nuclei) is antibonding."
+  }
+ ],
+ "che.bonding.vsepr-shapes-and-hybridisation": [
+  {
+   "id": "isostructural-species",
+   "name": "Finding isostructural species",
+   "approach_note": "Two species are isostructural when they have the same **shape**, which means the same steric number *and* the same split between bond pairs and lone pairs. So for each candidate count $\\text{SN}=\\sigma\\text{-bonds}+\\text{lone pairs}$ on the central atom, remembering that a charge adds or removes one electron and that a double bond still counts as one $\\sigma$."
+  },
+  {
+   "id": "counting-species-by-hybridisation",
+   "name": "Counting species by hybridisation",
+   "approach_note": "Work through the list mechanically: valence electrons of the central atom, adjust for the charge, subtract one per bonded atom, halve what is left to get the lone pairs, and add the bonds back to get the steric number. Then read off $4\\to sp^3$, $5\\to sp^3d$, $6\\to sp^3d^2$, $7\\to sp^3d^3$."
+  },
+  {
+   "id": "shapes-of-autoionisation-ions",
+   "name": "Shapes of the ions from autoionisation",
+   "approach_note": "An interhalogen self-ionises by transferring one halide: $2\\,\\mathrm{XY_3}\\rightleftharpoons \\mathrm{XY_2^+}+\\mathrm{XY_4^-}$. Treat each ion separately with VSEPR. The cation has lost an electron pair's worth of charge and the anion has gained one, so their lone-pair counts — and therefore their shapes — are quite different."
+  },
+  {
+   "id": "octet-rule-and-lone-pair-counting",
+   "name": "Octet rule and lone-pair counting",
+   "approach_note": "Count the electrons **around the central atom** in the accepted structure. More than eight means the octet is expanded, which only elements from period 3 onwards can do. For the lone-pair half, go set by set and reject a set as soon as one member has the wrong count."
+  }
+ ],
  "che.coordination.bonding-theories-and-metal-carbonyls": [
   {
    "id": "hybridisation-geometry-and-spin-from-vbt",
