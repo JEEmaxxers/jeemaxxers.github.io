@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
+html { scroll-behavior: smooth; }
+body { text-rendering: optimizeLegibility; }
+
+/* KaTeX: keep long display formulas scrollable instead of overflowing on phones */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.15rem 0; }
+.katex { font-size: 1.04em; }
+
+/* Prose written by the extractor (concept pages) */
+.prose-page h2 { @apply mt-8 mb-2 text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100; }
+.prose-page h3 { @apply mt-6 mb-2 text-base font-semibold text-slate-800 dark:text-slate-200; }
+.prose-page p { @apply my-3 leading-7 text-slate-700 dark:text-slate-300; }
+.prose-page ul { @apply my-3 list-disc space-y-1.5 pl-5 text-slate-700 dark:text-slate-300; }
+.prose-page ol { @apply my-3 list-decimal space-y-1.5 pl-5 text-slate-700 dark:text-slate-300; }
+.prose-page li { @apply leading-7; }
+.prose-page strong { @apply font-semibold text-slate-900 dark:text-slate-100; }
+.prose-page table { @apply my-4 w-full border-collapse text-sm; }
+.prose-page th { @apply border-b border-slate-300 px-2 py-1.5 text-left font-semibold dark:border-slate-600; }
+.prose-page td { @apply border-b border-slate-200 px-2 py-1.5 align-top dark:border-slate-700/60; }
+.prose-page svg { @apply my-5 h-auto w-full max-w-xl rounded-lg bg-white p-2 ring-1 ring-slate-200 dark:bg-slate-100 dark:ring-slate-700; }
+.prose-page code { @apply rounded bg-slate-100 px-1 py-0.5 text-[0.9em] dark:bg-slate-800; }

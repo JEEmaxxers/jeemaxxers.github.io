@@ -1,0 +1,52 @@
+/** Build-time math + markdown. Everything is rendered to HTML during the build: no client-side JS. */
+import katex from "katex";
+import { marked } from "marked";
+
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+export function tex(src, display = false) {
+  if (!src) return "";
+  try {
+    return katex.renderToString(src, { displayMode: display, throwOnError: false, strict: false, output: "html" });
+  } catch {
+    return `<code>${esc(src)}</code>`;
+  }
+}
+
+/** Plain text that may contain $…$ (and \( … \)) inline math. Non-math parts are escaped. */
+export function mathText(s) {
+  if (!s) return "";
+  const parts = String(s).split(/(\$[^$]+\$)/g);
+  return parts
+    .map((p) => (p.startsWith("$") && p.endsWith("$") && p.length > 2 ? tex(p.slice(1, -1), false) : esc(p)))
+    .join("");
+}
+
+/** Markdown → HTML with $…$ / $$…$$ rendered and inline <svg> passed through untouched. */
+export function markdownToHtml(md) {
+  const svg = [];
+  let src = md.replace(/<svg[\s\S]*?<\/svg>/gi, (m) => `@@SVG${svg.push(m) - 1}@@`);
+
+  const math = [];
+  src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => `@@MATH${math.push(tex(t.trim(), true)) - 1}@@`);
+  src = src.replace(/(?<!\\)\$([^$\n]+?)\$/g, (_, t) => `@@MATH${math.push(tex(t.trim(), false)) - 1}@@`);
+
+  let html = marked.parse(src, { async: false, gfm: true, breaks: false });
+  html = html.replace(/@@MATH(\d+)@@/g, (_, i) => math[+i]);
+  html = html.replace(/@@SVG(\d+)@@/g, (_, i) => svg[+i]);
+  return html;
+}
+
+/** First sentence(s) of a concept body, as plain text, for meta descriptions. */
+export function plainSummary(md, max = 155) {
+  const text = md
+    .replace(/<svg[\s\S]*?<\/svg>/gi, " ")
+    .replace(/\$\$[\s\S]*?\$\$/g, " ")
+    .replace(/\$[^$\n]*\$/g, " ")
+    .replace(/[#*_`>|-]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  return cut.slice(0, cut.lastIndexOf(" ")) + "…";
+}

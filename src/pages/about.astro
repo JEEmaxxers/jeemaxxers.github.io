@@ -1,0 +1,67 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../lib/site.mjs";
+import { EXAMS, pyq, conceptIndex, extractReport } from "../lib/content.mjs";
+const questions = EXAMS.reduce((a, e) => a + pyq[e.slug].questionCount, 0);
+const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
+---
+<Base title="About" description="What JEE MAXXERS is, how the formula sheets and weightage numbers were produced, and what is deliberately not published here." path="/about">
+  <h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">About this site</h1>
+  <div class="prose-page mt-6 max-w-3xl">
+    <p>
+      {SITE.name} is a free, open study reference for <strong>JEE Main</strong>, <strong>JEE Advanced</strong> and
+      <strong>MHT-CET</strong>. It holds three things: formula sheets scoped to each exam's syllabus, short concept
+      pages, and a chapter-by-chapter analysis of what past papers have actually asked. There is no sign-up, no
+      paywall and no advertising.
+    </p>
+
+    <h2>How the numbers were produced</h2>
+    <p>
+      Past papers for all three exams were collected from their official sources and read question by question.
+      Each question was assigned to one chapter of a single shared chapter list, so that the three exams can be
+      compared on the same footing. The counts you see — questions per chapter, marks per chapter, share of the
+      paper, and the year-by-year trend — are simple tabulations of those tags across
+      {papers} papers and {questions.toLocaleString("en-IN")} questions.
+    </p>
+    <p>
+      Tagging is a judgement call: a question that mixes two chapters has to be filed under one of them, and
+      occasionally a tag is simply wrong. Treat every weightage figure as <strong>approximate, based on topic
+      tagging</strong> — good enough to decide what to revise first, not a prediction of any future paper.
+    </p>
+
+    <h2>How the formulas and concept pages were written</h2>
+    <p>
+      All {extractReport.formulas} formulas and all {conceptIndex.length} concept pages were written for this
+      project, including the diagrams, which are drawn as inline vector graphics. Nothing is copied from a
+      textbook, a coaching handout or another website. Where a formula applies to only some of the three exams,
+      it is tagged and shown only on those sheets.
+    </p>
+    <p>
+      The chapter-to-syllabus mapping was set from the official syllabi and is being re-checked line by line
+      against the current brochures, which is why formula pages carry the note
+      <strong>"Syllabus mapping being verified for 2027."</strong> If a chapter looks wrongly included or
+      excluded for your exam, that note is why — and a correction is welcome.
+    </p>
+
+    <h2>What is not published here</h2>
+    <p>
+      Deliberately: no question papers, no question text or images, no official answer keys, no worked
+      solutions and no PDFs. Those belong to the examining bodies, and reproducing them is not the point of this
+      site. What is published is the analysis layer — counts, trends and my own explanations — which is the part
+      that is actually useful when you are deciding how to spend a week of revision.
+    </p>
+
+    <h2>Accuracy and corrections</h2>
+    <p>
+      This is a one-person project and it will contain mistakes: a wrong constant, a chapter tagged oddly, a
+      formula that needs a condition attached. Nothing here is officially endorsed, and it is not affiliated
+      with the NTA, the IITs or the Maharashtra CET Cell. Always check anything decisive against your official
+      syllabus and NCERT.
+    </p>
+    <p>
+      Found an error? <a class="text-sky-700 underline dark:text-sky-400" href={SITE.issues} rel="noopener">Open an issue</a>
+      — say which page and what is wrong, and it will be fixed. The site is also on
+      <a class="text-sky-700 underline dark:text-sky-400" href={SITE.youtube} rel="noopener">YouTube</a>.
+    </p>
+  </div>
+</Base>

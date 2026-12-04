@@ -1,0 +1,86 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../lib/site.mjs";
+import { EXAMS, pyq, conceptIndex, extractReport } from "../lib/content.mjs";
+
+const questions = EXAMS.reduce((a, e) => a + pyq[e.slug].questionCount, 0);
+const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
+const stats = [
+  { n: extractReport.formulas.toLocaleString("en-IN"), l: "formulas, written here" },
+  { n: conceptIndex.length, l: "concept pages" },
+  { n: questions.toLocaleString("en-IN"), l: "past questions analysed" },
+  { n: papers, l: "papers tagged chapter by chapter" },
+];
+const desc = "Free formula sheets, concept pages and chapter weightage analysis for JEE Main, JEE Advanced and MHT-CET — built from a chapter-by-chapter tagging of past papers.";
+---
+<Base title={SITE.name} description={desc} path="/">
+  <section class="py-6 sm:py-10">
+    <p class="text-sm font-medium uppercase tracking-widest text-sky-600 dark:text-sky-400">{SITE.tagline}</p>
+    <h1 class="mt-3 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
+      Study the paper, not the rumour.
+    </h1>
+    <p class="mt-4 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300">
+      Every chapter of JEE Main, JEE Advanced and MHT-CET, tagged across years of past papers — so you can see
+      what actually gets asked, revise the formulas that matter, and read a short page on the idea behind each one.
+      Free, no sign-up, no ads.
+    </p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="#exams" class="rounded-lg bg-sky-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-700">Pick your exam</a>
+      <a href={SITE.youtube} rel="noopener"
+         class="rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">
+        Watch on YouTube
+      </a>
+    </div>
+  </section>
+
+  <dl class="grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-slate-200 sm:grid-cols-4 dark:bg-slate-800">
+    {stats.map((s) => (
+      <div class="bg-white p-4 dark:bg-slate-900">
+        <dt class="text-2xl font-bold text-slate-900 dark:text-white">{s.n}</dt>
+        <dd class="mt-0.5 text-xs leading-5 text-slate-600 dark:text-slate-400">{s.l}</dd>
+      </div>
+    ))}
+  </dl>
+
+  <section id="exams" class="mt-14 scroll-mt-20">
+    <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Choose your exam</h2>
+    <div class="mt-5 grid gap-4 sm:grid-cols-3">
+      {EXAMS.map((e) => (
+        <a href={`/${e.slug}`}
+           class="group rounded-xl border border-slate-200 p-5 transition hover:border-sky-400 hover:shadow-sm dark:border-slate-800 dark:hover:border-sky-500">
+          <h3 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">{e.name}</h3>
+          <p class="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">{e.blurb}</p>
+          <p class="mt-3 text-xs text-slate-500 dark:text-slate-500">
+            {pyq[e.slug].questionCount.toLocaleString("en-IN")} questions · {pyq[e.slug].paperCount} papers analysed
+          </p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-14">
+    <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">What's inside</h2>
+    <div class="mt-5 grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl bg-slate-50 p-5 dark:bg-slate-900">
+        <h3 class="font-semibold text-slate-900 dark:text-white">Formula sheets</h3>
+        <p class="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
+          One page per chapter. Every formula carries what each symbol means and a line on when it applies —
+          the part a printed sheet leaves out.
+        </p>
+      </div>
+      <div class="rounded-xl bg-slate-50 p-5 dark:bg-slate-900">
+        <h3 class="font-semibold text-slate-900 dark:text-white">Concept pages</h3>
+        <p class="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
+          Short pages on the ideas that keep coming back, with diagrams and the traps that cost marks.
+        </p>
+      </div>
+      <div class="rounded-xl bg-slate-50 p-5 dark:bg-slate-900">
+        <h3 class="font-semibold text-slate-900 dark:text-white">PYQ weightage</h3>
+        <p class="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
+          How many questions each chapter has actually drawn, year by year, with the trend — so revision
+          time follows the evidence.
+        </p>
+      </div>
+    </div>
+  </section>
+</Base>

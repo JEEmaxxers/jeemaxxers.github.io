@@ -1,0 +1,47 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { EXAMS, formulaChaptersFor, chapterSlug } from "../../../lib/content.mjs";
+import { LABELS } from "../../../lib/site.mjs";
+
+export function getStaticPaths() {
+  return EXAMS.map((e) => ({ params: { exam: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const subjects = formulaChaptersFor(e.tag);
+const total = subjects.reduce((a, s) => a + s.units.reduce((b, u) => b + u.chapters.reduce((c, ch) => c + ch.count, 0), 0), 0);
+const chapters = subjects.reduce((a, s) => a + s.units.reduce((b, u) => b + u.chapters.length, 0), 0);
+const desc = `${e.name} formula sheet: ${total} formulas across ${chapters} chapters in Physics, Chemistry and Mathematics, each with its symbols and when to use it.`;
+---
+<Base title={`${e.name} formula sheet — all chapters`} description={desc} path={`/${e.slug}/formulas`}>
+  <nav class="text-sm text-slate-500 dark:text-slate-400">
+    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> › Formulas
+  </nav>
+  <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.name} formula sheet</h1>
+  <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
+    {total} formulas across {chapters} chapters, scoped to the {e.name} syllabus. Every formula says what its
+    symbols mean and when it applies — open a chapter to read it.
+  </p>
+  <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{LABELS.syllabus}</p>
+
+  {subjects.map((s) => (
+    <section id={s.id} class="mt-10 scroll-mt-20">
+      <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">{s.name}</h2>
+      {s.units.map((u) => (
+        <div class="mt-5">
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{u.name}</h3>
+          <ul class="mt-2 grid gap-2 sm:grid-cols-2">
+            {u.chapters.map((c) => (
+              <li>
+                <a href={`/${e.slug}/formulas/${chapterSlug(c.id)}`}
+                   class="flex items-baseline justify-between gap-3 rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-sky-400 hover:bg-sky-50/50 dark:border-slate-800 dark:hover:border-sky-500 dark:hover:bg-sky-950/20">
+                  <span class="font-medium text-slate-800 dark:text-slate-200">{c.name}</span>
+                  <span class="shrink-0 text-xs text-slate-500 dark:text-slate-500">{c.count}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  ))}
+</Base>

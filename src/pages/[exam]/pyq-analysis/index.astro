@@ -1,0 +1,186 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { EXAMS, pyq, weightage, SUBJECTS, chapterSlug, pct } from "../../../lib/content.mjs";
+import { barChart, trendChart, stackedBar } from "../../../lib/charts.mjs";
+import { subjectSplit, cumulative, chaptersToCover, movers, quickWins, composition } from "../../../lib/analysis.mjs";
+import { LABELS } from "../../../lib/site.mjs";
+
+export function getStaticPaths() {
+  return EXAMS.map((e) => ({ params: { exam: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const data = pyq[e.slug];
+const rows = weightage(e.slug);
+const inSyl = rows.filter((r) => r.inSyllabus);
+const years = [...data.years].sort((a, b) => a - b);
+const span = years.length ? `${years[0]}–${years[years.length - 1]}` : "";
+
+const split = subjectSplit(rows);
+const splitSvg = stackedBar(split, { title: `${e.name}: questions by subject` });
+const top = inSyl.slice(0, 12);
+const topSvg = barChart(
+  top.map((r) => ({ name: r.name.length > 34 ? r.name.slice(0, 33) + "…" : r.name, value: r.n, label: `${r.n} · ${pct(r.share)}` })),
+  { title: `${e.name}: questions per chapter, ${span}`, unit: "count" });
+const trendSvg = years.length > 1
+  ? trendChart(inSyl.slice(0, 5).map((r) => ({ name: r.name, points: years.map((y) => ({ x: y, y: r.shareByYear?.[y] ?? 0 })) })),
+      years, { title: `${e.name}: share of the paper, top five chapters` })
+  : null;
+
+const half = chaptersToCover(inSyl, 0.5);
+const top10 = cumulative(inSyl, 10);
+const mv = movers(rows, years, data.recentYears);
+const wins = quickWins(rows);
+const comp = composition(data.composition || []);
+const outOfSyllabus = rows.filter((r) => !r.inSyllabus);
+const desc = `${e.name} chapter weightage: which chapters the last ${years.length} years of papers actually asked, from ${data.questionCount} tagged questions across ${data.paperCount} papers.`;
+---
+<Base title={`${e.name} chapter weightage and PYQ analysis`} description={desc} path={`/${e.slug}/pyq-analysis`}>
+  <nav class="text-sm text-slate-500 dark:text-slate-400">
+    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> › PYQ analysis
+  </nav>
+  <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.name}: what the papers actually ask</h1>
+  <p class="mt-3 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
+    Every question in {data.paperCount} {e.name} papers ({span}) was read and filed under one chapter —
+    {data.questionCount.toLocaleString("en-IN")} questions in all. The counts below are those tags added up.
+  </p>
+  <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{LABELS.pyq} A question that spans two chapters is filed under one of them.</p>
+
+  <section class="mt-8 grid gap-4 sm:grid-cols-3">
+    <div class="rounded-xl bg-slate-50 p-4 dark:bg-slate-900">
+      <p class="text-2xl font-bold text-slate-900 dark:text-white">{half}</p>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">chapters cover half of all questions</p>
+    </div>
+    <div class="rounded-xl bg-slate-50 p-4 dark:bg-slate-900">
+      <p class="text-2xl font-bold text-slate-900 dark:text-white">{pct(top10)}</p>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">of questions come from the top 10 chapters</p>
+    </div>
+    <div class="rounded-xl bg-slate-50 p-4 dark:bg-slate-900">
+      <p class="text-2xl font-bold text-slate-900 dark:text-white">{inSyl.length}</p>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">in-syllabus chapters seen at least once</p>
+    </div>
+  </section>
+
+  <section class="mt-10">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Split by subject</h2>
+    <div class="mt-3 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={splitSvg} />
+  </section>
+
+  <section class="mt-10">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">The chapters that carry the paper</h2>
+    <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+      Top 12 by number of questions, {span}. The first {half} chapters alone account for half the paper, so these
+      are where revision time earns the most.
+    </p>
+    <div class="mt-3 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={topSvg} />
+  </section>
+
+  {trendSvg && (
+    <section class="mt-10">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Are they steady?</h2>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+        Share of the paper held by the five biggest chapters, year by year. Flat lines mean a chapter you can
+        count on; a sharp move usually means a small sample that year rather than a change of policy.
+      </p>
+      <div class="mt-3 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={trendSvg} />
+    </section>
+  )}
+
+  {mv && (mv.rising.length > 0 || mv.falling.length > 0) && (
+    <section class="mt-10">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Moving up, moving down</h2>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+        Average share in {mv.recent.join(" and ")} against {mv.early.join(", ")}. Small samples, so read these as
+        hints rather than findings.
+      </p>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <div class="rounded-xl border border-emerald-200 p-4 dark:border-emerald-900/60">
+          <h3 class="font-semibold text-emerald-800 dark:text-emerald-400">Asked more lately</h3>
+          <ul class="mt-2 space-y-1.5 text-sm">
+            {mv.rising.map((r) => (
+              <li class="flex justify-between gap-3">
+                <a class="text-slate-700 hover:underline dark:text-slate-300" href={`/${e.slug}/pyq-analysis/${SUBJECTS.find((s) => s.id === r.subject)?.slug}`}>{r.name}</a>
+                <span class="shrink-0 tabular-nums text-emerald-700 dark:text-emerald-400">+{(r.delta * 100).toFixed(1)} pts</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="rounded-xl border border-rose-200 p-4 dark:border-rose-900/60">
+          <h3 class="font-semibold text-rose-800 dark:text-rose-400">Asked less lately</h3>
+          <ul class="mt-2 space-y-1.5 text-sm">
+            {mv.falling.map((r) => (
+              <li class="flex justify-between gap-3">
+                <a class="text-slate-700 hover:underline dark:text-slate-300" href={`/${e.slug}/pyq-analysis/${SUBJECTS.find((s) => s.id === r.subject)?.slug}`}>{r.name}</a>
+                <span class="shrink-0 tabular-nums text-rose-700 dark:text-rose-400">{(r.delta * 100).toFixed(1)} pts</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {wins.length > 0 && (
+    <section class="mt-10">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Short chapters that keep paying</h2>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+        Chapters that are formula-driven or quick to revise, yet keep appearing. If you are short of time, start here.
+      </p>
+      <ul class="mt-3 grid gap-2 sm:grid-cols-2">
+        {wins.map((r) => (
+          <li class="flex items-baseline justify-between gap-3 rounded-lg border border-slate-200 px-3 py-2 text-sm dark:border-slate-800">
+            <a class="font-medium text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}/formulas/${r.slug}`}>{r.name}</a>
+            <span class="shrink-0 tabular-nums text-slate-500 dark:text-slate-400">{r.n} questions</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {comp.length > 0 && (
+    <section class="mt-10">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">How the paper is built</h2>
+      <table class="mt-3 w-full text-sm">
+        <thead>
+          <tr class="border-b border-slate-300 text-left dark:border-slate-700">
+            <th class="py-2">Question type</th><th class="py-2 text-right">Share of questions</th><th class="py-2 text-right">Negative marking</th>
+          </tr>
+        </thead>
+        <tbody>
+          {comp.map((c) => (
+            <tr class="border-b border-slate-200 dark:border-slate-800">
+              <td class="py-2">{c.name}</td>
+              <td class="py-2 text-right tabular-nums">{pct(c.share)}</td>
+              <td class="py-2 text-right">{c.negative ? "yes" : "no"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  <section class="mt-10">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Every chapter, by subject</h2>
+    <div class="mt-3 grid gap-3 sm:grid-cols-3">
+      {SUBJECTS.map((s) => {
+        const n = rows.filter((r) => r.subject === s.id).length;
+        return (
+          <a href={`/${e.slug}/pyq-analysis/${s.slug}`} class="rounded-lg border border-slate-200 p-4 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
+            <h3 class="font-semibold text-slate-900 dark:text-white">{s.name}</h3>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">{n} chapters, full table and trends →</p>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  {outOfSyllabus.length > 0 && (
+    <section class="mt-10 rounded-xl bg-slate-50 p-5 dark:bg-slate-900">
+      <h2 class="text-base font-semibold text-slate-900 dark:text-white">Chapters in these papers that are outside the current syllabus</h2>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+        These appear in older papers in the sample but are not in the {e.name} syllabus as mapped here, so they are
+        excluded from the formula sheet. {LABELS.syllabus}
+      </p>
+      <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">{outOfSyllabus.map((r) => r.name).join(" · ")}</p>
+    </section>
+  )}
+</Base>

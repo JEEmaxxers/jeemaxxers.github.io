@@ -1,0 +1,31 @@
+---
+import Base from "../../layouts/Base.astro";
+import { conceptIndex, SUBJECTS, EXAMS } from "../../lib/content.mjs";
+const groups = SUBJECTS.map((s) => ({
+  ...s, pages: conceptIndex.filter((p) => p.subject === s.id).sort((a, b) => a.title.localeCompare(b.title)),
+})).filter((g) => g.pages.length);
+const desc = `${conceptIndex.length} concept pages for JEE Main, JEE Advanced and MHT-CET — the core idea of each chapter, with diagrams and the usual traps.`;
+---
+<Base title="Concept pages — Physics, Chemistry, Mathematics" description={desc} path="/concepts">
+  <nav class="text-sm text-slate-500 dark:text-slate-400"><a class="hover:underline" href="/">Home</a> › Concepts</nav>
+  <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Concept pages</h1>
+  <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
+    {conceptIndex.length} pages covering the chapters that past papers keep returning to. Each page is tagged with
+    the exams whose syllabus includes it — {EXAMS.map((e) => e.name).join(", ")}.
+  </p>
+  {groups.map((g) => (
+    <section id={g.id} class="mt-10 scroll-mt-20">
+      <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">{g.name}</h2>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+        {g.pages.map((p) => (
+          <li>
+            <a href={`/concepts/${p.id}`} class="block h-full rounded-lg border border-slate-200 p-4 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
+              <h3 class="font-medium text-slate-900 dark:text-slate-100">{p.title}</h3>
+              <p class="mt-1 line-clamp-2 text-sm leading-6 text-slate-600 dark:text-slate-400">{p.summary}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

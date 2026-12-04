@@ -1,0 +1,95 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { EXAMS, formulaChaptersFor, chapterFormulas, chapterSlug, chapterById,
+         conceptIndex, weightage, subjectById } from "../../../lib/content.mjs";
+import { tex, mathText } from "../../../lib/math.mjs";
+import { LABELS } from "../../../lib/site.mjs";
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const e of EXAMS) {
+    const flat = [];
+    for (const s of formulaChaptersFor(e.tag))
+      for (const u of s.units)
+        for (const c of u.chapters) flat.push({ ...c, subject: s.id, subjectName: s.name, unit: u.name });
+    flat.forEach((c, i) => {
+      paths.push({
+        params: { exam: e.slug, chapter: chapterSlug(c.id) },
+        props: { e, c, prev: flat[i - 1] || null, next: flat[i + 1] || null },
+      });
+    });
+  }
+  return paths;
+}
+const { e, c, prev, next } = Astro.props;
+const rows = chapterFormulas(c.subject, c.id, e.tag);
+
+// group by sub-heading, keeping source order
+const groups = [];
+for (const r of rows) {
+  const g = groups.find((x) => x.sub === r.sub);
+  (g || groups[groups.push({ sub: r.sub, rows: [] }) - 1]).rows.push(r);
+}
+const concept = conceptIndex.find((p) => p.chapter === c.id && p.exams.includes(e.tag));
+const w = weightage(e.slug).find((r) => r.id === c.id);
+const subj = subjectById(c.subject);
+const desc = `${c.name} formulas for ${e.name}: ${rows.length} formulas with symbol meanings and when each one applies.`;
+---
+<Base title={`${c.name} formulas — ${e.name}`} description={desc} path={`/${e.slug}/formulas/${chapterSlug(c.id)}`} ogType="article">
+  <nav class="text-sm text-slate-500 dark:text-slate-400">
+    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> ›
+    <a class="hover:underline" href={`/${e.slug}/formulas`}>Formulas</a> › {c.name}
+  </nav>
+
+  <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{c.name}</h1>
+  <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">
+    {e.name} · {subj?.name} · {c.unit} · {rows.length} formulas
+    {w && <> · <a class="text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}/pyq-analysis/${subj.slug}`}>{w.n} past questions</a></>}
+  </p>
+  <p class="mt-1 text-xs text-amber-700 dark:text-amber-400">{LABELS.syllabus}</p>
+
+  {concept && (
+    <a href={`/concepts/${concept.id}`}
+       class="mt-5 block rounded-lg border border-sky-200 bg-sky-50/60 px-4 py-3 text-sm hover:border-sky-400 dark:border-sky-900 dark:bg-sky-950/30">
+      <span class="font-semibold text-sky-800 dark:text-sky-300">Concept page:</span>
+      <span class="text-slate-700 dark:text-slate-300"> {concept.title} →</span>
+    </a>
+  )}
+
+  {groups.map((g) => (
+    <section class="mt-8">
+      {g.sub && <h2 class="mb-3 text-lg font-semibold tracking-tight text-slate-900 dark:text-white">{g.sub}</h2>}
+      <ul class="space-y-3">
+        {g.rows.map((r) => (
+          <li class="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+            <div class="overflow-x-auto" set:html={tex(r.f, true)} />
+            {r.vars && (
+              <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+                <span class="font-medium text-slate-700 dark:text-slate-300">where </span>
+                <Fragment set:html={mathText(r.vars)} />
+              </p>
+            )}
+            {r.note && (
+              <p class="mt-1.5 text-sm leading-6 text-slate-700 dark:text-slate-300">
+                <Fragment set:html={mathText(r.note)} />
+              </p>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <nav class="mt-12 flex items-stretch justify-between gap-3 border-t border-slate-200 pt-5 text-sm dark:border-slate-800">
+    {prev ? (
+      <a class="max-w-[45%] text-slate-600 hover:text-sky-700 dark:text-slate-400 dark:hover:text-sky-400" href={`/${e.slug}/formulas/${chapterSlug(prev.id)}`}>
+        ← {prev.name}
+      </a>
+    ) : <span />}
+    {next ? (
+      <a class="max-w-[45%] text-right text-slate-600 hover:text-sky-700 dark:text-slate-400 dark:hover:text-sky-400" href={`/${e.slug}/formulas/${chapterSlug(next.id)}`}>
+        {next.name} →
+      </a>
+    ) : <span />}
+  </nav>
+</Base>
