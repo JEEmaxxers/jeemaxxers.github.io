@@ -216,5 +216,60 @@
    "name": "Split A as I + N and expand the power binomially",
    "approach_note": "A triangular matrix with ones on the diagonal, raised to a large power, always means this. Write A = I + N; the powers of N run out quickly (N^3 = O for a 3x3), so the binomial expansion has only three terms however large the exponent is."
   }
+ ],
+ "mat.sequences.ap-and-gp-together": [
+  {
+   "id": "two-progressions-one-system",
+   "name": "Name a, d, g, r and turn the conditions into equations",
+   "approach_note": "An AP and a GP are linked by conditions that mix their terms. Give each progression its two letters, write every condition in those four letters, and use any shared term to eliminate one. The result is a small system, often a quadratic whose *sum of roots* is what the question actually wants."
+  }
+ ],
+ "mat.sequences.ap-basics": [
+  {
+   "id": "common-terms-of-two-aps",
+   "name": "Common terms of two APs form a third AP",
+   "approach_note": "Two progressions are given and the question is about the terms they share. Each AP is a congruence class, so the common terms satisfy both congruences at once — find the first shared term by inspection, and the rest follow at intervals of the lcm of the two common differences. Then stop at whichever list runs out first."
+  },
+  {
+   "id": "write-a-d-and-sn",
+   "name": "Name a and d, then use the sum formula",
+   "approach_note": "The plain AP question. Write everything in terms of the first term and the common difference, use S = n/2 times (first + last) rather than the a-and-d form when the last term is in play, and look for a substitution that makes the unknown collapse into a single equation."
+  },
+  {
+   "id": "group-the-terms-in-pairs",
+   "name": "Group the terms before summing",
+   "approach_note": "The series is not a single AP but two interleaved ones, or a list with an obvious repeating step. Take the terms two (or three) at a time: each group is then a term of an ordinary AP, with a quarter or a third as many terms to handle."
+  }
+ ],
+ "mat.sequences.gp-and-infinite-series": [
+  {
+   "id": "sum-the-infinite-gp-first",
+   "name": "Collapse the infinite GP, then do the real question",
+   "approach_note": "An infinite geometric series is rarely the point — it is a disguise for a single number. Spot the common ratio, apply a/(1-r), and the logarithm, equation or functional relation that follows becomes ordinary work."
+  },
+  {
+   "id": "finite-gp-sum",
+   "name": "Pin down a and r, then take the n-term sum",
+   "approach_note": "The first term and ratio are given indirectly, often through a condition on something else entirely. Extract them, then apply a(1-r^n)/(1-r). When the answer is a fraction in lowest terms, the numerator usually carries a 2^n - 1 shape, which is the sign you have it right."
+  }
+ ],
+ "mat.sequences.sum-of-a-series": [
+  {
+   "id": "general-term-then-standard-sums",
+   "name": "Write the n-th term, then use the standard sums",
+   "approach_note": "Do not add the terms one by one. Find the n-th term in closed form, expand it into powers of n, and finish with the three results for the sum of n, n squared and n cubed. Alternating signs are handled by splitting into odd and even parts rather than by fighting the sign."
+  }
+ ],
+ "mat.sequences.telescoping-and-sn": [
+  {
+   "id": "term-from-the-sum",
+   "name": "Recover the n-th term by subtracting consecutive sums",
+   "approach_note": "When the sum of the first n terms is handed to you as a formula, the n-th term is S(n) - S(n-1). That single subtraction turns the question into an ordinary one about the terms themselves. Check n = 1 separately if the formula has a constant term."
+  },
+  {
+   "id": "split-into-a-difference",
+   "name": "Split the term into a difference so the sum telescopes",
+   "approach_note": "A product of consecutive integers in a denominator, or a quartic that factors into two quadratics, means the term is a difference of two similar pieces. Write it that way and almost everything cancels: only the first piece and the last survive, so the sum of ten terms costs no more than the sum of two."
+  }
  ]
 }

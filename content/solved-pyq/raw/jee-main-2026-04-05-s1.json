@@ -56,22 +56,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.telescoping-and-sn",
+   "pattern_id": "term-from-the-sum",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the sum of the first $n$ terms of an A.P. be $3n^2+5n$. Then the sum of squares of the first $10$ terms of the A.P. is:",
+   "options": [
+    "$10220$",
+    "$12860$",
+    "$15220$",
+    "$19780$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$15220$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recover the $n$-th term.**\n\n$$a_n=S_n-S_{n-1}=\\big(3n^2+5n\\big)-\\big(3(n-1)^2+5(n-1)\\big).$$\n\nExpanding, $3(2n-1)+5=6n+2$. *(Check: $a_1=8$ and $S_1=3+5=8$. ✓)*\n\n**Square and expand.**\n\n$$a_n^2=(6n+2)^2=36n^2+24n+4.$$\n\n**Apply the standard sums for $n=1$ to $10$.**\n\n$$\\sum n^2=\\frac{10\\cdot11\\cdot21}{6}=385,\\qquad \\sum n=55.$$\n\n**Finish.**\n\n$$36(385)+24(55)+4(10)=13860+1320+40=15220.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q03",
@@ -153,22 +158,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.telescoping-and-sn",
+   "pattern_id": "split-into-a-difference",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$\\displaystyle\\sum_{n=1}^{10}\\left(\\frac{528}{n(n+1)(n+2)}\\right)$ is equal to:",
+   "options": [
+    "$65$",
+    "$130$",
+    "$220$",
+    "$440$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$130$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Split the term.** Three consecutive integers in the denominator always telescope through\n\n$$\\frac{1}{n(n+1)(n+2)}=\\frac12\\left[\\frac{1}{n(n+1)}-\\frac{1}{(n+1)(n+2)}\\right].$$\n\n*(Verify by combining: the bracket is $\\dfrac{(n+2)-n}{n(n+1)(n+2)}=\\dfrac{2}{n(n+1)(n+2)}$.)*\n\n**Sum the differences.** Everything between the first and last pieces cancels:\n\n$$\\sum_{n=1}^{10}\\frac{1}{n(n+1)(n+2)}=\\frac12\\left[\\frac{1}{1\\cdot2}-\\frac{1}{11\\cdot12}\\right]=\\frac12\\left[\\frac12-\\frac{1}{132}\\right].$$\n\n$$=\\frac12\\cdot\\frac{66-1}{132}=\\frac{65}{264}.$$\n\n**Finish.** Multiplying by $528=2\\times264$:\n\n$$528\\cdot\\frac{65}{264}=2\\cdot65=130.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q06",

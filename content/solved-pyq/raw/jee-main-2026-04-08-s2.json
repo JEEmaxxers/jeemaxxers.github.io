@@ -153,22 +153,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "group-the-terms-in-pairs",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\alpha=3+4+8+9+13+14+\\cdots$ upto $40$ terms. If $(\\tan\\beta)^{\\frac{\\alpha}{1020}}$ is a root of the equation $x^2+x-2=0$, $\\beta\\in\\left(0,\\dfrac\\pi2\\right)$, then $\\sin^2\\beta+3\\cos^2\\beta$ is equal to:",
+   "options": [
+    "$2$",
+    "$\\dfrac74$",
+    "$\\dfrac52$",
+    "$\\dfrac32$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$2$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**See the structure.** The list is not one A.P. — it is pairs: $(3,4),(8,9),(13,14),\\dots$, where each pair starts $5$ later than the last.\n\n**Sum pair by pair.** Forty terms make twenty pairs, and the $k$-th pair is $(5k-2)+(5k-1)$:\n\n$$\\alpha=\\sum_{k=1}^{20}(10k-3)=10\\sum_{k=1}^{20}k-60=10(210)-60=2040.$$\n\n**That fixes the exponent.**\n\n$$\\frac{\\alpha}{1020}=2,\\qquad\\text{so}\\qquad (\\tan\\beta)^2\\ \\text{is a root of}\\ x^2+x-2=0.$$\n\n**Pick the right root.** The roots are $x=1$ and $x=-2$. A square cannot be negative, so\n\n$$\\tan^2\\beta=1\\ \\Longrightarrow\\ \\tan\\beta=1\\ \\text{(positive, since }\\beta\\in(0,\\tfrac\\pi2))\\ \\Longrightarrow\\ \\beta=\\frac\\pi4.$$\n\n**Finish.**\n\n$$\\sin^2\\beta+3\\cos^2\\beta=\\frac12+3\\cdot\\frac12=2.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q06",
@@ -753,11 +758,11 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "sum-the-infinite-gp-first",
    "format": "numerical",
-   "question": "",
+   "question": "Let $f$ be a polynomial function such that\n\n$$\\log_2\\big(f(x)\\big)=\\left(\\log_2\\left(2+\\frac23+\\frac29+\\cdots\\infty\\right)\\right)\\cdot\\log_3\\left(1+\\frac{f(x)}{f\\!\\left(\\frac1x\\right)}\\right),\\qquad x>0,$$\n\nand $f(6)=37$. Then $\\displaystyle\\sum_{n=1}^{10}f(n)$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -765,10 +770,10 @@
     "text": "395"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Collapse the infinite GP.** Inside the first logarithm,\n\n$$2+\\frac23+\\frac29+\\cdots=\\frac{2}{1-\\frac13}=3.$$\n\nSo the right-hand side is $\\log_23\\cdot\\log_3(\\cdots)$, and the change-of-base chain $\\log_23\\cdot\\log_3u=\\log_2u$ makes the logarithms vanish entirely:\n\n$$\\log_2 f(x)=\\log_2\\left(1+\\frac{f(x)}{f(1/x)}\\right)\\ \\Longrightarrow\\ f(x)=1+\\frac{f(x)}{f(1/x)}.$$\n\n**Recognise the functional equation.** Multiplying through by $f(1/x)$:\n\n$$f(x)\\,f(1/x)=f(1/x)+f(x).$$\n\nThis is the standard relation satisfied by $f(x)=1\\pm x^n$ — check it directly with $f(x)=1+x^n$:\n\n$$(1+x^n)\\left(1+x^{-n}\\right)=2+x^n+x^{-n}=\\big(1+x^n\\big)+\\big(1+x^{-n}\\big).\\ \\checkmark$$\n\n**Use the given value.** $f(6)=37=1+36$, so $x^n=x^2$ and the sign is positive:\n\n$$f(x)=1+x^2.$$\n\n**Finish.**\n\n$$\\sum_{n=1}^{10}\\big(1+n^2\\big)=10+\\frac{10\\cdot11\\cdot21}{6}=10+385=\\mathbf{395}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q26",

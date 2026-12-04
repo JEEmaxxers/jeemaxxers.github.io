@@ -1,0 +1,131 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sequences",
+ "chapterSlug": "sequences",
+ "chapterFullSlug": "mat-sequences",
+ "chapterName": "Sequences & Series",
+ "unit": "Algebra",
+ "subtopic": "mat.sequences.sum-of-a-series",
+ "subtopicSlug": "sum-of-a-series",
+ "subtopicName": "Summing a series from its general term",
+ "patterns": [
+  {
+   "id": "general-term-then-standard-sums",
+   "name": "Write the n-th term, then use the standard sums",
+   "approach_note": "Do not add the terms one by one. Find the n-th term in closed form, expand it into powers of n, and finish with the three results for the sum of n, n squared and n cubed. Alternating signs are handled by splitting into odd and even parts rather than by fighting the sign.",
+   "count": 3
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "general-term-then-standard-sums",
+   "format": "single",
+   "question": "The sum\n\n$$\\frac{1^3}{1}+\\frac{1^3+2^3}{1+3}+\\frac{1^3+2^3+3^3}{1+3+5}+\\cdots$$\n\nup to $8$ terms, is:",
+   "options": [
+    "$70$",
+    "$71$",
+    "$72$",
+    "$73$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$71$"
+   },
+   "answer_source": "official",
+   "solution": "**Write the $n$-th term.** The numerator is the sum of the first $n$ cubes; the denominator is the sum of the first $n$ odd numbers, which is $n^2$:\n\n$$T_n=\\frac{\\left[\\frac{n(n+1)}{2}\\right]^2}{n^2}=\\frac{n^2(n+1)^2}{4n^2}=\\frac{(n+1)^2}{4}.$$\n\nThe whole question collapses at this step — the fearsome-looking term is just a shifted square over $4$.\n\n**Sum it.**\n\n$$\\sum_{n=1}^{8}\\frac{(n+1)^2}{4}=\\frac14\\sum_{m=2}^{9}m^2=\\frac14\\left(\\sum_{m=1}^{9}m^2-1\\right).$$\n\n**Finish.** With $\\displaystyle\\sum_{m=1}^{9}m^2=\\frac{9\\cdot10\\cdot19}{6}=285$,\n\n$$\\frac{285-1}{4}=\\frac{284}{4}=71.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "general-term-then-standard-sums",
+   "format": "single",
+   "question": "The value of $1^3-2^3+3^3-\\cdots+15^3$ is:",
+   "options": [
+    "$1706$",
+    "$1856$",
+    "$1982$",
+    "$2403$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$1856$"
+   },
+   "answer_source": "official",
+   "solution": "**Split by parity instead of fighting the signs.** The expression is\n\n$$\\underbrace{\\big(1^3+3^3+\\cdots+15^3\\big)}_{\\text{odd cubes}}-\\underbrace{\\big(2^3+4^3+\\cdots+14^3\\big)}_{\\text{even cubes}}.$$\n\n**The even cubes are easy.** Factor out the $2$:\n\n$$2^3+4^3+\\cdots+14^3=8\\big(1^3+2^3+\\cdots+7^3\\big)=8\\left(\\frac{7\\cdot8}{2}\\right)^2=8(28)^2=6272.$$\n\n**Get the odd cubes by subtraction.** The whole block of cubes from $1$ to $15$ is\n\n$$\\left(\\frac{15\\cdot16}{2}\\right)^2=120^2=14400,$$\n\nso the odd cubes total $14400-6272=8128$.\n\n**Finish.**\n\n$$8128-6272=1856.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "general-term-then-standard-sums",
+   "format": "single",
+   "question": "The sum\n\n$$1+\\frac12\\big(1^2+2^2\\big)+\\frac13\\big(1^2+2^2+3^2\\big)+\\cdots$$\n\nupto $10$ terms is equal to:",
+   "options": [
+    "$130$",
+    "$155$",
+    "$\\dfrac{315}{2}$",
+    "$\\dfrac{325}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{315}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Write the $n$-th term.** It is $\\dfrac1n$ times the sum of the first $n$ squares:\n\n$$T_n=\\frac1n\\cdot\\frac{n(n+1)(2n+1)}{6}=\\frac{(n+1)(2n+1)}{6}.$$\n\nThe $\\dfrac1n$ cancels the $n$ in the standard formula — which is the whole design of the series.\n\n**Expand into powers of $n$.**\n\n$$T_n=\\frac{2n^2+3n+1}{6}.$$\n\n**Sum for $n=1$ to $10$.** With $\\sum n^2=385$ and $\\sum n=55$:\n\n$$\\sum_{n=1}^{10}T_n=\\frac{2(385)+3(55)+10}{6}=\\frac{770+165+10}{6}=\\frac{945}{6}.$$\n\n**Finish.**\n\n$$\\frac{945}{6}=\\frac{315}{2}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

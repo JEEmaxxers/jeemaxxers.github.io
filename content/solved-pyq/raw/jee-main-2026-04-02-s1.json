@@ -153,22 +153,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "common-terms-of-two-aps",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A$ be the set of first $101$ terms of an A.P. whose first term is $1$ and the common difference is $5$, and let $B$ be the set of first $71$ terms of an A.P. whose first term is $9$ and the common difference is $7$. Then the number of elements in $A\\cap B$ which are divisible by $3$ is:",
+   "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$5$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Describe each set by a remainder.**\n\n$$A=\\{1,6,11,\\dots,501\\}:\\ \\text{numbers}\\equiv1\\pmod5,\\ \\text{up to }1+100(5)=501,$$\n$$B=\\{9,16,23,\\dots,499\\}:\\ \\text{numbers}\\equiv2\\pmod7,\\ \\text{up to }9+70(7)=499.$$\n\n**Find the first common term.** We need $n\\equiv1\\pmod5$ and $n\\equiv2\\pmod7$. Running through $B$: $9,16$ — and $16$ leaves remainder $1$ on division by $5$. So $16$ is the first.\n\n**The rest follow every $35$.** Since $\\operatorname{lcm}(5,7)=35$,\n\n$$A\\cap B=\\{16,\\ 51,\\ 86,\\ \\dots\\}=\\{16+35k\\}.$$\n\nThe binding ceiling is $B$'s last term, $499$: $16+35k\\le499$ gives $k\\le13.8$, so $k=0,1,\\dots,13$ — fourteen common terms, the largest being $471$.\n\n**Now impose divisibility by 3.**\n\n$$16+35k\\equiv1+2k\\equiv0\\pmod3\\ \\Longrightarrow\\ 2k\\equiv2\\pmod3\\ \\Longrightarrow\\ k\\equiv1\\pmod3.$$\n\n**Finish.** Within $k=0,\\dots,13$ that gives $k=1,4,7,10,13$, i.e. the numbers $51,156,261,366,471$ — **5** of them.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q06",
@@ -661,11 +666,11 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.telescoping-and-sn",
+   "pattern_id": "term-from-the-sum",
    "format": "numerical",
-   "question": "",
+   "question": "If $\\displaystyle\\sum_{k=1}^{n}a_k=6n^3$, then $\\displaystyle\\sum_{k=1}^{6}\\left(\\frac{a_{k+1}-a_k}{36}\\right)^2$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -673,10 +678,10 @@
     "text": "91"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recover $a_k$ from the sum.**\n\n$$a_k=S_k-S_{k-1}=6k^3-6(k-1)^3=6\\big(3k^2-3k+1\\big)=18k^2-18k+6.$$\n\n**Take the forward difference.** Rather than substituting $k+1$ wholesale, difference term by term:\n\n$$a_{k+1}-a_k=18\\big[(k+1)^2-k^2\\big]-18\\big[(k+1)-k\\big]=18(2k+1)-18=36k.$$\n\nThe $36$ in the question is now explained — it is there precisely to cancel.\n\n**Simplify the summand.**\n\n$$\\left(\\frac{a_{k+1}-a_k}{36}\\right)^2=\\left(\\frac{36k}{36}\\right)^2=k^2.$$\n\n**Finish.**\n\n$$\\sum_{k=1}^{6}k^2=\\frac{6\\cdot7\\cdot13}{6}=\\mathbf{91}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q23",

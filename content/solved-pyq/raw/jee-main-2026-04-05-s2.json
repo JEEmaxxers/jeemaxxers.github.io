@@ -153,22 +153,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.telescoping-and-sn",
+   "pattern_id": "split-into-a-difference",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the sum of the first $10$ terms of the series\n\n$$\\frac{1}{1+1^4\\times4}+\\frac{2}{1+2^4\\times4}+\\frac{3}{1+3^4\\times4}+\\frac{4}{1+4^4\\times4}+\\cdots$$\n\nis $\\dfrac{m}{n}$ with $\\gcd(m,n)=1$, then $m+n$ is equal to:",
+   "options": [
+    "$256$",
+    "$264$",
+    "$276$",
+    "$284$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$276$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Factor the denominator.** The $n$-th term is $\\dfrac{n}{1+4n^4}$, and $1+4n^4$ is the Sophie Germain identity:\n\n$$1+4n^4=\\big(2n^2-2n+1\\big)\\big(2n^2+2n+1\\big).$$\n\nNotice the two factors differ only in the sign of $2n$ — and that replacing $n$ by $n+1$ turns the *second* into the next term's *first*: $2(n+1)^2-2(n+1)+1=2n^2+2n+1$. That is exactly what makes it telescope.\n\n**Split into a difference.** Since the two factors differ by $4n$,\n\n$$\\frac{n}{(2n^2-2n+1)(2n^2+2n+1)}=\\frac14\\left[\\frac{1}{2n^2-2n+1}-\\frac{1}{2n^2+2n+1}\\right].$$\n\n**Sum ten terms.** Only the ends survive: at $n=1$ the first piece is $\\dfrac{1}{1}$, and at $n=10$ the second is $\\dfrac{1}{200+20+1}$:\n\n$$S=\\frac14\\left[1-\\frac{1}{221}\\right]=\\frac14\\cdot\\frac{220}{221}=\\frac{55}{221}.$$\n\n**Finish.** $221=13\\times17$ shares no factor with $55=5\\times11$, so the fraction is already in lowest terms:\n\n$$m+n=55+221=276.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q06",
@@ -182,22 +187,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "write-a-d-and-sn",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A_1,A_2,A_3,\\dots,A_{39}$ be $39$ arithmetic means between the numbers $59$ and $159$. Then the mean of $A_{25},A_{28},A_{31}$ and $A_{36}$ is equal to:",
+   "options": [
+    "$129$",
+    "$136$",
+    "$131.50$",
+    "$134$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$134$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the terms carefully.** Inserting $39$ means between $59$ and $159$ makes an A.P. of $41$ terms, not $39$: the two given numbers are the first and the last.\n\n**Find the common difference.** From $59$ to $159$ there are $40$ steps:\n\n$$d=\\frac{159-59}{40}=\\frac{100}{40}=2.5,$$\n\nand the $k$-th mean is the $(k+1)$-th term of the A.P.:\n\n$$A_k=59+2.5k.$$\n\n**Evaluate the four.**\n\n$$A_{25}=59+62.5=121.5,\\qquad A_{28}=59+70=129,$$\n$$A_{31}=59+77.5=136.5,\\qquad A_{36}=59+90=149.$$\n\n**Finish.**\n\n$$\\frac{121.5+129+136.5+149}{4}=\\frac{536}{4}=134.$$\n\n*(Shortcut: the mean of $A_k$ over several $k$ is $59+2.5\\bar k$, and $\\bar k=\\dfrac{25+28+31+36}{4}=30$, giving $59+75=134$ directly.)*",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q07",

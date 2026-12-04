@@ -1,0 +1,176 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sequences",
+ "chapterSlug": "sequences",
+ "chapterFullSlug": "mat-sequences",
+ "chapterName": "Sequences & Series",
+ "unit": "Algebra",
+ "subtopic": "mat.sequences.ap-basics",
+ "subtopicSlug": "ap-basics",
+ "subtopicName": "Arithmetic progressions",
+ "patterns": [
+  {
+   "id": "common-terms-of-two-aps",
+   "name": "Common terms of two APs form a third AP",
+   "approach_note": "Two progressions are given and the question is about the terms they share. Each AP is a congruence class, so the common terms satisfy both congruences at once — find the first shared term by inspection, and the rest follow at intervals of the lcm of the two common differences. Then stop at whichever list runs out first.",
+   "count": 1
+  },
+  {
+   "id": "write-a-d-and-sn",
+   "name": "Name a and d, then use the sum formula",
+   "approach_note": "The plain AP question. Write everything in terms of the first term and the common difference, use S = n/2 times (first + last) rather than the a-and-d form when the last term is in play, and look for a substitution that makes the unknown collapse into a single equation.",
+   "count": 2
+  },
+  {
+   "id": "group-the-terms-in-pairs",
+   "name": "Group the terms before summing",
+   "approach_note": "The series is not a single AP but two interleaved ones, or a list with an obvious repeating step. Take the terms two (or three) at a time: each group is then a term of an ordinary AP, with a quarter or a third as many terms to handle.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "common-terms-of-two-aps",
+   "format": "single",
+   "question": "Let $A$ be the set of first $101$ terms of an A.P. whose first term is $1$ and the common difference is $5$, and let $B$ be the set of first $71$ terms of an A.P. whose first term is $9$ and the common difference is $7$. Then the number of elements in $A\\cap B$ which are divisible by $3$ is:",
+   "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$5$"
+   },
+   "answer_source": "official",
+   "solution": "**Describe each set by a remainder.**\n\n$$A=\\{1,6,11,\\dots,501\\}:\\ \\text{numbers}\\equiv1\\pmod5,\\ \\text{up to }1+100(5)=501,$$\n$$B=\\{9,16,23,\\dots,499\\}:\\ \\text{numbers}\\equiv2\\pmod7,\\ \\text{up to }9+70(7)=499.$$\n\n**Find the first common term.** We need $n\\equiv1\\pmod5$ and $n\\equiv2\\pmod7$. Running through $B$: $9,16$ — and $16$ leaves remainder $1$ on division by $5$. So $16$ is the first.\n\n**The rest follow every $35$.** Since $\\operatorname{lcm}(5,7)=35$,\n\n$$A\\cap B=\\{16,\\ 51,\\ 86,\\ \\dots\\}=\\{16+35k\\}.$$\n\nThe binding ceiling is $B$'s last term, $499$: $16+35k\\le499$ gives $k\\le13.8$, so $k=0,1,\\dots,13$ — fourteen common terms, the largest being $471$.\n\n**Now impose divisibility by 3.**\n\n$$16+35k\\equiv1+2k\\equiv0\\pmod3\\ \\Longrightarrow\\ 2k\\equiv2\\pmod3\\ \\Longrightarrow\\ k\\equiv1\\pmod3.$$\n\n**Finish.** Within $k=0,\\dots,13$ that gives $k=1,4,7,10,13$, i.e. the numbers $51,156,261,366,471$ — **5** of them.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "write-a-d-and-sn",
+   "format": "single",
+   "question": "The first term of an A.P. of $30$ non-negative terms is $\\dfrac{10}{3}$. If the sum of this A.P. is the cube of its last term, then its common difference is:",
+   "options": [
+    "$\\dfrac{5}{87}$",
+    "$\\dfrac{25}{83}$",
+    "$\\dfrac{15}{29}$",
+    "$\\dfrac{5}{29}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{5}{87}$"
+   },
+   "answer_source": "official",
+   "solution": "**Work with the last term, not the common difference.** Call the last term $\\ell=a+29d$. The sum form that uses first and last is the right one here:\n\n$$S_{30}=\\frac{30}{2}\\big(a+\\ell\\big)=15\\left(\\frac{10}{3}+\\ell\\right)=50+15\\ell.$$\n\n**Impose the condition.**\n\n$$\\ell^3=50+15\\ell\\ \\Longrightarrow\\ \\ell^3-15\\ell-50=0.$$\n\n**Solve the cubic.** Try the small divisors of $50$: at $\\ell=5$,\n\n$$125-75-50=0.\\ \\checkmark$$\n\nFactoring out, $\\ell^3-15\\ell-50=(\\ell-5)(\\ell^2+5\\ell+10)$, and the quadratic has discriminant $25-40<0$, so $\\ell=5$ is the only real value.\n\n**Finish.** From $\\ell=a+29d$,\n\n$$29d=5-\\frac{10}{3}=\\frac53\\ \\Longrightarrow\\ d=\\frac{5}{87}.$$\n\n*(This is positive, so with $a>0$ all thirty terms are non-negative, as required.)*",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "write-a-d-and-sn",
+   "format": "single",
+   "question": "Let $A_1,A_2,A_3,\\dots,A_{39}$ be $39$ arithmetic means between the numbers $59$ and $159$. Then the mean of $A_{25},A_{28},A_{31}$ and $A_{36}$ is equal to:",
+   "options": [
+    "$129$",
+    "$136$",
+    "$131.50$",
+    "$134$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$134$"
+   },
+   "answer_source": "official",
+   "solution": "**Count the terms carefully.** Inserting $39$ means between $59$ and $159$ makes an A.P. of $41$ terms, not $39$: the two given numbers are the first and the last.\n\n**Find the common difference.** From $59$ to $159$ there are $40$ steps:\n\n$$d=\\frac{159-59}{40}=\\frac{100}{40}=2.5,$$\n\nand the $k$-th mean is the $(k+1)$-th term of the A.P.:\n\n$$A_k=59+2.5k.$$\n\n**Evaluate the four.**\n\n$$A_{25}=59+62.5=121.5,\\qquad A_{28}=59+70=129,$$\n$$A_{31}=59+77.5=136.5,\\qquad A_{36}=59+90=149.$$\n\n**Finish.**\n\n$$\\frac{121.5+129+136.5+149}{4}=\\frac{536}{4}=134.$$\n\n*(Shortcut: the mean of $A_k$ over several $k$ is $59+2.5\\bar k$, and $\\bar k=\\dfrac{25+28+31+36}{4}=30$, giving $59+75=134$ directly.)*",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "group-the-terms-in-pairs",
+   "format": "single",
+   "question": "Let $\\alpha=3+4+8+9+13+14+\\cdots$ upto $40$ terms. If $(\\tan\\beta)^{\\frac{\\alpha}{1020}}$ is a root of the equation $x^2+x-2=0$, $\\beta\\in\\left(0,\\dfrac\\pi2\\right)$, then $\\sin^2\\beta+3\\cos^2\\beta$ is equal to:",
+   "options": [
+    "$2$",
+    "$\\dfrac74$",
+    "$\\dfrac52$",
+    "$\\dfrac32$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**See the structure.** The list is not one A.P. — it is pairs: $(3,4),(8,9),(13,14),\\dots$, where each pair starts $5$ later than the last.\n\n**Sum pair by pair.** Forty terms make twenty pairs, and the $k$-th pair is $(5k-2)+(5k-1)$:\n\n$$\\alpha=\\sum_{k=1}^{20}(10k-3)=10\\sum_{k=1}^{20}k-60=10(210)-60=2040.$$\n\n**That fixes the exponent.**\n\n$$\\frac{\\alpha}{1020}=2,\\qquad\\text{so}\\qquad (\\tan\\beta)^2\\ \\text{is a root of}\\ x^2+x-2=0.$$\n\n**Pick the right root.** The roots are $x=1$ and $x=-2$. A square cannot be negative, so\n\n$$\\tan^2\\beta=1\\ \\Longrightarrow\\ \\tan\\beta=1\\ \\text{(positive, since }\\beta\\in(0,\\tfrac\\pi2))\\ \\Longrightarrow\\ \\beta=\\frac\\pi4.$$\n\n**Finish.**\n\n$$\\sin^2\\beta+3\\cos^2\\beta=\\frac12+3\\cdot\\frac12=2.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

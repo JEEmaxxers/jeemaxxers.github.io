@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 68,
+   "count": 84,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 68,
+     "count": 84,
      "units": [
       {
        "name": "Algebra",
@@ -194,6 +194,100 @@
             {
              "id": "columns-from-basis-vectors",
              "name": "Read columns off Ae and rows off A-transpose e",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.sequences",
+         "slug": "sequences",
+         "fullSlug": "mat-sequences",
+         "name": "Sequences & Series",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "mat.sequences.ap-basics",
+           "slug": "ap-basics",
+           "name": "Arithmetic progressions",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "common-terms-of-two-aps",
+             "name": "Common terms of two APs form a third AP",
+             "count": 1
+            },
+            {
+             "id": "write-a-d-and-sn",
+             "name": "Name a and d, then use the sum formula",
+             "count": 2
+            },
+            {
+             "id": "group-the-terms-in-pairs",
+             "name": "Group the terms before summing",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.sequences.telescoping-and-sn",
+           "slug": "telescoping-and-sn",
+           "name": "Telescoping sums, and sequences given by their sum",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "term-from-the-sum",
+             "name": "Recover the n-th term by subtracting consecutive sums",
+             "count": 2
+            },
+            {
+             "id": "split-into-a-difference",
+             "name": "Split the term into a difference so the sum telescopes",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.sequences.gp-and-infinite-series",
+           "slug": "gp-and-infinite-series",
+           "name": "Geometric progressions and infinite sums",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "sum-the-infinite-gp-first",
+             "name": "Collapse the infinite GP, then do the real question",
+             "count": 2
+            },
+            {
+             "id": "finite-gp-sum",
+             "name": "Pin down a and r, then take the n-term sum",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.sequences.sum-of-a-series",
+           "slug": "sum-of-a-series",
+           "name": "Summing a series from its general term",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "general-term-then-standard-sums",
+             "name": "Write the n-th term, then use the standard sums",
+             "count": 3
+            }
+           ]
+          },
+          {
+           "id": "mat.sequences.ap-and-gp-together",
+           "slug": "ap-and-gp-together",
+           "name": "An AP and a GP in the same question",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "two-progressions-one-system",
+             "name": "Name a, d, g, r and turn the conditions into equations",
              "count": 2
             }
            ]
@@ -403,10 +497,10 @@
   }
  },
  "totals": {
-  "published": 68,
+  "published": 84,
   "held": 0,
-  "notTranscribed": 607,
-  "subtopics": 19,
-  "patterns": 36
+  "notTranscribed": 591,
+  "subtopics": 24,
+  "patterns": 45
  }
 }

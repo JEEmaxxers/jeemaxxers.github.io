@@ -211,22 +211,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.ap-basics",
+   "pattern_id": "write-a-d-and-sn",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The first term of an A.P. of $30$ non-negative terms is $\\dfrac{10}{3}$. If the sum of this A.P. is the cube of its last term, then its common difference is:",
+   "options": [
+    "$\\dfrac{5}{87}$",
+    "$\\dfrac{25}{83}$",
+    "$\\dfrac{15}{29}$",
+    "$\\dfrac{5}{29}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{5}{87}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Work with the last term, not the common difference.** Call the last term $\\ell=a+29d$. The sum form that uses first and last is the right one here:\n\n$$S_{30}=\\frac{30}{2}\\big(a+\\ell\\big)=15\\left(\\frac{10}{3}+\\ell\\right)=50+15\\ell.$$\n\n**Impose the condition.**\n\n$$\\ell^3=50+15\\ell\\ \\Longrightarrow\\ \\ell^3-15\\ell-50=0.$$\n\n**Solve the cubic.** Try the small divisors of $50$: at $\\ell=5$,\n\n$$125-75-50=0.\\ \\checkmark$$\n\nFactoring out, $\\ell^3-15\\ell-50=(\\ell-5)(\\ell^2+5\\ell+10)$, and the quadratic has discriminant $25-40<0$, so $\\ell=5$ is the only real value.\n\n**Finish.** From $\\ell=a+29d$,\n\n$$29d=5-\\frac{10}{3}=\\frac53\\ \\Longrightarrow\\ d=\\frac{5}{87}.$$\n\n*(This is positive, so with $a>0$ all thirty terms are non-negative, as required.)*",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q08",

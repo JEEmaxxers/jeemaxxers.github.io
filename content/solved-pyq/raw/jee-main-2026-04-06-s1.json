@@ -143,22 +143,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "general-term-then-standard-sums",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The value of $1^3-2^3+3^3-\\cdots+15^3$ is:",
+   "options": [
+    "$1706$",
+    "$1856$",
+    "$1982$",
+    "$2403$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$1856$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Split by parity instead of fighting the signs.** The expression is\n\n$$\\underbrace{\\big(1^3+3^3+\\cdots+15^3\\big)}_{\\text{odd cubes}}-\\underbrace{\\big(2^3+4^3+\\cdots+14^3\\big)}_{\\text{even cubes}}.$$\n\n**The even cubes are easy.** Factor out the $2$:\n\n$$2^3+4^3+\\cdots+14^3=8\\big(1^3+2^3+\\cdots+7^3\\big)=8\\left(\\frac{7\\cdot8}{2}\\right)^2=8(28)^2=6272.$$\n\n**Get the odd cubes by subtraction.** The whole block of cubes from $1$ to $15$ is\n\n$$\\left(\\frac{15\\cdot16}{2}\\right)^2=120^2=14400,$$\n\nso the odd cubes total $14400-6272=8128$.\n\n**Finish.**\n\n$$8128-6272=1856.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q06",
@@ -172,22 +177,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.ap-and-gp-together",
+   "pattern_id": "two-progressions-one-system",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The sum of the first ten terms of an A.P. is $160$ and the sum of the first two terms of a G.P. is $8$. If the first term of the A.P. is equal to the common ratio of the G.P. and the first term of the G.P. is equal to the common difference of the A.P., then the sum of all possible values of the first term of the G.P. is:",
+   "options": [
+    "$\\dfrac{34}{9}$",
+    "$\\dfrac{34}{13}$",
+    "$\\dfrac{32}{9}$",
+    "$\\dfrac{32}{13}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{34}{9}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the four quantities and apply the links.** Let the A.P. have first term $a$ and common difference $d$, and the G.P. have first term $g$ and common ratio $r$. The two linking statements are\n\n$$a=r,\\qquad g=d,$$\n\nso only $g$ and $r$ are really needed.\n\n**Write the two sum conditions.**\n\n$$S_{10}=\\frac{10}{2}\\big(2a+9d\\big)=160\\ \\Longrightarrow\\ 2a+9d=32\\ \\Longrightarrow\\ 2r+9g=32,$$\n$$g+gr=8\\ \\Longrightarrow\\ g(1+r)=8.$$\n\n**Eliminate $r$.** From the second, $r=\\dfrac8g-1$ (note $g\\neq0$). Substituting:\n\n$$2\\left(\\frac8g-1\\right)+9g=32\\ \\Longrightarrow\\ \\frac{16}{g}-2+9g=32.$$\n\nMultiplying through by $g$:\n\n$$9g^2-34g+16=0.$$\n\n**Finish.** The question asks for the *sum* of the possible first terms, which is the sum of the roots — no need to solve:\n\n$$g_1+g_2=\\frac{34}{9}.$$\n\n*(The discriminant is $34^2-4(9)(16)=1156-576=580>0$, so there really are two real values.)*",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q07",
@@ -719,11 +729,11 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "finite-gp-sum",
    "format": "numerical",
-   "question": "",
+   "question": "For the functions $f(\\theta)=\\alpha\\tan^2\\theta+\\beta\\cot^2\\theta$ and $g(\\theta)=\\alpha\\sin^2\\theta+\\beta\\cos^2\\theta$, with $\\alpha>\\beta>0$, let\n\n$$\\min_{0<\\theta<\\frac\\pi2}f(\\theta)=\\max_{0<\\theta<\\pi}g(\\theta).$$\n\nIf the first term of a G.P. is $\\left(\\dfrac{\\alpha}{2\\beta}\\right)$, its common ratio is $\\left(\\dfrac{2\\beta}{\\alpha}\\right)$, and the sum of its first $10$ terms is $\\dfrac{m}{n}$ with $\\gcd(m,n)=1$, then $m+n$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -731,10 +741,10 @@
     "text": "1279"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Minimise $f$.** The two terms multiply to the constant $\\alpha\\beta$, so AM-GM applies:\n\n$$\\alpha\\tan^2\\theta+\\beta\\cot^2\\theta\\ \\ge\\ 2\\sqrt{\\alpha\\beta},$$\n\nwith equality when $\\alpha\\tan^2\\theta=\\beta\\cot^2\\theta$, i.e. $\\tan^4\\theta=\\beta/\\alpha$ — attainable in $\\left(0,\\frac\\pi2\\right)$. So $\\min f=2\\sqrt{\\alpha\\beta}$.\n\n**Maximise $g$.** Rewrite it as a single varying term:\n\n$$g(\\theta)=\\beta+(\\alpha-\\beta)\\sin^2\\theta.$$\n\nSince $\\alpha>\\beta$, the coefficient is positive, so $g$ is largest when $\\sin^2\\theta=1$: $\\max g=\\alpha$.\n\n**Equate them.**\n\n$$2\\sqrt{\\alpha\\beta}=\\alpha\\ \\Longrightarrow\\ 4\\alpha\\beta=\\alpha^2\\ \\Longrightarrow\\ \\alpha=4\\beta.$$\n\n**Read off the G.P.**\n\n$$\\text{first term}=\\frac{\\alpha}{2\\beta}=2,\\qquad r=\\frac{2\\beta}{\\alpha}=\\frac12.$$\n\n**Sum ten terms.**\n\n$$S_{10}=\\frac{2\\left(1-\\left(\\frac12\\right)^{10}\\right)}{1-\\frac12}=4\\left(1-\\frac{1}{1024}\\right)=\\frac{1023}{256}.$$\n\n**Finish.** $1023=3\\cdot11\\cdot31$ is odd, so the fraction is in lowest terms:\n\n$$m+n=1023+256=\\mathbf{1279}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q25",

@@ -182,22 +182,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "general-term-then-standard-sums",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The sum\n\n$$1+\\frac12\\big(1^2+2^2\\big)+\\frac13\\big(1^2+2^2+3^2\\big)+\\cdots$$\n\nupto $10$ terms is equal to:",
+   "options": [
+    "$130$",
+    "$155$",
+    "$\\dfrac{315}{2}$",
+    "$\\dfrac{325}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{315}{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the $n$-th term.** It is $\\dfrac1n$ times the sum of the first $n$ squares:\n\n$$T_n=\\frac1n\\cdot\\frac{n(n+1)(2n+1)}{6}=\\frac{(n+1)(2n+1)}{6}.$$\n\nThe $\\dfrac1n$ cancels the $n$ in the standard formula — which is the whole design of the series.\n\n**Expand into powers of $n$.**\n\n$$T_n=\\frac{2n^2+3n+1}{6}.$$\n\n**Sum for $n=1$ to $10$.** With $\\sum n^2=385$ and $\\sum n=55$:\n\n$$\\sum_{n=1}^{10}T_n=\\frac{2(385)+3(55)+10}{6}=\\frac{770+165+10}{6}=\\frac{945}{6}.$$\n\n**Finish.**\n\n$$\\frac{945}{6}=\\frac{315}{2}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q07",

@@ -1,0 +1,128 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sequences",
+ "chapterSlug": "sequences",
+ "chapterFullSlug": "mat-sequences",
+ "chapterName": "Sequences & Series",
+ "unit": "Algebra",
+ "subtopic": "mat.sequences.gp-and-infinite-series",
+ "subtopicSlug": "gp-and-infinite-series",
+ "subtopicName": "Geometric progressions and infinite sums",
+ "patterns": [
+  {
+   "id": "sum-the-infinite-gp-first",
+   "name": "Collapse the infinite GP, then do the real question",
+   "approach_note": "An infinite geometric series is rarely the point — it is a disguise for a single number. Spot the common ratio, apply a/(1-r), and the logarithm, equation or functional relation that follows becomes ordinary work.",
+   "count": 2
+  },
+  {
+   "id": "finite-gp-sum",
+   "name": "Pin down a and r, then take the n-term sum",
+   "approach_note": "The first term and ratio are given indirectly, often through a condition on something else entirely. Extract them, then apply a(1-r^n)/(1-r). When the answer is a fraction in lowest terms, the numerator usually carries a 2^n - 1 shape, which is the sign you have it right.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "sum-the-infinite-gp-first",
+   "format": "single",
+   "question": "Let $\\alpha=\\dfrac14+\\dfrac18+\\dfrac{1}{16}+\\cdots\\infty$ and $\\beta=\\dfrac13+\\dfrac19+\\dfrac{1}{27}+\\cdots\\infty$. Then the value of\n\n$$(0.2)^{\\log_{\\sqrt5}(\\alpha)}+(0.04)^{\\log_5(\\beta)}$$\n\nis equal to:",
+   "options": [
+    "$4$",
+    "$5$",
+    "$8$",
+    "$25$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$8$"
+   },
+   "answer_source": "official",
+   "solution": "**Sum the two series.** Both are infinite GPs with $|r|<1$:\n\n$$\\alpha=\\frac{1/4}{1-1/2}=\\frac12,\\qquad \\beta=\\frac{1/3}{1-1/3}=\\frac12.$$\n\nThey are equal — a deliberate simplification, so the rest is pure logarithm work with the same number.\n\n**First term.** Write the bases as powers of $5$: $0.2=5^{-1}$, and $\\log_{\\sqrt5}x=2\\log_5x$. So\n\n$$(0.2)^{\\log_{\\sqrt5}\\alpha}=5^{-2\\log_5(1/2)}=\\left(5^{\\log_5(1/2)}\\right)^{-2}=\\left(\\frac12\\right)^{-2}=4.$$\n\n**Second term.** Here $0.04=5^{-2}$, so\n\n$$(0.04)^{\\log_5\\beta}=5^{-2\\log_5(1/2)}=\\left(\\frac12\\right)^{-2}=4,$$\n\nthe same expression reached by a different route.\n\n**Finish.** $4+4=8$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "finite-gp-sum",
+   "format": "numerical",
+   "question": "For the functions $f(\\theta)=\\alpha\\tan^2\\theta+\\beta\\cot^2\\theta$ and $g(\\theta)=\\alpha\\sin^2\\theta+\\beta\\cos^2\\theta$, with $\\alpha>\\beta>0$, let\n\n$$\\min_{0<\\theta<\\frac\\pi2}f(\\theta)=\\max_{0<\\theta<\\pi}g(\\theta).$$\n\nIf the first term of a G.P. is $\\left(\\dfrac{\\alpha}{2\\beta}\\right)$, its common ratio is $\\left(\\dfrac{2\\beta}{\\alpha}\\right)$, and the sum of its first $10$ terms is $\\dfrac{m}{n}$ with $\\gcd(m,n)=1$, then $m+n$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1279,
+    "text": "1279"
+   },
+   "answer_source": "official",
+   "solution": "**Minimise $f$.** The two terms multiply to the constant $\\alpha\\beta$, so AM-GM applies:\n\n$$\\alpha\\tan^2\\theta+\\beta\\cot^2\\theta\\ \\ge\\ 2\\sqrt{\\alpha\\beta},$$\n\nwith equality when $\\alpha\\tan^2\\theta=\\beta\\cot^2\\theta$, i.e. $\\tan^4\\theta=\\beta/\\alpha$ — attainable in $\\left(0,\\frac\\pi2\\right)$. So $\\min f=2\\sqrt{\\alpha\\beta}$.\n\n**Maximise $g$.** Rewrite it as a single varying term:\n\n$$g(\\theta)=\\beta+(\\alpha-\\beta)\\sin^2\\theta.$$\n\nSince $\\alpha>\\beta$, the coefficient is positive, so $g$ is largest when $\\sin^2\\theta=1$: $\\max g=\\alpha$.\n\n**Equate them.**\n\n$$2\\sqrt{\\alpha\\beta}=\\alpha\\ \\Longrightarrow\\ 4\\alpha\\beta=\\alpha^2\\ \\Longrightarrow\\ \\alpha=4\\beta.$$\n\n**Read off the G.P.**\n\n$$\\text{first term}=\\frac{\\alpha}{2\\beta}=2,\\qquad r=\\frac{2\\beta}{\\alpha}=\\frac12.$$\n\n**Sum ten terms.**\n\n$$S_{10}=\\frac{2\\left(1-\\left(\\frac12\\right)^{10}\\right)}{1-\\frac12}=4\\left(1-\\frac{1}{1024}\\right)=\\frac{1023}{256}.$$\n\n**Finish.** $1023=3\\cdot11\\cdot31$ is odd, so the fraction is in lowest terms:\n\n$$m+n=1023+256=\\mathbf{1279}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "sum-the-infinite-gp-first",
+   "format": "numerical",
+   "question": "Let $f$ be a polynomial function such that\n\n$$\\log_2\\big(f(x)\\big)=\\left(\\log_2\\left(2+\\frac23+\\frac29+\\cdots\\infty\\right)\\right)\\cdot\\log_3\\left(1+\\frac{f(x)}{f\\!\\left(\\frac1x\\right)}\\right),\\qquad x>0,$$\n\nand $f(6)=37$. Then $\\displaystyle\\sum_{n=1}^{10}f(n)$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 395,
+    "text": "395"
+   },
+   "answer_source": "official",
+   "solution": "**Collapse the infinite GP.** Inside the first logarithm,\n\n$$2+\\frac23+\\frac29+\\cdots=\\frac{2}{1-\\frac13}=3.$$\n\nSo the right-hand side is $\\log_23\\cdot\\log_3(\\cdots)$, and the change-of-base chain $\\log_23\\cdot\\log_3u=\\log_2u$ makes the logarithms vanish entirely:\n\n$$\\log_2 f(x)=\\log_2\\left(1+\\frac{f(x)}{f(1/x)}\\right)\\ \\Longrightarrow\\ f(x)=1+\\frac{f(x)}{f(1/x)}.$$\n\n**Recognise the functional equation.** Multiplying through by $f(1/x)$:\n\n$$f(x)\\,f(1/x)=f(1/x)+f(x).$$\n\nThis is the standard relation satisfied by $f(x)=1\\pm x^n$ — check it directly with $f(x)=1+x^n$:\n\n$$(1+x^n)\\left(1+x^{-n}\\right)=2+x^n+x^{-n}=\\big(1+x^n\\big)+\\big(1+x^{-n}\\big).\\ \\checkmark$$\n\n**Use the given value.** $f(6)=37=1+36$, so $x^n=x^2$ and the sign is positive:\n\n$$f(x)=1+x^2.$$\n\n**Finish.**\n\n$$\\sum_{n=1}^{10}\\big(1+n^2\\big)=10+\\frac{10\\cdot11\\cdot21}{6}=10+385=\\mathbf{395}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

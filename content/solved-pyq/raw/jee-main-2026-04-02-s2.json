@@ -119,22 +119,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.ap-and-gp-together",
+   "pattern_id": "two-progressions-one-system",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $a_1,a_2,a_3,\\dots$ be an A.P. and $g_1=a_1,\\ g_2,\\ g_3,\\dots$ be an increasing G.P. If $a_1=a_2+g_2=1$ and $a_3+g_3=4$, then $a_{10}+g_5$ is equal to:",
+   "options": [
+    "$81$",
+    "$76$",
+    "$62$",
+    "$55$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$55$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the four letters — but two are already known.** Since $a_1=1$ and $g_1=a_1$, both progressions start at $1$. Write $d$ for the common difference and $r$ for the common ratio:\n\n$$a_2=1+d,\\ a_3=1+2d;\\qquad g_2=r,\\ g_3=r^2.$$\n\n**Translate the conditions.**\n\n$$a_2+g_2=1:\\quad 1+d+r=1\\ \\Longrightarrow\\ d=-r.$$\n$$a_3+g_3=4:\\quad 1+2d+r^2=4\\ \\Longrightarrow\\ 2d+r^2=3.$$\n\n**Eliminate $d$.** Substituting $d=-r$,\n\n$$r^2-2r-3=0\\ \\Longrightarrow\\ (r-3)(r+1)=0\\ \\Longrightarrow\\ r=3\\ \\text{or}\\ r=-1.$$\n\n**Use the word *increasing*.** With $r=-1$ the G.P. is $1,-1,1,-1,\\dots$, which does not increase. So $r=3$, and therefore $d=-3$.\n\n**Finish.**\n\n$$a_{10}=1+9(-3)=-26,\\qquad g_5=3^4=81,$$\n\n$$a_{10}+g_5=-26+81=55.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q05",
@@ -148,22 +153,27 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "general-term-then-standard-sums",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The sum\n\n$$\\frac{1^3}{1}+\\frac{1^3+2^3}{1+3}+\\frac{1^3+2^3+3^3}{1+3+5}+\\cdots$$\n\nup to $8$ terms, is:",
+   "options": [
+    "$70$",
+    "$71$",
+    "$72$",
+    "$73$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$71$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the $n$-th term.** The numerator is the sum of the first $n$ cubes; the denominator is the sum of the first $n$ odd numbers, which is $n^2$:\n\n$$T_n=\\frac{\\left[\\frac{n(n+1)}{2}\\right]^2}{n^2}=\\frac{n^2(n+1)^2}{4n^2}=\\frac{(n+1)^2}{4}.$$\n\nThe whole question collapses at this step — the fearsome-looking term is just a shifted square over $4$.\n\n**Sum it.**\n\n$$\\sum_{n=1}^{8}\\frac{(n+1)^2}{4}=\\frac14\\sum_{m=2}^{9}m^2=\\frac14\\left(\\sum_{m=1}^{9}m^2-1\\right).$$\n\n**Finish.** With $\\displaystyle\\sum_{m=1}^{9}m^2=\\frac{9\\cdot10\\cdot19}{6}=285$,\n\n$$\\frac{285-1}{4}=\\frac{284}{4}=71.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q06",
