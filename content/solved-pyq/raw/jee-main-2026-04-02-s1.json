@@ -187,22 +187,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "every-symbol-used-at-least-once",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The number of seven-digit numbers that can be formed by using the digits 1, 2, 3, 5 and 7 such that each digit is used at least once, is:",
+   "options": [
+    "15400",
+    "17800",
+    "16800",
+    "29400"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "16800"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — see what the constraint forces.** Seven places must be filled from five digits with every digit appearing. Five of the seven places are used up by one copy of each digit, leaving **two spare places**. So the multiset of digits can only look like\n\n- one digit three times and the other four once each: pattern $3,1,1,1,1$; or\n- two digits twice each and the other three once each: pattern $2,2,1,1,1$.\n\n**Step 2 — count the first pattern.** Choose which digit is tripled: $5$ ways. Arrange the seven digits, dividing by the repeat:\n\n$$5 \\times \\frac{7!}{3!} = 5 \\times 840 = 4200$$\n\n**Step 3 — count the second pattern.** Choose which two digits are doubled: $\\binom{5}{2} = 10$ ways. Arrange:\n\n$$10 \\times \\frac{7!}{2!\\,2!} = 10 \\times 1260 = 12600$$\n\n**Step 4 — add.**\n\n$$4200 + 12600 = \\boxed{16800}$$\n\noption **(3)**. (No digit is zero, so every arrangement really is a seven-digit number — there is no leading-zero case to remove.)\n\n**The inclusion–exclusion check.** The same count as a surjection from 7 places onto 5 digits:\n\n$$\\sum_{k=0}^{5}(-1)^{k}\\binom{5}{k}(5-k)^{7} = 5^{7} - 5\\cdot4^{7} + 10\\cdot3^{7} - 10\\cdot2^{7} + 5$$\n\n$$= 78125 - 81920 + 21870 - 1280 + 5 = 16800 \\ \\checkmark$$\n\nThe case split is quicker here because only two spare places had to be placed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q07",

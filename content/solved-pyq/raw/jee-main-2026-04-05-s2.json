@@ -279,22 +279,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "selection-with-a-minimum-from-each-group",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A box contains 5 blue, 6 yellow and 4 red balls. The number of ways of drawing 8 balls containing at least two balls of each colour, is:",
+   "options": [
+    "4100",
+    "4140",
+    "4230",
+    "4290"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "4100"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — find the admissible splits.** Write the draw as $(b, y, r)$ with $b + y + r = 8$ and each at least 2. Setting $b' = b-2$ and so on gives $b' + y' + r' = 2$, which has $\\binom{4}{2} = 6$ non-negative solutions — and none of them breaks the stock limits ($b \\le 5$, $y \\le 6$, $r \\le 4$). The six splits are\n\n$$(2,2,4),\\ (2,3,3),\\ (2,4,2),\\ (3,2,3),\\ (3,3,2),\\ (4,2,2)$$\n\n**Step 2 — count each split.** The balls within a colour are distinct, so each split contributes $\\binom{5}{b}\\binom{6}{y}\\binom{4}{r}$.\n\n| $(b, y, r)$ | $\\binom{5}{b}\\binom{6}{y}\\binom{4}{r}$ | value |\n|---|---|---|\n| $(2,2,4)$ | $10 \\times 15 \\times 1$ | 150 |\n| $(2,3,3)$ | $10 \\times 20 \\times 4$ | 800 |\n| $(2,4,2)$ | $10 \\times 15 \\times 6$ | 900 |\n| $(3,2,3)$ | $10 \\times 15 \\times 4$ | 600 |\n| $(3,3,2)$ | $10 \\times 20 \\times 6$ | 1200 |\n| $(4,2,2)$ | $5 \\times 15 \\times 6$ | 450 |\n\n**Step 3 — add.**\n\n$$150 + 800 + 900 + 600 + 1200 + 450 = \\boxed{4100}$$\n\noption **(1)**.\n\n**Why list the splits first.** Finding the six $(b,y,r)$ triples takes one line of stars and bars and guarantees none is missed; trying to enumerate them by eye is where this question is usually lost.\n\n**Check the stock limits every time.** Here the upper bounds happened not to bind, but had the box held, say, only 3 yellow balls, the split $(2,4,2)$ would have had to be struck out before any arithmetic.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q10",

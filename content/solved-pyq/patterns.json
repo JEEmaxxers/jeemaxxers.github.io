@@ -710,6 +710,64 @@
    "approach_note": "A triangular matrix with ones on the diagonal, raised to a large power, always means this. Write A = I + N; the powers of N run out quickly (N^3 = O for a 3x3), so the binomial expansion has only three terms however large the exponent is."
   }
  ],
+ "mat.pnc.arrangements": [
+  {
+   "id": "every-symbol-used-at-least-once",
+   "name": "Every symbol used at least once",
+   "approach_note": "Filling $r$ places from $n$ symbols with each symbol compulsory is a **surjection** count. Two routes work: inclusion–exclusion, $\\sum_{k=0}^{n}(-1)^k\\binom{n}{k}(n-k)^r$, or — faster when $r-n$ is small — split into the possible multiplicity patterns (one symbol thrice, or two symbols twice) and count the arrangements of each with $\\dfrac{r!}{\\prod(\\text{repeats})!}$."
+  },
+  {
+   "id": "arrangements-with-a-forbidden-grouping",
+   "name": "Arrangements with a forbidden grouping",
+   "approach_note": "\"Not all together\" is easiest counted backwards: total arrangements minus those where the group **is** together. Tie the group into one block, arrange the block among the rest, then multiply by the internal arrangements of the block."
+  },
+  {
+   "id": "select-the-letters-then-permute",
+   "name": "Select the letters, then permute them",
+   "approach_note": "When a word must contain a fixed number of vowels and consonants with no letter repeated, do it in two stages: choose which **distinct** letters to use with $\\binom{\\cdot}{\\cdot}$, then arrange the chosen ones with a factorial. Repeated letters in the source word are irrelevant once repetition is banned — only the number of *distinct* vowels and consonants matters."
+  }
+ ],
+ "mat.pnc.counting-functions": [
+  {
+   "id": "onto-functions-by-inclusion-exclusion",
+   "name": "Onto functions by inclusion–exclusion",
+   "approach_note": "The number of onto maps from an $m$-set to an $n$-set is $\\sum_{k=0}^{n}(-1)^k\\binom{n}{k}(n-k)^m$; for $n=3$ this is just $3^m - 3\\cdot 2^m + 3$. Distributing distinct objects into distinct boxes with no box empty is the **same** count, so recognise it in either disguise, and read \"not onto\" as $n^m$ minus that."
+  },
+  {
+   "id": "one-one-functions-with-constraints",
+   "name": "One-one functions under constraints",
+   "approach_note": "Deal with the constrained images first. Enumerate the ordered pairs or triples that satisfy the stated equations and inequalities, check distinctness at each step, and only then fill the remaining elements freely — the leftover values go to the leftover elements in $(\\text{number left})!$ ways."
+  }
+ ],
+ "mat.pnc.polygon-counting": [
+  {
+   "id": "triangles-and-diagonals-from-vertices",
+   "name": "Triangles and diagonals from the vertices",
+   "approach_note": "In a convex $n$-gon no three vertices are collinear, so the number of triangles is simply $\\binom{n}{3}$ (and the number of diagonals is $\\binom{n}{2} - n$). Differences then collapse by Pascal's rule: $\\binom{n+1}{3} - \\binom{n}{3} = \\binom{n}{2}$."
+  }
+ ],
+ "mat.pnc.selections": [
+  {
+   "id": "selection-with-a-minimum-from-each-group",
+   "name": "Selection with a minimum from each group",
+   "approach_note": "List the admissible splits first by subtracting the compulsory minimum from each group — the leftovers must be distributed in only a handful of ways. Then, because the objects within a group are distinct, each split contributes a product of binomial coefficients, and the answer is the sum over splits."
+  },
+  {
+   "id": "split-a-group-across-labelled-places",
+   "name": "Splitting a group across labelled places",
+   "approach_note": "Keep the choice of **who** separate from the choice of **where**. Pick the members of each subgroup with binomial coefficients, then count the places: if the subgroups are of different sizes they are distinguishable, so the places form an **ordered** pair and no division by a symmetry factor is needed."
+  },
+  {
+   "id": "non-negative-integer-solutions",
+   "name": "Non-negative integer solutions of a linear equation",
+   "approach_note": "With all coefficients 1, the count is the stars-and-bars value $\\binom{n+r-1}{r-1}$. When one variable carries a coefficient, fix that variable at each admissible value, count the remaining (now coefficient-free) equation, and sum — the sum is usually a short arithmetic progression."
+  },
+  {
+   "id": "first-to-n-wins-a-series",
+   "name": "A series won by the first to n wins",
+   "approach_note": "Condition on the game at which the winner's $n$-th win arrives. If the series ends at game $n+k$, the winner must take the last game and exactly $n-1$ of the first $n+k-1$, giving $\\binom{n+k-1}{n-1}$ sequences. Sum over $k = 0, 1, \\dots, n-1$."
+  }
+ ],
  "mat.sequences.ap-and-gp-together": [
   {
    "id": "two-progressions-one-system",

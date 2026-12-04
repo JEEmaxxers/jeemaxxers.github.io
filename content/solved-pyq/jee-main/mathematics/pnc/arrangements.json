@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.pnc",
+ "chapterSlug": "pnc",
+ "chapterFullSlug": "mat-pnc",
+ "chapterName": "Permutations & Combinations",
+ "unit": "Algebra",
+ "subtopic": "mat.pnc.arrangements",
+ "subtopicSlug": "arrangements",
+ "subtopicName": "Arrangements of letters and digits",
+ "patterns": [
+  {
+   "id": "every-symbol-used-at-least-once",
+   "name": "Every symbol used at least once",
+   "approach_note": "Filling $r$ places from $n$ symbols with each symbol compulsory is a **surjection** count. Two routes work: inclusion–exclusion, $\\sum_{k=0}^{n}(-1)^k\\binom{n}{k}(n-k)^r$, or — faster when $r-n$ is small — split into the possible multiplicity patterns (one symbol thrice, or two symbols twice) and count the arrangements of each with $\\dfrac{r!}{\\prod(\\text{repeats})!}$.",
+   "count": 1
+  },
+  {
+   "id": "arrangements-with-a-forbidden-grouping",
+   "name": "Arrangements with a forbidden grouping",
+   "approach_note": "\"Not all together\" is easiest counted backwards: total arrangements minus those where the group **is** together. Tie the group into one block, arrange the block among the rest, then multiply by the internal arrangements of the block.",
+   "count": 1
+  },
+  {
+   "id": "select-the-letters-then-permute",
+   "name": "Select the letters, then permute them",
+   "approach_note": "When a word must contain a fixed number of vowels and consonants with no letter repeated, do it in two stages: choose which **distinct** letters to use with $\\binom{\\cdot}{\\cdot}$, then arrange the chosen ones with a factorial. Repeated letters in the source word are irrelevant once repetition is banned — only the number of *distinct* vowels and consonants matters.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "every-symbol-used-at-least-once",
+   "format": "single",
+   "question": "The number of seven-digit numbers that can be formed by using the digits 1, 2, 3, 5 and 7 such that each digit is used at least once, is:",
+   "options": [
+    "15400",
+    "17800",
+    "16800",
+    "29400"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "16800"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — see what the constraint forces.** Seven places must be filled from five digits with every digit appearing. Five of the seven places are used up by one copy of each digit, leaving **two spare places**. So the multiset of digits can only look like\n\n- one digit three times and the other four once each: pattern $3,1,1,1,1$; or\n- two digits twice each and the other three once each: pattern $2,2,1,1,1$.\n\n**Step 2 — count the first pattern.** Choose which digit is tripled: $5$ ways. Arrange the seven digits, dividing by the repeat:\n\n$$5 \\times \\frac{7!}{3!} = 5 \\times 840 = 4200$$\n\n**Step 3 — count the second pattern.** Choose which two digits are doubled: $\\binom{5}{2} = 10$ ways. Arrange:\n\n$$10 \\times \\frac{7!}{2!\\,2!} = 10 \\times 1260 = 12600$$\n\n**Step 4 — add.**\n\n$$4200 + 12600 = \\boxed{16800}$$\n\noption **(3)**. (No digit is zero, so every arrangement really is a seven-digit number — there is no leading-zero case to remove.)\n\n**The inclusion–exclusion check.** The same count as a surjection from 7 places onto 5 digits:\n\n$$\\sum_{k=0}^{5}(-1)^{k}\\binom{5}{k}(5-k)^{7} = 5^{7} - 5\\cdot4^{7} + 10\\cdot3^{7} - 10\\cdot2^{7} + 5$$\n\n$$= 78125 - 81920 + 21870 - 1280 + 5 = 16800 \\ \\checkmark$$\n\nThe case split is quicker here because only two spare places had to be placed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "arrangements-with-a-forbidden-grouping",
+   "format": "single",
+   "question": "The number of ways of forming a queue of 4 boys and 3 girls such that all the girls are **not** together, is:",
+   "options": [
+    "5040",
+    "3050",
+    "3410",
+    "4320"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "4320"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — total arrangements.** Seven distinct people in a queue:\n\n$$7! = 5040$$\n\n**Step 2 — count the bad case: all three girls together.** Tie the three girls into a single block. There are then $4$ boys $+\\ 1$ block $= 5$ items to arrange, and the girls can be ordered within the block:\n\n$$5! \\times 3! = 120 \\times 6 = 720$$\n\n**Step 3 — subtract.**\n\n$$5040 - 720 = \\boxed{4320}$$\n\noption **(4)**.\n\n**Read the condition carefully.** \"All the girls are not together\" forbids only the case where **all three** are in one unbroken block. It does **not** mean no two girls may be adjacent — that stricter reading (gap method: $4!\\times{}^{5}P_{3} = 24\\times 60 = 1440$) gives a different number entirely, and is the classic misreading of this question type.\n\n**Sanity check.** $720$ out of $5040$ is $1/7$ of all queues, which matches the direct probability that three specified people occupy three consecutive positions in a row of seven.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "select-the-letters-then-permute",
+   "format": "single",
+   "question": "The number of 4-letter words, with or without meaning, each consisting of two vowels and two consonants, that can be formed from the letters of the word **INCONSEQUENTIAL**, without repeating any letter, is:",
+   "options": [
+    "2670",
+    "2840",
+    "2920",
+    "3600"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "3600"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — sort the letters of INCONSEQUENTIAL.** The fifteen letters are\n\n$$\\mathrm{I,\\ N,\\ C,\\ O,\\ N,\\ S,\\ E,\\ Q,\\ U,\\ E,\\ N,\\ T,\\ I,\\ A,\\ L}$$\n\n| | letters | repeats |\n|---|---|---|\n| **Vowels** | I, O, E, U, A | I twice, E twice |\n| **Consonants** | N, C, S, Q, T, L | N three times |\n\n**Step 2 — note what \"without repeating any letter\" does.** Since no letter may appear twice in a word, the multiplicities are irrelevant: what matters is that there are **5 distinct vowels** and **6 distinct consonants** available.\n\n**Step 3 — choose the letters.**\n\n$$\\binom{5}{2} \\times \\binom{6}{2} = 10 \\times 15 = 150 \\ \\text{sets of four letters}$$\n\n**Step 4 — arrange each set.** The four chosen letters are all different, so\n\n$$4! = 24$$\n\n**Step 5 — multiply.**\n\n$$150 \\times 24 = \\boxed{3600}$$\n\noption **(4)**.\n\n**The trap the repeats set.** Seeing three N's and two each of I and E invites a case analysis on repeated letters. The phrase \"without repeating any letter\" removes all of that at a stroke — but only if it is read before the counting starts.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

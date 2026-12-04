@@ -657,11 +657,11 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.counting-functions",
+   "pattern_id": "one-one-functions-with-constraints",
    "format": "numerical",
-   "question": "",
+   "question": "Let $A = \\{1, 2, 3, 4, 5, 6\\}$. The number of one-one functions $f : A \\to A$ such that $f(1) \\ge 3$, $f(3) \\le 4$ and $f(2) + f(3) = 5$, is \\_\\_\\_\\_\\_\\_.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -669,10 +669,10 @@
     "text": "72"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — start with the tightest condition.** $f(2) + f(3) = 5$ with $f(2), f(3)$ distinct values from $\\{1,\\dots,6\\}$ leaves only four ordered pairs:\n\n$$(f(2), f(3)) \\in \\{(1,4),\\ (4,1),\\ (2,3),\\ (3,2)\\}$$\n\n**Step 2 — apply $f(3) \\le 4$.** The four values of $f(3)$ above are $4, 1, 3, 2$ — all at most 4, so **all four pairs survive**.\n\n**Step 3 — count the choices of $f(1)$ in each case.** $f(1) \\ge 3$ means $f(1) \\in \\{3,4,5,6\\}$, and one-one-ness forbids the two values already used.\n\n| $(f(2), f(3))$ | values used | allowed $f(1)$ | count |\n|---|---|---|---|\n| $(1,4)$ | $1, 4$ | $3, 5, 6$ | 3 |\n| $(4,1)$ | $4, 1$ | $3, 5, 6$ | 3 |\n| $(2,3)$ | $2, 3$ | $4, 5, 6$ | 3 |\n| $(3,2)$ | $3, 2$ | $4, 5, 6$ | 3 |\n\nEach case removes exactly one of the four allowed values, so every row gives 3.\n\n**Step 4 — fill the rest.** With $f(1), f(2), f(3)$ fixed, three values remain and they must be assigned one-one to $f(4), f(5), f(6)$:\n\n$$3! = 6 \\text{ ways}$$\n\n**Step 5 — multiply.**\n\n$$4 \\times 3 \\times 6 = \\boxed{72}$$\n\n**The structural reason every row gives 3.** In each pair exactly one of the two used values lies in $\\{3,4,5,6\\}$ — never both, never neither — so the allowed set always shrinks from 4 to 3. Spotting that saves checking the rows one by one.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q22",
@@ -686,11 +686,11 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "first-to-n-wins-a-series",
    "format": "numerical",
-   "question": "",
+   "question": "Two players A and B play a series of games of badminton. The player who wins 5 games first wins the series. Assuming that no game ends in a draw, the number of ways in which player A wins the series is \\_\\_\\_\\_\\_\\_.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -698,10 +698,10 @@
     "text": "126"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — condition on the length of the series.** A wins by taking a 5th game, and B can have won at most 4 by then, so the series lasts $5, 6, 7, 8$ or $9$ games.\n\n**Step 2 — count the sequences of each length.** If the series ends at game $5+k$ (so B has won $k$ games), then\n\n- the **last** game must be a win for A — it is the one that clinches the series;\n- among the first $5+k-1 = 4+k$ games, A won exactly 4.\n\nSo the number of sequences is $\\dbinom{4+k}{4}$.\n\n**Step 3 — tabulate for $k = 0, 1, 2, 3, 4$.**\n\n| series length | B's wins $k$ | sequences $\\binom{4+k}{4}$ |\n|---|---|---|\n| 5 | 0 | $\\binom44 = 1$ |\n| 6 | 1 | $\\binom54 = 5$ |\n| 7 | 2 | $\\binom64 = 15$ |\n| 8 | 3 | $\\binom74 = 35$ |\n| 9 | 4 | $\\binom84 = 70$ |\n\n**Step 4 — add.**\n\n$$1 + 5 + 15 + 35 + 70 = \\boxed{126}$$\n\n**Two checks.** By the hockey-stick identity $\\sum_{k=0}^{4}\\binom{4+k}{4} = \\binom{9}{5} = 126$. And by symmetry, B wins the series in 126 ways too, so the $2^{9} = 512$ full nine-game sequences split evenly once each is truncated at the decisive game.\n\n**Why the last game must be fixed.** Without that condition one would count sequences in which A reaches 5 wins earlier and the series is already over — the same outcome counted many times.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q23",

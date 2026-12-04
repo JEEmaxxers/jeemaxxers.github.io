@@ -216,22 +216,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "split-a-group-across-labelled-places",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A building has a ground floor and 10 more floors. Nine persons enter a lift at the ground floor. The lift goes up to the 10th floor. The number of ways in which any 4 persons exit at a floor and the remaining 5 persons exit at a different floor, if the lift does not stop at the first and the second floors, is equal to:",
+   "options": [
+    "2184",
+    "3064",
+    "7056",
+    "11340"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "7056"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — count the usable floors.** The lift serves floors 1 to 10 but does not stop at the first or the second, so the available exit floors are\n\n$$3, 4, 5, 6, 7, 8, 9, 10 \\;\\Longrightarrow\\; 8 \\text{ floors}$$\n\n**Step 2 — choose who forms the group of four.** The nine persons are distinct:\n\n$$\\binom{9}{4} = 126$$\n\nThe other five are then determined, so there is nothing further to choose.\n\n**Step 3 — choose where each group gets out.** The two groups have **different sizes**, so they are distinguishable and the two floors form an **ordered** pair of distinct floors:\n\n$$8 \\times 7 = 56$$\n\n**Step 4 — multiply.**\n\n$$126 \\times 56 = \\boxed{7056}$$\n\noption **(3)**.\n\n**Why there is no division by 2.** If both groups had held the same number of people, swapping the two floors together with the two groups would produce the same arrangement twice and a factor of $2$ would have to be removed. With groups of 4 and 5, \"the four get out at floor 3 and the five at floor 7\" is genuinely different from the reverse, so the full $8\\times 7$ stands.\n\n**Where 3064 and 11340 come from.** Using $\\binom{9}{4}\\binom{8}{2} = 126 \\times 28 = 3528$ (treating the floors as an unordered pair) or counting 10 floors instead of 8 both give near-misses — the two numbers the question is checking are the floor count and the ordering.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q08",

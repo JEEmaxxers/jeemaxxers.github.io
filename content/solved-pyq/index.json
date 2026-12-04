@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 245,
+   "count": 256,
    "years": [
     2026
    ],
@@ -921,7 +921,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 111,
+     "count": 122,
      "units": [
       {
        "name": "Algebra",
@@ -1198,6 +1198,97 @@
              "id": "two-progressions-one-system",
              "name": "Name a, d, g, r and turn the conditions into equations",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.pnc",
+         "slug": "pnc",
+         "fullSlug": "mat-pnc",
+         "name": "Permutations & Combinations",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "mat.pnc.selections",
+           "slug": "selections",
+           "name": "Selections, distributions and integer solutions",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "selection-with-a-minimum-from-each-group",
+             "name": "Selection with a minimum from each group",
+             "count": 1
+            },
+            {
+             "id": "split-a-group-across-labelled-places",
+             "name": "Splitting a group across labelled places",
+             "count": 1
+            },
+            {
+             "id": "non-negative-integer-solutions",
+             "name": "Non-negative integer solutions of a linear equation",
+             "count": 1
+            },
+            {
+             "id": "first-to-n-wins-a-series",
+             "name": "A series won by the first to n wins",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.pnc.arrangements",
+           "slug": "arrangements",
+           "name": "Arrangements of letters and digits",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "every-symbol-used-at-least-once",
+             "name": "Every symbol used at least once",
+             "count": 1
+            },
+            {
+             "id": "arrangements-with-a-forbidden-grouping",
+             "name": "Arrangements with a forbidden grouping",
+             "count": 1
+            },
+            {
+             "id": "select-the-letters-then-permute",
+             "name": "Select the letters, then permute them",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.pnc.counting-functions",
+           "slug": "counting-functions",
+           "name": "Counting functions between finite sets",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "onto-functions-by-inclusion-exclusion",
+             "name": "Onto functions by inclusion–exclusion",
+             "count": 2
+            },
+            {
+             "id": "one-one-functions-with-constraints",
+             "name": "One-one functions under constraints",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.pnc.polygon-counting",
+           "slug": "polygon-counting",
+           "name": "Counting with the vertices of a polygon",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "triangles-and-diagonals-from-vertices",
+             "name": "Triangles and diagonals from the vertices",
+             "count": 1
             }
            ]
           }
@@ -1563,10 +1654,10 @@
   }
  },
  "totals": {
-  "published": 245,
+  "published": 256,
   "held": 1,
-  "notTranscribed": 429,
-  "subtopics": 78,
-  "patterns": 143
+  "notTranscribed": 418,
+  "subtopics": 82,
+  "patterns": 153
  }
 }

@@ -274,22 +274,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.counting-functions",
+   "pattern_id": "onto-functions-by-inclusion-exclusion",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A person has three different bags and four different books. The number of ways in which he can put these books in the bags so that no bag is empty, is:",
+   "options": [
+    "18",
+    "36",
+    "39",
+    "72"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "36"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — recognise the structure.** Each book goes into exactly one bag, so a distribution is a function from the 4 books to the 3 bags. \"No bag empty\" means that function is **onto**.\n\n**Step 2 — count by inclusion–exclusion.**\n\n$$N = 3^{4} - \\binom{3}{1}2^{4} + \\binom{3}{2}1^{4} = 81 - 48 + 3 = \\boxed{36}$$\n\noption **(2)**.\n\n**Step 3 — the direct check.** With 4 books in 3 non-empty bags the only possible split is $2+1+1$. So:\n\n- choose the bag that gets two books: $3$ ways;\n- choose which two books go there: $\\binom{4}{2} = 6$ ways;\n- distribute the remaining two books to the remaining two bags: $2! = 2$ ways.\n\n$$3 \\times 6 \\times 2 = 36 \\ \\checkmark$$\n\n**Why the answer is not $\\binom{4}{2}\\times 3! = 36$ by accident.** Both bags and books are **distinct** here. Had the bags been identical, the count would be the Stirling number $S(4,3) = 6$; had the books been identical, it would be the stars-and-bars value $\\binom{3}{2} = 3$. Always check which of the two sets is labelled before picking a formula.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q10",

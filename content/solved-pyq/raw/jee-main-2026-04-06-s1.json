@@ -211,22 +211,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "select-the-letters-then-permute",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The number of 4-letter words, with or without meaning, each consisting of two vowels and two consonants, that can be formed from the letters of the word **INCONSEQUENTIAL**, without repeating any letter, is:",
+   "options": [
+    "2670",
+    "2840",
+    "2920",
+    "3600"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "3600"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — sort the letters of INCONSEQUENTIAL.** The fifteen letters are\n\n$$\\mathrm{I,\\ N,\\ C,\\ O,\\ N,\\ S,\\ E,\\ Q,\\ U,\\ E,\\ N,\\ T,\\ I,\\ A,\\ L}$$\n\n| | letters | repeats |\n|---|---|---|\n| **Vowels** | I, O, E, U, A | I twice, E twice |\n| **Consonants** | N, C, S, Q, T, L | N three times |\n\n**Step 2 — note what \"without repeating any letter\" does.** Since no letter may appear twice in a word, the multiplicities are irrelevant: what matters is that there are **5 distinct vowels** and **6 distinct consonants** available.\n\n**Step 3 — choose the letters.**\n\n$$\\binom{5}{2} \\times \\binom{6}{2} = 10 \\times 15 = 150 \\ \\text{sets of four letters}$$\n\n**Step 4 — arrange each set.** The four chosen letters are all different, so\n\n$$4! = 24$$\n\n**Step 5 — multiply.**\n\n$$150 \\times 24 = \\boxed{3600}$$\n\noption **(4)**.\n\n**The trap the repeats set.** Seeing three N's and two each of I and E invites a case analysis on repeated letters. The phrase \"without repeating any letter\" removes all of that at a stroke — but only if it is read before the counting starts.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q08",

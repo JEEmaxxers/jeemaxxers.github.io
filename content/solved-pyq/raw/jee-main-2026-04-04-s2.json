@@ -526,22 +526,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "non-negative-integer-solutions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A = \\{(a, b, c) : a, b, c \\text{ are non-negative integers and } a + b + 2c = 22\\}$. Then $n(A)$ is equal to:",
+   "options": [
+    "121",
+    "124",
+    "144",
+    "169"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "144"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — handle the awkward coefficient by fixing $c$.** Since $a, b \\ge 0$, the term $2c$ cannot exceed 22, so\n\n$$c = 0, 1, 2, \\dots, 11$$\n\n**Step 2 — for each $c$, count the solutions of the leftover equation.** With $c$ fixed,\n\n$$a + b = 22 - 2c$$\n\nand a two-variable equation $a+b = m$ with $a, b \\ge 0$ has exactly $m+1$ solutions ($a = 0, 1, \\dots, m$). So the count for this $c$ is\n\n$$23 - 2c$$\n\n**Step 3 — sum over $c$.** As $c$ runs from 0 to 11, the counts are $23, 21, 19, \\dots, 1$ — an arithmetic progression of 12 terms:\n\n$$n(A) = \\sum_{c=0}^{11}(23 - 2c) = \\frac{12}{2}(23 + 1) = 6 \\times 24 = \\boxed{144}$$\n\noption **(3)**.\n\n**Alternative check.** $23+21+\\cdots+1$ is the sum of the first 12 odd numbers, which is $12^{2} = 144$ — a neat confirmation.\n\n**Why stars and bars does not apply directly.** The formula $\\binom{n+r-1}{r-1}$ needs every coefficient equal to 1. The coefficient 2 on $c$ breaks that, so the standard move is to fix the offending variable and sum.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q18",

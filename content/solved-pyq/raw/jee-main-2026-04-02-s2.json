@@ -216,22 +216,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.polygon-counting",
+   "pattern_id": "triangles-and-diagonals-from-vertices",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $p_n$ denote the total number of triangles formed by joining the vertices of an $n$-sided regular polygon. If $p_{n+1} - p_n = 66$, then the sum of all distinct prime divisors of $n$ is:",
+   "options": [
+    "7",
+    "8",
+    "5",
+    "6"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write $p_n$.** A regular polygon is convex, so no three of its vertices are collinear and **every** choice of three vertices gives a genuine triangle:\n\n$$p_n = \\binom{n}{3}$$\n\n**Step 2 — take the difference using Pascal's rule.**\n\n$$p_{n+1} - p_n = \\binom{n+1}{3} - \\binom{n}{3} = \\binom{n}{2}$$\n\n(Directly: of the $\\binom{n+1}{3}$ triangles in the larger polygon, those avoiding the new vertex number $\\binom{n}{3}$, so the extra ones are the triangles *through* the new vertex — choose the other two from the old $n$, giving $\\binom{n}{2}$.)\n\n**Step 3 — solve.**\n\n$$\\binom{n}{2} = 66 \\;\\Longrightarrow\\; \\frac{n(n-1)}{2} = 66 \\;\\Longrightarrow\\; n(n-1) = 132 = 12 \\times 11$$\n\n$$n = 12$$\n\n**Step 4 — answer the question actually asked.** The distinct prime divisors of $12 = 2^{2}\\times 3$ are 2 and 3:\n\n$$2 + 3 = \\boxed{5}$$\n\noption **(3)**.\n\n**Two easy slips.** Solving $n(n-1)=132$ and stopping at $n = 12$ answers a different question; and \"sum of all **distinct** prime divisors\" means $2+3$, not $2+2+3 = 7$ — which is sitting there as option (1).",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q08",

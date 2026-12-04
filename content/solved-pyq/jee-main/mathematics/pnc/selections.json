@@ -1,0 +1,178 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.pnc",
+ "chapterSlug": "pnc",
+ "chapterFullSlug": "mat-pnc",
+ "chapterName": "Permutations & Combinations",
+ "unit": "Algebra",
+ "subtopic": "mat.pnc.selections",
+ "subtopicSlug": "selections",
+ "subtopicName": "Selections, distributions and integer solutions",
+ "patterns": [
+  {
+   "id": "selection-with-a-minimum-from-each-group",
+   "name": "Selection with a minimum from each group",
+   "approach_note": "List the admissible splits first by subtracting the compulsory minimum from each group — the leftovers must be distributed in only a handful of ways. Then, because the objects within a group are distinct, each split contributes a product of binomial coefficients, and the answer is the sum over splits.",
+   "count": 1
+  },
+  {
+   "id": "split-a-group-across-labelled-places",
+   "name": "Splitting a group across labelled places",
+   "approach_note": "Keep the choice of **who** separate from the choice of **where**. Pick the members of each subgroup with binomial coefficients, then count the places: if the subgroups are of different sizes they are distinguishable, so the places form an **ordered** pair and no division by a symmetry factor is needed.",
+   "count": 1
+  },
+  {
+   "id": "non-negative-integer-solutions",
+   "name": "Non-negative integer solutions of a linear equation",
+   "approach_note": "With all coefficients 1, the count is the stars-and-bars value $\\binom{n+r-1}{r-1}$. When one variable carries a coefficient, fix that variable at each admissible value, count the remaining (now coefficient-free) equation, and sum — the sum is usually a short arithmetic progression.",
+   "count": 1
+  },
+  {
+   "id": "first-to-n-wins-a-series",
+   "name": "A series won by the first to n wins",
+   "approach_note": "Condition on the game at which the winner's $n$-th win arrives. If the series ends at game $n+k$, the winner must take the last game and exactly $n-1$ of the first $n+k-1$, giving $\\binom{n+k-1}{n-1}$ sequences. Sum over $k = 0, 1, \\dots, n-1$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "non-negative-integer-solutions",
+   "format": "single",
+   "question": "Let $A = \\{(a, b, c) : a, b, c \\text{ are non-negative integers and } a + b + 2c = 22\\}$. Then $n(A)$ is equal to:",
+   "options": [
+    "121",
+    "124",
+    "144",
+    "169"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "144"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — handle the awkward coefficient by fixing $c$.** Since $a, b \\ge 0$, the term $2c$ cannot exceed 22, so\n\n$$c = 0, 1, 2, \\dots, 11$$\n\n**Step 2 — for each $c$, count the solutions of the leftover equation.** With $c$ fixed,\n\n$$a + b = 22 - 2c$$\n\nand a two-variable equation $a+b = m$ with $a, b \\ge 0$ has exactly $m+1$ solutions ($a = 0, 1, \\dots, m$). So the count for this $c$ is\n\n$$23 - 2c$$\n\n**Step 3 — sum over $c$.** As $c$ runs from 0 to 11, the counts are $23, 21, 19, \\dots, 1$ — an arithmetic progression of 12 terms:\n\n$$n(A) = \\sum_{c=0}^{11}(23 - 2c) = \\frac{12}{2}(23 + 1) = 6 \\times 24 = \\boxed{144}$$\n\noption **(3)**.\n\n**Alternative check.** $23+21+\\cdots+1$ is the sum of the first 12 odd numbers, which is $12^{2} = 144$ — a neat confirmation.\n\n**Why stars and bars does not apply directly.** The formula $\\binom{n+r-1}{r-1}$ needs every coefficient equal to 1. The coefficient 2 on $c$ breaks that, so the standard move is to fix the offending variable and sum.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "selection-with-a-minimum-from-each-group",
+   "format": "single",
+   "question": "A box contains 5 blue, 6 yellow and 4 red balls. The number of ways of drawing 8 balls containing at least two balls of each colour, is:",
+   "options": [
+    "4100",
+    "4140",
+    "4230",
+    "4290"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "4100"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — find the admissible splits.** Write the draw as $(b, y, r)$ with $b + y + r = 8$ and each at least 2. Setting $b' = b-2$ and so on gives $b' + y' + r' = 2$, which has $\\binom{4}{2} = 6$ non-negative solutions — and none of them breaks the stock limits ($b \\le 5$, $y \\le 6$, $r \\le 4$). The six splits are\n\n$$(2,2,4),\\ (2,3,3),\\ (2,4,2),\\ (3,2,3),\\ (3,3,2),\\ (4,2,2)$$\n\n**Step 2 — count each split.** The balls within a colour are distinct, so each split contributes $\\binom{5}{b}\\binom{6}{y}\\binom{4}{r}$.\n\n| $(b, y, r)$ | $\\binom{5}{b}\\binom{6}{y}\\binom{4}{r}$ | value |\n|---|---|---|\n| $(2,2,4)$ | $10 \\times 15 \\times 1$ | 150 |\n| $(2,3,3)$ | $10 \\times 20 \\times 4$ | 800 |\n| $(2,4,2)$ | $10 \\times 15 \\times 6$ | 900 |\n| $(3,2,3)$ | $10 \\times 15 \\times 4$ | 600 |\n| $(3,3,2)$ | $10 \\times 20 \\times 6$ | 1200 |\n| $(4,2,2)$ | $5 \\times 15 \\times 6$ | 450 |\n\n**Step 3 — add.**\n\n$$150 + 800 + 900 + 600 + 1200 + 450 = \\boxed{4100}$$\n\noption **(1)**.\n\n**Why list the splits first.** Finding the six $(b,y,r)$ triples takes one line of stars and bars and guarantees none is missed; trying to enumerate them by eye is where this question is usually lost.\n\n**Check the stock limits every time.** Here the upper bounds happened not to bind, but had the box held, say, only 3 yellow balls, the split $(2,4,2)$ would have had to be struck out before any arithmetic.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "first-to-n-wins-a-series",
+   "format": "numerical",
+   "question": "Two players A and B play a series of games of badminton. The player who wins 5 games first wins the series. Assuming that no game ends in a draw, the number of ways in which player A wins the series is \\_\\_\\_\\_\\_\\_.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 126,
+    "text": "126"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — condition on the length of the series.** A wins by taking a 5th game, and B can have won at most 4 by then, so the series lasts $5, 6, 7, 8$ or $9$ games.\n\n**Step 2 — count the sequences of each length.** If the series ends at game $5+k$ (so B has won $k$ games), then\n\n- the **last** game must be a win for A — it is the one that clinches the series;\n- among the first $5+k-1 = 4+k$ games, A won exactly 4.\n\nSo the number of sequences is $\\dbinom{4+k}{4}$.\n\n**Step 3 — tabulate for $k = 0, 1, 2, 3, 4$.**\n\n| series length | B's wins $k$ | sequences $\\binom{4+k}{4}$ |\n|---|---|---|\n| 5 | 0 | $\\binom44 = 1$ |\n| 6 | 1 | $\\binom54 = 5$ |\n| 7 | 2 | $\\binom64 = 15$ |\n| 8 | 3 | $\\binom74 = 35$ |\n| 9 | 4 | $\\binom84 = 70$ |\n\n**Step 4 — add.**\n\n$$1 + 5 + 15 + 35 + 70 = \\boxed{126}$$\n\n**Two checks.** By the hockey-stick identity $\\sum_{k=0}^{4}\\binom{4+k}{4} = \\binom{9}{5} = 126$. And by symmetry, B wins the series in 126 ways too, so the $2^{9} = 512$ full nine-game sequences split evenly once each is truncated at the decisive game.\n\n**Why the last game must be fixed.** Without that condition one would count sequences in which A reaches 5 wins earlier and the series is already over — the same outcome counted many times.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "split-a-group-across-labelled-places",
+   "format": "single",
+   "question": "A building has a ground floor and 10 more floors. Nine persons enter a lift at the ground floor. The lift goes up to the 10th floor. The number of ways in which any 4 persons exit at a floor and the remaining 5 persons exit at a different floor, if the lift does not stop at the first and the second floors, is equal to:",
+   "options": [
+    "2184",
+    "3064",
+    "7056",
+    "11340"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "7056"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — count the usable floors.** The lift serves floors 1 to 10 but does not stop at the first or the second, so the available exit floors are\n\n$$3, 4, 5, 6, 7, 8, 9, 10 \\;\\Longrightarrow\\; 8 \\text{ floors}$$\n\n**Step 2 — choose who forms the group of four.** The nine persons are distinct:\n\n$$\\binom{9}{4} = 126$$\n\nThe other five are then determined, so there is nothing further to choose.\n\n**Step 3 — choose where each group gets out.** The two groups have **different sizes**, so they are distinguishable and the two floors form an **ordered** pair of distinct floors:\n\n$$8 \\times 7 = 56$$\n\n**Step 4 — multiply.**\n\n$$126 \\times 56 = \\boxed{7056}$$\n\noption **(3)**.\n\n**Why there is no division by 2.** If both groups had held the same number of people, swapping the two floors together with the two groups would produce the same arrangement twice and a factor of $2$ would have to be removed. With groups of 4 and 5, \"the four get out at floor 3 and the five at floor 7\" is genuinely different from the reverse, so the full $8\\times 7$ stands.\n\n**Where 3064 and 11340 come from.** Using $\\binom{9}{4}\\binom{8}{2} = 126 \\times 28 = 3528$ (treating the floors as an unordered pair) or counting 10 floors instead of 8 both give near-misses — the two numbers the question is checking are the floor count and the ordering.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
