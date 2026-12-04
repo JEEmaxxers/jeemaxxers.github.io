@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.atoms-nuclei",
+ "chapterSlug": "atoms-nuclei",
+ "chapterFullSlug": "phy-atoms-nuclei",
+ "chapterName": "Atoms & Nuclei",
+ "unit": "Modern Physics",
+ "subtopic": "phy.atoms-nuclei.rutherford-scattering",
+ "subtopicSlug": "rutherford-scattering",
+ "subtopicName": "Rutherford's alpha-particle scattering",
+ "patterns": [
+  {
+   "id": "scattering-statements",
+   "name": "Which statements about the scattering experiment are correct",
+   "approach_note": "Test each statement against the two facts the experiment actually established: the nucleus is tiny compared with the atom but carries all the positive charge, and the scattering angle is set by the **impact parameter** — a near-zero impact parameter gives a near head-on collision and a large deflection. Statements that blame the alpha particles' energy or charge rather than the geometry are the usual distractors.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q43",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.rutherford-scattering",
+   "pattern_id": "scattering-statements",
+   "format": "single",
+   "question": "In Rutherford's alpha-particle scattering experiment, only a few alpha particles rebound back because\n\nA. The size of gold nucleus is very small as compared to the size of gold atom.\n\nB. Alpha particle and gold nucleus have equal charge.\n\nC. The impact parameter is minimum for a few alpha particles.\n\nD. A few alpha particles have very high kinetic energy.\n\nE. Only a few alpha particles undergo head-on collision with the nuclei.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B Only",
+    "B, E Only",
+    "C, D Only",
+    "A, C, E Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A, C, E Only"
+   },
+   "answer_source": "official",
+   "solution": "The question is about *why so few* alpha particles come straight back, so the explanation has to be geometric: almost all of the foil is empty space, and only a particle aimed almost exactly at a nucleus is turned around.\n\n**A — correct.** The nucleus is about $10^{-14}$ m across against an atomic size of about $10^{-10}$ m, so it occupies roughly one part in $10^{12}$ of the atom's cross-section. The chance of a near-direct hit is therefore tiny.\n\n**B — wrong.** The alpha particle carries $+2e$ and the gold nucleus $+79e$. They are both positive, which is what causes repulsion, but they are nowhere near equal, and equality is not what the question turns on anyway.\n\n**C — correct.** The deflection is set by the **impact parameter** $b$, the perpendicular distance between the nucleus and the particle's original line of flight. Small $b$ means a large deflection, and $b \\approx 0$ means the particle comes straight back. Only a few of the particles happen to arrive with such a small $b$.\n\n**D — wrong.** The alpha particles come from a single radioactive source and are essentially monoenergetic; they do not have a spread of energies with a privileged few at very high energy. In fact a *higher* energy particle gets closer to the nucleus but is deflected *less* at a given impact parameter.\n\n**E — correct.** This is the same geometric statement as C put in words: a head-on collision is the $b \\approx 0$ case, and it is rare.\n\n**A, C, E Only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

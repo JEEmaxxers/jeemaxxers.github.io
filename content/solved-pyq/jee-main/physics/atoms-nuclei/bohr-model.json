@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.atoms-nuclei",
+ "chapterSlug": "atoms-nuclei",
+ "chapterFullSlug": "phy-atoms-nuclei",
+ "chapterName": "Atoms & Nuclei",
+ "unit": "Modern Physics",
+ "subtopic": "phy.atoms-nuclei.bohr-model",
+ "subtopicSlug": "bohr-model",
+ "subtopicName": "The Bohr model of the hydrogen atom",
+ "patterns": [
+  {
+   "id": "quantised-quantity-to-n",
+   "name": "From a quantised quantity back to the quantum number",
+   "approach_note": "The question hands you one orbit quantity — angular momentum, radius, speed, a radius *ratio* — and wants another. Always go through $n$ first: match the given value against its Bohr form ($L = nh/2\\pi$, $r_n = 0.529\\,n^2\\ Å$, $r \\propto n^2$) to pin down $n$, then substitute into the formula for what is asked.",
+   "count": 1
+  },
+  {
+   "id": "n-scaling-of-orbit-quantities",
+   "name": "Scaling of an orbit quantity with n",
+   "approach_note": "Build the quantity out of the three Bohr scalings $r \\propto n^2$, $v \\propto 1/n$ and $E \\propto 1/n^2$, then read off the single power of $n$ and take the ratio. Nothing numerical is needed — all the constants cancel, so write the quantity symbolically before putting in any numbers.",
+   "count": 1
+  },
+  {
+   "id": "transition-wavelength-or-momentum",
+   "name": "Wavelength or momentum of an emitted photon",
+   "approach_note": "Find the two quantum numbers, then use the Rydberg formula $1/\\lambda = R\\left(1/n_f^2 - 1/n_i^2\\right)$. If the question asks for the photon's momentum or energy rather than its wavelength, remember $p = h/\\lambda$ and $E = hc/\\lambda$, both proportional to $1/\\lambda$ — so a ratio of momenta is just the ratio of the bracketed terms.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q44",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 44,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "quantised-quantity-to-n",
+   "format": "single",
+   "question": "Angular momentum of an electron in a hydrogen atom is $\\dfrac{3h}{\\pi}$, then the energy of the electron is ______ eV.",
+   "options": [
+    "$-1.51$",
+    "$-0.85$",
+    "$-0.38$",
+    "$-0.28$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-0.38$"
+   },
+   "answer_source": "official",
+   "solution": "**Use the quantisation of angular momentum to find $n$.** Bohr's condition is\n\n$$ L = \\frac{nh}{2\\pi} $$\n\nWrite the given value in the same form:\n\n$$ \\frac{3h}{\\pi} = \\frac{6h}{2\\pi} \\quad\\Longrightarrow\\quad n = 6 $$\n\n**Now the energy.** For hydrogen,\n\n$$ E_n = -\\frac{13.6}{n^2}\\ \\text{eV} = -\\frac{13.6}{36} = -0.3778\\ \\text{eV} $$\n\nwhich rounds to $-0.38$ eV.\n\n**Sanity check on the options.** $-1.51$ eV is $n = 3$ and $-0.85$ eV is $n = 4$ — both come from reading $3h/\\pi$ as $3h/2\\pi$ or similar. Doubling the $\\pi$ correctly is the whole question.\n\n$E = -0.38$ eV.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "n-scaling-of-orbit-quantities",
+   "format": "numerical",
+   "question": "Using Bohr's model, calculate the ratio of the magnetic fields generated due to the motion of the electrons in the 2$^{\\text{nd}}$ and 4$^{\\text{th}}$ orbits of hydrogen atom ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 32,
+    "text": "32"
+   },
+   "answer_source": "official",
+   "solution": "**Treat the orbiting electron as a current loop.** Going round once takes $T = 2\\pi r/v$, so the current is\n\n$$ I = \\frac{e}{T} = \\frac{e v}{2\\pi r} $$\n\nThe field at the centre of a circular loop is $B = \\dfrac{\\mu_0 I}{2r}$, so\n\n$$ B = \\frac{\\mu_0}{2r}\\cdot\\frac{e v}{2\\pi r} = \\frac{\\mu_0 e\\,v}{4\\pi r^{2}} $$\n\n**Put in the Bohr scalings.** For hydrogen, $v \\propto \\dfrac{1}{n}$ and $r \\propto n^{2}$, so\n\n$$ B \\propto \\frac{v}{r^{2}} \\propto \\frac{1/n}{n^{4}} = \\frac{1}{n^{5}} $$\n\n**Take the ratio.**\n\n$$ \\frac{B_2}{B_4} = \\left(\\frac{n_4}{n_2}\\right)^{5} = \\left(\\frac{4}{2}\\right)^{5} = 2^{5} = 32 $$\n\nEvery constant — $\\mu_0$, $e$, the Bohr radius — drops out, which is why the ratio is a clean integer.\n\n$B_2 : B_4 = 32$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "transition-wavelength-or-momentum",
+   "format": "single",
+   "question": "In the hydrogen atom, the electron makes a transition from the higher orbit ($i$) to a lower orbit ($f$). The ratio of the radius of the orbits in given by $r_i : r_f = 16 : 4$. The wavelength of photon emitted due to this transition is ______ nm.\n\n(Given Rydberg constant $= 1.0973 \\times 10^{7}$ /m)",
+   "options": [
+    "121",
+    "242",
+    "486",
+    "974"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "486"
+   },
+   "answer_source": "official",
+   "solution": "**Get the quantum numbers from the radii.** In the Bohr model $r_n \\propto n^2$, so the ratio $16 : 4$ is a ratio of $n^2$:\n\n$$ n_i^{2} = 16,\\quad n_f^{2} = 4 \\quad\\Longrightarrow\\quad n_i = 4,\\quad n_f = 2 $$\n\nSo this is the $4 \\to 2$ transition — the second line of the Balmer series.\n\n**Rydberg formula.**\n\n$$ \\frac{1}{\\lambda} = R\\left(\\frac{1}{n_f^{2}} - \\frac{1}{n_i^{2}}\\right) = R\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = R \\cdot \\frac{4 - 1}{16} = \\frac{3R}{16} $$\n\n**Put the number in.**\n\n$$ \\frac{1}{\\lambda} = \\frac{3 \\times 1.0973 \\times 10^{7}}{16} = 2.0575 \\times 10^{6}\\ \\text{m}^{-1} $$\n\n$$ \\lambda = \\frac{1}{2.0575 \\times 10^{6}} = 4.860 \\times 10^{-7}\\ \\text{m} = 486\\ \\text{nm} $$\n\nThat is the blue-green Balmer line, as expected for a visible-series transition ending at $n = 2$.\n\n$\\lambda = 486$ nm.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q44",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 44,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "transition-wavelength-or-momentum",
+   "format": "single",
+   "question": "The ratio of momentum of the photons of the 1$^{\\text{st}}$ and 2$^{\\text{nd}}$ line of Balmer series of Hydrogen atoms is $\\alpha/\\beta$. The possible values of $\\alpha$ and $\\beta$ are:-",
+   "options": [
+    "27 and 20",
+    "3 and 16",
+    "5 and 36",
+    "20 and 27"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "20 and 27"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the two lines.** The Balmer series ends at $n_f = 2$. Its first line is $3 \\to 2$ and its second line is $4 \\to 2$.\n\n**Momentum is proportional to $1/\\lambda$.** A photon carries $p = h/\\lambda$, so the ratio of momenta is just the ratio of the Rydberg brackets.\n\nFirst line ($3 \\to 2$):\n\n$$ \\frac{1}{\\lambda_1} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = R \\cdot \\frac{9 - 4}{36} = \\frac{5R}{36} $$\n\nSecond line ($4 \\to 2$):\n\n$$ \\frac{1}{\\lambda_2} = R\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = R \\cdot \\frac{4 - 1}{16} = \\frac{3R}{16} $$\n\n**Take the ratio.**\n\n$$ \\frac{p_1}{p_2} = \\frac{1/\\lambda_1}{1/\\lambda_2} = \\frac{5R/36}{3R/16} = \\frac{5}{36}\\times\\frac{16}{3} = \\frac{80}{108} = \\frac{20}{27} $$\n\nSo $\\alpha = 20$ and $\\beta = 27$.\n\n**A check on the direction.** The second line is the more energetic transition, so its photon should carry the larger momentum — and indeed $20/27 < 1$. The option $27$ and $20$ is the same ratio upside down.\n\n$\\alpha = 20$, $\\beta = 27$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

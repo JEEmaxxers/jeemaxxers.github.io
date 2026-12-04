@@ -1349,22 +1349,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.mass-defect-and-binding-energy",
+   "pattern_id": "mass-defect-from-constituent-masses",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Assuming the experimental mass of $^{12}_{\\ 6}\\mathrm{C}$ as 12 u, the mass defect of $^{12}_{\\ 6}\\mathrm{C}$ atom is ______ MeV/c$^2$.\n\n(Mass of proton $= 1.00727$ u, mass of neutron $= 1.00866$ u, 1 u $= 931.5$ MeV/c$^2$ and c is the speed of the light in vacuum).",
+   "options": [
+    "127.5",
+    "89.03",
+    "272.0",
+    "92.0"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "89.03"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the nucleons.** $^{12}_{\\ 6}\\mathrm{C}$ has $Z = 6$ protons and $12 - 6 = 6$ neutrons.\n\n**Weigh them apart.**\n\n$$ 6 \\times 1.00727 = 6.04362\\ \\text{u} $$\n$$ 6 \\times 1.00866 = 6.05196\\ \\text{u} $$\n$$ \\text{total} = 12.09558\\ \\text{u} $$\n\n**Subtract the actual mass.**\n\n$$ \\Delta m = 12.09558 - 12 = 0.09558\\ \\text{u} $$\n\n**Convert to the units asked for.** The question wants the mass defect in MeV/c$^2$, so just apply the conversion factor — no extra factor of $c^2$ is needed, because MeV/c$^2$ is already a unit of mass:\n\n$$ \\Delta m = 0.09558 \\times 931.5 = 89.03\\ \\text{MeV/c}^{2} $$\n\n**A useful cross-check.** The binding energy of carbon-12 is numerically the same figure in MeV, 89.0 MeV, giving $89.0/12 = 7.4$ MeV per nucleon — a sensible value for a light-to-middle nucleus.\n\n$\\Delta m = 89.03$ MeV/c$^2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q45",

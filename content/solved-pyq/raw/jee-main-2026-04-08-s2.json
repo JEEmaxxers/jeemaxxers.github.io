@@ -1339,22 +1339,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+   "pattern_id": "decay-energy-sharing",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two radioactive substances A and B of mass numbers 200 and 212 respectively, shows spontaneous $\\alpha$-decay with same $Q$ value of 1 MeV. The ratio of energies of $\\alpha$-rays produced by A and B is ______.",
+   "options": [
+    "$\\dfrac{2548}{2650}$",
+    "$\\dfrac{2706}{2646}$",
+    "$\\dfrac{2597}{2600}$",
+    "$\\dfrac{2862}{2499}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{2597}{2600}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The alpha particle does not get all of $Q$.** The parent nucleus is at rest, so the alpha and the recoiling daughter fly apart with equal and opposite momenta, $p$. Their kinetic energies are\n\n$$ K_\\alpha = \\frac{p^{2}}{2m_\\alpha},\\qquad K_d = \\frac{p^{2}}{2m_d} $$\n\n**Share out $Q$.** Since $Q = K_\\alpha + K_d$ and the two energies are in the ratio $m_d : m_\\alpha$ (inverse to the masses),\n\n$$ K_\\alpha = Q\\,\\frac{m_d}{m_d + m_\\alpha} $$\n\nTaking masses as mass numbers, $m_d = A - 4$ and $m_\\alpha = 4$, so $m_d + m_\\alpha = A$ and\n\n$$ K_\\alpha = Q\\,\\frac{A - 4}{A} $$\n\nThe heavier the parent, the smaller the recoil it takes and the closer $K_\\alpha$ gets to $Q$.\n\n**Apply it to both substances**, with $Q = 1$ MeV for each:\n\n$$ K_A = \\frac{200 - 4}{200} = \\frac{196}{200},\\qquad K_B = \\frac{212 - 4}{212} = \\frac{208}{212} $$\n\n**Take the ratio.**\n\n$$ \\frac{K_A}{K_B} = \\frac{196}{200}\\times\\frac{212}{208} = \\frac{41552}{41600} $$\n\nDividing top and bottom by 16:\n\n$$ \\frac{K_A}{K_B} = \\frac{2597}{2600} $$\n\n**A check:** both alphas carry very nearly the full 1 MeV (0.980 and 0.981 MeV), so the ratio must sit just below 1 — and $2597/2600 = 0.9988$ does.\n\n$\\dfrac{K_A}{K_B} = \\dfrac{2597}{2600}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q45",

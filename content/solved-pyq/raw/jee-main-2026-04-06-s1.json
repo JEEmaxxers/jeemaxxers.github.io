@@ -1339,22 +1339,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "transition-wavelength-or-momentum",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The ratio of momentum of the photons of the 1$^{\\text{st}}$ and 2$^{\\text{nd}}$ line of Balmer series of Hydrogen atoms is $\\alpha/\\beta$. The possible values of $\\alpha$ and $\\beta$ are:-",
+   "options": [
+    "27 and 20",
+    "3 and 16",
+    "5 and 36",
+    "20 and 27"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "20 and 27"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the two lines.** The Balmer series ends at $n_f = 2$. Its first line is $3 \\to 2$ and its second line is $4 \\to 2$.\n\n**Momentum is proportional to $1/\\lambda$.** A photon carries $p = h/\\lambda$, so the ratio of momenta is just the ratio of the Rydberg brackets.\n\nFirst line ($3 \\to 2$):\n\n$$ \\frac{1}{\\lambda_1} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = R \\cdot \\frac{9 - 4}{36} = \\frac{5R}{36} $$\n\nSecond line ($4 \\to 2$):\n\n$$ \\frac{1}{\\lambda_2} = R\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = R \\cdot \\frac{4 - 1}{16} = \\frac{3R}{16} $$\n\n**Take the ratio.**\n\n$$ \\frac{p_1}{p_2} = \\frac{1/\\lambda_1}{1/\\lambda_2} = \\frac{5R/36}{3R/16} = \\frac{5}{36}\\times\\frac{16}{3} = \\frac{80}{108} = \\frac{20}{27} $$\n\nSo $\\alpha = 20$ and $\\beta = 27$.\n\n**A check on the direction.** The second line is the more energetic transition, so its photon should carry the larger momentum — and indeed $20/27 < 1$. The option $27$ and $20$ is the same ratio upside down.\n\n$\\alpha = 20$, $\\beta = 27$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q45",
@@ -1455,11 +1460,11 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+   "pattern_id": "energy-from-a-given-mass-of-fuel",
    "format": "numerical",
-   "question": "",
+   "question": "The energy released when $\\dfrac{7}{17.13}$ kg of $^{7}_{3}\\mathrm{Li}$ is converted into $^{4}_{2}\\mathrm{He}$ by proton bombardment is $\\alpha \\times 10^{32}$ eV. The value of $\\alpha$ is ______. (Nearest integer)\n\n(Mass of $^{7}_{3}\\mathrm{Li} = 7.0183$ u, mass of $^{4}_{2}\\mathrm{He} = 4.004$ u, mass of proton $= 1.008$ u and 1 u $= 931$ MeV/c$^2$ and Avogadro number $= 6.0 \\times 10^{23}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1467,10 +1472,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the reaction.** Lithium-7 struck by a proton gives two alpha particles:\n\n$$ ^{7}_{3}\\mathrm{Li} + ^{1}_{1}\\mathrm{H} \\longrightarrow 2\\,^{4}_{2}\\mathrm{He} $$\n\n($7 + 1 = 4 + 4$ and $3 + 1 = 2 + 2$, so it balances.)\n\n**Energy per reaction.**\n\n$$ \\Delta m = (7.0183 + 1.008) - 2(4.004) = 8.0263 - 8.008 = 0.0183\\ \\text{u} $$\n\n$$ Q = 0.0183 \\times 931 = 17.04\\ \\text{MeV per reaction} $$\n\n**How many reactions.** Each reaction consumes one lithium nucleus. The mass of lithium is $\\dfrac{7}{17.13}$ kg $= \\dfrac{7000}{17.13}$ g, and 7 g is one mole, so\n\n$$ \\text{moles} = \\frac{7000/17.13}{7} = \\frac{1000}{17.13} $$\n\n$$ N = \\frac{1000}{17.13} \\times 6.0 \\times 10^{23} = \\frac{6000}{17.13}\\times 10^{23} = 350.3 \\times 10^{23} $$\n\n**Total energy.**\n\n$$ E = N Q = 350.3 \\times 10^{23} \\times 17.04 = 5967 \\times 10^{23}\\ \\text{MeV} = 5.967 \\times 10^{26}\\ \\text{MeV} $$\n\n**Convert to eV**, since $1\\ \\text{MeV} = 10^{6}$ eV:\n\n$$ E = 5.967 \\times 10^{32}\\ \\text{eV} $$\n\nSo $\\alpha = 5.967$, and to the nearest integer $\\alpha = 6$.\n\n*The awkward $17.13$ in the mass is deliberate* — it is there to make the final figure land just under 6.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q49",

@@ -823,6 +823,54 @@
    "approach_note": "A product of consecutive integers in a denominator, or a quartic that factors into two quadratics, means the term is a difference of two similar pieces. Write it that way and almost everything cancels: only the first piece and the last survive, so the sum of ten terms costs no more than the sum of two."
   }
  ],
+ "phy.atoms-nuclei.bohr-model": [
+  {
+   "id": "quantised-quantity-to-n",
+   "name": "From a quantised quantity back to the quantum number",
+   "approach_note": "The question hands you one orbit quantity — angular momentum, radius, speed, a radius *ratio* — and wants another. Always go through $n$ first: match the given value against its Bohr form ($L = nh/2\\pi$, $r_n = 0.529\\,n^2\\ Å$, $r \\propto n^2$) to pin down $n$, then substitute into the formula for what is asked."
+  },
+  {
+   "id": "n-scaling-of-orbit-quantities",
+   "name": "Scaling of an orbit quantity with n",
+   "approach_note": "Build the quantity out of the three Bohr scalings $r \\propto n^2$, $v \\propto 1/n$ and $E \\propto 1/n^2$, then read off the single power of $n$ and take the ratio. Nothing numerical is needed — all the constants cancel, so write the quantity symbolically before putting in any numbers."
+  },
+  {
+   "id": "transition-wavelength-or-momentum",
+   "name": "Wavelength or momentum of an emitted photon",
+   "approach_note": "Find the two quantum numbers, then use the Rydberg formula $1/\\lambda = R\\left(1/n_f^2 - 1/n_i^2\\right)$. If the question asks for the photon's momentum or energy rather than its wavelength, remember $p = h/\\lambda$ and $E = hc/\\lambda$, both proportional to $1/\\lambda$ — so a ratio of momenta is just the ratio of the bracketed terms."
+  }
+ ],
+ "phy.atoms-nuclei.mass-defect-and-binding-energy": [
+  {
+   "id": "mass-defect-from-constituent-masses",
+   "name": "Mass defect and binding energy from constituent masses",
+   "approach_note": "Count the protons ($Z$) and neutrons ($A - Z$), add up what they would weigh apart, and subtract the actual nuclear or atomic mass: $\\Delta m = Z m_p + (A-Z) m_n - M$. Multiply by the given $1\\ \\text{u} = 931$ (or $931.5$) MeV to get the binding energy, and divide by $A$ if the question wants it per nucleon."
+  }
+ ],
+ "phy.atoms-nuclei.nuclear-reactions-and-decay": [
+  {
+   "id": "energy-from-binding-energy-per-nucleon",
+   "name": "Reaction energy from binding energies per nucleon",
+   "approach_note": "Energy released $=$ total binding energy of the products $-$ total binding energy of the reactants, where each nucleus contributes $A \\times (\\text{BE per nucleon})$. Multiply by the mass number every time — adding the per-nucleon figures directly is the standard trap. A negative result means the process absorbs energy instead."
+  },
+  {
+   "id": "energy-from-a-given-mass-of-fuel",
+   "name": "Total energy from a given mass of fuel",
+   "approach_note": "Two separate steps, done in order: the energy $Q$ per reaction from the mass defect, and the number of reactions from the mass of fuel via moles and Avogadro's number. Multiply them, then convert the unit the answer is wanted in (watch for MeV against eV — a factor of $10^6$)."
+  },
+  {
+   "id": "decay-energy-sharing",
+   "name": "How decay energy is shared between the fragments",
+   "approach_note": "A nucleus at rest decays into two pieces, so their momenta are equal and opposite. With $K = p^2/2m$ and the same $p$, kinetic energy goes **inversely** as mass: the light fragment takes $K_\\alpha = Q\\,m_{\\text{daughter}}/(m_{\\text{daughter}} + m_\\alpha)$, which for alpha decay is $Q(A-4)/A$."
+  }
+ ],
+ "phy.atoms-nuclei.rutherford-scattering": [
+  {
+   "id": "scattering-statements",
+   "name": "Which statements about the scattering experiment are correct",
+   "approach_note": "Test each statement against the two facts the experiment actually established: the nucleus is tiny compared with the atom but carries all the positive charge, and the scattering angle is set by the **impact parameter** — a near-zero impact parameter gives a near head-on collision and a large deflection. Statements that blame the alpha particles' energy or charge rather than the geometry are the usual distractors."
+  }
+ ],
  "phy.ray-optics.lenses": [
   {
    "id": "lens-makers-formula",

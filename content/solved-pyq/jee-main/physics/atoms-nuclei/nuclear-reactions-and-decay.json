@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.atoms-nuclei",
+ "chapterSlug": "atoms-nuclei",
+ "chapterFullSlug": "phy-atoms-nuclei",
+ "chapterName": "Atoms & Nuclei",
+ "unit": "Modern Physics",
+ "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+ "subtopicSlug": "nuclear-reactions-and-decay",
+ "subtopicName": "Nuclear reactions, fusion and decay",
+ "patterns": [
+  {
+   "id": "energy-from-binding-energy-per-nucleon",
+   "name": "Reaction energy from binding energies per nucleon",
+   "approach_note": "Energy released $=$ total binding energy of the products $-$ total binding energy of the reactants, where each nucleus contributes $A \\times (\\text{BE per nucleon})$. Multiply by the mass number every time — adding the per-nucleon figures directly is the standard trap. A negative result means the process absorbs energy instead.",
+   "count": 2
+  },
+  {
+   "id": "energy-from-a-given-mass-of-fuel",
+   "name": "Total energy from a given mass of fuel",
+   "approach_note": "Two separate steps, done in order: the energy $Q$ per reaction from the mass defect, and the number of reactions from the mass of fuel via moles and Avogadro's number. Multiply them, then convert the unit the answer is wanted in (watch for MeV against eV — a factor of $10^6$).",
+   "count": 1
+  },
+  {
+   "id": "decay-energy-sharing",
+   "name": "How decay energy is shared between the fragments",
+   "approach_note": "A nucleus at rest decays into two pieces, so their momenta are equal and opposite. With $K = p^2/2m$ and the same $p$, kinetic energy goes **inversely** as mass: the light fragment takes $K_\\alpha = Q\\,m_{\\text{daughter}}/(m_{\\text{daughter}} + m_\\alpha)$, which for alpha decay is $Q(A-4)/A$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+   "pattern_id": "energy-from-binding-energy-per-nucleon",
+   "format": "single",
+   "question": "Two nuclei of mass number 3 combine with another nucleus of mass number 4 to yield a nucleus of mass number 10. If the binding energy per nucleon for the mass numbers 3, 4 and 10 are 5.6 MeV, 7.4 MeV and 6.1 MeV, respectively, then in the process, $\\Delta Mc^2 = $ ______ MeV.",
+   "options": [
+    "6.9",
+    "7.9",
+    "2.2",
+    "4.3"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "2.2"
+   },
+   "answer_source": "official",
+   "solution": "**Check the reaction balances.** $3 + 3 + 4 = 10$, so two $A = 3$ nuclei and one $A = 4$ nucleus make the $A = 10$ nucleus.\n\n**Total binding energy before.** Each nucleus contributes $A \\times (\\text{BE per nucleon})$:\n\n$$ 2 \\times (3 \\times 5.6) + 1 \\times (4 \\times 7.4) = 33.6 + 29.6 = 63.2\\ \\text{MeV} $$\n\n**Total binding energy after.**\n\n$$ 1 \\times (10 \\times 6.1) = 61.0\\ \\text{MeV} $$\n\n**The difference is the energy released.**\n\n$$ 61.0 - 63.2 = -2.2\\ \\text{MeV} $$\n\nSo $|\\Delta M c^{2}| = 2.2$ MeV.\n\n**What the sign is telling you.** The product is *less* tightly bound per nucleon (6.1 MeV) than the $A = 4$ reactant (7.4 MeV), so this reaction does not release energy — it needs 2.2 MeV supplied to it, and the total mass goes up by $2.2/931 \\approx 0.0024$ u. The magnitude asked for is still 2.2 MeV.\n\n**The usual slip** is to add the per-nucleon values directly ($5.6 + 5.6 + 7.4$ against $6.1$) instead of multiplying each by its mass number.\n\n$\\Delta Mc^2 = 2.2$ MeV.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+   "pattern_id": "energy-from-binding-energy-per-nucleon",
+   "format": "single",
+   "question": "The energy released if hydrogen atoms are combined to form $^{4}_{2}\\mathrm{He}$ is ______ MeV.\n\n(Take binding energies per nucleon of $^{2}_{1}\\mathrm{H}$ and $^{4}_{2}\\mathrm{He}$ as 1.1 MeV and 7.2 MeV, respectively)",
+   "options": [
+    "6.1",
+    "24.4",
+    "26.6",
+    "5"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "24.4"
+   },
+   "answer_source": "official",
+   "solution": "**Read off which nuclei fuse.** The data give the binding energy per nucleon of $^{2}_{1}\\mathrm{H}$ (deuterium), so the reaction meant is\n\n$$ ^{2}_{1}\\mathrm{H} + ^{2}_{1}\\mathrm{H} \\longrightarrow ^{4}_{2}\\mathrm{He} $$\n\nwhich balances in both mass number ($2 + 2 = 4$) and charge ($1 + 1 = 2$).\n\n**Binding energy before.** Each deuteron has $A = 2$:\n\n$$ 2 \\times (2 \\times 1.1) = 2 \\times 2.2 = 4.4\\ \\text{MeV} $$\n\n**Binding energy after.**\n\n$$ 4 \\times 7.2 = 28.8\\ \\text{MeV} $$\n\n**Energy released.**\n\n$$ 28.8 - 4.4 = 24.4\\ \\text{MeV} $$\n\nThe helium nucleus is far more tightly bound per nucleon than deuterium, which is exactly why this fusion gives up so much energy — and why option 6.1 MeV (the difference $7.2 - 1.1$ taken per nucleon, without multiplying by $A$) is the trap.\n\nEnergy released $= 24.4$ MeV.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+   "pattern_id": "energy-from-a-given-mass-of-fuel",
+   "format": "numerical",
+   "question": "The energy released when $\\dfrac{7}{17.13}$ kg of $^{7}_{3}\\mathrm{Li}$ is converted into $^{4}_{2}\\mathrm{He}$ by proton bombardment is $\\alpha \\times 10^{32}$ eV. The value of $\\alpha$ is ______. (Nearest integer)\n\n(Mass of $^{7}_{3}\\mathrm{Li} = 7.0183$ u, mass of $^{4}_{2}\\mathrm{He} = 4.004$ u, mass of proton $= 1.008$ u and 1 u $= 931$ MeV/c$^2$ and Avogadro number $= 6.0 \\times 10^{23}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 6,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Write the reaction.** Lithium-7 struck by a proton gives two alpha particles:\n\n$$ ^{7}_{3}\\mathrm{Li} + ^{1}_{1}\\mathrm{H} \\longrightarrow 2\\,^{4}_{2}\\mathrm{He} $$\n\n($7 + 1 = 4 + 4$ and $3 + 1 = 2 + 2$, so it balances.)\n\n**Energy per reaction.**\n\n$$ \\Delta m = (7.0183 + 1.008) - 2(4.004) = 8.0263 - 8.008 = 0.0183\\ \\text{u} $$\n\n$$ Q = 0.0183 \\times 931 = 17.04\\ \\text{MeV per reaction} $$\n\n**How many reactions.** Each reaction consumes one lithium nucleus. The mass of lithium is $\\dfrac{7}{17.13}$ kg $= \\dfrac{7000}{17.13}$ g, and 7 g is one mole, so\n\n$$ \\text{moles} = \\frac{7000/17.13}{7} = \\frac{1000}{17.13} $$\n\n$$ N = \\frac{1000}{17.13} \\times 6.0 \\times 10^{23} = \\frac{6000}{17.13}\\times 10^{23} = 350.3 \\times 10^{23} $$\n\n**Total energy.**\n\n$$ E = N Q = 350.3 \\times 10^{23} \\times 17.04 = 5967 \\times 10^{23}\\ \\text{MeV} = 5.967 \\times 10^{26}\\ \\text{MeV} $$\n\n**Convert to eV**, since $1\\ \\text{MeV} = 10^{6}$ eV:\n\n$$ E = 5.967 \\times 10^{32}\\ \\text{eV} $$\n\nSo $\\alpha = 5.967$, and to the nearest integer $\\alpha = 6$.\n\n*The awkward $17.13$ in the mass is deliberate* — it is there to make the final figure land just under 6.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q44",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 44,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+   "pattern_id": "decay-energy-sharing",
+   "format": "single",
+   "question": "Two radioactive substances A and B of mass numbers 200 and 212 respectively, shows spontaneous $\\alpha$-decay with same $Q$ value of 1 MeV. The ratio of energies of $\\alpha$-rays produced by A and B is ______.",
+   "options": [
+    "$\\dfrac{2548}{2650}$",
+    "$\\dfrac{2706}{2646}$",
+    "$\\dfrac{2597}{2600}$",
+    "$\\dfrac{2862}{2499}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{2597}{2600}$"
+   },
+   "answer_source": "official",
+   "solution": "**The alpha particle does not get all of $Q$.** The parent nucleus is at rest, so the alpha and the recoiling daughter fly apart with equal and opposite momenta, $p$. Their kinetic energies are\n\n$$ K_\\alpha = \\frac{p^{2}}{2m_\\alpha},\\qquad K_d = \\frac{p^{2}}{2m_d} $$\n\n**Share out $Q$.** Since $Q = K_\\alpha + K_d$ and the two energies are in the ratio $m_d : m_\\alpha$ (inverse to the masses),\n\n$$ K_\\alpha = Q\\,\\frac{m_d}{m_d + m_\\alpha} $$\n\nTaking masses as mass numbers, $m_d = A - 4$ and $m_\\alpha = 4$, so $m_d + m_\\alpha = A$ and\n\n$$ K_\\alpha = Q\\,\\frac{A - 4}{A} $$\n\nThe heavier the parent, the smaller the recoil it takes and the closer $K_\\alpha$ gets to $Q$.\n\n**Apply it to both substances**, with $Q = 1$ MeV for each:\n\n$$ K_A = \\frac{200 - 4}{200} = \\frac{196}{200},\\qquad K_B = \\frac{212 - 4}{212} = \\frac{208}{212} $$\n\n**Take the ratio.**\n\n$$ \\frac{K_A}{K_B} = \\frac{196}{200}\\times\\frac{212}{208} = \\frac{41552}{41600} $$\n\nDividing top and bottom by 16:\n\n$$ \\frac{K_A}{K_B} = \\frac{2597}{2600} $$\n\n**A check:** both alphas carry very nearly the full 1 MeV (0.980 and 0.981 MeV), so the ratio must sit just below 1 — and $2597/2600 = 0.9988$ does.\n\n$\\dfrac{K_A}{K_B} = \\dfrac{2597}{2600}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

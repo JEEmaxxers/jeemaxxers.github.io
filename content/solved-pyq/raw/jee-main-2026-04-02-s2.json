@@ -1324,22 +1324,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.mass-defect-and-binding-energy",
+   "pattern_id": "mass-defect-from-constituent-masses",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The binding energy per nucleon of $^{209}_{\\ 83}\\mathrm{Bi}$ is ______ MeV.\n\n[Take $m\\left(^{209}_{\\ 83}\\mathrm{Bi}\\right) = 208.980388$ u, $m_p = 1.007825$ u, $m_n = 1.008665$ u, 1 u $= 931$ MeV/c$^2$]",
+   "options": [
+    "7.48",
+    "7.84",
+    "8.79",
+    "6.94"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "7.84"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the nucleons.** $Z = 83$ protons and $A - Z = 209 - 83 = 126$ neutrons.\n\n**Weigh them apart.**\n\n$$ 83 \\times 1.007825 = 83.649475\\ \\text{u} $$\n$$ 126 \\times 1.008665 = 127.091790\\ \\text{u} $$\n$$ \\text{total} = 210.741265\\ \\text{u} $$\n\n**Mass defect.**\n\n$$ \\Delta m = 210.741265 - 208.980388 = 1.760877\\ \\text{u} $$\n\n**Binding energy.**\n\n$$ \\text{BE} = 1.760877 \\times 931 = 1639.4\\ \\text{MeV} $$\n\n**Per nucleon.**\n\n$$ \\frac{\\text{BE}}{A} = \\frac{1639.4}{209} = 7.84\\ \\text{MeV} $$\n\n**Is that reasonable?** Yes — the binding-energy-per-nucleon curve peaks near 8.8 MeV around iron and falls away towards the heavy end, so a value just under 8 MeV is exactly what a nucleus of $A \\approx 209$ should have. (8.79 MeV would be an iron-like nucleus, not bismuth.)\n\n$\\text{BE}/A = 7.84$ MeV.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q45",
@@ -1411,11 +1416,11 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "n-scaling-of-orbit-quantities",
    "format": "numerical",
-   "question": "",
+   "question": "Using Bohr's model, calculate the ratio of the magnetic fields generated due to the motion of the electrons in the 2$^{\\text{nd}}$ and 4$^{\\text{th}}$ orbits of hydrogen atom ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1423,10 +1428,10 @@
     "text": "32"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Treat the orbiting electron as a current loop.** Going round once takes $T = 2\\pi r/v$, so the current is\n\n$$ I = \\frac{e}{T} = \\frac{e v}{2\\pi r} $$\n\nThe field at the centre of a circular loop is $B = \\dfrac{\\mu_0 I}{2r}$, so\n\n$$ B = \\frac{\\mu_0}{2r}\\cdot\\frac{e v}{2\\pi r} = \\frac{\\mu_0 e\\,v}{4\\pi r^{2}} $$\n\n**Put in the Bohr scalings.** For hydrogen, $v \\propto \\dfrac{1}{n}$ and $r \\propto n^{2}$, so\n\n$$ B \\propto \\frac{v}{r^{2}} \\propto \\frac{1/n}{n^{4}} = \\frac{1}{n^{5}} $$\n\n**Take the ratio.**\n\n$$ \\frac{B_2}{B_4} = \\left(\\frac{n_4}{n_2}\\right)^{5} = \\left(\\frac{4}{2}\\right)^{5} = 2^{5} = 32 $$\n\nEvery constant — $\\mu_0$, $e$, the Bohr radius — drops out, which is why the ratio is a clean integer.\n\n$B_2 : B_4 = 32$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q48",

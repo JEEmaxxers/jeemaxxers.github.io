@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 267,
+   "count": 278,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 39,
+     "count": 50,
      "units": [
       {
        "name": "Optics",
@@ -273,6 +273,87 @@
              "id": "depletion-and-bias-reasoning",
              "name": "Depletion width and bias, from carrier reasoning",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.atoms-nuclei",
+         "slug": "atoms-nuclei",
+         "fullSlug": "phy-atoms-nuclei",
+         "name": "Atoms & Nuclei",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+           "slug": "nuclear-reactions-and-decay",
+           "name": "Nuclear reactions, fusion and decay",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "energy-from-binding-energy-per-nucleon",
+             "name": "Reaction energy from binding energies per nucleon",
+             "count": 2
+            },
+            {
+             "id": "energy-from-a-given-mass-of-fuel",
+             "name": "Total energy from a given mass of fuel",
+             "count": 1
+            },
+            {
+             "id": "decay-energy-sharing",
+             "name": "How decay energy is shared between the fragments",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.bohr-model",
+           "slug": "bohr-model",
+           "name": "The Bohr model of the hydrogen atom",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "quantised-quantity-to-n",
+             "name": "From a quantised quantity back to the quantum number",
+             "count": 1
+            },
+            {
+             "id": "n-scaling-of-orbit-quantities",
+             "name": "Scaling of an orbit quantity with n",
+             "count": 1
+            },
+            {
+             "id": "transition-wavelength-or-momentum",
+             "name": "Wavelength or momentum of an emitted photon",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.mass-defect-and-binding-energy",
+           "slug": "mass-defect-and-binding-energy",
+           "name": "Mass defect and binding energy",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "mass-defect-from-constituent-masses",
+             "name": "Mass defect and binding energy from constituent masses",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.rutherford-scattering",
+           "slug": "rutherford-scattering",
+           "name": "Rutherford's alpha-particle scattering",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "scattering-statements",
+             "name": "Which statements about the scattering experiment are correct",
+             "count": 1
             }
            ]
           }
@@ -1732,10 +1813,10 @@
   }
  },
  "totals": {
-  "published": 267,
+  "published": 278,
   "held": 1,
-  "notTranscribed": 407,
-  "subtopics": 85,
-  "patterns": 161
+  "notTranscribed": 396,
+  "subtopics": 89,
+  "patterns": 169
  }
 }
