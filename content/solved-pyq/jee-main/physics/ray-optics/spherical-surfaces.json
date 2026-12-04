@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ray-optics",
+ "chapterSlug": "ray-optics",
+ "chapterFullSlug": "phy-ray-optics",
+ "chapterName": "Ray Optics & Optical Instruments",
+ "unit": "Optics",
+ "subtopic": "phy.ray-optics.spherical-surfaces",
+ "subtopicSlug": "spherical-surfaces",
+ "subtopicName": "Refraction at a single spherical surface",
+ "patterns": [
+  {
+   "id": "single-surface-formula",
+   "name": "Use n2/v - n1/u = (n2 - n1)/R, then its own magnification",
+   "approach_note": "One curved boundary between two media is not a lens — use the single-surface formula, with R positive when the centre of curvature lies on the outgoing side. The magnification is m = n1 v / (n2 u), which is *not* the v/u of a lens, and forgetting the refractive indices is the standard way to lose this question.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.spherical-surfaces",
+   "pattern_id": "single-surface-formula",
+   "format": "single",
+   "question": "Refer to the figure below. $\\mu_1$ and $\\mu_2$ are the refractive indices of air and the lens material. The height of the image will be __________ cm.",
+   "options": [
+    "$1$",
+    "$0.5$",
+    "$1.2$",
+    "$0.25$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$1$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the sign convention.** Take $P$ as origin with light travelling to the right. The object is $40$ cm to the left, so $u=-40$ cm. The centre of curvature $C$ is also to the left, so\n\n$$R=-20\\ \\text{cm}.$$\n\nThis is one curved boundary, not a lens, so the single-surface formula applies.\n\n**Locate the image.**\n\n$$\\frac{\\mu_2}{v}-\\frac{\\mu_1}{u}=\\frac{\\mu_2-\\mu_1}{R}$$\n\n$$\\frac{1.54}{v}=\\frac{0.54}{-20}+\\frac{1}{-40}=-0.027-0.025=-0.052,$$\n\n$$v=-\\frac{1.54}{0.052}\\approx-29.6\\ \\text{cm}.$$\n\nThe image is virtual, on the same side as the object.\n\n**Use the right magnification.** For refraction at a single surface it is **not** $v/u$:\n\n$$m=\\frac{\\mu_1 v}{\\mu_2 u}=\\frac{(1)(-29.6)}{(1.54)(-40)}=\\frac{29.6}{61.6}\\approx0.48.$$\n\n**Finish.**\n\n$$h'=m\\,h=0.48\\times2\\approx0.96\\ \\text{cm}\\approx1\\ \\text{cm}.$$",
+   "svg": "<svg viewBox=\"0 0 490 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 2 cm tall object on the axis, 40 cm to the left of a single curved refracting surface at P. Its centre of curvature C lies on the axis 20 cm to the left of P. Air of index 1 is on the left of the surface and lens material of index 1.54 on the right.\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><title>Object, centre of curvature C and the refracting surface at P</title><line x1=\"20\" y1=\"120\" x2=\"420\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"60\" y1=\"120\" x2=\"60\" y2=\"58\"/><path d=\"M 60 50 l -6 14 l 12 0 z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"220\" cy=\"120\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 368 52 A 160 160 0 0 1 368 188\"/><circle cx=\"380\" cy=\"120\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"220\" y1=\"128\" x2=\"220\" y2=\"160\" stroke-dasharray=\"4 4\"/><line x1=\"380\" y1=\"128\" x2=\"380\" y2=\"190\" stroke-dasharray=\"4 4\"/><line x1=\"60\" y1=\"128\" x2=\"60\" y2=\"190\" stroke-dasharray=\"4 4\"/><line x1=\"226\" y1=\"152\" x2=\"374\" y2=\"152\"/><path d=\"M 226 152 l 10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 374 152 l -10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"66\" y1=\"182\" x2=\"374\" y2=\"182\"/><path d=\"M 66 182 l 10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 374 182 l -10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" font-family=\"serif\"><text x=\"52\" y=\"140\" text-anchor=\"end\">O</text><text x=\"26\" y=\"92\">2 cm</text><text x=\"214\" y=\"110\" text-anchor=\"end\">C</text><text x=\"388\" y=\"140\">P</text><text x=\"250\" y=\"68\">μ₁ = 1</text><text x=\"392\" y=\"68\">μ₂ = 1.54</text><text x=\"276\" y=\"146\" text-anchor=\"middle\">20 cm</text><text x=\"210\" y=\"176\" text-anchor=\"middle\">40 cm</text></g></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.spherical-surfaces",
+   "pattern_id": "single-surface-formula",
+   "format": "single",
+   "question": "A spherical interface of radius $R$ separates two media of refractive indices $1$ and $1.4$ respectively, as shown in the figure. A point source is placed at a distance $4R$ in front of the spherical interface. The magnitude of the magnification of the point source image is __________.",
+   "options": [
+    "$1.66$",
+    "$2.33$",
+    "$2.66$",
+    "$1.33$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$1.66$"
+   },
+   "answer_source": "official",
+   "solution": "**Fix the signs.** Put the origin at the vertex of the surface with light travelling right. The source is at $u=-4R$. The centre of curvature lies on the outgoing side, so\n\n$$R_{\\text{surface}}=+R.$$\n\n**Locate the image.**\n\n$$\\frac{n_2}{v}-\\frac{n_1}{u}=\\frac{n_2-n_1}{R}$$\n\n$$\\frac{1.4}{v}=\\frac{0.4}{R}+\\frac{1}{-4R}=\\frac{0.4-0.25}{R}=\\frac{0.15}{R},$$\n\n$$v=\\frac{1.4R}{0.15}=\\frac{28R}{3}\\approx9.33R.$$\n\n**Apply the surface magnification.**\n\n$$m=\\frac{n_1v}{n_2u}=\\frac{(1)\\left(\\frac{28R}{3}\\right)}{(1.4)(-4R)}=-\\frac{28}{16.8}=-\\frac53.$$\n\n**Finish.**\n\n$$|m|=\\frac53\\approx1.66.$$",
+   "svg": "<svg viewBox=\"0 0 420 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A point source P on the axis, a distance 4R to the left of a spherical interface whose centre of curvature lies to the right. Medium of index 1 is on the left and index 1.4 on the right.\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><title>Point source in front of a spherical interface</title><line x1=\"15\" y1=\"100\" x2=\"410\" y2=\"100\" stroke-dasharray=\"6 5\"/><circle cx=\"45\" cy=\"100\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 318 42 A 72 72 0 0 0 318 158\"/><circle cx=\"318\" cy=\"100\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"276\" y1=\"66\" x2=\"316\" y2=\"98\" stroke-width=\"1.1\"/><line x1=\"51\" y1=\"78\" x2=\"240\" y2=\"78\"/><path d=\"M 51 78 l 10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240 78 l -10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" font-family=\"serif\"><text x=\"40\" y=\"122\">P</text><text x=\"145\" y=\"70\" text-anchor=\"middle\">4R</text><text x=\"286\" y=\"80\">R</text><text x=\"150\" y=\"140\">n₁ = 1</text><text x=\"330\" y=\"140\">n₂ = 1.4</text></g></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

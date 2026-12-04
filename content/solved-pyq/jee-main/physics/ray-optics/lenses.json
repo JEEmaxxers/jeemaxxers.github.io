@@ -1,0 +1,205 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ray-optics",
+ "chapterSlug": "ray-optics",
+ "chapterFullSlug": "phy-ray-optics",
+ "chapterName": "Ray Optics & Optical Instruments",
+ "unit": "Optics",
+ "subtopic": "phy.ray-optics.lenses",
+ "subtopicSlug": "lenses",
+ "subtopicName": "Thin lenses and combinations",
+ "patterns": [
+  {
+   "id": "lens-makers-formula",
+   "name": "Lens maker's formula, with equal radii",
+   "approach_note": "For a symmetric biconvex lens of radius R on both faces the two terms add, giving 1/f = 2(mu - 1)/R; for a plano-convex lens only one term survives and f doubles. Sunlight focused on a surface means the image is at the focus, so the distance quoted *is* f.",
+   "count": 2
+  },
+  {
+   "id": "lenses-in-contact-or-in-series",
+   "name": "Add powers in contact; chain the images in series",
+   "approach_note": "Thin lenses touching simply add their powers, so the order never matters and the sign of the total decides whether the pair converges or diverges. Lenses a distance apart are different: find the first image, then use it as the object for the second — and if it falls beyond the second lens it is a *virtual object* with a positive u.",
+   "count": 2
+  },
+  {
+   "id": "silvered-lens",
+   "name": "A silvered lens behaves as a mirror",
+   "approach_note": "Light crosses the lens, reflects at the silvered face and crosses the lens again, so the equivalent mirror power is 2P_lens + P_mirror. Then treat the whole thing as one mirror: object and image coincide when the object sits at its centre of curvature, a distance 2f from it.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lens-makers-formula",
+   "format": "numerical",
+   "question": "If sunlight is focused on a paper using a convex lens, it starts burning the paper in the shortest time when the lens is kept $30$ cm above the paper. If the radius of curvature of the lens is $60$ cm, then the refractive index of the lens material is $\\dfrac{\\alpha}{10}$. The value of $\\alpha$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 20,
+    "text": "20"
+   },
+   "answer_source": "official",
+   "solution": "**Read off the focal length.** Sunlight arrives effectively parallel, so it converges at the focal plane. The paper burns fastest when the spot is smallest — that is, when the paper sits exactly at the focus:\n\n$$f=30\\ \\text{cm}.$$\n\n**Apply the lens maker's formula.** A convex lens with the same radius $60$ cm on both faces has $R_1=+60$ and $R_2=-60$:\n\n$$\\frac1f=(\\mu-1)\\left(\\frac{1}{R_1}-\\frac{1}{R_2}\\right)=(\\mu-1)\\left(\\frac{1}{60}+\\frac{1}{60}\\right)=\\frac{\\mu-1}{30}.$$\n\n**Solve.**\n\n$$\\frac{1}{30}=\\frac{\\mu-1}{30}\\ \\Longrightarrow\\ \\mu-1=1\\ \\Longrightarrow\\ \\mu=2.$$\n\n**Finish.** From $\\mu=\\dfrac{\\alpha}{10}$,\n\n$$\\alpha=\\mathbf{20}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lens-makers-formula",
+   "format": "single",
+   "question": "A convex lens is made from glass of refractive index $1.4$ with the same radius of curvature on both sides. The ratio of its focal length to the radius of curvature is __________.",
+   "options": [
+    "$0.5$",
+    "$2.5$",
+    "$0.8$",
+    "$1.25$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$1.25$"
+   },
+   "answer_source": "official",
+   "solution": "**Apply the lens maker's formula.** With the same radius $R$ on both faces, $R_1=+R$ and $R_2=-R$, so the two terms add:\n\n$$\\frac1f=(\\mu-1)\\left(\\frac1R+\\frac1R\\right)=\\frac{2(\\mu-1)}{R}.$$\n\n**Substitute.**\n\n$$\\frac1f=\\frac{2(1.4-1)}{R}=\\frac{0.8}{R}.$$\n\n**Finish.**\n\n$$\\frac fR=\\frac{1}{0.8}=1.25.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lenses-in-contact-or-in-series",
+   "format": "single",
+   "question": "A thin convex lens and a thin concave lens are kept in contact and are co-axial. Which of the following statements is correct for this combination of two lenses?",
+   "options": [
+    "behaves as a concave lens if $|f_{\\text{convex}}|>|f_{\\text{concave}}|$",
+    "behaves as a concave lens if $|f_{\\text{convex}}|<|f_{\\text{concave}}|$",
+    "behaves as a convex lens if $|f_{\\text{convex}}|>|f_{\\text{concave}}|$",
+    "the focal length of the lens system will change if the positions of the two lenses are interchanged"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "behaves as a concave lens if $|f_{\\text{convex}}|>|f_{\\text{concave}}|$"
+   },
+   "answer_source": "official",
+   "solution": "**Add the powers.** Thin lenses in contact simply add:\n\n$$\\frac1F=\\frac{1}{f_1}+\\frac{1}{f_2}=\\frac{1}{|f_{\\text{convex}}|}-\\frac{1}{|f_{\\text{concave}}|},$$\n\nsince a convex lens has positive focal length and a concave lens negative.\n\n**Decide the sign.** A larger magnitude means a smaller reciprocal, so\n\n$$|f_{\\text{convex}}|>|f_{\\text{concave}}|\\ \\Longrightarrow\\ \\frac{1}{|f_{\\text{convex}}|}<\\frac{1}{|f_{\\text{concave}}|}\\ \\Longrightarrow\\ \\frac1F<0.$$\n\nA negative $F$ means the combination diverges — it behaves as a **concave** lens. That is option 1, and it also rules out option 3, which claims the opposite for the same condition.\n\n**Check the last option.** The formula $\\dfrac1F=\\dfrac{1}{f_1}+\\dfrac{1}{f_2}$ is symmetric in the two lenses, so swapping them changes nothing. Option 4 is false.\n\n**Finish.** The combination behaves as a concave lens when $|f_{\\text{convex}}|>|f_{\\text{concave}}|$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lenses-in-contact-or-in-series",
+   "format": "single",
+   "question": "An object $AB$ is placed $15$ cm to the left of a convex lens $P$ of focal length $10$ cm. Another convex lens $Q$ is now placed $15$ cm to the right of lens $P$. If the focal length of lens $Q$ is $15$ cm, the final image is __________.",
+   "options": [
+    "virtual, formed at $7.5$ cm right of lens $Q$, with a size bigger than that of $AB$",
+    "real, formed at $7.5$ cm right of lens $Q$, with a size same as that of $AB$",
+    "formed at infinity",
+    "real, formed at $7$ cm right of lens $Q$, with a size smaller than that of $AB$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "real, formed at $7.5$ cm right of lens $Q$, with a size same as that of $AB$"
+   },
+   "answer_source": "official",
+   "solution": "**First lens.** With $u=-15$ cm and $f=10$ cm,\n\n$$\\frac1v=\\frac1f+\\frac1u=\\frac{1}{10}-\\frac{1}{15}=\\frac{1}{30}\\ \\Longrightarrow\\ v=+30\\ \\text{cm},$$\n\nso the first image is $30$ cm to the right of $P$, with\n\n$$m_1=\\frac vu=\\frac{30}{-15}=-2.$$\n\n**Transfer to the second lens.** $Q$ sits only $15$ cm from $P$, so the first image would form $15$ cm *beyond* $Q$ — the light reaches $Q$ before converging. That makes it a **virtual object**:\n\n$$u_2=+15\\ \\text{cm}.$$\n\nThis positive $u$ is the step the question is testing.\n\n**Second lens.** With $f=15$ cm,\n\n$$\\frac1v=\\frac{1}{15}+\\frac{1}{15}=\\frac{2}{15}\\ \\Longrightarrow\\ v=+7.5\\ \\text{cm},$$\n\nso the final image is $7.5$ cm to the right of $Q$, on the outgoing side — it is **real**. The magnification here is\n\n$$m_2=\\frac{7.5}{15}=0.5.$$\n\n**Finish.** The overall magnification is\n\n$$m=m_1m_2=(-2)(0.5)=-1,$$\n\nso the image is inverted and the **same size** as $AB$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q30",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "silvered-lens",
+   "format": "single",
+   "question": "A thin biconvex lens is prepared from glass ($\\mu=1.5$), both curved surfaces of which have equal radii of $20$ cm each. The left-side surface of the lens is silvered from outside to make it reflecting. To have the position of image and object at the same place, the object should be placed, from the lens, at a distance of __________ cm.",
+   "options": [
+    "$10$",
+    "$12.5$",
+    "$13$",
+    "$13.5$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$10$"
+   },
+   "answer_source": "official",
+   "solution": "**Treat the silvered lens as one mirror.** Light crosses the lens, reflects at the silvered face, and crosses the lens a second time, so the powers combine as\n\n$$P_{\\text{eq}}=2P_{\\text{lens}}+P_{\\text{mirror}}.$$\n\n**Power of the lens.**\n\n$$\\frac{1}{f_L}=(\\mu-1)\\left(\\frac{1}{20}+\\frac{1}{20}\\right)=0.5\\times\\frac{1}{10}=\\frac{1}{20},$$\n\nso $P_{\\text{lens}}=\\dfrac{1}{20}\\ \\text{cm}^{-1}$.\n\n**Power of the silvered face.** As a mirror its focal length is $\\dfrac R2=10$ cm, so $P_{\\text{mirror}}=\\dfrac{1}{10}\\ \\text{cm}^{-1}$.\n\n**Combine.**\n\n$$P_{\\text{eq}}=\\frac{2}{20}+\\frac{1}{10}=\\frac{1}{10}+\\frac{1}{10}=\\frac{1}{5},$$\n\nso the system acts as a converging mirror of focal length\n\n$$f_{\\text{eq}}=5\\ \\text{cm}.$$\n\n**Finish.** For a mirror, object and image coincide when the object sits at the centre of curvature — the rays then strike the surface normally and retrace their path:\n\n$$d=2f_{\\text{eq}}=10\\ \\text{cm}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

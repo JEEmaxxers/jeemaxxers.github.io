@@ -1207,22 +1207,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "minimum-deviation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A ray of light passing through an equilateral prism has velocity $2.12\\times10^{8}$ m/s in the prism material. The minimum angle of deviation is __________ degrees.",
+   "options": [
+    "$45$",
+    "$30$",
+    "$28$",
+    "$58$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$30$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Get the refractive index from the speed.**\n\n$$\\mu=\\frac cv=\\frac{3\\times10^{8}}{2.12\\times10^{8}}\\approx1.415\\approx\\sqrt2.$$\n\nThe awkward $2.12$ is there to produce exactly $\\sqrt2$ — recognising that saves all the arithmetic that follows.\n\n**Use the prism formula.** For an equilateral prism $A=60^\\circ$, so $\\sin\\dfrac A2=\\dfrac12$ and\n\n$$\\mu=\\frac{\\sin\\left(\\frac{A+\\delta_{\\min}}{2}\\right)}{\\sin\\frac A2}=2\\sin\\left(\\frac{60^\\circ+\\delta_{\\min}}{2}\\right).$$\n\n**Solve.**\n\n$$\\sin\\left(\\frac{60^\\circ+\\delta_{\\min}}{2}\\right)=\\frac{\\sqrt2}{2}=\\sin45^\\circ\\ \\Longrightarrow\\ \\frac{60^\\circ+\\delta_{\\min}}{2}=45^\\circ.$$\n\n**Finish.**\n\n$$\\delta_{\\min}=90^\\circ-60^\\circ=30^\\circ.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q41",
@@ -1265,22 +1270,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.snells-law-and-instruments",
+   "pattern_id": "microscope-magnification",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A compound microscope is designed with two symmetric biconvex lenses. The objective lens is cut vertically, creating two identical plano-convex lenses, and one of them is used in place of the original objective lens. To retain the same magnification while keeping the object distance unchanged, the tube length has to be",
+   "options": [
+    "increased two times",
+    "increased $\\dfrac32$ times",
+    "decreased two times",
+    "decreased $\\dfrac32$ times"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "increased two times"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What cutting the lens does.** For the original symmetric biconvex objective,\n\n$$\\frac{1}{f_o}=(\\mu-1)\\left(\\frac{1}{R}+\\frac{1}{R}\\right)=\\frac{2(\\mu-1)}{R}.$$\n\nCutting it along the axis leaves a plano-convex lens: one face is now flat, so only one term survives,\n\n$$\\frac{1}{f_o'}=\\frac{\\mu-1}{R}=\\frac{1}{2f_o}\\ \\Longrightarrow\\ f_o'=2f_o.$$\n\nThe objective's focal length doubles.\n\n**Write the microscope's magnification.**\n\n$$M=\\frac{L}{f_o}\\cdot\\frac{D}{f_e},$$\n\nwhere $L$ is the tube length and $D$ the near-point distance. The eyepiece is untouched, and $D$ is fixed.\n\n**Keep $M$ the same.** With $f_o$ doubled, the ratio $\\dfrac{L}{f_o}$ halves unless $L$ doubles as well.\n\n**Finish.** The tube length must be **increased two times**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q43",

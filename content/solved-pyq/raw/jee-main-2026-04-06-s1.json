@@ -1232,22 +1232,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.spherical-surfaces",
+   "pattern_id": "single-surface-formula",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A spherical interface of radius $R$ separates two media of refractive indices $1$ and $1.4$ respectively, as shown in the figure. A point source is placed at a distance $4R$ in front of the spherical interface. The magnitude of the magnification of the point source image is __________.",
+   "options": [
+    "$1.66$",
+    "$2.33$",
+    "$2.66$",
+    "$1.33$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$1.66$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Fix the signs.** Put the origin at the vertex of the surface with light travelling right. The source is at $u=-4R$. The centre of curvature lies on the outgoing side, so\n\n$$R_{\\text{surface}}=+R.$$\n\n**Locate the image.**\n\n$$\\frac{n_2}{v}-\\frac{n_1}{u}=\\frac{n_2-n_1}{R}$$\n\n$$\\frac{1.4}{v}=\\frac{0.4}{R}+\\frac{1}{-4R}=\\frac{0.4-0.25}{R}=\\frac{0.15}{R},$$\n\n$$v=\\frac{1.4R}{0.15}=\\frac{28R}{3}\\approx9.33R.$$\n\n**Apply the surface magnification.**\n\n$$m=\\frac{n_1v}{n_2u}=\\frac{(1)\\left(\\frac{28R}{3}\\right)}{(1.4)(-4R)}=-\\frac{28}{16.8}=-\\frac53.$$\n\n**Finish.**\n\n$$|m|=\\frac53\\approx1.66.$$",
+   "svg": "<svg viewBox=\"0 0 420 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A point source P on the axis, a distance 4R to the left of a spherical interface whose centre of curvature lies to the right. Medium of index 1 is on the left and index 1.4 on the right.\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><title>Point source in front of a spherical interface</title><line x1=\"15\" y1=\"100\" x2=\"410\" y2=\"100\" stroke-dasharray=\"6 5\"/><circle cx=\"45\" cy=\"100\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 318 42 A 72 72 0 0 0 318 158\"/><circle cx=\"318\" cy=\"100\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"276\" y1=\"66\" x2=\"316\" y2=\"98\" stroke-width=\"1.1\"/><line x1=\"51\" y1=\"78\" x2=\"240\" y2=\"78\"/><path d=\"M 51 78 l 10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240 78 l -10 -4 v 8 z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" font-family=\"serif\"><text x=\"40\" y=\"122\">P</text><text x=\"145\" y=\"70\" text-anchor=\"middle\">4R</text><text x=\"286\" y=\"80\">R</text><text x=\"150\" y=\"140\">n₁ = 1</text><text x=\"330\" y=\"140\">n₂ = 1.4</text></g></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q42",

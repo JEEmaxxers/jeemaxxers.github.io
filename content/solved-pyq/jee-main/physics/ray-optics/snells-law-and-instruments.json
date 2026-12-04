@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ray-optics",
+ "chapterSlug": "ray-optics",
+ "chapterFullSlug": "phy-ray-optics",
+ "chapterName": "Ray Optics & Optical Instruments",
+ "unit": "Optics",
+ "subtopic": "phy.ray-optics.snells-law-and-instruments",
+ "subtopicSlug": "snells-law-and-instruments",
+ "subtopicName": "Snell's law and optical instruments",
+ "patterns": [
+  {
+   "id": "snells-law-with-vectors",
+   "name": "Read the angles off the direction vectors",
+   "approach_note": "When rays are given as vectors, the sine of the angle with the normal is the component parallel to the surface divided by the vector's length. Write both sines that way, put them into n1 sin i = n2 sin r, and square to clear the roots.",
+   "count": 1
+  },
+  {
+   "id": "microscope-magnification",
+   "name": "Use M = (L/f_o)(D/f_e) for a compound microscope",
+   "approach_note": "The objective contributes roughly the tube length over its focal length, the eyepiece contributes the near-point distance over its own. So any change to one focal length must be matched by the same factor in the tube length to keep the total magnification fixed. Cutting a symmetric biconvex lens along its axis halves its power, doubling f.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q42",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.snells-law-and-instruments",
+   "pattern_id": "microscope-magnification",
+   "format": "single",
+   "question": "A compound microscope is designed with two symmetric biconvex lenses. The objective lens is cut vertically, creating two identical plano-convex lenses, and one of them is used in place of the original objective lens. To retain the same magnification while keeping the object distance unchanged, the tube length has to be",
+   "options": [
+    "increased two times",
+    "increased $\\dfrac32$ times",
+    "decreased two times",
+    "decreased $\\dfrac32$ times"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "increased two times"
+   },
+   "answer_source": "official",
+   "solution": "**What cutting the lens does.** For the original symmetric biconvex objective,\n\n$$\\frac{1}{f_o}=(\\mu-1)\\left(\\frac{1}{R}+\\frac{1}{R}\\right)=\\frac{2(\\mu-1)}{R}.$$\n\nCutting it along the axis leaves a plano-convex lens: one face is now flat, so only one term survives,\n\n$$\\frac{1}{f_o'}=\\frac{\\mu-1}{R}=\\frac{1}{2f_o}\\ \\Longrightarrow\\ f_o'=2f_o.$$\n\nThe objective's focal length doubles.\n\n**Write the microscope's magnification.**\n\n$$M=\\frac{L}{f_o}\\cdot\\frac{D}{f_e},$$\n\nwhere $L$ is the tube length and $D$ the near-point distance. The eyepiece is untouched, and $D$ is fixed.\n\n**Keep $M$ the same.** With $f_o$ doubled, the ratio $\\dfrac{L}{f_o}$ halves unless $L$ doubles as well.\n\n**Finish.** The tube length must be **increased two times**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q42",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.snells-law-and-instruments",
+   "pattern_id": "snells-law-with-vectors",
+   "format": "single",
+   "question": "A light ray incident along the vector $\\vec{AO}=2\\hat i-3\\hat j$ emerges along the vector $\\vec{OB}=C\\hat i-4\\hat j$, as shown in the figure. The value of $C$ is __________.",
+   "options": [
+    "$1.6$",
+    "$0.16$",
+    "$11.6$",
+    "$16$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$1.6$"
+   },
+   "answer_source": "official",
+   "solution": "**Read the angles off the vectors.** The boundary is horizontal and the normal is vertical, so for any ray the sine of its angle with the normal is the horizontal component divided by the length.\n\n$$\\sin\\alpha=\\frac{2}{\\sqrt{2^2+3^2}}=\\frac{2}{\\sqrt{13}},\\qquad \\sin\\beta=\\frac{C}{\\sqrt{C^2+16}}.$$\n\n**Apply Snell's law.**\n\n$$\\mu_1\\sin\\alpha=\\mu_2\\sin\\beta\\ \\Longrightarrow\\ \\frac{2}{\\sqrt{13}}=1.5\\cdot\\frac{C}{\\sqrt{C^2+16}}.$$\n\n**Square to clear the roots.**\n\n$$\\frac{4}{13}=\\frac{2.25\\,C^2}{C^2+16}\\ \\Longrightarrow\\ 4\\big(C^2+16\\big)=29.25\\,C^2.$$\n\n$$25.25\\,C^2=64\\ \\Longrightarrow\\ C^2=2.535.$$\n\n**Finish.**\n\n$$C\\approx1.6.$$\n\n*(The sign is positive because the ray keeps moving in the same horizontal direction, and $\\beta<\\alpha$ as it must when entering the denser medium.)*",
+   "svg": "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A ray from A strikes the horizontal boundary at O, making angle alpha with the vertical normal, and continues into the denser medium along OB at the smaller angle beta.\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><title>Refraction of a ray at a plane boundary</title><line x1=\"25\" y1=\"115\" x2=\"335\" y2=\"115\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"210\" stroke-dasharray=\"6 5\" stroke-width=\"1.1\"/><line x1=\"110\" y1=\"25\" x2=\"168\" y2=\"112\"/><path d=\"M 170 115 l -13 1 l 2 -11 z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"170\" y1=\"115\" x2=\"202\" y2=\"195\"/><path d=\"M 204 200 l -11 -3 l 8 -5 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 170 70 A 45 45 0 0 1 140 70\" stroke-width=\"1.1\"/><path d=\"M 170 160 A 45 45 0 0 1 188 158\" stroke-width=\"1.1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" font-family=\"serif\"><text x=\"100\" y=\"20\">A</text><text x=\"178\" y=\"132\">O</text><text x=\"210\" y=\"212\">B</text><text x=\"145\" y=\"64\">α</text><text x=\"176\" y=\"156\">β</text><text x=\"30\" y=\"104\">μ₁ = 1</text><text x=\"30\" y=\"138\">μ₂ = 1.5</text></g></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -3,11 +3,123 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 99,
+   "count": 114,
    "years": [
     2026
    ],
    "subjects": [
+    {
+     "id": "phy",
+     "name": "Physics",
+     "slug": "physics",
+     "count": 15,
+     "units": [
+      {
+       "name": "Optics",
+       "chapters": [
+        {
+         "id": "phy.ray-optics",
+         "slug": "ray-optics",
+         "fullSlug": "phy-ray-optics",
+         "name": "Ray Optics & Optical Instruments",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "phy.ray-optics.lenses",
+           "slug": "lenses",
+           "name": "Thin lenses and combinations",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "lens-makers-formula",
+             "name": "Lens maker's formula, with equal radii",
+             "count": 2
+            },
+            {
+             "id": "lenses-in-contact-or-in-series",
+             "name": "Add powers in contact; chain the images in series",
+             "count": 2
+            },
+            {
+             "id": "silvered-lens",
+             "name": "A silvered lens behaves as a mirror",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ray-optics.prisms-and-tir",
+           "slug": "prisms-and-tir",
+           "name": "Prisms and total internal reflection",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "minimum-deviation",
+             "name": "Use the prism formula at minimum deviation",
+             "count": 3
+            },
+            {
+             "id": "critical-angle-inside-a-prism",
+             "name": "Geometry first, then the critical angle",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ray-optics.spherical-surfaces",
+           "slug": "spherical-surfaces",
+           "name": "Refraction at a single spherical surface",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "single-surface-formula",
+             "name": "Use n2/v - n1/u = (n2 - n1)/R, then its own magnification",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.ray-optics.snells-law-and-instruments",
+           "slug": "snells-law-and-instruments",
+           "name": "Snell's law and optical instruments",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "snells-law-with-vectors",
+             "name": "Read the angles off the direction vectors",
+             "count": 1
+            },
+            {
+             "id": "microscope-magnification",
+             "name": "Use M = (L/f_o)(D/f_e) for a compound microscope",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ray-optics.mirrors",
+           "slug": "mirrors",
+           "name": "Spherical mirrors",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "image-of-each-end",
+             "name": "Apply the mirror formula to each end separately",
+             "count": 1
+            },
+            {
+             "id": "two-positions-same-magnification",
+             "name": "The same magnification happens at two positions",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
     {
      "id": "mat",
      "name": "Mathematics",
@@ -578,10 +690,10 @@
   }
  },
  "totals": {
-  "published": 99,
+  "published": 114,
   "held": 0,
-  "notTranscribed": 576,
-  "subtopics": 28,
-  "patterns": 53
+  "notTranscribed": 561,
+  "subtopics": 33,
+  "patterns": 63
  }
 }

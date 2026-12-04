@@ -1232,22 +1232,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lens-makers-formula",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A convex lens is made from glass of refractive index $1.4$ with the same radius of curvature on both sides. The ratio of its focal length to the radius of curvature is __________.",
+   "options": [
+    "$0.5$",
+    "$2.5$",
+    "$0.8$",
+    "$1.25$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$1.25$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Apply the lens maker's formula.** With the same radius $R$ on both faces, $R_1=+R$ and $R_2=-R$, so the two terms add:\n\n$$\\frac1f=(\\mu-1)\\left(\\frac1R+\\frac1R\\right)=\\frac{2(\\mu-1)}{R}.$$\n\n**Substitute.**\n\n$$\\frac1f=\\frac{2(1.4-1)}{R}=\\frac{0.8}{R}.$$\n\n**Finish.**\n\n$$\\frac fR=\\frac{1}{0.8}=1.25.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q42",

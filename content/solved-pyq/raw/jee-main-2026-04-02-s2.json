@@ -1217,22 +1217,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "critical-angle-inside-a-prism",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "One side of an equilateral prism is painted with a transparent material of refractive index $n_2$. The refractive index of the prism is $1.6$. A ray enters normally through one face, as shown. The limiting value of $n_2$ for total internal reflection from the painted face is __________.",
+   "options": [
+    "$\\dfrac{3\\sqrt3}{1.6}$",
+    "$\\sqrt3$",
+    "$\\dfrac{3.2}{\\sqrt3}$",
+    "$\\dfrac{4\\sqrt3}{5}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{4\\sqrt3}{5}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Find the angle at the painted face.** The ray enters the left face along its normal, so it is undeviated inside the glass and keeps travelling along that normal direction.\n\nThe left face and the base of an equilateral prism meet at $60^\\circ$, and the angle between two planes equals the angle between their normals. So the ray, travelling along the left face's normal, meets the base's normal at $60^\\circ$:\n\n$$i=60^\\circ.$$\n\n**Write the condition for total internal reflection.** Light stays inside when the angle of incidence is at least the critical angle $C$, where $\\sin C=\\dfrac{n_2}{n_1}$:\n\n$$\\sin60^\\circ\\ \\ge\\ \\frac{n_2}{n_1}.$$\n\n**Finish.**\n\n$$n_2\\ \\le\\ n_1\\sin60^\\circ=1.6\\times\\frac{\\sqrt3}{2}=0.8\\sqrt3=\\frac{4\\sqrt3}{5}.$$\n\nSo the limiting value — the largest index the paint may have and still keep the light inside — is $\\dfrac{4\\sqrt3}{5}\\approx1.39$.",
+   "svg": "<svg viewBox=\"0 0 340 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An equilateral prism with its base coated in paint of refractive index n2. A ray enters the left face at normal incidence, travels straight on and strikes the painted base from inside.\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><title>Ray entering an equilateral prism normally and striking the painted base</title><path d=\"M 170 30 L 60 190 L 280 190 Z\"/><rect x=\"60\" y=\"192\" width=\"220\" height=\"13\"/><g stroke-width=\"1\"><line x1=\"66\" y1=\"205\" x2=\"78\" y2=\"192\"/><line x1=\"86\" y1=\"205\" x2=\"98\" y2=\"192\"/><line x1=\"106\" y1=\"205\" x2=\"118\" y2=\"192\"/><line x1=\"126\" y1=\"205\" x2=\"138\" y2=\"192\"/><line x1=\"146\" y1=\"205\" x2=\"158\" y2=\"192\"/><line x1=\"166\" y1=\"205\" x2=\"178\" y2=\"192\"/><line x1=\"186\" y1=\"205\" x2=\"198\" y2=\"192\"/><line x1=\"206\" y1=\"205\" x2=\"218\" y2=\"192\"/><line x1=\"226\" y1=\"205\" x2=\"238\" y2=\"192\"/><line x1=\"246\" y1=\"205\" x2=\"258\" y2=\"192\"/><line x1=\"266\" y1=\"205\" x2=\"278\" y2=\"192\"/></g><line x1=\"48\" y1=\"88\" x2=\"104\" y2=\"129\"/><path d=\"M 104 129 l -13 -1 l 5 -9 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 104 129 L 186 190\" stroke-dasharray=\"0\"/><path d=\"M 104 129 l 9 -12 l 11 8 l -9 12 z\" stroke-width=\"1.1\"/><line x1=\"186\" y1=\"190\" x2=\"186\" y2=\"146\" stroke-dasharray=\"5 4\" stroke-width=\"1.1\"/><path d=\"M 186 160 A 30 30 0 0 0 162 172\" stroke-width=\"1.1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" font-family=\"serif\"><text x=\"150\" y=\"232\" text-anchor=\"middle\">paint (n₂)</text><text x=\"150\" y=\"166\" text-anchor=\"end\">60°</text><text x=\"170\" y=\"98\" text-anchor=\"middle\">n₁ = 1.6</text></g></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q42",
@@ -1449,11 +1454,11 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lens-makers-formula",
    "format": "numerical",
-   "question": "",
+   "question": "If sunlight is focused on a paper using a convex lens, it starts burning the paper in the shortest time when the lens is kept $30$ cm above the paper. If the radius of curvature of the lens is $60$ cm, then the refractive index of the lens material is $\\dfrac{\\alpha}{10}$. The value of $\\alpha$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1461,10 +1466,10 @@
     "text": "20"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read off the focal length.** Sunlight arrives effectively parallel, so it converges at the focal plane. The paper burns fastest when the spot is smallest — that is, when the paper sits exactly at the focus:\n\n$$f=30\\ \\text{cm}.$$\n\n**Apply the lens maker's formula.** A convex lens with the same radius $60$ cm on both faces has $R_1=+60$ and $R_2=-60$:\n\n$$\\frac1f=(\\mu-1)\\left(\\frac{1}{R_1}-\\frac{1}{R_2}\\right)=(\\mu-1)\\left(\\frac{1}{60}+\\frac{1}{60}\\right)=\\frac{\\mu-1}{30}.$$\n\n**Solve.**\n\n$$\\frac{1}{30}=\\frac{\\mu-1}{30}\\ \\Longrightarrow\\ \\mu-1=1\\ \\Longrightarrow\\ \\mu=2.$$\n\n**Finish.** From $\\mu=\\dfrac{\\alpha}{10}$,\n\n$$\\alpha=\\mathbf{20}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q50",

@@ -90,7 +90,7 @@ const answerBadge = (q) =>
       <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
         {p.name} <span class="ml-1 align-middle text-sm font-normal text-slate-500 dark:text-slate-400">{p.count} question{p.count === 1 ? "" : "s"}</span>
       </h2>
-      <p class="mt-1 max-w-2xl text-sm leading-6 text-slate-600 dark:text-slate-300">{p.approach_note}</p>
+      <div class="qnote mt-1 max-w-2xl text-sm leading-6 text-slate-600 dark:text-slate-300" set:html={markdownToHtml(p.approach_note)} />
 
       {p.groups.map((g) => (
         <div class="mt-4" data-format-group={g.format || ""}>

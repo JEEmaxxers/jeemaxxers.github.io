@@ -1,0 +1,170 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ray-optics",
+ "chapterSlug": "ray-optics",
+ "chapterFullSlug": "phy-ray-optics",
+ "chapterName": "Ray Optics & Optical Instruments",
+ "unit": "Optics",
+ "subtopic": "phy.ray-optics.prisms-and-tir",
+ "subtopicSlug": "prisms-and-tir",
+ "subtopicName": "Prisms and total internal reflection",
+ "patterns": [
+  {
+   "id": "minimum-deviation",
+   "name": "Use the prism formula at minimum deviation",
+   "approach_note": "At minimum deviation the ray passes symmetrically, so mu = sin((A + d)/2) / sin(A/2). For an equilateral prism sin(A/2) = 1/2 and the formula reduces to mu = 2 sin((60 + d)/2). For a thin prism everything linearises to d = (mu - 1)A, and the angle of incidence is (A + d)/2.",
+   "count": 3
+  },
+  {
+   "id": "critical-angle-inside-a-prism",
+   "name": "Geometry first, then the critical angle",
+   "approach_note": "Find the angle at which the ray actually strikes the face in question — for a ray entering normally, the angle between the two faces transfers directly to the angle of incidence inside. Only then apply sin C = n2/n1, and remember total internal reflection needs the *outer* index to be the smaller one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "minimum-deviation",
+   "format": "single",
+   "question": "For a thin symmetric prism made of glass (refractive index $1.5$), the ratio of incident angle and minimum deviation will be __________.",
+   "options": [
+    "$3:4$",
+    "$3:2$",
+    "$2:1$",
+    "$1:2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$3:2$"
+   },
+   "answer_source": "official",
+   "solution": "**Use the thin-prism result.** For a small prism angle $A$, all the sines become their arguments and the general formula collapses to\n\n$$\\delta_{\\min}=(\\mu-1)A=(1.5-1)A=0.5A.$$\n\n**Get the angle of incidence.** At minimum deviation the path through the prism is symmetric, so the incident and emergent angles are equal and\n\n$$i=\\frac{A+\\delta_{\\min}}{2}=\\frac{A+0.5A}{2}=0.75A.$$\n\n**Finish.** The unknown prism angle cancels:\n\n$$\\frac{i}{\\delta_{\\min}}=\\frac{0.75A}{0.5A}=\\frac32,$$\n\nso the ratio is $3:2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "critical-angle-inside-a-prism",
+   "format": "single",
+   "question": "One side of an equilateral prism is painted with a transparent material of refractive index $n_2$. The refractive index of the prism is $1.6$. A ray enters normally through one face, as shown. The limiting value of $n_2$ for total internal reflection from the painted face is __________.",
+   "options": [
+    "$\\dfrac{3\\sqrt3}{1.6}$",
+    "$\\sqrt3$",
+    "$\\dfrac{3.2}{\\sqrt3}$",
+    "$\\dfrac{4\\sqrt3}{5}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{4\\sqrt3}{5}$"
+   },
+   "answer_source": "official",
+   "solution": "**Find the angle at the painted face.** The ray enters the left face along its normal, so it is undeviated inside the glass and keeps travelling along that normal direction.\n\nThe left face and the base of an equilateral prism meet at $60^\\circ$, and the angle between two planes equals the angle between their normals. So the ray, travelling along the left face's normal, meets the base's normal at $60^\\circ$:\n\n$$i=60^\\circ.$$\n\n**Write the condition for total internal reflection.** Light stays inside when the angle of incidence is at least the critical angle $C$, where $\\sin C=\\dfrac{n_2}{n_1}$:\n\n$$\\sin60^\\circ\\ \\ge\\ \\frac{n_2}{n_1}.$$\n\n**Finish.**\n\n$$n_2\\ \\le\\ n_1\\sin60^\\circ=1.6\\times\\frac{\\sqrt3}{2}=0.8\\sqrt3=\\frac{4\\sqrt3}{5}.$$\n\nSo the limiting value — the largest index the paint may have and still keep the light inside — is $\\dfrac{4\\sqrt3}{5}\\approx1.39$.",
+   "svg": "<svg viewBox=\"0 0 340 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An equilateral prism with its base coated in paint of refractive index n2. A ray enters the left face at normal incidence, travels straight on and strikes the painted base from inside.\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><title>Ray entering an equilateral prism normally and striking the painted base</title><path d=\"M 170 30 L 60 190 L 280 190 Z\"/><rect x=\"60\" y=\"192\" width=\"220\" height=\"13\"/><g stroke-width=\"1\"><line x1=\"66\" y1=\"205\" x2=\"78\" y2=\"192\"/><line x1=\"86\" y1=\"205\" x2=\"98\" y2=\"192\"/><line x1=\"106\" y1=\"205\" x2=\"118\" y2=\"192\"/><line x1=\"126\" y1=\"205\" x2=\"138\" y2=\"192\"/><line x1=\"146\" y1=\"205\" x2=\"158\" y2=\"192\"/><line x1=\"166\" y1=\"205\" x2=\"178\" y2=\"192\"/><line x1=\"186\" y1=\"205\" x2=\"198\" y2=\"192\"/><line x1=\"206\" y1=\"205\" x2=\"218\" y2=\"192\"/><line x1=\"226\" y1=\"205\" x2=\"238\" y2=\"192\"/><line x1=\"246\" y1=\"205\" x2=\"258\" y2=\"192\"/><line x1=\"266\" y1=\"205\" x2=\"278\" y2=\"192\"/></g><line x1=\"48\" y1=\"88\" x2=\"104\" y2=\"129\"/><path d=\"M 104 129 l -13 -1 l 5 -9 z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 104 129 L 186 190\" stroke-dasharray=\"0\"/><path d=\"M 104 129 l 9 -12 l 11 8 l -9 12 z\" stroke-width=\"1.1\"/><line x1=\"186\" y1=\"190\" x2=\"186\" y2=\"146\" stroke-dasharray=\"5 4\" stroke-width=\"1.1\"/><path d=\"M 186 160 A 30 30 0 0 0 162 172\" stroke-width=\"1.1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" font-family=\"serif\"><text x=\"150\" y=\"232\" text-anchor=\"middle\">paint (n₂)</text><text x=\"150\" y=\"166\" text-anchor=\"end\">60°</text><text x=\"170\" y=\"98\" text-anchor=\"middle\">n₁ = 1.6</text></g></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "minimum-deviation",
+   "format": "single",
+   "question": "A ray of light passing through an equilateral prism has velocity $2.12\\times10^{8}$ m/s in the prism material. The minimum angle of deviation is __________ degrees.",
+   "options": [
+    "$45$",
+    "$30$",
+    "$28$",
+    "$58$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$30$"
+   },
+   "answer_source": "official",
+   "solution": "**Get the refractive index from the speed.**\n\n$$\\mu=\\frac cv=\\frac{3\\times10^{8}}{2.12\\times10^{8}}\\approx1.415\\approx\\sqrt2.$$\n\nThe awkward $2.12$ is there to produce exactly $\\sqrt2$ — recognising that saves all the arithmetic that follows.\n\n**Use the prism formula.** For an equilateral prism $A=60^\\circ$, so $\\sin\\dfrac A2=\\dfrac12$ and\n\n$$\\mu=\\frac{\\sin\\left(\\frac{A+\\delta_{\\min}}{2}\\right)}{\\sin\\frac A2}=2\\sin\\left(\\frac{60^\\circ+\\delta_{\\min}}{2}\\right).$$\n\n**Solve.**\n\n$$\\sin\\left(\\frac{60^\\circ+\\delta_{\\min}}{2}\\right)=\\frac{\\sqrt2}{2}=\\sin45^\\circ\\ \\Longrightarrow\\ \\frac{60^\\circ+\\delta_{\\min}}{2}=45^\\circ.$$\n\n**Finish.**\n\n$$\\delta_{\\min}=90^\\circ-60^\\circ=30^\\circ.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q42",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "minimum-deviation",
+   "format": "single",
+   "question": "The angle of minimum deviation is equal to half the angle of the prism in an equilateral prism. The refractive index of the prism is __________.",
+   "options": [
+    "$1.5$",
+    "$\\sqrt3$",
+    "$\\sqrt2$",
+    "$1.65$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\sqrt2$"
+   },
+   "answer_source": "official",
+   "solution": "**Write down the two angles.** For an equilateral prism $A=60^\\circ$, and the condition gives\n\n$$\\delta_{\\min}=\\frac A2=30^\\circ.$$\n\n**Apply the prism formula.**\n\n$$\\mu=\\frac{\\sin\\left(\\frac{A+\\delta_{\\min}}{2}\\right)}{\\sin\\frac A2}=\\frac{\\sin\\left(\\frac{60^\\circ+30^\\circ}{2}\\right)}{\\sin30^\\circ}=\\frac{\\sin45^\\circ}{\\sin30^\\circ}.$$\n\n**Finish.**\n\n$$\\mu=\\frac{\\frac{\\sqrt2}{2}}{\\frac12}=\\sqrt2.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
