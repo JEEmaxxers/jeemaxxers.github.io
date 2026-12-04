@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.astro/
+
+# the overlap index is built from the private source and is not needed to build the site
+# (it is committed on purpose so CI can run the audit — see PUBLISH-REPORT.md)
