@@ -47,6 +47,59 @@
    "approach_note": "Track the ring's substitution pattern after every arrow, and at each step ask which group is directing. Two standard moves dominate: reduce $\\mathrm{NO_2}$ to $\\mathrm{NH_2}$ with $\\mathrm{Sn/HCl}$, and protect a strongly activating $\\mathrm{NH_2}$ as its acetamide before halogenation or nitration, removing it again with aqueous acid at the end."
   }
  ],
+ "che.biomolecules.amino-acids": [
+  {
+   "id": "one-letter-codes-and-essential-amino-acids",
+   "name": "One-letter codes and essential amino acids",
+   "approach_note": "The codes that are not simply the first letter are the ones tested: $\\mathrm{R}$ = a**r**ginine, $\\mathrm{K}$ = lysine, $\\mathrm{D}$ = aspartic acid, $\\mathrm{E}$ = glutamic acid, $\\mathrm{Q}$ = glutamine, $\\mathrm{N}$ = asparagine, $\\mathrm{W}$ = tryptophan, $\\mathrm{Y}$ = tyrosine, $\\mathrm{F}$ = phenylalanine. The two acidic ones (D, E) are non-essential; the two basic ones (R, K) are essential."
+  },
+  {
+   "id": "side-chain-functional-group-tests",
+   "name": "Tests for the side-chain functional group",
+   "approach_note": "Ignore the $\\mathrm{-NH_2}$ and $\\mathrm{-COOH}$ that every amino acid shares and look only at the **side chain**. A phenol side chain (tyrosine) answers to neutral $\\mathrm{FeCl_3}$, an alcohol side chain (serine, threonine) to ceric ammonium nitrate, a free amine side chain (lysine) to Hinsberg's reagent, and an amide side chain (glutamine, asparagine) to Hofmann bromamide degradation."
+  },
+  {
+   "id": "amino-acid-derived-hormones",
+   "name": "Hormones derived from an amino acid",
+   "approach_note": "Only a few hormones are single modified amino acids. Thyroxine ($\\mathrm{T_4}$) is iodinated **tyrosine**; adrenaline and dopamine also come from tyrosine; serotonin and melatonin from tryptophan. Insulin, by contrast, is a two-chain polypeptide and is not a derivative of any one residue."
+  }
+ ],
+ "che.biomolecules.carbohydrates": [
+  {
+   "id": "anomers-and-mutarotation",
+   "name": "Anomers, mutarotation and the cyclic form",
+   "approach_note": "Anomers differ **only** at C-1, the hemiacetal carbon formed when the C-5 $\\mathrm{-OH}$ closes onto the aldehyde. Carry the four NCERT numbers: $\\alpha$ melts at 419 K with $[\\alpha]_D = +111^\\circ$ and crystallises from concentrated solution at 303 K, while $\\beta$ melts at 423 K with $[\\alpha]_D = +19^\\circ$ and crystallises from hot solution at 371 K. Most wrong options simply swap the two."
+  },
+  {
+   "id": "reducing-or-non-reducing-sugar",
+   "name": "Reducing or non-reducing sugar",
+   "approach_note": "A sugar reduces Tollens' or Fehling's reagent only if it can open to a free aldehyde — that is, if **at least one anomeric carbon is still a hemiacetal** and not locked into a glycosidic bond. Maltose and lactose each keep one free anomeric centre and so are reducing; sucrose joins both anomeric carbons to each other and is not."
+  },
+  {
+   "id": "configuration-from-an-oxidation-product",
+   "name": "Configuration from the symmetry of an oxidation product",
+   "approach_note": "Strong $\\mathrm{HNO_3}$ oxidises both ends of an aldose to $\\mathrm{-COOH}$, giving an aldaric acid. If that diacid has an internal mirror plane it is **meso** and optically inactive; if not, it is still chiral. So work backwards: the starting sugar is the one whose two ends become identical."
+  },
+  {
+   "id": "glucose-reaction-sequence",
+   "name": "Following a glucose reaction sequence",
+   "approach_note": "Glucose's reagent reactions are a short fixed list. $\\mathrm{HI}$ with heat strips every oxygen and gives **n-hexane**; aromatisation of n-hexane gives benzene; after that it is ordinary arene chemistry. Identify the final molecule first, then count whatever the question asks for."
+  }
+ ],
+ "che.biomolecules.proteins": [
+  {
+   "id": "levels-of-protein-structure",
+   "name": "The four levels of protein structure",
+   "approach_note": "Primary is the sequence held by peptide bonds; secondary is the $\\alpha$-helix or $\\beta$-sheet held by hydrogen bonds; tertiary is the overall three-dimensional fold held by hydrogen bonds, disulphide bridges, van der Waals and electrostatic forces; quaternary is how separate chains assemble. Everything above primary is held by **weak** interactions, so heat, pH change and salts denature it."
+  }
+ ],
+ "che.biomolecules.vitamins": [
+  {
+   "id": "vitamin-names-and-deficiency-diseases",
+   "name": "Vitamin names and deficiency diseases",
+   "approach_note": "Keep two parallel lists. Chemical names: $\\mathrm{B_1}$ thiamine, $\\mathrm{B_2}$ riboflavin, $\\mathrm{B_6}$ pyridoxine, $\\mathrm{B_{12}}$ cyanocobalamin, C ascorbic acid. Deficiencies: A → xerophthalmia and night blindness, $\\mathrm{B_1}$ → beri-beri, $\\mathrm{B_2}$ → cheilosis, $\\mathrm{B_6}$ → convulsions, $\\mathrm{B_{12}}$ → pernicious anaemia, C → scurvy, D → rickets, E → sterility, K → poor blood clotting."
+  }
+ ],
  "che.coordination.bonding-theories-and-metal-carbonyls": [
   {
    "id": "hybridisation-geometry-and-spin-from-vbt",

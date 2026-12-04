@@ -1,0 +1,254 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.biomolecules",
+ "chapterSlug": "biomolecules",
+ "chapterFullSlug": "che-biomolecules",
+ "chapterName": "Biomolecules",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.biomolecules.carbohydrates",
+ "subtopicSlug": "carbohydrates",
+ "subtopicName": "Carbohydrates: structure and reactions",
+ "patterns": [
+  {
+   "id": "anomers-and-mutarotation",
+   "name": "Anomers, mutarotation and the cyclic form",
+   "approach_note": "Anomers differ **only** at C-1, the hemiacetal carbon formed when the C-5 $\\mathrm{-OH}$ closes onto the aldehyde. Carry the four NCERT numbers: $\\alpha$ melts at 419 K with $[\\alpha]_D = +111^\\circ$ and crystallises from concentrated solution at 303 K, while $\\beta$ melts at 423 K with $[\\alpha]_D = +19^\\circ$ and crystallises from hot solution at 371 K. Most wrong options simply swap the two.",
+   "count": 2
+  },
+  {
+   "id": "reducing-or-non-reducing-sugar",
+   "name": "Reducing or non-reducing sugar",
+   "approach_note": "A sugar reduces Tollens' or Fehling's reagent only if it can open to a free aldehyde — that is, if **at least one anomeric carbon is still a hemiacetal** and not locked into a glycosidic bond. Maltose and lactose each keep one free anomeric centre and so are reducing; sucrose joins both anomeric carbons to each other and is not.",
+   "count": 2
+  },
+  {
+   "id": "configuration-from-an-oxidation-product",
+   "name": "Configuration from the symmetry of an oxidation product",
+   "approach_note": "Strong $\\mathrm{HNO_3}$ oxidises both ends of an aldose to $\\mathrm{-COOH}$, giving an aldaric acid. If that diacid has an internal mirror plane it is **meso** and optically inactive; if not, it is still chiral. So work backwards: the starting sugar is the one whose two ends become identical.",
+   "count": 1
+  },
+  {
+   "id": "glucose-reaction-sequence",
+   "name": "Following a glucose reaction sequence",
+   "approach_note": "Glucose's reagent reactions are a short fixed list. $\\mathrm{HI}$ with heat strips every oxygen and gives **n-hexane**; aromatisation of n-hexane gives benzene; after that it is ordinary arene chemistry. Identify the final molecule first, then count whatever the question asks for.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 6,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "reducing-or-non-reducing-sugar",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** The structure of maltose is as drawn below — two glucopyranose units joined by an $\\alpha$-1,4 glycosidic linkage, with the right-hand ring still carrying a free $\\mathrm{-OH}$ at C-1. **Maltose is a non-reducing sugar.**\n\n**Statement II:** The structure of lactose is as drawn below — galactose joined to glucose by a $\\beta$-1,4 glycosidic linkage, with the glucose ring still carrying a free $\\mathrm{-OH}$ at C-1. **Lactose is a reducing sugar.**\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the one test that settles both statements.** A disaccharide is reducing if **at least one anomeric (C-1) carbon is still a free hemiacetal**. Only then can that ring open to an aldehyde and reduce Tollens' or Fehling's reagent.\n\n**Step 2 — maltose.** The $\\alpha$-1,4 linkage ties C-1 of the first glucose to C-4 of the second. C-4 is an ordinary alcohol carbon, so the **second ring's C-1 is untouched** and still carries a free $\\mathrm{-OH}$. That ring can open, so maltose **is a reducing sugar** — it also shows mutarotation and forms an osazone. The structure drawn is right, but the sentence attached to it is wrong. **Statement I is false.**\n\n**Step 3 — lactose.** The $\\beta$-1,4 linkage ties C-1 of galactose to C-4 of glucose, so once again one anomeric centre — the glucose C-1 — stays free. Lactose **is a reducing sugar**. **Statement II is true.**\n\n**Step 4 — choose.** Statement I false, Statement II true — option **(4)**.\n\n**The sugar to contrast with.** Sucrose is the standard non-reducing disaccharide precisely because its linkage runs C-1 of glucose to C-2 of fructose — *both* anomeric carbons are consumed, neither ring can open, and so there is no free aldehyde to oxidise.",
+   "svg": "<svg viewBox=\"0 0 390 370\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Maltose: two glucose units joined alpha-1,4 with a free anomeric OH; lactose: galactose joined beta-1,4 to glucose, also with a free anomeric OH\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Maltose: two glucose units joined alpha-1,4 with a free anomeric OH; lactose: galactose joined beta-1,4 to glucose, also with a free anomeric OH</title><line x1=\"24\" y1=\"84\" x2=\"50\" y2=\"62\"/><line x1=\"50\" y1=\"62\" x2=\"101\" y2=\"62\"/><line x1=\"116.87\" y1=\"67.81\" x2=\"136\" y2=\"84\"/><line stroke-width=\"3\" x1=\"136\" y1=\"84\" x2=\"110\" y2=\"106\"/><line stroke-width=\"3\" x1=\"110\" y1=\"106\" x2=\"50\" y2=\"106\"/><line stroke-width=\"3\" x1=\"50\" y1=\"106\" x2=\"24\" y2=\"84\"/><text x=\"110\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"50\" y1=\"106\" x2=\"50\" y2=\"89\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"45\"/><text x=\"50\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"110\" y1=\"106\" x2=\"110\" y2=\"123\"/><text x=\"110\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"24\" y1=\"84\" x2=\"24\" y2=\"101\"/><text x=\"24\" y=\"110\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"80\" y=\"155\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">α-D-glucose</text><line x1=\"212\" y1=\"84\" x2=\"238\" y2=\"62\"/><line x1=\"238\" y1=\"62\" x2=\"289\" y2=\"62\"/><line x1=\"304.87\" y1=\"67.81\" x2=\"324\" y2=\"84\"/><line stroke-width=\"3\" x1=\"324\" y1=\"84\" x2=\"298\" y2=\"106\"/><line stroke-width=\"3\" x1=\"298\" y1=\"106\" x2=\"238\" y2=\"106\"/><line stroke-width=\"3\" x1=\"238\" y1=\"106\" x2=\"212\" y2=\"84\"/><text x=\"298\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"238\" y1=\"106\" x2=\"238\" y2=\"89\"/><text x=\"238\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"62\" x2=\"238\" y2=\"45\"/><text x=\"238\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"324\" y1=\"84\" x2=\"324\" y2=\"101\"/><text x=\"324\" y=\"110\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"298\" y1=\"106\" x2=\"298\" y2=\"123\"/><text x=\"298\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"268\" y=\"155\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">D-glucose (free C-1 OH)</text><line x1=\"24\" y1=\"270\" x2=\"50\" y2=\"248\"/><line x1=\"50\" y1=\"248\" x2=\"101\" y2=\"248\"/><line x1=\"116.87\" y1=\"253.81\" x2=\"136\" y2=\"270\"/><line stroke-width=\"3\" x1=\"136\" y1=\"270\" x2=\"110\" y2=\"292\"/><line stroke-width=\"3\" x1=\"110\" y1=\"292\" x2=\"50\" y2=\"292\"/><line stroke-width=\"3\" x1=\"50\" y1=\"292\" x2=\"24\" y2=\"270\"/><text x=\"110\" y=\"248\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"50\" y1=\"292\" x2=\"50\" y2=\"275\"/><text x=\"50\" y=\"266\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"24\" y1=\"270\" x2=\"24\" y2=\"253\"/><text x=\"24\" y=\"244\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"50\" y1=\"248\" x2=\"50\" y2=\"231\"/><text x=\"50\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"110\" y1=\"292\" x2=\"110\" y2=\"309\"/><text x=\"110\" y=\"318\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"80\" y=\"341\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">β-D-galactose</text><line x1=\"212\" y1=\"270\" x2=\"238\" y2=\"248\"/><line x1=\"238\" y1=\"248\" x2=\"289\" y2=\"248\"/><line x1=\"304.87\" y1=\"253.81\" x2=\"324\" y2=\"270\"/><line stroke-width=\"3\" x1=\"324\" y1=\"270\" x2=\"298\" y2=\"292\"/><line stroke-width=\"3\" x1=\"298\" y1=\"292\" x2=\"238\" y2=\"292\"/><line stroke-width=\"3\" x1=\"238\" y1=\"292\" x2=\"212\" y2=\"270\"/><text x=\"298\" y=\"248\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"238\" y1=\"292\" x2=\"238\" y2=\"275\"/><text x=\"238\" y=\"266\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"248\" x2=\"238\" y2=\"231\"/><text x=\"238\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"324\" y1=\"270\" x2=\"324\" y2=\"287\"/><text x=\"324\" y=\"296\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"298\" y1=\"292\" x2=\"298\" y2=\"309\"/><text x=\"298\" y=\"318\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"268\" y=\"341\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">D-glucose (free C-1 OH)</text><line x1=\"136\" y1=\"84\" x2=\"165\" y2=\"84\"/><line x1=\"183\" y1=\"84\" x2=\"212\" y2=\"84\"/><text x=\"174\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"136\" y1=\"270\" x2=\"165\" y2=\"270\"/><line x1=\"183\" y1=\"270\" x2=\"212\" y2=\"270\"/><text x=\"174\" y=\"270\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"195\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Statement I — maltose</text><text x=\"195\" y=\"202\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Statement II — lactose</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q68",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "configuration-from-an-oxidation-product",
+   "format": "single",
+   "question": "A D-aldotetrose on oxidation with concentrated $\\mathrm{HNO_3}$ resulted in an optically **inactive** dicarboxylic acid. The structure of the D-aldotetrose is:",
+   "options": [
+    "C-2 OH on the left, C-3 OH on the left",
+    "C-2 OH on the right, C-3 OH on the left",
+    "C-2 OH on the right, C-3 OH on the right",
+    "C-2 OH on the left, C-3 OH on the right"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "C-2 OH on the right, C-3 OH on the right"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — what the oxidation does.** Concentrated $\\mathrm{HNO_3}$ oxidises **both ends** of an aldose: the $\\mathrm{-CHO}$ at the top and the $\\mathrm{-CH_2OH}$ at the bottom both become $\\mathrm{-COOH}$. For a tetrose,\n\n$$\\mathrm{CHO\\text{–}CHOH\\text{–}CHOH\\text{–}CH_2OH} \\;\\xrightarrow{\\ conc.\\ HNO_3\\ }\\; \\mathrm{COOH\\text{–}CHOH\\text{–}CHOH\\text{–}COOH}$$\n\nThat product is a **tartaric acid**, and the two stereocentres are now flanked by identical groups.\n\n**Step 2 — when is that diacid optically inactive?** A molecule with two identical stereocentres is **meso** — and therefore optically inactive — when it has an internal mirror plane. In a Fischer projection that means the two $\\mathrm{-OH}$ groups must sit on the **same side**: fold the drawing across the middle and the top half maps onto the bottom half.\n\n**Step 3 — narrow to the D-aldotetroses.** A D-sugar has the $\\mathrm{-OH}$ of its **lowest** stereocentre (C-3 here) on the **right**. That leaves exactly two candidates:\n\n- **D-erythrose** — C-2 OH right, C-3 OH right\n- **D-threose** — C-2 OH left, C-3 OH right\n\n**Step 4 — test each.** D-erythrose gives $\\mathrm{COOH\\text{–}CHOH\\text{–}CHOH\\text{–}COOH}$ with both $\\mathrm{-OH}$ on the right: that is **meso-tartaric acid**, optically **inactive**. D-threose gives the two $\\mathrm{-OH}$ groups on opposite sides, which is $(-)$-tartaric acid — chiral and optically **active**.\n\nSo the sugar is **D-erythrose**: option **(3)**.\n\n**Eliminating the other two options at a glance.** Options (1) and (2) both put the C-3 $\\mathrm{-OH}$ on the **left**, so they are L-sugars and were out before any oxidation was considered.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the left at C-2 and at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the left at C-2 and at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>",
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the right at C-2 and on the left at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the right at C-2 and on the left at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>",
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the right at C-2 and at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the right at C-2 and at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>",
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the left at C-2 and on the right at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the left at C-2 and on the right at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>"
+   ]
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "anomers-and-mutarotation",
+   "format": "single",
+   "question": "Identify the **correct** statements.\n\n**A.** Glucose exists in two anomeric forms.\n\n**B.** Anomers of glucose differ in configuration at C–1 in the cyclic hemiacetal structure.\n\n**C.** Melting point of the $\\alpha$-anomer of glucose is greater than that of the $\\beta$-anomer.\n\n**D.** Specific rotation of the $\\alpha$-anomer is $+19^\\circ$ while for the $\\beta$-anomer it is $+112^\\circ$.\n\n**E.** $\\alpha$- and $\\beta$-anomers of glucose are prepared by crystallization of saturated glucose solution at 303 K and 371 K respectively.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "B and C Only",
+    "A, B and D Only",
+    "A, B and E Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A, B and E Only"
+   },
+   "answer_source": "official",
+   "solution": "**A — true.** In solution the C-5 $\\mathrm{-OH}$ of glucose closes onto the C-1 aldehyde, creating a new stereocentre there. The two possible configurations give the $\\alpha$- and $\\beta$-pyranose forms.\n\n**B — true.** That new C-1 centre is the hemiacetal carbon, and it is the *only* place the two forms differ. (Two sugars differing at a single centre that is **not** the anomeric one would be epimers, not anomers.)\n\n**C — false.** The recorded melting points are\n\n$$\\alpha\\text{-D-glucose}: 419\\ \\mathrm{K} \\qquad \\beta\\text{-D-glucose}: 423\\ \\mathrm{K}$$\n\nso the $\\beta$-anomer melts **higher**, not lower. The statement has it the wrong way round.\n\n**D — false.** The specific rotations are\n\n$$[\\alpha]_D^{\\ \\alpha} = +111^\\circ \\qquad [\\alpha]_D^{\\ \\beta} = +19^\\circ$$\n\nThe statement swaps them. (An equilibrium mixture settles at $+52.5^\\circ$ — this drift is mutarotation.)\n\n**E — true.** $\\alpha$-D-glucose is obtained by crystallising a concentrated solution at **303 K**, and $\\beta$-D-glucose by crystallising from a hot saturated solution at **371 K**.\n\n**Step — collect.** A, B and E are correct — option **(4)**.\n\n**The pattern in C and D.** Both wrong statements are produced the same way, by exchanging the $\\alpha$ and $\\beta$ values. Learn the four numbers as two pairs and these questions become a lookup: $\\alpha$ is 419 K and $+111^\\circ$ at 303 K; $\\beta$ is 423 K and $+19^\\circ$ at 371 K.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "anomers-and-mutarotation",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** The two structures drawn below are two anomers of D-$(+)$-glucose.\n\n**Statement II:** The open chain forms of D-glucose and D-fructose contain three similar chiral carbons at $\\mathrm{C_3}$, $\\mathrm{C_4}$ and $\\mathrm{C_5}$.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — check Statement I against the drawings.** Both rings are glucopyranoses: $\\mathrm{-CH_2OH}$ up at C-5, $\\mathrm{-OH}$ down at C-2, up at C-3, down at C-4. They are identical everywhere **except at C-1**, where one has the $\\mathrm{-OH}$ pointing down and the other up. Differing only at the hemiacetal carbon is the definition of anomers, so these are the $\\alpha$- and $\\beta$-forms of D-$(+)$-glucose. **Statement I is true.**\n\n**Step 2 — check Statement II by writing both open chains out.**\n\n$$\\text{D-glucose: } \\mathrm{{}^1CHO\\;{}^2CHOH\\;{}^3CHOH\\;{}^4CHOH\\;{}^5CHOH\\;{}^6CH_2OH}$$\n\n$$\\text{D-fructose: } \\mathrm{{}^1CH_2OH\\;{}^2C{=}O\\;{}^3CHOH\\;{}^4CHOH\\;{}^5CHOH\\;{}^6CH_2OH}$$\n\nGlucose is an aldohexose with **four** stereocentres (C-2 to C-5); fructose is a ketohexose whose C-2 is a carbonyl, leaving **three** stereocentres (C-3, C-4, C-5).\n\n**Step 3 — are those three the same in both?** Yes. D-glucose and D-fructose have identical configurations at C-3, C-4 and C-5 — which is exactly why both give the **same osazone**, $\\mathrm{D}$-glucosazone: osazone formation destroys the stereochemistry at C-1 and C-2 and leaves only C-3 onwards to distinguish the sugars. **Statement II is true.**\n\n**Step 4 — choose.** Both true — option **(1)**.\n\n**The fact worth carrying away.** Glucose, fructose and mannose all give the same osazone. Statement II is the structural reason, stated in a different form.",
+   "svg": "<svg viewBox=\"0 0 380 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Haworth structures of alpha-D-glucopyranose and beta-D-glucopyranose, differing only at C-1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Haworth structures of alpha-D-glucopyranose and beta-D-glucopyranose, differing only at C-1</title><line x1=\"20\" y1=\"78\" x2=\"46\" y2=\"56\"/><line x1=\"46\" y1=\"56\" x2=\"97\" y2=\"56\"/><line x1=\"112.87\" y1=\"61.81\" x2=\"132\" y2=\"78\"/><line stroke-width=\"3\" x1=\"132\" y1=\"78\" x2=\"106\" y2=\"100\"/><line stroke-width=\"3\" x1=\"106\" y1=\"100\" x2=\"46\" y2=\"100\"/><line stroke-width=\"3\" x1=\"46\" y1=\"100\" x2=\"20\" y2=\"78\"/><text x=\"106\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"46\" y1=\"100\" x2=\"46\" y2=\"83\"/><text x=\"46\" y=\"74\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"46\" y1=\"56\" x2=\"46\" y2=\"39\"/><text x=\"46\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"132\" y1=\"78\" x2=\"132\" y2=\"95\"/><text x=\"132\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"106\" y1=\"100\" x2=\"106\" y2=\"117\"/><text x=\"106\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"20\" y1=\"78\" x2=\"20\" y2=\"95\"/><text x=\"20\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"76\" y=\"149\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">α-D-glucopyranose</text><line x1=\"212\" y1=\"78\" x2=\"238\" y2=\"56\"/><line x1=\"238\" y1=\"56\" x2=\"289\" y2=\"56\"/><line x1=\"304.87\" y1=\"61.81\" x2=\"324\" y2=\"78\"/><line stroke-width=\"3\" x1=\"324\" y1=\"78\" x2=\"298\" y2=\"100\"/><line stroke-width=\"3\" x1=\"298\" y1=\"100\" x2=\"238\" y2=\"100\"/><line stroke-width=\"3\" x1=\"238\" y1=\"100\" x2=\"212\" y2=\"78\"/><text x=\"298\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"324\" y1=\"78\" x2=\"324\" y2=\"61\"/><text x=\"324\" y=\"52\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"100\" x2=\"238\" y2=\"83\"/><text x=\"238\" y=\"74\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"56\" x2=\"238\" y2=\"39\"/><text x=\"238\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"298\" y1=\"100\" x2=\"298\" y2=\"117\"/><text x=\"298\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"212\" y1=\"78\" x2=\"212\" y2=\"95\"/><text x=\"212\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"268\" y=\"149\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">β-D-glucopyranose</text><text x=\"177\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">and</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "glucose-reaction-sequence",
+   "format": "single",
+   "question": "Consider the following reactions. The total number of electrons in the $\\pi$ bonds and lone pairs of electrons in the product $(X)$ is:\n\n$$\\underset{\\mathrm{CH_2OH}}{\\overset{\\overset{\\textstyle\\mathrm{CHO}}{|}}{\\underset{|}{\\mathrm{(CHOH)_4}}}} \\quad\\xrightarrow[\\ \\text{(iii) Benzoyl chloride / anhyd. } \\mathrm{AlCl_3}\\ ]{\\substack{\\text{(i) } \\mathrm{HI},\\ \\Delta \\\\ \\text{(ii) } \\mathrm{V_2O_5}\\,/\\,10\\text{–}20\\ \\mathrm{atm}\\,/\\,773\\ \\mathrm{K}}}\\quad (X)\\ \\text{major product}$$",
+   "options": [
+    "12",
+    "16",
+    "14",
+    "18"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — identify the starting material.** $\\mathrm{CHO{-}(CHOH)_4{-}CH_2OH}$ is the open-chain form of **glucose**.\n\n**Step 2 — step (i), prolonged heating with HI.** Hydroiodic acid is a powerful reducing agent and strips **every** oxygen from the chain, leaving the bare six-carbon skeleton:\n\n$$\\mathrm{CHO{-}(CHOH)_4{-}CH_2OH} \\xrightarrow{\\ \\mathrm{HI},\\ \\Delta\\ } \\mathrm{CH_3(CH_2)_4CH_3}\\quad(\\textit{n}\\text{-hexane})$$\n\nThis is the reaction that proves glucose has a **straight chain of six carbons**.\n\n**Step 3 — step (ii), aromatisation.** $\\mathrm{V_2O_5}$ at $773\\ \\mathrm{K}$ and $10\\text{–}20$ atm cyclises and dehydrogenates n-hexane:\n\n$$\\mathrm{CH_3(CH_2)_4CH_3} \\longrightarrow \\mathrm{C_6H_6} + 4\\mathrm{H_2}$$\n\n**Step 4 — step (iii), Friedel–Crafts acylation.** Benzoyl chloride with anhydrous $\\mathrm{AlCl_3}$ acylates the ring:\n\n$$\\mathrm{C_6H_6 + C_6H_5COCl \\xrightarrow{\\ AlCl_3\\ } C_6H_5COC_6H_5 + HCl}$$\n\nSo $X$ is **benzophenone**.\n\n**Step 5 — count.**\n\n| | count | electrons |\n|---|---|---|\n| $\\pi$ bonds in ring 1 | 3 | 6 |\n| $\\pi$ bonds in ring 2 | 3 | 6 |\n| $\\pi$ bond of $\\mathrm{C{=}O}$ | 1 | 2 |\n| lone pairs on the carbonyl O | 2 | 4 |\n\n$$\\text{total} = 6 + 6 + 2 + 4 = \\boxed{18}$$\n\nwhich is option **(4)**.\n\n**The two places marks are lost.** Forgetting that oxygen keeps **two** lone pairs once it has formed a double bond, and forgetting that benzoylation adds a whole second ring rather than a small acyl group.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "reducing-or-non-reducing-sugar",
+   "format": "single",
+   "question": "The **incorrect** statement from the following with respect to carbohydrates is:",
+   "options": [
+    "All monosaccharides are reducing sugars.",
+    "The monosaccharide units obtained from hydrolysis of oligosaccharides are always the same.",
+    "Starch and cellulose are typical examples of polysaccharides, which are very high molecular weight compounds of more than ten monosaccharide units.",
+    "Open chain and cyclic structures co-exist at equilibrium that are responsible for certain properties as in the case of D-$(+)$-glucose."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "The monosaccharide units obtained from hydrolysis of oligosaccharides are always the same."
+   },
+   "answer_source": "official",
+   "solution": "**(1) All monosaccharides are reducing sugars — correct.** A monosaccharide has nothing blocking its anomeric carbon, so it can always open to a free carbonyl. Even the ketoses are included: under the alkaline conditions of Tollens' and Fehling's tests, fructose tautomerises to glucose and mannose and is oxidised.\n\n**(2) The units from hydrolysis of an oligosaccharide are always the same — INCORRECT.** Sucrose is the standing counter-example:\n\n$$\\mathrm{C_{12}H_{22}O_{11} + H_2O \\longrightarrow \\underbrace{C_6H_{12}O_6}_{\\text{glucose}} + \\underbrace{C_6H_{12}O_6}_{\\text{fructose}}}$$\n\nTwo *different* monosaccharides. Lactose likewise gives galactose and glucose. Only maltose happens to give two identical units.\n\n**(3) Starch and cellulose — correct.** Both are polysaccharides, the standard definition being more than ten monosaccharide units linked by glycosidic bonds; starch is $\\alpha$-1,4 (with $\\alpha$-1,6 branching) and cellulose $\\beta$-1,4.\n\n**(4) Open chain and cyclic forms co-exist — correct.** This equilibrium is what explains mutarotation, and also why glucose fails a few aldehyde tests (it gives no $\\mathrm{NaHSO_3}$ addition product and no Schiff's test) — at any moment the free aldehyde is only a tiny fraction of the total.\n\n**Answer: option (2).**\n\n**The word that gives it away.** \"Always\" in a chemistry statement is nearly always worth testing against a counter-example; here sucrose supplies one immediately.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

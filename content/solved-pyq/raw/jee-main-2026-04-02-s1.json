@@ -2084,22 +2084,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.vitamins",
+   "pattern_id": "vitamin-names-and-deficiency-diseases",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List-I** with **List-II**.\n\n| | List-I — Vitamin | | List-II — Name |\n|---|---|---|---|\n| A. | Vitamin $\\mathrm{B_1}$ | I. | Pyridoxine |\n| B. | Vitamin $\\mathrm{B_2}$ | II. | Ascorbic acid |\n| C. | Vitamin $\\mathrm{B_6}$ | III. | Thiamine |\n| D. | Vitamin C | IV. | Riboflavin |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-II, B-I, C-III, D-IV",
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-I, B-III, C-II, D-IV"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A-III, B-IV, C-I, D-II"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — take the one you are surest of.** Vitamin C is **ascorbic acid** — that is the name it is normally sold under. **D–II.** That alone eliminates options (1) and (4).\n\n**Step 2 — work along the B series.**\n\n- $\\mathrm{B_1}$ = **thiamine**. Its deficiency causes beri-beri. **A–III.**\n- $\\mathrm{B_2}$ = **riboflavin**. The \"flavin\" is the yellow pigment that colours the vitamin. Deficiency causes cheilosis. **B–IV.**\n- $\\mathrm{B_6}$ = **pyridoxine**. The name shows the pyridine ring. Deficiency causes convulsions. **C–I.**\n\n**Step 3 — assemble.** A-III, B-IV, C-I, D-II — option **(3)**.\n\n**A memory hook.** The chemical names carry their own structural clue: thia-mine has a **thia**zole ring (sulphur), ribo-flavin has a **ribo**se-derived side chain, pyrido-xine has a **pyrid**ine ring. None of these is arbitrary.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q70",

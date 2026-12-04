@@ -2103,22 +2103,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "anomers-and-mutarotation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the **correct** statements.\n\n**A.** Glucose exists in two anomeric forms.\n\n**B.** Anomers of glucose differ in configuration at C–1 in the cyclic hemiacetal structure.\n\n**C.** Melting point of the $\\alpha$-anomer of glucose is greater than that of the $\\beta$-anomer.\n\n**D.** Specific rotation of the $\\alpha$-anomer is $+19^\\circ$ while for the $\\beta$-anomer it is $+112^\\circ$.\n\n**E.** $\\alpha$- and $\\beta$-anomers of glucose are prepared by crystallization of saturated glucose solution at 303 K and 371 K respectively.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "B and C Only",
+    "A, B and D Only",
+    "A, B and E Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A, B and E Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — true.** In solution the C-5 $\\mathrm{-OH}$ of glucose closes onto the C-1 aldehyde, creating a new stereocentre there. The two possible configurations give the $\\alpha$- and $\\beta$-pyranose forms.\n\n**B — true.** That new C-1 centre is the hemiacetal carbon, and it is the *only* place the two forms differ. (Two sugars differing at a single centre that is **not** the anomeric one would be epimers, not anomers.)\n\n**C — false.** The recorded melting points are\n\n$$\\alpha\\text{-D-glucose}: 419\\ \\mathrm{K} \\qquad \\beta\\text{-D-glucose}: 423\\ \\mathrm{K}$$\n\nso the $\\beta$-anomer melts **higher**, not lower. The statement has it the wrong way round.\n\n**D — false.** The specific rotations are\n\n$$[\\alpha]_D^{\\ \\alpha} = +111^\\circ \\qquad [\\alpha]_D^{\\ \\beta} = +19^\\circ$$\n\nThe statement swaps them. (An equilibrium mixture settles at $+52.5^\\circ$ — this drift is mutarotation.)\n\n**E — true.** $\\alpha$-D-glucose is obtained by crystallising a concentrated solution at **303 K**, and $\\beta$-D-glucose by crystallising from a hot saturated solution at **371 K**.\n\n**Step — collect.** A, B and E are correct — option **(4)**.\n\n**The pattern in C and D.** Both wrong statements are produced the same way, by exchanging the $\\alpha$ and $\\beta$ values. Learn the four numbers as two pairs and these questions become a lookup: $\\alpha$ is 419 K and $+111^\\circ$ at 303 K; $\\beta$ is 423 K and $+19^\\circ$ at 371 K.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q70",

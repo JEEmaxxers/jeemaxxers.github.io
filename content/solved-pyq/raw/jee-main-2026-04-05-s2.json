@@ -2050,22 +2050,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.proteins",
+   "pattern_id": "levels-of-protein-structure",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the **incorrect** statement about the tertiary structure of proteins.",
+   "options": [
+    "They can be fibrous or globular in structure.",
+    "The main forces that stabilize the structure are hydrogen bonding, disulphide links, van der Waals and electrostatic forces of attraction.",
+    "The structure remains intact when exposed to pH changes.",
+    "A linear polypeptide chain will convert to a secondary structure and then further folding of the secondary structure will convert to tertiary structure."
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "The structure remains intact when exposed to pH changes."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — check each statement against what tertiary structure is.** Tertiary structure is the overall three-dimensional shape a polypeptide folds into once its secondary elements are in place.\n\n**(1) Fibrous or globular — correct.** This is precisely the classification of tertiary shapes: long thread-like fibrous proteins (keratin, collagen — structural, water-insoluble) and compact folded globular proteins (insulin, albumin — functional, water-soluble).\n\n**(2) The stabilising forces — correct.** NCERT lists exactly these: hydrogen bonding, disulphide linkages, van der Waals forces and electrostatic attractions between charged side chains.\n\n**(3) Intact when exposed to pH changes — INCORRECT.** All of those forces except the disulphide bridge are **weak** interactions, and the electrostatic ones depend directly on the ionisation state of the side chains. Changing the pH alters that ionisation, the fold collapses, and the protein is **denatured** — which is why boiling an egg or adding acid to milk is irreversible. Only the primary structure, held together by covalent peptide bonds, survives denaturation.\n\n**(4) The order of folding — correct.** The hierarchy runs primary → secondary → tertiary, each level built on the one before.\n\n**Answer: option (3).**\n\n**The sentence that makes this unambiguous.** Denaturation is defined as the loss of secondary and tertiary structure while the primary structure stays intact. Any statement claiming that tertiary structure survives heat, pH change or added salt contradicts that definition.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q69",
@@ -2079,22 +2084,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "anomers-and-mutarotation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** The two structures drawn below are two anomers of D-$(+)$-glucose.\n\n**Statement II:** The open chain forms of D-glucose and D-fructose contain three similar chiral carbons at $\\mathrm{C_3}$, $\\mathrm{C_4}$ and $\\mathrm{C_5}$.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — check Statement I against the drawings.** Both rings are glucopyranoses: $\\mathrm{-CH_2OH}$ up at C-5, $\\mathrm{-OH}$ down at C-2, up at C-3, down at C-4. They are identical everywhere **except at C-1**, where one has the $\\mathrm{-OH}$ pointing down and the other up. Differing only at the hemiacetal carbon is the definition of anomers, so these are the $\\alpha$- and $\\beta$-forms of D-$(+)$-glucose. **Statement I is true.**\n\n**Step 2 — check Statement II by writing both open chains out.**\n\n$$\\text{D-glucose: } \\mathrm{{}^1CHO\\;{}^2CHOH\\;{}^3CHOH\\;{}^4CHOH\\;{}^5CHOH\\;{}^6CH_2OH}$$\n\n$$\\text{D-fructose: } \\mathrm{{}^1CH_2OH\\;{}^2C{=}O\\;{}^3CHOH\\;{}^4CHOH\\;{}^5CHOH\\;{}^6CH_2OH}$$\n\nGlucose is an aldohexose with **four** stereocentres (C-2 to C-5); fructose is a ketohexose whose C-2 is a carbonyl, leaving **three** stereocentres (C-3, C-4, C-5).\n\n**Step 3 — are those three the same in both?** Yes. D-glucose and D-fructose have identical configurations at C-3, C-4 and C-5 — which is exactly why both give the **same osazone**, $\\mathrm{D}$-glucosazone: osazone formation destroys the stereochemistry at C-1 and C-2 and leaves only C-3 onwards to distinguish the sugars. **Statement II is true.**\n\n**Step 4 — choose.** Both true — option **(1)**.\n\n**The fact worth carrying away.** Glucose, fructose and mannose all give the same osazone. Statement II is the structural reason, stated in a different form.",
+   "svg": "<svg viewBox=\"0 0 380 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Haworth structures of alpha-D-glucopyranose and beta-D-glucopyranose, differing only at C-1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Haworth structures of alpha-D-glucopyranose and beta-D-glucopyranose, differing only at C-1</title><line x1=\"20\" y1=\"78\" x2=\"46\" y2=\"56\"/><line x1=\"46\" y1=\"56\" x2=\"97\" y2=\"56\"/><line x1=\"112.87\" y1=\"61.81\" x2=\"132\" y2=\"78\"/><line stroke-width=\"3\" x1=\"132\" y1=\"78\" x2=\"106\" y2=\"100\"/><line stroke-width=\"3\" x1=\"106\" y1=\"100\" x2=\"46\" y2=\"100\"/><line stroke-width=\"3\" x1=\"46\" y1=\"100\" x2=\"20\" y2=\"78\"/><text x=\"106\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"46\" y1=\"100\" x2=\"46\" y2=\"83\"/><text x=\"46\" y=\"74\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"46\" y1=\"56\" x2=\"46\" y2=\"39\"/><text x=\"46\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"132\" y1=\"78\" x2=\"132\" y2=\"95\"/><text x=\"132\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"106\" y1=\"100\" x2=\"106\" y2=\"117\"/><text x=\"106\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"20\" y1=\"78\" x2=\"20\" y2=\"95\"/><text x=\"20\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"76\" y=\"149\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">α-D-glucopyranose</text><line x1=\"212\" y1=\"78\" x2=\"238\" y2=\"56\"/><line x1=\"238\" y1=\"56\" x2=\"289\" y2=\"56\"/><line x1=\"304.87\" y1=\"61.81\" x2=\"324\" y2=\"78\"/><line stroke-width=\"3\" x1=\"324\" y1=\"78\" x2=\"298\" y2=\"100\"/><line stroke-width=\"3\" x1=\"298\" y1=\"100\" x2=\"238\" y2=\"100\"/><line stroke-width=\"3\" x1=\"238\" y1=\"100\" x2=\"212\" y2=\"78\"/><text x=\"298\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"324\" y1=\"78\" x2=\"324\" y2=\"61\"/><text x=\"324\" y=\"52\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"100\" x2=\"238\" y2=\"83\"/><text x=\"238\" y=\"74\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"56\" x2=\"238\" y2=\"39\"/><text x=\"238\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"298\" y1=\"100\" x2=\"298\" y2=\"117\"/><text x=\"298\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"212\" y1=\"78\" x2=\"212\" y2=\"95\"/><text x=\"212\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"268\" y=\"149\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">β-D-glucopyranose</text><text x=\"177\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">and</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q70",

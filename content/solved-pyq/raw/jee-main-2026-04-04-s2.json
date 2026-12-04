@@ -2061,22 +2061,33 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "configuration-from-an-oxidation-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A D-aldotetrose on oxidation with concentrated $\\mathrm{HNO_3}$ resulted in an optically **inactive** dicarboxylic acid. The structure of the D-aldotetrose is:",
+   "options": [
+    "C-2 OH on the left, C-3 OH on the left",
+    "C-2 OH on the right, C-3 OH on the left",
+    "C-2 OH on the right, C-3 OH on the right",
+    "C-2 OH on the left, C-3 OH on the right"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "C-2 OH on the right, C-3 OH on the right"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — what the oxidation does.** Concentrated $\\mathrm{HNO_3}$ oxidises **both ends** of an aldose: the $\\mathrm{-CHO}$ at the top and the $\\mathrm{-CH_2OH}$ at the bottom both become $\\mathrm{-COOH}$. For a tetrose,\n\n$$\\mathrm{CHO\\text{–}CHOH\\text{–}CHOH\\text{–}CH_2OH} \\;\\xrightarrow{\\ conc.\\ HNO_3\\ }\\; \\mathrm{COOH\\text{–}CHOH\\text{–}CHOH\\text{–}COOH}$$\n\nThat product is a **tartaric acid**, and the two stereocentres are now flanked by identical groups.\n\n**Step 2 — when is that diacid optically inactive?** A molecule with two identical stereocentres is **meso** — and therefore optically inactive — when it has an internal mirror plane. In a Fischer projection that means the two $\\mathrm{-OH}$ groups must sit on the **same side**: fold the drawing across the middle and the top half maps onto the bottom half.\n\n**Step 3 — narrow to the D-aldotetroses.** A D-sugar has the $\\mathrm{-OH}$ of its **lowest** stereocentre (C-3 here) on the **right**. That leaves exactly two candidates:\n\n- **D-erythrose** — C-2 OH right, C-3 OH right\n- **D-threose** — C-2 OH left, C-3 OH right\n\n**Step 4 — test each.** D-erythrose gives $\\mathrm{COOH\\text{–}CHOH\\text{–}CHOH\\text{–}COOH}$ with both $\\mathrm{-OH}$ on the right: that is **meso-tartaric acid**, optically **inactive**. D-threose gives the two $\\mathrm{-OH}$ groups on opposite sides, which is $(-)$-tartaric acid — chiral and optically **active**.\n\nSo the sugar is **D-erythrose**: option **(3)**.\n\n**Eliminating the other two options at a glance.** Options (1) and (2) both put the C-3 $\\mathrm{-OH}$ on the **left**, so they are L-sugars and were out before any oxidation was considered.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the left at C-2 and at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the left at C-2 and at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>",
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the right at C-2 and on the left at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the right at C-2 and on the left at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>",
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the right at C-2 and at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the right at C-2 and at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>",
+    "<svg viewBox=\"0 0 140 112\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fischer projection with OH on the left at C-2 and on the right at C-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Fischer projection with OH on the left at C-2 and on the right at C-3</title><line x1=\"70\" y1=\"21\" x2=\"70\" y2=\"87\"/><line x1=\"34\" y1=\"36\" x2=\"106\" y2=\"36\"/><text x=\"29\" y=\"36\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"111\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><line x1=\"34\" y1=\"70\" x2=\"106\" y2=\"70\"/><text x=\"29\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text><text x=\"111\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"70\" y=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text></svg>"
+   ]
   },
   {
    "id": "jee-main-2026-04-04-s2-q69",

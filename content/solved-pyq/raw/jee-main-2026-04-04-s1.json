@@ -2054,22 +2054,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "reducing-or-non-reducing-sugar",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** The structure of maltose is as drawn below — two glucopyranose units joined by an $\\alpha$-1,4 glycosidic linkage, with the right-hand ring still carrying a free $\\mathrm{-OH}$ at C-1. **Maltose is a non-reducing sugar.**\n\n**Statement II:** The structure of lactose is as drawn below — galactose joined to glucose by a $\\beta$-1,4 glycosidic linkage, with the glucose ring still carrying a free $\\mathrm{-OH}$ at C-1. **Lactose is a reducing sugar.**\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — the one test that settles both statements.** A disaccharide is reducing if **at least one anomeric (C-1) carbon is still a free hemiacetal**. Only then can that ring open to an aldehyde and reduce Tollens' or Fehling's reagent.\n\n**Step 2 — maltose.** The $\\alpha$-1,4 linkage ties C-1 of the first glucose to C-4 of the second. C-4 is an ordinary alcohol carbon, so the **second ring's C-1 is untouched** and still carries a free $\\mathrm{-OH}$. That ring can open, so maltose **is a reducing sugar** — it also shows mutarotation and forms an osazone. The structure drawn is right, but the sentence attached to it is wrong. **Statement I is false.**\n\n**Step 3 — lactose.** The $\\beta$-1,4 linkage ties C-1 of galactose to C-4 of glucose, so once again one anomeric centre — the glucose C-1 — stays free. Lactose **is a reducing sugar**. **Statement II is true.**\n\n**Step 4 — choose.** Statement I false, Statement II true — option **(4)**.\n\n**The sugar to contrast with.** Sucrose is the standard non-reducing disaccharide precisely because its linkage runs C-1 of glucose to C-2 of fructose — *both* anomeric carbons are consumed, neither ring can open, and so there is no free aldehyde to oxidise.",
+   "svg": "<svg viewBox=\"0 0 390 370\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Maltose: two glucose units joined alpha-1,4 with a free anomeric OH; lactose: galactose joined beta-1,4 to glucose, also with a free anomeric OH\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Maltose: two glucose units joined alpha-1,4 with a free anomeric OH; lactose: galactose joined beta-1,4 to glucose, also with a free anomeric OH</title><line x1=\"24\" y1=\"84\" x2=\"50\" y2=\"62\"/><line x1=\"50\" y1=\"62\" x2=\"101\" y2=\"62\"/><line x1=\"116.87\" y1=\"67.81\" x2=\"136\" y2=\"84\"/><line stroke-width=\"3\" x1=\"136\" y1=\"84\" x2=\"110\" y2=\"106\"/><line stroke-width=\"3\" x1=\"110\" y1=\"106\" x2=\"50\" y2=\"106\"/><line stroke-width=\"3\" x1=\"50\" y1=\"106\" x2=\"24\" y2=\"84\"/><text x=\"110\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"50\" y1=\"106\" x2=\"50\" y2=\"89\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"45\"/><text x=\"50\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"110\" y1=\"106\" x2=\"110\" y2=\"123\"/><text x=\"110\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"24\" y1=\"84\" x2=\"24\" y2=\"101\"/><text x=\"24\" y=\"110\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"80\" y=\"155\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">α-D-glucose</text><line x1=\"212\" y1=\"84\" x2=\"238\" y2=\"62\"/><line x1=\"238\" y1=\"62\" x2=\"289\" y2=\"62\"/><line x1=\"304.87\" y1=\"67.81\" x2=\"324\" y2=\"84\"/><line stroke-width=\"3\" x1=\"324\" y1=\"84\" x2=\"298\" y2=\"106\"/><line stroke-width=\"3\" x1=\"298\" y1=\"106\" x2=\"238\" y2=\"106\"/><line stroke-width=\"3\" x1=\"238\" y1=\"106\" x2=\"212\" y2=\"84\"/><text x=\"298\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"238\" y1=\"106\" x2=\"238\" y2=\"89\"/><text x=\"238\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"62\" x2=\"238\" y2=\"45\"/><text x=\"238\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"324\" y1=\"84\" x2=\"324\" y2=\"101\"/><text x=\"324\" y=\"110\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"298\" y1=\"106\" x2=\"298\" y2=\"123\"/><text x=\"298\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"268\" y=\"155\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">D-glucose (free C-1 OH)</text><line x1=\"24\" y1=\"270\" x2=\"50\" y2=\"248\"/><line x1=\"50\" y1=\"248\" x2=\"101\" y2=\"248\"/><line x1=\"116.87\" y1=\"253.81\" x2=\"136\" y2=\"270\"/><line stroke-width=\"3\" x1=\"136\" y1=\"270\" x2=\"110\" y2=\"292\"/><line stroke-width=\"3\" x1=\"110\" y1=\"292\" x2=\"50\" y2=\"292\"/><line stroke-width=\"3\" x1=\"50\" y1=\"292\" x2=\"24\" y2=\"270\"/><text x=\"110\" y=\"248\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"50\" y1=\"292\" x2=\"50\" y2=\"275\"/><text x=\"50\" y=\"266\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"24\" y1=\"270\" x2=\"24\" y2=\"253\"/><text x=\"24\" y=\"244\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"50\" y1=\"248\" x2=\"50\" y2=\"231\"/><text x=\"50\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"110\" y1=\"292\" x2=\"110\" y2=\"309\"/><text x=\"110\" y=\"318\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"80\" y=\"341\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">β-D-galactose</text><line x1=\"212\" y1=\"270\" x2=\"238\" y2=\"248\"/><line x1=\"238\" y1=\"248\" x2=\"289\" y2=\"248\"/><line x1=\"304.87\" y1=\"253.81\" x2=\"324\" y2=\"270\"/><line stroke-width=\"3\" x1=\"324\" y1=\"270\" x2=\"298\" y2=\"292\"/><line stroke-width=\"3\" x1=\"298\" y1=\"292\" x2=\"238\" y2=\"292\"/><line stroke-width=\"3\" x1=\"238\" y1=\"292\" x2=\"212\" y2=\"270\"/><text x=\"298\" y=\"248\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"238\" y1=\"292\" x2=\"238\" y2=\"275\"/><text x=\"238\" y=\"266\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"238\" y1=\"248\" x2=\"238\" y2=\"231\"/><text x=\"238\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><line x1=\"324\" y1=\"270\" x2=\"324\" y2=\"287\"/><text x=\"324\" y=\"296\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><line x1=\"298\" y1=\"292\" x2=\"298\" y2=\"309\"/><text x=\"298\" y=\"318\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"268\" y=\"341\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">D-glucose (free C-1 OH)</text><line x1=\"136\" y1=\"84\" x2=\"165\" y2=\"84\"/><line x1=\"183\" y1=\"84\" x2=\"212\" y2=\"84\"/><text x=\"174\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><line x1=\"136\" y1=\"270\" x2=\"165\" y2=\"270\"/><line x1=\"183\" y1=\"270\" x2=\"212\" y2=\"270\"/><text x=\"174\" y=\"270\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"195\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Statement I — maltose</text><text x=\"195\" y=\"202\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Statement II — lactose</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q69",
@@ -2083,22 +2088,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "one-letter-codes-and-essential-amino-acids",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the **LIST-I** with **LIST-II**.\n\n| | List-I — Name of amino acid | | List-II — One letter symbol / type |\n|---|---|---|---|\n| A. | Arginine | I. | D / Non-essential |\n| B. | Aspartic acid | II. | R / Essential |\n| C. | Lysine | III. | E / Non-essential |\n| D. | Glutamic acid | IV. | K / Essential |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-II, B-I, C-IV, D-III",
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-II, B-IV, C-I, D-III"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A-II, B-I, C-IV, D-III"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — assign the one-letter codes.** None of these four gets its own initial, which is exactly why the question uses them.\n\n- Arginine → $\\mathrm{R}$ (A is taken by alanine)\n- Lysine → $\\mathrm{K}$ (L is taken by leucine)\n- Aspartic acid → $\\mathrm{D}$ (\"aspar**D**ic\")\n- Glutamic acid → $\\mathrm{E}$ (\"glu**E**tamic\")\n\n**Step 2 — essential or non-essential.** An amino acid is *essential* if the body cannot make it and it must come from the diet.\n\n- The two **basic** side chains here, arginine and lysine, are **essential**.\n- The two **acidic** side chains, aspartic acid and glutamic acid, are **non-essential** — the body makes them readily by transamination of oxaloacetate and $\\alpha$-ketoglutarate.\n\n**Step 3 — pair them up.**\n\n| | amino acid | code / type | List-II entry |\n|---|---|---|---|\n| A | Arginine | R / Essential | II |\n| B | Aspartic acid | D / Non-essential | I |\n| C | Lysine | K / Essential | IV |\n| D | Glutamic acid | E / Non-essential | III |\n\n**Answer: A-II, B-I, C-IV, D-III — option (1).**\n\n**A shortcut through the options.** Both acidic acids must be non-essential, so B and D have to take entries I and III in some order. Only one option does that.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q70",

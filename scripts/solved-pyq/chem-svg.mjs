@@ -76,7 +76,121 @@ function parallel(a, b, toward, gap) {
   return line(a2, b2);
 }
 
+/** One <text> element, with the formula shorthand applied. */
+function txt(x, y, t, anchor = "middle", size = 13, italic = false) {
+  return (
+    `<text x="${n2(x)}" y="${n2(y)}" text-anchor="${anchor}" dominant-baseline="middle"` +
+    ` font-size="${size}"${italic ? ' font-style="italic"' : ""} fill="currentColor" stroke="none">` +
+    `${esc(formula(t))}</text>`
+  );
+}
+
+/** The <svg> wrapper every renderer in this module shares. */
+function wrap(spec, body, w, h) {
+  const title = spec.title ? `<title>${esc(spec.title)}</title>` : "";
+  const aria = spec.title ? ` role="img" aria-label="${esc(spec.title)}"` : "";
+  return (
+    `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg"${aria}` +
+    ` fill="none" stroke="currentColor" stroke-width="${spec.strokeWidth ?? 1.5}" stroke-linecap="round">` +
+    `${title}${body.join("")}</svg>`
+  );
+}
+
+/**
+ * A Fischer projection: a vertical backbone with a horizontal cross at every stereocentre.
+ *
+ *   { "kind": "fischer", "top": "CHO", "bottom": "CH2OH",
+ *     "rows": [["HO", "H"], ["H", "OH"]], "caption": "D-threose" }
+ */
+function renderFischer(spec) {
+  const rows = spec.rows ?? [];
+  const arm = spec.arm ?? 36;
+  const gap = spec.gap ?? 34;
+  const labelRoom = spec.labelRoom ?? 34;
+  const cx = arm + labelRoom;
+  const firstY = 36;
+  const lastY = firstY + Math.max(rows.length - 1, 0) * gap;
+  const topY = firstY - 24;
+  const botY = lastY + 26;
+
+  const out = [line([cx, topY + 9], [cx, botY - 9])];
+  rows.forEach((r, i) => {
+    const y = firstY + i * gap;
+    out.push(line([cx - arm, y], [cx + arm, y]));
+    out.push(txt(cx - arm - 5, y, r[0] ?? "", "end"));
+    out.push(txt(cx + arm + 5, y, r[1] ?? "", "start"));
+  });
+  out.push(txt(cx, topY, spec.top ?? "", "middle"));
+  out.push(txt(cx, botY, spec.bottom ?? "", "middle"));
+
+  let h = botY + 16;
+  if (spec.caption) { out.push(txt(cx, h + 2, spec.caption, "middle", 12, true)); h += 18; }
+  return wrap(spec, out, spec.w ?? cx * 2, spec.h ?? h);
+}
+
+/* A Haworth pyranose ring, as the standard flattened hexagon with the ring oxygen at the back
+ * right and C1 at the right-hand corner. Offsets are from the ring's own top-left anchor. */
+const HAWORTH = { C4: [0, 22], C5: [26, 0], O: [86, 0], C1: [112, 22], C2: [86, 44], C3: [26, 44] };
+const haworthAt = (ring, name) => [ring.x + HAWORTH[name][0], ring.y + HAWORTH[name][1]];
+
+/**
+ * One or more Haworth rings, optionally joined by a glycosidic oxygen bridge.
+ *
+ *   { "kind": "haworth",
+ *     "rings": [{ "x": 20, "y": 48, "caption": "α-D-glucose",
+ *                 "up": { "C1": "OH", "C5": "CH2OH" }, "down": { "C2": "OH" } }],
+ *     "links": [{ "from": "r0.C1", "to": "r1.C4", "label": "O" }] }
+ */
+function renderHaworth(spec) {
+  const rings = spec.rings ?? [];
+  const stub = spec.stub ?? 17;
+  const out = [];
+
+  for (const ring of rings) {
+    const p = (n) => haworthAt(ring, n);
+    // Ring oxygen carries a label, so the two bonds meeting it stop short of the letter.
+    out.push(line(...trimmed(p("C4"), p("C5"), 0, 0)));
+    out.push(line(...trimmed(p("C5"), p("O"), 0, 9)));
+    out.push(line(...trimmed(p("O"), p("C1"), 9, 0)));
+    // The three front bonds of a Haworth ring are drawn heavier to carry the perspective.
+    for (const [a, b] of [["C1", "C2"], ["C2", "C3"], ["C3", "C4"]])
+      out.push(line(p(a), p(b)).replace("<line", '<line stroke-width="3"'));
+    out.push(txt(...p("O"), ring.o ?? "O"));
+
+    for (const [name, text] of Object.entries(ring.up ?? {})) {
+      const [x, y] = p(name);
+      out.push(line([x, y], [x, y - stub]));
+      out.push(txt(x, y - stub - 9, text));
+    }
+    for (const [name, text] of Object.entries(ring.down ?? {})) {
+      const [x, y] = p(name);
+      out.push(line([x, y], [x, y + stub]));
+      out.push(txt(x, y + stub + 9, text));
+    }
+    if (ring.caption) out.push(txt(ring.x + 56, ring.y + 44 + stub + 32, ring.caption, "middle", 12, true));
+  }
+
+  const point = (ref) => {
+    if (Array.isArray(ref)) return ref;
+    const m = /^r(\d+)\.(\w+)$/.exec(String(ref));
+    if (!m || !rings[Number(m[1])] || !HAWORTH[m[2]]) throw new Error(`chem-svg: bad haworth ref "${ref}"`);
+    return haworthAt(rings[Number(m[1])], m[2]);
+  };
+  for (const link of spec.links ?? []) {
+    const a = point(link.from), b = point(link.to);
+    const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    out.push(line(...trimmed(a, mid, 0, 9)));
+    out.push(line(...trimmed(mid, b, 9, 0)));
+    out.push(txt(mid[0], mid[1], link.label ?? "O"));
+  }
+  for (const t of spec.texts ?? []) out.push(txt(t.x, t.y, t.text, t.anchor ?? "middle", t.size ?? 13, !!t.italic));
+
+  return wrap(spec, out, spec.w, spec.h);
+}
+
 export function renderSpec(spec) {
+  if (spec.kind === "fischer") return renderFischer(spec);
+  if (spec.kind === "haworth") return renderHaworth(spec);
   const rings = spec.rings ?? [];
   const labels = spec.labels ?? [];
   const gap = spec.bondGap ?? 3.2;

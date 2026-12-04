@@ -1,0 +1,176 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.biomolecules",
+ "chapterSlug": "biomolecules",
+ "chapterFullSlug": "che-biomolecules",
+ "chapterName": "Biomolecules",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.biomolecules.amino-acids",
+ "subtopicSlug": "amino-acids",
+ "subtopicName": "Amino acids and their side chains",
+ "patterns": [
+  {
+   "id": "one-letter-codes-and-essential-amino-acids",
+   "name": "One-letter codes and essential amino acids",
+   "approach_note": "The codes that are not simply the first letter are the ones tested: $\\mathrm{R}$ = a**r**ginine, $\\mathrm{K}$ = lysine, $\\mathrm{D}$ = aspartic acid, $\\mathrm{E}$ = glutamic acid, $\\mathrm{Q}$ = glutamine, $\\mathrm{N}$ = asparagine, $\\mathrm{W}$ = tryptophan, $\\mathrm{Y}$ = tyrosine, $\\mathrm{F}$ = phenylalanine. The two acidic ones (D, E) are non-essential; the two basic ones (R, K) are essential.",
+   "count": 1
+  },
+  {
+   "id": "side-chain-functional-group-tests",
+   "name": "Tests for the side-chain functional group",
+   "approach_note": "Ignore the $\\mathrm{-NH_2}$ and $\\mathrm{-COOH}$ that every amino acid shares and look only at the **side chain**. A phenol side chain (tyrosine) answers to neutral $\\mathrm{FeCl_3}$, an alcohol side chain (serine, threonine) to ceric ammonium nitrate, a free amine side chain (lysine) to Hinsberg's reagent, and an amide side chain (glutamine, asparagine) to Hofmann bromamide degradation.",
+   "count": 2
+  },
+  {
+   "id": "amino-acid-derived-hormones",
+   "name": "Hormones derived from an amino acid",
+   "approach_note": "Only a few hormones are single modified amino acids. Thyroxine ($\\mathrm{T_4}$) is iodinated **tyrosine**; adrenaline and dopamine also come from tyrosine; serotonin and melatonin from tryptophan. Insulin, by contrast, is a two-chain polypeptide and is not a derivative of any one residue.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "amino-acid-derived-hormones",
+   "format": "single",
+   "question": "Identify the correct pair having amino acid $(A)$ and the hormone $(B)$ that is an iodinated derivative of the amino acid $(A)$.\n\n(T and Y represent the one-letter code for amino acids.)",
+   "options": [
+    "A = T, B = Insulin",
+    "A = T, B = Thyroxine",
+    "A = Y, B = Thyroxine",
+    "A = Y, B = Insulin"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A = Y, B = Thyroxine"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — settle the hormone first.** Of the two hormones offered, only one contains iodine at all. **Thyroxine** ($\\mathrm{T_4}$) is the thyroid hormone built around four iodine atoms. **Insulin** is a polypeptide of 51 residues in two chains joined by disulphide bridges and contains no iodine, so it cannot be \"an iodinated derivative of an amino acid\". That rules out options (1) and (4).\n\n**Step 2 — settle the amino acid.** Thyroxine is made in the thyroid gland by iodinating the **phenolic ring of tyrosine** and then coupling two such units:\n\n$$\\text{tyrosine} \\xrightarrow{\\ \\mathrm{I_2}\\ } \\text{mono- and di-iodotyrosine} \\longrightarrow \\text{thyroxine }(\\mathrm{T_4})$$\n\nThe phenol $\\mathrm{-OH}$ is what activates the ring towards iodination in the first place.\n\n**Step 3 — get the one-letter code right.** This is the whole trap of the question:\n\n- $\\mathrm{T}$ = **threonine**\n- $\\mathrm{Y}$ = **tyrosine**\n\nTyrosine cannot be T, because threonine already holds that letter; tyrosine takes **Y**.\n\n**Answer: A = Y, B = Thyroxine — option (3).**\n\n**Why only tyrosine works.** Iodination here is electrophilic aromatic substitution, which needs an activated benzene ring. Threonine's side chain is $\\mathrm{-CH(OH)CH_3}$ — no ring at all.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "one-letter-codes-and-essential-amino-acids",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**.\n\n| | List-I — Name of amino acid | | List-II — One letter symbol / type |\n|---|---|---|---|\n| A. | Arginine | I. | D / Non-essential |\n| B. | Aspartic acid | II. | R / Essential |\n| C. | Lysine | III. | E / Non-essential |\n| D. | Glutamic acid | IV. | K / Essential |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-II, B-I, C-IV, D-III",
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-II, B-IV, C-I, D-III"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A-II, B-I, C-IV, D-III"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — assign the one-letter codes.** None of these four gets its own initial, which is exactly why the question uses them.\n\n- Arginine → $\\mathrm{R}$ (A is taken by alanine)\n- Lysine → $\\mathrm{K}$ (L is taken by leucine)\n- Aspartic acid → $\\mathrm{D}$ (\"aspar**D**ic\")\n- Glutamic acid → $\\mathrm{E}$ (\"glu**E**tamic\")\n\n**Step 2 — essential or non-essential.** An amino acid is *essential* if the body cannot make it and it must come from the diet.\n\n- The two **basic** side chains here, arginine and lysine, are **essential**.\n- The two **acidic** side chains, aspartic acid and glutamic acid, are **non-essential** — the body makes them readily by transamination of oxaloacetate and $\\alpha$-ketoglutarate.\n\n**Step 3 — pair them up.**\n\n| | amino acid | code / type | List-II entry |\n|---|---|---|---|\n| A | Arginine | R / Essential | II |\n| B | Aspartic acid | D / Non-essential | I |\n| C | Lysine | K / Essential | IV |\n| D | Glutamic acid | E / Non-essential | III |\n\n**Answer: A-II, B-I, C-IV, D-III — option (1).**\n\n**A shortcut through the options.** Both acidic acids must be non-essential, so B and D have to take entries I and III in some order. Only one option does that.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "side-chain-functional-group-tests",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**.\n\n| | List-I — Amino acid | | List-II — Positive reaction / test for the functional group present in the side chain |\n|---|---|---|---|\n| A. | Glutamine | I. | Hinsberg's test |\n| B. | Lysine | II. | Neutral $\\mathrm{FeCl_3}$ test |\n| C. | Tyrosine | III. | Ceric ammonium nitrate test |\n| D. | Serine | IV. | Hofmann bromamide degradation |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-IV, B-II, C-I, D-III",
+    "A-IV, B-I, C-II, D-III",
+    "A-III, B-II, C-I, D-IV",
+    "A-IV, B-I, C-III, D-II"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "A-IV, B-I, C-II, D-III"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write down only the side chain of each.** The $\\mathrm{-NH_2}$ and $\\mathrm{-COOH}$ on the $\\alpha$-carbon are common to all four and are deliberately irrelevant here.\n\n| | amino acid | side chain | functional group |\n|---|---|---|---|\n| A | Glutamine | $\\mathrm{-CH_2CH_2CONH_2}$ | primary **amide** |\n| B | Lysine | $\\mathrm{-(CH_2)_4NH_2}$ | primary **amine** |\n| C | Tyrosine | $\\mathrm{-CH_2C_6H_4OH}$ | **phenol** |\n| D | Serine | $\\mathrm{-CH_2OH}$ | primary **alcohol** |\n\n**Step 2 — pair each group with its reagent.**\n\n**A — Hofmann bromamide degradation (IV).** $\\mathrm{Br_2}$ with alkali converts a primary **amide** to an amine with one carbon fewer. It needs $\\mathrm{-CONH_2}$, which only glutamine has.\n\n**B — Hinsberg's test (I).** Benzenesulphonyl chloride reacts with a free primary **amine**; lysine's $\\varepsilon$-amino group answers.\n\n**C — Neutral $\\mathrm{FeCl_3}$ (II).** A violet colour is the classic test for a **phenol**, and tyrosine is the only amino acid of the twenty with a phenolic $\\mathrm{-OH}$.\n\n**D — Ceric ammonium nitrate (III).** The yellow solution turns red with an **alcohol**; serine's $\\mathrm{-CH_2OH}$ gives the test.\n\n**Answer: A-IV, B-I, C-II, D-III — option (2).**\n\n**The fastest way in.** Tyrosine is the only phenol among the twenty standard amino acids, so C–II is forced; that single assignment leaves only one option intact.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "side-chain-functional-group-tests",
+   "format": "single",
+   "question": "Which of the following amino acids will give a violet coloured complex with neutral ferric chloride solution?",
+   "options": [
+    "Threonine",
+    "Serine",
+    "Tyrosine",
+    "Cysteine"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Tyrosine"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — recall what the test detects.** Neutral $\\mathrm{FeCl_3}$ gives an intense violet colour **only with a phenol**. The phenoxide ion coordinates to $\\mathrm{Fe^{3+}}$ and the resulting complex absorbs in the visible region:\n\n$$6\\,\\mathrm{C_6H_5OH + Fe^{3+} \\longrightarrow [Fe(OC_6H_5)_6]^{3-} + 6H^+}$$\n\nAn ordinary alcohol gives nothing — it is far too weak an acid to form the phenoxide-type ligand.\n\n**Step 2 — look at each side chain.**\n\n| amino acid | side chain | group |\n|---|---|---|\n| Threonine | $\\mathrm{-CH(OH)CH_3}$ | secondary alcohol |\n| Serine | $\\mathrm{-CH_2OH}$ | primary alcohol |\n| **Tyrosine** | $\\mathrm{-CH_2{-}C_6H_4{-}OH}$ | **phenol** |\n| Cysteine | $\\mathrm{-CH_2SH}$ | thiol |\n\n**Step 3 — only one carries an $\\mathrm{-OH}$ on a benzene ring.** That is **tyrosine**, option **(3)**.\n\n**Why the others are there.** Threonine and serine both have $\\mathrm{-OH}$ groups, and the question counts on candidates stopping at the hydroxyl without asking what it is attached to. Cysteine's $\\mathrm{-SH}$ answers to the lead acetate test instead, giving a black precipitate of $\\mathrm{PbS}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -2069,22 +2069,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "amino-acid-derived-hormones",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the correct pair having amino acid $(A)$ and the hormone $(B)$ that is an iodinated derivative of the amino acid $(A)$.\n\n(T and Y represent the one-letter code for amino acids.)",
+   "options": [
+    "A = T, B = Insulin",
+    "A = T, B = Thyroxine",
+    "A = Y, B = Thyroxine",
+    "A = Y, B = Insulin"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A = Y, B = Thyroxine"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — settle the hormone first.** Of the two hormones offered, only one contains iodine at all. **Thyroxine** ($\\mathrm{T_4}$) is the thyroid hormone built around four iodine atoms. **Insulin** is a polypeptide of 51 residues in two chains joined by disulphide bridges and contains no iodine, so it cannot be \"an iodinated derivative of an amino acid\". That rules out options (1) and (4).\n\n**Step 2 — settle the amino acid.** Thyroxine is made in the thyroid gland by iodinating the **phenolic ring of tyrosine** and then coupling two such units:\n\n$$\\text{tyrosine} \\xrightarrow{\\ \\mathrm{I_2}\\ } \\text{mono- and di-iodotyrosine} \\longrightarrow \\text{thyroxine }(\\mathrm{T_4})$$\n\nThe phenol $\\mathrm{-OH}$ is what activates the ring towards iodination in the first place.\n\n**Step 3 — get the one-letter code right.** This is the whole trap of the question:\n\n- $\\mathrm{T}$ = **threonine**\n- $\\mathrm{Y}$ = **tyrosine**\n\nTyrosine cannot be T, because threonine already holds that letter; tyrosine takes **Y**.\n\n**Answer: A = Y, B = Thyroxine — option (3).**\n\n**Why only tyrosine works.** Iodination here is electrophilic aromatic substitution, which needs an activated benzene ring. Threonine's side chain is $\\mathrm{-CH(OH)CH_3}$ — no ring at all.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q70",
