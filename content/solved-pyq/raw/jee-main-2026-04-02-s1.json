@@ -667,11 +667,11 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.domain-and-range",
+   "pattern_id": "domain-of-a-logarithmic-radical",
    "format": "numerical",
-   "question": "",
+   "question": "If the domain of the function $f(x) = \\sqrt{\\log_{(0.6)}\\left(\\left|\\dfrac{2x-5}{x^{2}-4}\\right|\\right)}$ is $(-\\infty, a] \\cup \\{b\\} \\cup [c, d) \\cup (e, \\infty)$, then the value of $a+b+c+d+e$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -679,10 +679,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — turn the two conditions into one inequality.**\n\nWrite $u = \\left|\\dfrac{2x-5}{x^{2}-4}\\right|$. The square root needs $\\log_{0.6} u \\ge 0$, and the logarithm needs $u > 0$.\n\nThe base $0.6$ is **less than 1**, so $\\log_{0.6}$ is decreasing and\n\n$$\\log_{0.6} u \\ge 0 \\;\\Longleftrightarrow\\; u \\le 0.6^{0} = 1$$\n\nCombining:\n\n$$0 < \\left|\\frac{2x-5}{x^{2}-4}\\right| \\le 1$$\n\n**Step 2 — solve $|2x-5| \\le |x^{2}-4|$.**\n\nBoth sides are non-negative, so square and factor as a difference of squares:\n\n$$(x^{2}-4)^{2} - (2x-5)^{2} \\ge 0$$\n\n$$\\left[(x^{2}-4)-(2x-5)\\right]\\left[(x^{2}-4)+(2x-5)\\right] \\ge 0$$\n\n$$\\left(x^{2}-2x+1\\right)\\left(x^{2}+2x-9\\right) \\ge 0$$\n\n$$(x-1)^{2}\\left(x^{2}+2x-9\\right) \\ge 0$$\n\nSince $(x-1)^{2} \\ge 0$, the product is non-negative exactly when $x^{2}+2x-9 \\ge 0$, **or** when $(x-1)^{2}=0$, i.e. $x=1$.\n\n$$x^{2}+2x-9 = 0 \\;\\Longrightarrow\\; x = -1 \\pm \\sqrt{10}$$\n\nso $x^{2}+2x-9 \\ge 0$ for $x \\le -1-\\sqrt{10}$ or $x \\ge -1+\\sqrt{10}$.\n\n**Step 3 — remove the points where the expression is undefined or zero.**\n\n- $x^{2}-4 = 0$ at $x = \\pm 2$. Neither lies in the set found above ($-1-\\sqrt{10} \\approx -4.16$ and $-1+\\sqrt{10} \\approx 2.16$), so nothing to remove.\n- $2x-5 = 0$ at $x = \\tfrac52 = 2.5$, which **does** lie in $[-1+\\sqrt{10}, \\infty)$. There $u=0$ and $\\log_{0.6} 0$ is undefined, so $x = \\tfrac52$ must be excluded.\n\n**Step 4 — write the domain.**\n\n$$\\left(-\\infty,\\ -1-\\sqrt{10}\\right] \\cup \\{1\\} \\cup \\left[-1+\\sqrt{10},\\ \\tfrac52\\right) \\cup \\left(\\tfrac52,\\ \\infty\\right)$$\n\nMatching the given shape: $a = -1-\\sqrt{10}$, $b = 1$, $c = -1+\\sqrt{10}$, $d = \\tfrac52$, $e = \\tfrac52$.\n\n**Step 5 — add.**\n\nThe two surds cancel:\n\n$$a+c = (-1-\\sqrt{10}) + (-1+\\sqrt{10}) = -2$$\n\n$$a+b+c+d+e = -2 + 1 + \\tfrac52 + \\tfrac52 = -2 + 1 + 5 = 4$$\n\n**Answer: 4.**\n\n**What the isolated $\\{b\\}$ is telling you.** The lone point in the stated form is a strong hint that a *squared* factor appears — a repeated root makes the product zero without the sign changing, giving exactly one isolated solution. Spotting $(x-1)^{2}$ in the factorisation confirms it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q22",

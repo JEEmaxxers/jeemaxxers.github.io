@@ -1045,6 +1045,52 @@
    "approach_note": "A product of consecutive integers in a denominator, or a quartic that factors into two quadratics, means the term is a difference of two similar pieces. Write it that way and almost everything cancels: only the first piece and the last survive, so the sum of ten terms costs no more than the sum of two."
   }
  ],
+ "mat.sets-relations-functions.domain-and-range": [
+  {
+   "id": "domain-with-greatest-integer-inside",
+   "name": "Domain when a greatest-integer term sits inside",
+   "approach_note": "Split the real line by the value of $[x]$. On each unit interval $[n, n+1)$ the bracket is the constant $n$, so the condition becomes an ordinary inequality in $x$; intersect it with that interval and take the union of the pieces that survive."
+  },
+  {
+   "id": "domain-of-a-logarithmic-radical",
+   "name": "Domain of a root of a logarithm",
+   "approach_note": "Two conditions stack: the log's argument must be strictly positive, and the log itself must be $\\ge 0$ for the square root. With a base below $1$ the second condition **reverses** — $\\log_b u \\ge 0$ becomes $0 < u \\le 1$."
+  }
+ ],
+ "mat.sets-relations-functions.relations": [
+  {
+   "id": "counting-elements-of-a-relation",
+   "name": "Counting the elements of a relation",
+   "approach_note": "Look first for a way to split the condition into independent parts — if one coordinate's constraint never touches the other's, multiply the two counts instead of listing all pairs. Otherwise tabulate the few possible values and count by hand."
+  },
+  {
+   "id": "checking-equivalence-properties",
+   "name": "Testing reflexive, symmetric and transitive",
+   "approach_note": "Reflexivity and symmetry usually fall out of the algebra in one line. Transitivity is the one that fails, so hunt for a counterexample straight away — a zero, a boundary case, or the element that makes the defining expression hit its limiting value."
+  },
+  {
+   "id": "making-a-relation-transitive",
+   "name": "Completing a relation to a transitive one",
+   "approach_note": "Work out which pairs the transitive closure is *forced* to contain — usually a full product set over the elements that actually appear — then subtract what is already there. Check that the closure really is transitive before subtracting."
+  }
+ ],
+ "mat.sets-relations-functions.types-of-functions": [
+  {
+   "id": "one-one-and-onto-for-a-rational-function",
+   "name": "Is a rational function one-one or onto?",
+   "approach_note": "Set $y = f(x)$, clear the denominator and treat it as a quadratic in $x$; the discriminant condition hands you the exact range, which settles ontoness. For injectivity, equal limits at $+\\infty$ and $-\\infty$ are already enough to rule it out."
+  },
+  {
+   "id": "inverse-function-equations",
+   "name": "Equations involving a function and its inverse",
+   "approach_note": "For a strictly increasing $f$, $f(x) = f^{-1}(x)$ reduces to the much easier $f(x) = x$. When the argument is shifted, as in $f(x) = f^{-1}(x+c)$, apply $f$ to both sides instead and solve $f(f(x)) = x + c$."
+  },
+  {
+   "id": "functional-equations",
+   "name": "Finding the function from a functional equation",
+   "approach_note": "Substitute the value that kills the most terms — usually $x = 0$ — to get a closed formula for $f$ in one step. Then put that formula back into the original equation and compare coefficients to pin down any remaining parameter."
+  }
+ ],
  "phy.atoms-nuclei.bohr-model": [
   {
    "id": "quantised-quantity-to-n",

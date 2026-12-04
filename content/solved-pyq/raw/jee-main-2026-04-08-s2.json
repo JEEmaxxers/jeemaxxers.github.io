@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "checking-equivalence-properties",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the relation $R$ on the set $\\{-2,-1,0,1,2\\}$ defined by $(a,b) \\in R$ if and only if $1+ab > 0$. Then, among the statements :\n\nI. The number of elements in $R$ is 17\n\nII. $R$ is an equivalence relation",
+   "options": [
+    "Only I is true",
+    "Only II is true",
+    "Both I and II are true",
+    "Neither I nor II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Only I is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Statement I: count $R$.**\n\nThere are $5 \\times 5 = 25$ ordered pairs in all. It is quicker to count the ones that **fail**, i.e. $1+ab \\le 0$, which means $ab \\le -1$.\n\nSince the elements are integers, $ab \\le -1$ just means $a$ and $b$ have opposite signs and neither is zero:\n\n| $a$ | values of $b$ with $ab \\le -1$ | count |\n|---|---|---|\n| $-2$ | $1, 2$ | 2 |\n| $-1$ | $1, 2$ | 2 |\n| $0$ | — | 0 |\n| $1$ | $-2, -1$ | 2 |\n| $2$ | $-2, -1$ | 2 |\n\n$$\\text{failures} = 8 \\;\\Longrightarrow\\; |R| = 25 - 8 = 17$$\n\n**Statement I is TRUE.**\n\n**Step 2 — Statement II: is $R$ an equivalence relation?**\n\n- **Reflexive:** $1 + a\\cdot a = 1+a^{2} > 0$ for every $a$. ✓\n- **Symmetric:** $ab = ba$, so the condition is unchanged on swapping. ✓\n- **Transitive:** try to break it. Zero is the natural place to look, because $1+0 = 1 > 0$ pairs $0$ with *everything*:\n\n$$(1,0) \\in R \\;(1+0>0), \\qquad (0,-1) \\in R \\;(1+0>0), \\qquad \\text{but } (1,-1): \\; 1+(1)(-1) = 0 \\not> 0$$\n\n  So $(1,-1) \\notin R$ and transitivity **fails**. ✗\n\n**Statement II is FALSE.**\n\n**Answer: option 1 — Only I is true.**\n\n**Why $0$ is the right place to look.** An element related to everything is a transitivity hazard: it chains any two elements together, so the relation can only be transitive if it is already the full relation. Here $0$ plays that role, and $1$ and $-1$ are the pair it wrongly chains — note the product is exactly $-1$, sitting precisely on the boundary of the strict inequality.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q02",

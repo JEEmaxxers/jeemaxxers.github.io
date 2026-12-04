@@ -1,0 +1,133 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sets-relations-functions",
+ "chapterSlug": "sets-relations-functions",
+ "chapterFullSlug": "mat-sets-relations-functions",
+ "chapterName": "Sets, Relations & Functions",
+ "unit": "Algebra",
+ "subtopic": "mat.sets-relations-functions.domain-and-range",
+ "subtopicSlug": "domain-and-range",
+ "subtopicName": "Domain and range",
+ "patterns": [
+  {
+   "id": "domain-with-greatest-integer-inside",
+   "name": "Domain when a greatest-integer term sits inside",
+   "approach_note": "Split the real line by the value of $[x]$. On each unit interval $[n, n+1)$ the bracket is the constant $n$, so the condition becomes an ordinary inequality in $x$; intersect it with that interval and take the union of the pieces that survive.",
+   "count": 2
+  },
+  {
+   "id": "domain-of-a-logarithmic-radical",
+   "name": "Domain of a root of a logarithm",
+   "approach_note": "Two conditions stack: the log's argument must be strictly positive, and the log itself must be $\\ge 0$ for the square root. With a base below $1$ the second condition **reverses** — $\\log_b u \\ge 0$ becomes $0 < u \\le 1$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.domain-and-range",
+   "pattern_id": "domain-of-a-logarithmic-radical",
+   "format": "numerical",
+   "question": "If the domain of the function $f(x) = \\sqrt{\\log_{(0.6)}\\left(\\left|\\dfrac{2x-5}{x^{2}-4}\\right|\\right)}$ is $(-\\infty, a] \\cup \\{b\\} \\cup [c, d) \\cup (e, \\infty)$, then the value of $a+b+c+d+e$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — turn the two conditions into one inequality.**\n\nWrite $u = \\left|\\dfrac{2x-5}{x^{2}-4}\\right|$. The square root needs $\\log_{0.6} u \\ge 0$, and the logarithm needs $u > 0$.\n\nThe base $0.6$ is **less than 1**, so $\\log_{0.6}$ is decreasing and\n\n$$\\log_{0.6} u \\ge 0 \\;\\Longleftrightarrow\\; u \\le 0.6^{0} = 1$$\n\nCombining:\n\n$$0 < \\left|\\frac{2x-5}{x^{2}-4}\\right| \\le 1$$\n\n**Step 2 — solve $|2x-5| \\le |x^{2}-4|$.**\n\nBoth sides are non-negative, so square and factor as a difference of squares:\n\n$$(x^{2}-4)^{2} - (2x-5)^{2} \\ge 0$$\n\n$$\\left[(x^{2}-4)-(2x-5)\\right]\\left[(x^{2}-4)+(2x-5)\\right] \\ge 0$$\n\n$$\\left(x^{2}-2x+1\\right)\\left(x^{2}+2x-9\\right) \\ge 0$$\n\n$$(x-1)^{2}\\left(x^{2}+2x-9\\right) \\ge 0$$\n\nSince $(x-1)^{2} \\ge 0$, the product is non-negative exactly when $x^{2}+2x-9 \\ge 0$, **or** when $(x-1)^{2}=0$, i.e. $x=1$.\n\n$$x^{2}+2x-9 = 0 \\;\\Longrightarrow\\; x = -1 \\pm \\sqrt{10}$$\n\nso $x^{2}+2x-9 \\ge 0$ for $x \\le -1-\\sqrt{10}$ or $x \\ge -1+\\sqrt{10}$.\n\n**Step 3 — remove the points where the expression is undefined or zero.**\n\n- $x^{2}-4 = 0$ at $x = \\pm 2$. Neither lies in the set found above ($-1-\\sqrt{10} \\approx -4.16$ and $-1+\\sqrt{10} \\approx 2.16$), so nothing to remove.\n- $2x-5 = 0$ at $x = \\tfrac52 = 2.5$, which **does** lie in $[-1+\\sqrt{10}, \\infty)$. There $u=0$ and $\\log_{0.6} 0$ is undefined, so $x = \\tfrac52$ must be excluded.\n\n**Step 4 — write the domain.**\n\n$$\\left(-\\infty,\\ -1-\\sqrt{10}\\right] \\cup \\{1\\} \\cup \\left[-1+\\sqrt{10},\\ \\tfrac52\\right) \\cup \\left(\\tfrac52,\\ \\infty\\right)$$\n\nMatching the given shape: $a = -1-\\sqrt{10}$, $b = 1$, $c = -1+\\sqrt{10}$, $d = \\tfrac52$, $e = \\tfrac52$.\n\n**Step 5 — add.**\n\nThe two surds cancel:\n\n$$a+c = (-1-\\sqrt{10}) + (-1+\\sqrt{10}) = -2$$\n\n$$a+b+c+d+e = -2 + 1 + \\tfrac52 + \\tfrac52 = -2 + 1 + 5 = 4$$\n\n**Answer: 4.**\n\n**What the isolated $\\{b\\}$ is telling you.** The lone point in the stated form is a strong hint that a *squared* factor appears — a repeated root makes the product zero without the sign changing, giving exactly one isolated solution. Spotting $(x-1)^{2}$ in the factorisation confirms it.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.domain-and-range",
+   "pattern_id": "domain-with-greatest-integer-inside",
+   "format": "single",
+   "question": "Let $[\\,\\cdot\\,]$ denote the greatest integer function. If the domain of the function $f(x) = \\cos^{-1}\\left(\\dfrac{4x+2[x]}{3}\\right)$ is $[\\alpha, \\beta]$, then $12(\\alpha+\\beta)$ is equal to:",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "4"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write the condition.**\n\n$\\cos^{-1} t$ needs $-1 \\le t \\le 1$, so\n\n$$-1 \\le \\frac{4x+2[x]}{3} \\le 1 \\quad\\Longleftrightarrow\\quad -3 \\le 4x + 2[x] \\le 3$$\n\n**Step 2 — split by the value of $[x]$.**\n\nOn each interval $[n, n+1)$ the bracket is the constant $n$, so the condition becomes $-3 \\le 4x + 2n \\le 3$, i.e.\n\n$$\\frac{-3-2n}{4} \\le x \\le \\frac{3-2n}{4}$$\n\nNow intersect with $[n, n+1)$ for each $n$.\n\n| $n = [x]$ | $x$ ranges over | condition gives | intersection |\n|---|---|---|---|\n| $-2$ | $[-2,-1)$ | $\\tfrac14 \\le x \\le \\tfrac74$ | empty |\n| $-1$ | $[-1,0)$ | $-\\tfrac14 \\le x \\le \\tfrac54$ | $\\left[-\\tfrac14,\\,0\\right)$ |\n| $0$ | $[0,1)$ | $-\\tfrac34 \\le x \\le \\tfrac34$ | $\\left[0,\\,\\tfrac34\\right]$ |\n| $1$ | $[1,2)$ | $-\\tfrac54 \\le x \\le \\tfrac14$ | empty |\n\nEvery other $n$ pushes the allowed window further away from $[n,n+1)$, so nothing else survives.\n\n**Step 3 — take the union.**\n\n$$\\left[-\\tfrac14,\\,0\\right) \\cup \\left[0,\\,\\tfrac34\\right] = \\left[-\\tfrac14,\\ \\tfrac34\\right]$$\n\nSo $\\alpha = -\\tfrac14$, $\\beta = \\tfrac34$.\n\n**Step 4 — compute.**\n\n$$12(\\alpha+\\beta) = 12\\left(-\\tfrac14 + \\tfrac34\\right) = 12 \\cdot \\tfrac12 = 6$$\n\n**Answer: option 1 — 6.**\n\n**Why the two pieces join up.** The $n=-1$ piece ends at $0$ (excluded) and the $n=0$ piece starts at $0$ (included), so the union is a single closed interval. That is exactly what the question's $[\\alpha,\\beta]$ notation promised, and it is a useful check that no piece has been missed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.domain-and-range",
+   "pattern_id": "domain-with-greatest-integer-inside",
+   "format": "single",
+   "question": "Let $[\\,\\cdot\\,]$ denote the greatest integer function. If the domain of the function $f(x) = \\sin^{-1}\\left(\\dfrac{x+[x]}{3}\\right)$ is $[\\alpha, \\beta)$, then $\\alpha^{2}+\\beta^{2}$ is equal to:",
+   "options": [
+    "2",
+    "5",
+    "10",
+    "13"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — write the condition.**\n\n$\\sin^{-1} t$ needs $-1 \\le t \\le 1$, so\n\n$$-3 \\le x + [x] \\le 3$$\n\n**Step 2 — go interval by interval.**\n\nOn $[n, n+1)$ we have $[x] = n$, so the condition reads $-3-n \\le x \\le 3-n$.\n\n| $n = [x]$ | $x$ in | condition | intersection |\n|---|---|---|---|\n| $-2$ | $[-2,-1)$ | $-1 \\le x \\le 5$ | empty |\n| $-1$ | $[-1,0)$ | $-2 \\le x \\le 4$ | $[-1, 0)$ — all of it |\n| $0$ | $[0,1)$ | $-3 \\le x \\le 3$ | $[0,1)$ — all of it |\n| $1$ | $[1,2)$ | $-4 \\le x \\le 2$ | $[1,2)$ — all of it |\n| $2$ | $[2,3)$ | $-5 \\le x \\le 1$ | empty |\n\nFor $n \\le -2$ the lower bound $-3-n$ is already above $n+1$, and for $n \\ge 2$ the upper bound $3-n$ is below $n$, so nothing else contributes.\n\n**Step 3 — union.**\n\n$$[-1,0) \\cup [0,1) \\cup [1,2) = [-1,\\ 2)$$\n\nso $\\alpha = -1$ and $\\beta = 2$.\n\n**Step 4 — compute.**\n\n$$\\alpha^{2}+\\beta^{2} = 1 + 4 = 5$$\n\n**Answer: option 2 — 5.**\n\n**A quick sanity check.** On $[n, n+1)$ the quantity $x+[x]$ runs over $[2n,\\ 2n+1)$, so the whole interval is admissible precisely when $[2n, 2n+1) \\subseteq [-3,3]$ — true for $n = -1, 0, 1$ and false otherwise. That reads off the answer in one line.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

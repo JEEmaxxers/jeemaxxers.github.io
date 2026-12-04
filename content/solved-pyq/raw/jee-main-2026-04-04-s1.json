@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.domain-and-range",
+   "pattern_id": "domain-with-greatest-integer-inside",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $[\\,\\cdot\\,]$ denote the greatest integer function. If the domain of the function $f(x) = \\cos^{-1}\\left(\\dfrac{4x+2[x]}{3}\\right)$ is $[\\alpha, \\beta]$, then $12(\\alpha+\\beta)$ is equal to:",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "4"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — write the condition.**\n\n$\\cos^{-1} t$ needs $-1 \\le t \\le 1$, so\n\n$$-1 \\le \\frac{4x+2[x]}{3} \\le 1 \\quad\\Longleftrightarrow\\quad -3 \\le 4x + 2[x] \\le 3$$\n\n**Step 2 — split by the value of $[x]$.**\n\nOn each interval $[n, n+1)$ the bracket is the constant $n$, so the condition becomes $-3 \\le 4x + 2n \\le 3$, i.e.\n\n$$\\frac{-3-2n}{4} \\le x \\le \\frac{3-2n}{4}$$\n\nNow intersect with $[n, n+1)$ for each $n$.\n\n| $n = [x]$ | $x$ ranges over | condition gives | intersection |\n|---|---|---|---|\n| $-2$ | $[-2,-1)$ | $\\tfrac14 \\le x \\le \\tfrac74$ | empty |\n| $-1$ | $[-1,0)$ | $-\\tfrac14 \\le x \\le \\tfrac54$ | $\\left[-\\tfrac14,\\,0\\right)$ |\n| $0$ | $[0,1)$ | $-\\tfrac34 \\le x \\le \\tfrac34$ | $\\left[0,\\,\\tfrac34\\right]$ |\n| $1$ | $[1,2)$ | $-\\tfrac54 \\le x \\le \\tfrac14$ | empty |\n\nEvery other $n$ pushes the allowed window further away from $[n,n+1)$, so nothing else survives.\n\n**Step 3 — take the union.**\n\n$$\\left[-\\tfrac14,\\,0\\right) \\cup \\left[0,\\,\\tfrac34\\right] = \\left[-\\tfrac14,\\ \\tfrac34\\right]$$\n\nSo $\\alpha = -\\tfrac14$, $\\beta = \\tfrac34$.\n\n**Step 4 — compute.**\n\n$$12(\\alpha+\\beta) = 12\\left(-\\tfrac14 + \\tfrac34\\right) = 12 \\cdot \\tfrac12 = 6$$\n\n**Answer: option 1 — 6.**\n\n**Why the two pieces join up.** The $n=-1$ piece ends at $0$ (excluded) and the $n=0$ piece starts at $0$ (included), so the union is a single closed interval. That is exactly what the question's $[\\alpha,\\beta]$ notation promised, and it is a useful check that no piece has been missed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q02",

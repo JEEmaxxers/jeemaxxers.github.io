@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 341,
+   "count": 351,
    "years": [
     2026
    ],
@@ -1403,7 +1403,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 142,
+     "count": 152,
      "units": [
       {
        "name": "Algebra",
@@ -1851,6 +1851,79 @@
            ]
           }
          ]
+        },
+        {
+         "id": "mat.sets-relations-functions",
+         "slug": "sets-relations-functions",
+         "fullSlug": "mat-sets-relations-functions",
+         "name": "Sets, Relations & Functions",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "mat.sets-relations-functions.relations",
+           "slug": "relations",
+           "name": "Relations",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "counting-elements-of-a-relation",
+             "name": "Counting the elements of a relation",
+             "count": 2
+            },
+            {
+             "id": "checking-equivalence-properties",
+             "name": "Testing reflexive, symmetric and transitive",
+             "count": 1
+            },
+            {
+             "id": "making-a-relation-transitive",
+             "name": "Completing a relation to a transitive one",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.sets-relations-functions.domain-and-range",
+           "slug": "domain-and-range",
+           "name": "Domain and range",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "domain-with-greatest-integer-inside",
+             "name": "Domain when a greatest-integer term sits inside",
+             "count": 2
+            },
+            {
+             "id": "domain-of-a-logarithmic-radical",
+             "name": "Domain of a root of a logarithm",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.sets-relations-functions.types-of-functions",
+           "slug": "types-of-functions",
+           "name": "Types of functions",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "one-one-and-onto-for-a-rational-function",
+             "name": "Is a rational function one-one or onto?",
+             "count": 1
+            },
+            {
+             "id": "inverse-function-equations",
+             "name": "Equations involving a function and its inverse",
+             "count": 1
+            },
+            {
+             "id": "functional-equations",
+             "name": "Finding the function from a functional equation",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       },
@@ -2267,10 +2340,10 @@
   }
  },
  "totals": {
-  "published": 341,
+  "published": 351,
   "held": 2,
-  "notTranscribed": 332,
-  "subtopics": 109,
-  "patterns": 216
+  "notTranscribed": 322,
+  "subtopics": 112,
+  "patterns": 224
  }
 }

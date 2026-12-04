@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "one-one-and-onto-for-a-rational-function",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined as $f(x) = \\dfrac{2x^{2}-3x+2}{3x^{2}+x+3}$. Then $f$ is :",
+   "options": [
+    "both one-one and onto",
+    "one-one but not onto",
+    "onto but not one-one",
+    "neither one-one nor onto"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "neither one-one nor onto"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 0 — $f$ really is defined on all of $\\mathbb{R}$.**\n\nThe denominator $3x^{2}+x+3$ has discriminant $1 - 36 = -35 < 0$ and a positive leading coefficient, so it is strictly positive everywhere.\n\n**Step 1 — not one-one.**\n\nDivide numerator and denominator by $x^{2}$:\n\n$$\\lim_{x\\to+\\infty} f(x) = \\lim_{x\\to-\\infty} f(x) = \\frac{2}{3}$$\n\nA continuous non-constant function with the *same* limit at both ends of the real line must turn around somewhere, so it takes some value more than once. Hence $f$ is **not injective**.\n\n(Concretely, $f(0) = \\tfrac23$ and $f$ also approaches $\\tfrac23$ as $x \\to \\pm\\infty$ without being constant.)\n\n**Step 2 — find the range, which settles ontoness.**\n\nPut $y = f(x)$ and clear the denominator:\n\n$$y\\left(3x^{2}+x+3\\right) = 2x^{2}-3x+2$$\n\n$$(3y-2)x^{2} + (y+3)x + (3y-2) = 0$$\n\n*Case $y = \\tfrac23$:* the quadratic terms vanish and the equation becomes $\\tfrac{11}{3}x = 0$, so $x=0$. The value $\\tfrac23$ **is** attained.\n\n*Case $y \\ne \\tfrac23$:* a real $x$ exists iff the discriminant is non-negative:\n\n$$(y+3)^{2} - 4(3y-2)^{2} \\ge 0$$\n\nFactor as a difference of squares:\n\n$$\\big[(y+3)-2(3y-2)\\big]\\big[(y+3)+2(3y-2)\\big] \\ge 0$$\n\n$$\\left(7-5y\\right)\\left(7y-1\\right) \\ge 0 \\;\\Longrightarrow\\; \\frac{1}{7} \\le y \\le \\frac{7}{5}$$\n\n**Step 3 — conclude.**\n\n$$\\text{Range}(f) = \\left[\\tfrac17,\\ \\tfrac75\\right] \\subsetneq \\mathbb{R}$$\n\nso $f$ is **not onto** either.\n\n**Answer: option 4 — neither one-one nor onto.**\n\n**The general picture.** Any ratio of two quadratics with no real poles is bounded, which rules out ontoness onto $\\mathbb{R}$ immediately; and being bounded and continuous on $\\mathbb{R}$, it attains a maximum, which rules out injectivity. For $f: \\mathbb{R} \\to \\mathbb{R}$ of this shape, option 4 is almost always the answer — but the discriminant computation is still worth doing, because the endpoints $\\tfrac17$ and $\\tfrac75$ are exactly the minimum and maximum values of $f$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q02",
@@ -672,11 +677,11 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "making-a-relation-transitive",
    "format": "numerical",
-   "question": "",
+   "question": "Let $R = \\{(x,y) \\in \\mathbb{N}\\times\\mathbb{N} : \\log_e(x+y) \\le 2\\}$. Then the minimum number of elements, required to be added in $R$ to make it a transitive relation, is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -684,10 +689,10 @@
     "text": "15"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — describe $R$ explicitly.**\n\n$$\\log_e(x+y) \\le 2 \\;\\Longleftrightarrow\\; x+y \\le e^{2} \\approx 7.389$$\n\nSince $x,y$ are natural numbers, $x+y$ is an integer, so the condition is $x+y \\le 7$ with $x,y \\ge 1$.\n\n**Step 2 — count $R$.**\n\nFor each sum $s = x+y$ there are $s-1$ ordered pairs:\n\n$$|R| = \\sum_{s=2}^{7}(s-1) = 1+2+3+4+5+6 = 21$$\n\nNote also that $x \\ge 1$ forces $y \\le 6$ and vice versa, so **every** coordinate appearing in $R$ lies in $\\{1,2,3,4,5,6\\}$.\n\n**Step 3 — work out what transitivity forces.**\n\nSuppose $(x,y) \\in R$ and $(y,z) \\in R$. Then $(x,z)$ must be present. Take $y = 1$: $(x,1) \\in R$ whenever $x \\le 6$, and $(1,z) \\in R$ whenever $z \\le 6$. So for **every** $x,z \\in \\{1,\\dots,6\\}$ the pair $(x,z)$ is forced.\n\nThat is all $36$ pairs of $\\{1,\\dots,6\\} \\times \\{1,\\dots,6\\}$.\n\n**Step 4 — check that $36$ pairs is enough.**\n\nThe full relation $\\{1,\\dots,6\\}^{2}$ is trivially transitive, and $R \\subseteq \\{1,\\dots,6\\}^{2}$ by Step 2. So the transitive closure of $R$ is exactly $\\{1,\\dots,6\\}^{2}$ — no more, no less.\n\n**Step 5 — subtract.**\n\n$$36 - 21 = 15$$\n\n**Answer: 15.**\n\n**Where $e^{2}$ matters.** $e^{2} \\approx 7.389$, so the cut-off is $x+y \\le 7$, not $x+y \\le 7.389$ rounded some other way. Using $x+y \\le 8$ by mistake would make every coordinate run to $7$ and give $49-28 = 21$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q22",

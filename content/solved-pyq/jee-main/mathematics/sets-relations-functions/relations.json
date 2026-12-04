@@ -1,0 +1,162 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sets-relations-functions",
+ "chapterSlug": "sets-relations-functions",
+ "chapterFullSlug": "mat-sets-relations-functions",
+ "chapterName": "Sets, Relations & Functions",
+ "unit": "Algebra",
+ "subtopic": "mat.sets-relations-functions.relations",
+ "subtopicSlug": "relations",
+ "subtopicName": "Relations",
+ "patterns": [
+  {
+   "id": "counting-elements-of-a-relation",
+   "name": "Counting the elements of a relation",
+   "approach_note": "Look first for a way to split the condition into independent parts — if one coordinate's constraint never touches the other's, multiply the two counts instead of listing all pairs. Otherwise tabulate the few possible values and count by hand.",
+   "count": 2
+  },
+  {
+   "id": "checking-equivalence-properties",
+   "name": "Testing reflexive, symmetric and transitive",
+   "approach_note": "Reflexivity and symmetry usually fall out of the algebra in one line. Transitivity is the one that fails, so hunt for a counterexample straight away — a zero, a boundary case, or the element that makes the defining expression hit its limiting value.",
+   "count": 1
+  },
+  {
+   "id": "making-a-relation-transitive",
+   "name": "Completing a relation to a transitive one",
+   "approach_note": "Work out which pairs the transitive closure is *forced* to contain — usually a full product set over the elements that actually appear — then subtract what is already there. Check that the closure really is transitive before subtracting.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "counting-elements-of-a-relation",
+   "format": "numerical",
+   "question": "Let $A = \\{2,3,4,5,6\\}$. Let $R$ be a relation on the set $A \\times A$ given by $(x,y)\\,R\\,(z,w)$ if and only if $x$ divides $z$ and $y \\le w$. Then the number of elements in $R$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 120,
+    "text": "120"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — notice that the two conditions are independent.**\n\nAn element of $R$ is a pair $\\big((x,y),(z,w)\\big)$, and the condition splits cleanly:\n\n- the first coordinates must satisfy $x \\mid z$,\n- the second coordinates must satisfy $y \\le w$,\n\nwith no interaction between them. So\n\n$$|R| = \\#\\{(x,z) : x \\mid z\\} \\times \\#\\{(y,w) : y \\le w\\}$$\n\n**Step 2 — count the divisibility pairs in $A = \\{2,3,4,5,6\\}$.**\n\n| $x$ | multiples of $x$ in $A$ | count |\n|---|---|---|\n| 2 | 2, 4, 6 | 3 |\n| 3 | 3, 6 | 2 |\n| 4 | 4 | 1 |\n| 5 | 5 | 1 |\n| 6 | 6 | 1 |\n\n$$3+2+1+1+1 = 8$$\n\n**Step 3 — count the $y \\le w$ pairs.**\n\nFrom five distinct numbers, choose $y < w$ in $\\binom52 = 10$ ways, and add the $5$ pairs with $y = w$:\n\n$$10 + 5 = 15$$\n\n**Step 4 — multiply.**\n\n$$|R| = 8 \\times 15 = 120$$\n\n**Answer: 120.**\n\n**The habit worth building.** Whenever a relation on a product set is defined by \"condition on the first coordinates **and** condition on the second coordinates\", count each condition separately and multiply. Listing all $625$ candidate pairs by hand is the slow route to the same number.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "counting-elements-of-a-relation",
+   "format": "numerical",
+   "question": "Let $A = \\{1,4,7\\}$ and $B = \\{2,3,8\\}$. Then the number of elements, in the relation\n\n$$R = \\Big\\{\\big((a_1,b_1),(a_2,b_2)\\big) \\in \\big((A\\times B)\\times(A\\times B)\\big)\\ :\\ a_1+b_2 \\text{ divides } a_2+b_1\\Big\\}$$\n\nis __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — see which letters are tied together.**\n\nThe condition is $(a_1+b_2) \\mid (a_2+b_1)$. Look at where each letter appears:\n\n- $a_1$ and $b_2$ appear **only** in the divisor,\n- $a_2$ and $b_1$ appear **only** in the dividend.\n\nAll four letters are chosen freely, so the divisor and the dividend are two *independent* draws from the same collection of sums.\n\n**Step 2 — list that collection.**\n\nThe nine possible values of $a+b$ with $a \\in \\{1,4,7\\}$, $b \\in \\{2,3,8\\}$:\n\n| $+$ | 2 | 3 | 8 |\n|---|---|---|---|\n| **1** | 3 | 4 | 9 |\n| **4** | 6 | 7 | 12 |\n| **7** | 9 | 10 | 15 |\n\nSo the multiset is $S = \\{3,4,6,7,9,9,10,12,15\\}$, and the answer is the number of ordered pairs $(s,t)$ from $S \\times S$ with $s \\mid t$.\n\n**Step 3 — count, divisor by divisor.**\n\n| $s$ | members of $S$ divisible by $s$ | count |\n|---|---|---|\n| 3 | 3, 6, 9, 9, 12, 15 | 6 |\n| 4 | 4, 12 | 2 |\n| 6 | 6, 12 | 2 |\n| 7 | 7 | 1 |\n| 9 | 9, 9 | 2 |\n| 9 (again) | 9, 9 | 2 |\n| 10 | 10 | 1 |\n| 12 | 12 | 1 |\n| 15 | 15 | 1 |\n\n**Step 4 — add.**\n\n$$6+2+2+1+2+2+1+1+1 = 18$$\n\n**Answer: 18.**\n\n**Watch the repeated 9.** The value $9$ occurs twice in $S$ (from $1+8$ and $7+2$), and both copies must be counted as separate divisors *and* as separate multiples. Treating $S$ as a set rather than a multiset gives $14$ instead of $18$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "making-a-relation-transitive",
+   "format": "numerical",
+   "question": "Let $R = \\{(x,y) \\in \\mathbb{N}\\times\\mathbb{N} : \\log_e(x+y) \\le 2\\}$. Then the minimum number of elements, required to be added in $R$ to make it a transitive relation, is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 15,
+    "text": "15"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — describe $R$ explicitly.**\n\n$$\\log_e(x+y) \\le 2 \\;\\Longleftrightarrow\\; x+y \\le e^{2} \\approx 7.389$$\n\nSince $x,y$ are natural numbers, $x+y$ is an integer, so the condition is $x+y \\le 7$ with $x,y \\ge 1$.\n\n**Step 2 — count $R$.**\n\nFor each sum $s = x+y$ there are $s-1$ ordered pairs:\n\n$$|R| = \\sum_{s=2}^{7}(s-1) = 1+2+3+4+5+6 = 21$$\n\nNote also that $x \\ge 1$ forces $y \\le 6$ and vice versa, so **every** coordinate appearing in $R$ lies in $\\{1,2,3,4,5,6\\}$.\n\n**Step 3 — work out what transitivity forces.**\n\nSuppose $(x,y) \\in R$ and $(y,z) \\in R$. Then $(x,z)$ must be present. Take $y = 1$: $(x,1) \\in R$ whenever $x \\le 6$, and $(1,z) \\in R$ whenever $z \\le 6$. So for **every** $x,z \\in \\{1,\\dots,6\\}$ the pair $(x,z)$ is forced.\n\nThat is all $36$ pairs of $\\{1,\\dots,6\\} \\times \\{1,\\dots,6\\}$.\n\n**Step 4 — check that $36$ pairs is enough.**\n\nThe full relation $\\{1,\\dots,6\\}^{2}$ is trivially transitive, and $R \\subseteq \\{1,\\dots,6\\}^{2}$ by Step 2. So the transitive closure of $R$ is exactly $\\{1,\\dots,6\\}^{2}$ — no more, no less.\n\n**Step 5 — subtract.**\n\n$$36 - 21 = 15$$\n\n**Answer: 15.**\n\n**Where $e^{2}$ matters.** $e^{2} \\approx 7.389$, so the cut-off is $x+y \\le 7$, not $x+y \\le 7.389$ rounded some other way. Using $x+y \\le 8$ by mistake would make every coordinate run to $7$ and give $49-28 = 21$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "checking-equivalence-properties",
+   "format": "single",
+   "question": "Consider the relation $R$ on the set $\\{-2,-1,0,1,2\\}$ defined by $(a,b) \\in R$ if and only if $1+ab > 0$. Then, among the statements :\n\nI. The number of elements in $R$ is 17\n\nII. $R$ is an equivalence relation",
+   "options": [
+    "Only I is true",
+    "Only II is true",
+    "Both I and II are true",
+    "Neither I nor II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Only I is true"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Statement I: count $R$.**\n\nThere are $5 \\times 5 = 25$ ordered pairs in all. It is quicker to count the ones that **fail**, i.e. $1+ab \\le 0$, which means $ab \\le -1$.\n\nSince the elements are integers, $ab \\le -1$ just means $a$ and $b$ have opposite signs and neither is zero:\n\n| $a$ | values of $b$ with $ab \\le -1$ | count |\n|---|---|---|\n| $-2$ | $1, 2$ | 2 |\n| $-1$ | $1, 2$ | 2 |\n| $0$ | — | 0 |\n| $1$ | $-2, -1$ | 2 |\n| $2$ | $-2, -1$ | 2 |\n\n$$\\text{failures} = 8 \\;\\Longrightarrow\\; |R| = 25 - 8 = 17$$\n\n**Statement I is TRUE.**\n\n**Step 2 — Statement II: is $R$ an equivalence relation?**\n\n- **Reflexive:** $1 + a\\cdot a = 1+a^{2} > 0$ for every $a$. ✓\n- **Symmetric:** $ab = ba$, so the condition is unchanged on swapping. ✓\n- **Transitive:** try to break it. Zero is the natural place to look, because $1+0 = 1 > 0$ pairs $0$ with *everything*:\n\n$$(1,0) \\in R \\;(1+0>0), \\qquad (0,-1) \\in R \\;(1+0>0), \\qquad \\text{but } (1,-1): \\; 1+(1)(-1) = 0 \\not> 0$$\n\n  So $(1,-1) \\notin R$ and transitivity **fails**. ✗\n\n**Statement II is FALSE.**\n\n**Answer: option 1 — Only I is true.**\n\n**Why $0$ is the right place to look.** An element related to everything is a transitivity hazard: it chains any two elements together, so the relation can only be transitive if it is already the full relation. Here $0$ plays that role, and $1$ and $-1$ are the pair it wrongly chains — note the product is exactly $-1$, sitting precisely on the boundary of the strict inequality.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

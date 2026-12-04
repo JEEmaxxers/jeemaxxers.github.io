@@ -657,11 +657,11 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "counting-elements-of-a-relation",
    "format": "numerical",
-   "question": "",
+   "question": "Let $A = \\{2,3,4,5,6\\}$. Let $R$ be a relation on the set $A \\times A$ given by $(x,y)\\,R\\,(z,w)$ if and only if $x$ divides $z$ and $y \\le w$. Then the number of elements in $R$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -669,10 +669,10 @@
     "text": "120"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — notice that the two conditions are independent.**\n\nAn element of $R$ is a pair $\\big((x,y),(z,w)\\big)$, and the condition splits cleanly:\n\n- the first coordinates must satisfy $x \\mid z$,\n- the second coordinates must satisfy $y \\le w$,\n\nwith no interaction between them. So\n\n$$|R| = \\#\\{(x,z) : x \\mid z\\} \\times \\#\\{(y,w) : y \\le w\\}$$\n\n**Step 2 — count the divisibility pairs in $A = \\{2,3,4,5,6\\}$.**\n\n| $x$ | multiples of $x$ in $A$ | count |\n|---|---|---|\n| 2 | 2, 4, 6 | 3 |\n| 3 | 3, 6 | 2 |\n| 4 | 4 | 1 |\n| 5 | 5 | 1 |\n| 6 | 6 | 1 |\n\n$$3+2+1+1+1 = 8$$\n\n**Step 3 — count the $y \\le w$ pairs.**\n\nFrom five distinct numbers, choose $y < w$ in $\\binom52 = 10$ ways, and add the $5$ pairs with $y = w$:\n\n$$10 + 5 = 15$$\n\n**Step 4 — multiply.**\n\n$$|R| = 8 \\times 15 = 120$$\n\n**Answer: 120.**\n\n**The habit worth building.** Whenever a relation on a product set is defined by \"condition on the first coordinates **and** condition on the second coordinates\", count each condition separately and multiply. Listing all $625$ candidate pairs by hand is the slow route to the same number.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q22",

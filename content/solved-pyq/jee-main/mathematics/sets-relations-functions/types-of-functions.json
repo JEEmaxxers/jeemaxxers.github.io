@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sets-relations-functions",
+ "chapterSlug": "sets-relations-functions",
+ "chapterFullSlug": "mat-sets-relations-functions",
+ "chapterName": "Sets, Relations & Functions",
+ "unit": "Algebra",
+ "subtopic": "mat.sets-relations-functions.types-of-functions",
+ "subtopicSlug": "types-of-functions",
+ "subtopicName": "Types of functions",
+ "patterns": [
+  {
+   "id": "one-one-and-onto-for-a-rational-function",
+   "name": "Is a rational function one-one or onto?",
+   "approach_note": "Set $y = f(x)$, clear the denominator and treat it as a quadratic in $x$; the discriminant condition hands you the exact range, which settles ontoness. For injectivity, equal limits at $+\\infty$ and $-\\infty$ are already enough to rule it out.",
+   "count": 1
+  },
+  {
+   "id": "inverse-function-equations",
+   "name": "Equations involving a function and its inverse",
+   "approach_note": "For a strictly increasing $f$, $f(x) = f^{-1}(x)$ reduces to the much easier $f(x) = x$. When the argument is shifted, as in $f(x) = f^{-1}(x+c)$, apply $f$ to both sides instead and solve $f(f(x)) = x + c$.",
+   "count": 1
+  },
+  {
+   "id": "functional-equations",
+   "name": "Finding the function from a functional equation",
+   "approach_note": "Substitute the value that kills the most terms — usually $x = 0$ — to get a closed formula for $f$ in one step. Then put that formula back into the original equation and compare coefficients to pin down any remaining parameter.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "inverse-function-equations",
+   "format": "single",
+   "question": "For the function $f : [1,\\infty) \\to [1,\\infty)$ defined by $f(x) = (x-1)^{4}+1$, among the two statements:\n\n(I) The set $S = \\{x \\in [1,\\infty) : f(x) = f^{-1}(x)\\}$ contains exactly two elements, and\n\n(II) The set $S = \\{x \\in [1,\\infty) : f(x) = f^{-1}(x+1)\\}$ is an empty set,",
+   "options": [
+    "only (I) is TRUE",
+    "only (II) is TRUE",
+    "both (I) and (II) are TRUE",
+    "neither (I) nor (II) is TRUE"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "only (I) is TRUE"
+   },
+   "answer_source": "official",
+   "solution": "**Step 0 — check $f$ really has an inverse.**\n\nOn $[1,\\infty)$, $f'(x) = 4(x-1)^{3} \\ge 0$ and is zero only at $x=1$, so $f$ is strictly increasing; $f(1)=1$ and $f \\to \\infty$, so it maps $[1,\\infty)$ onto $[1,\\infty)$ bijectively. Explicitly $f^{-1}(y) = 1 + (y-1)^{1/4}$.\n\n**Step 1 — Statement (I).**\n\nFor a strictly increasing $f$, the equation $f(x) = f^{-1}(x)$ collapses to $f(x) = x$.\n\n*Proof:* suppose $f(x) = f^{-1}(x) = y$, so $f(y) = x$. If $x < y$ then applying the increasing $f$ gives $f(x) < f(y)$, i.e. $y < x$ — a contradiction; $x > y$ fails the same way. Hence $x=y$, i.e. $f(x)=x$.\n\nSo solve\n\n$$(x-1)^{4}+1 = x \\;\\Longrightarrow\\; (x-1)^{4} = x-1$$\n\nPut $t = x-1 \\ge 0$:\n\n$$t^{4} = t \\;\\Longrightarrow\\; t\\left(t^{3}-1\\right) = 0 \\;\\Longrightarrow\\; t = 0 \\text{ or } t = 1$$\n\nSo $x = 1$ and $x = 2$ — **exactly two elements**. Statement (I) is **TRUE**.\n\n**Step 2 — Statement (II).**\n\nHere the shortcut does not apply, because the arguments differ. Apply $f$ to both sides instead:\n\n$$f(x) = f^{-1}(x+1) \\;\\Longleftrightarrow\\; f\\big(f(x)\\big) = x+1$$\n\n$$f\\big(f(x)\\big) = \\Big(\\big[(x-1)^{4}+1\\big]-1\\Big)^{4} + 1 = (x-1)^{16}+1$$\n\nso the equation is\n\n$$(x-1)^{16} = x$$\n\nWith $t = x-1 \\ge 0$ this is $t^{16} = t+1$. Let $h(t) = t^{16}-t-1$:\n\n$$h(1) = 1-1-1 = -1 < 0, \\qquad h(1.1) = 1.1^{16} - 2.1 \\approx 4.59 - 2.1 > 0$$\n\n$h$ is continuous, so it has a root between $t=1$ and $t=1.1$, giving a solution $x \\approx 2.05$ in $[1,\\infty)$.\n\nSo $S$ is **not** empty and Statement (II) is **FALSE**.\n\n**Answer: option 1 — only (I) is TRUE.**\n\n**The lesson.** The $f(x)=f^{-1}(x) \\Leftrightarrow f(x)=x$ shortcut is one of the most useful facts about increasing functions — and one of the most over-applied. The moment the two sides take *different* arguments, go back to composing with $f$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "functional-equations",
+   "format": "single",
+   "question": "Let for some $\\alpha \\in \\mathbb{R}$, $f : \\mathbb{R} \\to \\mathbb{R}$ be a function satisfying $f(x+y) = f(x) + 2y^{2} + y + \\alpha xy$ for all $x, y \\in \\mathbb{R}$. If $f(0) = -1$ and $f(1) = 2$, then the value of $\\displaystyle\\sum_{n=1}^{5}\\big(\\alpha + f(n)\\big)$ is:",
+   "options": [
+    "110",
+    "140",
+    "150",
+    "170"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "140"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — put $x = 0$ to read off $f$ directly.**\n\nThe term $\\alpha xy$ vanishes, leaving\n\n$$f(y) = f(0) + 2y^{2} + y = 2y^{2} + y - 1$$\n\n**Step 2 — check against the data.**\n\n$$f(1) = 2 + 1 - 1 = 2 \\;\\checkmark$$\n\nSo the given value of $f(1)$ is consistent, not an extra condition.\n\n**Step 3 — recover $\\alpha$ by substituting the formula back.**\n\nLeft-hand side:\n\n$$f(x+y) = 2(x+y)^{2}+(x+y)-1 = 2x^{2}+4xy+2y^{2}+x+y-1$$\n\nRight-hand side:\n\n$$f(x)+2y^{2}+y+\\alpha xy = \\left(2x^{2}+x-1\\right)+2y^{2}+y+\\alpha xy$$\n\nEverything matches except the cross term, so comparing the coefficients of $xy$:\n\n$$4 = \\alpha \\;\\Longrightarrow\\; \\alpha = 4$$\n\n**Step 4 — evaluate the sum.**\n\n$$\\sum_{n=1}^{5}\\big(\\alpha+f(n)\\big) = 5\\alpha + \\sum_{n=1}^{5}\\left(2n^{2}+n-1\\right)$$\n\nUsing $\\sum_{1}^{5} n^{2} = 55$ and $\\sum_{1}^{5} n = 15$:\n\n$$\\sum_{n=1}^{5}\\left(2n^{2}+n-1\\right) = 2(55) + 15 - 5 = 110 + 10 = 120$$\n\n$$5\\alpha = 20 \\;\\Longrightarrow\\; \\text{total} = 20 + 120 = 140$$\n\n**Answer: option 2 — 140.**\n\n**Why $x=0$ and not $y=0$.** Setting $y=0$ gives the useless identity $f(x)=f(x)$, because every added term carries a factor of $y$. Always substitute the value that kills the *most* terms — here that is $x=0$, which removes only the $\\alpha xy$ term and hands you $f$ outright.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "one-one-and-onto-for-a-rational-function",
+   "format": "single",
+   "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined as $f(x) = \\dfrac{2x^{2}-3x+2}{3x^{2}+x+3}$. Then $f$ is :",
+   "options": [
+    "both one-one and onto",
+    "one-one but not onto",
+    "onto but not one-one",
+    "neither one-one nor onto"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "neither one-one nor onto"
+   },
+   "answer_source": "official",
+   "solution": "**Step 0 — $f$ really is defined on all of $\\mathbb{R}$.**\n\nThe denominator $3x^{2}+x+3$ has discriminant $1 - 36 = -35 < 0$ and a positive leading coefficient, so it is strictly positive everywhere.\n\n**Step 1 — not one-one.**\n\nDivide numerator and denominator by $x^{2}$:\n\n$$\\lim_{x\\to+\\infty} f(x) = \\lim_{x\\to-\\infty} f(x) = \\frac{2}{3}$$\n\nA continuous non-constant function with the *same* limit at both ends of the real line must turn around somewhere, so it takes some value more than once. Hence $f$ is **not injective**.\n\n(Concretely, $f(0) = \\tfrac23$ and $f$ also approaches $\\tfrac23$ as $x \\to \\pm\\infty$ without being constant.)\n\n**Step 2 — find the range, which settles ontoness.**\n\nPut $y = f(x)$ and clear the denominator:\n\n$$y\\left(3x^{2}+x+3\\right) = 2x^{2}-3x+2$$\n\n$$(3y-2)x^{2} + (y+3)x + (3y-2) = 0$$\n\n*Case $y = \\tfrac23$:* the quadratic terms vanish and the equation becomes $\\tfrac{11}{3}x = 0$, so $x=0$. The value $\\tfrac23$ **is** attained.\n\n*Case $y \\ne \\tfrac23$:* a real $x$ exists iff the discriminant is non-negative:\n\n$$(y+3)^{2} - 4(3y-2)^{2} \\ge 0$$\n\nFactor as a difference of squares:\n\n$$\\big[(y+3)-2(3y-2)\\big]\\big[(y+3)+2(3y-2)\\big] \\ge 0$$\n\n$$\\left(7-5y\\right)\\left(7y-1\\right) \\ge 0 \\;\\Longrightarrow\\; \\frac{1}{7} \\le y \\le \\frac{7}{5}$$\n\n**Step 3 — conclude.**\n\n$$\\text{Range}(f) = \\left[\\tfrac17,\\ \\tfrac75\\right] \\subsetneq \\mathbb{R}$$\n\nso $f$ is **not onto** either.\n\n**Answer: option 4 — neither one-one nor onto.**\n\n**The general picture.** Any ratio of two quadratics with no real poles is bounded, which rules out ontoness onto $\\mathbb{R}$ immediately; and being bounded and continuous on $\\mathbb{R}$, it attains a maximum, which rules out injectivity. For $f: \\mathbb{R} \\to \\mathbb{R}$ of this shape, option 4 is almost always the answer — but the discriminant computation is still worth doing, because the endpoints $\\tfrac17$ and $\\tfrac75$ are exactly the minimum and maximum values of $f$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
