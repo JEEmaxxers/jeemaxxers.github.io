@@ -1817,22 +1817,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.important-compounds-of-transition-metals",
+   "pattern_id": "oxidising-power-of-dichromate-and-permanganate",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following sets includes all the species that will change the orange colour of $\\mathrm{K_2Cr_2O_7}$ in acidic medium ?",
+   "options": [
+    "$\\mathrm{Fe^{2+}},\\ \\mathrm{Sn^{2+}},\\ \\mathrm{I^-},\\ \\mathrm{S^{2-}}$",
+    "$\\mathrm{S^{2-}},\\ \\mathrm{Fe^{3+}},\\ \\mathrm{I^-},\\ \\mathrm{C_2O_4^{2-}}$",
+    "$\\mathrm{Fe^{2+}},\\ \\mathrm{NO_2^-},\\ \\mathrm{SO_2},\\ \\mathrm{Sn^{4+}}$",
+    "$\\mathrm{Fe^{3+}},\\ \\mathrm{SO_4^{2-}},\\ \\mathrm{S^{2-}},\\ \\mathrm{Sn^{4+}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\mathrm{Fe^{2+}},\\ \\mathrm{Sn^{2+}},\\ \\mathrm{I^-},\\ \\mathrm{S^{2-}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — What does the colour change mean?** In acid, dichromate is reduced:\n\n$$\\mathrm{Cr_2O_7^{2-}}+14\\mathrm{H^+}+6e^-\\longrightarrow 2\\mathrm{Cr^{3+}}+7\\mathrm{H_2O}$$\n\nOrange $\\to$ green. So the orange colour is discharged **only** by a species that can act as a reducing agent, i.e. one that still has a higher oxidation state available to it.\n\n**Step 2 — Test each option for a species that cannot be oxidised further.**\n\n- Option 2 contains $\\mathrm{Fe^{3+}}$ — iron is already at its common maximum, so it is an oxidant, not a reductant. Rejected.\n- Option 3 contains $\\mathrm{Sn^{4+}}$ — tin's top oxidation state. Rejected.\n- Option 4 contains $\\mathrm{Fe^{3+}}$, $\\mathrm{SO_4^{2-}}$ (S already $+6$) and $\\mathrm{Sn^{4+}}$ — three non-reductants. Rejected.\n\n**Step 3 — Check that every member of option 1 really is a reductant.**\n\n$$\\mathrm{Fe^{2+}}\\to\\mathrm{Fe^{3+}},\\qquad \\mathrm{Sn^{2+}}\\to\\mathrm{Sn^{4+}},\\qquad \\mathrm{I^-}\\to\\mathrm{I_2},\\qquad \\mathrm{S^{2-}}\\to\\mathrm{S}$$\n\nAll four are oxidised by dichromate, so all four change the orange colour.\n\nThe quickest route is Step 2: scan the options for one obviously fully oxidised species and discard the whole set.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q62",

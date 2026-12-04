@@ -1,0 +1,137 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.d-f-block",
+ "chapterSlug": "d-f-block",
+ "chapterFullSlug": "che-d-f-block",
+ "chapterName": "d- and f-Block Elements",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.d-f-block.general-properties-and-catalysis",
+ "subtopicSlug": "general-properties-and-catalysis",
+ "subtopicName": "Interstitial compounds and catalysis",
+ "patterns": [
+  {
+   "id": "catalysis-by-transition-metals",
+   "name": "Catalysts in named industrial processes",
+   "approach_note": "Tie each named process to its catalyst and the metal's oxidation state — Contact process $\\mathrm{V_2O_5}$, Ziegler–Natta $\\mathrm{TiCl_4}$ with $\\mathrm{Al(C_2H_5)_3}$, Wacker process $\\mathrm{PdCl_2}$ — then read off the configuration or oxidation number the statement claims. Remember the mechanism too: adsorption raises the surface concentration and **weakens** the bonds in the adsorbed molecules.",
+   "count": 2
+  },
+  {
+   "id": "interstitial-compounds-properties",
+   "name": "Properties of interstitial compounds",
+   "approach_note": "Small atoms ($\\mathrm{H}$, $\\mathrm{C}$, $\\mathrm{N}$, $\\mathrm{B}$) slot into the holes of the metal lattice without disturbing the metallic bonding. So these compounds stay conducting and non-ionic, become **harder** and higher melting than the parent metal, and are usually non-stoichiometric. Any option calling them soft or ionic is the odd one out.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.general-properties-and-catalysis",
+   "pattern_id": "interstitial-compounds-properties",
+   "format": "single",
+   "question": "Which of the following is **NOT** a physical or chemical characteristics of interstitial compounds?",
+   "options": [
+    "They have high melting points, higher than those of pure metals.",
+    "They are very soft and ionic in nature.",
+    "They retain metallic conductivity.",
+    "They are chemically inert and usually non-stoichiometric."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "They are very soft and ionic in nature."
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — What an interstitial compound is.** Small atoms such as $\\mathrm{H}$, $\\mathrm{C}$, $\\mathrm{N}$ or $\\mathrm{B}$ occupy the vacant holes between the metal atoms of a transition-metal lattice. The metal lattice itself is left intact, and extra metal–non-metal interactions are added on top of it.\n\n**Step 2 — Read each option against that picture.**\n\n- *High melting points, higher than the pure metal* — true; the trapped atoms lock the lattice together.\n- *Retain metallic conductivity* — true; the delocalised electrons of the parent metal are still there.\n- *Chemically inert and usually non-stoichiometric* — true; the holes need not all be filled, which is why formulae like $\\mathrm{TiC}$, $\\mathrm{Fe_3H}$ and $\\mathrm{VH_{0.56}}$ appear.\n- *Very soft and ionic in nature* — **false on both counts.** Interstitial compounds are famously **hard** (tungsten carbide is a cutting-tool material), and the bonding is metallic, not ionic.\n\n**Answer: option 2.** The two halves of the wrong option contradict two different core properties, so either half is enough to identify it.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.general-properties-and-catalysis",
+   "pattern_id": "catalysis-by-transition-metals",
+   "format": "single",
+   "question": "The **correct** statements among the following are.\n\nA. Basic vanadium oxide is used in the manufacture of $\\mathrm{H_2SO_4}$.\n\nB. The spin-only magnetic moment value of the transition metal halide employed in Ziegler-Natta polymerization is $2.84$ BM.\n\nC. The p-block metal compound employed in Ziegler-Natta polymerization has the metal in $+3$ oxidation state.\n\nD. The number of electrons present in the outer most 'd' orbital of metal halide employed in Wacker process is $8$.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "A, C and D Only",
+    "C and D Only",
+    "B, C and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "C and D Only"
+   },
+   "answer_source": "official",
+   "solution": "**A — false.** The Contact process does use vanadium(V) oxide, $\\mathrm{V_2O_5}$, but that oxide is **amphoteric, with predominantly acidic character** — not basic. Across a transition series the oxides become more acidic as the oxidation state rises, and $+5$ is as high as vanadium goes.\n\n**B — false.** The Ziegler–Natta transition-metal halide is $\\mathrm{TiCl_4}$:\n\n$$\\mathrm{Ti(IV)}:[\\mathrm{Ar}]3d^{0}\\ \\Rightarrow\\ n=0\\ \\Rightarrow\\ \\mu=\\sqrt{n(n+2)}=0\\ \\text{BM}$$\n\nIt is diamagnetic. The quoted $2.84$ BM would correspond to two unpaired electrons.\n\n**C — true.** The co-catalyst is triethylaluminium, $\\mathrm{Al(C_2H_5)_3}$. Aluminium is a p-block metal and each ethyl group is $-1$, so $\\mathrm{Al}$ is in the $+3$ state.\n\n**D — true.** The Wacker process oxidises ethene to ethanal over $\\mathrm{PdCl_2}$:\n\n$$\\mathrm{Pd(II)}:[\\mathrm{Kr}]4d^{8}$$\n\nso the outermost $d$ orbital set holds $8$ electrons.\n\n**C and D only.** Statements B and D both reduce to the same one-line move — identify the catalyst, then write its $d$ count.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q61",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.general-properties-and-catalysis",
+   "pattern_id": "catalysis-by-transition-metals",
+   "format": "single",
+   "question": "Given below are two statements for catalytic properties of transition metals.\n\n**Statement I :** First row transition metals which act as catalyst utilise their $3d$ electrons only for formation of bonds between reactant molecules and atoms on the surface of catalyst.\n\n**Statement II :** There is increase in the concentration of reactants on the surface of catalyst which strengthens the bonds in reacting molecules.\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Both Statement I and Statement II are incorrect"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — the word \"only\" is the error.** A first-row transition metal catalyst uses **both** its $3d$ and its $4s$ electrons to bond the reactant molecules to the surface. The two sets lie close in energy, which is exactly why these metals adsorb so readily and are such good heterogeneous catalysts. Restricting it to $3d$ electrons makes the statement **incorrect**.\n\n**Statement II — the second half is the error.** Adsorption does raise the local concentration of reactants on the surface, and that part is right. But the surface bonds formed to the metal draw electron density out of the reactant molecules and **weaken** their bonds — that is what lowers the activation energy. If adsorption strengthened those bonds, the catalyst would slow the reaction down rather than speed it up. The statement is **incorrect**.\n\nBoth statements are incorrect.\n\nIn both cases a single word carries the mistake: \"only\" in the first, \"strengthens\" in the second. Reading a statement that is almost entirely familiar, it is worth checking each qualifier separately.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

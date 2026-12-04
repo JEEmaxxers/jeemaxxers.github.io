@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 129,
+   "count": 142,
    "years": [
     2026
    ],
@@ -124,7 +124,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 15,
+     "count": 28,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -217,6 +217,100 @@
             {
              "id": "solve-the-dissociation-constant-expression",
              "name": "Solve the dissociation expression for the unknown",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Inorganic Chemistry",
+       "chapters": [
+        {
+         "id": "che.d-f-block",
+         "slug": "d-f-block",
+         "fullSlug": "che-d-f-block",
+         "name": "d- and f-Block Elements",
+         "count": 13,
+         "subtopics": [
+          {
+           "id": "che.d-f-block.colour-and-magnetic-behaviour",
+           "slug": "colour-and-magnetic-behaviour",
+           "name": "Colour and magnetic behaviour",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "count-unpaired-electrons-from-the-configuration",
+             "name": "Counting unpaired electrons",
+             "count": 2
+            },
+            {
+             "id": "coloured-or-diamagnetic-from-partially-filled-shells",
+             "name": "Coloured or diamagnetic?",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
+           "slug": "electronic-configuration-and-ionisation-enthalpy",
+           "name": "Electronic configuration and ionisation enthalpy",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "compare-successive-ionisation-enthalpies",
+             "name": "Comparing successive ionisation enthalpies",
+             "count": 2
+            },
+            {
+             "id": "pick-the-ion-from-two-independent-clues",
+             "name": "Two clues, applied in order",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.general-properties-and-catalysis",
+           "slug": "general-properties-and-catalysis",
+           "name": "Interstitial compounds and catalysis",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "catalysis-by-transition-metals",
+             "name": "Catalysts in named industrial processes",
+             "count": 2
+            },
+            {
+             "id": "interstitial-compounds-properties",
+             "name": "Properties of interstitial compounds",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.important-compounds-of-transition-metals",
+           "slug": "important-compounds-of-transition-metals",
+           "name": "Dichromate and permanganate chemistry",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "oxidising-power-of-dichromate-and-permanganate",
+             "name": "Dichromate and permanganate as oxidants",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.lanthanoids-and-actinoids",
+           "slug": "lanthanoids-and-actinoids",
+           "name": "Lanthanoids and actinoids",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "f-block-configurations-and-contraction-trends",
+             "name": "f-block configurations and contraction trends",
              "count": 2
             }
            ]
@@ -797,10 +891,10 @@
   }
  },
  "totals": {
-  "published": 129,
+  "published": 142,
   "held": 0,
-  "notTranscribed": 546,
-  "subtopics": 38,
-  "patterns": 72
+  "notTranscribed": 533,
+  "subtopics": 43,
+  "patterns": 80
  }
 }

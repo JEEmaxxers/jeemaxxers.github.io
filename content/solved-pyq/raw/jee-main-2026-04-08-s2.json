@@ -1798,22 +1798,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "coloured-or-diamagnetic-from-partially-filled-shells",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements :\n\n**Statement I :** The number of pairs among $[\\mathrm{Ti^{4+}},\\ \\mathrm{V^{2+}}]$, $[\\mathrm{V^{2+}},\\ \\mathrm{Mn^{2+}}]$, $[\\mathrm{Mn^{2+}},\\ \\mathrm{Fe^{3+}}]$ and $[\\mathrm{V^{2+}},\\ \\mathrm{Cr^{2+}}]$ in which both ions are coloured is 3.\n\n**Statement II :** The number of pairs among $[\\mathrm{La^{3+}},\\ \\mathrm{Yb^{2+}}]$, $[\\mathrm{Lu^{3+}},\\ \\mathrm{Ce^{4+}}]$ and $[\\mathrm{Ac^{3+}},\\ \\mathrm{Lr^{3+}}]$ ions in which both are diamagnetic is 3.\n\nIn the light of the above statements, choose the **correct** from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are correct"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I — an ion is coloured when its $d$ shell is partially filled.**\n\n| Ion | Configuration | Coloured? |\n|---|---|---|\n| $\\mathrm{Ti^{4+}}$ | $3d^{0}$ | no |\n| $\\mathrm{V^{2+}}$ | $3d^{3}$ | yes |\n| $\\mathrm{Mn^{2+}}$ | $3d^{5}$ | yes |\n| $\\mathrm{Fe^{3+}}$ | $3d^{5}$ | yes |\n| $\\mathrm{Cr^{2+}}$ | $3d^{4}$ | yes |\n\nNow test the pairs: $[\\mathrm{Ti^{4+}},\\mathrm{V^{2+}}]$ fails because $\\mathrm{Ti^{4+}}$ is $d^0$ and colourless, while $[\\mathrm{V^{2+}},\\mathrm{Mn^{2+}}]$, $[\\mathrm{Mn^{2+}},\\mathrm{Fe^{3+}}]$ and $[\\mathrm{V^{2+}},\\mathrm{Cr^{2+}}]$ all have two coloured ions. That is **3** pairs. **Statement I is correct.**\n\n**Statement II — diamagnetic means no unpaired $f$ electrons.**\n\n| Ion | Configuration | Diamagnetic? |\n|---|---|---|\n| $\\mathrm{La^{3+}}$ | $[\\mathrm{Xe}]4f^{0}$ | yes |\n| $\\mathrm{Yb^{2+}}$ | $[\\mathrm{Xe}]4f^{14}$ | yes |\n| $\\mathrm{Lu^{3+}}$ | $[\\mathrm{Xe}]4f^{14}$ | yes |\n| $\\mathrm{Ce^{4+}}$ | $[\\mathrm{Xe}]4f^{0}$ | yes |\n| $\\mathrm{Ac^{3+}}$ | $[\\mathrm{Rn}]5f^{0}$ | yes |\n| $\\mathrm{Lr^{3+}}$ | $[\\mathrm{Rn}]5f^{14}$ | yes |\n\nEvery one of the six ions sits at a closed shell — $f^0$ or $f^{14}$ — so all **3** pairs qualify. **Statement II is correct.**\n\nBoth statements are correct. Note how the same single test, \"is the $d$ or $f$ shell partially filled?\", answers both halves: partially filled gives colour *and* paramagnetism, closed gives neither.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q61",
@@ -1827,22 +1832,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.general-properties-and-catalysis",
+   "pattern_id": "catalysis-by-transition-metals",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements for catalytic properties of transition metals.\n\n**Statement I :** First row transition metals which act as catalyst utilise their $3d$ electrons only for formation of bonds between reactant molecules and atoms on the surface of catalyst.\n\n**Statement II :** There is increase in the concentration of reactants on the surface of catalyst which strengthens the bonds in reacting molecules.\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "Both Statement I and Statement II are incorrect"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I — the word \"only\" is the error.** A first-row transition metal catalyst uses **both** its $3d$ and its $4s$ electrons to bond the reactant molecules to the surface. The two sets lie close in energy, which is exactly why these metals adsorb so readily and are such good heterogeneous catalysts. Restricting it to $3d$ electrons makes the statement **incorrect**.\n\n**Statement II — the second half is the error.** Adsorption does raise the local concentration of reactants on the surface, and that part is right. But the surface bonds formed to the metal draw electron density out of the reactant molecules and **weaken** their bonds — that is what lowers the activation energy. If adsorption strengthened those bonds, the catalyst would slow the reaction down rather than speed it up. The statement is **incorrect**.\n\nBoth statements are incorrect.\n\nIn both cases a single word carries the mistake: \"only\" in the first, \"strengthens\" in the second. Reading a statement that is almost entirely familiar, it is worth checking each qualifier separately.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q62",

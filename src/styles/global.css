@@ -23,6 +23,11 @@ body { text-rendering: optimizeLegibility; }
 .qbody em { @apply italic; }
 .qbody .katex-display { @apply my-3; }
 .qbody, .q-card li { overflow-wrap: anywhere; }
+/* Solutions sometimes lay out a per-species check as a small table; let it scroll on a phone
+   rather than pushing the card wider. */
+.qbody table { @apply my-3 w-full border-collapse text-sm; }
+.qbody th { @apply border-b border-slate-300 px-2 py-1.5 text-left font-semibold dark:border-slate-600; }
+.qbody td { @apply border-b border-slate-200 px-2 py-1.5 align-top dark:border-slate-700/60; }
 .qnote p { @apply m-0; }
 .qnote p + p { @apply mt-2; }
 .qnote em { @apply italic; }

@@ -1782,22 +1782,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.lanthanoids-and-actinoids",
+   "pattern_id": "f-block-configurations-and-contraction-trends",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The **correct** statements among the following are,\n\nA. $\\mathrm{Mo(VI)}$ and $\\mathrm{W(VI)}$ are less stable than $\\mathrm{Cr(VI)}$.\n\nB. $\\mathrm{Ce^{4+}}$ and $\\mathrm{Tb^{4+}}$ are oxidant while $\\mathrm{Eu^{2+}}$ and $\\mathrm{Yb^{2+}}$ are reductant.\n\nC. $\\mathrm{Cm}$ and $\\mathrm{Am}$ have seven unpaired electrons.\n\nD. Actinoid contraction is greater from element to element than lanthanoid contraction.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "C and D Only",
+    "B and D Only",
+    "A and C Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "B and D Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — false.** Going down a group of transition metals the **higher** oxidation states become *more* stable, so $\\mathrm{Mo(VI)}$ and $\\mathrm{W(VI)}$ are more stable than $\\mathrm{Cr(VI)}$. That is exactly why $\\mathrm{CrO_3}$ and dichromate are strong oxidants while $\\mathrm{MoO_3}$ and $\\mathrm{WO_3}$ are not.\n\n**B — true.** Each of these ions is one electron away from a stable $f^0$, $f^7$ or $f^{14}$ shell:\n\n$$\\mathrm{Ce^{4+}}\\,(4f^{0})+e^-\\to\\mathrm{Ce^{3+}}\\,(4f^{1}),\\qquad \\mathrm{Tb^{4+}}\\,(4f^{7})\\ \\text{gains an electron readily}$$\n\nso both act as **oxidants**. Conversely\n\n$$\\mathrm{Eu^{2+}}\\,(4f^{7})\\to\\mathrm{Eu^{3+}}\\,(4f^{6}),\\qquad \\mathrm{Yb^{2+}}\\,(4f^{14})\\to\\mathrm{Yb^{3+}}\\,(4f^{13})$$\n\nboth give up an electron easily and are **reductants**.\n\n**C — false.** Count them:\n\n$$\\mathrm{Am}\\,(Z=95):[\\mathrm{Rn}]5f^{7}7s^{2}\\ \\Rightarrow\\ 7\\ \\text{unpaired}$$\n\n$$\\mathrm{Cm}\\,(Z=96):[\\mathrm{Rn}]5f^{7}6d^{1}7s^{2}\\ \\Rightarrow\\ 8\\ \\text{unpaired}$$\n\nCurium puts its extra electron in $6d$ to keep the $5f$ shell half-filled, so it has eight, not seven.\n\n**D — true.** The $5f$ orbitals are more diffuse and shield the nuclear charge even more poorly than $4f$, so the size drop per element is larger across the actinoids.\n\n**B and D only.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q61",
@@ -1811,22 +1816,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.important-compounds-of-transition-metals",
+   "pattern_id": "oxidising-power-of-dichromate-and-permanganate",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "**Correct** statements from the following are\n\nA. Potassium dichromate is an oxidising agent and it oxidises $\\mathrm{FeSO_4}$ to $\\mathrm{Fe_2(SO_4)_3}$ in acidic medium.\n\nB. Sodium dichromate can be used as primary standard in volumetric estimation.\n\nC. $\\mathrm{CrO_4^{2-}}$ and $\\mathrm{Cr_2O_7^{2-}}$ are interconvertible in aqueous solution by varying the pH of the solution.\n\nD. $\\mathrm{Cr}$-$\\mathrm{O}$-$\\mathrm{Cr}$ bond angle in $\\mathrm{Cr_2O_7^{2-}}$ is $126^\\circ$.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and C Only",
+    "A, C and D Only",
+    "A and C Only",
+    "B and D Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "A, C and D Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — true.** In acid, $\\mathrm{Cr(VI)}$ drops to $\\mathrm{Cr(III)}$ and takes iron up with it:\n\n$$\\mathrm{Cr_2O_7^{2-}}+6\\mathrm{Fe^{2+}}+14\\mathrm{H^+}\\longrightarrow 2\\mathrm{Cr^{3+}}+6\\mathrm{Fe^{3+}}+7\\mathrm{H_2O}$$\n\nThis is the standard dichromate titration of ferrous sulfate.\n\n**B — false.** $\\mathrm{Na_2Cr_2O_7}$ is **deliquescent** — it picks up moisture from the air, so a weighed sample has an uncertain composition. The potassium salt $\\mathrm{K_2Cr_2O_7}$ is the one used as a primary standard, precisely because it is not hygroscopic. Swapping sodium for potassium is the whole trap in this statement.\n\n**C — true.** The two chromium(VI) oxoanions are linked by a simple pH-driven equilibrium:\n\n$$2\\mathrm{CrO_4^{2-}}+2\\mathrm{H^+}\\rightleftharpoons \\mathrm{Cr_2O_7^{2-}}+\\mathrm{H_2O}$$\n\nAcid gives the orange dichromate, alkali gives the yellow chromate.\n\n**D — true.** $\\mathrm{Cr_2O_7^{2-}}$ is two $\\mathrm{CrO_4}$ tetrahedra sharing a bridging oxygen, and the $\\mathrm{Cr\\text{–}O\\text{–}Cr}$ bridge angle is $126^\\circ$ — wider than tetrahedral because of repulsion between the two bulky $\\mathrm{CrO_3}$ ends.\n\n**A, C and D only.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q62",

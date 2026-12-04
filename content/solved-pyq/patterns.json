@@ -1,4 +1,54 @@
 {
+ "che.d-f-block.colour-and-magnetic-behaviour": [
+  {
+   "id": "count-unpaired-electrons-from-the-configuration",
+   "name": "Counting unpaired electrons",
+   "approach_note": "Write the ion's configuration by removing $ns$ electrons **before** $(n-1)d$ ones, then fill the $d$ (or $f$) set by Hund's rule and count the singly occupied orbitals. Zero unpaired means diamagnetic; everything else is paramagnetic."
+  },
+  {
+   "id": "coloured-or-diamagnetic-from-partially-filled-shells",
+   "name": "Coloured or diamagnetic?",
+   "approach_note": "Colour in these ions comes from $d\\text{–}d$ (or $f\\text{–}f$) transitions, so an ion is coloured exactly when its $d$ or $f$ shell is **partially** filled, and colourless when it is $d^0$, $d^{10}$, $f^0$ or $f^{14}$ — which is also when it is diamagnetic. Test each ion of a pair separately and only then count the pairs."
+  }
+ ],
+ "che.d-f-block.electronic-configuration-and-ionisation-enthalpy": [
+  {
+   "id": "compare-successive-ionisation-enthalpies",
+   "name": "Comparing successive ionisation enthalpies",
+   "approach_note": "Never compare the atoms — compare the **ion left behind** after each electron is removed. Write the configuration of that ion: if it comes out half-filled ($d^5$) or fully filled ($d^{10}$), the next electron is unusually hard to remove and that ionisation enthalpy jumps."
+  },
+  {
+   "id": "pick-the-ion-from-two-independent-clues",
+   "name": "Two clues, applied in order",
+   "approach_note": "The question stacks two unrelated conditions on one ion. Use the **cheaper** clue first to throw out most options — a colour or bead test instantly removes $d^0$ and $d^{10}$ ions — then settle the survivors with the second clue."
+  }
+ ],
+ "che.d-f-block.general-properties-and-catalysis": [
+  {
+   "id": "catalysis-by-transition-metals",
+   "name": "Catalysts in named industrial processes",
+   "approach_note": "Tie each named process to its catalyst and the metal's oxidation state — Contact process $\\mathrm{V_2O_5}$, Ziegler–Natta $\\mathrm{TiCl_4}$ with $\\mathrm{Al(C_2H_5)_3}$, Wacker process $\\mathrm{PdCl_2}$ — then read off the configuration or oxidation number the statement claims. Remember the mechanism too: adsorption raises the surface concentration and **weakens** the bonds in the adsorbed molecules."
+  },
+  {
+   "id": "interstitial-compounds-properties",
+   "name": "Properties of interstitial compounds",
+   "approach_note": "Small atoms ($\\mathrm{H}$, $\\mathrm{C}$, $\\mathrm{N}$, $\\mathrm{B}$) slot into the holes of the metal lattice without disturbing the metallic bonding. So these compounds stay conducting and non-ionic, become **harder** and higher melting than the parent metal, and are usually non-stoichiometric. Any option calling them soft or ionic is the odd one out."
+  }
+ ],
+ "che.d-f-block.important-compounds-of-transition-metals": [
+  {
+   "id": "oxidising-power-of-dichromate-and-permanganate",
+   "name": "Dichromate and permanganate as oxidants",
+   "approach_note": "$\\mathrm{Cr_2O_7^{2-}}$ in acid goes to green $\\mathrm{Cr^{3+}}$, so only a species that can still be **oxidised** will discharge the orange colour: check each candidate for a lower oxidation state it can leave behind. The structural facts — the $\\mathrm{CrO_4^{2-}}\\rightleftharpoons\\mathrm{Cr_2O_7^{2-}}$ pH interconversion and the $126^\\circ$ $\\mathrm{Cr\\text{–}O\\text{–}Cr}$ angle — are straight recall."
+  }
+ ],
+ "che.d-f-block.lanthanoids-and-actinoids": [
+  {
+   "id": "f-block-configurations-and-contraction-trends",
+   "name": "f-block configurations and contraction trends",
+   "approach_note": "Write the $4f$ (or $5f$) count for each element, remembering that $\\mathrm{Gd}$, $\\mathrm{Lu}$, $\\mathrm{Cm}$ and $\\mathrm{Lr}$ park one electron in the $d$ orbital. The stable counts $f^0$, $f^7$ and $f^{14}$ explain which ions act as oxidants ($\\mathrm{Ce^{4+}}$, $\\mathrm{Tb^{4+}}$) and which as reductants ($\\mathrm{Eu^{2+}}$, $\\mathrm{Yb^{2+}}$); $5f$ shields worse than $4f$, so actinoid contraction per element is the larger one."
+  }
+ ],
  "che.equilibrium.acid-base-mixtures-and-buffers": [
   {
    "id": "half-neutralisation-gives-ph-equals-pka",

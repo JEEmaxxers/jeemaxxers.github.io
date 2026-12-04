@@ -56,17 +56,17 @@
    "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
    "pattern_id": "half-neutralisation-gives-ph-equals-pka",
    "format": "single",
-   "question": "At $25^\\circ\\mathrm{C}$, $20.0\\ \\mathrm{mL}$ of $0.2\\ \\mathrm{M}$ weak monoprotic acid $\\mathrm{HX}$ is titrated against $0.2\\ \\mathrm{M}$ $\\mathrm{NaOH}$. The pH of the solution (a) at the start of the titration (when $\\mathrm{NaOH}$ has not been added) and (b) when $10\\ \\mathrm{mL}$ of $\\mathrm{NaOH}$ is added respectively, are :\n\nGiven : $K_a=5\\times10^{-4}$, $\\mathrm{p}K_a=3.3$, $\\alpha\\ll1$\n\n&nbsp;&nbsp;&nbsp;&nbsp;(a)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(b)",
+   "question": "At $25^\\circ\\mathrm{C}$, $20.0\\ \\mathrm{mL}$ of $0.2\\ \\mathrm{M}$ weak monoprotic acid $\\mathrm{HX}$ is titrated against $0.2\\ \\mathrm{M}$ $\\mathrm{NaOH}$. The pH of the solution (a) at the start of the titration (when $\\mathrm{NaOH}$ has not been added) and (b) when $10\\ \\mathrm{mL}$ of $\\mathrm{NaOH}$ is added respectively, are :\n\nGiven : $K_a=5\\times10^{-4}$, $\\mathrm{p}K_a=3.3$, $\\alpha\\ll1$",
    "options": [
-    "$0.7$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$2.0$",
-    "$2.0$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$3.3$",
-    "$1.1$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$2.2$",
-    "$3.0$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$2.2$"
+    "(a) $0.7$ · (b) $2.0$",
+    "(a) $2.0$ · (b) $3.3$",
+    "(a) $1.1$ · (b) $2.2$",
+    "(a) $3.0$ · (b) $2.2$"
    ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": "$2.0$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$3.3$"
+    "text": "(a) $2.0$ · (b) $3.3$"
    },
    "answer_source": "official",
    "solution": "**Step (a) — Before any base is added.** Only the weak acid is present, and $\\alpha\\ll1$ lets us use\n\n$$[\\mathrm{H^+}]=\\sqrt{K_a\\,C}=\\sqrt{5\\times10^{-4}\\times0.2}=\\sqrt{1\\times10^{-4}}=1\\times10^{-2}\\ \\mathrm{M}$$\n\n$$\\mathrm{pH}=2.0$$\n\n**Step (b) — Count millimoles after $10\\ \\mathrm{mL}$ of base.**\n\n$$n_{\\mathrm{HX}}=20.0\\times0.2=4.0\\ \\text{mmol},\\qquad n_{\\mathrm{NaOH}}=10.0\\times0.2=2.0\\ \\text{mmol}$$\n\nThe base is exactly **half** the acid, so $2.0$ mmol of $\\mathrm{HX}$ is converted to $\\mathrm{X^-}$ and $2.0$ mmol of $\\mathrm{HX}$ survives.\n\n**Step 3 — Half-neutralisation.** With $[\\mathrm{HX}]=[\\mathrm{X^-}]$ the log term in Henderson–Hasselbalch vanishes:\n\n$$\\mathrm{pH}=\\mathrm{p}K_a+\\log\\frac{[\\mathrm{X^-}]}{[\\mathrm{HX}]}=\\mathrm{p}K_a+\\log 1=3.3$$\n\nSo the pair is $2.0$ and $3.3$. Note that the $\\mathrm{pH}$ *rises* as base is added — options that fall are wrong on sight.",

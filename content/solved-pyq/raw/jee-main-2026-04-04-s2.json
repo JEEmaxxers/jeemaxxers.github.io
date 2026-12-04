@@ -1764,22 +1764,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.lanthanoids-and-actinoids",
+   "pattern_id": "f-block-configurations-and-contraction-trends",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Pairs of elements with the same number of electrons in their respective $4f$ orbital are\n\n[Atomic number. $\\mathrm{Eu}$-63, $\\mathrm{Gd}$-64, $\\mathrm{Dy}$-66, $\\mathrm{Ho}$-67, $\\mathrm{Tm}$-69, $\\mathrm{Yb}$-70, $\\mathrm{Lu}$-71, $\\mathrm{Hf}$-72]\n\nA. ($\\mathrm{Eu}$ and $\\mathrm{Gd}$)\n\nB. ($\\mathrm{Dy}$ and $\\mathrm{Ho}$)\n\nC. ($\\mathrm{Yb}$ and $\\mathrm{Hf}$)\n\nD. ($\\mathrm{Lu}$ and $\\mathrm{Tm}$)\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B and C Only",
+    "A and B Only",
+    "A and D Only",
+    "A and C Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A and C Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Write the ground-state configurations.** Across the lanthanoids the $4f$ count normally rises by one per element, with two exceptions where an electron moves to $5d$ to leave $f^7$ or $f^{14}$ intact.\n\n| Element | $Z$ | Configuration | $4f$ count |\n|---|---|---|---|\n| $\\mathrm{Eu}$ | 63 | $[\\mathrm{Xe}]4f^{7}6s^{2}$ | 7 |\n| $\\mathrm{Gd}$ | 64 | $[\\mathrm{Xe}]4f^{7}5d^{1}6s^{2}$ | 7 |\n| $\\mathrm{Dy}$ | 66 | $[\\mathrm{Xe}]4f^{10}6s^{2}$ | 10 |\n| $\\mathrm{Ho}$ | 67 | $[\\mathrm{Xe}]4f^{11}6s^{2}$ | 11 |\n| $\\mathrm{Tm}$ | 69 | $[\\mathrm{Xe}]4f^{13}6s^{2}$ | 13 |\n| $\\mathrm{Yb}$ | 70 | $[\\mathrm{Xe}]4f^{14}6s^{2}$ | 14 |\n| $\\mathrm{Lu}$ | 71 | $[\\mathrm{Xe}]4f^{14}5d^{1}6s^{2}$ | 14 |\n| $\\mathrm{Hf}$ | 72 | $[\\mathrm{Xe}]4f^{14}5d^{2}6s^{2}$ | 14 |\n\n**Step 2 — Compare the pairs.**\n\n- **A ($\\mathrm{Eu}$, $\\mathrm{Gd}$):** $7$ and $7$ — equal. Gadolinium's extra electron goes into $5d$, not $4f$. **True.**\n- **B ($\\mathrm{Dy}$, $\\mathrm{Ho}$):** $10$ and $11$. False.\n- **C ($\\mathrm{Yb}$, $\\mathrm{Hf}$):** $14$ and $14$ — the $4f$ shell is already closed at ytterbium, and hafnium's two extra electrons both go into $5d$. **True.**\n- **D ($\\mathrm{Lu}$, $\\mathrm{Tm}$):** $14$ and $13$. False.\n\n**A and C only.** Both true pairs sit right at a shell-stability point ($f^7$ and $f^{14}$) — that is where the one-electron-per-element rule breaks down.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q60",
@@ -1851,22 +1856,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "count-unpaired-electrons-from-the-configuration",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider $|x|$ is the difference in oxidation states of $\\mathrm{Mn}$ in highest manganese fluoride and highest manganese oxide. The ions with $|x|$ number of unpaired electrons from the following are:\n\nA. $\\mathrm{Sc^{3+}}$\n\nB. $\\mathrm{Zn^{2+}}$\n\nC. $\\mathrm{V^{2+}}$\n\nD. $\\mathrm{Fe^{2+}}$\n\nE. $\\mathrm{Co^{2+}}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "C, D and E Only",
+    "C and E Only",
+    "B and E Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "C and E Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Find $|x|$.** Oxygen can form multiple bonds to the metal and so supports a higher oxidation state than fluorine, even though fluorine is the more electronegative element:\n\n$$\\text{highest fluoride}=\\mathrm{MnF_4}\\ \\Rightarrow\\ \\mathrm{Mn}\\ \\text{is}\\ +4$$\n\n$$\\text{highest oxide}=\\mathrm{Mn_2O_7}\\ \\Rightarrow\\ \\mathrm{Mn}\\ \\text{is}\\ +7$$\n\n$$|x|=|4-7|=3$$\n\nWe need the ions with exactly **three** unpaired electrons.\n\n**Step 2 — Count unpaired electrons in each ion.**\n\n| Ion | Configuration | Unpaired |\n|---|---|---|\n| A. $\\mathrm{Sc^{3+}}$ | $3d^{0}$ | 0 |\n| B. $\\mathrm{Zn^{2+}}$ | $3d^{10}$ | 0 |\n| C. $\\mathrm{V^{2+}}$ | $3d^{3}$ | **3** |\n| D. $\\mathrm{Fe^{2+}}$ | $3d^{6}$ | 4 |\n| E. $\\mathrm{Co^{2+}}$ | $3d^{7}$ | **3** |\n\nFor $3d^6$ and $3d^7$, fill all five orbitals singly first and then pair: $d^6$ leaves $4$ unpaired, $d^7$ leaves $3$.\n\n**C and E only.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q63",

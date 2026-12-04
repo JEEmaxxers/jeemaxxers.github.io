@@ -1,0 +1,133 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.d-f-block",
+ "chapterSlug": "d-f-block",
+ "chapterFullSlug": "che-d-f-block",
+ "chapterName": "d- and f-Block Elements",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+ "subtopicSlug": "colour-and-magnetic-behaviour",
+ "subtopicName": "Colour and magnetic behaviour",
+ "patterns": [
+  {
+   "id": "count-unpaired-electrons-from-the-configuration",
+   "name": "Counting unpaired electrons",
+   "approach_note": "Write the ion's configuration by removing $ns$ electrons **before** $(n-1)d$ ones, then fill the $d$ (or $f$) set by Hund's rule and count the singly occupied orbitals. Zero unpaired means diamagnetic; everything else is paramagnetic.",
+   "count": 2
+  },
+  {
+   "id": "coloured-or-diamagnetic-from-partially-filled-shells",
+   "name": "Coloured or diamagnetic?",
+   "approach_note": "Colour in these ions comes from $d\\text{–}d$ (or $f\\text{–}f$) transitions, so an ion is coloured exactly when its $d$ or $f$ shell is **partially** filled, and colourless when it is $d^0$, $d^{10}$, $f^0$ or $f^{14}$ — which is also when it is diamagnetic. Test each ion of a pair separately and only then count the pairs.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q74",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "count-unpaired-electrons-from-the-configuration",
+   "format": "numerical",
+   "question": "Number of paramagnetic ions among the following d- and f-block metal ions is $\\underline{\\hphantom{xxxx}}$.\n\n$\\mathrm{Mn^{2+}},\\ \\mathrm{Cu^{2+}},\\ \\mathrm{Zn^{2+}},\\ \\mathrm{Yb^{2+}},\\ \\mathrm{Sc^{3+}},\\ \\mathrm{La^{3+}},\\ \\mathrm{Gd^{3+}},\\ \\mathrm{Lu^{3+}},\\ \\mathrm{Ti^{4+}},\\ \\mathrm{Ce^{4+}}$\n\n(Atomic number of $\\mathrm{Mn}=25$, $\\mathrm{Cu}=29$, $\\mathrm{Zn}=30$, $\\mathrm{Yb}=70$, $\\mathrm{Sc}=21$, $\\mathrm{La}=57$, $\\mathrm{Gd}=64$, $\\mathrm{Lu}=71$, $\\mathrm{Ti}=22$, $\\mathrm{Ce}=58$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "An ion is paramagnetic exactly when it has at least one unpaired electron. Write each configuration, stripping $s$ electrons before $d$ or $f$ ones.\n\n**d-block ions**\n\n| Ion | Configuration | Unpaired |\n|---|---|---|\n| $\\mathrm{Mn^{2+}}$ | $[\\mathrm{Ar}]3d^{5}$ | 5 — paramagnetic |\n| $\\mathrm{Cu^{2+}}$ | $[\\mathrm{Ar}]3d^{9}$ | 1 — paramagnetic |\n| $\\mathrm{Zn^{2+}}$ | $[\\mathrm{Ar}]3d^{10}$ | 0 |\n| $\\mathrm{Sc^{3+}}$ | $[\\mathrm{Ar}]3d^{0}$ | 0 |\n| $\\mathrm{Ti^{4+}}$ | $[\\mathrm{Ar}]3d^{0}$ | 0 |\n\n**f-block ions**\n\n| Ion | Configuration | Unpaired |\n|---|---|---|\n| $\\mathrm{Yb^{2+}}$ | $[\\mathrm{Xe}]4f^{14}$ | 0 |\n| $\\mathrm{La^{3+}}$ | $[\\mathrm{Xe}]4f^{0}$ | 0 |\n| $\\mathrm{Gd^{3+}}$ | $[\\mathrm{Xe}]4f^{7}$ | 7 — paramagnetic |\n| $\\mathrm{Lu^{3+}}$ | $[\\mathrm{Xe}]4f^{14}$ | 0 |\n| $\\mathrm{Ce^{4+}}$ | $[\\mathrm{Xe}]4f^{0}$ | 0 |\n\nOnly $\\mathrm{Mn^{2+}}$, $\\mathrm{Cu^{2+}}$ and $\\mathrm{Gd^{3+}}$ have unpaired electrons.\n\n**Answer: $3$.**\n\nSeven of the ten ions land on one of the three closed-shell counts $f^0$, $f^{14}$ or $d^{10}$ (plus $d^0$) — spotting those straight away is faster than writing every configuration out.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q62",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "count-unpaired-electrons-from-the-configuration",
+   "format": "single",
+   "question": "Consider $|x|$ is the difference in oxidation states of $\\mathrm{Mn}$ in highest manganese fluoride and highest manganese oxide. The ions with $|x|$ number of unpaired electrons from the following are:\n\nA. $\\mathrm{Sc^{3+}}$\n\nB. $\\mathrm{Zn^{2+}}$\n\nC. $\\mathrm{V^{2+}}$\n\nD. $\\mathrm{Fe^{2+}}$\n\nE. $\\mathrm{Co^{2+}}$\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "C, D and E Only",
+    "C and E Only",
+    "B and E Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "C and E Only"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Find $|x|$.** Oxygen can form multiple bonds to the metal and so supports a higher oxidation state than fluorine, even though fluorine is the more electronegative element:\n\n$$\\text{highest fluoride}=\\mathrm{MnF_4}\\ \\Rightarrow\\ \\mathrm{Mn}\\ \\text{is}\\ +4$$\n\n$$\\text{highest oxide}=\\mathrm{Mn_2O_7}\\ \\Rightarrow\\ \\mathrm{Mn}\\ \\text{is}\\ +7$$\n\n$$|x|=|4-7|=3$$\n\nWe need the ions with exactly **three** unpaired electrons.\n\n**Step 2 — Count unpaired electrons in each ion.**\n\n| Ion | Configuration | Unpaired |\n|---|---|---|\n| A. $\\mathrm{Sc^{3+}}$ | $3d^{0}$ | 0 |\n| B. $\\mathrm{Zn^{2+}}$ | $3d^{10}$ | 0 |\n| C. $\\mathrm{V^{2+}}$ | $3d^{3}$ | **3** |\n| D. $\\mathrm{Fe^{2+}}$ | $3d^{6}$ | 4 |\n| E. $\\mathrm{Co^{2+}}$ | $3d^{7}$ | **3** |\n\nFor $3d^6$ and $3d^7$, fill all five orbitals singly first and then pair: $d^6$ leaves $4$ unpaired, $d^7$ leaves $3$.\n\n**C and E only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "coloured-or-diamagnetic-from-partially-filled-shells",
+   "format": "single",
+   "question": "Given below are two statements :\n\n**Statement I :** The number of pairs among $[\\mathrm{Ti^{4+}},\\ \\mathrm{V^{2+}}]$, $[\\mathrm{V^{2+}},\\ \\mathrm{Mn^{2+}}]$, $[\\mathrm{Mn^{2+}},\\ \\mathrm{Fe^{3+}}]$ and $[\\mathrm{V^{2+}},\\ \\mathrm{Cr^{2+}}]$ in which both ions are coloured is 3.\n\n**Statement II :** The number of pairs among $[\\mathrm{La^{3+}},\\ \\mathrm{Yb^{2+}}]$, $[\\mathrm{Lu^{3+}},\\ \\mathrm{Ce^{4+}}]$ and $[\\mathrm{Ac^{3+}},\\ \\mathrm{Lr^{3+}}]$ ions in which both are diamagnetic is 3.\n\nIn the light of the above statements, choose the **correct** from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are correct"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — an ion is coloured when its $d$ shell is partially filled.**\n\n| Ion | Configuration | Coloured? |\n|---|---|---|\n| $\\mathrm{Ti^{4+}}$ | $3d^{0}$ | no |\n| $\\mathrm{V^{2+}}$ | $3d^{3}$ | yes |\n| $\\mathrm{Mn^{2+}}$ | $3d^{5}$ | yes |\n| $\\mathrm{Fe^{3+}}$ | $3d^{5}$ | yes |\n| $\\mathrm{Cr^{2+}}$ | $3d^{4}$ | yes |\n\nNow test the pairs: $[\\mathrm{Ti^{4+}},\\mathrm{V^{2+}}]$ fails because $\\mathrm{Ti^{4+}}$ is $d^0$ and colourless, while $[\\mathrm{V^{2+}},\\mathrm{Mn^{2+}}]$, $[\\mathrm{Mn^{2+}},\\mathrm{Fe^{3+}}]$ and $[\\mathrm{V^{2+}},\\mathrm{Cr^{2+}}]$ all have two coloured ions. That is **3** pairs. **Statement I is correct.**\n\n**Statement II — diamagnetic means no unpaired $f$ electrons.**\n\n| Ion | Configuration | Diamagnetic? |\n|---|---|---|\n| $\\mathrm{La^{3+}}$ | $[\\mathrm{Xe}]4f^{0}$ | yes |\n| $\\mathrm{Yb^{2+}}$ | $[\\mathrm{Xe}]4f^{14}$ | yes |\n| $\\mathrm{Lu^{3+}}$ | $[\\mathrm{Xe}]4f^{14}$ | yes |\n| $\\mathrm{Ce^{4+}}$ | $[\\mathrm{Xe}]4f^{0}$ | yes |\n| $\\mathrm{Ac^{3+}}$ | $[\\mathrm{Rn}]5f^{0}$ | yes |\n| $\\mathrm{Lr^{3+}}$ | $[\\mathrm{Rn}]5f^{14}$ | yes |\n\nEvery one of the six ions sits at a closed shell — $f^0$ or $f^{14}$ — so all **3** pairs qualify. **Statement II is correct.**\n\nBoth statements are correct. Note how the same single test, \"is the $d$ or $f$ shell partially filled?\", answers both halves: partially filled gives colour *and* paramagnetism, closed gives neither.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

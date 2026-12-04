@@ -1,0 +1,137 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.d-f-block",
+ "chapterSlug": "d-f-block",
+ "chapterFullSlug": "che-d-f-block",
+ "chapterName": "d- and f-Block Elements",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
+ "subtopicSlug": "electronic-configuration-and-ionisation-enthalpy",
+ "subtopicName": "Electronic configuration and ionisation enthalpy",
+ "patterns": [
+  {
+   "id": "compare-successive-ionisation-enthalpies",
+   "name": "Comparing successive ionisation enthalpies",
+   "approach_note": "Never compare the atoms — compare the **ion left behind** after each electron is removed. Write the configuration of that ion: if it comes out half-filled ($d^5$) or fully filled ($d^{10}$), the next electron is unusually hard to remove and that ionisation enthalpy jumps.",
+   "count": 2
+  },
+  {
+   "id": "pick-the-ion-from-two-independent-clues",
+   "name": "Two clues, applied in order",
+   "approach_note": "The question stacks two unrelated conditions on one ion. Use the **cheaper** clue first to throw out most options — a colour or bead test instantly removes $d^0$ and $d^{10}$ ions — then settle the survivors with the second clue.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
+   "pattern_id": "compare-successive-ionisation-enthalpies",
+   "format": "single",
+   "question": "Given below are two statements :\n\n**Statement I :** Among $\\mathrm{Zn}$, $\\mathrm{Mn}$, $\\mathrm{Sc}$ and $\\mathrm{Cu}$, the energy required to remove the third valence electron is highest for $\\mathrm{Zn}$ and lowest for $\\mathrm{Sc}$.\n\n**Statement II :** The correct order of the following complexes in terms of CFSE is $[\\mathrm{Co(H_2O)_6}]^{2+}<[\\mathrm{Co(H_2O)_6}]^{3+}<[\\mathrm{Co(en)_3}]^{3+}$.\n\nIn the light of the above statements, choose the **correct** answer from the options given below :",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — look at the ion the third electron leaves behind.** Removing two electrons first empties the $4s$ orbital, so the third electron must come out of the $3d$ set:\n\n| Metal | $\\mathrm{M^{2+}}$ | effect on $\\mathrm{IE_3}$ |\n|---|---|---|\n| $\\mathrm{Sc}$ | $3d^1$ | a single, loosely held $d$ electron — easiest |\n| $\\mathrm{Mn}$ | $3d^5$ | half-filled, so removal is costly |\n| $\\mathrm{Cu}$ | $3d^9$ | costly |\n| $\\mathrm{Zn}$ | $3d^{10}$ | completely filled and the most stable — hardest |\n\nSo $\\mathrm{IE_3}$ is highest for $\\mathrm{Zn}$ and lowest for $\\mathrm{Sc}$. **Statement I is true.**\n\n**Statement II — compare the two things that set $\\Delta_o$.**\n\n- $[\\mathrm{Co(H_2O)_6}]^{2+}$ : $\\mathrm{Co^{2+}}$ is $d^7$ with a weak-field ligand, so $\\Delta_o$ is small and the complex is high spin — smallest CFSE.\n- $[\\mathrm{Co(H_2O)_6}]^{3+}$ : raising the metal charge to $+3$ pulls the ligands closer and increases $\\Delta_o$ enough to make the $d^6$ ion low spin — larger CFSE.\n- $[\\mathrm{Co(en)_3}]^{3+}$ : same $d^6$ metal ion, but $\\mathrm{en}$ lies above $\\mathrm{H_2O}$ in the spectrochemical series — largest $\\Delta_o$ and largest CFSE.\n\nThe quoted order is therefore correct. **Statement II is true.**\n\nBoth statements are true.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
+   "pattern_id": "pick-the-ion-from-two-independent-clues",
+   "format": "single",
+   "question": "Among $\\mathrm{Fe^{2+}}$, $\\mathrm{Fe^{3+}}$, $\\mathrm{Cr^{2+}}$ and $\\mathrm{Zn^{2+}}$, the ion that shows positive borax bead test and with highest ionisation enthalpy is :",
+   "options": [
+    "$\\mathrm{Fe^{2+}}$",
+    "$\\mathrm{Zn^{2+}}$",
+    "$\\mathrm{Cr^{2+}}$",
+    "$\\mathrm{Fe^{3+}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\mathrm{Fe^{3+}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Use the borax bead test to cut the list down.** The bead test works by forming a coloured metaborate, so it is positive only for ions with a **partially filled** $d$ shell.\n\n$$\\mathrm{Zn^{2+}}:3d^{10}\\ \\Rightarrow\\ \\text{colourless bead, test negative}$$\n\nThat removes option 2 at once. $\\mathrm{Fe^{2+}}$ ($3d^6$), $\\mathrm{Fe^{3+}}$ ($3d^5$) and $\\mathrm{Cr^{2+}}$ ($3d^4$) all give coloured beads.\n\n**Step 2 — Now decide which survivor is hardest to ionise further.** For each ion, ask what it would become:\n\n$$\\mathrm{Cr^{2+}}\\,(3d^4)\\to\\mathrm{Cr^{3+}}\\,(3d^3),\\qquad \\mathrm{Fe^{2+}}\\,(3d^6)\\to\\mathrm{Fe^{3+}}\\,(3d^5),\\qquad \\mathrm{Fe^{3+}}\\,(3d^5)\\to\\mathrm{Fe^{4+}}\\,(3d^4)$$\n\n$\\mathrm{Cr^{2+}}$ and $\\mathrm{Fe^{2+}}$ both *gain* stability by losing one more electron, so their ionisation enthalpies are comparatively low. $\\mathrm{Fe^{3+}}$ is the opposite case: it would have to break up an exceptionally stable half-filled $3d^5$ set, and it already carries the higher $+3$ charge.\n\n**Conclusion.** $\\mathrm{Fe^{3+}}$ passes the bead test and has the highest ionisation enthalpy of the four.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
+   "pattern_id": "compare-successive-ionisation-enthalpies",
+   "format": "single",
+   "question": "The correct order of first $(\\Delta_i\\mathrm{H_1})$ and second $(\\Delta_i\\mathrm{H_2})$ ionisation enthalpy values of $\\mathrm{Cr}$ and $\\mathrm{Mn}$ are :\n\nA. $\\Delta_i\\mathrm{H_1}:\\mathrm{Cr}>\\mathrm{Mn}$\n\nB. $\\Delta_i\\mathrm{H_2}:\\mathrm{Cr}>\\mathrm{Mn}$\n\nC. $\\Delta_i\\mathrm{H_1}:\\mathrm{Mn}>\\mathrm{Cr}$\n\nD. $\\Delta_i\\mathrm{H_2}:\\mathrm{Mn}>\\mathrm{Cr}$\n\nChoose the **correct** answer from the options given below :",
+   "options": [
+    "A and B only",
+    "B and C only",
+    "A and D only",
+    "C and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "B and C only"
+   },
+   "answer_source": "official",
+   "solution": "Write both atoms out first:\n\n$$\\mathrm{Cr}:[\\mathrm{Ar}]3d^{5}4s^{1},\\qquad \\mathrm{Mn}:[\\mathrm{Ar}]3d^{5}4s^{2}$$\n\n**First ionisation.** Chromium loses its lone $4s$ electron, which is poorly shielded but also alone in its orbital and easy to remove; manganese has to break into a filled $4s^2$ pair held by a larger nuclear charge. So\n\n$$\\Delta_i H_1:\\ \\mathrm{Mn}>\\mathrm{Cr}\\qquad \\text{(statement C is correct, A is wrong)}$$\n\n**Second ionisation.** Now look at the ion the electron must come out of:\n\n$$\\mathrm{Cr^+}:[\\mathrm{Ar}]3d^{5}\\quad\\text{— a stable half-filled set}$$\n\n$$\\mathrm{Mn^+}:[\\mathrm{Ar}]3d^{5}4s^{1}\\quad\\text{— one loose }4s\\text{ electron left}$$\n\nRemoving an electron from $\\mathrm{Cr^+}$ destroys the half-filled $3d^5$ stability, while $\\mathrm{Mn^+}$ simply gives up its remaining $4s$ electron. So\n\n$$\\Delta_i H_2:\\ \\mathrm{Cr}>\\mathrm{Mn}\\qquad \\text{(statement B is correct, D is wrong)}$$\n\n**B and C only.** The order *reverses* between the first and second ionisation — that reversal is the entire point of the question, so any option pairing two \"$\\mathrm{Cr}>\\mathrm{Mn}$\" or two \"$\\mathrm{Mn}>\\mathrm{Cr}$\" statements can be discarded on sight.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
