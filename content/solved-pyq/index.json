@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 256,
+   "count": 267,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 28,
+     "count": 39,
      "units": [
       {
        "name": "Optics",
@@ -194,6 +194,84 @@
             {
              "id": "single-slit-minima-and-widths",
              "name": "Minima, and the width of the central maximum",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Modern Physics",
+       "chapters": [
+        {
+         "id": "phy.semiconductors",
+         "slug": "semiconductors",
+         "fullSlug": "phy-semiconductors",
+         "name": "Semiconductor Electronics",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "phy.semiconductors.logic-gates",
+           "slug": "logic-gates",
+           "name": "Logic gates and gate networks",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "network-to-single-gate",
+             "name": "Reduce a gate network to one equivalent gate",
+             "count": 1
+            },
+            {
+             "id": "output-for-given-inputs",
+             "name": "Output of a network for given input values",
+             "count": 2
+            },
+            {
+             "id": "output-waveform",
+             "name": "Output waveform of a gate network",
+             "count": 1
+            },
+            {
+             "id": "logic-driven-indicator",
+             "name": "Input combination that lights an indicator",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.semiconductors.diode-circuits",
+           "slug": "diode-circuits",
+           "name": "Diode circuits: clipping, Zener and LED ratings",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "diode-as-a-resistance",
+             "name": "Diode replaced by its forward resistance",
+             "count": 1
+            },
+            {
+             "id": "series-resistor-from-a-rating",
+             "name": "Series resistor from a power or current rating",
+             "count": 2
+            },
+            {
+             "id": "clipper-from-waveforms",
+             "name": "Clipping network identified from the waveforms",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.semiconductors.junction-and-carriers",
+           "slug": "junction-and-carriers",
+           "name": "The p–n junction and its carriers",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "depletion-and-bias-reasoning",
+             "name": "Depletion width and bias, from carrier reasoning",
              "count": 2
             }
            ]
@@ -1654,10 +1732,10 @@
   }
  },
  "totals": {
-  "published": 256,
+  "published": 267,
   "held": 1,
-  "notTranscribed": 418,
-  "subtopics": 82,
-  "patterns": 153
+  "notTranscribed": 407,
+  "subtopics": 85,
+  "patterns": 161
  }
 }

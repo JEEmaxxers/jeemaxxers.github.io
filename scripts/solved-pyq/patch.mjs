@@ -18,7 +18,7 @@
  */
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { renderSpec } from "./chem-svg.mjs";
+import { renderSpec } from "./figures.mjs";
 
 const RAW = "content/solved-pyq/raw";
 const patchPath = process.argv[2];

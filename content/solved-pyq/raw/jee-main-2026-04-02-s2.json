@@ -908,22 +908,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.logic-gates",
+   "pattern_id": "network-to-single-gate",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $X$ and $Y$ are the inputs, the given circuit works as ______.",
+   "options": [
+    "OR gate",
+    "AND gate",
+    "NAND gate",
+    "NOR gate"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "NOR gate"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The first two gates are inverters.** A NAND with both inputs tied to the same signal gives\n\n$$ \\overline{X \\cdot X} = \\overline{X} $$\n\nsince $X \\cdot X = X$. So the top gate outputs $\\overline{X}$ and the bottom one outputs $\\overline{Y}$.\n\n**The third gate.** It NANDs those two together:\n\n$$ \\overline{\\overline{X} \\cdot \\overline{Y}} $$\n\nBy De Morgan's law $\\overline{A \\cdot B} = \\overline{A} + \\overline{B}$, so this is $\\overline{\\overline{X}} + \\overline{\\overline{Y}} = X + Y$. The three gates so far make an **OR**.\n\n**The last gate.** Its two inputs are tied to the same wire, so it is another inverter:\n\n$$ \\text{Output} = \\overline{X + Y} $$\n\n**That is the NOR operation.** Checking all four input pairs:\n\n| $X$ | $Y$ | $X+Y$ | Output |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 1 | 0 |\n\nThe output is 1 only when both inputs are 0 — a **NOR gate**.",
+   "svg": "<svg viewBox=\"0 0 450 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four NAND gates wired so that two act as inverters, one combines them and the last inverts again\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Four NAND gates wired so that two act as inverters, one combines them and the last inverts again</title><path d=\"M 28 36 L 56 36\"/><path d=\"M 56 27.72 L 56 44.28\"/><path d=\"M 56 27.72 L 70 27.72\"/><path d=\"M 56 44.28 L 70 44.28\"/><path d=\"M 28 114 L 56 114\"/><path d=\"M 56 105.72 L 56 122.28\"/><path d=\"M 56 105.72 L 70 105.72\"/><path d=\"M 56 122.28 L 70 122.28\"/><path d=\"M 118 36 L 150 36 L 150 63.72 L 190 63.72\"/><path d=\"M 118 114 L 150 114 L 150 80.28 L 190 80.28\"/><path d=\"M 238 72 L 270 72 L 270 63.72 L 300 63.72\"/><path d=\"M 270 72 L 270 80.28 L 300 80.28\"/><path d=\"M 348 72 L 386 72\"/><path d=\"M 70 18 H 92 A 18 18 0 0 1 92 54 H 70 Z\"/><circle cx=\"114\" cy=\"36\" r=\"4\"/><path d=\"M 70 96 H 92 A 18 18 0 0 1 92 132 H 70 Z\"/><circle cx=\"114\" cy=\"114\" r=\"4\"/><path d=\"M 190 54 H 212 A 18 18 0 0 1 212 90 H 190 Z\"/><circle cx=\"234\" cy=\"72\" r=\"4\"/><path d=\"M 300 54 H 322 A 18 18 0 0 1 322 90 H 300 Z\"/><circle cx=\"344\" cy=\"72\" r=\"4\"/><circle cx=\"28\" cy=\"36\" r=\"3\" fill=\"currentColor\"/><circle cx=\"28\" cy=\"114\" r=\"3\" fill=\"currentColor\"/><circle cx=\"56\" cy=\"36\" r=\"3\" fill=\"currentColor\"/><circle cx=\"56\" cy=\"114\" r=\"3\" fill=\"currentColor\"/><circle cx=\"270\" cy=\"72\" r=\"3\" fill=\"currentColor\"/><circle cx=\"386\" cy=\"72\" r=\"3\" fill=\"currentColor\"/><text x=\"16\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">X</text><text x=\"16\" y=\"114\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Y</text><text x=\"394\" y=\"72\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Output</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q31",

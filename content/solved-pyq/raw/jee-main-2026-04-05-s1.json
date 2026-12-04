@@ -1367,22 +1367,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.logic-gates",
+   "pattern_id": "logic-driven-indicator",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For the given logic circuit, which of the following inputs combination will make both LED−1 and LED−2 to glow?",
+   "options": [
+    "$A = 0$, $B = 1$, $C = 1$",
+    "$A = 1$, $B = 0$, $C = 0$",
+    "$A = 1$, $B = 0$, $C = 1$",
+    "$A = 1$, $B = 1$, $C = 0$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$A = 1$, $B = 0$, $C = 1$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Name the two gate outputs.**\n\n- The OR gate gives $P = A + B$. LED−1 hangs off this node through a resistor, so **LED−1 glows when $P = 1$.**\n- The first AND gate gives $Q = P \\cdot C$.\n- The second AND gate takes $Q$ and $A$ (the line carried over the top), giving $R = A \\cdot Q = A \\cdot (A+B) \\cdot C$. LED−2 hangs off this node, so **LED−2 glows when $R = 1$.**\n\n**Work backwards from LED−2.** $R = 1$ needs all three of $A = 1$, $P = 1$ and $C = 1$. But $A = 1$ already forces $P = A + B = 1$, so the condition collapses to\n\n$$ A = 1 \\quad\\text{and}\\quad C = 1 $$\n\nand $B$ can be anything. And since $A = 1$ makes $P = 1$, LED−1 glows automatically. So **both LEDs glow exactly when $A = 1$ and $C = 1$.**\n\n**Test the options.**\n\n| option | $A$ | $B$ | $C$ | $P = A+B$ | $R = A\\cdot P\\cdot C$ | LEDs |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0 | 1 | 1 | 1 | 0 | only LED−1 |\n| 2 | 1 | 0 | 0 | 1 | 0 | only LED−1 |\n| 3 | 1 | 0 | 1 | 1 | 1 | **both** |\n| 4 | 1 | 1 | 0 | 1 | 0 | only LED−1 |\n\n$A = 1$, $B = 0$, $C = 1$.",
+   "svg": "<svg viewBox=\"0 0 490 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An OR gate driving LED-1 and feeding, with C, an AND gate whose output and A drive a second AND gate and LED-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>An OR gate driving LED-1 and feeding, with C, an AND gate whose output and A drive a second AND gate and LED-2</title><path d=\"M 26 70 L 64 70 L 64 77.7 L 90 77.72\"/><path d=\"M 50 70 L 50 24 L 340 24 L 340 59.7 L 360 59.72\"/><path d=\"M 26 100 L 70 100 L 70 94.3 L 90 94.28\"/><path d=\"M 130 86 L 160 86\"/><path d=\"M 160 86 L 160 118\"/><path d=\"M 160 162 L 160 177\"/><path d=\"M 160 213 L 160 228\"/><path d=\"M 160 86 L 220 86 L 220 77.7 L 250 77.72\"/><path d=\"M 26 290 L 232 290 L 232 94.3 L 250 94.28\"/><path d=\"M 290 86 L 330 86 L 330 76.3 L 360 76.28\"/><path d=\"M 400 68 L 430 68\"/><path d=\"M 430 68 L 430 98\"/><path d=\"M 430 142 L 430 157\"/><path d=\"M 430 193 L 430 208\"/><path d=\"M 90 68 Q 114 68 130 86 Q 114 104 90 104 Q 101.2 86 90 68 Z\"/><path d=\"M 250 68 H 272 A 18 18 0 0 1 272 104 H 250 Z\"/><path d=\"M 360 50 H 382 A 18 18 0 0 1 382 86 H 360 Z\"/><g transform=\"translate(160,140) rotate(90)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(160,195) rotate(90)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/><path d=\"M -4 -10 L 2 -17 M -1 -17 L 2 -17 L 2 -14\"/><path d=\"M 2 -10 L 8 -17 M 5 -17 L 8 -17 L 8 -14\"/></g><g transform=\"translate(430,120) rotate(90)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(430,175) rotate(90)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/><path d=\"M -4 -10 L 2 -17 M -1 -17 L 2 -17 L 2 -14\"/><path d=\"M 2 -10 L 8 -17 M 5 -17 L 8 -17 L 8 -14\"/></g><circle cx=\"26\" cy=\"70\" r=\"3\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"100\" r=\"3\" fill=\"currentColor\"/><circle cx=\"26\" cy=\"290\" r=\"3\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"70\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"86\" r=\"3\" fill=\"currentColor\"/><circle cx=\"430\" cy=\"68\" r=\"3\" fill=\"currentColor\"/><path d=\"M 148 228 H 172\"/><path d=\"M 152 234 H 168\"/><path d=\"M 156 240 H 164\"/><path d=\"M 418 208 H 442\"/><path d=\"M 422 214 H 438\"/><path d=\"M 426 220 H 434\"/><text x=\"14\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"14\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"14\" y=\"290\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"176\" y=\"190\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">LED-1</text><text x=\"446\" y=\"170\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">LED-2</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q46",

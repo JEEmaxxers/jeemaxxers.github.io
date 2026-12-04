@@ -1184,22 +1184,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.diode-circuits",
+   "pattern_id": "series-resistor-from-a-rating",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The maximum rated power of the LED is 2 mW and it is used in the circuit with input voltage of 5 V as shown in the figure below. The current through resistance $R_S$ is 0.5 mA.\n\nThe minimum value of the resistance of $R_S$, to ensure that the LED is not damaged is ______ k$\\Omega$.",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "5"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Which branch carries the current.** Two branches hang across the output of $R_S$: the $1\\ \\text{k}\\Omega$ resistor in series with a diode, and the LED. In the middle branch the diode's cathode faces the top node, so current trying to flow down that branch would have to enter the cathode — it is **reverse biased** and carries nothing. The whole 0.5 mA therefore goes through the LED.\n\n**Voltage across the LED at its rating.** The LED must not exceed 2 mW, and it is carrying 0.5 mA:\n\n$$ V_{\\text{LED}} = \\frac{P_{\\max}}{I} = \\frac{2 \\times 10^{-3}}{0.5 \\times 10^{-3}} = 4\\ \\text{V} $$\n\n**What is left for $R_S$.** $R_S$ and the LED are in series across the 5 V supply, so\n\n$$ V_{R_S} = 5 - 4 = 1\\ \\text{V} $$\n\n**The resistance.**\n\n$$ R_S = \\frac{V_{R_S}}{I} = \\frac{1}{0.5 \\times 10^{-3}} = 2000\\ \\Omega = 2\\ \\text{k}\\Omega $$\n\n**Why this is the minimum.** Lowering $R_S$ would raise the current above 0.5 mA and push the LED past 2 mW. So $2\\ \\text{k}\\Omega$ is the smallest value that keeps it safe.",
+   "svg": "<svg viewBox=\"0 0 340 224\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 5 V cell driving an LED through a series resistor, with a reverse-biased diode branch alongside\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 5 V cell driving an LED through a series resistor, with a reverse-biased diode branch alongside</title><path d=\"M 50 60 L 110 60\"/><path d=\"M 150 60 L 270 60\"/><path d=\"M 50 60 L 50 112\"/><path d=\"M 50 148 L 50 200\"/><path d=\"M 185 60 L 185 80\"/><path d=\"M 185 120 L 185 138\"/><path d=\"M 185 172 L 185 200\"/><path d=\"M 270 60 L 270 122\"/><path d=\"M 270 158 L 270 200\"/><path d=\"M 50 200 L 270 200\"/><g transform=\"translate(50,130) rotate(90)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"34\" y=\"130\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">5 V</text><g transform=\"translate(130,60) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"130\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R<tspan font-size=\"10\" dy=\"3.38\">S</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(185,100) rotate(90)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"198\" y=\"100\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">R = 1 kΩ</text><g transform=\"translate(185,155) rotate(270)\"><path d=\"M -17 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 17 0\"/></g><g transform=\"translate(270,140) rotate(90)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/><path d=\"M -4 -10 L 2 -17 M -1 -17 L 2 -17 L 2 -14\"/><path d=\"M 2 -10 L 8 -17 M 5 -17 L 8 -17 L 8 -14\"/></g><path d=\"M 72 44 L 98 44\"/><path d=\"M 98 44 L 91 47.6 L 91 40.4 Z\" fill=\"currentColor\"/><text x=\"85\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">0.5 mA</text><text x=\"286\" y=\"128\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2 mW</text><text x=\"286\" y=\"148\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">LED</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q40",

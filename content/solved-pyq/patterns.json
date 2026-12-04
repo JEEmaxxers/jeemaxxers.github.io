@@ -883,6 +883,52 @@
    "approach_note": "One curved boundary between two media is not a lens — use the single-surface formula, with R positive when the centre of curvature lies on the outgoing side. The magnification is m = n1 v / (n2 u), which is *not* the v/u of a lens, and forgetting the refractive indices is the standard way to lose this question."
   }
  ],
+ "phy.semiconductors.diode-circuits": [
+  {
+   "id": "diode-as-a-resistance",
+   "name": "Diode replaced by its forward resistance",
+   "approach_note": "Decide for each diode whether it is forward or reverse biased, then redraw the circuit with the forward ones replaced by the stated forward resistance and the reverse ones replaced by a break. What is left is an ordinary resistor network, so the usual series–parallel rules (or $\\tau = RC$) finish the job."
+  },
+  {
+   "id": "series-resistor-from-a-rating",
+   "name": "Series resistor from a power or current rating",
+   "approach_note": "The rating fixes the largest current the device may carry: $I_{\\max} = P_{\\max}/V_{\\text{device}}$. The series resistor then takes whatever voltage is left over, so $R_{\\min} = (V_{\\text{supply}} - V_{\\text{device}})/I_{\\max}$. Before using it, check which branches actually conduct — a reverse-biased branch carries nothing, so all of the current goes through the device you are protecting."
+  },
+  {
+   "id": "clipper-from-waveforms",
+   "name": "Clipping network identified from the waveforms",
+   "approach_note": "Read the *levels* at which the output stops following the input: those are the clipping voltages, and each one needs a branch that starts conducting exactly there. A diode in series with a Zener of voltage $V_Z$ clips one polarity at $V_Z$; to clip both polarities you need a second such pair facing the opposite way. A plain resistor cannot clip at all, and a bare diode clips near zero."
+  }
+ ],
+ "phy.semiconductors.junction-and-carriers": [
+  {
+   "id": "depletion-and-bias-reasoning",
+   "name": "Depletion width and bias, from carrier reasoning",
+   "approach_note": "No formula to plug into — the question is settled by asking *which carriers are moving and where the uncovered charge sits*. Two facts do almost all of the work: the depletion layer holds equal and opposite charge on the two sides, so $N_A x_p = N_D x_n$ and it spreads further into the **lightly** doped side; and the small reverse current is carried by **minority** carriers, which is why it saturates instead of growing with voltage."
+  }
+ ],
+ "phy.semiconductors.logic-gates": [
+  {
+   "id": "network-to-single-gate",
+   "name": "Reduce a gate network to one equivalent gate",
+   "approach_note": "Work left to right, writing the Boolean expression at every wire, and simplify with De Morgan's laws. Two shortcuts cover most of these: a NAND with both inputs tied together is an inverter, and $\\overline{\\overline{X}\\cdot\\overline{Y}} = X + Y$."
+  },
+  {
+   "id": "output-for-given-inputs",
+   "name": "Output of a network for given input values",
+   "approach_note": "Rather than build the whole truth table, push the given values through gate by gate and write the value on each wire. When the inputs are multi-bit binary numbers, every gate acts bit by bit, so do the same thing in parallel down the four columns."
+  },
+  {
+   "id": "output-waveform",
+   "name": "Output waveform of a gate network",
+   "approach_note": "First reduce the network to a Boolean expression and simplify it — the answer is often just one of the inputs. Then split the time axis at every edge of the input waveforms, evaluate the expression on each interval, and draw the resulting levels."
+  },
+  {
+   "id": "logic-driven-indicator",
+   "name": "Input combination that lights an indicator",
+   "approach_note": "An LED glows when the gate driving it outputs 1, so turn the question into a condition on the gate outputs and work *backwards* through the network. When two indicators must glow at once, take the conditions together — usually one of them forces most of the inputs."
+  }
+ ],
  "phy.wave-optics.fringe-width-and-fringe-shift": [
   {
    "id": "a-medium-changes-the-optical-path",

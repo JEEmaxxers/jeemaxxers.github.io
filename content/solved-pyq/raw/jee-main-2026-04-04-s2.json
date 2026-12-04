@@ -1368,22 +1368,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.junction-and-carriers",
+   "pattern_id": "depletion-and-bias-reasoning",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** A diode under reverse-biased condition provides very small current which is nearly independent of voltage until a critical limit at which the current increases drastically.\n\n**Reason R:** Below the critical voltage limit, only majority charge carriers flow which increases drastically above critical voltage.\n\nchoose the *correct* answer from the options given below",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A is true but R is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Check the Assertion.** Under reverse bias the applied field pushes majority carriers *away* from the junction, so the depletion layer widens and the diffusion current is switched off. What is left is a tiny current, of order microamperes, that saturates: it is set by how many minority carriers happen to be generated near the junction, not by how hard you pull them across. So raising the reverse voltage barely changes it — the flat reverse-saturation region of the characteristic. Beyond a critical reverse voltage (the breakdown voltage) avalanche or Zener breakdown sets in and the current shoots up. **A is true.**\n\n**Check the Reason.** It says the small reverse current is carried by *majority* carriers. That is exactly backwards. In reverse bias:\n\n- majority carriers (electrons in n, holes in p) are driven away from the junction and contribute essentially nothing;\n- the reverse saturation current is carried by **minority** carriers — the thermally generated electrons in the p-region and holes in the n-region — which the junction field happily sweeps across.\n\nThis is also why the reverse current saturates: the field can only carry across as many minority carriers as thermal generation supplies, so making the field stronger does not increase the current. **R is false.**\n\n**A is true but R is false.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q46",
@@ -1397,11 +1402,11 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.diode-circuits",
+   "pattern_id": "series-resistor-from-a-rating",
    "format": "numerical",
-   "question": "",
+   "question": "A diode has Zener voltage of 10 V and maximum power dissipation of 0.5 W, then the minimum resistance to be used in series with this diode for safety when it is connected to a 25 V power supply is ______ $\\Omega$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1409,10 +1414,10 @@
     "text": "300"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the rating limits.** In breakdown the Zener holds its voltage at $V_Z = 10$ V, so the power it dissipates is $P = V_Z I$. The rating $P_{\\max} = 0.5$ W therefore caps the current:\n\n$$ I_{\\max} = \\frac{P_{\\max}}{V_Z} = \\frac{0.5}{10} = 0.05\\ \\text{A} = 50\\ \\text{mA} $$\n\n**Where the rest of the supply goes.** The series resistor and the Zener share the 25 V supply, and the Zener keeps 10 V, so the resistor must drop\n\n$$ V_R = 25 - 10 = 15\\ \\text{V} $$\n\n**Smallest safe resistance.** The same current flows through both, so\n\n$$ R = \\frac{V_R}{I} = \\frac{15}{I} $$\n\nA smaller $R$ means a larger current, so the *minimum* safe resistance goes with the *maximum* allowed current:\n\n$$ R_{\\min} = \\frac{15}{0.05} = 300\\ \\Omega $$\n\n**Check.** At $300\\ \\Omega$ the current is 50 mA and the Zener dissipates $10 \\times 0.05 = 0.5$ W — exactly its rating. Any smaller resistor pushes it past that.\n\n$R_{\\min} = 300\\ \\Omega$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q47",
