@@ -1890,22 +1890,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.purification-and-separation",
+   "pattern_id": "choosing-the-right-separation-method",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement (I):** 1,2,3-Trihydroxypropane can be separated from water by simple distillation.\n\n**Statement (II):** An azeotropic mixture cannot be separated by fractional distillation.\n\nIn the light of the above statements, choose the **correct answer** from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — identify the compound.** 1,2,3-Trihydroxypropane is **glycerol**, $\\mathrm{CH_2OH\\text{–}CHOH\\text{–}CH_2OH}$.\n\n**Step 2 — why simple distillation fails here.** Glycerol's normal boiling point is about $290\\,^\\circ\\mathrm{C}$, and it **decomposes before it gets there**. A liquid that decomposes at its boiling point cannot be purified by simple distillation at atmospheric pressure; the standard method is **distillation under reduced pressure**, which is exactly how glycerol is recovered from spent lye in the soap industry. **Statement I is false.**\n\n**Step 3 — check Statement II.** An azeotrope boils at a constant temperature and gives off vapour of the *same* composition as the liquid. Fractional distillation works by exploiting the difference between liquid and vapour composition, so at the azeotropic composition there is nothing left to exploit and the mixture distils unchanged. **Statement II is true.**\n\n**Step 4 — choose.** Statement I false, Statement II true — option **(4)**.\n\n**The trap.** The boiling points of glycerol and water are hundreds of degrees apart, which makes \"simple distillation\" look obviously right. The decomposition is what rules it out, and that is a fact about glycerol you have to carry in.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q64",
@@ -2011,22 +2016,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "matching-tests-to-compounds",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List-I** with **List-II**.\n\n| | List-I — Mixture of compounds | | List-II — Reagent used to distinguish |\n|---|---|---|---|\n| A. | Diethyl amine + Ethyl amine | I. | Bromine water |\n| B. | Acetaldehyde + Acetone | II. | $\\mathrm{CHCl_3 + KOH}$, $\\Delta$ |\n| C. | Ethanol + Phenol | III. | Neutral $\\mathrm{FeCl_3}$ |\n| D. | Benzoic acid + Cinnamic acid | IV. | Ammoniacal silver nitrate |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-IV, B-II, C-I, D-III",
+    "A-IV, B-II, C-III, D-I",
+    "A-II, B-IV, C-I, D-III",
+    "A-II, B-IV, C-III, D-I"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A-II, B-IV, C-III, D-I"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A. Diethylamine (2°) + ethylamine (1°).** The **carbylamine test** — $\\mathrm{CHCl_3}$ with alcoholic $\\mathrm{KOH}$ on warming — is given **only by primary amines**, which form a foul-smelling isocyanide:\n\n$$\\mathrm{C_2H_5NH_2 + CHCl_3 + 3KOH \\xrightarrow{\\ \\Delta\\ } C_2H_5NC + 3KCl + 3H_2O}$$\n\nThe secondary amine gives nothing. **A–II.**\n\n**B. Acetaldehyde + acetone.** **Tollens' reagent** (ammoniacal silver nitrate) oxidises aldehydes and deposits a silver mirror; ketones do not react.\n\n$$\\mathrm{CH_3CHO + 2[Ag(NH_3)_2]^+ + 3OH^- \\rightarrow CH_3COO^- + 2Ag\\downarrow + 4NH_3 + 2H_2O}$$\n\n**B–IV.**\n\n**C. Ethanol + phenol.** **Neutral $\\mathrm{FeCl_3}$** gives an intense **violet** colour with phenol (a coloured iron–phenoxide complex); ethanol gives no colour. **C–III.**\n\n**D. Benzoic acid + cinnamic acid.** Both are carboxylic acids, so acid tests cannot separate them. Cinnamic acid, $\\mathrm{C_6H_5CH{=}CHCOOH}$, carries a $\\mathrm{C{=}C}$ and therefore **decolourises bromine water**; benzoic acid does not. **D–I.**\n\n**Answer: A-II, B-IV, C-III, D-I — option (4).**\n\n**How to do this fast.** Pick the reagent you are surest about — here $\\mathrm{CHCl_3 + KOH}$ can only mean a primary amine — and eliminate. That one assignment already removes two of the four options.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q68",

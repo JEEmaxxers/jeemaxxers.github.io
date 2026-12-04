@@ -2119,22 +2119,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "matching-tests-to-compounds",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List-I** with **List-II**.\n\n| | List-I — Compound | | List-II — Test |\n|---|---|---|---|\n| A. | Cyclohexanol (cyclohexane ring bearing $\\mathrm{-OH}$) | I. | Hinsberg's reagent test |\n| B. | Cyclohexylamine (cyclohexane ring bearing $\\mathrm{-NH_2}$) | II. | Phthalein dye test |\n| C. | Cyclohexanecarbaldehyde (cyclohexane ring bearing $\\mathrm{-CHO}$) | III. | Lucas test |\n| D. | Phenol (benzene ring bearing $\\mathrm{-OH}$) | IV. | Tollens' test |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-I, C-IV, D-II",
+    "A-III, B-IV, C-I, D-II",
+    "A-I, B-III, C-II, D-IV",
+    "A-I, B-II, C-III, D-IV"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A-III, B-I, C-IV, D-II"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — name each structure by the group it carries.** A is an **alcohol** (a saturated ring with $\\mathrm{-OH}$), B an **amine**, C an **aldehyde**, D a **phenol** (the $\\mathrm{-OH}$ sits on an aromatic ring).\n\n**Step 2 — pair each with its own test.**\n\n**A — Lucas test (III).** Lucas reagent ($\\mathrm{conc.\\ HCl} + \\mathrm{ZnCl_2}$) is the classifier for **alcohols**: tertiary alcohols cloud at once, secondary in minutes, primary only on heating. Cyclohexanol is a secondary alcohol.\n\n**B — Hinsberg's reagent test (I).** Benzenesulphonyl chloride sorts **amines** into primary (product soluble in alkali), secondary (product insoluble in alkali) and tertiary (no reaction).\n\n**C — Tollens' test (IV).** Ammoniacal $\\mathrm{AgNO_3}$ is reduced to a silver mirror by an **aldehyde**.\n\n**D — Phthalein dye test (II).** Heating with phthalic anhydride and conc. $\\mathrm{H_2SO_4}$ and then making the solution alkaline gives a pink colour — the classic test for a **phenol**. (It is the phenolphthalein synthesis, run as a test.)\n\n**Answer: A-III, B-I, C-IV, D-II — option (1).**\n\n**Why the alcohol and the phenol must not be swapped.** Lucas reagent works through a carbocation, which an aryl carbon cannot form, so phenol gives no Lucas reaction at all; and the phthalein dye test needs an aromatic ring to build the dye, which cyclohexanol does not have. Each test belongs to exactly one of the two $\\mathrm{-OH}$ compounds.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q71",
@@ -2264,11 +2269,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "element-percentage-from-a-carius-precipitate",
    "format": "numerical",
-   "question": "",
+   "question": "In sulphur estimation, $2.0 \\times 10^{-3}$ mol of an organic compound $(X)$ (molar mass $76\\ \\mathrm{g\\ mol^{-1}}$) gave $0.4813$ g of barium sulphate (molar mass $233\\ \\mathrm{g\\ mol^{-1}}$). The percentage of sulphur in the compound $(X)$ is \\_\\_\\_\\_\\_\\_ $\\times 10^{-1}$ %. (Nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2276,10 +2281,10 @@
     "text": "435"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — mass of the organic sample.**\n\n$$m_X = n \\times M = (2.0 \\times 10^{-3}) \\times 76 = 0.152\\ \\mathrm{g}$$\n\n**Step 2 — moles of barium sulphate, and hence of sulphur.** Each $\\mathrm{BaSO_4}$ carries exactly one sulphur atom:\n\n$$n_{\\mathrm{BaSO_4}} = \\frac{0.4813}{233} = 2.066 \\times 10^{-3}\\ \\mathrm{mol} = n_\\mathrm{S}$$\n\n**Step 3 — mass of sulphur.**\n\n$$m_\\mathrm{S} = 2.066 \\times 10^{-3} \\times 32 = 0.06611\\ \\mathrm{g}$$\n\n**Step 4 — percentage, then match the units asked for.**\n\n$$\\%\\,\\mathrm{S} = \\frac{0.06611}{0.152} \\times 100 = 43.49\\%$$\n\nThe answer is wanted as a multiple of $10^{-1}$ %, so\n\n$$\\%\\,\\mathrm{S} = 434.9 \\times 10^{-1}\\,\\% \\approx \\boxed{435}$$\n\n**Read the units on the blank.** The chemistry here is one line; nearly every mark lost on this question is lost by writing 43 instead of 435. A $\\times 10^{-1}$ on the answer line means the number you type is ten times the percentage.\n\n**A footnote on $X$.** A molar mass of $76\\ \\mathrm{g\\ mol^{-1}}$ with about 43% sulphur works out at roughly one sulphur per molecule — consistent with something like $\\mathrm{CS_2}$-free thiourea-type analysis; the identity is not needed for the calculation.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

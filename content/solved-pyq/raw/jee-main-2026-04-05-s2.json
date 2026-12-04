@@ -1866,22 +1866,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.purification-and-separation",
+   "pattern_id": "choosing-the-right-separation-method",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List-I** with **List-II**.\n\n| | List-I — Purification technique | | List-II — Used to separate |\n|---|---|---|---|\n| A. | Simple distillation | I. | Steam volatile compound |\n| B. | Fractional distillation | II. | Two liquids with large difference in boiling points |\n| C. | Steam distillation | III. | Liquid decomposing at its boiling point |\n| D. | Distillation under reduced pressure | IV. | Two liquids with close boiling points |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-I, D-IV",
+    "A-II, B-IV, C-I, D-III",
+    "A-II, B-IV, C-III, D-I",
+    "A-IV, B-III, C-II, D-I"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "A-II, B-IV, C-I, D-III"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — Simple distillation → II.** It works only when the vapour leaving the flask is already almost pure, which needs a **large** boiling-point gap (roughly 25–30 °C or more). Everyday example: separating chloroform (bp 61 °C) from aniline (bp 184 °C).\n\n**B — Fractional distillation → IV.** When the boiling points are **close**, one vaporisation is not enough. A fractionating column provides many successive condensation–vaporisation cycles, each enriching the vapour a little further in the more volatile component. Everyday example: separating the fractions of crude oil.\n\n**C — Steam distillation → I.** For a compound that is **steam volatile** and immiscible with water. The mixture boils when the *sum* of the two vapour pressures reaches atmospheric, so it distils well below 100 °C — which is how heat-sensitive essential oils and aniline are purified.\n\n**D — Distillation under reduced pressure → III.** Lowering the external pressure lowers the boiling point, so a liquid that would **decompose at its normal boiling point** can be distilled safely. Everyday example: recovering glycerol from spent lye.\n\n**Answer: A-II, B-IV, C-I, D-III — option (2).**\n\n**A one-line way to remember it.** Each technique removes one obstacle: *too similar* → fractional; *too hot* → reduced pressure; *too fragile but steam-volatile* → steam; *nothing in the way* → simple.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q63",

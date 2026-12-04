@@ -1,0 +1,128 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.practical-organic",
+ "chapterSlug": "practical-organic",
+ "chapterFullSlug": "che-practical-organic",
+ "chapterName": "Purification, Estimation & Tests of Organic Compounds",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.practical-organic.quantitative-estimation",
+ "subtopicSlug": "quantitative-estimation",
+ "subtopicName": "Quantitative estimation of elements",
+ "patterns": [
+  {
+   "id": "combustion-analysis-for-carbon-and-hydrogen",
+   "name": "Carbon and hydrogen from combustion products",
+   "approach_note": "All the carbon ends up as $\\mathrm{CO_2}$ and all the hydrogen as $\\mathrm{H_2O}$, so $m_\\mathrm{C} = \\frac{12}{44}m_{\\mathrm{CO_2}}$ and $m_\\mathrm{H} = \\frac{2}{18}m_{\\mathrm{H_2O}}$. Divide by the sample mass for the percentages — or, when a percentage is given and the sample mass is not, run the same relation backwards.",
+   "count": 1
+  },
+  {
+   "id": "element-percentage-from-a-carius-precipitate",
+   "name": "Element percentage from a Carius precipitate",
+   "approach_note": "Carius estimation always reduces to one line: the whole of the element sits in the weighed precipitate, so take its mass fraction in the precipitate ($\\mathrm{S}$ in $\\mathrm{BaSO_4}$, $\\mathrm{Br}$ in $\\mathrm{AgBr}$), multiply by the precipitate mass, and divide by the mass of organic compound taken. If an empirical formula is wanted, convert every percentage to moles and scale to the smallest.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q62",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "combustion-analysis-for-carbon-and-hydrogen",
+   "format": "single",
+   "question": "Complete combustion of $X$ g of an organic compound gave $0.25$ g of $\\mathrm{CO_2}$ and $0.12$ g of $\\mathrm{H_2O}$. If the % of carbon is 25% and of hydrogen is 4.89%, then $X = $ \\_\\_\\_\\_\\_\\_ $\\times 10^{-3}$ g. (Nearest integer)\n\n(Molar masses of C, H and O are 12, 1 and 16 $\\mathrm{g\\ mol^{-1}}$ respectively.)",
+   "options": [
+    "273",
+    "27",
+    "2730",
+    "227"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "273"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — get the mass of carbon in the sample.** Every carbon atom leaves as $\\mathrm{CO_2}$, and carbon is $\\frac{12}{44}$ of $\\mathrm{CO_2}$ by mass:\n\n$$m_\\mathrm{C} = \\frac{12}{44} \\times 0.25 = 0.06818\\ \\mathrm{g}$$\n\n**Step 2 — turn the percentage round to find the sample mass.** By definition\n\n$$\\%\\,\\mathrm{C} = \\frac{m_\\mathrm{C}}{X} \\times 100 \\;\\Rightarrow\\; 25 = \\frac{0.06818}{X} \\times 100$$\n\n$$X = \\frac{0.06818}{0.25} = 0.2727\\ \\mathrm{g} = 272.7 \\times 10^{-3}\\ \\mathrm{g} \\approx \\boxed{273}$$\n\nThis is option **(1)**.\n\n**Step 3 — verify with the hydrogen figure.** Hydrogen is $\\frac{2}{18}$ of $\\mathrm{H_2O}$ by mass:\n\n$$m_\\mathrm{H} = \\frac{2}{18} \\times 0.12 = 0.01333\\ \\mathrm{g}$$\n\n$$\\%\\,\\mathrm{H} = \\frac{0.01333}{0.2727} \\times 100 = 4.89\\%$$\n\nwhich is exactly the value quoted. The two independent routes agree, so $X = 273 \\times 10^{-3}$ g is secure.\n\n**Note the structure of the question.** The hydrogen data is not spare information — it is the built-in check. In Dumas- and Liebig-style estimation problems, always run the second element through as confirmation when it is given.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "element-percentage-from-a-carius-precipitate",
+   "format": "numerical",
+   "question": "$2.0$ g of a bromo hydrocarbon $(X)$ was subjected to Carius analysis and gave $3.36$ g of $\\mathrm{AgBr}$. The percentage of carbon in the compound $(X)$ is 26.7%. The total number of carbon atoms in the empirical formula for compound $(X)$ is \\_\\_\\_\\_\\_\\_.\n\n(Given molar mass in $\\mathrm{g\\ mol^{-1}}$: H 1, C 12, Br 80, Ag 108)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — percentage of bromine from the silver bromide.** The molar mass of $\\mathrm{AgBr}$ is $108 + 80 = 188\\ \\mathrm{g\\ mol^{-1}}$, so\n\n$$m_{\\mathrm{Br}} = \\frac{80}{188} \\times 3.36 = 1.430\\ \\mathrm{g}$$\n\n$$\\%\\,\\mathrm{Br} = \\frac{1.430}{2.0} \\times 100 = 71.5\\%$$\n\n**Step 2 — hydrogen by difference.** $X$ is a bromo *hydrocarbon*, so it contains only C, H and Br:\n\n$$\\%\\,\\mathrm{H} = 100 - 26.7 - 71.5 = 1.8\\%$$\n\n**Step 3 — convert percentages to moles.**\n\n| element | % | ÷ atomic mass | mole ratio |\n|---|---|---|---|\n| C | 26.7 | $26.7/12 = 2.225$ | $2.49$ |\n| H | 1.8 | $1.8/1 = 1.80$ | $2.01$ |\n| Br | 71.5 | $71.5/80 = 0.894$ | $1.00$ |\n\n(The last column divides by the smallest, $0.894$.)\n\n**Step 4 — clear the halves.** The ratio $\\mathrm{C : H : Br} = 2.49 : 2.01 : 1$ is not whole, so double it:\n\n$$\\mathrm{C : H : Br} = 4.98 : 4.02 : 2 \\approx 5 : 4 : 2$$\n\nThe empirical formula is $\\mathrm{C_5H_4Br_2}$, so the number of carbon atoms is\n\n$$\\boxed{5}$$\n\n**Watch for the half-integer.** A mole ratio landing near $x.5$ is the standard signal to multiply through by 2 rather than round — rounding $2.49$ to $2$ here would have given the wrong formula entirely.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q75",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "element-percentage-from-a-carius-precipitate",
+   "format": "numerical",
+   "question": "In sulphur estimation, $2.0 \\times 10^{-3}$ mol of an organic compound $(X)$ (molar mass $76\\ \\mathrm{g\\ mol^{-1}}$) gave $0.4813$ g of barium sulphate (molar mass $233\\ \\mathrm{g\\ mol^{-1}}$). The percentage of sulphur in the compound $(X)$ is \\_\\_\\_\\_\\_\\_ $\\times 10^{-1}$ %. (Nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 435,
+    "text": "435"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — mass of the organic sample.**\n\n$$m_X = n \\times M = (2.0 \\times 10^{-3}) \\times 76 = 0.152\\ \\mathrm{g}$$\n\n**Step 2 — moles of barium sulphate, and hence of sulphur.** Each $\\mathrm{BaSO_4}$ carries exactly one sulphur atom:\n\n$$n_{\\mathrm{BaSO_4}} = \\frac{0.4813}{233} = 2.066 \\times 10^{-3}\\ \\mathrm{mol} = n_\\mathrm{S}$$\n\n**Step 3 — mass of sulphur.**\n\n$$m_\\mathrm{S} = 2.066 \\times 10^{-3} \\times 32 = 0.06611\\ \\mathrm{g}$$\n\n**Step 4 — percentage, then match the units asked for.**\n\n$$\\%\\,\\mathrm{S} = \\frac{0.06611}{0.152} \\times 100 = 43.49\\%$$\n\nThe answer is wanted as a multiple of $10^{-1}$ %, so\n\n$$\\%\\,\\mathrm{S} = 434.9 \\times 10^{-1}\\,\\% \\approx \\boxed{435}$$\n\n**Read the units on the blank.** The chemistry here is one line; nearly every mark lost on this question is lost by writing 43 instead of 435. A $\\times 10^{-1}$ on the answer line means the number you type is ten times the percentage.\n\n**A footnote on $X$.** A molar mass of $76\\ \\mathrm{g\\ mol^{-1}}$ with about 43% sulphur works out at roughly one sulphur per molecule — consistent with something like $\\mathrm{CS_2}$-free thiourea-type analysis; the identity is not needed for the calculation.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

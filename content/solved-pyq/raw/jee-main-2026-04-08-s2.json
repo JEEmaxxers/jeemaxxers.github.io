@@ -1871,22 +1871,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.purification-and-separation",
+   "pattern_id": "how-distillation-actually-works",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** Vapours of the liquid with higher boiling point condense before vapours of the liquid with lower boiling point in fractional distillation.\n\n**Statement II:** The vapours rising up in the fractionating column become richer in the high boiling component of the mixture.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — picture what happens inside the column.** A fractionating column is packed with beads or shaped into bubble plates so that rising vapour meets descending liquid over and over. There is a **temperature gradient**: hottest at the bottom, coolest at the top.\n\n**Step 2 — Statement I.** As the mixed vapour climbs and cools, the component with the **higher** boiling point is the first to reach its condensation temperature, so it condenses first and trickles back down into the flask. **Statement I is true.**\n\n**Step 3 — Statement II.** Because the high-boiling component keeps dropping out on the way up, what continues to rise is steadily **depleted** in it. The vapour reaching the top is therefore richer in the **low** boiling (more volatile) component — which is why that component is the one collected first. The statement asserts the opposite. **Statement II is false.**\n\n**Step 4 — choose.** Statement I true, Statement II false — option **(3)**.\n\n**They are two halves of the same fact.** Each condensation–vaporisation cycle is effectively one extra simple distillation; the more plates the column has, the purer the more volatile component that emerges at the top. Statements I and II describe the same process from opposite ends, and only one of them is phrased correctly.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q63",

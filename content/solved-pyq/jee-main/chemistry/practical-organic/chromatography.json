@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.practical-organic",
+ "chapterSlug": "practical-organic",
+ "chapterFullSlug": "che-practical-organic",
+ "chapterName": "Purification, Estimation & Tests of Organic Compounds",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.practical-organic.chromatography",
+ "subtopicSlug": "chromatography",
+ "subtopicName": "Chromatography and R_f values",
+ "patterns": [
+  {
+   "id": "rf-after-a-change-in-polarity",
+   "name": "R_f after a change in polarity",
+   "approach_note": "On ordinary silica or paper the stationary phase is polar, so the **more polar** compound sticks harder and travels less — its $R_f$ falls. Work out what the reaction does to polarity (an alkene becoming an alcohol goes up in polarity, an alcohol becoming an ester goes down) and move $R_f$ the opposite way.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-06-s1-q63",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.chromatography",
+   "pattern_id": "rf-after-a-change-in-polarity",
+   "format": "single",
+   "question": "The $R_f$ value for 2-methylpropene in a solvent system (ethyl acetate + ether) is $0.42$. 2-Methylpropene is treated with dilute $\\mathrm{H_2SO_4}$ to give the major organic product $(X)$. The $R_f$ value for $(X)$ in the same solvent system under identical conditions will be:",
+   "options": [
+    "0.42",
+    "0.82",
+    "0.62",
+    "0.12"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "0.12"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — identify the product.** Dilute $\\mathrm{H_2SO_4}$ hydrates an alkene by **Markovnikov** addition: the proton goes to the carbon with more hydrogens, generating the more stable carbocation.\n\n$$\\mathrm{(CH_3)_2C{=}CH_2 \\;\\xrightarrow{\\ dil.\\ H_2SO_4\\ }\\; (CH_3)_3C\\text{–}OH}$$\n\nThe tertiary carbocation $\\mathrm{(CH_3)_3C^+}$ is the stable one, so $X$ is **2-methylpropan-2-ol** (*tert*-butyl alcohol).\n\n**Step 2 — compare the polarities.** 2-Methylpropene is a pure hydrocarbon — non-polar. 2-Methylpropan-2-ol carries an $\\mathrm{-OH}$ group, so it is distinctly polar and can hydrogen bond.\n\n**Step 3 — apply the rule for normal-phase chromatography.** The stationary phase (silica or paper) is **polar**. A more polar solute adsorbs more strongly, spends more of its time on the plate and less in the moving solvent, and therefore travels a **shorter** distance:\n\n$$R_f = \\frac{\\text{distance travelled by the solute}}{\\text{distance travelled by the solvent front}}$$\n\nMore polar ⟹ **smaller** $R_f$.\n\n**Step 4 — pick the value.** $X$ must have $R_f < 0.42$, and the only option below it is\n\n$$\\boxed{0.12}$$\n\noption **(4)**.\n\n**Eliminating the rest in one glance.** $0.42$ would mean the reaction changed nothing; $0.62$ and $0.82$ would mean the alcohol is *less* polar than the alkene. Only one option can be right once the direction is settled — the exact number never has to be calculated.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

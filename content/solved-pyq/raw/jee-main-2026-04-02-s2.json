@@ -1856,22 +1856,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "combustion-analysis-for-carbon-and-hydrogen",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Complete combustion of $X$ g of an organic compound gave $0.25$ g of $\\mathrm{CO_2}$ and $0.12$ g of $\\mathrm{H_2O}$. If the % of carbon is 25% and of hydrogen is 4.89%, then $X = $ \\_\\_\\_\\_\\_\\_ $\\times 10^{-3}$ g. (Nearest integer)\n\n(Molar masses of C, H and O are 12, 1 and 16 $\\mathrm{g\\ mol^{-1}}$ respectively.)",
+   "options": [
+    "273",
+    "27",
+    "2730",
+    "227"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "273"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — get the mass of carbon in the sample.** Every carbon atom leaves as $\\mathrm{CO_2}$, and carbon is $\\frac{12}{44}$ of $\\mathrm{CO_2}$ by mass:\n\n$$m_\\mathrm{C} = \\frac{12}{44} \\times 0.25 = 0.06818\\ \\mathrm{g}$$\n\n**Step 2 — turn the percentage round to find the sample mass.** By definition\n\n$$\\%\\,\\mathrm{C} = \\frac{m_\\mathrm{C}}{X} \\times 100 \\;\\Rightarrow\\; 25 = \\frac{0.06818}{X} \\times 100$$\n\n$$X = \\frac{0.06818}{0.25} = 0.2727\\ \\mathrm{g} = 272.7 \\times 10^{-3}\\ \\mathrm{g} \\approx \\boxed{273}$$\n\nThis is option **(1)**.\n\n**Step 3 — verify with the hydrogen figure.** Hydrogen is $\\frac{2}{18}$ of $\\mathrm{H_2O}$ by mass:\n\n$$m_\\mathrm{H} = \\frac{2}{18} \\times 0.12 = 0.01333\\ \\mathrm{g}$$\n\n$$\\%\\,\\mathrm{H} = \\frac{0.01333}{0.2727} \\times 100 = 4.89\\%$$\n\nwhich is exactly the value quoted. The two independent routes agree, so $X = 273 \\times 10^{-3}$ g is secure.\n\n**Note the structure of the question.** The hydrogen data is not spare information — it is the built-in check. In Dumas- and Liebig-style estimation problems, always run the second element through as confirmation when it is given.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q63",

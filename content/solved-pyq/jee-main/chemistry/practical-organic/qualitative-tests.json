@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.practical-organic",
+ "chapterSlug": "practical-organic",
+ "chapterFullSlug": "che-practical-organic",
+ "chapterName": "Purification, Estimation & Tests of Organic Compounds",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.practical-organic.qualitative-tests",
+ "subtopicSlug": "qualitative-tests",
+ "subtopicName": "Tests that distinguish functional groups",
+ "patterns": [
+  {
+   "id": "matching-tests-to-compounds",
+   "name": "Matching a test to the compound it identifies",
+   "approach_note": "Work from the reagent, not the compound: neutral $\\mathrm{FeCl_3}$ means phenol (violet), Tollens' reagent means an aldehyde (silver mirror), the carbylamine test ($\\mathrm{CHCl_3} + \\mathrm{KOH}$) means a primary amine, Hinsberg's reagent sorts primary from secondary from tertiary amines, Lucas reagent sorts alcohols, bromine water means an alkene or a phenol, and the phthalein dye test means phenol. One reagent usually pins down exactly one entry, and the rest follow.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q67",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 67,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "matching-tests-to-compounds",
+   "format": "single",
+   "question": "Match **List-I** with **List-II**.\n\n| | List-I — Mixture of compounds | | List-II — Reagent used to distinguish |\n|---|---|---|---|\n| A. | Diethyl amine + Ethyl amine | I. | Bromine water |\n| B. | Acetaldehyde + Acetone | II. | $\\mathrm{CHCl_3 + KOH}$, $\\Delta$ |\n| C. | Ethanol + Phenol | III. | Neutral $\\mathrm{FeCl_3}$ |\n| D. | Benzoic acid + Cinnamic acid | IV. | Ammoniacal silver nitrate |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-IV, B-II, C-I, D-III",
+    "A-IV, B-II, C-III, D-I",
+    "A-II, B-IV, C-I, D-III",
+    "A-II, B-IV, C-III, D-I"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A-II, B-IV, C-III, D-I"
+   },
+   "answer_source": "official",
+   "solution": "**A. Diethylamine (2°) + ethylamine (1°).** The **carbylamine test** — $\\mathrm{CHCl_3}$ with alcoholic $\\mathrm{KOH}$ on warming — is given **only by primary amines**, which form a foul-smelling isocyanide:\n\n$$\\mathrm{C_2H_5NH_2 + CHCl_3 + 3KOH \\xrightarrow{\\ \\Delta\\ } C_2H_5NC + 3KCl + 3H_2O}$$\n\nThe secondary amine gives nothing. **A–II.**\n\n**B. Acetaldehyde + acetone.** **Tollens' reagent** (ammoniacal silver nitrate) oxidises aldehydes and deposits a silver mirror; ketones do not react.\n\n$$\\mathrm{CH_3CHO + 2[Ag(NH_3)_2]^+ + 3OH^- \\rightarrow CH_3COO^- + 2Ag\\downarrow + 4NH_3 + 2H_2O}$$\n\n**B–IV.**\n\n**C. Ethanol + phenol.** **Neutral $\\mathrm{FeCl_3}$** gives an intense **violet** colour with phenol (a coloured iron–phenoxide complex); ethanol gives no colour. **C–III.**\n\n**D. Benzoic acid + cinnamic acid.** Both are carboxylic acids, so acid tests cannot separate them. Cinnamic acid, $\\mathrm{C_6H_5CH{=}CHCOOH}$, carries a $\\mathrm{C{=}C}$ and therefore **decolourises bromine water**; benzoic acid does not. **D–I.**\n\n**Answer: A-II, B-IV, C-III, D-I — option (4).**\n\n**How to do this fast.** Pick the reagent you are surest about — here $\\mathrm{CHCl_3 + KOH}$ can only mean a primary amine — and eliminate. That one assignment already removes two of the four options.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "matching-tests-to-compounds",
+   "format": "single",
+   "question": "Match **List-I** with **List-II**.\n\n| | List-I — Compound | | List-II — Test |\n|---|---|---|---|\n| A. | Cyclohexanol (cyclohexane ring bearing $\\mathrm{-OH}$) | I. | Hinsberg's reagent test |\n| B. | Cyclohexylamine (cyclohexane ring bearing $\\mathrm{-NH_2}$) | II. | Phthalein dye test |\n| C. | Cyclohexanecarbaldehyde (cyclohexane ring bearing $\\mathrm{-CHO}$) | III. | Lucas test |\n| D. | Phenol (benzene ring bearing $\\mathrm{-OH}$) | IV. | Tollens' test |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-I, C-IV, D-II",
+    "A-III, B-IV, C-I, D-II",
+    "A-I, B-III, C-II, D-IV",
+    "A-I, B-II, C-III, D-IV"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A-III, B-I, C-IV, D-II"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — name each structure by the group it carries.** A is an **alcohol** (a saturated ring with $\\mathrm{-OH}$), B an **amine**, C an **aldehyde**, D a **phenol** (the $\\mathrm{-OH}$ sits on an aromatic ring).\n\n**Step 2 — pair each with its own test.**\n\n**A — Lucas test (III).** Lucas reagent ($\\mathrm{conc.\\ HCl} + \\mathrm{ZnCl_2}$) is the classifier for **alcohols**: tertiary alcohols cloud at once, secondary in minutes, primary only on heating. Cyclohexanol is a secondary alcohol.\n\n**B — Hinsberg's reagent test (I).** Benzenesulphonyl chloride sorts **amines** into primary (product soluble in alkali), secondary (product insoluble in alkali) and tertiary (no reaction).\n\n**C — Tollens' test (IV).** Ammoniacal $\\mathrm{AgNO_3}$ is reduced to a silver mirror by an **aldehyde**.\n\n**D — Phthalein dye test (II).** Heating with phthalic anhydride and conc. $\\mathrm{H_2SO_4}$ and then making the solution alkaline gives a pink colour — the classic test for a **phenol**. (It is the phenolphthalein synthesis, run as a test.)\n\n**Answer: A-III, B-I, C-IV, D-II — option (1).**\n\n**Why the alcohol and the phenol must not be swapped.** Lucas reagent works through a carbocation, which an aryl carbon cannot form, so phenol gives no Lucas reaction at all; and the phthalein dye test needs an aromatic ring to build the dye, which cyclohexanol does not have. Each test belongs to exactly one of the two $\\mathrm{-OH}$ compounds.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 196,
+   "count": 208,
    "years": [
     2026
    ],
@@ -208,7 +208,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 69,
+     "count": 81,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -594,6 +594,90 @@
       {
        "name": "Organic Chemistry",
        "chapters": [
+        {
+         "id": "che.practical-organic",
+         "slug": "practical-organic",
+         "fullSlug": "che-practical-organic",
+         "name": "Purification, Estimation & Tests of Organic Compounds",
+         "count": 12,
+         "subtopics": [
+          {
+           "id": "che.practical-organic.purification-and-separation",
+           "slug": "purification-and-separation",
+           "name": "Purification and separation of organic compounds",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "choosing-the-right-separation-method",
+             "name": "Choosing the right separation method",
+             "count": 3
+            },
+            {
+             "id": "how-distillation-actually-works",
+             "name": "How distillation actually works",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.practical-organic.quantitative-estimation",
+           "slug": "quantitative-estimation",
+           "name": "Quantitative estimation of elements",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "combustion-analysis-for-carbon-and-hydrogen",
+             "name": "Carbon and hydrogen from combustion products",
+             "count": 1
+            },
+            {
+             "id": "element-percentage-from-a-carius-precipitate",
+             "name": "Element percentage from a Carius precipitate",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.practical-organic.indicators-and-titrimetry",
+           "slug": "indicators-and-titrimetry",
+           "name": "Indicators and titrimetric analysis",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "indicators-and-primary-standards",
+             "name": "Indicators and primary standards",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.practical-organic.qualitative-tests",
+           "slug": "qualitative-tests",
+           "name": "Tests that distinguish functional groups",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "matching-tests-to-compounds",
+             "name": "Matching a test to the compound it identifies",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.practical-organic.chromatography",
+           "slug": "chromatography",
+           "name": "Chromatography and R_f values",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "rf-after-a-change-in-polarity",
+             "name": "R_f after a change in polarity",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "che.amines",
          "slug": "amines",
@@ -1249,10 +1333,10 @@
   }
  },
  "totals": {
-  "published": 196,
-  "held": 0,
-  "notTranscribed": 479,
-  "subtopics": 62,
-  "patterns": 113
+  "published": 208,
+  "held": 1,
+  "notTranscribed": 466,
+  "subtopics": 67,
+  "patterns": 120
  }
 }

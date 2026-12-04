@@ -1866,22 +1866,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.purification-and-separation",
+   "pattern_id": "choosing-the-right-separation-method",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** A mixture of $\\mathrm{C_{12}H_{22}O_{11}}$ (sugar) and $\\mathrm{NaCl}$ can be separated by dissolving sugar in alcohol, due to differential solubility.\n\n**Statement II:** Rose essence from rose petals is separated by steam distillation due to its high volatility and insolubility in $\\mathrm{H_2O}$.\n\nIn the light of the above statements, choose the **correct** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — check Statement I.** Sucrose is a polyhydroxy molecule that hydrogen bonds readily with ethanol and dissolves in it. Sodium chloride is ionic, and ethanol's dielectric constant is far too low to pull the lattice apart, so $\\mathrm{NaCl}$ is essentially **insoluble** in alcohol. Stirring the mixture with ethanol therefore takes the sugar into solution and leaves the salt behind to be filtered off — a textbook use of **differential solubility**. **Statement I is true.**\n\n**Step 2 — check Statement II.** Steam distillation needs exactly two things of the substance: it must be **volatile in steam** and **immiscible with water**. The mixture then boils when\n\n$$p^{\\circ}_{\\text{compound}} + p^{\\circ}_{\\mathrm{H_2O}} = p_{\\text{atmospheric}}$$\n\nwhich happens below $100\\,^\\circ\\mathrm{C}$, so a delicate compound comes over without being heated to its own boiling point. The fragrant oils of rose petals satisfy both conditions and are indeed obtained this way. **Statement II is true.**\n\n**Step 3 — choose.** Both true — option **(1)**.\n\n**The point behind both statements.** Neither separation relies on a chemical reaction. One exploits a difference in solubility, the other a difference in miscibility and volatility; purification is almost always about finding the one physical property in which the two components disagree most.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q63",
