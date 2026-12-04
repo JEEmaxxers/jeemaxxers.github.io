@@ -1,0 +1,170 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.complex",
+ "chapterSlug": "complex",
+ "chapterFullSlug": "mat-complex",
+ "chapterName": "Complex Numbers",
+ "unit": "Algebra",
+ "subtopic": "mat.complex.loci-in-the-argand-plane",
+ "subtopicSlug": "loci-in-the-argand-plane",
+ "subtopicName": "Loci in the Argand plane",
+ "patterns": [
+  {
+   "id": "condition-to-curve",
+   "name": "Turn a modulus or argument condition into a line or circle",
+   "approach_note": "Recognise the standard shapes before reaching for z = x + iy: |z-a| = |z-b| is the perpendicular bisector of a and b, |z-a| = r is a circle, and a fixed argument of a ratio is an arc. Then the question becomes ordinary coordinate geometry.",
+   "count": 2
+  },
+  {
+   "id": "two-loci",
+   "name": "Extremes and intersections of two loci",
+   "approach_note": "Two curves are given and the question asks for a largest or smallest distance, or how many points they share. Find each centre and radius, then read it off the line joining the centres — extremes lie along it, and the number of common points follows from comparing that distance with the radii.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.loci-in-the-argand-plane",
+   "pattern_id": "two-loci",
+   "format": "single",
+   "question": "Let the circles $C_1:|z|=r$ and $C_2:|z-3-4i|=5$, $z\\in\\mathbb{C}$, be such that $C_2$ lies within $C_1$. If $z_1$ moves on $C_1$, $z_2$ moves on $C_2$ and $\\min|z_1-z_2|=2$, then $\\max|z_1-z_2|$ is equal to:",
+   "options": [
+    "$12$",
+    "$17$",
+    "$22$",
+    "$24$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$22$"
+   },
+   "answer_source": "official",
+   "solution": "**Read off the two circles.** $C_1$ is centred at the origin $O$ with radius $r$. $C_2$ is centred at $A=3+4i$ with radius $5$, and $|OA|=\\sqrt{3^2+4^2}=5$.\n\n**Picture the arrangement.** $C_2$ sits inside $C_1$, and the distance between the centres is $5$. For a point on the inner circle, the nearest and farthest points of the outer circle both lie on the line through $O$ and $A$.\n\n**Smallest separation.** The closest the two points can get is along the direction of $A$, where the gap is\n\n$$\\min|z_1-z_2| = r-\\big(|OA|+5\\big) = r-10.$$\n\nSetting this equal to $2$ gives $r=12$.\n\n**Largest separation.** The farthest apart they can be is in the opposite direction, where the distances add:\n\n$$\\max|z_1-z_2| = r+|OA|+5 = 12+5+5 = 22.$$\n\n**Answer.** $22$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q03",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.loci-in-the-argand-plane",
+   "pattern_id": "condition-to-curve",
+   "format": "single",
+   "question": "Let $z$ be a complex number such that $|z+2|=|z-2|$ and $\\arg\\left(\\dfrac{z+3}{z-i}\\right)=\\dfrac{\\pi}{4}$. Then $|z|^2$ is equal to:",
+   "options": [
+    "$9$",
+    "$4$",
+    "$5$",
+    "$1$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$9$"
+   },
+   "answer_source": "official",
+   "solution": "**Use the first condition as a bisector.** $|z+2|=|z-2|$ says $z$ is equidistant from $-2$ and $2$, so $z$ lies on the perpendicular bisector of those two points — the imaginary axis. Write $z=iy$ with $y$ real.\n\n**Simplify the ratio.**\n\n$$\\frac{z+3}{z-i}=\\frac{3+iy}{i(y-1)}=\\frac{(3+iy)(-i)}{y-1}=\\frac{y-3i}{y-1}.$$\n\n**Apply the argument condition.** An argument of $\\dfrac{\\pi}{4}$ means the real and imaginary parts are equal **and both positive**:\n\n$$\\frac{y}{y-1}=\\frac{-3}{y-1}\\ \\Longrightarrow\\ y=-3.$$\n\n**Check the quadrant.** With $y=-3$ the number is $\\dfrac{-3-3i}{-4}=\\dfrac{3}{4}+\\dfrac{3}{4}i$, whose real and imaginary parts are both positive — the argument really is $\\dfrac{\\pi}{4}$, not $-\\dfrac{3\\pi}{4}$. This check matters: squaring or cross-multiplying alone would have kept a false root.\n\n**Finish.** $z=-3i$, so $|z|^2=9$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q04",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.loci-in-the-argand-plane",
+   "pattern_id": "condition-to-curve",
+   "format": "single",
+   "question": "Let the set of all values of $k\\in\\mathbb{R}$ such that the equation $z\\left(\\bar{z}+2+i\\right)+k\\left(2+3i\\right)=0$, $z\\in\\mathbb{C}$, has at least one solution, be the interval $[\\alpha,\\beta]$. Then $9(\\alpha+\\beta)$ is equal to:",
+   "options": [
+    "$-10$",
+    "$-8$",
+    "$10\\sqrt{13}$",
+    "$8\\sqrt{13}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$-10$"
+   },
+   "answer_source": "official",
+   "solution": "**Expand with $z=x+iy$.** Since $z\\bar z=|z|^2$,\n\n$$|z|^2+(2+i)z+k(2+3i)=0.$$\n\nWriting $z=x+iy$ and separating:\n\n- real part: $x^2+y^2+2x-y+2k=0$;\n- imaginary part: $x+2y+3k=0$.\n\n**Read each as a curve.** The real part is a circle with centre $\\left(-1,\\tfrac12\\right)$ and\n\n$$r^2=1+\\tfrac14-2k=\\tfrac54-2k,$$\n\nand the imaginary part is a straight line. A solution $z$ exists exactly when the line meets the circle.\n\n**Impose the meeting condition.** The distance from the centre to the line $x+2y+3k=0$ is\n\n$$d=\\frac{\\left|-1+1+3k\\right|}{\\sqrt{1^2+2^2}}=\\frac{3|k|}{\\sqrt5},$$\n\nand the line meets the circle when $d^2\\le r^2$:\n\n$$\\frac{9k^2}{5}\\le\\frac54-2k\\ \\Longleftrightarrow\\ 36k^2+40k-25\\le0.$$\n\n**Use the endpoints.** $\\alpha$ and $\\beta$ are the roots of $36k^2+40k-25=0$, so by the sum of roots\n\n$$\\alpha+\\beta=-\\frac{40}{36}=-\\frac{10}{9},\\qquad 9(\\alpha+\\beta)=-10.$$\n\nThe quadratic never had to be solved — only its sum of roots was needed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.loci-in-the-argand-plane",
+   "pattern_id": "two-loci",
+   "format": "single",
+   "question": "The number of values of $z\\in\\mathbb{C}$, satisfying the equations $|z-(4+8i)|=\\sqrt{10}$ and $|z-(3+5i)|+|z-(5+11i)|=4\\sqrt{5}$, is:",
+   "options": [
+    "$0$",
+    "$2$",
+    "$1$",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**Name the two curves.** The first is a circle centred at $(4,8)$ with radius $\\sqrt{10}$. The second is the set of points whose distances to $(3,5)$ and $(5,11)$ add to a constant — an ellipse with those two points as foci.\n\n**Measure the ellipse.** The distance between the foci is\n\n$$2c=\\sqrt{(5-3)^2+(11-5)^2}=\\sqrt{4+36}=2\\sqrt{10},$$\n\nso $c=\\sqrt{10}$. The constant sum gives $2a=4\\sqrt5$, so $a=2\\sqrt5$ and\n\n$$b^2=a^2-c^2=20-10=10,\\qquad b=\\sqrt{10}.$$\n\n**Compare the two curves.** The midpoint of the foci is $(4,8)$ — exactly the centre of the circle. So the circle is concentric with the ellipse and its radius $\\sqrt{10}$ equals the ellipse's semi-minor axis $b$.\n\n**Count the intersections.** A circle of radius $b$ centred at an ellipse's centre touches the ellipse only at the two ends of the minor axis, and lies strictly inside it everywhere else. That gives $2$ common points.\n\n**Answer.** $2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

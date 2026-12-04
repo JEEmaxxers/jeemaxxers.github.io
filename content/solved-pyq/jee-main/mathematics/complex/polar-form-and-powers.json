@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.complex",
+ "chapterSlug": "complex",
+ "chapterFullSlug": "mat-complex",
+ "chapterName": "Complex Numbers",
+ "unit": "Algebra",
+ "subtopic": "mat.complex.polar-form-and-powers",
+ "subtopicSlug": "polar-form-and-powers",
+ "subtopicName": "Polar form, De Moivre and powers",
+ "patterns": [
+  {
+   "id": "demoivre",
+   "name": "Modulus-argument form, then De Moivre",
+   "approach_note": "A high power of a root is asked for. Write each root as r(cos T + i sin T), apply De Moivre, and expect the angle to collapse to a whole number of turns — that is why the exponent is usually 6, 8 or 12.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-06-s2-q03",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.polar-form-and-powers",
+   "pattern_id": "demoivre",
+   "format": "single",
+   "question": "Let $S=\\left\\{z\\in\\mathbb{C}:z^2+\\sqrt{6}\\,iz-3=0\\right\\}$. Then $\\displaystyle\\sum_{z\\in S}z^8$ is equal to:",
+   "options": [
+    "$162$",
+    "$184$",
+    "$262$",
+    "$324$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$162$"
+   },
+   "answer_source": "official",
+   "solution": "**Solve the quadratic.** With $a=1$, $b=\\sqrt6 i$, $c=-3$, the discriminant is $b^2-4ac=-6+12=6$, so\n\n$$z=\\frac{-\\sqrt6 i\\pm\\sqrt6}{2}=\\frac{\\sqrt6}{2}\\left(\\pm1-i\\right).$$\n\n**Convert to polar form.** Both roots have\n\n$$|z|=\\frac{\\sqrt6}{2}\\sqrt{1+1}=\\frac{\\sqrt{12}}{2}=\\sqrt3,$$\n\nwith arguments $-\\dfrac{\\pi}{4}$ (for $+1-i$) and $-\\dfrac{3\\pi}{4}$ (for $-1-i$).\n\n**Apply De Moivre.** Raising to the eighth power multiplies the modulus to the eighth and the argument by $8$:\n\n$$z^8=\\left(\\sqrt3\\right)^8e^{-2\\pi i}=81,\\qquad z^8=\\left(\\sqrt3\\right)^8e^{-6\\pi i}=81.$$\n\nBoth angles are whole multiples of $2\\pi$, which is exactly why the exponent $8$ was chosen.\n\n**Add.** $81+81=162$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

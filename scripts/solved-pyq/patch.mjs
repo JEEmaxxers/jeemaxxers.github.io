@@ -1,0 +1,98 @@
+/**
+ * Solved PYQs — stage 2 helper: merge a batch of transcriptions into the raw files.
+ *
+ * Transcription itself is hand work: each question is read from its crop image and retyped as text
+ * and LaTeX. This script only applies those transcriptions to content/solved-pyq/raw/, so that the
+ * mechanical part (finding the record, filling the answer text, flipping the status) is consistent
+ * and cannot quietly corrupt a record.
+ *
+ *   node scripts/solved-pyq/patch.mjs <patch.json>
+ *
+ * Patch shape — an object keyed by question id:
+ *   { "jee-main-2026-04-05-s1-q01": {
+ *       question, options[], solution, subtopic, pattern_id,
+ *       chapter?, status?, notes?, svg?, answer_value?    } }
+ *
+ * A record is published only when it has a question, a solution, a subtopic, a pattern and an answer.
+ * Anything short of that stays held, which is the safe direction.
+ */
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+
+const RAW = "content/solved-pyq/raw";
+const patchPath = process.argv[2];
+if (!patchPath) throw new Error("usage: node scripts/solved-pyq/patch.mjs <patch.json>");
+const patch = JSON.parse(readFileSync(patchPath, "utf8"));
+
+const files = readdirSync(RAW).filter((f) => f.endsWith(".json")).sort();
+const index = new Map();
+const docs = new Map();
+for (const f of files) {
+  const doc = JSON.parse(readFileSync(join(RAW, f), "utf8"));
+  docs.set(f, doc);
+  for (const q of doc.questions) index.set(q.id, { f, q });
+}
+
+const unknown = [];
+let applied = 0, published = 0, held = 0;
+
+for (const [id, p] of Object.entries(patch)) {
+  const hit = index.get(id);
+  if (!hit) { unknown.push(id); continue; }
+  const q = hit.q;
+
+  if (p.question !== undefined) q.question = p.question;
+  if (p.options !== undefined) q.options = p.options;
+  if (p.solution !== undefined) q.solution = p.solution;
+  if (p.subtopic !== undefined) q.subtopic = p.subtopic;
+  if (p.pattern_id !== undefined) q.pattern_id = p.pattern_id;
+  if (p.svg !== undefined) q.svg = p.svg;
+  if (p.notes !== undefined) q.notes = p.notes;
+  if (p.format !== undefined) q.format = p.format;
+  if (p.chapter !== undefined) {
+    q.chapter = p.chapter;
+    q.chapter_name = p.chapter_name ?? q.chapter_name;
+    q.unit = p.unit ?? q.unit;
+    q.chapter_source = "verified";
+  } else if (p.question !== undefined) {
+    // the transcriber read the question and left the chapter alone: that is a confirmation
+    q.chapter_source = "verified";
+  }
+
+  // Fill in the answer text. For an option answer the official key gives the index; the text of that
+  // option only becomes known once the options are transcribed.
+  if (q.answer?.kind === "option" && q.options.length > q.answer.index)
+    q.answer.text = q.options[q.answer.index];
+  if (p.answer_value !== undefined) { q.answer = { kind: "value", value: p.answer_value, text: String(p.answer_value) }; }
+  if (p.answer_text !== undefined) q.answer.text = p.answer_text;
+
+  const complete = q.question && q.solution && q.subtopic && q.pattern_id &&
+                   q.answer?.text && (q.format !== "single" || q.options.length >= 2);
+  if (p.status) q.status = p.status;
+  else q.status = complete ? "published" : "held";
+
+  if (q.status === "published" && q.notes === "awaiting transcription") q.notes = "";
+  if (q.status === "held" && (!q.notes || q.notes === "awaiting transcription"))
+    q.notes = "incomplete transcription";
+
+  applied++;
+  q.status === "published" ? published++ : held++;
+}
+
+for (const [f, doc] of docs) writeFileSync(join(RAW, f), JSON.stringify(doc, null, 1) + "\n");
+
+if (unknown.length) {
+  console.error(`unknown question ids (nothing written for these): ${unknown.join(", ")}`);
+  process.exit(1);
+}
+console.log(`patched ${applied} questions: ${published} published, ${held} held`);
+
+const totals = { total: 0, published: 0, held: 0, untouched: 0 };
+for (const doc of docs.values())
+  for (const q of doc.questions) {
+    totals.total++;
+    if (q.status === "published") totals.published++;
+    else if (q.question) totals.held++;
+    else totals.untouched++;
+  }
+console.log(`batch so far: ${totals.published} published, ${totals.held} held, ${totals.untouched} not yet transcribed (of ${totals.total})`);

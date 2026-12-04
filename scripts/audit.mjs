@@ -136,10 +136,16 @@ if (!existsSync(SHINGLES)) {
     return out.map((r) => ({ ...r, words: r.end - r.start }));
   };
 
+  // The Solved PYQs zone publishes past questions on purpose, with their source named on every card,
+  // so an overlap there is the point rather than a leak. The exemption is strictly path-scoped: the
+  // same sentence appearing on any other page of the site still fails the build.
+  const SOLVED = (r) => r.startsWith("content/solved-pyq/") || /(^|\/)solved-pyq\//.test(r);
+
   const targets = [...distFiles.filter((p) => p.endsWith(".html")),
                    ...repoFiles.filter((p) => rel(p).startsWith("content/"))];
-  let checked = 0, grams = 0;
+  let checked = 0, grams = 0, exempt = 0;
   for (const p of targets) {
+    if (SOLVED(rel(p))) { exempt++; continue; }
     const raw = readFileSync(p, "utf8");
     const words = normalise(p.endsWith(".html") ? visible(raw) : raw).split(" ").filter(Boolean);
     checked++;
@@ -160,12 +166,76 @@ if (!existsSync(SHINGLES)) {
     }
   }
   console.log(`overlap check: ${grams.toLocaleString("en-IN")} ${N}-word sequences across ${checked} files ` +
-              `against ${qset.size.toLocaleString("en-IN")} question + ${pset.size.toLocaleString("en-IN")} prose sequences`);
+              `against ${qset.size.toLocaleString("en-IN")} question + ${pset.size.toLocaleString("en-IN")} prose sequences ` +
+              `(${exempt} Solved PYQ files exempt by path)`);
   if (notes.length) {
     console.log(`
 ${notes.length} own-prose coincidence(s) under ${PROSE_FAIL_WORDS} words (reported, not failures):`);
     for (const n of notes) console.log(`  ${n}`);
     console.log("");
+  }
+}
+
+/* ---------- 5. Solved PYQs integrity ---------------------------------------------------------- */
+/* The one zone allowed to carry question text has to earn it: a published question must be complete,
+ * must point at a pattern that exists, and a question held back must not appear in the built site. */
+const SOLVED_ROOT = "content/solved-pyq";
+if (existsSync(SOLVED_ROOT)) {
+  const patternsFile = join(SOLVED_ROOT, "patterns.json");
+  const subtopicsFile = join(SOLVED_ROOT, "subtopics.json");
+  if (!existsSync(patternsFile)) fail(patternsFile, "missing pattern taxonomy", "patterns.json is required");
+  else {
+    const patterns = JSON.parse(readFileSync(patternsFile, "utf8"));
+    const subtopics = existsSync(subtopicsFile) ? JSON.parse(readFileSync(subtopicsFile, "utf8")) : {};
+    const known = new Map(Object.entries(patterns).map(([st, list]) => [st, new Set(list.map((p) => p.id))]));
+
+    // Published pages: every question complete, every pattern real, every pattern shown in use.
+    const pageFiles = walk(SOLVED_ROOT).filter((p) => {
+      const r = rel(p);
+      return r.endsWith(".json") && !r.includes("/raw/") &&
+             !/(patterns|subtopics|index)\.json$/.test(r);
+    });
+    const heldIds = new Set();
+    const rawDir = join(SOLVED_ROOT, "raw");
+    if (existsSync(rawDir)) {
+      for (const f of readdirSync(rawDir).filter((x) => x.endsWith(".json"))) {
+        for (const q of JSON.parse(readFileSync(join(rawDir, f), "utf8")).questions || [])
+          if (q.status !== "published") heldIds.add(q.id);
+      }
+    }
+
+    for (const p of pageFiles) {
+      const r = rel(p);
+      const doc = JSON.parse(readFileSync(p, "utf8"));
+      const used = new Set();
+      for (const q of doc.questions || []) {
+        const at = `${r} ${q.id}`;
+        if (!q.question?.trim()) fail(r, "incomplete published question", `${q.id} has no question text`);
+        if (!q.solution?.trim()) fail(r, "incomplete published question", `${q.id} has no solution`);
+        if (!String(q.answer?.text ?? "").trim()) fail(r, "incomplete published question", `${q.id} has no answer`);
+        if (!["official", "derived"].includes(q.answer_source))
+          fail(r, "incomplete published question", `${q.id} has no valid answer_source`);
+        if (!q.pattern_id || !known.get(doc.subtopic)?.has(q.pattern_id))
+          fail(r, "unknown pattern", `${q.id} points at pattern ${q.pattern_id} which is not defined for ${doc.subtopic}`);
+        if (!subtopics[doc.subtopic]) fail(r, "unknown subtopic", `${doc.subtopic} has no display name`);
+        if (heldIds.has(q.id)) fail(r, "held question published", `${q.id} is held in the raw file but appears here`);
+        if (q.svg && /<image\b|base64|xlink:href/i.test(q.svg))
+          fail(r, "raster inside an svg", `${q.id} embeds an image rather than drawn vector shapes`);
+        used.add(q.pattern_id);
+      }
+      for (const p2 of doc.patterns || [])
+        if (!used.has(p2.id)) fail(r, "empty pattern shown", `${p2.id} is listed on the page with no published question`);
+    }
+
+    // A held question must not reach the built site at all.
+    if (heldIds.size) {
+      for (const p of distFiles.filter((x) => x.endsWith(".html"))) {
+        const body = readFileSync(p, "utf8");
+        for (const id of heldIds)
+          if (body.includes(`id="${id}"`)) fail(rel(p), "held question published", `${id} is held but rendered here`);
+      }
+    }
+    console.log(`solved-pyq: ${pageFiles.length} subtopic files checked, ${heldIds.size} question(s) held back`);
   }
 }
 

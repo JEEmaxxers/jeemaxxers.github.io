@@ -1,0 +1,137 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.complex",
+ "chapterSlug": "complex",
+ "chapterFullSlug": "mat-complex",
+ "chapterName": "Complex Numbers",
+ "unit": "Algebra",
+ "subtopic": "mat.complex.quadratics-and-roots",
+ "subtopicSlug": "quadratics-and-roots",
+ "subtopicName": "Quadratic equations with complex roots",
+ "patterns": [
+  {
+   "id": "solve-then-evaluate",
+   "name": "Solve for the roots, then evaluate",
+   "approach_note": "The coefficients are small, so find both roots outright — complete the square, or take a complex square root by writing (a+bi)^2 and matching. Then substitute into whatever expression the question asks for.",
+   "count": 2
+  },
+  {
+   "id": "symmetric-functions",
+   "name": "Use sum and product of roots instead of solving",
+   "approach_note": "Spot it when the data itself is symmetric in the roots. Keep everything in terms of the sum and the product, use identities such as (b-a)^2 = (a+b)^2 - 4ab, and never solve the quadratic.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.quadratics-and-roots",
+   "pattern_id": "solve-then-evaluate",
+   "format": "single",
+   "question": "Let $S=\\{z\\in\\mathbb{C}:z^2+4z+16=0\\}$. Then $\\displaystyle\\sum_{z\\in S}\\left|z+\\sqrt{3}\\,i\\right|^2$ is equal to:",
+   "options": [
+    "$42$",
+    "$23$",
+    "$27$",
+    "$38$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$38$"
+   },
+   "answer_source": "official",
+   "solution": "**Solve the quadratic.** Completing the square, $(z+2)^2=-12$, so\n\n$$z=-2\\pm 2\\sqrt{3}\\,i.$$\n\n**Shift each root and take the squared modulus.** For $z=-2+2\\sqrt{3}i$:\n\n$$z+\\sqrt3 i=-2+3\\sqrt3 i,\\qquad |z+\\sqrt3 i|^2=(-2)^2+(3\\sqrt3)^2=4+27=31.$$\n\nFor $z=-2-2\\sqrt{3}i$:\n\n$$z+\\sqrt3 i=-2-\\sqrt3 i,\\qquad |z+\\sqrt3 i|^2=4+3=7.$$\n\n**Add.** $31+7=38$.\n\n*Watch the trap:* the two roots are conjugates, but $z+\\sqrt3 i$ shifts them by the **same** amount, so the two shifted numbers are not conjugates and their moduli are genuinely different. Doubling one of them is the common mistake here.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q01",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.quadratics-and-roots",
+   "pattern_id": "symmetric-functions",
+   "format": "single",
+   "question": "Let $a,b\\in\\mathbb{C}$. Let $\\alpha,\\beta$ be the roots of the equation $x^2+ax+b=0$. If $\\beta-\\alpha=\\sqrt{11}$ and $\\beta^2-\\alpha^2=3i\\sqrt{11}$, then $(\\beta^3-\\alpha^3)^2$ is equal to:",
+   "options": [
+    "$160$",
+    "$176$",
+    "$194$",
+    "$187$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$176$"
+   },
+   "answer_source": "official",
+   "solution": "**Get the sum of the roots.** Divide the second condition by the first — legitimate because $\\beta-\\alpha=\\sqrt{11}\\neq0$:\n\n$$\\alpha+\\beta=\\frac{\\beta^2-\\alpha^2}{\\beta-\\alpha}=\\frac{3i\\sqrt{11}}{\\sqrt{11}}=3i.$$\n\n**Get the product.** Use $(\\beta-\\alpha)^2=(\\alpha+\\beta)^2-4\\alpha\\beta$:\n\n$$11=(3i)^2-4\\alpha\\beta=-9-4\\alpha\\beta\\ \\Longrightarrow\\ \\alpha\\beta=-5.$$\n\n**Build the cube difference.** Factorise and rewrite in terms of the sum and product:\n\n$$\\beta^3-\\alpha^3=(\\beta-\\alpha)\\big(\\beta^2+\\alpha\\beta+\\alpha^2\\big)=(\\beta-\\alpha)\\big[(\\alpha+\\beta)^2-\\alpha\\beta\\big].$$\n\n**Substitute.** $(\\alpha+\\beta)^2-\\alpha\\beta=-9-(-5)=-4$, so $\\beta^3-\\alpha^3=\\sqrt{11}\\cdot(-4)=-4\\sqrt{11}$.\n\n**Square it.** $(\\beta^3-\\alpha^3)^2=16\\times11=176$.\n\nNotice that $a$ and $b$ were never needed: everything the question asked for is a symmetric function of the roots.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.quadratics-and-roots",
+   "pattern_id": "solve-then-evaluate",
+   "format": "single",
+   "question": "Let $z_1,z_2\\in\\mathbb{C}$ be the distinct solutions of the equation $z^2+4z-(1+12i)=0$. Then $|z_1|^2+|z_2|^2$ is equal to:",
+   "options": [
+    "$18$",
+    "$22$",
+    "$29$",
+    "$34$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$34$"
+   },
+   "answer_source": "official",
+   "solution": "**Complete the square.**\n\n$$(z+2)^2=4+1+12i=5+12i,\\qquad\\text{so}\\qquad z=-2\\pm\\sqrt{5+12i}.$$\n\n**Take the complex square root.** Look for $a+bi$ with $(a+bi)^2=5+12i$, i.e. $a^2-b^2=5$ and $2ab=12$. Trying small integers, $a=3,b=2$ works: $(3+2i)^2=9-4+12i=5+12i$.\n\n**Write down the roots.**\n\n$$z_1=-2+(3+2i)=1+2i,\\qquad z_2=-2-(3+2i)=-5-2i.$$\n\n**Add the squared moduli.**\n\n$$|z_1|^2+|z_2|^2=(1+4)+(25+4)=5+29=34.$$\n\n*Why not use the sum and product here?* Because $|z_1|^2+|z_2|^2$ is **not** a symmetric function with real coefficients of $z_1,z_2$ alone — it involves conjugates — so the shortcut that works in the previous pattern does not apply, and solving outright is the quicker route.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -13,6 +13,22 @@ body { text-rendering: optimizeLegibility; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.15rem 0; }
 .katex { font-size: 1.04em; }
 
+/* Solved PYQs: question stems, options and solutions.
+   An inline formula that is wider than the phone gets its own scrollbar, so the page itself never
+   scrolls sideways. */
+.qbody p { @apply my-2 leading-7; }
+.qbody ul { @apply my-2 list-disc space-y-1 pl-5; }
+.qbody ol { @apply my-2 list-decimal space-y-1 pl-5; }
+.qbody strong { @apply font-semibold text-slate-900 dark:text-slate-100; }
+.qbody em { @apply italic; }
+.qbody .katex-display { @apply my-3; }
+.qbody, .q-card li { overflow-wrap: anywhere; }
+.q-card .katex { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.qfig svg { @apply mx-auto my-2 h-auto w-full max-w-md rounded-lg bg-white p-2 ring-1 ring-slate-200 dark:bg-slate-100 dark:ring-slate-700; }
+
+.chip { @apply rounded-full border border-slate-300 px-2.5 py-1 text-xs text-slate-600 hover:border-sky-400 hover:text-sky-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-sky-500 dark:hover:text-sky-300; }
+.chip-on { @apply border-sky-500 bg-sky-50 font-medium text-sky-800 dark:border-sky-500 dark:bg-sky-950/40 dark:text-sky-200; }
+
 /* Prose written by the extractor (concept pages) */
 .prose-page h2 { @apply mt-8 mb-2 text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100; }
 .prose-page h3 { @apply mt-6 mb-2 text-base font-semibold text-slate-800 dark:text-slate-200; }

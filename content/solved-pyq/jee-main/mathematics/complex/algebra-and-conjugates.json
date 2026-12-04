@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.complex",
+ "chapterSlug": "complex",
+ "chapterFullSlug": "mat-complex",
+ "chapterName": "Complex Numbers",
+ "unit": "Algebra",
+ "subtopic": "mat.complex.algebra-and-conjugates",
+ "subtopicSlug": "algebra-and-conjugates",
+ "subtopicName": "Algebra, conjugates and equating parts",
+ "patterns": [
+  {
+   "id": "equate-parts",
+   "name": "Rationalise, then equate real and imaginary parts",
+   "approach_note": "Spot it by the unknown reals sitting on top of complex denominators. Multiply each fraction by the conjugate of its denominator, split the result into real and imaginary parts, and match the two sides separately — one complex equation is two real ones.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q02",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.algebra-and-conjugates",
+   "pattern_id": "equate-parts",
+   "format": "single",
+   "question": "Let $x$ and $y$ be real numbers such that $50\\left(\\dfrac{2x}{1+3i}-\\dfrac{y}{1-2i}\\right)=31+17i$, $i=\\sqrt{-1}$. Then the value of $10(x-3y)$ is:",
+   "options": [
+    "$20$",
+    "$31$",
+    "$35$",
+    "$75$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$75$"
+   },
+   "answer_source": "official",
+   "solution": "**Clear the complex denominators.** Multiply each fraction by the conjugate of its denominator:\n\n$$\\frac{2x}{1+3i}=\\frac{2x(1-3i)}{1^2+3^2}=\\frac{x(1-3i)}{5},\\qquad \\frac{y}{1-2i}=\\frac{y(1+2i)}{1^2+2^2}=\\frac{y(1+2i)}{5}.$$\n\n**Collect the real and imaginary parts.**\n\n$$50\\cdot\\frac{x(1-3i)-y(1+2i)}{5}=10\\big[(x-y)-(3x+2y)i\\big]=31+17i.$$\n\n**Match the two sides.** Two complex numbers are equal only if their real parts agree and their imaginary parts agree, so one complex equation gives two real ones:\n\n$$10(x-y)=31,\\qquad -10(3x+2y)=17.$$\n\nThat is $x-y=3.1$ and $3x+2y=-1.7$.\n\n**Solve the pair.** From the first, $x=y+3.1$. Substituting into the second: $3(y+3.1)+2y=-1.7$, so $5y=-11$, giving $y=-2.2$ and $x=0.9$.\n\n**Finish.** $10(x-3y)=10\\big(0.9+6.6\\big)=75$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

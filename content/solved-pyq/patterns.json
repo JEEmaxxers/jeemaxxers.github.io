@@ -1,0 +1,40 @@
+{
+ "mat.complex.algebra-and-conjugates": [
+  {
+   "id": "equate-parts",
+   "name": "Rationalise, then equate real and imaginary parts",
+   "approach_note": "Spot it by the unknown reals sitting on top of complex denominators. Multiply each fraction by the conjugate of its denominator, split the result into real and imaginary parts, and match the two sides separately — one complex equation is two real ones."
+  }
+ ],
+ "mat.complex.quadratics-and-roots": [
+  {
+   "id": "solve-then-evaluate",
+   "name": "Solve for the roots, then evaluate",
+   "approach_note": "The coefficients are small, so find both roots outright — complete the square, or take a complex square root by writing (a+bi)^2 and matching. Then substitute into whatever expression the question asks for."
+  },
+  {
+   "id": "symmetric-functions",
+   "name": "Use sum and product of roots instead of solving",
+   "approach_note": "Spot it when the data itself is symmetric in the roots. Keep everything in terms of the sum and the product, use identities such as (b-a)^2 = (a+b)^2 - 4ab, and never solve the quadratic."
+  }
+ ],
+ "mat.complex.loci-in-the-argand-plane": [
+  {
+   "id": "condition-to-curve",
+   "name": "Turn a modulus or argument condition into a line or circle",
+   "approach_note": "Recognise the standard shapes before reaching for z = x + iy: |z-a| = |z-b| is the perpendicular bisector of a and b, |z-a| = r is a circle, and a fixed argument of a ratio is an arc. Then the question becomes ordinary coordinate geometry."
+  },
+  {
+   "id": "two-loci",
+   "name": "Extremes and intersections of two loci",
+   "approach_note": "Two curves are given and the question asks for a largest or smallest distance, or how many points they share. Find each centre and radius, then read it off the line joining the centres — extremes lie along it, and the number of common points follows from comparing that distance with the radii."
+  }
+ ],
+ "mat.complex.polar-form-and-powers": [
+  {
+   "id": "demoivre",
+   "name": "Modulus-argument form, then De Moivre",
+   "approach_note": "A high power of a root is asked for. Write each root as r(cos T + i sin T), apply De Moivre, and expect the angle to collapse to a whole number of turns — that is why the exponent is usually 6, 8 or 12."
+  }
+ ]
+}

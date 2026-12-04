@@ -1,0 +1,53 @@
+---
+import Base from "../../layouts/Base.astro";
+import { EXAMS } from "../../lib/content.mjs";
+import { examEntry, solvedTotal } from "../../lib/solved.mjs";
+import { LABELS } from "../../lib/site.mjs";
+
+const rows = EXAMS.map((e) => ({ e, entry: examEntry(e.slug) })).filter((r) => r.entry);
+const total = solvedTotal();
+const desc = `${total} past questions from JEE Main, JEE Advanced and MHT-CET, typed out in full with our own step-by-step solutions and grouped by the problem pattern that solves them.`;
+---
+<Base title="Solved past questions, grouped by problem pattern" description={desc} path="/solved-pyq">
+  <nav class="text-sm text-slate-500 dark:text-slate-400"><a class="hover:underline" href="/">Home</a> › Solved PYQs</nav>
+  <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Solved PYQs</h1>
+  <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
+    {total} past questions, retyped as text so they are searchable and readable on a phone, each with our
+    own worked solution. They are filed by chapter and subtopic, and inside a subtopic they are grouped by
+    <strong>problem pattern</strong> — so you can see the same approach solve four different-looking questions.
+  </p>
+  <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{LABELS.pyq}</p>
+
+  <div class="mt-8 grid gap-4 sm:grid-cols-3">
+    {rows.map(({ e, entry }) => (
+      <a href={`/${e.slug}/solved-pyq`} class="group rounded-xl border border-slate-200 p-5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
+        <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">{e.name}</h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
+          {entry.count.toLocaleString("en-IN")} solved question{entry.count === 1 ? "" : "s"}
+          {entry.years.length > 0 && <> · {entry.years.length === 1 ? entry.years[0] : `${entry.years[entry.years.length - 1]}–${entry.years[0]}`}</>}
+        </p>
+        <p class="mt-1 text-xs text-slate-500 dark:text-slate-500">
+          {entry.subjects.map((s) => `${s.name} ${s.count}`).join(" · ")}
+        </p>
+      </a>
+    ))}
+  </div>
+
+  <section class="mt-12 max-w-2xl">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">How these pages are built</h2>
+    <ul class="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+      <li><strong>Typed, not scanned.</strong> Every question is retyped from the official paper as text and
+        LaTeX, so it reflows on a phone and can be searched. Figures are redrawn as clean diagrams.</li>
+      <li><strong>Our own solutions.</strong> Each solution is written here, step by step, with the reasoning
+        spelled out rather than just the algebra.</li>
+      <li><strong>Checked against the official key.</strong> A question whose worked answer disagrees with the
+        official key is held back, not published. Where a paper has no official key the answer is badged
+        "Derived — verify".</li>
+      <li><strong>Sources cited.</strong> Every card names the exam, the date, the shift and the question number.</li>
+    </ul>
+    <p class="mt-4 text-xs text-slate-500 dark:text-slate-400">
+      Questions are reproduced for study and discussion with their source shown. JEE MAXXERS is not
+      affiliated with NTA, the IITs or the CET Cell.
+    </p>
+  </section>
+</Base>
