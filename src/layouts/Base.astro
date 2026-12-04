@@ -53,19 +53,19 @@ const year = new Date().getFullYear();
   </head>
   <body class="flex min-h-full flex-col bg-white text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200">
     <header class="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
-      <div class="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
-        <a href="/" class="font-bold tracking-tight text-slate-900 dark:text-white">
+      <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3">
+        <a href="/" class="shrink-0 font-bold tracking-tight text-slate-900 dark:text-white">
           JEE<span class="text-sky-600 dark:text-sky-400">MAXXERS</span>
         </a>
-        <nav class="ml-auto flex items-center gap-1 text-sm" aria-label="Main">
+        <nav class="ml-auto flex min-w-0 flex-wrap items-center justify-end gap-x-0.5 gap-y-1 text-sm sm:gap-x-1" aria-label="Main">
           {nav.map((n) => (
             <a href={n.href}
-               class="rounded-md px-2 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
+               class="rounded-md px-1.5 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900 sm:px-2 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
               {n.label}
             </a>
           ))}
           <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
-                  class="ml-1 rounded-md p-1.5 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+                  class="shrink-0 rounded-md p-1.5 text-slate-600 hover:bg-slate-100 sm:ml-1 dark:text-slate-400 dark:hover:bg-slate-800">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path class="hidden dark:block" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.3 6.3-.7-.7M6.4 6.4l-.7-.7m12.6 0-.7.7M6.4 17.6l-.7.7M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/>
               <path class="dark:hidden" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
