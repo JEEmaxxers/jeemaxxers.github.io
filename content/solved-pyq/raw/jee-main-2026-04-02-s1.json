@@ -1317,22 +1317,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "two-wavelengths-and-the-work-function",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For a certain metal, when monochromatic light of wavelength $\\lambda$ is incident, the stopping potential for photoelectrons is $3V_0$. When the same metal is illuminated by light of wavelength $2\\lambda$, then the stopping potential becomes $V_0$. The threshold wavelength for photoelectric emission for the given metal is $\\alpha\\lambda$. The value of $\\alpha$ is ________.",
+   "options": [
+    "$1$",
+    "$4$",
+    "$2$",
+    "$3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write Einstein's equation for each wavelength.**\n\n$$\\frac{hc}{\\lambda}=\\phi+3eV_0,\\qquad\\frac{hc}{2\\lambda}=\\phi+eV_0.$$\n\n**Subtract to remove the work function.**\n\n$$\\frac{hc}{\\lambda}-\\frac{hc}{2\\lambda}=2eV_0\\quad\\Longrightarrow\\quad\\frac{hc}{2\\lambda}=2eV_0\\quad\\Longrightarrow\\quad eV_0=\\frac{hc}{4\\lambda}.$$\n\n**Back-substitute for $\\phi$.**\n\nUsing the second equation,\n\n$$\\phi=\\frac{hc}{2\\lambda}-eV_0=\\frac{hc}{2\\lambda}-\\frac{hc}{4\\lambda}=\\frac{hc}{4\\lambda}.$$\n\n**Threshold wavelength.**\n\n$$\\lambda_0=\\frac{hc}{\\phi}=\\frac{hc}{hc/4\\lambda}=4\\lambda\\quad\\Longrightarrow\\quad\\alpha=4.$$\n\nA quick sanity check: $\\lambda_0=4\\lambda$ is longer than both $\\lambda$ and $2\\lambda$, so emission does happen at both wavelengths, as the question says.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q43",

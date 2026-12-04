@@ -1,0 +1,176 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.dual-nature",
+ "chapterSlug": "dual-nature",
+ "chapterFullSlug": "phy-dual-nature",
+ "chapterName": "Dual Nature of Radiation & Matter",
+ "unit": "Modern Physics",
+ "subtopic": "phy.dual-nature.photoelectric-effect",
+ "subtopicSlug": "photoelectric-effect",
+ "subtopicName": "Photoelectric effect",
+ "patterns": [
+  {
+   "id": "two-wavelengths-and-the-work-function",
+   "name": "Two wavelengths fixing the work function or threshold",
+   "approach_note": "Write Einstein's equation twice, $\\dfrac{hc}{\\lambda}=\\phi+K$, once for each wavelength, then eliminate whichever quantity you do not want. Subtracting the two kills $\\phi$ and gives the photon-energy difference; substituting one into the other gives $\\phi$ in terms of the two kinetic energies. Nothing beyond that is needed.",
+   "count": 2
+  },
+  {
+   "id": "work-function-from-a-stopping-potential",
+   "name": "Work function from a single stopping potential",
+   "approach_note": "The stopping potential measures the maximum kinetic energy directly: $K_{\\max}=eV_0$. So $\\phi=\\dfrac{hc}{\\lambda}-eV_0$ — compute the photon energy in joules, subtract $eV_0$ in joules, and do not mix joules with electronvolts halfway through.",
+   "count": 1
+  },
+  {
+   "id": "stopping-potential-frequency-graph",
+   "name": "Reading a stopping potential versus frequency graph",
+   "approach_note": "Every metal gives a straight line $eV_0=h\\nu-\\phi$, so all the lines have the **same slope** $h/e$ and differ only in where they cut the frequency axis — that intercept is the threshold $\\nu_0=\\phi/h$. At a fixed incident frequency the metal with the smallest threshold sits highest, so it emits the fastest electrons.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q42",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "two-wavelengths-and-the-work-function",
+   "format": "single",
+   "question": "For a certain metal, when monochromatic light of wavelength $\\lambda$ is incident, the stopping potential for photoelectrons is $3V_0$. When the same metal is illuminated by light of wavelength $2\\lambda$, then the stopping potential becomes $V_0$. The threshold wavelength for photoelectric emission for the given metal is $\\alpha\\lambda$. The value of $\\alpha$ is ________.",
+   "options": [
+    "$1$",
+    "$4$",
+    "$2$",
+    "$3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Write Einstein's equation for each wavelength.**\n\n$$\\frac{hc}{\\lambda}=\\phi+3eV_0,\\qquad\\frac{hc}{2\\lambda}=\\phi+eV_0.$$\n\n**Subtract to remove the work function.**\n\n$$\\frac{hc}{\\lambda}-\\frac{hc}{2\\lambda}=2eV_0\\quad\\Longrightarrow\\quad\\frac{hc}{2\\lambda}=2eV_0\\quad\\Longrightarrow\\quad eV_0=\\frac{hc}{4\\lambda}.$$\n\n**Back-substitute for $\\phi$.**\n\nUsing the second equation,\n\n$$\\phi=\\frac{hc}{2\\lambda}-eV_0=\\frac{hc}{2\\lambda}-\\frac{hc}{4\\lambda}=\\frac{hc}{4\\lambda}.$$\n\n**Threshold wavelength.**\n\n$$\\lambda_0=\\frac{hc}{\\phi}=\\frac{hc}{hc/4\\lambda}=4\\lambda\\quad\\Longrightarrow\\quad\\alpha=4.$$\n\nA quick sanity check: $\\lambda_0=4\\lambda$ is longer than both $\\lambda$ and $2\\lambda$, so emission does happen at both wavelengths, as the question says.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q32",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "stopping-potential-frequency-graph",
+   "format": "single",
+   "question": "The graph shows variation of stopping potential $V_0$ with the frequency $\\nu$ of the incident radiation for three photosensitive metals $X_1$, $X_2$ and $X_3$. Which metal will give out electrons with greater kinetic energy, for the same wavelength of incident radiation?",
+   "options": [
+    "$X_1$",
+    "$X_2$",
+    "$X_3$",
+    "All the metals will give out photo electrons with same kinetic energies."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$X_1$"
+   },
+   "answer_source": "official",
+   "solution": "**What the graph is.**\n\nEinstein's equation rearranges to\n\n$$eV_0=h\\nu-\\phi\\quad\\Longrightarrow\\quad V_0=\\frac{h}{e}\\,\\nu-\\frac{\\phi}{e}.$$\n\nThis is a straight line whose **slope $h/e$ is the same for every metal** — exactly why the three lines are drawn parallel. The only difference between metals is the intercept on the $\\nu$-axis, the threshold frequency $\\nu_0=\\phi/h$.\n\n**Read off the thresholds.**\n\n$$\\nu_{0}(X_1)=1.0\\times10^{14},\\quad \\nu_{0}(X_2)=1.5\\times10^{14},\\quad \\nu_{0}(X_3)=2.0\\times10^{14}\\ \\mathrm{Hz}.$$\n\nSo $\\phi_{X_1}<\\phi_{X_2}<\\phi_{X_3}$.\n\n**Compare at one fixed frequency.**\n\nThe same wavelength means the same $\\nu$, and\n\n$$K_{\\max}=h\\nu-\\phi.$$\n\nWith $h\\nu$ identical for all three, the smallest work function gives the largest $K_{\\max}$. On the graph this is the line that sits highest at that frequency — the leftmost one.\n\nSo $X_1$ gives out the fastest photoelectrons.",
+   "svg": "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 110 170 L 170 60\"/><path d=\"M 150 170 L 210 60\"/><path d=\"M 190 170 L 250 60\"/><path d=\"M 70 170 L 300 170\"/><path d=\"M 300 170 L 293 173.6 L 293 166.4 Z\" fill=\"currentColor\"/><path d=\"M 70 170 L 70 42\"/><path d=\"M 70 42 L 73.6 49 L 66.4 49 Z\" fill=\"currentColor\"/><path d=\"M 130 208 L 168 208\"/><path d=\"M 168 208 L 161 211.6 L 161 204.4 Z\" fill=\"currentColor\"/><text x=\"52\" y=\"108\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">V<tspan font-size=\"10\" dy=\"3.38\">0</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"176\" y=\"50\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">X<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"216\" y=\"50\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">X<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"256\" y=\"50\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">X<tspan font-size=\"10\" dy=\"3.38\">3</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"110\" y=\"186\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">1.0</text><text x=\"150\" y=\"186\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">1.5</text><text x=\"190\" y=\"186\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"258\" y=\"186\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">(× 10<tspan font-size=\"9\" dy=\"-4.8\">14</tspan><tspan dy=\"4.8\"> </tspan> Hz)</text><text x=\"120\" y=\"208\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">ν</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q41",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "work-function-from-a-stopping-potential",
+   "format": "single",
+   "question": "Light source having wavelength $331$ nm is used to generate photo-electrons whose stopping potential is $0.2$ V. The work function of the used metal in the experiment is $\\alpha\\times10^{-19}$ J. The value of $\\alpha$ is ________.\n\n($h=6.62\\times10^{-34}$ J s, $e=1.6\\times10^{-19}$ C and $c=3\\times10^{8}$ m/s)",
+   "options": [
+    "$3.68$",
+    "$4.68$",
+    "$5.68$",
+    "$2.68$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$5.68$"
+   },
+   "answer_source": "official",
+   "solution": "**Photon energy.**\n\n$$E=\\frac{hc}{\\lambda}=\\frac{\\left(6.62\\times10^{-34}\\right)\\left(3\\times10^{8}\\right)}{331\\times10^{-9}}=\\frac{1.986\\times10^{-25}}{3.31\\times10^{-7}}=6.0\\times10^{-19}\\ \\mathrm J.$$\n\nThe numbers were chosen so this comes out exactly: $1.986/3.31=0.6$.\n\n**Maximum kinetic energy from the stopping potential.**\n\n$$K_{\\max}=eV_0=\\left(1.6\\times10^{-19}\\right)(0.2)=0.32\\times10^{-19}\\ \\mathrm J.$$\n\n**Work function.**\n\n$$\\phi=\\frac{hc}{\\lambda}-K_{\\max}=6.0\\times10^{-19}-0.32\\times10^{-19}=5.68\\times10^{-19}\\ \\mathrm J.$$\n\n$$\\alpha=5.68.$$\n\nKeep everything in joules — converting the photon energy to eV partway through is where this question usually goes wrong.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q43",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "two-wavelengths-and-the-work-function",
+   "format": "single",
+   "question": "$K_1$ and $K_2$ be the maximum kinetic energies of photoelectrons emitted from a surface of a given material for the light of wavelength $\\lambda_1$ and $\\lambda_2$, respectively. If $\\lambda_1=2\\lambda_2$ then the work function of material is given by:",
+   "options": [
+    "$K_2+2K_1$",
+    "$2K_2-K_1$",
+    "$K_1-2K_2$",
+    "$K_2-2K_1$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$K_2-2K_1$"
+   },
+   "answer_source": "official",
+   "solution": "**Einstein's equation twice.**\n\n$$\\frac{hc}{\\lambda_1}=\\phi+K_1,\\qquad\\frac{hc}{\\lambda_2}=\\phi+K_2.$$\n\n**Use the relation between the wavelengths.**\n\nSince $\\lambda_1=2\\lambda_2$, the shorter wavelength carries exactly twice the photon energy:\n\n$$\\frac{hc}{\\lambda_2}=\\frac{2hc}{\\lambda_1}.$$\n\n**Substitute.**\n\n$$\\phi+K_2=2\\left(\\frac{hc}{\\lambda_1}\\right)=2\\left(\\phi+K_1\\right)=2\\phi+2K_1.$$\n\n**Solve for $\\phi$.**\n\n$$K_2-2K_1=\\phi.$$\n\n$$\\boxed{\\phi=K_2-2K_1}$$\n\nSince $\\phi>0$, this also tells you $K_2>2K_1$: halving the wavelength more than doubles the kinetic energy, because the work function is subtracted only once each time.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

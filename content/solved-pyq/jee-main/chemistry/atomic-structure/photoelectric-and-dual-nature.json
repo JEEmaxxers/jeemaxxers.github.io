@@ -18,6 +18,12 @@
    "name": "Wavelength from the photoelectric equation",
    "approach_note": "$\\dfrac{hc}{\\lambda} = \\phi + \\text{KE}$. Put both the work function and the kinetic energy into the *same* unit — usually joules, via $1\\ \\text{eV} = 1.6\\times10^{-19}$ J — add them, and divide $hc$ by the total.",
    "count": 1
+  },
+  {
+   "id": "energy-ratio-of-two-wavelengths",
+   "name": "Energy ratio of two wavelengths",
+   "approach_note": "$E=\\dfrac{hc}{\\lambda}$, so energies are in the **inverse** ratio of the wavelengths: $\\dfrac{E_1}{E_2}=\\dfrac{\\lambda_2}{\\lambda_1}$. The constants cancel, so no numerical values of $h$ or $c$ are ever needed, and the units of the two wavelengths need not even be converted as long as they match.",
+   "count": 1
   }
  ],
  "years": [
@@ -26,7 +32,7 @@
  "formats": [
   "numerical"
  ],
- "count": 1,
+ "count": 2,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q71",
@@ -52,6 +58,34 @@
    },
    "answer_source": "official",
    "solution": "**Photoelectric equation.**\n\n$$ \\frac{hc}{\\lambda} = \\phi + \\text{KE} $$\n\n**Put the work function into joules.**\n\n$$ \\phi = 2.3\\ \\text{eV} = 2.3 \\times 1.6\\times10^{-19} = 3.68\\times10^{-19}\\ \\text{J} $$\n\n**Energy of one photon.**\n\n$$ \\frac{hc}{\\lambda} = 3.68\\times10^{-19} + 2.8\\times10^{-20} = 3.96\\times10^{-19}\\ \\text{J} $$\n\n**Solve for the wavelength.** With $hc = 6.6\\times10^{-34} \\times 3.0\\times10^{8} = 1.98\\times10^{-25}$ J m,\n\n$$ \\lambda = \\frac{1.98\\times10^{-25}}{3.96\\times10^{-19}} = 5.0\\times10^{-7}\\ \\text{m} = 500\\ \\text{nm} $$\n\n**Read off $x$.** The wavelength is $x$ nm, so $x = 500 = 5 \\times 10^{2}$.\n\n$$ x = 5 $$\n\n**A check on the physics:** the threshold wavelength for a 2.3 eV work function is $hc/\\phi = 538$ nm, and our 500 nm is a little shorter — just energetic enough to eject electrons with a small kinetic energy, which is what the small value $2.8\\times10^{-20}$ J (about 0.18 eV) says.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Modern Physics",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.photoelectric-and-dual-nature",
+   "pattern_id": "energy-ratio-of-two-wavelengths",
+   "format": "numerical",
+   "question": "Consider two radiations of wavelengths\n\n1. $\\lambda_1=2000$ Å\n2. $\\lambda_2=6000$ Å\n\nThe ratio of the energies of these two radiations $\\left(\\dfrac{E_1}{E_2}\\right)$ is ________ (Nearest integer).",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Photon energy and wavelength are inversely related.**\n\n$$E=\\frac{hc}{\\lambda}.$$\n\n**Take the ratio.**\n\n$$\\frac{E_1}{E_2}=\\frac{hc/\\lambda_1}{hc/\\lambda_2}=\\frac{\\lambda_2}{\\lambda_1}=\\frac{6000}{2000}=3.$$\n\nThe constants $h$ and $c$ cancel, and so do the ångström units, so no conversion is needed at all.\n\n$$\\frac{E_1}{E_2}=3.$$\n\nNote the flip: the **shorter** wavelength $(2000$ Å$)$ is the **more** energetic radiation.",
    "svg": null,
    "status": "published",
    "notes": ""

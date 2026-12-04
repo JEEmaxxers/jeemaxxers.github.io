@@ -1077,22 +1077,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "de-broglie-wavelength-of-an-accelerating-particle",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An electron of mass $m$ is moving in an electric field $\\vec E=-2E_0\\hat i$ ($E_0=$ constant $>0$), with an initial velocity $\\vec V=v_0\\hat i$ ($v_0=$ constant $>0$). If $\\lambda_0=\\dfrac{h}{4mv_0}$, its de Broglie wavelength at time $t$ is ________.\n\n($e=$ charge of electron)",
+   "options": [
+    "$\\dfrac{4\\lambda_0}{\\left[1-\\dfrac{E_0e}{2m}\\dfrac{t}{v_0}\\right]}$",
+    "$\\dfrac{4\\lambda_0}{\\left[1+\\dfrac{E_0e}{2m}\\dfrac{t}{v_0}\\right]}$",
+    "$\\dfrac{4\\lambda_0}{\\left[1+\\dfrac{2E_0e}{m}\\dfrac{t}{v_0}\\right]}$",
+    "$\\dfrac{4\\lambda_0}{\\left[1-\\dfrac{2E_0e}{m}\\dfrac{t}{v_0}\\right]}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{4\\lambda_0}{\\left[1+\\dfrac{2E_0e}{m}\\dfrac{t}{v_0}\\right]}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Force on the electron.**\n\nThe electron's charge is $-e$, and $\\vec E=-2E_0\\hat i$, so\n\n$$\\vec F=(-e)\\left(-2E_0\\hat i\\right)=+2eE_0\\hat i.$$\n\nThe two minus signs cancel: the force is along $+\\hat i$, the same direction as the initial velocity, so the electron **speeds up**.\n\n$$a=\\frac{2eE_0}{m}.$$\n\n**Velocity at time $t$.**\n\n$$v(t)=v_0+at=v_0\\left(1+\\frac{2eE_0}{m}\\frac{t}{v_0}\\right).$$\n\n**de Broglie wavelength.**\n\n$$\\lambda=\\frac{h}{mv(t)}=\\frac{h/(mv_0)}{1+\\dfrac{2eE_0}{m}\\dfrac{t}{v_0}}.$$\n\n**Express the numerator with $\\lambda_0$.**\n\nSince $\\lambda_0=\\dfrac{h}{4mv_0}$, we have $\\dfrac{h}{mv_0}=4\\lambda_0$, so\n\n$$\\lambda=\\frac{4\\lambda_0}{1+\\dfrac{2E_0e}{m}\\dfrac{t}{v_0}}.$$\n\nThe plus sign in the denominator is the physics: the electron accelerates, so its wavelength shrinks with time.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q36",
@@ -1266,22 +1271,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "work-function-from-a-stopping-potential",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Light source having wavelength $331$ nm is used to generate photo-electrons whose stopping potential is $0.2$ V. The work function of the used metal in the experiment is $\\alpha\\times10^{-19}$ J. The value of $\\alpha$ is ________.\n\n($h=6.62\\times10^{-34}$ J s, $e=1.6\\times10^{-19}$ C and $c=3\\times10^{8}$ m/s)",
+   "options": [
+    "$3.68$",
+    "$4.68$",
+    "$5.68$",
+    "$2.68$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$5.68$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Photon energy.**\n\n$$E=\\frac{hc}{\\lambda}=\\frac{\\left(6.62\\times10^{-34}\\right)\\left(3\\times10^{8}\\right)}{331\\times10^{-9}}=\\frac{1.986\\times10^{-25}}{3.31\\times10^{-7}}=6.0\\times10^{-19}\\ \\mathrm J.$$\n\nThe numbers were chosen so this comes out exactly: $1.986/3.31=0.6$.\n\n**Maximum kinetic energy from the stopping potential.**\n\n$$K_{\\max}=eV_0=\\left(1.6\\times10^{-19}\\right)(0.2)=0.32\\times10^{-19}\\ \\mathrm J.$$\n\n**Work function.**\n\n$$\\phi=\\frac{hc}{\\lambda}-K_{\\max}=6.0\\times10^{-19}-0.32\\times10^{-19}=5.68\\times10^{-19}\\ \\mathrm J.$$\n\n$$\\alpha=5.68.$$\n\nKeep everything in joules — converting the photon energy to eV partway through is where this question usually goes wrong.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q42",

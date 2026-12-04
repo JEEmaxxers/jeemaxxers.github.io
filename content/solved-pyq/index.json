@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 391,
+   "count": 401,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 91,
+     "count": 100,
      "units": [
       {
        "name": "General & Mechanics",
@@ -622,6 +622,74 @@
          ]
         },
         {
+         "id": "phy.dual-nature",
+         "slug": "dual-nature",
+         "fullSlug": "phy-dual-nature",
+         "name": "Dual Nature of Radiation & Matter",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "phy.dual-nature.de-broglie-wavelength",
+           "slug": "de-broglie-wavelength",
+           "name": "de Broglie wavelength",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "de-broglie-wavelength-after-acceleration",
+             "name": "de Broglie wavelength after acceleration through a potential",
+             "count": 2
+            },
+            {
+             "id": "de-broglie-wavelength-and-a-change-in-speed",
+             "name": "de Broglie wavelength when the speed changes",
+             "count": 1
+            },
+            {
+             "id": "de-broglie-wavelength-of-an-accelerating-particle",
+             "name": "de Broglie wavelength as a function of time under a constant force",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.dual-nature.photoelectric-effect",
+           "slug": "photoelectric-effect",
+           "name": "Photoelectric effect",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "two-wavelengths-and-the-work-function",
+             "name": "Two wavelengths fixing the work function or threshold",
+             "count": 2
+            },
+            {
+             "id": "work-function-from-a-stopping-potential",
+             "name": "Work function from a single stopping potential",
+             "count": 1
+            },
+            {
+             "id": "stopping-potential-frequency-graph",
+             "name": "Reading a stopping potential versus frequency graph",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.dual-nature.photons-and-radiation",
+           "slug": "photons-and-radiation",
+           "name": "Photons and radiation",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "photon-energy-from-source-power-and-rate",
+             "name": "Photon energy from source power and emission rate",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.atoms-nuclei",
          "slug": "atoms-nuclei",
          "fullSlug": "phy-atoms-nuclei",
@@ -710,7 +778,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 138,
+     "count": 139,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -720,7 +788,7 @@
          "slug": "atomic-structure",
          "fullSlug": "che-atomic-structure",
          "name": "Atomic Structure",
-         "count": 11,
+         "count": 12,
          "subtopics": [
           {
            "id": "che.atomic-structure.quantum-numbers-and-orbitals",
@@ -777,11 +845,16 @@
            "id": "che.atomic-structure.photoelectric-and-dual-nature",
            "slug": "photoelectric-and-dual-nature",
            "name": "The photoelectric effect and dual nature",
-           "count": 1,
+           "count": 2,
            "patterns": [
             {
              "id": "photoelectric-wavelength",
              "name": "Wavelength from the photoelectric equation",
+             "count": 1
+            },
+            {
+             "id": "energy-ratio-of-two-wavelengths",
+             "name": "Energy ratio of two wavelengths",
              "count": 1
             }
            ]
@@ -2670,10 +2743,10 @@
   }
  },
  "totals": {
-  "published": 391,
+  "published": 401,
   "held": 2,
-  "notTranscribed": 282,
-  "subtopics": 125,
-  "patterns": 261
+  "notTranscribed": 272,
+  "subtopics": 128,
+  "patterns": 269
  }
 }

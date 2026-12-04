@@ -1345,22 +1345,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "de-broglie-wavelength-and-a-change-in-speed",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An electron is travelling with a velocity $v$ in free space and when it enters a medium, its velocity is reduced by $20\\%$. The de Broglie wavelength of electron in the medium is $\\alpha\\lambda_0$, where $\\lambda_0$ is its de Broglie wavelength in free space. The value of $\\alpha$ is ________.",
+   "options": [
+    "$1.20$",
+    "$1.0$",
+    "$1.25$",
+    "$0.75$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$1.25$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The wavelength is inversely proportional to the speed.**\n\n$$\\lambda=\\frac{h}{mv}\\quad\\Longrightarrow\\quad\\lambda\\propto\\frac1v,$$\n\nsince the mass of the electron does not change.\n\n**New speed.**\n\nReduced by $20\\%$ means\n\n$$v'=v-0.2v=0.8v.$$\n\n**New wavelength.**\n\n$$\\lambda'=\\frac{h}{m(0.8v)}=\\frac{1}{0.8}\\cdot\\frac{h}{mv}=1.25\\,\\lambda_0.$$\n\n$$\\alpha=1.25.$$\n\nA $20\\%$ fall in speed is a $25\\%$ rise in wavelength, not $20\\%$ — inverse proportionality never gives back the same percentage, which is what option 1 is testing.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q44",

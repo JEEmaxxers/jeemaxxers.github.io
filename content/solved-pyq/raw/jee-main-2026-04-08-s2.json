@@ -1180,22 +1180,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.photons-and-radiation",
+   "pattern_id": "photon-energy-from-source-power-and-rate",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A monochromatic source of light operating at $15$ kW emits $2.5\\times10^{22}$ photons/s. The region of an electromagnetic spectrum to which the emitted electromagnetic radiation belongs to ________.\n\n(Take $h=6.6\\times10^{-34}$ J$\\cdot$s and $c=3\\times10^{8}$ m/s).",
+   "options": [
+    "Microwave",
+    "Infrared",
+    "Visible",
+    "Ultraviolet"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Ultraviolet"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Energy of one photon.**\n\nPower is energy per second and the source emits $n$ photons per second, so\n\n$$E=\\frac{P}{n}=\\frac{15\\times10^{3}}{2.5\\times10^{22}}=6\\times10^{-19}\\ \\mathrm J.$$\n\n**Convert to a wavelength.**\n\n$$\\lambda=\\frac{hc}{E}=\\frac{\\left(6.6\\times10^{-34}\\right)\\left(3\\times10^{8}\\right)}{6\\times10^{-19}}=\\frac{1.98\\times10^{-25}}{6\\times10^{-19}}=3.3\\times10^{-7}\\ \\mathrm m.$$\n\nThat is $330$ nm.\n\n**Place it on the spectrum.**\n\nThe visible band runs roughly from $400$ nm (violet) to $700$ nm (red). At $330$ nm the radiation is shorter than violet, so it lies in the **ultraviolet**.\n\nIn electronvolts the same photon is $6\\times10^{-19}/1.6\\times10^{-19}\\approx3.75$ eV, comfortably above the $\\sim3.1$ eV top of the visible range — the same conclusion from the other direction.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q39",
@@ -1340,22 +1345,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "two-wavelengths-and-the-work-function",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$K_1$ and $K_2$ be the maximum kinetic energies of photoelectrons emitted from a surface of a given material for the light of wavelength $\\lambda_1$ and $\\lambda_2$, respectively. If $\\lambda_1=2\\lambda_2$ then the work function of material is given by:",
+   "options": [
+    "$K_2+2K_1$",
+    "$2K_2-K_1$",
+    "$K_1-2K_2$",
+    "$K_2-2K_1$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$K_2-2K_1$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Einstein's equation twice.**\n\n$$\\frac{hc}{\\lambda_1}=\\phi+K_1,\\qquad\\frac{hc}{\\lambda_2}=\\phi+K_2.$$\n\n**Use the relation between the wavelengths.**\n\nSince $\\lambda_1=2\\lambda_2$, the shorter wavelength carries exactly twice the photon energy:\n\n$$\\frac{hc}{\\lambda_2}=\\frac{2hc}{\\lambda_1}.$$\n\n**Substitute.**\n\n$$\\phi+K_2=2\\left(\\frac{hc}{\\lambda_1}\\right)=2\\left(\\phi+K_1\\right)=2\\phi+2K_1.$$\n\n**Solve for $\\phi$.**\n\n$$K_2-2K_1=\\phi.$$\n\n$$\\boxed{\\phi=K_2-2K_1}$$\n\nSince $\\phi>0$, this also tells you $K_2>2K_1$: halving the wavelength more than doubles the kinetic energy, because the work function is subtracted only once each time.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q44",
@@ -2274,13 +2284,13 @@
    "qno": 73,
    "subject": "che",
    "unit": "Modern Physics",
-   "chapter": "phy.dual-nature",
-   "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.photoelectric-and-dual-nature",
+   "pattern_id": "energy-ratio-of-two-wavelengths",
    "format": "numerical",
-   "question": "",
+   "question": "Consider two radiations of wavelengths\n\n1. $\\lambda_1=2000$ Å\n2. $\\lambda_2=6000$ Å\n\nThe ratio of the energies of these two radiations $\\left(\\dfrac{E_1}{E_2}\\right)$ is ________ (Nearest integer).",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2288,10 +2298,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Photon energy and wavelength are inversely related.**\n\n$$E=\\frac{hc}{\\lambda}.$$\n\n**Take the ratio.**\n\n$$\\frac{E_1}{E_2}=\\frac{hc/\\lambda_1}{hc/\\lambda_2}=\\frac{\\lambda_2}{\\lambda_1}=\\frac{6000}{2000}=3.$$\n\nThe constants $h$ and $c$ cancel, and so do the ångström units, so no conversion is needed at all.\n\n$$\\frac{E_1}{E_2}=3.$$\n\nNote the flip: the **shorter** wavelength $(2000$ Å$)$ is the **more** energetic radiation.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q74",
