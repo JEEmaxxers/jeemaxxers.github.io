@@ -904,22 +904,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "free-fall-and-drop-from-a-moving-body",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A gas balloon is going up with a constant velocity of 10 m/s. When this balloon reached a height of 75 m, a stone is dropped from it and balloon keeps moving up with the same velocity. The height of the balloon when the stone hits the ground is __________ m. (Take $g = 10\\ \\mathrm{m/s^{2}}$)",
+   "options": [
+    "85",
+    "150",
+    "129",
+    "125"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "125"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the stone does not start from rest.**\n\nAt the moment of release the stone shares the balloon's motion, so its initial velocity is $10\\ \\mathrm{m/s}$ **upwards**. It first rises, stops, and then falls.\n\n**Step 2 — find the time of flight.**\n\nTake upwards as positive, origin at the release point. The ground is $75\\ \\mathrm{m}$ below, so $s = -75\\ \\mathrm{m}$:\n\n$$s = ut - \\tfrac12 g t^{2} \\;\\Longrightarrow\\; -75 = 10t - 5t^{2}$$\n\n$$5t^{2} - 10t - 75 = 0 \\;\\Longrightarrow\\; t^{2} - 2t - 15 = 0 \\;\\Longrightarrow\\; (t-5)(t+3) = 0$$\n\n$$t = 5\\ \\mathrm{s} \\quad (\\text{rejecting } t = -3)$$\n\n**Step 3 — where is the balloon then?**\n\nThe balloon keeps rising at a steady $10\\ \\mathrm{m/s}$ from its height of $75\\ \\mathrm{m}$:\n\n$$h = 75 + 10(5) = 125\\ \\mathrm{m}$$\n\n**Answer: option 4 — 125.**\n\n**Checking the decoys.** Treating the stone as starting from rest gives $t = \\sqrt{150/10} \\approx 3.87\\ \\mathrm{s}$ and a balloon height near $114\\ \\mathrm{m}$; using $t$ but forgetting the balloon's own rise leaves $75$ m. Option 1, $85$ m, is what you get by adding just one second of balloon motion.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q30",
@@ -967,22 +972,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "range-and-angle-relations",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two identical bodies, projected with the same speed at two different angles cover the same horizontal range $R$. If the time of flight of these bodies are 5 s and 10 s, respectively, then the value of $R$ is __________ m. (Take $g = 10\\ \\mathrm{m/s^{2}}$)",
+   "options": [
+    "250",
+    "25",
+    "500",
+    "125"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "250"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — same speed, same range means complementary angles.**\n\n$R = \\dfrac{u^{2}\\sin2\\theta}{g}$ is unchanged when $\\theta \\to 90^{\\circ}-\\theta$, because $\\sin\\left(180^{\\circ}-2\\theta\\right) = \\sin 2\\theta$. So the two launch angles are $\\theta$ and $90^{\\circ}-\\theta$.\n\n**Step 2 — multiply the two times of flight.**\n\n$$T_1 = \\frac{2u\\sin\\theta}{g}, \\qquad T_2 = \\frac{2u\\sin(90^{\\circ}-\\theta)}{g} = \\frac{2u\\cos\\theta}{g}$$\n\n$$T_1 T_2 = \\frac{4u^{2}\\sin\\theta\\cos\\theta}{g^{2}} = \\frac{2u^{2}\\sin 2\\theta}{g^{2}} = \\frac{2}{g}\\cdot\\frac{u^{2}\\sin2\\theta}{g} = \\frac{2R}{g}$$\n\n**Step 3 — rearrange and substitute.**\n\n$$R = \\frac{g\\,T_1T_2}{2} = \\frac{10 \\times 5 \\times 10}{2} = 250\\ \\mathrm{m}$$\n\n**Answer: option 1 — 250.**\n\n**Worth memorising.** $R = \\dfrac{g\\,T_1T_2}{2}$ for a complementary pair removes both $u$ and $\\theta$ in a single step. (As a check: $T_1 = 5$ gives $u\\sin\\theta = 25$ and $T_2 = 10$ gives $u\\cos\\theta = 50$, so $u = \\sqrt{25^{2}+50^{2}} \\approx 55.9\\ \\mathrm{m/s}$ and $R = \\tfrac{2(25)(50)}{10} = 250\\ \\mathrm{m}$ ✓)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q32",
@@ -1539,11 +1549,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "distance-in-the-nth-second",
    "format": "numerical",
-   "question": "",
+   "question": "Two masses of 3.4 kg and 2.5 kg are accelerated from an initial speed of 5 m/s and 12 m/s, respectively. The distances traversed by the masses in the $5^{\\text{th}}$ second are 104 m and 129 m, respectively. The ratio of their momenta after 10 s is $\\dfrac{x}{8}$. The value of $x$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1551,10 +1561,10 @@
     "text": "9"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — use the nth-second formula to get each acceleration.**\n\n$$s_{n} = u + \\frac{a(2n-1)}{2}, \\qquad n = 5 \\;\\Longrightarrow\\; s_{5} = u + \\frac{9a}{2}$$\n\n**First mass** ($u = 5$, $s_5 = 104$):\n\n$$104 = 5 + 4.5\\,a_1 \\;\\Longrightarrow\\; a_1 = \\frac{99}{4.5} = 22\\ \\mathrm{m/s^{2}}$$\n\n**Second mass** ($u = 12$, $s_5 = 129$):\n\n$$129 = 12 + 4.5\\,a_2 \\;\\Longrightarrow\\; a_2 = \\frac{117}{4.5} = 26\\ \\mathrm{m/s^{2}}$$\n\n**Step 2 — velocities after 10 s.**\n\n$$v_1 = 5 + 22(10) = 225\\ \\mathrm{m/s}, \\qquad v_2 = 12 + 26(10) = 272\\ \\mathrm{m/s}$$\n\n**Step 3 — momenta and their ratio.**\n\n$$p_1 = 3.4 \\times 225 = 765\\ \\mathrm{kg\\,m/s}, \\qquad p_2 = 2.5 \\times 272 = 680\\ \\mathrm{kg\\,m/s}$$\n\n$$\\frac{p_1}{p_2} = \\frac{765}{680} = \\frac{9}{8}$$\n\n**Step 4 — read off $x$.**\n\n$$\\frac{x}{8} = \\frac98 \\;\\Longrightarrow\\; x = 9$$\n\n**Answer: 9.**\n\n**Why $s_n$ is not $ut+\\tfrac12at^{2}$.** The distance \"in the 5th second\" is $s(5)-s(4)$, a one-second slice, not the total distance up to $t=5$. Expanding that difference is exactly how $u + \\tfrac{a(2n-1)}{2}$ is derived — and note it has units of length even though it looks like a velocity.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q51",

@@ -972,22 +972,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "range-and-angle-relations",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The two projectiles are projected with the same initial velocities at the $15^{\\circ}$ and $30^{\\circ}$ with respect to the horizontal. The ratio of their ranges is $1:x$. The value of $x$ is",
+   "options": [
+    "$\\sqrt2$",
+    "$\\sqrt3$",
+    "(this option is not legible in the source scan)",
+    "$\\dfrac{1}{\\sqrt2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\sqrt3$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the range formula.**\n\n$$R = \\frac{u^{2}\\sin 2\\theta}{g}$$\n\nThe speed $u$ and $g$ are the same for both projectiles, so the ranges are in the ratio of $\\sin 2\\theta$.\n\n**Step 2 — put the two angles in.**\n\n$$\\frac{R_{15^{\\circ}}}{R_{30^{\\circ}}} = \\frac{\\sin 30^{\\circ}}{\\sin 60^{\\circ}} = \\frac{\\tfrac12}{\\tfrac{\\sqrt3}{2}} = \\frac{1}{\\sqrt3}$$\n\n**Step 3 — match the stated form.**\n\nThe ratio is given as $1:x$, so\n\n$$\\frac{1}{x} = \\frac{1}{\\sqrt3} \\;\\Longrightarrow\\; x = \\sqrt3$$\n\n**Answer: option 2 — $\\sqrt3$.**\n\n**Where the slip happens.** It is easy to write $\\sin 15^{\\circ}$ and $\\sin 30^{\\circ}$ instead of $\\sin 2\\theta$. The angle in the range formula is *doubled*, so $15^{\\circ}$ and $30^{\\circ}$ become $30^{\\circ}$ and $60^{\\circ}$ — and that is exactly what makes the answer a clean $\\sqrt3$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The third option is blank in the scanned paper, so only the three legible distractors are reproduced. The answer is the second option, which is unaffected."
   },
   {
    "id": "jee-main-2026-04-04-s1-q32",

@@ -1,0 +1,167 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.kinematics",
+ "chapterSlug": "kinematics",
+ "chapterFullSlug": "phy-kinematics",
+ "chapterName": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.kinematics.motion-in-a-straight-line",
+ "subtopicSlug": "motion-in-a-straight-line",
+ "subtopicName": "Motion in a straight line",
+ "patterns": [
+  {
+   "id": "free-fall-and-drop-from-a-moving-body",
+   "name": "Free fall, and dropping from a moving body",
+   "approach_note": "An object released from a moving carrier keeps the carrier's velocity as its own initial velocity — \"dropped\" does not mean \"starts from rest\" unless the carrier was at rest. Fix a sign convention, write $s = ut + \\tfrac12 at^{2}$ once, and let the signs do the work.",
+   "count": 2
+  },
+  {
+   "id": "distance-in-the-nth-second",
+   "name": "Distance covered in the nth second",
+   "approach_note": "Use $s_{n} = u + \\dfrac{a(2n-1)}{2}$ — this is a distance covered during a one-second interval, not a total displacement, so do not plug $n$ into $ut+\\tfrac12at^{2}$. It is usually the quickest way to extract the acceleration from one data point.",
+   "count": 1
+  },
+  {
+   "id": "reading-a-velocity-time-graph",
+   "name": "Reading a velocity–time graph",
+   "approach_note": "Signed area gives displacement; the sum of the **absolute** areas gives distance. Average velocity is displacement over total time, while average speed is distance over total time — questions here almost always test that the two differ.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s2-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "reading-a-velocity-time-graph",
+   "format": "single",
+   "question": "The velocity $(v)$ versus time $(t)$ plot of a particle is shown in the figure, for a time interval of 40 s. The total distance travelled by the particle and the average velocity during this period are, respectively __________.",
+   "options": [
+    "25 m and zero",
+    "50 m and zero",
+    "100 m and zero",
+    "100 m and 2.5 m/s"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "100 m and zero"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — read the graph as four straight segments.**\n\n| Interval | $v$ goes from | to | shape |\n|---|---|---|---|\n| $0$–$10$ s | $0$ | $+5$ | triangle above the axis |\n| $10$–$20$ s | $+5$ | $0$ | triangle above the axis |\n| $20$–$30$ s | $0$ | $-5$ | triangle below the axis |\n| $30$–$40$ s | $-5$ | $0$ | triangle below the axis |\n\n**Step 2 — distance is the total unsigned area.**\n\nThe first two segments together form one triangle of base $20$ s and height $5$ m/s:\n\n$$\\text{area}_{1} = \\tfrac12 \\times 20 \\times 5 = 50\\ \\mathrm{m}$$\n\nThe last two form an identical triangle below the axis, also of area $50$ m.\n\n$$\\text{distance} = 50 + 50 = 100\\ \\mathrm{m}$$\n\n**Step 3 — displacement is the signed area.**\n\n$$\\text{displacement} = +50 - 50 = 0$$\n\n**Step 4 — average velocity.**\n\n$$\\langle v\\rangle = \\frac{\\text{displacement}}{\\text{total time}} = \\frac{0}{40} = 0$$\n\n**Answer: option 3 — 100 m and zero.**\n\n**Distance versus displacement, and speed versus velocity.** Average *speed* here is $\\tfrac{100}{40} = 2.5$ m/s, which is exactly what option 4 offers — correct number, wrong quantity. Average **velocity** uses displacement, and the particle ends where it started.",
+   "svg": "<svg viewBox=\"0 0 372 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Velocity against time: a triangle rising to +5 m/s at 10 s, back to zero at 20 s, down to -5 m/s at 30 s and back to zero at 40 s\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Velocity against time: a triangle rising to +5 m/s at 10 s, back to zero at 20 s, down to -5 m/s at 30 s and back to zero at 40 s</title><path d=\"M 60 110 L 120 60 L 180 110 L 240 160 L 300 110\"/><path d=\"M 60 110 L 332 110\"/><path d=\"M 332 110 L 325 113.6 L 325 106.4 Z\" fill=\"currentColor\"/><path d=\"M 60 184 L 60 42\"/><path d=\"M 60 42 L 63.6 49 L 56.4 49 Z\" fill=\"currentColor\"/><path d=\"M 60 60 L 120 60\" stroke-dasharray=\"4 3\"/><path d=\"M 60 160 L 240 160\" stroke-dasharray=\"4 3\"/><path d=\"M 120 106 L 120 114\"/><path d=\"M 180 106 L 180 114\"/><path d=\"M 240 106 L 240 114\"/><path d=\"M 300 106 L 300 114\"/><text x=\"50\" y=\"60\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+5</text><text x=\"50\" y=\"160\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−5</text><text x=\"52\" y=\"110\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"300\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">40</text><text x=\"340\" y=\"110\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t (s)</text><text x=\"60\" y=\"28\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v (m/s)</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "free-fall-and-drop-from-a-moving-body",
+   "format": "numerical",
+   "question": "From 18 m height above the ground a ball is dropped from rest. The height above the ground at which the magnitude of velocity equal to the magnitude of acceleration (in the same set of units) due to gravity is ____ m.\n\n(Take $g = 10\\ \\mathrm{m/s^{2}}$ and neglect the air resistance)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 13,
+    "text": "13"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — read the condition.**\n\nThe ball must be moving with speed numerically equal to $g$:\n\n$$v = 10\\ \\mathrm{m/s}$$\n\n(The question says \"in the same set of units\" precisely because a speed and an acceleration are not the same physical quantity — only their numbers are being matched.)\n\n**Step 2 — relate speed to the distance fallen.**\n\nStarting from rest, after falling a distance $d$:\n\n$$v^{2} = 2gd \\;\\Longrightarrow\\; 100 = 2(10)d \\;\\Longrightarrow\\; d = 5\\ \\mathrm{m}$$\n\n**Step 3 — convert to a height above the ground.**\n\n$$h = 18 - d = 18 - 5 = 13\\ \\mathrm{m}$$\n\n**Answer: 13.**\n\n**The step that is easy to miss.** $v^{2}=2gd$ gives the distance *fallen*, while the question asks for the height *remaining*. Stopping at $d=5$ is the intended error.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "free-fall-and-drop-from-a-moving-body",
+   "format": "single",
+   "question": "A gas balloon is going up with a constant velocity of 10 m/s. When this balloon reached a height of 75 m, a stone is dropped from it and balloon keeps moving up with the same velocity. The height of the balloon when the stone hits the ground is __________ m. (Take $g = 10\\ \\mathrm{m/s^{2}}$)",
+   "options": [
+    "85",
+    "150",
+    "129",
+    "125"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "125"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the stone does not start from rest.**\n\nAt the moment of release the stone shares the balloon's motion, so its initial velocity is $10\\ \\mathrm{m/s}$ **upwards**. It first rises, stops, and then falls.\n\n**Step 2 — find the time of flight.**\n\nTake upwards as positive, origin at the release point. The ground is $75\\ \\mathrm{m}$ below, so $s = -75\\ \\mathrm{m}$:\n\n$$s = ut - \\tfrac12 g t^{2} \\;\\Longrightarrow\\; -75 = 10t - 5t^{2}$$\n\n$$5t^{2} - 10t - 75 = 0 \\;\\Longrightarrow\\; t^{2} - 2t - 15 = 0 \\;\\Longrightarrow\\; (t-5)(t+3) = 0$$\n\n$$t = 5\\ \\mathrm{s} \\quad (\\text{rejecting } t = -3)$$\n\n**Step 3 — where is the balloon then?**\n\nThe balloon keeps rising at a steady $10\\ \\mathrm{m/s}$ from its height of $75\\ \\mathrm{m}$:\n\n$$h = 75 + 10(5) = 125\\ \\mathrm{m}$$\n\n**Answer: option 4 — 125.**\n\n**Checking the decoys.** Treating the stone as starting from rest gives $t = \\sqrt{150/10} \\approx 3.87\\ \\mathrm{s}$ and a balloon height near $114\\ \\mathrm{m}$; using $t$ but forgetting the balloon's own rise leaves $75$ m. Option 1, $85$ m, is what you get by adding just one second of balloon motion.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q50",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "distance-in-the-nth-second",
+   "format": "numerical",
+   "question": "Two masses of 3.4 kg and 2.5 kg are accelerated from an initial speed of 5 m/s and 12 m/s, respectively. The distances traversed by the masses in the $5^{\\text{th}}$ second are 104 m and 129 m, respectively. The ratio of their momenta after 10 s is $\\dfrac{x}{8}$. The value of $x$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 9,
+    "text": "9"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — use the nth-second formula to get each acceleration.**\n\n$$s_{n} = u + \\frac{a(2n-1)}{2}, \\qquad n = 5 \\;\\Longrightarrow\\; s_{5} = u + \\frac{9a}{2}$$\n\n**First mass** ($u = 5$, $s_5 = 104$):\n\n$$104 = 5 + 4.5\\,a_1 \\;\\Longrightarrow\\; a_1 = \\frac{99}{4.5} = 22\\ \\mathrm{m/s^{2}}$$\n\n**Second mass** ($u = 12$, $s_5 = 129$):\n\n$$129 = 12 + 4.5\\,a_2 \\;\\Longrightarrow\\; a_2 = \\frac{117}{4.5} = 26\\ \\mathrm{m/s^{2}}$$\n\n**Step 2 — velocities after 10 s.**\n\n$$v_1 = 5 + 22(10) = 225\\ \\mathrm{m/s}, \\qquad v_2 = 12 + 26(10) = 272\\ \\mathrm{m/s}$$\n\n**Step 3 — momenta and their ratio.**\n\n$$p_1 = 3.4 \\times 225 = 765\\ \\mathrm{kg\\,m/s}, \\qquad p_2 = 2.5 \\times 272 = 680\\ \\mathrm{kg\\,m/s}$$\n\n$$\\frac{p_1}{p_2} = \\frac{765}{680} = \\frac{9}{8}$$\n\n**Step 4 — read off $x$.**\n\n$$\\frac{x}{8} = \\frac98 \\;\\Longrightarrow\\; x = 9$$\n\n**Answer: 9.**\n\n**Why $s_n$ is not $ut+\\tfrac12at^{2}$.** The distance \"in the 5th second\" is $s(5)-s(4)$, a one-second slice, not the total distance up to $t=5$. Expanding that difference is exactly how $u + \\tfrac{a(2n-1)}{2}$ is derived — and note it has units of length even though it looks like a velocity.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

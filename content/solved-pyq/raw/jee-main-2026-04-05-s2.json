@@ -914,22 +914,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "reading-a-velocity-time-graph",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The velocity $(v)$ versus time $(t)$ plot of a particle is shown in the figure, for a time interval of 40 s. The total distance travelled by the particle and the average velocity during this period are, respectively __________.",
+   "options": [
+    "25 m and zero",
+    "50 m and zero",
+    "100 m and zero",
+    "100 m and 2.5 m/s"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "100 m and zero"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — read the graph as four straight segments.**\n\n| Interval | $v$ goes from | to | shape |\n|---|---|---|---|\n| $0$–$10$ s | $0$ | $+5$ | triangle above the axis |\n| $10$–$20$ s | $+5$ | $0$ | triangle above the axis |\n| $20$–$30$ s | $0$ | $-5$ | triangle below the axis |\n| $30$–$40$ s | $-5$ | $0$ | triangle below the axis |\n\n**Step 2 — distance is the total unsigned area.**\n\nThe first two segments together form one triangle of base $20$ s and height $5$ m/s:\n\n$$\\text{area}_{1} = \\tfrac12 \\times 20 \\times 5 = 50\\ \\mathrm{m}$$\n\nThe last two form an identical triangle below the axis, also of area $50$ m.\n\n$$\\text{distance} = 50 + 50 = 100\\ \\mathrm{m}$$\n\n**Step 3 — displacement is the signed area.**\n\n$$\\text{displacement} = +50 - 50 = 0$$\n\n**Step 4 — average velocity.**\n\n$$\\langle v\\rangle = \\frac{\\text{displacement}}{\\text{total time}} = \\frac{0}{40} = 0$$\n\n**Answer: option 3 — 100 m and zero.**\n\n**Distance versus displacement, and speed versus velocity.** Average *speed* here is $\\tfrac{100}{40} = 2.5$ m/s, which is exactly what option 4 offers — correct number, wrong quantity. Average **velocity** uses displacement, and the particle ends where it started.",
+   "svg": "<svg viewBox=\"0 0 372 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Velocity against time: a triangle rising to +5 m/s at 10 s, back to zero at 20 s, down to -5 m/s at 30 s and back to zero at 40 s\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Velocity against time: a triangle rising to +5 m/s at 10 s, back to zero at 20 s, down to -5 m/s at 30 s and back to zero at 40 s</title><path d=\"M 60 110 L 120 60 L 180 110 L 240 160 L 300 110\"/><path d=\"M 60 110 L 332 110\"/><path d=\"M 332 110 L 325 113.6 L 325 106.4 Z\" fill=\"currentColor\"/><path d=\"M 60 184 L 60 42\"/><path d=\"M 60 42 L 63.6 49 L 56.4 49 Z\" fill=\"currentColor\"/><path d=\"M 60 60 L 120 60\" stroke-dasharray=\"4 3\"/><path d=\"M 60 160 L 240 160\" stroke-dasharray=\"4 3\"/><path d=\"M 120 106 L 120 114\"/><path d=\"M 180 106 L 180 114\"/><path d=\"M 240 106 L 240 114\"/><path d=\"M 300 106 L 300 114\"/><text x=\"50\" y=\"60\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+5</text><text x=\"50\" y=\"160\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−5</text><text x=\"52\" y=\"110\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"300\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">40</text><text x=\"340\" y=\"110\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t (s)</text><text x=\"60\" y=\"28\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v (m/s)</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q30",

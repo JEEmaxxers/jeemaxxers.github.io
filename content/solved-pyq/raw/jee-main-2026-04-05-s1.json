@@ -1455,11 +1455,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "free-fall-and-drop-from-a-moving-body",
    "format": "numerical",
-   "question": "",
+   "question": "From 18 m height above the ground a ball is dropped from rest. The height above the ground at which the magnitude of velocity equal to the magnitude of acceleration (in the same set of units) due to gravity is ____ m.\n\n(Take $g = 10\\ \\mathrm{m/s^{2}}$ and neglect the air resistance)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1467,10 +1467,10 @@
     "text": "13"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — read the condition.**\n\nThe ball must be moving with speed numerically equal to $g$:\n\n$$v = 10\\ \\mathrm{m/s}$$\n\n(The question says \"in the same set of units\" precisely because a speed and an acceleration are not the same physical quantity — only their numbers are being matched.)\n\n**Step 2 — relate speed to the distance fallen.**\n\nStarting from rest, after falling a distance $d$:\n\n$$v^{2} = 2gd \\;\\Longrightarrow\\; 100 = 2(10)d \\;\\Longrightarrow\\; d = 5\\ \\mathrm{m}$$\n\n**Step 3 — convert to a height above the ground.**\n\n$$h = 18 - d = 18 - 5 = 13\\ \\mathrm{m}$$\n\n**Answer: 13.**\n\n**The step that is easy to miss.** $v^{2}=2gd$ gives the distance *fallen*, while the question asks for the height *remaining*. Stopping at $d=5$ is the intended error.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q48",

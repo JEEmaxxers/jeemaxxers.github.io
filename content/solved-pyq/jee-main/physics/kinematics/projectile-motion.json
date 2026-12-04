@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.kinematics",
+ "chapterSlug": "kinematics",
+ "chapterFullSlug": "phy-kinematics",
+ "chapterName": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.kinematics.projectile-motion",
+ "subtopicSlug": "projectile-motion",
+ "subtopicName": "Projectile motion",
+ "patterns": [
+  {
+   "id": "range-and-angle-relations",
+   "name": "Range, angle and time of flight",
+   "approach_note": "Everything follows from $R = \\dfrac{u^{2}\\sin 2\\theta}{g}$ and $T = \\dfrac{2u\\sin\\theta}{g}$. Complementary angles give the same range, and for that pair the handy identity is $R = \\dfrac{g\\,T_1T_2}{2}$, which removes $u$ and $\\theta$ in one step.",
+   "count": 2
+  },
+  {
+   "id": "velocity-from-parametric-coordinates",
+   "name": "Velocity from the coordinates as functions of time",
+   "approach_note": "Differentiate $x(t)$ and $y(t)$ separately to get $v_x$ and $v_y$, then the direction follows from $\\tan\\theta = v_y/v_x$. Reading $g$ or $u$ off the coefficients is a useful cross-check but is rarely needed.",
+   "count": 1
+  },
+  {
+   "id": "maximum-range-envelope",
+   "name": "Farthest point reachable at a fixed speed",
+   "approach_note": "Firing in all directions at one speed, the farthest point on the ground is the maximum range $\\dfrac{u^{2}}{g}$, attained at $45^{\\circ}$. The matching vertical figure is $\\dfrac{u^{2}}{2g}$ straight up.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "velocity-from-parametric-coordinates",
+   "format": "single",
+   "question": "If $x$ and $y$ coordinates of a projectile as a function of time $(t)$ are given as $24t$ and $43.6t-4.9t^{2}$, respectively, then the angle (in degrees) made by the projectile with horizontal when $t = 2$ s is __________.",
+   "options": [
+    "60",
+    "45",
+    "30",
+    "75"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "45"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — differentiate each coordinate.**\n\n$$v_x = \\frac{dx}{dt} = 24\\ \\mathrm{m/s} \\quad\\text{(constant, as it must be)}$$\n\n$$v_y = \\frac{dy}{dt} = 43.6 - 9.8t\\ \\mathrm{m/s}$$\n\nNotice the coefficient $9.8$ appearing automatically: the $-4.9t^{2}$ in $y$ is $-\\tfrac12 g t^{2}$ with $g = 9.8\\ \\mathrm{m/s^{2}}$. That is a good sign the reading is right.\n\n**Step 2 — evaluate at $t = 2$ s.**\n\n$$v_y = 43.6 - 9.8(2) = 43.6 - 19.6 = 24\\ \\mathrm{m/s}$$\n\n$$v_x = 24\\ \\mathrm{m/s}$$\n\n**Step 3 — the angle.**\n\n$$\\tan\\theta = \\frac{v_y}{v_x} = \\frac{24}{24} = 1 \\;\\Longrightarrow\\; \\theta = 45^{\\circ}$$\n\nSince $v_y > 0$, the projectile is still rising at this instant, so it makes $45^{\\circ}$ **above** the horizontal.\n\n**Answer: option 2 — 45.**\n\n**Why $43.6$?** It is $u\\sin\\theta$ for the launch, so the projectile started at $\\tan^{-1}(43.6/24) \\approx 61.2^{\\circ}$ and has flattened to $45^{\\circ}$ by $t=2\\ \\mathrm{s}$ — consistent with a projectile on its way up.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q31",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "range-and-angle-relations",
+   "format": "single",
+   "question": "The two projectiles are projected with the same initial velocities at the $15^{\\circ}$ and $30^{\\circ}$ with respect to the horizontal. The ratio of their ranges is $1:x$. The value of $x$ is",
+   "options": [
+    "$\\sqrt2$",
+    "$\\sqrt3$",
+    "(this option is not legible in the source scan)",
+    "$\\dfrac{1}{\\sqrt2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\sqrt3$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the range formula.**\n\n$$R = \\frac{u^{2}\\sin 2\\theta}{g}$$\n\nThe speed $u$ and $g$ are the same for both projectiles, so the ranges are in the ratio of $\\sin 2\\theta$.\n\n**Step 2 — put the two angles in.**\n\n$$\\frac{R_{15^{\\circ}}}{R_{30^{\\circ}}} = \\frac{\\sin 30^{\\circ}}{\\sin 60^{\\circ}} = \\frac{\\tfrac12}{\\tfrac{\\sqrt3}{2}} = \\frac{1}{\\sqrt3}$$\n\n**Step 3 — match the stated form.**\n\nThe ratio is given as $1:x$, so\n\n$$\\frac{1}{x} = \\frac{1}{\\sqrt3} \\;\\Longrightarrow\\; x = \\sqrt3$$\n\n**Answer: option 2 — $\\sqrt3$.**\n\n**Where the slip happens.** It is easy to write $\\sin 15^{\\circ}$ and $\\sin 30^{\\circ}$ instead of $\\sin 2\\theta$. The angle in the range formula is *doubled*, so $15^{\\circ}$ and $30^{\\circ}$ become $30^{\\circ}$ and $60^{\\circ}$ — and that is exactly what makes the answer a clean $\\sqrt3$.",
+   "svg": null,
+   "status": "published",
+   "notes": "The third option is blank in the scanned paper, so only the three legible distractors are reproduced. The answer is the second option, which is unaffected."
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "maximum-range-envelope",
+   "format": "numerical",
+   "question": "A gun mounted on the ground fires bullets in all directions with same speed. The farthest distance the bullets could reach is 6.4 m. The speed of the bullets from the gun is ________ m/s.\n\n(take $g = 10\\ \\mathrm{m/s^{2}}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 8,
+    "text": "8"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — \"farthest distance\" means the maximum range.**\n\nFiring at a fixed speed $u$ but every possible angle, the range is\n\n$$R(\\theta) = \\frac{u^{2}\\sin 2\\theta}{g}$$\n\nwhich is largest when $\\sin 2\\theta = 1$, i.e. $\\theta = 45^{\\circ}$:\n\n$$R_{\\max} = \\frac{u^{2}}{g}$$\n\n**Step 2 — substitute.**\n\n$$\\frac{u^{2}}{10} = 6.4 \\;\\Longrightarrow\\; u^{2} = 64 \\;\\Longrightarrow\\; u = 8\\ \\mathrm{m/s}$$\n\n**Answer: 8.**\n\n**The companion fact.** The same gun reaches a maximum *height* of $\\dfrac{u^{2}}{2g} = 3.2\\ \\mathrm{m}$ when fired straight up — exactly half the maximum range. The set of all points reachable at speed $u$ is a paraboloid with that height and that radius, which is why these two numbers always appear together.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q31",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "range-and-angle-relations",
+   "format": "single",
+   "question": "Two identical bodies, projected with the same speed at two different angles cover the same horizontal range $R$. If the time of flight of these bodies are 5 s and 10 s, respectively, then the value of $R$ is __________ m. (Take $g = 10\\ \\mathrm{m/s^{2}}$)",
+   "options": [
+    "250",
+    "25",
+    "500",
+    "125"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "250"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — same speed, same range means complementary angles.**\n\n$R = \\dfrac{u^{2}\\sin2\\theta}{g}$ is unchanged when $\\theta \\to 90^{\\circ}-\\theta$, because $\\sin\\left(180^{\\circ}-2\\theta\\right) = \\sin 2\\theta$. So the two launch angles are $\\theta$ and $90^{\\circ}-\\theta$.\n\n**Step 2 — multiply the two times of flight.**\n\n$$T_1 = \\frac{2u\\sin\\theta}{g}, \\qquad T_2 = \\frac{2u\\sin(90^{\\circ}-\\theta)}{g} = \\frac{2u\\cos\\theta}{g}$$\n\n$$T_1 T_2 = \\frac{4u^{2}\\sin\\theta\\cos\\theta}{g^{2}} = \\frac{2u^{2}\\sin 2\\theta}{g^{2}} = \\frac{2}{g}\\cdot\\frac{u^{2}\\sin2\\theta}{g} = \\frac{2R}{g}$$\n\n**Step 3 — rearrange and substitute.**\n\n$$R = \\frac{g\\,T_1T_2}{2} = \\frac{10 \\times 5 \\times 10}{2} = 250\\ \\mathrm{m}$$\n\n**Answer: option 1 — 250.**\n\n**Worth memorising.** $R = \\dfrac{g\\,T_1T_2}{2}$ for a complementary pair removes both $u$ and $\\theta$ in a single step. (As a check: $T_1 = 5$ gives $u\\sin\\theta = 25$ and $T_2 = 10$ gives $u\\cos\\theta = 50$, so $u = \\sqrt{25^{2}+50^{2}} \\approx 55.9\\ \\mathrm{m/s}$ and $R = \\tfrac{2(25)(50)}{10} = 250\\ \\mathrm{m}$ ✓)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

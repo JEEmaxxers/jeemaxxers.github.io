@@ -856,22 +856,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.vectors-and-relative-motion",
+   "pattern_id": "relative-velocity-along-a-line",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two cars $A$ and $B$ are moving in the same direction along a straight line with speeds 100 km/h and 80 km/h, respectively such that car $A$ is moving ahead of car $B$. A person in car $B$ throws a stone with a speed $v$ so that it hits the car $A$ with a speed of 5 m/s. The value of $v$ is ________ km/h.",
+   "options": [
+    "18",
+    "28",
+    "38",
+    "48"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "38"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — decide what each speed is measured against.**\n\n- The car speeds, 100 km/h and 80 km/h, are with respect to the **ground**.\n- The thrower is sitting in car $B$, so the throwing speed $v$ is with respect to **car B**.\n- \"Hits car $A$ with a speed of 5 m/s\" is the speed of the stone **relative to car A** — that is what determines the impact.\n\n**Step 2 — convert the impact speed to km/h.**\n\n$$5\\ \\mathrm{m/s} = 5 \\times \\frac{18}{5} = 18\\ \\mathrm{km/h}$$\n\n**Step 3 — build the relative velocity.**\n\nTaking the direction of motion as positive, the stone's ground speed is\n\n$$v_{\\text{stone, ground}} = 80 + v$$\n\nso relative to car $A$,\n\n$$v_{\\text{stone, A}} = (80+v) - 100 = v - 20$$\n\n**Step 4 — solve.**\n\n$$|v-20| = 18 \\;\\Longrightarrow\\; v = 38 \\ \\text{ or } \\ v = 2$$\n\nFor the stone to catch the car in front it must be gaining on it, i.e. travelling faster than $A$, which needs $v > 20$. So\n\n$$v = 38\\ \\mathrm{km/h}$$\n\n**Answer: option 3 — 38.**\n\n**The unit trap.** Mixing 5 m/s in with speeds in km/h is the whole point of the question: $5\\ \\mathrm{m/s}$ is $18\\ \\mathrm{km/h}$, not $5\\ \\mathrm{km/h}$. Convert first, then subtract.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q28",
@@ -914,22 +919,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "velocity-from-parametric-coordinates",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $x$ and $y$ coordinates of a projectile as a function of time $(t)$ are given as $24t$ and $43.6t-4.9t^{2}$, respectively, then the angle (in degrees) made by the projectile with horizontal when $t = 2$ s is __________.",
+   "options": [
+    "60",
+    "45",
+    "30",
+    "75"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "45"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — differentiate each coordinate.**\n\n$$v_x = \\frac{dx}{dt} = 24\\ \\mathrm{m/s} \\quad\\text{(constant, as it must be)}$$\n\n$$v_y = \\frac{dy}{dt} = 43.6 - 9.8t\\ \\mathrm{m/s}$$\n\nNotice the coefficient $9.8$ appearing automatically: the $-4.9t^{2}$ in $y$ is $-\\tfrac12 g t^{2}$ with $g = 9.8\\ \\mathrm{m/s^{2}}$. That is a good sign the reading is right.\n\n**Step 2 — evaluate at $t = 2$ s.**\n\n$$v_y = 43.6 - 9.8(2) = 43.6 - 19.6 = 24\\ \\mathrm{m/s}$$\n\n$$v_x = 24\\ \\mathrm{m/s}$$\n\n**Step 3 — the angle.**\n\n$$\\tan\\theta = \\frac{v_y}{v_x} = \\frac{24}{24} = 1 \\;\\Longrightarrow\\; \\theta = 45^{\\circ}$$\n\nSince $v_y > 0$, the projectile is still rising at this instant, so it makes $45^{\\circ}$ **above** the horizontal.\n\n**Answer: option 2 — 45.**\n\n**Why $43.6$?** It is $u\\sin\\theta$ for the launch, so the projectile started at $\\tan^{-1}(43.6/24) \\approx 61.2^{\\circ}$ and has flattened to $45^{\\circ}$ by $t=2\\ \\mathrm{s}$ — consistent with a projectile on its way up.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q30",
@@ -1461,11 +1471,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "maximum-range-envelope",
    "format": "numerical",
-   "question": "",
+   "question": "A gun mounted on the ground fires bullets in all directions with same speed. The farthest distance the bullets could reach is 6.4 m. The speed of the bullets from the gun is ________ m/s.\n\n(take $g = 10\\ \\mathrm{m/s^{2}}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1473,10 +1483,10 @@
     "text": "8"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — \"farthest distance\" means the maximum range.**\n\nFiring at a fixed speed $u$ but every possible angle, the range is\n\n$$R(\\theta) = \\frac{u^{2}\\sin 2\\theta}{g}$$\n\nwhich is largest when $\\sin 2\\theta = 1$, i.e. $\\theta = 45^{\\circ}$:\n\n$$R_{\\max} = \\frac{u^{2}}{g}$$\n\n**Step 2 — substitute.**\n\n$$\\frac{u^{2}}{10} = 6.4 \\;\\Longrightarrow\\; u^{2} = 64 \\;\\Longrightarrow\\; u = 8\\ \\mathrm{m/s}$$\n\n**Answer: 8.**\n\n**The companion fact.** The same gun reaches a maximum *height* of $\\dfrac{u^{2}}{2g} = 3.2\\ \\mathrm{m}$ when fired straight up — exactly half the maximum range. The set of all points reachable at speed $u$ is a paraboloid with that height and that radius, which is why these two numbers always appear together.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q48",

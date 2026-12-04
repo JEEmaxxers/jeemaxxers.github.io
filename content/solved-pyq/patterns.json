@@ -1243,6 +1243,52 @@
    "approach_note": "Read the **slope** $\\Delta L / W$ off the straight line, using a far-out point so the reading is accurate. Then rearrange $\\Delta L = \\dfrac{WL}{AY}$ into $Y = \\dfrac{L}{A}\\cdot\\dfrac{1}{\\text{slope}}$. Watch the powers of ten on the axis label."
   }
  ],
+ "phy.kinematics.motion-in-a-straight-line": [
+  {
+   "id": "free-fall-and-drop-from-a-moving-body",
+   "name": "Free fall, and dropping from a moving body",
+   "approach_note": "An object released from a moving carrier keeps the carrier's velocity as its own initial velocity — \"dropped\" does not mean \"starts from rest\" unless the carrier was at rest. Fix a sign convention, write $s = ut + \\tfrac12 at^{2}$ once, and let the signs do the work."
+  },
+  {
+   "id": "distance-in-the-nth-second",
+   "name": "Distance covered in the nth second",
+   "approach_note": "Use $s_{n} = u + \\dfrac{a(2n-1)}{2}$ — this is a distance covered during a one-second interval, not a total displacement, so do not plug $n$ into $ut+\\tfrac12at^{2}$. It is usually the quickest way to extract the acceleration from one data point."
+  },
+  {
+   "id": "reading-a-velocity-time-graph",
+   "name": "Reading a velocity–time graph",
+   "approach_note": "Signed area gives displacement; the sum of the **absolute** areas gives distance. Average velocity is displacement over total time, while average speed is distance over total time — questions here almost always test that the two differ."
+  }
+ ],
+ "phy.kinematics.projectile-motion": [
+  {
+   "id": "range-and-angle-relations",
+   "name": "Range, angle and time of flight",
+   "approach_note": "Everything follows from $R = \\dfrac{u^{2}\\sin 2\\theta}{g}$ and $T = \\dfrac{2u\\sin\\theta}{g}$. Complementary angles give the same range, and for that pair the handy identity is $R = \\dfrac{g\\,T_1T_2}{2}$, which removes $u$ and $\\theta$ in one step."
+  },
+  {
+   "id": "velocity-from-parametric-coordinates",
+   "name": "Velocity from the coordinates as functions of time",
+   "approach_note": "Differentiate $x(t)$ and $y(t)$ separately to get $v_x$ and $v_y$, then the direction follows from $\\tan\\theta = v_y/v_x$. Reading $g$ or $u$ off the coefficients is a useful cross-check but is rarely needed."
+  },
+  {
+   "id": "maximum-range-envelope",
+   "name": "Farthest point reachable at a fixed speed",
+   "approach_note": "Firing in all directions at one speed, the farthest point on the ground is the maximum range $\\dfrac{u^{2}}{g}$, attained at $45^{\\circ}$. The matching vertical figure is $\\dfrac{u^{2}}{2g}$ straight up."
+  }
+ ],
+ "phy.kinematics.vectors-and-relative-motion": [
+  {
+   "id": "acceleration-from-a-velocity-field",
+   "name": "Acceleration from a velocity field",
+   "approach_note": "When $\\vec v$ is given in terms of position, differentiate with the chain rule: $a_x = \\dfrac{dv_x}{dt} = \\dfrac{\\partial v_x}{\\partial x}\\,v_x$, and likewise for the other components. Substitute the coordinates only at the very end."
+  },
+  {
+   "id": "relative-velocity-along-a-line",
+   "name": "Relative velocity along a straight line",
+   "approach_note": "Decide first whose frame each stated speed belongs to — \"a person in car B throws a stone with speed $v$\" means $v$ is measured from B. Then convert everything to one frame, keeping consistent units, before subtracting."
+  }
+ ],
  "phy.ray-optics.lenses": [
   {
    "id": "lens-makers-formula",
