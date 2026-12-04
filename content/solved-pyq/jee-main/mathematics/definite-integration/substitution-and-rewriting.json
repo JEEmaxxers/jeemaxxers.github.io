@@ -1,0 +1,238 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.definite-integration",
+ "chapterSlug": "definite-integration",
+ "chapterFullSlug": "mat-definite-integration",
+ "chapterName": "Definite Integration & Area Under Curves",
+ "unit": "Calculus",
+ "subtopic": "mat.definite-integration.substitution-and-rewriting",
+ "subtopicSlug": "substitution-and-rewriting",
+ "subtopicName": "Substitutions and rewriting the integrand",
+ "patterns": [
+  {
+   "id": "smart-substitution",
+   "name": "One substitution collapses the integral",
+   "approach_note": "The integrand resists direct attack but has an obvious inner function. Substitute it, and watch the limits travel with it. Scaling substitutions on an infinite range, and t = tan x on a trigonometric quotient, are the two that come up most.",
+   "count": 4
+  },
+  {
+   "id": "rewrite-then-parts",
+   "name": "Rewrite an inverse-trig integrand as a difference, then integrate by parts",
+   "approach_note": "An inverse cotangent or tangent of a quadratic is almost always a difference of two arctangents in disguise. Split it that way first; each piece is then a standard by-parts integral and the limits shift by one.",
+   "count": 1
+  },
+  {
+   "id": "identity-to-telescope",
+   "name": "Use an addition formula to turn a product into a difference",
+   "approach_note": "A product of two cotangents (or tangents) whose arguments differ by a constant is never integrated directly. The addition formula for that constant difference rewrites the product as a difference of single cotangents, and each of those integrates to a logarithm of a sine.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 6,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q20",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "rewrite-then-parts",
+   "format": "single",
+   "question": "The integral $\\displaystyle\\int_{0}^{1}\\cot^{-1}\\left(1+x+x^{2}\\right)dx$ is equal to:",
+   "options": [
+    "$2\\tan^{-1}2+\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)+\\dfrac{\\pi}{2}$",
+    "$2\\tan^{-1}2+\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)-\\dfrac{\\pi}{2}$",
+    "$2\\tan^{-1}2-\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)+\\dfrac{\\pi}{2}$",
+    "$2\\tan^{-1}2-\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)-\\dfrac{\\pi}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$2\\tan^{-1}2-\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)-\\dfrac{\\pi}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Recognise the disguise.** $1+x+x^2=1+x(x+1)$, which is exactly the denominator in the subtraction formula:\n\n$$\\cot^{-1}\\left(1+x+x^{2}\\right)=\\tan^{-1}\\frac{1}{1+x(x+1)}=\\tan^{-1}(x+1)-\\tan^{-1}x.$$\n\n**Split the integral and shift one limit.**\n\n$$I=\\int_0^1\\tan^{-1}(x+1)\\,dx-\\int_0^1\\tan^{-1}x\\,dx=\\int_1^2\\tan^{-1}u\\,du-\\int_0^1\\tan^{-1}x\\,dx.$$\n\n**Use the standard by-parts result.** $\\displaystyle\\int\\tan^{-1}u\\,du=u\\tan^{-1}u-\\frac12\\ln\\left(1+u^{2}\\right)$, so\n\n$$\\int_1^2\\tan^{-1}u\\,du=\\left(2\\tan^{-1}2-\\tfrac12\\ln5\\right)-\\left(\\tfrac{\\pi}{4}-\\tfrac12\\ln2\\right),\\qquad\\int_0^1\\tan^{-1}x\\,dx=\\frac{\\pi}{4}-\\frac12\\ln2.$$\n\n**Subtract.**\n\n$$I=2\\tan^{-1}2-\\frac12\\ln5+\\ln 2-\\frac{\\pi}{2}=2\\tan^{-1}2-\\frac12\\ln\\frac54-\\frac{\\pi}{2},$$\n\nsince $-\\tfrac12\\ln5+\\ln2=\\tfrac12\\ln\\tfrac45=-\\tfrac12\\ln\\tfrac54$.\n\nThe four options differ only in two signs — the logarithm and the $\\pi$ term — so the arithmetic at the end is the whole question.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q18",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
+   "format": "single",
+   "question": "The value of the integral $\\displaystyle\\int_{0}^{\\infty}\\frac{\\log_{e}(x)}{x^{2}+4}dx$ is:",
+   "options": [
+    "$\\dfrac{\\pi\\log_{e}(2)}{2}$",
+    "$\\dfrac{\\pi\\log_{e}(2)}{4}$",
+    "$1+\\pi\\log_{e}(2)$",
+    "$2+\\pi\\log_{e}(2)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{\\pi\\log_{e}(2)}{4}$"
+   },
+   "answer_source": "official",
+   "solution": "**Scale out the $4$.** Put $x=2t$, so $dx=2\\,dt$ and $x^2+4=4\\left(t^2+1\\right)$:\n\n$$I=\\int_0^{\\infty}\\frac{\\ln 2+\\ln t}{4\\left(t^{2}+1\\right)}\\,2\\,dt=\\frac12\\left[\\ln2\\int_0^{\\infty}\\frac{dt}{1+t^{2}}+\\int_0^{\\infty}\\frac{\\ln t}{1+t^{2}}\\,dt\\right].$$\n\n**Kill the second integral.** In $\\displaystyle J=\\int_0^{\\infty}\\frac{\\ln t}{1+t^{2}}dt$ substitute $t\\mapsto\\dfrac1t$. Then $dt\\mapsto-\\dfrac{dt}{t^{2}}$, the limits swap, and\n\n$$J=\\int_0^{\\infty}\\frac{-\\ln t}{1+t^{2}}\\,dt=-J\\ \\Longrightarrow\\ J=0.$$\n\nThis is the key move: the integrand is antisymmetric under $t\\mapsto1/t$, and the range $(0,\\infty)$ is preserved by that map.\n\n**Finish with the standard arctangent integral.** $\\displaystyle\\int_0^{\\infty}\\frac{dt}{1+t^{2}}=\\frac{\\pi}{2}$, so\n\n$$I=\\frac12\\cdot\\ln2\\cdot\\frac{\\pi}{2}=\\frac{\\pi\\log_e 2}{4}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q18",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
+   "format": "single",
+   "question": "Let $\\left(2^{1-a}+2^{1+a}\\right)$, $f(a)$, $\\left(3^{a}+3^{-a}\\right)$ be in A.P. and $\\alpha$ be the minimum value of $f(a)$. Then the value of the integral $\\displaystyle\\int_{\\log_{e}(\\alpha-1)}^{\\log_{e}(\\alpha)}\\frac{dx}{e^{2x}-e^{-2x}}$ is:",
+   "options": [
+    "$\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{4}{3}\\right)$",
+    "$\\dfrac{1}{4}\\log_{e}\\left(\\dfrac{4}{3}\\right)$",
+    "$\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{8}{5}\\right)$",
+    "$\\dfrac{1}{4}\\log_{e}\\left(\\dfrac{8}{5}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{1}{4}\\log_{e}\\left(\\dfrac{4}{3}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Use the A.P. condition.** The middle term is the average of the outer two:\n\n$$2f(a)=\\left(2^{1-a}+2^{1+a}\\right)+\\left(3^{a}+3^{-a}\\right)=2\\left(2^{a}+2^{-a}\\right)+\\left(3^{a}+3^{-a}\\right).$$\n\n**Minimise.** By AM–GM, $u+\\dfrac1u\\ge2$ for $u>0$, so $2^a+2^{-a}\\ge2$ and $3^a+3^{-a}\\ge2$, with equality in both at $a=0$. Hence $2f(a)\\ge6$ and\n\n$$\\alpha=\\min f(a)=3.$$\n\n**Set the limits.** They become $\\ln(\\alpha-1)=\\ln2$ and $\\ln\\alpha=\\ln3$.\n\n**Substitute $u=e^{2x}$.** Multiplying top and bottom by $e^{2x}$,\n\n$$\\int\\frac{dx}{e^{2x}-e^{-2x}}=\\int\\frac{e^{2x}\\,dx}{e^{4x}-1}=\\frac12\\int\\frac{du}{u^{2}-1}=\\frac14\\ln\\left|\\frac{u-1}{u+1}\\right|.$$\n\n**Move the limits.** $x=\\ln2\\Rightarrow u=4$ and $x=\\ln3\\Rightarrow u=9$:\n\n$$\\frac14\\left[\\ln\\frac{8}{10}-\\ln\\frac{3}{5}\\right]=\\frac14\\ln\\left(\\frac{8}{10}\\cdot\\frac{5}{3}\\right)=\\frac14\\log_e\\frac43.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q20",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
+   "format": "single",
+   "question": "The value of the integral $\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\left(\\frac{4-\\operatorname{cosec}^{2}x}{\\cos^{4}x}\\right)dx$ is:",
+   "options": [
+    "$\\dfrac{11}{\\sqrt{3}}$",
+    "$\\dfrac{16}{\\sqrt{3}}$",
+    "$\\dfrac{32}{3\\sqrt{3}}$",
+    "$\\dfrac{64}{3\\sqrt{3}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{32}{3\\sqrt{3}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Substitute $t=\\tan x$.** Then $dx=\\dfrac{dt}{1+t^{2}}$, $\\sec^{2}x=1+t^{2}$ and $\\operatorname{cosec}^{2}x=1+\\cot^{2}x=\\dfrac{1+t^{2}}{t^{2}}$.\n\n**Rewrite the integrand.** Since $\\dfrac{1}{\\cos^4x}=\\sec^4 x=\\left(1+t^2\\right)^2$,\n\n$$\\frac{4-\\operatorname{cosec}^{2}x}{\\cos^{4}x}\\,dx=\\left[4-\\frac{1+t^{2}}{t^{2}}\\right]\\left(1+t^{2}\\right)^{2}\\cdot\\frac{dt}{1+t^{2}}=\\left[4\\left(1+t^{2}\\right)-\\frac{\\left(1+t^{2}\\right)^{2}}{t^{2}}\\right]dt.$$\n\n**Expand.** $\\dfrac{\\left(1+t^{2}\\right)^{2}}{t^{2}}=\\dfrac{1}{t^{2}}+2+t^{2}$, so the bracket is\n\n$$4+4t^{2}-\\frac{1}{t^{2}}-2-t^{2}=2+3t^{2}-\\frac{1}{t^{2}}.$$\n\n**Integrate.** An antiderivative is $2t+t^{3}+\\dfrac1t$, and the limits become $t=\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}$ and $t=\\tan\\dfrac{\\pi}{3}=\\sqrt3$:\n\n$$\\left(2\\sqrt3+3\\sqrt3+\\frac{1}{\\sqrt3}\\right)-\\left(\\frac{2}{\\sqrt3}+\\frac{1}{3\\sqrt3}+\\sqrt3\\right)=\\frac{16}{\\sqrt3}-\\frac{16}{3\\sqrt3}=\\frac{32}{3\\sqrt3}.$$\n\nThe awkward $\\operatorname{cosec}^2$ over $\\cos^4$ becomes a polynomial in $t$ — that is what makes $t=\\tan x$ the right substitution whenever the integrand is a ratio of even powers of sine and cosine.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
+   "format": "single",
+   "question": "The value of the integral $\\displaystyle\\int_{0}^{2}\\frac{\\sqrt{x\\left(x^{2}+x+1\\right)}}{\\sqrt{x+1}\\left(\\sqrt{x^{4}+x^{2}+1}\\right)}dx$ is equal to:",
+   "options": [
+    "$\\dfrac{1}{3}\\log_{e}\\left(3-2\\sqrt{2}\\right)$",
+    "$\\dfrac{2}{3}\\log_{e}\\left(4+\\sqrt{2}\\right)$",
+    "$\\dfrac{2}{3}\\log_{e}\\left(3+2\\sqrt{2}\\right)$",
+    "$\\dfrac{1}{3}\\log_{e}\\left(1+6\\sqrt{2}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{2}{3}\\log_{e}\\left(3+2\\sqrt{2}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Factor the quartic.** The standard identity is\n\n$$x^{4}+x^{2}+1=\\left(x^{2}+x+1\\right)\\left(x^{2}-x+1\\right).$$\n\n**Cancel.** The numerator is $\\sqrt{x}\\sqrt{x^{2}+x+1}$, and the quartic's square root supplies $\\sqrt{x^{2}+x+1}\\sqrt{x^{2}-x+1}$, so that factor cancels:\n\n$$\\text{integrand}=\\frac{\\sqrt x}{\\sqrt{x+1}\\,\\sqrt{x^{2}-x+1}}=\\frac{\\sqrt x}{\\sqrt{(x+1)\\left(x^{2}-x+1\\right)}}=\\frac{\\sqrt x}{\\sqrt{1+x^{3}}},$$\n\nusing $(x+1)\\left(x^{2}-x+1\\right)=x^{3}+1$. That is the whole trick: the forbidding expression is $\\dfrac{\\sqrt x}{\\sqrt{1+x^3}}$ in disguise.\n\n**Substitute $u=x^{3/2}$.** Then $du=\\dfrac32\\sqrt x\\,dx$, so $\\sqrt x\\,dx=\\dfrac23du$, and $x:0\\to2$ becomes $u:0\\to2\\sqrt2$:\n\n$$I=\\frac23\\int_0^{2\\sqrt2}\\frac{du}{\\sqrt{1+u^{2}}}=\\frac23\\Big[\\ln\\left(u+\\sqrt{1+u^{2}}\\right)\\Big]_0^{2\\sqrt2}.$$\n\n**Evaluate.** At $u=2\\sqrt2$, $\\sqrt{1+8}=3$, so\n\n$$I=\\frac23\\log_e\\left(3+2\\sqrt2\\right).$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "identity-to-telescope",
+   "format": "numerical",
+   "question": "If $\\displaystyle\\int_{\\pi/6}^{\\pi/4}\\left(\\cot\\left(x-\\frac{\\pi}{3}\\right)\\cot\\left(x+\\frac{\\pi}{3}\\right)+1\\right)dx=\\alpha\\log_{e}\\left(\\sqrt{3}-1\\right)$, then $9\\alpha^{2}$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 12,
+    "text": "12"
+   },
+   "answer_source": "official",
+   "solution": "**Name the two angles.** Let $A=x+\\dfrac{\\pi}{3}$ and $B=x-\\dfrac{\\pi}{3}$, so that $A-B=\\dfrac{2\\pi}{3}$ is **constant** — that is the signal to use the cotangent subtraction formula:\n\n$$\\cot(A-B)=\\frac{\\cot A\\cot B+1}{\\cot B-\\cot A}.$$\n\n**Rearrange into what the integrand needs.** With $\\cot\\dfrac{2\\pi}{3}=-\\dfrac{1}{\\sqrt3}$,\n\n$$\\cot A\\cot B+1=-\\frac{1}{\\sqrt3}\\left[\\cot\\left(x-\\frac{\\pi}{3}\\right)-\\cot\\left(x+\\frac{\\pi}{3}\\right)\\right].$$\n\nThe product has become a difference, and each term integrates to a logarithm.\n\n**Integrate.** Using $\\displaystyle\\int\\cot u\\,du=\\ln|\\sin u|$,\n\n$$I=-\\frac{1}{\\sqrt3}\\left[\\ln\\left|\\frac{\\sin\\left(x-\\frac{\\pi}{3}\\right)}{\\sin\\left(x+\\frac{\\pi}{3}\\right)}\\right|\\right]_{\\pi/6}^{\\pi/4}.$$\n\n**Put in the limits.** At $x=\\dfrac{\\pi}{4}$ the ratio is $\\left|\\dfrac{\\sin\\left(-\\pi/12\\right)}{\\sin\\left(7\\pi/12\\right)}\\right|=\\tan\\dfrac{\\pi}{12}=2-\\sqrt3$; at $x=\\dfrac{\\pi}{6}$ it is $\\left|\\dfrac{\\sin(-\\pi/6)}{\\sin(\\pi/2)}\\right|=\\dfrac12$. So\n\n$$I=-\\frac{1}{\\sqrt3}\\left[\\ln\\left(2-\\sqrt3\\right)-\\ln\\frac12\\right]=-\\frac{1}{\\sqrt3}\\ln\\left(4-2\\sqrt3\\right).$$\n\n**Spot the perfect square.** $4-2\\sqrt3=\\left(\\sqrt3-1\\right)^{2}$, so\n\n$$I=-\\frac{2}{\\sqrt3}\\ln\\left(\\sqrt3-1\\right)\\ \\Longrightarrow\\ \\alpha=-\\frac{2}{\\sqrt3}.$$\n\n**Finish.** $9\\alpha^{2}=9\\cdot\\dfrac43=12$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

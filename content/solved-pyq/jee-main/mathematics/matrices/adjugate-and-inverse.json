@@ -1,0 +1,133 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.matrices",
+ "chapterSlug": "matrices",
+ "chapterFullSlug": "mat-matrices",
+ "chapterName": "Matrices & Determinants",
+ "unit": "Algebra",
+ "subtopic": "mat.matrices.adjugate-and-inverse",
+ "subtopicSlug": "adjugate-and-inverse",
+ "subtopicName": "Adjugate, inverse and their determinants",
+ "patterns": [
+  {
+   "id": "adjugate-towers",
+   "name": "Collapse a tower of adj with the standard identities",
+   "approach_note": "Nested adjugates are never multiplied out. Three identities flatten them for an n x n matrix: adj(A) = det(A) A^(-1), adj(adj A) = det(A)^(n-2) A, and det(adj A) = det(A)^(n-1). Apply them from the inside out and what is left is a scalar times A.",
+   "count": 2
+  },
+  {
+   "id": "build-the-adjugate-then-take-a-determinant",
+   "name": "Write out the adjugate, then take a determinant",
+   "approach_note": "When the adjugate is added to another matrix you cannot avoid computing it. Build the cofactor matrix and transpose it, add, then expand along whichever row or column the addition filled with zeros — that is usually the point of the matrix being added.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "adjugate-towers",
+   "format": "single",
+   "question": "Let $A=\\begin{pmatrix}1&1&2\\\\-2&0&1\\\\1&3&5\\end{pmatrix}$. Then the sum of all elements of the matrix\n\n$$\\operatorname{adj}\\!\\Big(\\operatorname{adj}\\big(2(\\operatorname{adj}A)^{-1}\\big)\\Big)$$\n\nis equal to:",
+   "options": [
+    "$3$",
+    "$4$",
+    "$-4$",
+    "$-3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$-3$"
+   },
+   "answer_source": "official",
+   "solution": "**Never expand an adjugate here — collapse it.** Three identities do all the work for a $3\\times3$ matrix:\n\n$$\\operatorname{adj}M=(\\det M)M^{-1},\\qquad \\operatorname{adj}(\\operatorname{adj}M)=(\\det M)^{n-2}M=(\\det M)M,\\qquad \\det(kM)=k^3\\det M.$$\n\n**Start with the determinant.**\n\n$$\\det A=1(0-3)-1(-10-1)+2(-6-0)=-3+11-12=-4.$$\n\n**Simplify the inner matrix.** From the first identity, $(\\operatorname{adj}A)^{-1}=\\dfrac{A}{\\det A}=-\\dfrac{A}{4}$, so\n\n$$M:=2(\\operatorname{adj}A)^{-1}=-\\frac{A}{2}.$$\n\n**Apply the double adjugate.** First its determinant:\n\n$$\\det M=\\left(-\\frac12\\right)^{3}\\det A=\\left(-\\frac18\\right)(-4)=\\frac12.$$\n\nThen\n\n$$\\operatorname{adj}(\\operatorname{adj}M)=(\\det M)M=\\frac12\\cdot\\left(-\\frac{A}{2}\\right)=-\\frac{A}{4}.$$\n\n**Finish.** The sum of all entries scales with the matrix, and the entries of $A$ add to\n\n$$1+1+2-2+0+1+1+3+5=12,$$\n\nso the required sum is $-\\dfrac{12}{4}=-3$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "adjugate-towers",
+   "format": "numerical",
+   "question": "Let $A=\\begin{pmatrix}-1&1&-1\\\\1&0&1\\\\0&0&1\\end{pmatrix}$ satisfy\n\n$$A^2+\\alpha\\Big(\\operatorname{adj}\\big(\\operatorname{adj}(A)\\big)\\Big)+\\beta\\Big(\\operatorname{adj}(A)\\big(\\operatorname{adj}(\\operatorname{adj}(A))\\big)\\Big)=\\begin{pmatrix}2&-2&2\\\\-2&0&-1\\\\0&0&-1\\end{pmatrix}$$\n\nfor some $\\alpha,\\beta\\in\\mathbb{R}$. Then $(\\alpha-\\beta)^2$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Collapse the adjugates first.** The determinant drives everything:\n\n$$\\det A=-1(0-0)-1(1-0)+(-1)(0-0)=-1.$$\n\nFor a $3\\times3$ matrix, $\\operatorname{adj}(\\operatorname{adj}A)=(\\det A)^{n-2}A=(\\det A)A$, so\n\n$$\\operatorname{adj}(\\operatorname{adj}A)=-A.$$\n\nFor the third term, use $\\operatorname{adj}(A)\\,A=(\\det A)I$:\n\n$$\\operatorname{adj}(A)\\big(\\operatorname{adj}(\\operatorname{adj}A)\\big)=\\operatorname{adj}(A)(-A)=-(\\det A)I=I.$$\n\nSo the whole left-hand side is just\n\n$$A^2-\\alpha A+\\beta I.$$\n\n**Compute $A^2$.**\n\n$$A^2=\\begin{pmatrix}-1&1&-1\\\\1&0&1\\\\0&0&1\\end{pmatrix}^2=\\begin{pmatrix}2&-1&1\\\\-1&1&0\\\\0&0&1\\end{pmatrix}.$$\n\n**Compare entries.** The equation now reads\n\n$$\\begin{pmatrix}2&-1&1\\\\-1&1&0\\\\0&0&1\\end{pmatrix}-\\alpha\\begin{pmatrix}-1&1&-1\\\\1&0&1\\\\0&0&1\\end{pmatrix}+\\beta I=\\begin{pmatrix}2&-2&2\\\\-2&0&-1\\\\0&0&-1\\end{pmatrix}.$$\n\nEntry $(1,2)$ involves only $\\alpha$: $-1-\\alpha=-2$, so $\\alpha=1$.\n\nEntry $(2,2)$ then gives $1-0+\\beta=0$, so $\\beta=-1$.\n\nThe remaining entries check out — for instance $(1,3)$: $1+1=2\\ \\checkmark$, and $(3,3)$: $1-1-1=-1\\ \\checkmark$.\n\n**Finish.** $(\\alpha-\\beta)^2=(1+1)^2=\\mathbf{4}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q04",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "build-the-adjugate-then-take-a-determinant",
+   "format": "single",
+   "question": "Let $A=\\begin{pmatrix}\\alpha&1&2\\\\2&3&0\\\\0&4&5\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0&0\\\\0&-5\\alpha&0\\\\0&4\\alpha&-2\\alpha\\end{pmatrix}+\\operatorname{adj}(A)$. If $\\det(B)=66$, then $\\det\\big(\\operatorname{adj}(A)\\big)$ equals:",
+   "options": [
+    "$289$",
+    "$361$",
+    "$441$",
+    "$529$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$441$"
+   },
+   "answer_source": "official",
+   "solution": "**Build the adjugate.** It is the transpose of the cofactor matrix:\n\n$$C_{11}=15,\\quad C_{12}=-10,\\quad C_{13}=8,$$\n$$C_{21}=-(5-8)=3,\\quad C_{22}=5\\alpha,\\quad C_{23}=-4\\alpha,$$\n$$C_{31}=(0-6)=-6,\\quad C_{32}=-(0-4)=4,\\quad C_{33}=3\\alpha-2.$$\n\nTransposing,\n\n$$\\operatorname{adj}A=\\begin{pmatrix}15&3&-6\\\\-10&5\\alpha&4\\\\8&-4\\alpha&3\\alpha-2\\end{pmatrix}.$$\n\n**Add the given matrix.** Notice what it is designed to do — it cancels the $\\alpha$ terms in the second column:\n\n$$B=\\begin{pmatrix}16&3&-6\\\\-10&0&4\\\\8&0&\\alpha-2\\end{pmatrix}.$$\n\n**Expand along the emptied column.** Only the entry $3$ survives in column 2:\n\n$$\\det B=-3\\begin{vmatrix}-10&4\\\\8&\\alpha-2\\end{vmatrix}=-3\\big(-10(\\alpha-2)-32\\big)=-3(-10\\alpha-12)=30\\alpha+36.$$\n\nSetting $30\\alpha+36=66$ gives $\\alpha=1$.\n\n**Finish.** Now\n\n$$\\det A=\\alpha(15-0)-1(10-0)+2(8-0)=15\\alpha+6=21,$$\n\nand for a $3\\times3$ matrix $\\det(\\operatorname{adj}A)=(\\det A)^{2}=21^2=441$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

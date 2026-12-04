@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.matrices",
+ "chapterSlug": "matrices",
+ "chapterFullSlug": "mat-matrices",
+ "chapterName": "Matrices & Determinants",
+ "unit": "Algebra",
+ "subtopic": "mat.matrices.finding-a-matrix",
+ "subtopicSlug": "finding-a-matrix",
+ "subtopicName": "Recovering a matrix from its action",
+ "patterns": [
+  {
+   "id": "columns-from-basis-vectors",
+   "name": "Read columns off Ae and rows off A-transpose e",
+   "approach_note": "Multiplying a matrix by a standard basis vector picks out a column, and multiplying the transpose by one picks out a row. Any data of that form is handing you the matrix directly; subtract where the vectors given are sums of basis vectors, and only genuinely unknown entries need an equation.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q03",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.finding-a-matrix",
+   "pattern_id": "columns-from-basis-vectors",
+   "format": "single",
+   "question": "Let $A$ be a $3\\times3$ matrix such that\n\n$$A^{T}\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}5\\\\2\\\\2\\end{pmatrix},\\quad A^{T}\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}3\\\\1\\\\1\\end{pmatrix},\\quad A\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\\\4\\end{pmatrix},\\quad A\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\3\\\\1\\end{pmatrix}.$$\n\nIf $\\det(A)=1$, then $\\det\\big(\\operatorname{adj}(A^2+A)\\big)$ is equal to:",
+   "options": [
+    "$16$",
+    "$25$",
+    "$49$",
+    "$64$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$64$"
+   },
+   "answer_source": "official",
+   "solution": "**Read the data as rows and columns.** Multiplying $A$ by the basis vector $e_j$ returns the $j$-th **column** of $A$; multiplying $A^{T}$ by $e_j$ returns the $j$-th **row** of $A$.\n\nFrom $A e_3=(1,3,1)^T$: column 3 is $(1,3,1)^T$.\n\nFrom $A(e_1+e_3)=(3,4,4)^T$: column 1 $=(3,4,4)^T-(1,3,1)^T=(2,1,3)^T$.\n\nFrom $A^{T}e_3=(3,1,1)^T$: row 3 is $(3,1,1)$.\n\nFrom $A^{T}(e_1+e_3)=(5,2,2)^T$: row 1 $=(5,2,2)-(3,1,1)=(2,1,1)$.\n\n**Assemble.** Those four pieces fill in everything except the centre entry:\n\n$$A=\\begin{pmatrix}2&1&1\\\\1&t&3\\\\3&1&1\\end{pmatrix}.$$\n\n**Use the determinant to find $t$.**\n\n$$\\det A=2(t-3)-1(1-9)+1(1-3t)=2t-6+8+1-3t=3-t.$$\n\nSince $\\det A=1$, $t=2$.\n\n**Now the required determinant.** Factorise before expanding anything:\n\n$$\\det(A^2+A)=\\det\\big(A(A+I)\\big)=\\det A\\cdot\\det(A+I)=\\det(A+I),$$\n\nand\n\n$$\\det(A+I)=\\begin{vmatrix}3&1&1\\\\1&3&3\\\\3&1&2\\end{vmatrix}=3(6-3)-1(2-9)+1(1-9)=9+7-8=8.$$\n\n**Finish.** For a $3\\times3$ matrix $\\det(\\operatorname{adj}M)=(\\det M)^{2}$, so the answer is $8^2=64$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q04",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.finding-a-matrix",
+   "pattern_id": "columns-from-basis-vectors",
+   "format": "single",
+   "question": "Let $M$ be a $3\\times3$ matrix such that\n\n$$M\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\qquad M\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}=\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix},\\qquad M\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}-1\\\\1\\\\1\\end{pmatrix}.$$\n\nIf $M\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}=\\begin{pmatrix}1\\\\7\\\\11\\end{pmatrix}$, then $x+y+z$ equals:",
+   "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$11$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$5$"
+   },
+   "answer_source": "official",
+   "solution": "**The data *is* the matrix.** Multiplying by $e_1,e_2,e_3$ returns the first, second and third columns, so the three given products are exactly the columns of $M$:\n\n$$M=\\begin{pmatrix}1&0&-1\\\\2&1&1\\\\3&2&1\\end{pmatrix}.$$\n\n**Write out the system.** $M(x,y,z)^T=(1,7,11)^T$ means\n\n$$x-z=1,\\qquad 2x+y+z=7,\\qquad 3x+2y+z=11.$$\n\n**Solve it.** The first equation gives $z=x-1$. Substituting into the second:\n\n$$2x+y+x-1=7\\ \\Rightarrow\\ 3x+y=8\\ \\Rightarrow\\ y=8-3x.$$\n\nSubstituting both into the third:\n\n$$3x+2(8-3x)+(x-1)=11\\ \\Rightarrow\\ -2x+15=11\\ \\Rightarrow\\ x=2.$$\n\nHence $y=8-6=2$ and $z=1$.\n\n**Finish.** $x+y+z=2+2+1=5$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

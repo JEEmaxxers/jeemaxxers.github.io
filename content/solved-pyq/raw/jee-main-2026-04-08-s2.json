@@ -85,22 +85,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "combination-of-the-first-two",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the system of linear equations\n\n$$x+y+z=6,\\qquad x+2y+5z=10,\\qquad 2x+3y+\\lambda z=\\mu$$\n\nhas infinitely many solutions, then the value of $\\lambda+\\mu$ equals:",
+   "options": [
+    "$12$",
+    "$16$",
+    "$22$",
+    "$28$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$22$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Look for the combination before reaching for a determinant.** The third equation starts $2x+3y$, and adding the first two equations gives\n\n$$(x+y+z)+(x+2y+5z)=6+10\\ \\Longrightarrow\\ 2x+3y+6z=16.$$\n\nThe $x$ and $y$ coefficients already match the third equation exactly, so the combination is simply $E_1+E_2$.\n\n**Match the rest.** For infinitely many solutions the third equation must *be* that equation, so\n\n$$\\lambda=6,\\qquad \\mu=16.$$\n\n*(Any other $\\mu$ with $\\lambda=6$ would give parallel, contradictory planes and no solution at all.)*\n\n**Finish.** $\\lambda+\\mu=6+16=22$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q04",
@@ -114,22 +119,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "build-the-adjugate-then-take-a-determinant",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A=\\begin{pmatrix}\\alpha&1&2\\\\2&3&0\\\\0&4&5\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0&0\\\\0&-5\\alpha&0\\\\0&4\\alpha&-2\\alpha\\end{pmatrix}+\\operatorname{adj}(A)$. If $\\det(B)=66$, then $\\det\\big(\\operatorname{adj}(A)\\big)$ equals:",
+   "options": [
+    "$289$",
+    "$361$",
+    "$441$",
+    "$529$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$441$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Build the adjugate.** It is the transpose of the cofactor matrix:\n\n$$C_{11}=15,\\quad C_{12}=-10,\\quad C_{13}=8,$$\n$$C_{21}=-(5-8)=3,\\quad C_{22}=5\\alpha,\\quad C_{23}=-4\\alpha,$$\n$$C_{31}=(0-6)=-6,\\quad C_{32}=-(0-4)=4,\\quad C_{33}=3\\alpha-2.$$\n\nTransposing,\n\n$$\\operatorname{adj}A=\\begin{pmatrix}15&3&-6\\\\-10&5\\alpha&4\\\\8&-4\\alpha&3\\alpha-2\\end{pmatrix}.$$\n\n**Add the given matrix.** Notice what it is designed to do — it cancels the $\\alpha$ terms in the second column:\n\n$$B=\\begin{pmatrix}16&3&-6\\\\-10&0&4\\\\8&0&\\alpha-2\\end{pmatrix}.$$\n\n**Expand along the emptied column.** Only the entry $3$ survives in column 2:\n\n$$\\det B=-3\\begin{vmatrix}-10&4\\\\8&\\alpha-2\\end{vmatrix}=-3\\big(-10(\\alpha-2)-32\\big)=-3(-10\\alpha-12)=30\\alpha+36.$$\n\nSetting $30\\alpha+36=66$ gives $\\alpha=1$.\n\n**Finish.** Now\n\n$$\\det A=\\alpha(15-0)-1(10-0)+2(8-0)=15\\alpha+6=21,$$\n\nand for a $3\\times3$ matrix $\\det(\\operatorname{adj}A)=(\\det A)^{2}=21^2=441$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q05",
@@ -462,22 +472,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The value of the integral $\\displaystyle\\int_{0}^{2}\\frac{\\sqrt{x\\left(x^{2}+x+1\\right)}}{\\sqrt{x+1}\\left(\\sqrt{x^{4}+x^{2}+1}\\right)}dx$ is equal to:",
+   "options": [
+    "$\\dfrac{1}{3}\\log_{e}\\left(3-2\\sqrt{2}\\right)$",
+    "$\\dfrac{2}{3}\\log_{e}\\left(4+\\sqrt{2}\\right)$",
+    "$\\dfrac{2}{3}\\log_{e}\\left(3+2\\sqrt{2}\\right)$",
+    "$\\dfrac{1}{3}\\log_{e}\\left(1+6\\sqrt{2}\\right)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{2}{3}\\log_{e}\\left(3+2\\sqrt{2}\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Factor the quartic.** The standard identity is\n\n$$x^{4}+x^{2}+1=\\left(x^{2}+x+1\\right)\\left(x^{2}-x+1\\right).$$\n\n**Cancel.** The numerator is $\\sqrt{x}\\sqrt{x^{2}+x+1}$, and the quartic's square root supplies $\\sqrt{x^{2}+x+1}\\sqrt{x^{2}-x+1}$, so that factor cancels:\n\n$$\\text{integrand}=\\frac{\\sqrt x}{\\sqrt{x+1}\\,\\sqrt{x^{2}-x+1}}=\\frac{\\sqrt x}{\\sqrt{(x+1)\\left(x^{2}-x+1\\right)}}=\\frac{\\sqrt x}{\\sqrt{1+x^{3}}},$$\n\nusing $(x+1)\\left(x^{2}-x+1\\right)=x^{3}+1$. That is the whole trick: the forbidding expression is $\\dfrac{\\sqrt x}{\\sqrt{1+x^3}}$ in disguise.\n\n**Substitute $u=x^{3/2}$.** Then $du=\\dfrac32\\sqrt x\\,dx$, so $\\sqrt x\\,dx=\\dfrac23du$, and $x:0\\to2$ becomes $u:0\\to2\\sqrt2$:\n\n$$I=\\frac23\\int_0^{2\\sqrt2}\\frac{du}{\\sqrt{1+u^{2}}}=\\frac23\\Big[\\ln\\left(u+\\sqrt{1+u^{2}}\\right)\\Big]_0^{2\\sqrt2}.$$\n\n**Evaluate.** At $u=2\\sqrt2$, $\\sqrt{1+8}=3$, so\n\n$$I=\\frac23\\log_e\\left(3+2\\sqrt2\\right).$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q17",
@@ -520,22 +535,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "region-from-inequalities",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f:(1,\\infty)\\to\\mathbb{R}$ be a function defined as $f(x)=\\dfrac{x-1}{x+1}$. Let $f^{\\,i+1}(x)=f\\left(f^{\\,i}(x)\\right)$, $i=1,2,\\dots,25$, where $f^{1}(x)=f(x)$. If $g(x)+f^{26}(x)=0$, $x\\in(1,\\infty)$, then the area of the region bounded by the curves $y=g(x)$, $2y=2x-3$, $y=0$ and $x=4$ is:",
+   "options": [
+    "$\\dfrac{1}{8}+\\log_{e}2$",
+    "$\\dfrac{1}{4}+\\log_{e}2$",
+    "$\\dfrac{5}{6}+3\\log_{e}2$",
+    "$\\dfrac{5}{6}+\\log_{e}2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{1}{8}+\\log_{e}2$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Iterate $f$ and look for a cycle.**\n\n$$f^{2}(x)=f\\!\\left(\\frac{x-1}{x+1}\\right)=\\frac{\\frac{x-1}{x+1}-1}{\\frac{x-1}{x+1}+1}=\\frac{-2}{2x}=-\\frac1x,$$\n\nand applying $f^{2}$ again, $f^{4}(x)=-\\dfrac{1}{-1/x}=x$. So $f$ has order $4$.\n\n**Reduce the exponent.** $26=4\\times6+2$, so $f^{26}=f^{2}=-\\dfrac1x$, and $g(x)=-f^{26}(x)=\\dfrac1x$.\n\n**Locate the region.** The boundaries are the hyperbola $y=\\dfrac1x$, the line $y=x-\\dfrac32$, the $x$-axis and $x=4$. The line crosses $y=0$ at $x=\\dfrac32$, and meets the hyperbola where\n\n$$x-\\frac32=\\frac1x\\ \\Longrightarrow\\ 2x^{2}-3x-2=0\\ \\Longrightarrow\\ x=2.$$\n\n**Split at the crossing.** Up to $x=2$ the ceiling is the line; after it, the hyperbola:\n\n$$A=\\int_{3/2}^{2}\\left(x-\\frac32\\right)dx+\\int_{2}^{4}\\frac{dx}{x}.$$\n\n**Evaluate.**\n\n$$A=\\left[\\frac{\\left(x-\\tfrac32\\right)^{2}}{2}\\right]_{3/2}^{2}+\\Big[\\ln x\\Big]_2^4=\\frac{1}{8}+\\ln 2.$$\n\nThe long iteration is a red herring — spotting that $f^4$ is the identity turns it into a two-line area problem.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q19",
@@ -549,22 +569,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f(x)=\\begin{cases}\\dfrac{1}{3}, & x\\le\\dfrac{\\pi}{2}\\\\[2mm]\\dfrac{b(1-\\sin x)}{(\\pi-2x)^{2}}, & x>\\dfrac{\\pi}{2}\\end{cases}$. If $f$ is continuous at $x=\\dfrac{\\pi}{2}$, then the value of $\\displaystyle\\int_{0}^{3b-6}\\left|x^{2}+2x-3\\right|dx$ is:",
+   "options": [
+    "$5$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Make the limit match the value.** Put $x=\\dfrac{\\pi}{2}+h$ with $h\\to0$. Then $\\sin x=\\cos h$ and $\\pi-2x=-2h$, so\n\n$$\\frac{b(1-\\sin x)}{(\\pi-2x)^{2}}=\\frac{b(1-\\cos h)}{4h^{2}}\\longrightarrow\\frac{b}{4}\\cdot\\frac12=\\frac{b}{8},$$\n\nusing $1-\\cos h\\approx\\dfrac{h^{2}}{2}$. Continuity forces $\\dfrac b8=\\dfrac13$, so $b=\\dfrac83$ and the upper limit is\n\n$$3b-6=8-6=2.$$\n\n**Find where the modulus turns over.** $x^{2}+2x-3=(x+3)(x-1)$, which is negative on $[0,1)$ and positive on $(1,2]$. So the integral splits at $x=1$.\n\n**Integrate each piece.**\n\n$$\\int_0^1\\left(3-2x-x^{2}\\right)dx=\\left[3x-x^{2}-\\frac{x^{3}}{3}\\right]_0^1=3-1-\\frac13=\\frac53,$$\n\n$$\\int_1^2\\left(x^{2}+2x-3\\right)dx=\\left[\\frac{x^{3}}{3}+x^{2}-3x\\right]_1^2=\\left(\\frac83-2\\right)-\\left(\\frac13-2\\right)=\\frac73.$$\n\n**Add.** $\\dfrac53+\\dfrac73=4$.\n\nForgetting to split and integrating $x^2+2x-3$ straight through gives $\\dfrac23$ — which is not even an option, a useful warning that the modulus matters.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q20",
@@ -636,11 +661,11 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "identity-to-telescope",
    "format": "numerical",
-   "question": "",
+   "question": "If $\\displaystyle\\int_{\\pi/6}^{\\pi/4}\\left(\\cot\\left(x-\\frac{\\pi}{3}\\right)\\cot\\left(x+\\frac{\\pi}{3}\\right)+1\\right)dx=\\alpha\\log_{e}\\left(\\sqrt{3}-1\\right)$, then $9\\alpha^{2}$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -648,10 +673,10 @@
     "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the two angles.** Let $A=x+\\dfrac{\\pi}{3}$ and $B=x-\\dfrac{\\pi}{3}$, so that $A-B=\\dfrac{2\\pi}{3}$ is **constant** — that is the signal to use the cotangent subtraction formula:\n\n$$\\cot(A-B)=\\frac{\\cot A\\cot B+1}{\\cot B-\\cot A}.$$\n\n**Rearrange into what the integrand needs.** With $\\cot\\dfrac{2\\pi}{3}=-\\dfrac{1}{\\sqrt3}$,\n\n$$\\cot A\\cot B+1=-\\frac{1}{\\sqrt3}\\left[\\cot\\left(x-\\frac{\\pi}{3}\\right)-\\cot\\left(x+\\frac{\\pi}{3}\\right)\\right].$$\n\nThe product has become a difference, and each term integrates to a logarithm.\n\n**Integrate.** Using $\\displaystyle\\int\\cot u\\,du=\\ln|\\sin u|$,\n\n$$I=-\\frac{1}{\\sqrt3}\\left[\\ln\\left|\\frac{\\sin\\left(x-\\frac{\\pi}{3}\\right)}{\\sin\\left(x+\\frac{\\pi}{3}\\right)}\\right|\\right]_{\\pi/6}^{\\pi/4}.$$\n\n**Put in the limits.** At $x=\\dfrac{\\pi}{4}$ the ratio is $\\left|\\dfrac{\\sin\\left(-\\pi/12\\right)}{\\sin\\left(7\\pi/12\\right)}\\right|=\\tan\\dfrac{\\pi}{12}=2-\\sqrt3$; at $x=\\dfrac{\\pi}{6}$ it is $\\left|\\dfrac{\\sin(-\\pi/6)}{\\sin(\\pi/2)}\\right|=\\dfrac12$. So\n\n$$I=-\\frac{1}{\\sqrt3}\\left[\\ln\\left(2-\\sqrt3\\right)-\\ln\\frac12\\right]=-\\frac{1}{\\sqrt3}\\ln\\left(4-2\\sqrt3\\right).$$\n\n**Spot the perfect square.** $4-2\\sqrt3=\\left(\\sqrt3-1\\right)^{2}$, so\n\n$$I=-\\frac{2}{\\sqrt3}\\ln\\left(\\sqrt3-1\\right)\\ \\Longrightarrow\\ \\alpha=-\\frac{2}{\\sqrt3}.$$\n\n**Finish.** $9\\alpha^{2}=9\\cdot\\dfrac43=12$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q23",

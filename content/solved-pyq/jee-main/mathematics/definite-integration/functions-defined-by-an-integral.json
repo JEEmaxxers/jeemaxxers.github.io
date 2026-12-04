@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.definite-integration",
+ "chapterSlug": "definite-integration",
+ "chapterFullSlug": "mat-definite-integration",
+ "chapterName": "Definite Integration & Area Under Curves",
+ "unit": "Calculus",
+ "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+ "subtopicSlug": "functions-defined-by-an-integral",
+ "subtopicName": "Functions defined by an integral",
+ "patterns": [
+  {
+   "id": "differentiate-with-leibniz",
+   "name": "Differentiate the integral equation",
+   "approach_note": "The unknown function sits on both sides, once inside an integral with a variable limit. Clear any t - x inside the integrand by substituting, read off the value at x = 0, then differentiate both sides to get a differential equation that can be separated.",
+   "count": 1
+  },
+  {
+   "id": "monotonic-from-the-integrand",
+   "name": "Read the shape of f from its integrand",
+   "approach_note": "When f is defined as an integral with a variable upper limit, the fundamental theorem hands you f' as the integrand. Check its sign: if it never changes, f is monotonic and the extremes sit at the endpoints, so the difference between them is one clean integral.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q25",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "differentiate-with-leibniz",
+   "format": "numerical",
+   "question": "Let $f$ be a twice differentiable function such that $f(x)=\\displaystyle\\int_{0}^{x}\\tan(t-x)\\,dt-\\int_{0}^{x}f(t)\\tan t\\,dt$, $x\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$. Then $f''\\left(\\dfrac{\\pi}{6}\\right)+12f'\\left(-\\dfrac{\\pi}{6}\\right)+f\\left(\\dfrac{\\pi}{6}\\right)$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Clear the $t-x$ inside the first integral.** Substituting $u=t-x$ (so $u$ runs from $-x$ to $0$):\n\n$$\\int_0^x\\tan(t-x)\\,dt=\\int_{-x}^{0}\\tan u\\,du=\\Big[-\\ln|\\cos u|\\Big]_{-x}^{0}=\\ln\\cos x.$$\n\nSo the relation is $f(x)=\\ln\\cos x-\\displaystyle\\int_0^x f(t)\\tan t\\,dt$, and putting $x=0$ gives $f(0)=0$.\n\n**Differentiate both sides.** The second term differentiates by the fundamental theorem of calculus:\n\n$$f'(x)=-\\tan x-f(x)\\tan x=-\\big(1+f(x)\\big)\\tan x.$$\n\n**Separate and solve.**\n\n$$\\frac{df}{1+f}=-\\tan x\\,dx\\ \\Longrightarrow\\ \\ln|1+f|=\\ln|\\cos x|+\\text{const}\\ \\Longrightarrow\\ 1+f=C\\cos x.$$\n\nWith $f(0)=0$ we get $C=1$, so\n\n$$f(x)=\\cos x-1.$$\n\n**Evaluate the three pieces.** $f'(x)=-\\sin x$ and $f''(x)=-\\cos x$:\n\n$$f''\\!\\left(\\frac{\\pi}{6}\\right)=-\\frac{\\sqrt3}{2},\\qquad 12f'\\!\\left(-\\frac{\\pi}{6}\\right)=12\\sin\\frac{\\pi}{6}=6,\\qquad f\\!\\left(\\frac{\\pi}{6}\\right)=\\frac{\\sqrt3}{2}-1.$$\n\n**Add.** The two $\\dfrac{\\sqrt3}{2}$ terms cancel, leaving $6-1=5$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q17",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "monotonic-from-the-integrand",
+   "format": "single",
+   "question": "Let $A=\\begin{bmatrix}1&3&-1\\\\2&1&\\alpha\\\\0&1&-1\\end{bmatrix}$ be a singular matrix. Let $f(x)=\\displaystyle\\int_{0}^{x}\\left(t^{2}+2t+3\\right)dt$, $x\\in[1,\\alpha]$. If $M$ and $m$ are respectively the maximum and the minimum values of $f$ in $[1,\\alpha]$, then $3(M-m)$ is equal to:",
+   "options": [
+    "$64$",
+    "$68$",
+    "$72$",
+    "$76$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$68$"
+   },
+   "answer_source": "official",
+   "solution": "**Find $\\alpha$ from the singularity.** Expanding along the first row,\n\n$$\\det A=1\\big((1)(-1)-\\alpha(1)\\big)-3\\big((2)(-1)-\\alpha(0)\\big)+(-1)\\big((2)(1)-(1)(0)\\big)=-1-\\alpha+6-2=3-\\alpha.$$\n\nSingular means $\\det A=0$, so $\\alpha=3$ and the interval is $[1,3]$.\n\n**Read $f'$ off the integrand.** By the fundamental theorem of calculus,\n\n$$f'(x)=x^{2}+2x+3=(x+1)^{2}+2>0\\quad\\text{for every }x,$$\n\nso $f$ is strictly increasing on $[1,3]$. The maximum is therefore at the right end and the minimum at the left: $M=f(3)$, $m=f(1)$.\n\n**Their difference is a single integral.**\n\n$$M-m=\\int_1^3\\left(t^{2}+2t+3\\right)dt=\\left[\\frac{t^{3}}{3}+t^{2}+3t\\right]_1^3=\\left(9+9+9\\right)-\\left(\\frac13+1+3\\right)=27-\\frac{13}{3}=\\frac{68}{3}.$$\n\n**Finish.** $3(M-m)=68$.\n\nNotice $f$ itself — the cubic with its constant of integration — was never written down. Only the difference was ever needed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

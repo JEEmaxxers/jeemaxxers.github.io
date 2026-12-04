@@ -6,18 +6,6 @@
    "approach_note": "Spot it by the unknown reals sitting on top of complex denominators. Multiply each fraction by the conjugate of its denominator, split the result into real and imaginary parts, and match the two sides separately — one complex equation is two real ones."
   }
  ],
- "mat.complex.quadratics-and-roots": [
-  {
-   "id": "solve-then-evaluate",
-   "name": "Solve for the roots, then evaluate",
-   "approach_note": "The coefficients are small, so find both roots outright — complete the square, or take a complex square root by writing (a+bi)^2 and matching. Then substitute into whatever expression the question asks for."
-  },
-  {
-   "id": "symmetric-functions",
-   "name": "Use sum and product of roots instead of solving",
-   "approach_note": "Spot it when the data itself is symmetric in the roots. Keep everything in terms of the sum and the product, use identities such as (b-a)^2 = (a+b)^2 - 4ab, and never solve the quadratic."
-  }
- ],
  "mat.complex.loci-in-the-argand-plane": [
   {
    "id": "condition-to-curve",
@@ -35,6 +23,145 @@
    "id": "demoivre",
    "name": "Modulus-argument form, then De Moivre",
    "approach_note": "A high power of a root is asked for. Write each root as r(cos T + i sin T), apply De Moivre, and expect the angle to collapse to a whole number of turns — that is why the exponent is usually 6, 8 or 12."
+  }
+ ],
+ "mat.complex.quadratics-and-roots": [
+  {
+   "id": "solve-then-evaluate",
+   "name": "Solve for the roots, then evaluate",
+   "approach_note": "The coefficients are small, so find both roots outright — complete the square, or take a complex square root by writing (a+bi)^2 and matching. Then substitute into whatever expression the question asks for."
+  },
+  {
+   "id": "symmetric-functions",
+   "name": "Use sum and product of roots instead of solving",
+   "approach_note": "Spot it when the data itself is symmetric in the roots. Keep everything in terms of the sum and the product, use identities such as (b-a)^2 = (a+b)^2 - 4ab, and never solve the quadratic."
+  }
+ ],
+ "mat.definite-integration.area-under-curves": [
+  {
+   "id": "between-two-curves",
+   "name": "Area between two curves, after finding where they cross",
+   "approach_note": "Solve the two equations simultaneously for the limits, test a point in between to see which curve is on top (or to the right), and integrate the difference. If both curves are written as x in terms of y, integrate with respect to y instead and avoid splitting the region."
+  },
+  {
+   "id": "region-from-inequalities",
+   "name": "Region described by inequalities",
+   "approach_note": "The region is given as a set of inequalities rather than a picture. Sketch each boundary, use any symmetry to work with half the region, and find where the governing curve changes from one boundary to the other — that point splits the integral."
+  }
+ ],
+ "mat.definite-integration.evaluation-and-properties": [
+  {
+   "id": "periodicity-and-symmetry",
+   "name": "Kill the integral with periodicity or symmetry",
+   "approach_note": "Spot an interval that is a whole number of periods, or an integrand that is odd about the midpoint. Reduce the integrand to a constant plus an oscillating part: the oscillating part integrates to zero and only the constant survives."
+  },
+  {
+   "id": "inverse-function-identity",
+   "name": "Pair an integral with the integral of its inverse",
+   "approach_note": "Two integrals appear whose integrands are inverse functions of each other, with limits that match up. Use the rectangle identity: the two areas together fill the rectangle, so their sum is b.f(b) - a.f(a) and neither integral need be evaluated."
+  }
+ ],
+ "mat.definite-integration.functions-defined-by-an-integral": [
+  {
+   "id": "differentiate-with-leibniz",
+   "name": "Differentiate the integral equation",
+   "approach_note": "The unknown function sits on both sides, once inside an integral with a variable limit. Clear any t - x inside the integrand by substituting, read off the value at x = 0, then differentiate both sides to get a differential equation that can be separated."
+  },
+  {
+   "id": "monotonic-from-the-integrand",
+   "name": "Read the shape of f from its integrand",
+   "approach_note": "When f is defined as an integral with a variable upper limit, the fundamental theorem hands you f' as the integrand. Check its sign: if it never changes, f is monotonic and the extremes sit at the endpoints, so the difference between them is one clean integral."
+  }
+ ],
+ "mat.definite-integration.greatest-integer-and-piecewise": [
+  {
+   "id": "split-at-the-jumps",
+   "name": "Split the range where the integrand jumps",
+   "approach_note": "A greatest-integer or modulus sign inside the integral means the integrand is constant-by-pieces. Find where it changes value, integrate each piece separately, and add. The work is in locating the breakpoints, not in the integration."
+  }
+ ],
+ "mat.definite-integration.substitution-and-rewriting": [
+  {
+   "id": "smart-substitution",
+   "name": "One substitution collapses the integral",
+   "approach_note": "The integrand resists direct attack but has an obvious inner function. Substitute it, and watch the limits travel with it. Scaling substitutions on an infinite range, and t = tan x on a trigonometric quotient, are the two that come up most."
+  },
+  {
+   "id": "rewrite-then-parts",
+   "name": "Rewrite an inverse-trig integrand as a difference, then integrate by parts",
+   "approach_note": "An inverse cotangent or tangent of a quadratic is almost always a difference of two arctangents in disguise. Split it that way first; each piece is then a standard by-parts integral and the limits shift by one."
+  },
+  {
+   "id": "identity-to-telescope",
+   "name": "Use an addition formula to turn a product into a difference",
+   "approach_note": "A product of two cotangents (or tangents) whose arguments differ by a constant is never integrated directly. The addition formula for that constant difference rewrites the product as a difference of single cotangents, and each of those integrates to a logarithm of a sine."
+  }
+ ],
+ "mat.matrices.adjugate-and-inverse": [
+  {
+   "id": "adjugate-towers",
+   "name": "Collapse a tower of adj with the standard identities",
+   "approach_note": "Nested adjugates are never multiplied out. Three identities flatten them for an n x n matrix: adj(A) = det(A) A^(-1), adj(adj A) = det(A)^(n-2) A, and det(adj A) = det(A)^(n-1). Apply them from the inside out and what is left is a scalar times A."
+  },
+  {
+   "id": "build-the-adjugate-then-take-a-determinant",
+   "name": "Write out the adjugate, then take a determinant",
+   "approach_note": "When the adjugate is added to another matrix you cannot avoid computing it. Build the cofactor matrix and transpose it, add, then expand along whichever row or column the addition filled with zeros — that is usually the point of the matrix being added."
+  }
+ ],
+ "mat.matrices.consistency-of-linear-systems": [
+  {
+   "id": "combination-of-the-first-two",
+   "name": "Infinitely many solutions: the third equation repeats the other two",
+   "approach_note": "The giveaway is a system with two unknown constants and the words *infinitely many solutions*. Rather than expanding a determinant, write the third equation as a combination of the first two and match coefficients — when the first two equations have small numbers the combination is usually just their sum or difference, and both unknowns drop out at once."
+  },
+  {
+   "id": "inconsistent-after-det-zero",
+   "name": "No solution: the determinant vanishes but the equations clash",
+   "approach_note": "*No solution* is a two-part condition, and only the first part is the determinant. Set the determinant to zero to get a relation between the unknowns, then check that the resulting planes really do contradict each other instead of coinciding — if they coincide you have infinitely many solutions, not none."
+  }
+ ],
+ "mat.matrices.determinant-properties": [
+  {
+   "id": "characteristic-equation",
+   "name": "Expand det(A - xI) into a cubic and solve it",
+   "approach_note": "The condition det(A - xI) = 0 turns a matrix question into a cubic in x. Build it from the three invariants — trace, sum of principal 2x2 minors and determinant — then hunt for an integer root among the divisors of the constant term and factor the rest."
+  },
+  {
+   "id": "linear-in-one-column",
+   "name": "Sum a determinant by summing one column",
+   "approach_note": "Recognise it when only one row or column depends on the summation index. A determinant is linear in each column separately, so the sum of the determinants is the determinant with that column replaced by the column of sums — the standard results for the sums of n, n squared and n cubed then finish it."
+  }
+ ],
+ "mat.matrices.finding-a-matrix": [
+  {
+   "id": "columns-from-basis-vectors",
+   "name": "Read columns off Ae and rows off A-transpose e",
+   "approach_note": "Multiplying a matrix by a standard basis vector picks out a column, and multiplying the transpose by one picks out a row. Any data of that form is handing you the matrix directly; subtract where the vectors given are sums of basis vectors, and only genuinely unknown entries need an equation."
+  }
+ ],
+ "mat.matrices.homogeneous-systems": [
+  {
+   "id": "det-zero-for-a-non-trivial-solution",
+   "name": "Set the determinant to zero for a non-trivial solution",
+   "approach_note": "Every equation has a zero on the right, so x = y = z = 0 always works. Anything else exists exactly when the coefficient determinant is zero, so the whole question is: expand that determinant and solve the equation it gives you in the parameter."
+  }
+ ],
+ "mat.matrices.matrix-algebra-and-powers": [
+  {
+   "id": "cayley-hamilton-2x2",
+   "name": "Read the trace and determinant off a 2x2 matrix equation",
+   "approach_note": "Any 2x2 matrix satisfies A^2 - (tr A) A + (det A) I = O. So a given equation of that shape is not new information about A — it is a statement that the trace and determinant take particular values. Compare the two equations coefficient by coefficient and the unknown entries fall out."
+  },
+  {
+   "id": "trace-tricks",
+   "name": "Use tr(XY) = tr(YX) instead of finding the matrices",
+   "approach_note": "Only a trace is asked for, and the matrices are defined by equations such as PA = B. Resist solving for them fully: traces are cyclic, so tr(BA^(-1)) and tr(A^(-1)B) are the same number and one short calculation answers both halves."
+  },
+  {
+   "id": "binomial-on-a-nilpotent-part",
+   "name": "Split A as I + N and expand the power binomially",
+   "approach_note": "A triangular matrix with ones on the diagonal, raised to a large power, always means this. Write A = I + N; the powers of N run out quickly (N^3 = O for a 3x3), so the binomial expansion has only three terms however large the exponent is."
   }
  ]
 }

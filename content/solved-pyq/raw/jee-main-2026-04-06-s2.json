@@ -114,22 +114,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.homogeneous-systems",
+   "pattern_id": "det-zero-for-a-non-trivial-solution",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The sum of all possible values of $\\theta\\in[0,2\\pi]$, for which the system of equations\n\n$$x\\cos3\\theta-8y-12z=0,\\qquad x\\cos2\\theta+3y+3z=0,\\qquad x+y+3z=0$$\n\nhas a non-trivial solution, is equal to:",
+   "options": [
+    "$\\pi$",
+    "$2\\pi$",
+    "$3\\pi$",
+    "$4\\pi$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$4\\pi$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set the determinant to zero.** A homogeneous system has a solution other than $x=y=z=0$ exactly when\n\n$$\\begin{vmatrix}\\cos3\\theta&-8&-12\\\\\\cos2\\theta&3&3\\\\1&1&3\\end{vmatrix}=0.$$\n\nExpanding along the first column:\n\n$$\\cos3\\theta(9-3)+8\\big(3\\cos2\\theta-3\\big)-12\\big(\\cos2\\theta-3\\big)$$\n$$=6\\cos3\\theta+24\\cos2\\theta-24-12\\cos2\\theta+36=6\\cos3\\theta+12\\cos2\\theta+12.$$\n\nDividing by $6$:\n\n$$\\cos3\\theta+2\\cos2\\theta+2=0.$$\n\n**Reduce to a polynomial in $\\cos\\theta$.** With $c=\\cos\\theta$, use $\\cos3\\theta=4c^3-3c$ and $\\cos2\\theta=2c^2-1$:\n\n$$4c^3-3c+2(2c^2-1)+2=4c^3+4c^2-3c=c\\big(4c^2+4c-3\\big)=c(2c+3)(2c-1).$$\n\n**Solve for $\\theta$.** The factor $2c+3$ gives $c=-\\tfrac32$, which no cosine reaches. That leaves\n\n$$\\cos\\theta=0\\ \\Rightarrow\\ \\theta=\\frac\\pi2,\\ \\frac{3\\pi}{2};\\qquad \\cos\\theta=\\frac12\\ \\Rightarrow\\ \\theta=\\frac\\pi3,\\ \\frac{5\\pi}{3}.$$\n\n**Finish.** Adding them in pairs:\n\n$$\\left(\\frac\\pi2+\\frac{3\\pi}{2}\\right)+\\left(\\frac\\pi3+\\frac{5\\pi}{3}\\right)=2\\pi+2\\pi=4\\pi.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q05",
@@ -143,22 +148,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "binomial-on-a-nilpotent-part",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A=\\begin{pmatrix}1&0&0\\\\3&1&0\\\\9&3&1\\end{pmatrix}$ and $B=[b_{ij}]$, $1\\le i,j\\le3$. If $B=A^{99}-I$, then the value of $\\dfrac{b_{31}-b_{21}}{b_{32}}$ is:",
+   "options": [
+    "$99$",
+    "$199$",
+    "$149$",
+    "$159$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$149$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Split off the identity.** Write $A=I+N$ with\n\n$$N=A-I=\\begin{pmatrix}0&0&0\\\\3&0&0\\\\9&3&0\\end{pmatrix}.$$\n\n**The powers of $N$ run out.** Multiplying,\n\n$$N^2=\\begin{pmatrix}0&0&0\\\\0&0&0\\\\9&0&0\\end{pmatrix},\\qquad N^3=O.$$\n\n**Expand binomially.** Since $I$ commutes with everything, the binomial theorem applies and stops after three terms:\n\n$$A^{99}=(I+N)^{99}=I+99N+\\binom{99}{2}N^2=I+99N+4851N^2.$$\n\nTherefore\n\n$$B=A^{99}-I=99N+4851N^2.$$\n\n**Read off the entries.** $N^2$ contributes only to position $(3,1)$:\n\n$$b_{31}=99(9)+4851(9)=9(99+4851)=9(4950)=44550,$$\n\nwhile\n\n$$b_{21}=99(3)=297,\\qquad b_{32}=99(3)=297.$$\n\n**Finish.**\n\n$$\\frac{b_{31}-b_{21}}{b_{32}}=\\frac{44550-297}{297}=\\frac{44253}{297}=149.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q06",
@@ -491,22 +501,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "monotonic-from-the-integrand",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A=\\begin{bmatrix}1&3&-1\\\\2&1&\\alpha\\\\0&1&-1\\end{bmatrix}$ be a singular matrix. Let $f(x)=\\displaystyle\\int_{0}^{x}\\left(t^{2}+2t+3\\right)dt$, $x\\in[1,\\alpha]$. If $M$ and $m$ are respectively the maximum and the minimum values of $f$ in $[1,\\alpha]$, then $3(M-m)$ is equal to:",
+   "options": [
+    "$64$",
+    "$68$",
+    "$72$",
+    "$76$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$68$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find $\\alpha$ from the singularity.** Expanding along the first row,\n\n$$\\det A=1\\big((1)(-1)-\\alpha(1)\\big)-3\\big((2)(-1)-\\alpha(0)\\big)+(-1)\\big((2)(1)-(1)(0)\\big)=-1-\\alpha+6-2=3-\\alpha.$$\n\nSingular means $\\det A=0$, so $\\alpha=3$ and the interval is $[1,3]$.\n\n**Read $f'$ off the integrand.** By the fundamental theorem of calculus,\n\n$$f'(x)=x^{2}+2x+3=(x+1)^{2}+2>0\\quad\\text{for every }x,$$\n\nso $f$ is strictly increasing on $[1,3]$. The maximum is therefore at the right end and the minimum at the left: $M=f(3)$, $m=f(1)$.\n\n**Their difference is a single integral.**\n\n$$M-m=\\int_1^3\\left(t^{2}+2t+3\\right)dt=\\left[\\frac{t^{3}}{3}+t^{2}+3t\\right]_1^3=\\left(9+9+9\\right)-\\left(\\frac13+1+3\\right)=27-\\frac{13}{3}=\\frac{68}{3}.$$\n\n**Finish.** $3(M-m)=68$.\n\nNotice $f$ itself — the cubic with its constant of integration — was never written down. Only the difference was ever needed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q18",
@@ -549,22 +564,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "between-two-curves",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The area of the region $\\left\\{(x,y):x^{2}-8x\\le y\\le-x\\right\\}$ is:",
+   "options": [
+    "$\\dfrac{343}{6}$",
+    "$\\dfrac{637}{6}$",
+    "$\\dfrac{437}{6}$",
+    "$\\dfrac{523}{6}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{343}{6}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the limits.** The region lies where the parabola is below the line:\n\n$$x^{2}-8x\\le-x\\ \\Longleftrightarrow\\ x^{2}-7x\\le0\\ \\Longleftrightarrow\\ 0\\le x\\le7.$$\n\n**Integrate the gap.** The line is on top throughout, so\n\n$$A=\\int_0^7\\Big[(-x)-\\left(x^{2}-8x\\right)\\Big]dx=\\int_0^7\\left(7x-x^{2}\\right)dx.$$\n\n**Evaluate.**\n\n$$A=\\left[\\frac{7x^{2}}{2}-\\frac{x^{3}}{3}\\right]_0^7=\\frac{343}{2}-\\frac{343}{3}=\\frac{343}{6}.$$\n\n**A shortcut worth knowing.** For a parabola and a line meeting at $x=p$ and $x=q$, the enclosed area is always $\\dfrac{|a|(q-p)^{3}}{6}$, where $a$ is the coefficient of $x^{2}$. Here $a=1$ and $q-p=7$, giving $\\dfrac{343}{6}$ with no integration at all.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q20",
@@ -578,22 +598,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "periodicity-and-symmetry",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The value of the integral $\\displaystyle\\int_{-1}^{1}\\left(\\frac{x^{3}+|x|+1}{x^{2}+2|x|+1}\\right)dx$ is equal to:",
+   "options": [
+    "$3\\log_{e}2$",
+    "$2\\log_{e}2$",
+    "$5\\log_{e}3$",
+    "$3\\log_{e}3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$2\\log_{e}2$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recognise the denominator.** $x^{2}+2|x|+1=|x|^{2}+2|x|+1=\\left(|x|+1\\right)^{2}$, which is **even**.\n\n**Split the numerator by parity.**\n\n$$\\frac{x^{3}+|x|+1}{\\left(|x|+1\\right)^{2}}=\\underbrace{\\frac{x^{3}}{\\left(|x|+1\\right)^{2}}}_{\\text{odd}}+\\underbrace{\\frac{|x|+1}{\\left(|x|+1\\right)^{2}}}_{\\text{even}}.$$\n\n**Kill the odd part.** An odd function integrated over the symmetric interval $[-1,1]$ gives $0$.\n\n**Double the even part.** The second term simplifies to $\\dfrac{1}{|x|+1}$, so\n\n$$I=2\\int_0^1\\frac{dx}{x+1}=2\\Big[\\ln(x+1)\\Big]_0^1=2\\log_e 2.$$\n\nThe whole question is an exercise in noticing that $|x|$ makes the denominator a perfect square — after that, parity does the work.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q21",

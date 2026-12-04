@@ -85,22 +85,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.finding-a-matrix",
+   "pattern_id": "columns-from-basis-vectors",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A$ be a $3\\times3$ matrix such that\n\n$$A^{T}\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}5\\\\2\\\\2\\end{pmatrix},\\quad A^{T}\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}3\\\\1\\\\1\\end{pmatrix},\\quad A\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\\\4\\end{pmatrix},\\quad A\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\3\\\\1\\end{pmatrix}.$$\n\nIf $\\det(A)=1$, then $\\det\\big(\\operatorname{adj}(A^2+A)\\big)$ is equal to:",
+   "options": [
+    "$16$",
+    "$25$",
+    "$49$",
+    "$64$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$64$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the data as rows and columns.** Multiplying $A$ by the basis vector $e_j$ returns the $j$-th **column** of $A$; multiplying $A^{T}$ by $e_j$ returns the $j$-th **row** of $A$.\n\nFrom $A e_3=(1,3,1)^T$: column 3 is $(1,3,1)^T$.\n\nFrom $A(e_1+e_3)=(3,4,4)^T$: column 1 $=(3,4,4)^T-(1,3,1)^T=(2,1,3)^T$.\n\nFrom $A^{T}e_3=(3,1,1)^T$: row 3 is $(3,1,1)$.\n\nFrom $A^{T}(e_1+e_3)=(5,2,2)^T$: row 1 $=(5,2,2)-(3,1,1)=(2,1,1)$.\n\n**Assemble.** Those four pieces fill in everything except the centre entry:\n\n$$A=\\begin{pmatrix}2&1&1\\\\1&t&3\\\\3&1&1\\end{pmatrix}.$$\n\n**Use the determinant to find $t$.**\n\n$$\\det A=2(t-3)-1(1-9)+1(1-3t)=2t-6+8+1-3t=3-t.$$\n\nSince $\\det A=1$, $t=2$.\n\n**Now the required determinant.** Factorise before expanding anything:\n\n$$\\det(A^2+A)=\\det\\big(A(A+I)\\big)=\\det A\\cdot\\det(A+I)=\\det(A+I),$$\n\nand\n\n$$\\det(A+I)=\\begin{vmatrix}3&1&1\\\\1&3&3\\\\3&1&2\\end{vmatrix}=3(6-3)-1(2-9)+1(1-9)=9+7-8=8.$$\n\n**Finish.** For a $3\\times3$ matrix $\\det(\\operatorname{adj}M)=(\\det M)^{2}$, so the answer is $8^2=64$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q04",
@@ -114,22 +119,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.homogeneous-systems",
+   "pattern_id": "det-zero-for-a-non-trivial-solution",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the system of linear equations in $x,y,z$:\n\n$$x+2y+tz=0,\\qquad 6x+y+5tz=0,\\qquad 3x+t^2y+f(t)z=0,$$\n\nwhere $f:\\mathbb{R}\\to\\mathbb{R}$ is a differentiable function. If this system has infinitely many solutions for all $t\\in\\mathbb{R}$, then $f$",
+   "options": [
+    "is a constant function",
+    "is strictly increasing on $\\mathbb{R}$",
+    "is strictly decreasing on $\\mathbb{R}$",
+    "has two critical points"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "is strictly increasing on $\\mathbb{R}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The system is homogeneous.** Every right-hand side is zero, so $x=y=z=0$ is always a solution. Infinitely many solutions therefore means a non-trivial one exists, which happens exactly when the coefficient determinant vanishes.\n\n**Expand the determinant.**\n\n$$\\begin{vmatrix}1&2&t\\\\6&1&5t\\\\3&t^2&f(t)\\end{vmatrix}=1\\big(f(t)-5t\\cdot t^2\\big)-2\\big(6f(t)-15t\\big)+t\\big(6t^2-3\\big).$$\n\nCollecting terms:\n\n$$f(t)-5t^3-12f(t)+30t+6t^3-3t=-11f(t)+t^3+27t.$$\n\n**Solve for $f$.** Setting this to zero, which must hold for *every* real $t$,\n\n$$f(t)=\\frac{t^3+27t}{11}.$$\n\n**Finish.** Differentiating,\n\n$$f'(t)=\\frac{3t^2+27}{11}=\\frac{3(t^2+9)}{11}>0\\quad\\text{for all }t,$$\n\nsince $t^2+9$ is never zero. So $f$ is strictly increasing on $\\mathbb{R}$ — and in particular it is not constant and has no critical points.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q05",
@@ -462,22 +472,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "region-from-inequalities",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The area of the region $R=\\left\\{(x,y):xy\\le27,\\;1\\le y\\le x^{2}\\right\\}$ is equal to:",
+   "options": [
+    "$78\\log_{e}3-\\dfrac{52}{3}$",
+    "$54\\log_{e}3-\\dfrac{52}{3}$",
+    "$54\\log_{e}3-\\dfrac{26}{3}$",
+    "$54\\log_{e}3+\\dfrac{26}{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$54\\log_{e}3-\\dfrac{52}{3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the three boundaries.** $y\\ge1$ is a floor, $y\\le x^2$ puts the point to the right of the parabola (taking $x>0$), and $xy\\le27$ puts it to the left of the hyperbola $x=\\dfrac{27}{y}$.\n\n*A note on the region:* for $x\\le-1$ the condition $xy\\le27$ holds automatically and the set would run off to infinity, so the bounded piece in the first quadrant is the one intended.\n\n**Integrate in $y$ — the boundaries are already $x$ in terms of $y$.** For a given $y$, $x$ runs from $\\sqrt y$ (parabola) to $\\dfrac{27}{y}$ (hyperbola).\n\n**Find the top.** The strip closes when $\\sqrt y=\\dfrac{27}{y}$, i.e. $y^{3/2}=27$, so $y=9$ (the curves meet at $(3,9)$).\n\n**Compute.**\n\n$$A=\\int_1^9\\left(\\frac{27}{y}-\\sqrt y\\right)dy=\\Big[27\\ln y-\\tfrac23y^{3/2}\\Big]_1^9=27\\ln9-\\frac23(27-1).$$\n\n**Simplify.** $27\\ln9=54\\ln3$, so\n\n$$A=54\\log_e 3-\\frac{52}{3}.$$\n\nOption (1) is what you get from writing $27\\ln 9$ as $78\\ln 3$ by mistake — worth a second look at that step.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q17",
@@ -520,22 +535,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The value of the integral $\\displaystyle\\int_{0}^{\\infty}\\frac{\\log_{e}(x)}{x^{2}+4}dx$ is:",
+   "options": [
+    "$\\dfrac{\\pi\\log_{e}(2)}{2}$",
+    "$\\dfrac{\\pi\\log_{e}(2)}{4}$",
+    "$1+\\pi\\log_{e}(2)$",
+    "$2+\\pi\\log_{e}(2)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{\\pi\\log_{e}(2)}{4}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Scale out the $4$.** Put $x=2t$, so $dx=2\\,dt$ and $x^2+4=4\\left(t^2+1\\right)$:\n\n$$I=\\int_0^{\\infty}\\frac{\\ln 2+\\ln t}{4\\left(t^{2}+1\\right)}\\,2\\,dt=\\frac12\\left[\\ln2\\int_0^{\\infty}\\frac{dt}{1+t^{2}}+\\int_0^{\\infty}\\frac{\\ln t}{1+t^{2}}\\,dt\\right].$$\n\n**Kill the second integral.** In $\\displaystyle J=\\int_0^{\\infty}\\frac{\\ln t}{1+t^{2}}dt$ substitute $t\\mapsto\\dfrac1t$. Then $dt\\mapsto-\\dfrac{dt}{t^{2}}$, the limits swap, and\n\n$$J=\\int_0^{\\infty}\\frac{-\\ln t}{1+t^{2}}\\,dt=-J\\ \\Longrightarrow\\ J=0.$$\n\nThis is the key move: the integrand is antisymmetric under $t\\mapsto1/t$, and the range $(0,\\infty)$ is preserved by that map.\n\n**Finish with the standard arctangent integral.** $\\displaystyle\\int_0^{\\infty}\\frac{dt}{1+t^{2}}=\\frac{\\pi}{2}$, so\n\n$$I=\\frac12\\cdot\\ln2\\cdot\\frac{\\pi}{2}=\\frac{\\pi\\log_e 2}{4}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q19",
@@ -578,22 +598,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The value of the integral $\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\left(\\frac{4-\\operatorname{cosec}^{2}x}{\\cos^{4}x}\\right)dx$ is:",
+   "options": [
+    "$\\dfrac{11}{\\sqrt{3}}$",
+    "$\\dfrac{16}{\\sqrt{3}}$",
+    "$\\dfrac{32}{3\\sqrt{3}}$",
+    "$\\dfrac{64}{3\\sqrt{3}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{32}{3\\sqrt{3}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Substitute $t=\\tan x$.** Then $dx=\\dfrac{dt}{1+t^{2}}$, $\\sec^{2}x=1+t^{2}$ and $\\operatorname{cosec}^{2}x=1+\\cot^{2}x=\\dfrac{1+t^{2}}{t^{2}}$.\n\n**Rewrite the integrand.** Since $\\dfrac{1}{\\cos^4x}=\\sec^4 x=\\left(1+t^2\\right)^2$,\n\n$$\\frac{4-\\operatorname{cosec}^{2}x}{\\cos^{4}x}\\,dx=\\left[4-\\frac{1+t^{2}}{t^{2}}\\right]\\left(1+t^{2}\\right)^{2}\\cdot\\frac{dt}{1+t^{2}}=\\left[4\\left(1+t^{2}\\right)-\\frac{\\left(1+t^{2}\\right)^{2}}{t^{2}}\\right]dt.$$\n\n**Expand.** $\\dfrac{\\left(1+t^{2}\\right)^{2}}{t^{2}}=\\dfrac{1}{t^{2}}+2+t^{2}$, so the bracket is\n\n$$4+4t^{2}-\\frac{1}{t^{2}}-2-t^{2}=2+3t^{2}-\\frac{1}{t^{2}}.$$\n\n**Integrate.** An antiderivative is $2t+t^{3}+\\dfrac1t$, and the limits become $t=\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}$ and $t=\\tan\\dfrac{\\pi}{3}=\\sqrt3$:\n\n$$\\left(2\\sqrt3+3\\sqrt3+\\frac{1}{\\sqrt3}\\right)-\\left(\\frac{2}{\\sqrt3}+\\frac{1}{3\\sqrt3}+\\sqrt3\\right)=\\frac{16}{\\sqrt3}-\\frac{16}{3\\sqrt3}=\\frac{32}{3\\sqrt3}.$$\n\nThe awkward $\\operatorname{cosec}^2$ over $\\cos^4$ becomes a polynomial in $t$ — that is what makes $t=\\tan x$ the right substitution whenever the integrand is a ratio of even powers of sine and cosine.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q21",

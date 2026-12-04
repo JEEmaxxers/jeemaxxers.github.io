@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.matrices",
+ "chapterSlug": "matrices",
+ "chapterFullSlug": "mat-matrices",
+ "chapterName": "Matrices & Determinants",
+ "unit": "Algebra",
+ "subtopic": "mat.matrices.matrix-algebra-and-powers",
+ "subtopicSlug": "matrix-algebra-and-powers",
+ "subtopicName": "Matrix algebra, trace and powers",
+ "patterns": [
+  {
+   "id": "cayley-hamilton-2x2",
+   "name": "Read the trace and determinant off a 2x2 matrix equation",
+   "approach_note": "Any 2x2 matrix satisfies A^2 - (tr A) A + (det A) I = O. So a given equation of that shape is not new information about A — it is a statement that the trace and determinant take particular values. Compare the two equations coefficient by coefficient and the unknown entries fall out.",
+   "count": 2
+  },
+  {
+   "id": "trace-tricks",
+   "name": "Use tr(XY) = tr(YX) instead of finding the matrices",
+   "approach_note": "Only a trace is asked for, and the matrices are defined by equations such as PA = B. Resist solving for them fully: traces are cyclic, so tr(BA^(-1)) and tr(A^(-1)B) are the same number and one short calculation answers both halves.",
+   "count": 1
+  },
+  {
+   "id": "binomial-on-a-nilpotent-part",
+   "name": "Split A as I + N and expand the power binomially",
+   "approach_note": "A triangular matrix with ones on the diagonal, raised to a large power, always means this. Write A = I + N; the powers of N run out quickly (N^3 = O for a 3x3), so the binomial expansion has only three terms however large the exponent is.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q04",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "cayley-hamilton-2x2",
+   "format": "single",
+   "question": "Let $A=\\begin{pmatrix}1&2\\\\1&\\alpha\\end{pmatrix}$ and $B=\\begin{pmatrix}3&3\\\\\\beta&2\\end{pmatrix}$ be such that $A^2-4A+I=O$ and $B^2-5B-6I=O$. Consider the two statements\n\n- $(S1)$: $\\big[(B-A)(B+A)\\big]^{T}=\\begin{pmatrix}13&15\\\\7&10\\end{pmatrix}$\n- $(S2)$: $\\det\\big(\\operatorname{adj}(A+B)\\big)=-5$\n\nThen:",
+   "options": [
+    "only $(S1)$ is correct",
+    "only $(S2)$ is correct",
+    "both $(S1)$ and $(S2)$ are correct",
+    "both $(S1)$ and $(S2)$ are wrong"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "only $(S2)$ is correct"
+   },
+   "answer_source": "official",
+   "solution": "**Find $\\alpha$ and $\\beta$ from Cayley-Hamilton.** Every $2\\times2$ matrix $M$ satisfies\n\n$$M^2-(\\operatorname{tr}M)M+(\\det M)I=O,$$\n\nso the two given equations are simply statements about the traces and determinants.\n\nFor $A$: comparing with $A^2-4A+I=O$ needs $\\operatorname{tr}A=4$, so $1+\\alpha=4$ and $\\alpha=3$. (The determinant then checks out: $\\det A=3-2=1$.)\n\nFor $B$: comparing with $B^2-5B-6I=O$ needs $\\operatorname{tr}B=5$, which $3+2$ already gives, and $\\det B=-6$, so $6-3\\beta=-6$ and $\\beta=4$.\n\nHence\n\n$$A=\\begin{pmatrix}1&2\\\\1&3\\end{pmatrix},\\qquad B=\\begin{pmatrix}3&3\\\\4&2\\end{pmatrix}.$$\n\n**Test $(S1)$.** Note that $A$ and $B$ do not commute, so $(B-A)(B+A)$ is *not* $B^2-A^2$ — multiply it out honestly:\n\n$$B-A=\\begin{pmatrix}2&1\\\\3&-1\\end{pmatrix},\\qquad B+A=\\begin{pmatrix}4&5\\\\5&5\\end{pmatrix},$$\n\n$$(B-A)(B+A)=\\begin{pmatrix}8+5&10+5\\\\12-5&15-5\\end{pmatrix}=\\begin{pmatrix}13&15\\\\7&10\\end{pmatrix}.$$\n\nThe statement asks about the **transpose** of this, which is $\\begin{pmatrix}13&7\\\\15&10\\end{pmatrix}$ — not the matrix quoted. So $(S1)$ is false.\n\n**Test $(S2)$.** For an $n\\times n$ matrix, $\\det(\\operatorname{adj}M)=(\\det M)^{n-1}$, and here $n=2$, so the adjugate has the same determinant as the matrix itself:\n\n$$\\det(\\operatorname{adj}(A+B))=\\det(A+B)=\\begin{vmatrix}4&5\\\\5&5\\end{vmatrix}=20-25=-5.$$\n\nSo $(S2)$ is true.\n\n**Finish.** Only $(S2)$ is correct.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "trace-tricks",
+   "format": "numerical",
+   "question": "Consider the matrices $A=\\begin{pmatrix}2&-2\\\\4&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}3&9\\\\1&3\\end{pmatrix}$. If matrices $P$ and $Q$ are such that $PA=B$ and $AQ=B$, then the absolute value of the sum of the diagonal elements of $2(P+Q)$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 34,
+    "text": "34"
+   },
+   "answer_source": "official",
+   "solution": "**Solve for $P$ and $Q$ in principle.** Since $\\det A=2(-2)-(-2)(4)=4\\neq0$, $A$ is invertible and\n\n$$P=BA^{-1},\\qquad Q=A^{-1}B.$$\n\n**Only one of them needs computing.** The quantity asked for is a sum of diagonal entries — a trace — and the trace is cyclic: $\\operatorname{tr}(XY)=\\operatorname{tr}(YX)$. So\n\n$$\\operatorname{tr}P=\\operatorname{tr}(BA^{-1})=\\operatorname{tr}(A^{-1}B)=\\operatorname{tr}Q.$$\n\n**Compute that one trace.** For a $2\\times2$ matrix the inverse swaps the diagonal and flips the off-diagonal signs:\n\n$$A^{-1}=\\frac14\\begin{pmatrix}-2&2\\\\-4&2\\end{pmatrix}.$$\n\nThen\n\n$$P=BA^{-1}=\\frac14\\begin{pmatrix}3&9\\\\1&3\\end{pmatrix}\\begin{pmatrix}-2&2\\\\-4&2\\end{pmatrix}=\\frac14\\begin{pmatrix}-42&24\\\\-14&8\\end{pmatrix},$$\n\nso $\\operatorname{tr}P=\\dfrac{-42+8}{4}=-\\dfrac{34}{4}$, and $\\operatorname{tr}Q$ is the same.\n\n**Finish.** The trace is linear, so\n\n$$\\operatorname{tr}\\big(2(P+Q)\\big)=2\\big(\\operatorname{tr}P+\\operatorname{tr}Q\\big)=4\\left(-\\frac{34}{4}\\right)=-34,$$\n\nand its absolute value is $\\mathbf{34}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "cayley-hamilton-2x2",
+   "format": "single",
+   "question": "Let\n\n$$S=\\left\\{A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}:a,b,c,d\\in\\{0,1,2,3,4\\}\\ \\text{and}\\ A^2-4A+3I=O\\right\\}$$\n\nbe a set of $2\\times2$ matrices. Then the number of matrices in $S$, for which the sum of the diagonal elements is equal to $4$, is:",
+   "options": [
+    "$20$",
+    "$17$",
+    "$21$",
+    "$19$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$19$"
+   },
+   "answer_source": "official",
+   "solution": "**Turn the matrix equation into a condition on the determinant.** Cayley-Hamilton gives, for every $2\\times2$ matrix,\n\n$$A^2-(\\operatorname{tr}A)A+(\\det A)I=O.$$\n\nWe are counting matrices with $\\operatorname{tr}A=a+d=4$, so for those\n\n$$A^2-4A+(\\det A)I=O.$$\n\nSubtracting this from the given $A^2-4A+3I=O$ leaves $(\\det A-3)I=O$, so the condition is simply\n\n$$a+d=4\\quad\\text{and}\\quad ad-bc=3.$$\n\n**Go through the diagonals.** The pairs $(a,d)$ from $\\{0,1,2,3,4\\}$ with $a+d=4$ are $(0,4),(1,3),(2,2),(3,1),(4,0)$, with products $ad=0,3,4,3,0$. In each case $bc=ad-3$:\n\n- $ad=0$, so $bc=-3$: impossible, since $b,c\\ge0$. **0 matrices.**\n- $ad=3$, so $bc=0$: either $b=0$ (5 choices of $c$) or $c=0$ (5 choices of $b$), with $b=c=0$ counted twice — $5+5-1=9$ pairs. This happens for $(1,3)$ and $(3,1)$: **18 matrices.**\n- $ad=4$, so $bc=1$: within $\\{0,1,2,3,4\\}$ only $b=c=1$ works. This is $(2,2)$: **1 matrix.**\n\n**Finish.** $18+1=\\mathbf{19}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q05",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "binomial-on-a-nilpotent-part",
+   "format": "single",
+   "question": "Let $A=\\begin{pmatrix}1&0&0\\\\3&1&0\\\\9&3&1\\end{pmatrix}$ and $B=[b_{ij}]$, $1\\le i,j\\le3$. If $B=A^{99}-I$, then the value of $\\dfrac{b_{31}-b_{21}}{b_{32}}$ is:",
+   "options": [
+    "$99$",
+    "$199$",
+    "$149$",
+    "$159$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$149$"
+   },
+   "answer_source": "official",
+   "solution": "**Split off the identity.** Write $A=I+N$ with\n\n$$N=A-I=\\begin{pmatrix}0&0&0\\\\3&0&0\\\\9&3&0\\end{pmatrix}.$$\n\n**The powers of $N$ run out.** Multiplying,\n\n$$N^2=\\begin{pmatrix}0&0&0\\\\0&0&0\\\\9&0&0\\end{pmatrix},\\qquad N^3=O.$$\n\n**Expand binomially.** Since $I$ commutes with everything, the binomial theorem applies and stops after three terms:\n\n$$A^{99}=(I+N)^{99}=I+99N+\\binom{99}{2}N^2=I+99N+4851N^2.$$\n\nTherefore\n\n$$B=A^{99}-I=99N+4851N^2.$$\n\n**Read off the entries.** $N^2$ contributes only to position $(3,1)$:\n\n$$b_{31}=99(9)+4851(9)=9(99+4851)=9(4950)=44550,$$\n\nwhile\n\n$$b_{21}=99(3)=297,\\qquad b_{32}=99(3)=297.$$\n\n**Finish.**\n\n$$\\frac{b_{31}-b_{21}}{b_{32}}=\\frac{44550-297}{297}=\\frac{44253}{297}=149.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

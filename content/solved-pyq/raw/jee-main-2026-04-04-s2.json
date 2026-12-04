@@ -85,22 +85,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "combination-of-the-first-two",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the system of equations\n\n$$x+y+z=5,\\qquad x+2y+3z=9,\\qquad x+3y+\\lambda z=\\mu$$\n\nhas infinitely many solutions, then the value of $\\lambda+\\mu$ is:",
+   "options": [
+    "$16$",
+    "$18$",
+    "$19$",
+    "$21$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$18$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Eliminate $x$ first.** Every equation has the same coefficient of $x$, so subtracting consecutive equations is the quickest route:\n\n$$(2)-(1):\\quad y+2z=4,$$\n$$(3)-(2):\\quad y+(\\lambda-3)z=\\mu-9.$$\n\n**Force the two to be the same equation.** Two equations in $y$ and $z$ normally pin both down, which would give a unique solution. For infinitely many solutions these two must say the same thing:\n\n$$\\lambda-3=2\\ \\Rightarrow\\ \\lambda=5,\\qquad \\mu-9=4\\ \\Rightarrow\\ \\mu=13.$$\n\n*(Equivalently: the coefficients $1,1,1$ then $1,2,3$ then $1,3,5$ and the constants $5,9,13$ are each in arithmetic progression, so $E_3=2E_2-E_1$.)*\n\n**Finish.** $\\lambda+\\mu=5+13=18$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q04",
@@ -114,22 +119,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "periodicity-and-symmetry",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $\\alpha=1$ and $\\beta=1+i\\sqrt{2}$, where $i=\\sqrt{-1}$, are two roots of the equation $x^{3}+ax^{2}+bx+c=0$, $a,b,c\\in\\mathbb{R}$, then $\\displaystyle\\int_{-1}^{1}\\left(x^{3}+ax^{2}+bx+c\\right)dx$ is equal to:",
+   "options": [
+    "$-2$",
+    "$-4$",
+    "$-8$",
+    "$-10$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$-8$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Get the third root for free.** The coefficients are real, so non-real roots come in conjugate pairs: the third root is $\\bar\\beta=1-i\\sqrt2$.\n\n**Factorise the cubic.**\n\n$$x^3+ax^2+bx+c=(x-1)\\big(x-1-i\\sqrt2\\big)\\big(x-1+i\\sqrt2\\big)=(x-1)\\left[(x-1)^2+2\\right].$$\n\n**Shift to the centre of symmetry.** Substituting $t=x-1$ turns the integrand into $t^3+2t$, which is **odd** in $t$ — the cubic is antisymmetric about $x=1$. The limits move to $t=-2$ and $t=0$, which unfortunately are not symmetric about $0$, so the oddness does not kill the integral outright; it just makes it trivial to evaluate.\n\n**Integrate.**\n\n$$\\int_{-2}^{0}\\left(t^3+2t\\right)dt=\\left[\\frac{t^4}{4}+t^2\\right]_{-2}^{0}=0-\\left(4+4\\right)=-8.$$\n\nThe values of $a$, $b$ and $c$ were never needed separately — writing the cubic in factored form is the whole trick.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q05",
@@ -172,22 +182,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "characteristic-equation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A=\\begin{pmatrix}1&2&7\\\\4&-2&8\\\\3&8&-7\\end{pmatrix}$ and $\\det(A-\\alpha I)=0$, where $\\alpha$ is a real number. If the largest possible value of $\\alpha$ is $p$, then the circle\n\n$$(x-p)^2+(y-2p)^2=320$$\n\nintersects the co-ordinate axes at",
+   "options": [
+    "$1$ point",
+    "$2$ points",
+    "$3$ points",
+    "$4$ points"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$3$ points"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Build the cubic from the three invariants.** For a $3\\times3$ matrix,\n\n$$\\det(A-\\alpha I)=-\\big(\\alpha^3-(\\operatorname{tr}A)\\alpha^2+(\\text{sum of principal }2\\times2\\text{ minors})\\alpha-\\det A\\big).$$\n\nHere\n\n$$\\operatorname{tr}A=1-2-7=-8,$$\n\n$$\\text{minors}=\\begin{vmatrix}-2&8\\\\8&-7\\end{vmatrix}+\\begin{vmatrix}1&7\\\\3&-7\\end{vmatrix}+\\begin{vmatrix}1&2\\\\4&-2\\end{vmatrix}=-50-28-10=-88,$$\n\n$$\\det A=1(14-64)-2(-28-24)+7(32+6)=-50+104+266=320.$$\n\nSo the equation is\n\n$$\\alpha^3+8\\alpha^2-88\\alpha-320=0.$$\n\n**Find the roots.** Try the divisors of $320$: $\\alpha=8$ gives $512+512-704-320=0$, so $\\alpha-8$ is a factor:\n\n$$(\\alpha-8)(\\alpha^2+16\\alpha+40)=0.$$\n\nThe quadratic gives $\\alpha=-8\\pm2\\sqrt6$, both negative. Hence the largest value is $p=8$.\n\n**Now the circle.** Its centre is $(8,16)$ and its radius is $\\sqrt{320}\\approx17.9$. Since $8^2+16^2=64+256=320$, the centre is at distance exactly $\\sqrt{320}$ from the origin — **the circle passes through the origin**, which is the detail the question is built on.\n\nOn the $x$-axis, $y=0$ gives $(x-8)^2=320-256=64$, so $x=0$ or $x=16$.\n\nOn the $y$-axis, $x=0$ gives $(y-16)^2=320-64=256$, so $y=0$ or $y=32$.\n\n**Finish.** The four crossings are $(0,0),(16,0),(0,0),(0,32)$ — and the origin has been counted twice. There are $\\mathbf{3}$ distinct points.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q07",
@@ -520,22 +535,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "between-two-curves",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The area of the region bounded by the curves $x+3y^{2}=0$ and $x+4y^{2}=1$ is equal to:",
+   "options": [
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{4}{3}$",
+    "$\\dfrac{5}{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{4}{3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Both curves are already $x$ in terms of $y$.** $x=-3y^2$ and $x=1-4y^2$ are parabolas opening to the left, so integrate with respect to $y$ and the region needs no splitting.\n\n**Find the limits.** Setting them equal:\n\n$$-3y^2=1-4y^2\\ \\Longrightarrow\\ y^2=1\\ \\Longrightarrow\\ y=\\pm1.$$\n\n**See which is on the right.** At $y=0$ the first gives $x=0$ and the second $x=1$, so $x=1-4y^2$ is the right-hand boundary between $y=-1$ and $y=1$.\n\n**Integrate the difference.**\n\n$$A=\\int_{-1}^{1}\\Big[\\left(1-4y^2\\right)-\\left(-3y^2\\right)\\Big]dy=\\int_{-1}^{1}\\left(1-y^2\\right)dy.$$\n\n**Use the symmetry.** The integrand is even:\n\n$$A=2\\int_{0}^{1}\\left(1-y^2\\right)dy=2\\left[y-\\frac{y^3}{3}\\right]_0^1=2\\cdot\\frac23=\\frac43.$$\n\nIntegrating in $x$ instead would have meant splitting the region at $x=0$ and handling two square-root branches — the same answer for several times the work.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q19",
@@ -578,22 +598,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "rewrite-then-parts",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The integral $\\displaystyle\\int_{0}^{1}\\cot^{-1}\\left(1+x+x^{2}\\right)dx$ is equal to:",
+   "options": [
+    "$2\\tan^{-1}2+\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)+\\dfrac{\\pi}{2}$",
+    "$2\\tan^{-1}2+\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)-\\dfrac{\\pi}{2}$",
+    "$2\\tan^{-1}2-\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)+\\dfrac{\\pi}{2}$",
+    "$2\\tan^{-1}2-\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)-\\dfrac{\\pi}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$2\\tan^{-1}2-\\dfrac{1}{2}\\log_{e}\\left(\\dfrac{5}{4}\\right)-\\dfrac{\\pi}{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recognise the disguise.** $1+x+x^2=1+x(x+1)$, which is exactly the denominator in the subtraction formula:\n\n$$\\cot^{-1}\\left(1+x+x^{2}\\right)=\\tan^{-1}\\frac{1}{1+x(x+1)}=\\tan^{-1}(x+1)-\\tan^{-1}x.$$\n\n**Split the integral and shift one limit.**\n\n$$I=\\int_0^1\\tan^{-1}(x+1)\\,dx-\\int_0^1\\tan^{-1}x\\,dx=\\int_1^2\\tan^{-1}u\\,du-\\int_0^1\\tan^{-1}x\\,dx.$$\n\n**Use the standard by-parts result.** $\\displaystyle\\int\\tan^{-1}u\\,du=u\\tan^{-1}u-\\frac12\\ln\\left(1+u^{2}\\right)$, so\n\n$$\\int_1^2\\tan^{-1}u\\,du=\\left(2\\tan^{-1}2-\\tfrac12\\ln5\\right)-\\left(\\tfrac{\\pi}{4}-\\tfrac12\\ln2\\right),\\qquad\\int_0^1\\tan^{-1}x\\,dx=\\frac{\\pi}{4}-\\frac12\\ln2.$$\n\n**Subtract.**\n\n$$I=2\\tan^{-1}2-\\frac12\\ln5+\\ln 2-\\frac{\\pi}{2}=2\\tan^{-1}2-\\frac12\\ln\\frac54-\\frac{\\pi}{2},$$\n\nsince $-\\tfrac12\\ln5+\\ln2=\\tfrac12\\ln\\tfrac45=-\\tfrac12\\ln\\tfrac54$.\n\nThe four options differ only in two signs — the logarithm and the $\\pi$ term — so the arithmetic at the end is the whole question.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q21",
@@ -723,11 +748,11 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "differentiate-with-leibniz",
    "format": "numerical",
-   "question": "",
+   "question": "Let $f$ be a twice differentiable function such that $f(x)=\\displaystyle\\int_{0}^{x}\\tan(t-x)\\,dt-\\int_{0}^{x}f(t)\\tan t\\,dt$, $x\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$. Then $f''\\left(\\dfrac{\\pi}{6}\\right)+12f'\\left(-\\dfrac{\\pi}{6}\\right)+f\\left(\\dfrac{\\pi}{6}\\right)$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -735,10 +760,10 @@
     "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Clear the $t-x$ inside the first integral.** Substituting $u=t-x$ (so $u$ runs from $-x$ to $0$):\n\n$$\\int_0^x\\tan(t-x)\\,dt=\\int_{-x}^{0}\\tan u\\,du=\\Big[-\\ln|\\cos u|\\Big]_{-x}^{0}=\\ln\\cos x.$$\n\nSo the relation is $f(x)=\\ln\\cos x-\\displaystyle\\int_0^x f(t)\\tan t\\,dt$, and putting $x=0$ gives $f(0)=0$.\n\n**Differentiate both sides.** The second term differentiates by the fundamental theorem of calculus:\n\n$$f'(x)=-\\tan x-f(x)\\tan x=-\\big(1+f(x)\\big)\\tan x.$$\n\n**Separate and solve.**\n\n$$\\frac{df}{1+f}=-\\tan x\\,dx\\ \\Longrightarrow\\ \\ln|1+f|=\\ln|\\cos x|+\\text{const}\\ \\Longrightarrow\\ 1+f=C\\cos x.$$\n\nWith $f(0)=0$ we get $C=1$, so\n\n$$f(x)=\\cos x-1.$$\n\n**Evaluate the three pieces.** $f'(x)=-\\sin x$ and $f''(x)=-\\cos x$:\n\n$$f''\\!\\left(\\frac{\\pi}{6}\\right)=-\\frac{\\sqrt3}{2},\\qquad 12f'\\!\\left(-\\frac{\\pi}{6}\\right)=12\\sin\\frac{\\pi}{6}=6,\\qquad f\\!\\left(\\frac{\\pi}{6}\\right)=\\frac{\\sqrt3}{2}-1.$$\n\n**Add.** The two $\\dfrac{\\sqrt3}{2}$ terms cancel, leaving $6-1=5$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q26",

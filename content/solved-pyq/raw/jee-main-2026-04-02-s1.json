@@ -85,22 +85,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "inconsistent-after-det-zero",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the system of equations\n\n$$x+2y+z=5,\\qquad 2x+y+\\alpha z=5,\\qquad 8x+4y+\\beta z=18$$\n\nhas no solution, then $\\dfrac{\\beta}{\\alpha}$ is equal to:",
+   "options": [
+    "$-4$",
+    "$4$",
+    "$8$",
+    "$-8$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A system with no solution must have a zero determinant.** If the coefficient determinant were non-zero the system would have exactly one solution, so start there:\n\n$$\\begin{vmatrix}1&2&1\\\\2&1&\\alpha\\\\8&4&\\beta\\end{vmatrix}=1(\\beta-4\\alpha)-2(2\\beta-8\\alpha)+1(8-8)=12\\alpha-3\\beta.$$\n\nSetting this to zero gives $\\beta=4\\alpha$.\n\n**Check that the equations really do clash.** A zero determinant on its own allows either no solution or infinitely many, so the relation $\\beta=4\\alpha$ has to be tested. With it, the third equation reads\n\n$$8x+4y+4\\alpha z=18.$$\n\nFour times the second equation is\n\n$$8x+4y+4\\alpha z=20.$$\n\nThe left sides are identical and the right sides are $18$ and $20$, so the two equations contradict each other: there is genuinely no solution, for every $\\alpha$.\n\n**Finish.** $\\dfrac{\\beta}{\\alpha}=4$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q04",
@@ -114,22 +119,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "cayley-hamilton-2x2",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A=\\begin{pmatrix}1&2\\\\1&\\alpha\\end{pmatrix}$ and $B=\\begin{pmatrix}3&3\\\\\\beta&2\\end{pmatrix}$ be such that $A^2-4A+I=O$ and $B^2-5B-6I=O$. Consider the two statements\n\n- $(S1)$: $\\big[(B-A)(B+A)\\big]^{T}=\\begin{pmatrix}13&15\\\\7&10\\end{pmatrix}$\n- $(S2)$: $\\det\\big(\\operatorname{adj}(A+B)\\big)=-5$\n\nThen:",
+   "options": [
+    "only $(S1)$ is correct",
+    "only $(S2)$ is correct",
+    "both $(S1)$ and $(S2)$ are correct",
+    "both $(S1)$ and $(S2)$ are wrong"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "only $(S2)$ is correct"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find $\\alpha$ and $\\beta$ from Cayley-Hamilton.** Every $2\\times2$ matrix $M$ satisfies\n\n$$M^2-(\\operatorname{tr}M)M+(\\det M)I=O,$$\n\nso the two given equations are simply statements about the traces and determinants.\n\nFor $A$: comparing with $A^2-4A+I=O$ needs $\\operatorname{tr}A=4$, so $1+\\alpha=4$ and $\\alpha=3$. (The determinant then checks out: $\\det A=3-2=1$.)\n\nFor $B$: comparing with $B^2-5B-6I=O$ needs $\\operatorname{tr}B=5$, which $3+2$ already gives, and $\\det B=-6$, so $6-3\\beta=-6$ and $\\beta=4$.\n\nHence\n\n$$A=\\begin{pmatrix}1&2\\\\1&3\\end{pmatrix},\\qquad B=\\begin{pmatrix}3&3\\\\4&2\\end{pmatrix}.$$\n\n**Test $(S1)$.** Note that $A$ and $B$ do not commute, so $(B-A)(B+A)$ is *not* $B^2-A^2$ — multiply it out honestly:\n\n$$B-A=\\begin{pmatrix}2&1\\\\3&-1\\end{pmatrix},\\qquad B+A=\\begin{pmatrix}4&5\\\\5&5\\end{pmatrix},$$\n\n$$(B-A)(B+A)=\\begin{pmatrix}8+5&10+5\\\\12-5&15-5\\end{pmatrix}=\\begin{pmatrix}13&15\\\\7&10\\end{pmatrix}.$$\n\nThe statement asks about the **transpose** of this, which is $\\begin{pmatrix}13&7\\\\15&10\\end{pmatrix}$ — not the matrix quoted. So $(S1)$ is false.\n\n**Test $(S2)$.** For an $n\\times n$ matrix, $\\det(\\operatorname{adj}M)=(\\det M)^{n-1}$, and here $n=2$, so the adjugate has the same determinant as the matrix itself:\n\n$$\\det(\\operatorname{adj}(A+B))=\\det(A+B)=\\begin{vmatrix}4&5\\\\5&5\\end{vmatrix}=20-25=-5.$$\n\nSo $(S2)$ is true.\n\n**Finish.** Only $(S2)$ is correct.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q05",
@@ -549,22 +559,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $[\\cdot]$ denote the greatest integer function. Then the value of $\\displaystyle\\int_{0}^{3}\\left(\\frac{e^{x}+e^{-x}}{[x]!}\\right)dx$ is:",
+   "options": [
+    "$e^{2}+e^{3}-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}$",
+    "$\\dfrac{1}{2}\\left(e^{2}+e^{3}-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}\\right)$",
+    "$e^{2}+e^{3}-\\dfrac{1}{2e^{2}}-\\dfrac{1}{2e^{3}}$",
+    "$\\dfrac{1}{2}\\left(e^{2}+e^{3}\\right)-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{1}{2}\\left(e^{2}+e^{3}-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find where the integrand changes.** Only $[x]!$ varies in steps:\n\n- on $[0,1)$: $[x]=0$, so $[x]!=0!=1$;\n- on $[1,2)$: $[x]=1$, so $[x]!=1!=1$;\n- on $[2,3)$: $[x]=2$, so $[x]!=2!=2$.\n\nSo the integrand is $e^x+e^{-x}$ on $[0,2]$ and half of it on $[2,3]$.\n\n**Name the antiderivative.** $\\displaystyle\\int\\left(e^x+e^{-x}\\right)dx=e^x-e^{-x}=:F(x)$.\n\n**Add the pieces.**\n\n$$\\int_0^3=\\big[F\\big]_0^1+\\big[F\\big]_1^2+\\frac12\\big[F\\big]_2^3=\\big(F(2)-F(0)\\big)+\\frac12\\big(F(3)-F(2)\\big).$$\n\n**Substitute.** $F(0)=0$, $F(2)=e^2-e^{-2}$, $F(3)=e^3-e^{-3}$:\n\n$$\\left(e^2-e^{-2}\\right)+\\frac12\\left(e^3-e^{-3}-e^2+e^{-2}\\right)=\\frac12\\left(e^2+e^3-\\frac{1}{e^2}-\\frac{1}{e^3}\\right).$$\n\nThe two middle terms collapse neatly because $0!$ and $1!$ are both $1$ — the integrand only really changes once, at $x=2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q20",
@@ -723,11 +738,11 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "inverse-function-identity",
    "format": "numerical",
-   "question": "",
+   "question": "If $\\alpha=\\displaystyle\\int_{0}^{2\\sqrt{3}}\\log_{2}\\left(x^{2}+4\\right)dx+\\int_{2}^{4}\\sqrt{2^{x}-4}\\;dx$, then $\\alpha^{2}$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -735,10 +750,10 @@
     "text": "192"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Notice the two integrands are inverse functions.** Put $f(x)=\\log_2\\left(x^2+4\\right)$ for $x\\ge0$. Solving $y=\\log_2(x^2+4)$ for $x$ gives\n\n$$x=\\sqrt{2^{y}-4}=f^{-1}(y),$$\n\nwhich is exactly the second integrand.\n\n**Check that the limits match.** $f(0)=\\log_2 4=2$ and $f\\left(2\\sqrt3\\right)=\\log_2(12+4)=\\log_2 16=4$. The second integral runs from $2$ to $4$ — precisely from $f(0)$ to $f(2\\sqrt3)$. That is the signal to use the identity.\n\n**Apply the rectangle identity.** For an increasing $f$,\n\n$$\\int_a^b f(x)\\,dx+\\int_{f(a)}^{f(b)}f^{-1}(y)\\,dy=b\\,f(b)-a\\,f(a),$$\n\nbecause the two regions together tile the rectangle from $(0,0)$ to $(b,f(b))$ with the corner rectangle up to $(a,f(a))$ removed.\n\n**Substitute.** With $a=0$, $b=2\\sqrt3$:\n\n$$\\alpha=2\\sqrt3\\cdot4-0\\cdot2=8\\sqrt3.$$\n\n**Finish.** $\\alpha^2=64\\times3=192$.\n\nNeither integral was ever computed — and neither has an elementary antiderivative worth writing out.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q26",

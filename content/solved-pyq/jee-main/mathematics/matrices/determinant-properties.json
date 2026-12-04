@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.matrices",
+ "chapterSlug": "matrices",
+ "chapterFullSlug": "mat-matrices",
+ "chapterName": "Matrices & Determinants",
+ "unit": "Algebra",
+ "subtopic": "mat.matrices.determinant-properties",
+ "subtopicSlug": "determinant-properties",
+ "subtopicName": "Evaluating determinants with their properties",
+ "patterns": [
+  {
+   "id": "characteristic-equation",
+   "name": "Expand det(A - xI) into a cubic and solve it",
+   "approach_note": "The condition det(A - xI) = 0 turns a matrix question into a cubic in x. Build it from the three invariants — trace, sum of principal 2x2 minors and determinant — then hunt for an integer root among the divisors of the constant term and factor the rest.",
+   "count": 1
+  },
+  {
+   "id": "linear-in-one-column",
+   "name": "Sum a determinant by summing one column",
+   "approach_note": "Recognise it when only one row or column depends on the summation index. A determinant is linear in each column separately, so the sum of the determinants is the determinant with that column replaced by the column of sums — the standard results for the sums of n, n squared and n cubed then finish it.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "characteristic-equation",
+   "format": "single",
+   "question": "Let $A=\\begin{pmatrix}1&2&7\\\\4&-2&8\\\\3&8&-7\\end{pmatrix}$ and $\\det(A-\\alpha I)=0$, where $\\alpha$ is a real number. If the largest possible value of $\\alpha$ is $p$, then the circle\n\n$$(x-p)^2+(y-2p)^2=320$$\n\nintersects the co-ordinate axes at",
+   "options": [
+    "$1$ point",
+    "$2$ points",
+    "$3$ points",
+    "$4$ points"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$3$ points"
+   },
+   "answer_source": "official",
+   "solution": "**Build the cubic from the three invariants.** For a $3\\times3$ matrix,\n\n$$\\det(A-\\alpha I)=-\\big(\\alpha^3-(\\operatorname{tr}A)\\alpha^2+(\\text{sum of principal }2\\times2\\text{ minors})\\alpha-\\det A\\big).$$\n\nHere\n\n$$\\operatorname{tr}A=1-2-7=-8,$$\n\n$$\\text{minors}=\\begin{vmatrix}-2&8\\\\8&-7\\end{vmatrix}+\\begin{vmatrix}1&7\\\\3&-7\\end{vmatrix}+\\begin{vmatrix}1&2\\\\4&-2\\end{vmatrix}=-50-28-10=-88,$$\n\n$$\\det A=1(14-64)-2(-28-24)+7(32+6)=-50+104+266=320.$$\n\nSo the equation is\n\n$$\\alpha^3+8\\alpha^2-88\\alpha-320=0.$$\n\n**Find the roots.** Try the divisors of $320$: $\\alpha=8$ gives $512+512-704-320=0$, so $\\alpha-8$ is a factor:\n\n$$(\\alpha-8)(\\alpha^2+16\\alpha+40)=0.$$\n\nThe quadratic gives $\\alpha=-8\\pm2\\sqrt6$, both negative. Hence the largest value is $p=8$.\n\n**Now the circle.** Its centre is $(8,16)$ and its radius is $\\sqrt{320}\\approx17.9$. Since $8^2+16^2=64+256=320$, the centre is at distance exactly $\\sqrt{320}$ from the origin — **the circle passes through the origin**, which is the detail the question is built on.\n\nOn the $x$-axis, $y=0$ gives $(x-8)^2=320-256=64$, so $x=0$ or $x=16$.\n\nOn the $y$-axis, $x=0$ gives $(y-16)^2=320-64=256$, so $y=0$ or $y=32$.\n\n**Finish.** The four crossings are $(0,0),(16,0),(0,0),(0,32)$ — and the origin has been counted twice. There are $\\mathbf{3}$ distinct points.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q03",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "linear-in-one-column",
+   "format": "single",
+   "question": "If $f:\\mathbb{N}\\to\\mathbb{Z}$ is defined by\n\n$$f(n)=\\begin{vmatrix}n&-1&-5\\\\-2n^2&3(2k+1)&2k+1\\\\-3n^3&3k(2k+1)&3k(k+2)+1\\end{vmatrix},\\qquad k\\in\\mathbb{N},$$\n\nand $\\displaystyle\\sum_{n=1}^{k}f(n)=98$, then $k$ is equal to:",
+   "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$3$"
+   },
+   "answer_source": "official",
+   "solution": "**Spot what depends on $n$.** Only the first column does — the other two are built from $k$ alone. A determinant is linear in each column separately, so summing $f(n)$ over $n$ is the same as summing that one column:\n\n$$\\sum_{n=1}^{k}f(n)=\\begin{vmatrix}\\sum n&-1&-5\\\\-2\\sum n^2&3(2k+1)&2k+1\\\\-3\\sum n^3&3k(2k+1)&3k(k+2)+1\\end{vmatrix}.$$\n\nThis is the whole idea: one determinant instead of $k$ of them.\n\n**Test the options.** With four small values offered, substituting is faster than carrying the standard sum formulas symbolically. Take $k=3$, so\n\n$$\\sum n=6,\\qquad \\sum n^2=14,\\qquad \\sum n^3=36,$$\n\nmaking the first column $(6,-28,-108)^T$. The remaining entries are $3(2k+1)=21$, $2k+1=7$, $3k(2k+1)=63$ and $3k(k+2)+1=46$:\n\n$$\\begin{vmatrix}6&-1&-5\\\\-28&21&7\\\\-108&63&46\\end{vmatrix}=6(966-441)+1(-1288+756)-5(-1764+2268).$$\n\n$$=6(525)-532-5(504)=3150-532-2520=98.\\ \\checkmark$$\n\n**Finish.** $k=3$. (The value grows with $k$ — $k=4$ already gives $210$ — so no other option can work.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

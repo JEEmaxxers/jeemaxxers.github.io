@@ -143,22 +143,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "cayley-hamilton-2x2",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let\n\n$$S=\\left\\{A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}:a,b,c,d\\in\\{0,1,2,3,4\\}\\ \\text{and}\\ A^2-4A+3I=O\\right\\}$$\n\nbe a set of $2\\times2$ matrices. Then the number of matrices in $S$, for which the sum of the diagonal elements is equal to $4$, is:",
+   "options": [
+    "$20$",
+    "$17$",
+    "$21$",
+    "$19$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$19$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Turn the matrix equation into a condition on the determinant.** Cayley-Hamilton gives, for every $2\\times2$ matrix,\n\n$$A^2-(\\operatorname{tr}A)A+(\\det A)I=O.$$\n\nWe are counting matrices with $\\operatorname{tr}A=a+d=4$, so for those\n\n$$A^2-4A+(\\det A)I=O.$$\n\nSubtracting this from the given $A^2-4A+3I=O$ leaves $(\\det A-3)I=O$, so the condition is simply\n\n$$a+d=4\\quad\\text{and}\\quad ad-bc=3.$$\n\n**Go through the diagonals.** The pairs $(a,d)$ from $\\{0,1,2,3,4\\}$ with $a+d=4$ are $(0,4),(1,3),(2,2),(3,1),(4,0)$, with products $ad=0,3,4,3,0$. In each case $bc=ad-3$:\n\n- $ad=0$, so $bc=-3$: impossible, since $b,c\\ge0$. **0 matrices.**\n- $ad=3$, so $bc=0$: either $b=0$ (5 choices of $c$) or $c=0$ (5 choices of $b$), with $b=c=0$ counted twice — $5+5-1=9$ pairs. This happens for $(1,3)$ and $(3,1)$: **18 matrices.**\n- $ad=4$, so $bc=1$: within $\\{0,1,2,3,4\\}$ only $b=c=1$ works. This is $(2,2)$: **1 matrix.**\n\n**Finish.** $18+1=\\mathbf{19}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q06",
@@ -172,22 +177,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "adjugate-towers",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A=\\begin{pmatrix}1&1&2\\\\-2&0&1\\\\1&3&5\\end{pmatrix}$. Then the sum of all elements of the matrix\n\n$$\\operatorname{adj}\\!\\Big(\\operatorname{adj}\\big(2(\\operatorname{adj}A)^{-1}\\big)\\Big)$$\n\nis equal to:",
+   "options": [
+    "$3$",
+    "$4$",
+    "$-4$",
+    "$-3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$-3$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Never expand an adjugate here — collapse it.** Three identities do all the work for a $3\\times3$ matrix:\n\n$$\\operatorname{adj}M=(\\det M)M^{-1},\\qquad \\operatorname{adj}(\\operatorname{adj}M)=(\\det M)^{n-2}M=(\\det M)M,\\qquad \\det(kM)=k^3\\det M.$$\n\n**Start with the determinant.**\n\n$$\\det A=1(0-3)-1(-10-1)+2(-6-0)=-3+11-12=-4.$$\n\n**Simplify the inner matrix.** From the first identity, $(\\operatorname{adj}A)^{-1}=\\dfrac{A}{\\det A}=-\\dfrac{A}{4}$, so\n\n$$M:=2(\\operatorname{adj}A)^{-1}=-\\frac{A}{2}.$$\n\n**Apply the double adjugate.** First its determinant:\n\n$$\\det M=\\left(-\\frac12\\right)^{3}\\det A=\\left(-\\frac18\\right)(-4)=\\frac12.$$\n\nThen\n\n$$\\operatorname{adj}(\\operatorname{adj}M)=(\\det M)M=\\frac12\\cdot\\left(-\\frac{A}{2}\\right)=-\\frac{A}{4}.$$\n\n**Finish.** The sum of all entries scales with the matrix, and the entries of $A$ add to\n\n$$1+1+2-2+0+1+1+3+5=12,$$\n\nso the required sum is $-\\dfrac{12}{4}=-3$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q07",
@@ -520,22 +530,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "region-from-inequalities",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The area of the region $\\{(x,y):y\\le\\pi-|x|,\\;y\\le|x\\sin x|,\\;y\\ge0\\}$ is:",
+   "options": [
+    "$1+\\dfrac{\\pi^{2}}{8}$",
+    "$2+\\dfrac{\\pi^{2}}{4}$",
+    "$\\dfrac{\\pi^{2}}{8}-1$",
+    "$4+\\dfrac{\\pi^{2}}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$2+\\dfrac{\\pi^{2}}{4}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Use the symmetry.** Both $\\pi-|x|$ and $|x\\sin x|$ are even functions, so the region is symmetric about the $y$-axis. Work out the right half and double it.\n\n**For $x\\ge0$** the region is $0\\le y\\le\\min\\left(\\pi-x,\\;x\\sin x\\right)$, and it stops at $x=\\pi$ where $\\pi-x$ reaches $0$.\n\n**Find where the two ceilings swap.** They are equal when $\\pi-x=x\\sin x$; at $x=\\dfrac{\\pi}{2}$ both sides equal $\\dfrac{\\pi}{2}$. Testing either side: at $x=0$, $x\\sin x=0<\\pi$, so $x\\sin x$ is the lower one on $\\left[0,\\tfrac\\pi2\\right]$; at $x=\\tfrac{3\\pi}{4}$, $\\pi-x\\approx0.79$ while $x\\sin x\\approx1.67$, so $\\pi-x$ takes over on $\\left[\\tfrac\\pi2,\\pi\\right]$.\n\n**Integrate each stretch.**\n\n$$\\int_0^{\\pi/2}x\\sin x\\,dx=\\Big[\\sin x-x\\cos x\\Big]_0^{\\pi/2}=1,$$\n\n$$\\int_{\\pi/2}^{\\pi}(\\pi-x)\\,dx=\\left[-\\frac{(\\pi-x)^2}{2}\\right]_{\\pi/2}^{\\pi}=\\frac{\\pi^2}{8}.$$\n\n**Double it.** Right half $=1+\\dfrac{\\pi^2}{8}$, so the whole region has area\n\n$$2\\left(1+\\frac{\\pi^2}{8}\\right)=2+\\frac{\\pi^2}{4}.$$\n\nOption (1) is the right half alone — the trap for anyone who forgets to double.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q19",
@@ -549,22 +564,27 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\displaystyle\\int_{-2}^{2}\\left(|\\sin x|+[x\\sin x]\\right)dx=2(3-\\cos 2)+\\beta$, where $[\\cdot]$ is the greatest integer function. Then $\\beta\\sin\\left(\\dfrac{\\beta}{2}\\right)$ equals:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$4$",
+    "$8$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$2$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Fold the interval.** $|\\sin x|$ is even, and $x\\sin x$ is even too (odd times odd), so $[x\\sin x]$ is even. Therefore\n\n$$\\int_{-2}^{2}=2\\int_{0}^{2}.$$\n\n**The smooth part.** On $[0,2]$ we have $2<\\pi$, so $\\sin x\\ge0$ and $|\\sin x|=\\sin x$:\n\n$$2\\int_0^2\\sin x\\,dx=2(1-\\cos 2).$$\n\n**The step part.** On $[0,2]$, $\\dfrac{d}{dx}(x\\sin x)=\\sin x+x\\cos x$, which is still positive at $x=2$ ($0.909-0.832>0$), so $x\\sin x$ increases from $0$ to $2\\sin2\\approx1.82$. It therefore crosses $1$ exactly once, at the $x_0$ with\n\n$$x_0\\sin x_0=1,$$\n\nand $[x\\sin x]=0$ before $x_0$, $1$ after. Hence\n\n$$2\\int_0^2[x\\sin x]\\,dx=2\\left(2-x_0\\right).$$\n\n**Collect.**\n\n$$\\int_{-2}^{2}=2(1-\\cos2)+2(2-x_0)=2(3-\\cos2)-2x_0,$$\n\nso comparing with the given form, $\\beta=-2x_0$.\n\n**Evaluate the required product.** $\\dfrac{\\beta}{2}=-x_0$, so $\\sin\\dfrac{\\beta}{2}=-\\sin x_0=-\\dfrac{1}{x_0}$ using the defining relation. Then\n\n$$\\beta\\sin\\frac{\\beta}{2}=(-2x_0)\\left(-\\frac{1}{x_0}\\right)=2.$$\n\n$x_0$ cannot be found in closed form — and it never has to be, because it cancels.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q20",

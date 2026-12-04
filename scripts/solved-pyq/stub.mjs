@@ -111,8 +111,12 @@ for (const file of files) {
   });
 
   for (const q of paper.questions) {
-    map[`${slug}-q${String(q.no).padStart(2, "0")}`] = q.img?.[0]
-      ? join(DATA, q.img[0]).split("\\").join("/") : null;
+    map[`${slug}-q${String(q.no).padStart(2, "0")}`] = {
+      img: q.img?.[0] ? join(DATA, q.img[0]).split("\\").join("/") : null,
+      key: q.answer,                 // the official key, to check the worked answer against
+      draft: q.solution || "",       // our own earlier working, to be rewritten for publication
+      topic: q.topic, format: FORMAT[q.type] || q.type,
+    };
   }
 
   const doc = {

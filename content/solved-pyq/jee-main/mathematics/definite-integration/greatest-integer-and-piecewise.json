@@ -1,0 +1,131 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.definite-integration",
+ "chapterSlug": "definite-integration",
+ "chapterFullSlug": "mat-definite-integration",
+ "chapterName": "Definite Integration & Area Under Curves",
+ "unit": "Calculus",
+ "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+ "subtopicSlug": "greatest-integer-and-piecewise",
+ "subtopicName": "Greatest-integer and piecewise integrands",
+ "patterns": [
+  {
+   "id": "split-at-the-jumps",
+   "name": "Split the range where the integrand jumps",
+   "approach_note": "A greatest-integer or modulus sign inside the integral means the integrand is constant-by-pieces. Find where it changes value, integrate each piece separately, and add. The work is in locating the breakpoints, not in the integration.",
+   "count": 3
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q19",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 19,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
+   "format": "single",
+   "question": "Let $[\\cdot]$ denote the greatest integer function. Then the value of $\\displaystyle\\int_{0}^{3}\\left(\\frac{e^{x}+e^{-x}}{[x]!}\\right)dx$ is:",
+   "options": [
+    "$e^{2}+e^{3}-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}$",
+    "$\\dfrac{1}{2}\\left(e^{2}+e^{3}-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}\\right)$",
+    "$e^{2}+e^{3}-\\dfrac{1}{2e^{2}}-\\dfrac{1}{2e^{3}}$",
+    "$\\dfrac{1}{2}\\left(e^{2}+e^{3}\\right)-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{1}{2}\\left(e^{2}+e^{3}-\\dfrac{1}{e^{2}}-\\dfrac{1}{e^{3}}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Find where the integrand changes.** Only $[x]!$ varies in steps:\n\n- on $[0,1)$: $[x]=0$, so $[x]!=0!=1$;\n- on $[1,2)$: $[x]=1$, so $[x]!=1!=1$;\n- on $[2,3)$: $[x]=2$, so $[x]!=2!=2$.\n\nSo the integrand is $e^x+e^{-x}$ on $[0,2]$ and half of it on $[2,3]$.\n\n**Name the antiderivative.** $\\displaystyle\\int\\left(e^x+e^{-x}\\right)dx=e^x-e^{-x}=:F(x)$.\n\n**Add the pieces.**\n\n$$\\int_0^3=\\big[F\\big]_0^1+\\big[F\\big]_1^2+\\frac12\\big[F\\big]_2^3=\\big(F(2)-F(0)\\big)+\\frac12\\big(F(3)-F(2)\\big).$$\n\n**Substitute.** $F(0)=0$, $F(2)=e^2-e^{-2}$, $F(3)=e^3-e^{-3}$:\n\n$$\\left(e^2-e^{-2}\\right)+\\frac12\\left(e^3-e^{-3}-e^2+e^{-2}\\right)=\\frac12\\left(e^2+e^3-\\frac{1}{e^2}-\\frac{1}{e^3}\\right).$$\n\nThe two middle terms collapse neatly because $0!$ and $1!$ are both $1$ — the integrand only really changes once, at $x=2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q19",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 19,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
+   "format": "single",
+   "question": "Let $\\displaystyle\\int_{-2}^{2}\\left(|\\sin x|+[x\\sin x]\\right)dx=2(3-\\cos 2)+\\beta$, where $[\\cdot]$ is the greatest integer function. Then $\\beta\\sin\\left(\\dfrac{\\beta}{2}\\right)$ equals:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$4$",
+    "$8$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**Fold the interval.** $|\\sin x|$ is even, and $x\\sin x$ is even too (odd times odd), so $[x\\sin x]$ is even. Therefore\n\n$$\\int_{-2}^{2}=2\\int_{0}^{2}.$$\n\n**The smooth part.** On $[0,2]$ we have $2<\\pi$, so $\\sin x\\ge0$ and $|\\sin x|=\\sin x$:\n\n$$2\\int_0^2\\sin x\\,dx=2(1-\\cos 2).$$\n\n**The step part.** On $[0,2]$, $\\dfrac{d}{dx}(x\\sin x)=\\sin x+x\\cos x$, which is still positive at $x=2$ ($0.909-0.832>0$), so $x\\sin x$ increases from $0$ to $2\\sin2\\approx1.82$. It therefore crosses $1$ exactly once, at the $x_0$ with\n\n$$x_0\\sin x_0=1,$$\n\nand $[x\\sin x]=0$ before $x_0$, $1$ after. Hence\n\n$$2\\int_0^2[x\\sin x]\\,dx=2\\left(2-x_0\\right).$$\n\n**Collect.**\n\n$$\\int_{-2}^{2}=2(1-\\cos2)+2(2-x_0)=2(3-\\cos2)-2x_0,$$\n\nso comparing with the given form, $\\beta=-2x_0$.\n\n**Evaluate the required product.** $\\dfrac{\\beta}{2}=-x_0$, so $\\sin\\dfrac{\\beta}{2}=-\\sin x_0=-\\dfrac{1}{x_0}$ using the defining relation. Then\n\n$$\\beta\\sin\\frac{\\beta}{2}=(-2x_0)\\left(-\\frac{1}{x_0}\\right)=2.$$\n\n$x_0$ cannot be found in closed form — and it never has to be, because it cancels.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q19",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 19,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
+   "format": "single",
+   "question": "Let $f(x)=\\begin{cases}\\dfrac{1}{3}, & x\\le\\dfrac{\\pi}{2}\\\\[2mm]\\dfrac{b(1-\\sin x)}{(\\pi-2x)^{2}}, & x>\\dfrac{\\pi}{2}\\end{cases}$. If $f$ is continuous at $x=\\dfrac{\\pi}{2}$, then the value of $\\displaystyle\\int_{0}^{3b-6}\\left|x^{2}+2x-3\\right|dx$ is:",
+   "options": [
+    "$5$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Make the limit match the value.** Put $x=\\dfrac{\\pi}{2}+h$ with $h\\to0$. Then $\\sin x=\\cos h$ and $\\pi-2x=-2h$, so\n\n$$\\frac{b(1-\\sin x)}{(\\pi-2x)^{2}}=\\frac{b(1-\\cos h)}{4h^{2}}\\longrightarrow\\frac{b}{4}\\cdot\\frac12=\\frac{b}{8},$$\n\nusing $1-\\cos h\\approx\\dfrac{h^{2}}{2}$. Continuity forces $\\dfrac b8=\\dfrac13$, so $b=\\dfrac83$ and the upper limit is\n\n$$3b-6=8-6=2.$$\n\n**Find where the modulus turns over.** $x^{2}+2x-3=(x+3)(x-1)$, which is negative on $[0,1)$ and positive on $(1,2]$. So the integral splits at $x=1$.\n\n**Integrate each piece.**\n\n$$\\int_0^1\\left(3-2x-x^{2}\\right)dx=\\left[3x-x^{2}-\\frac{x^{3}}{3}\\right]_0^1=3-1-\\frac13=\\frac53,$$\n\n$$\\int_1^2\\left(x^{2}+2x-3\\right)dx=\\left[\\frac{x^{3}}{3}+x^{2}-3x\\right]_1^2=\\left(\\frac83-2\\right)-\\left(\\frac13-2\\right)=\\frac73.$$\n\n**Add.** $\\dfrac53+\\dfrac73=4$.\n\nForgetting to split and integrating $x^2+2x-3$ straight through gives $\\dfrac23$ — which is not even an option, a useful warning that the modulus matters.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

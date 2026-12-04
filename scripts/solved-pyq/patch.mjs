@@ -22,7 +22,32 @@ import { join } from "node:path";
 const RAW = "content/solved-pyq/raw";
 const patchPath = process.argv[2];
 if (!patchPath) throw new Error("usage: node scripts/solved-pyq/patch.mjs <patch.json>");
-const patch = JSON.parse(readFileSync(patchPath, "utf8"));
+const raw = JSON.parse(readFileSync(patchPath, "utf8"));
+
+/* A patch may also carry taxonomy additions under _subtopics and _patterns. They are merged, never
+ * overwritten: an existing subtopic name or pattern definition is left as it is, and every addition
+ * is printed so it can be copied into SOLVED-PYQ-REPORT.md. */
+const SUB_FILE = "content/solved-pyq/subtopics.json";
+const PAT_FILE = "content/solved-pyq/patterns.json";
+const { _subtopics = {}, _patterns = {}, ...patch } = raw;
+if (Object.keys(_subtopics).length || Object.keys(_patterns).length) {
+  const subs = JSON.parse(readFileSync(SUB_FILE, "utf8"));
+  const pats = JSON.parse(readFileSync(PAT_FILE, "utf8"));
+  const added = [];
+  for (const [id, name] of Object.entries(_subtopics))
+    if (!subs[id]) { subs[id] = name; added.push(`subtopic ${id} — ${name}`); }
+  for (const [st, list] of Object.entries(_patterns)) {
+    pats[st] = pats[st] || [];
+    for (const p of list)
+      if (!pats[st].some((x) => x.id === p.id)) { pats[st].push(p); added.push(`pattern ${st} / ${p.id} — ${p.name}`); }
+  }
+  writeFileSync(SUB_FILE, JSON.stringify(Object.fromEntries(Object.entries(subs).sort()), null, 1) + "\n");
+  writeFileSync(PAT_FILE, JSON.stringify(Object.fromEntries(Object.entries(pats).sort()), null, 1) + "\n");
+  if (added.length) {
+    console.log(`taxonomy additions (log these in SOLVED-PYQ-REPORT.md):`);
+    for (const a of added) console.log("  + " + a);
+  }
+}
 
 const files = readdirSync(RAW).filter((f) => f.endsWith(".json")).sort();
 const index = new Map();
