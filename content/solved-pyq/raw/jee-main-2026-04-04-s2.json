@@ -1539,11 +1539,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.moment-and-torque-on-a-loop",
+   "pattern_id": "torque-on-a-coil-at-an-angle",
    "format": "numerical",
-   "question": "",
+   "question": "A circular coil of radius $2$ cm and $125$ turns carries a current of $1$ A. The coil is placed in a uniform magnetic field of magnitude $0.4$ T. The axis of the coil makes an angle of $30^\\circ$ with the direction of the magnetic field. The torque acting on the coil is $\\alpha\\times10^{-4}$ N$\\cdot$m. The value of $\\alpha$ is ________. $(\\pi=3.14)$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1551,10 +1551,10 @@
     "text": "314"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Torque formula.**\n\n$$\\vec\\tau=\\vec m\\times\\vec B,\\qquad \\tau=NIAB\\sin\\theta,$$\n\nwhere $\\theta$ is the angle between the coil's **axis** (its normal) and $\\vec B$. The question gives exactly that angle, $\\theta=30^\\circ$, so no conversion is needed.\n\n**Area.**\n\n$$A=\\pi r^{2}=3.14\\times\\left(2\\times10^{-2}\\right)^{2}=1.256\\times10^{-3}\\ \\mathrm{m^2}.$$\n\n**Substitute.**\n\n$$\\tau=125\\times1\\times\\left(1.256\\times10^{-3}\\right)\\times0.4\\times\\sin30^\\circ.$$\n\nStep by step: $125\\times1.256\\times10^{-3}=0.157$; $\\times0.4=0.0628$; $\\times0.5=0.0314$.\n\n$$\\tau=0.0314\\ \\mathrm{N\\,m}=314\\times10^{-4}\\ \\mathrm{N\\,m}\\quad\\Longrightarrow\\quad\\alpha=314.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q50",

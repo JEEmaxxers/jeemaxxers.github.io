@@ -1209,22 +1209,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.moment-and-torque-on-a-loop",
+   "pattern_id": "torque-as-a-cross-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A current carrying circular loop of radius $2$ cm with unit normal $\\hat n=\\dfrac{\\hat k+\\hat i}{\\sqrt2}$ is placed in a magnetic field $\\vec B=B_0\\left(3\\hat i+2\\hat k\\right)$. If $B_0=4\\times10^{-3}$ T and current $I=100\\sqrt2$ A, the torque experienced by the loop is ________ Wb$\\cdot$A. $(\\pi=3.14)$",
+   "options": [
+    "$16\\times10^{-5}\\hat k$",
+    "$5024\\times10^{-7}\\hat k$",
+    "$5024\\times10^{-7}\\hat i$",
+    "$5024\\times10^{-7}\\hat j$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$5024\\times10^{-7}\\hat j$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Magnetic moment of the loop.**\n\n$$\\vec m=IA\\,\\hat n=\\left(100\\sqrt2\\right)\\times\\pi\\left(2\\times10^{-2}\\right)^{2}\\times\\frac{\\hat i+\\hat k}{\\sqrt2}.$$\n\nThe two $\\sqrt2$'s cancel, which is why the question chose that current:\n\n$$\\vec m=100\\times\\left(3.14\\times4\\times10^{-4}\\right)\\left(\\hat i+\\hat k\\right)=0.1256\\left(\\hat i+\\hat k\\right)\\ \\mathrm{A\\,m^2}.$$\n\n**Cross with the field.**\n\n$$\\vec\\tau=\\vec m\\times\\vec B=0.1256\\times4\\times10^{-3}\\left[\\left(\\hat i+\\hat k\\right)\\times\\left(3\\hat i+2\\hat k\\right)\\right].$$\n\nExpanding, with $\\hat i\\times\\hat i=\\hat k\\times\\hat k=0$, $\\hat i\\times\\hat k=-\\hat j$ and $\\hat k\\times\\hat i=\\hat j$:\n\n$$\\left(\\hat i+\\hat k\\right)\\times\\left(3\\hat i+2\\hat k\\right)=2\\left(\\hat i\\times\\hat k\\right)+3\\left(\\hat k\\times\\hat i\\right)=-2\\hat j+3\\hat j=\\hat j.$$\n\n**Collect.**\n\n$$\\vec\\tau=0.1256\\times4\\times10^{-3}\\,\\hat j=5.024\\times10^{-4}\\,\\hat j=5024\\times10^{-7}\\,\\hat j.$$\n\nBoth $\\vec m$ and $\\vec B$ lie in the $x$-$z$ plane, so the torque has to point along $\\hat j$ — a quick way to eliminate three of the four options before doing any arithmetic.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q40",
@@ -1496,11 +1501,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "helical-path-and-pitch",
    "format": "numerical",
-   "question": "",
+   "question": "A $5$ mg particle carrying a charge of $5\\pi\\times10^{-6}$ C is moving with velocity of $\\left(3\\hat i+2\\hat k\\right)\\times10^{-2}$ m/s in a region having magnetic field $\\vec B=0.1\\,\\hat k$ Wb/m$^2$. It moves a distance of $\\alpha$ meter along $\\hat k$ when it completes $5$ revolutions. The value of $\\alpha$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1508,10 +1513,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Split the velocity about the field direction.**\n\n$\\vec B$ is along $\\hat k$, so\n\n$$v_\\parallel=2\\times10^{-2}\\ \\mathrm{m/s}\\ (\\text{along }\\hat k),\\qquad v_\\perp=3\\times10^{-2}\\ \\mathrm{m/s}.$$\n\nThe perpendicular part is bent into a circle; the parallel part feels no force at all and stays constant. The result is a helix, and the advance along $\\hat k$ depends only on $v_\\parallel$.\n\n**Period of one revolution.**\n\n$$T=\\frac{2\\pi m}{qB}=\\frac{2\\pi\\times5\\times10^{-6}}{\\left(5\\pi\\times10^{-6}\\right)\\times0.1}=\\frac{10\\pi\\times10^{-6}}{5\\pi\\times10^{-7}}=20\\ \\mathrm s.$$\n\nNote $T$ does not depend on the speed — that is why only the number of revolutions is given.\n\n**Distance along the field in 5 revolutions.**\n\n$$\\alpha=5\\,v_\\parallel T=5\\times\\left(2\\times10^{-2}\\right)\\times20=2\\ \\mathrm m.$$\n\nThe $3\\times10^{-2}$ component never enters the answer; it only sets the radius of the helix.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q49",

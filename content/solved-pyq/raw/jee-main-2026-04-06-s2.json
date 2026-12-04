@@ -1185,22 +1185,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.field-produced-by-currents",
+   "pattern_id": "field-midway-between-parallel-wires",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A current of $30$ A each flows in opposite directions in two conducting wires, placed parallel to each other at a distance of $8$ cm. The magnetic field at the mid point between the two wires is ________ $\\mu$T.\n\n$\\left(\\dfrac{\\mu_0}{4\\pi}=10^{-7}\\ \\mathrm{N/A^2}\\right)$",
+   "options": [
+    "$30$",
+    "$300$",
+    "$150$",
+    "$0.0$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$300$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Field of one long straight wire.**\n\n$$B=\\frac{\\mu_0 I}{2\\pi d}=\\frac{\\mu_0}{4\\pi}\\cdot\\frac{2I}{d}=10^{-7}\\times\\frac{2\\times30}{0.04}=1.5\\times10^{-4}\\ \\mathrm T,$$\n\ntaking $d=4$ cm $=0.04$ m, the distance from each wire to the midpoint.\n\n**Do they add or cancel?**\n\nThe currents are **antiparallel**. Curling the right hand around each wire, the midpoint sits on opposite sides of the two wires, and with the currents reversed as well the two field directions come out the **same**. So they add:\n\n$$B_{\\text{net}}=2\\times1.5\\times10^{-4}=3\\times10^{-4}\\ \\mathrm T=300\\ \\mu\\mathrm T.$$\n\nHad the currents been in the same direction, the two fields would have been opposite at the midpoint and cancelled to zero — which is what option 4 is there for.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q39",

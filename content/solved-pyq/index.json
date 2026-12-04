@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 381,
+   "count": 391,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 81,
+     "count": 91,
      "units": [
       {
        "name": "General & Mechanics",
@@ -266,6 +266,89 @@
             {
              "id": "dipole-oscillating-in-a-uniform-field",
              "name": "Dipole oscillating in a uniform field",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.magnetic-effects",
+         "slug": "magnetic-effects",
+         "fullSlug": "phy-magnetic-effects",
+         "name": "Magnetic Effects of Current",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "phy.magnetic-effects.force-on-moving-charges",
+           "slug": "force-on-moving-charges",
+           "name": "Magnetic force on moving charges",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "magnitude-of-the-magnetic-force",
+             "name": "Magnitude of the force from a cross product",
+             "count": 1
+            },
+            {
+             "id": "finding-velocity-from-the-lorentz-force",
+             "name": "Finding the velocity from a given Lorentz force",
+             "count": 1
+            },
+            {
+             "id": "force-perpendicular-to-the-field",
+             "name": "Using the force being perpendicular to B to fix an unknown",
+             "count": 1
+            },
+            {
+             "id": "magnetic-force-does-no-work",
+             "name": "Change in kinetic energy when only the electric field does work",
+             "count": 1
+            },
+            {
+             "id": "helical-path-and-pitch",
+             "name": "Pitch of a helical path",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.magnetic-effects.moment-and-torque-on-a-loop",
+           "slug": "moment-and-torque-on-a-loop",
+           "name": "Magnetic moment and torque on a loop",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "magnetic-moment-of-a-flat-spiral-coil",
+             "name": "Magnetic moment of a flat spiral coil",
+             "count": 1
+            },
+            {
+             "id": "torque-on-a-coil-at-an-angle",
+             "name": "Torque on a coil whose axis is tilted to the field",
+             "count": 1
+            },
+            {
+             "id": "torque-as-a-cross-product",
+             "name": "Torque on a loop as a vector cross product",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.magnetic-effects.field-produced-by-currents",
+           "slug": "field-produced-by-currents",
+           "name": "Magnetic field produced by currents",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "field-of-a-bent-wire-with-an-arc",
+             "name": "Field at the centre of a wire bent into an arc",
+             "count": 1
+            },
+            {
+             "id": "field-midway-between-parallel-wires",
+             "name": "Field midway between two parallel wires",
              "count": 1
             }
            ]
@@ -2587,10 +2670,10 @@
   }
  },
  "totals": {
-  "published": 381,
+  "published": 391,
   "held": 2,
-  "notTranscribed": 292,
-  "subtopics": 122,
-  "patterns": 251
+  "notTranscribed": 282,
+  "subtopics": 125,
+  "patterns": 261
  }
 }

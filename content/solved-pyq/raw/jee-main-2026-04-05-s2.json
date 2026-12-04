@@ -1180,22 +1180,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "magnetic-force-does-no-work",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A particle of charge $q$ and mass $m$ is projected from origin with an initial velocity $\\vec v=\\left(\\dfrac{v_0}{\\sqrt2}\\hat x+\\dfrac{v_0}{\\sqrt2}\\hat y\\right)$. There exists a uniform magnetic field $\\vec B=B_0\\hat z$ and a space varying electric field $\\vec E=E_0e^{-\\lambda x}\\hat x$ within the region $0\\le x\\le L$. After travelling a distance such that $x$-coordinate has changed from $x=0$ to $x=L$, the change in the kinetic energy is ________.",
+   "options": [
+    "$\\dfrac{qE_0}{\\lambda}\\left[1-e^{-\\lambda L}\\right]$",
+    "$\\left(\\dfrac{v_0qB_0}{2\\lambda}\\right)\\left[2-e^{-2\\lambda L}\\right]$",
+    "$\\dfrac{qE_0}{\\lambda}\\left[1+e^{-\\lambda L}\\right]$",
+    "$q\\left(\\dfrac{E_0+v_0B_0}{\\lambda}\\right)\\left[1-e^{-\\lambda L/2}\\right]$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{qE_0}{\\lambda}\\left[1-e^{-\\lambda L}\\right]$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The magnetic field can be ignored for energy.**\n\n$\\vec F_B=q(\\vec v\\times\\vec B)$ is perpendicular to $\\vec v$ at every instant, so $\\vec F_B\\cdot d\\vec r=0$ and the magnetic force does **zero** work. The path it produces may be complicated, but it changes no kinetic energy. Any option containing $B_0$ can be discarded on sight.\n\n**Only the electric force does work.**\n\n$\\vec E=E_0e^{-\\lambda x}\\hat x$ points along $x$, so\n\n$$\\Delta K=\\int \\vec F_E\\cdot d\\vec r=q\\int_{0}^{L}E_0e^{-\\lambda x}\\,dx.$$\n\nOnly the $x$-displacement matters, and the question tells us $x$ goes from $0$ to $L$ — we never need the actual trajectory.\n\n**Do the integral.**\n\n$$\\Delta K=qE_0\\left[\\frac{e^{-\\lambda x}}{-\\lambda}\\right]_0^{L}=\\frac{qE_0}{\\lambda}\\left(1-e^{-\\lambda L}\\right).$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q39",

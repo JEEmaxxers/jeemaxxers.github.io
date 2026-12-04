@@ -1347,6 +1347,62 @@
    "approach_note": "Decide first whose frame each stated speed belongs to — \"a person in car B throws a stone with speed $v$\" means $v$ is measured from B. Then convert everything to one frame, keeping consistent units, before subtracting."
   }
  ],
+ "phy.magnetic-effects.field-produced-by-currents": [
+  {
+   "id": "field-of-a-bent-wire-with-an-arc",
+   "name": "Field at the centre of a wire bent into an arc",
+   "approach_note": "Add the pieces separately. An arc of angle $\\theta$ gives $\\dfrac{\\mu_0 I\\theta}{4\\pi r}$ at its centre (so $\\dfrac{\\mu_0I}{4r}$ for a semicircle); a semi-infinite straight wire ending at the foot of the perpendicular gives $\\dfrac{\\mu_0I}{4\\pi r}$; and a straight wire whose **line passes through the point** gives nothing at all. Spotting that last case is usually what separates the two figures."
+  },
+  {
+   "id": "field-midway-between-parallel-wires",
+   "name": "Field midway between two parallel wires",
+   "approach_note": "Each wire gives $B=\\dfrac{\\mu_0I}{2\\pi d}$ at the midpoint. The only decision is whether they add or cancel: **antiparallel** currents give fields in the same direction at the midpoint and add, **parallel** currents give opposite directions and cancel to zero."
+  }
+ ],
+ "phy.magnetic-effects.force-on-moving-charges": [
+  {
+   "id": "magnitude-of-the-magnetic-force",
+   "name": "Magnitude of the force from a cross product",
+   "approach_note": "Write $\\vec F=q(\\vec v\\times\\vec B)$ and evaluate the determinant component by component, then take the magnitude. Nothing is conserved or cancelled here — the marks are purely in doing the $3\\times3$ cross product without a sign slip, so expand it in the same order every time."
+  },
+  {
+   "id": "finding-velocity-from-the-lorentz-force",
+   "name": "Finding the velocity from a given Lorentz force",
+   "approach_note": "Here the force is known and $\\vec v$ is the unknown. Write $\\vec F=q(\\vec E+\\vec v\\times\\vec B)$ with $\\vec v=v_x\\hat i+v_y\\hat j$, expand the cross product symbolically, then match components one at a time. Each component gives one simple linear equation."
+  },
+  {
+   "id": "force-perpendicular-to-the-field",
+   "name": "Using the force being perpendicular to B to fix an unknown",
+   "approach_note": "A magnetic force is always perpendicular to $\\vec B$, so $\\vec F\\cdot\\vec B=0$ and therefore $\\vec a\\cdot\\vec B=0$ too. When the question hides an unknown inside the acceleration, that single dot product gives it immediately — no need for the charge, the mass or the speed."
+  },
+  {
+   "id": "magnetic-force-does-no-work",
+   "name": "Change in kinetic energy when only the electric field does work",
+   "approach_note": "The magnetic force is perpendicular to the velocity, so it does zero work however complicated the path is. The whole change in kinetic energy comes from the electric force: $\\Delta K=q\\int E\\,dx$ along the displacement, and for a field that varies with position that integral is the entire question."
+  },
+  {
+   "id": "helical-path-and-pitch",
+   "name": "Pitch of a helical path",
+   "approach_note": "Split the velocity into a part along $\\vec B$, which is untouched, and a part across it, which goes in a circle of period $T=\\dfrac{2\\pi m}{qB}$. The advance per turn (the pitch) is $v_\\parallel T$, so after $n$ turns the distance along the field is $n\\,v_\\parallel T$."
+  }
+ ],
+ "phy.magnetic-effects.moment-and-torque-on-a-loop": [
+  {
+   "id": "magnetic-moment-of-a-flat-spiral-coil",
+   "name": "Magnetic moment of a flat spiral coil",
+   "approach_note": "Every turn has a different radius, so the moment is $m=I\\sum\\pi r_i^2$ rather than $NI\\pi r^2$. With the radii spread evenly from $r_1$ to $r_2$ the sum of squares averages to $\\dfrac{r_1^2+r_1r_2+r_2^2}{3}$, giving $m=\\dfrac{NI\\pi\\left(r_1^2+r_1r_2+r_2^2\\right)}{3}$. Using the mean radius instead is the trap, and it misses by a few percent."
+  },
+  {
+   "id": "torque-on-a-coil-at-an-angle",
+   "name": "Torque on a coil whose axis is tilted to the field",
+   "approach_note": "Use $\\tau=NIAB\\sin\\theta$ with $\\theta$ the angle between the **coil axis** (its normal) and $\\vec B$. If the question instead gives the angle between the plane of the coil and the field, that angle is the complement, so the sine becomes a cosine."
+  },
+  {
+   "id": "torque-as-a-cross-product",
+   "name": "Torque on a loop as a vector cross product",
+   "approach_note": "Build $\\vec m=NIA\\hat n$ first, keeping the unit normal exactly as given, then take $\\vec\\tau=\\vec m\\times\\vec B$. The direction of the answer is as much of the question as the size, so expand the cross product term by term instead of only computing magnitudes."
+  }
+ ],
  "phy.ray-optics.lenses": [
   {
    "id": "lens-makers-formula",

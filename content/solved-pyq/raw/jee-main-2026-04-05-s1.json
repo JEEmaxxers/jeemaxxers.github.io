@@ -1513,11 +1513,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "force-perpendicular-to-the-field",
    "format": "numerical",
-   "question": "",
+   "question": "The charged particle moving in a uniform magnetic field of $\\left(3\\hat i+2\\hat j\\right)$ T has an acceleration $\\left(4\\hat i-\\dfrac{x}{2}\\hat j\\right)$ m/s$^2$. The value of $x$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1525,10 +1525,10 @@
     "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Use the one property that is always true.**\n\nThe magnetic force $\\vec F=q(\\vec v\\times\\vec B)$ is perpendicular to $\\vec B$ by the definition of a cross product. The only force here is magnetic, so $\\vec a\\parallel\\vec F$ and therefore\n\n$$\\vec a\\cdot\\vec B=0.$$\n\n**Take the dot product.**\n\n$$\\left(4\\hat i-\\frac{x}{2}\\hat j\\right)\\cdot\\left(3\\hat i+2\\hat j\\right)=0,$$\n\n$$12-\\frac{x}{2}\\times2=0,$$\n\n$$12-x=0\\quad\\Longrightarrow\\quad x=12.$$\n\nNeither the charge, the mass nor the velocity is needed — which is the hint that a perpendicularity condition is what the question wants.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q50",

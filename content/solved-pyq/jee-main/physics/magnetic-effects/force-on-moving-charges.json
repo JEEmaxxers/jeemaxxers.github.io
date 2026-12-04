@@ -1,0 +1,207 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.magnetic-effects",
+ "chapterSlug": "magnetic-effects",
+ "chapterFullSlug": "phy-magnetic-effects",
+ "chapterName": "Magnetic Effects of Current",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+ "subtopicSlug": "force-on-moving-charges",
+ "subtopicName": "Magnetic force on moving charges",
+ "patterns": [
+  {
+   "id": "magnitude-of-the-magnetic-force",
+   "name": "Magnitude of the force from a cross product",
+   "approach_note": "Write $\\vec F=q(\\vec v\\times\\vec B)$ and evaluate the determinant component by component, then take the magnitude. Nothing is conserved or cancelled here — the marks are purely in doing the $3\\times3$ cross product without a sign slip, so expand it in the same order every time.",
+   "count": 1
+  },
+  {
+   "id": "finding-velocity-from-the-lorentz-force",
+   "name": "Finding the velocity from a given Lorentz force",
+   "approach_note": "Here the force is known and $\\vec v$ is the unknown. Write $\\vec F=q(\\vec E+\\vec v\\times\\vec B)$ with $\\vec v=v_x\\hat i+v_y\\hat j$, expand the cross product symbolically, then match components one at a time. Each component gives one simple linear equation.",
+   "count": 1
+  },
+  {
+   "id": "force-perpendicular-to-the-field",
+   "name": "Using the force being perpendicular to B to fix an unknown",
+   "approach_note": "A magnetic force is always perpendicular to $\\vec B$, so $\\vec F\\cdot\\vec B=0$ and therefore $\\vec a\\cdot\\vec B=0$ too. When the question hides an unknown inside the acceleration, that single dot product gives it immediately — no need for the charge, the mass or the speed.",
+   "count": 1
+  },
+  {
+   "id": "magnetic-force-does-no-work",
+   "name": "Change in kinetic energy when only the electric field does work",
+   "approach_note": "The magnetic force is perpendicular to the velocity, so it does zero work however complicated the path is. The whole change in kinetic energy comes from the electric force: $\\Delta K=q\\int E\\,dx$ along the displacement, and for a field that varies with position that integral is the entire question.",
+   "count": 1
+  },
+  {
+   "id": "helical-path-and-pitch",
+   "name": "Pitch of a helical path",
+   "approach_note": "Split the velocity into a part along $\\vec B$, which is untouched, and a part across it, which goes in a circle of period $T=\\dfrac{2\\pi m}{qB}$. The advance per turn (the pitch) is $v_\\parallel T$, so after $n$ turns the distance along the field is $n\\,v_\\parallel T$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "finding-velocity-from-the-lorentz-force",
+   "format": "single",
+   "question": "A particle having charge $10^{-9}$ C moving in $x$-$y$ plane in fields of $0.4\\,\\hat j$ N/C and $4\\times10^{-3}\\,\\hat k$ T experiences a force of $\\left(4\\hat i+2\\hat j\\right)\\times10^{-10}$ N. The velocity of the particle at that instant is ________ m/s.",
+   "options": [
+    "$50\\hat i+100\\hat j$",
+    "$100\\hat i+50\\hat j$",
+    "$-50\\hat i+100\\hat j$",
+    "$50\\hat i-100\\hat j$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$50\\hat i+100\\hat j$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the Lorentz force with an unknown velocity.**\n\nThe motion is in the $x$-$y$ plane, so $\\vec v=v_x\\hat i+v_y\\hat j$, and\n\n$$\\vec F=q\\left(\\vec E+\\vec v\\times\\vec B\\right),\\qquad \\vec E=0.4\\hat j,\\quad \\vec B=4\\times10^{-3}\\hat k.$$\n\n**Expand the cross product.**\n\nUsing $\\hat i\\times\\hat k=-\\hat j$ and $\\hat j\\times\\hat k=\\hat i$,\n\n$$\\vec v\\times\\vec B=4\\times10^{-3}\\left(v_x(\\hat i\\times\\hat k)+v_y(\\hat j\\times\\hat k)\\right)=4\\times10^{-3}\\left(v_y\\hat i-v_x\\hat j\\right).$$\n\nSo\n\n$$\\vec F=10^{-9}\\Big[\\left(4\\times10^{-3}v_y\\right)\\hat i+\\left(0.4-4\\times10^{-3}v_x\\right)\\hat j\\Big].$$\n\n**Match components.**\n\n$\\hat i$: $\\;10^{-9}\\times4\\times10^{-3}v_y=4\\times10^{-10}\\Rightarrow 4\\times10^{-12}v_y=4\\times10^{-10}\\Rightarrow v_y=100$.\n\n$\\hat j$: $\\;10^{-9}\\left(0.4-4\\times10^{-3}v_x\\right)=2\\times10^{-10}\\Rightarrow 0.4-4\\times10^{-3}v_x=0.2\\Rightarrow v_x=50$.\n\n$$\\vec v=50\\hat i+100\\hat j\\ \\mathrm{m/s}.$$\n\nNotice the electric field only enters the $\\hat j$ equation — without it, $v_x$ would have come out negative.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "magnitude-of-the-magnetic-force",
+   "format": "numerical",
+   "question": "$1\\ \\mu C$ charge moving with velocity $\\vec v=\\left(\\hat i-2\\hat j+3\\hat k\\right)$ m/s in the region of magnetic field $\\vec B=\\left(2\\hat i+3\\hat j-5\\hat k\\right)$ T. The magnitude of force acting on it is $\\sqrt{\\alpha}\\times10^{-6}$ N. The value of $\\alpha$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 171,
+    "text": "171"
+   },
+   "answer_source": "official",
+   "solution": "**Take the cross product.**\n\n$$\\vec v\\times\\vec B=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\[2pt]1&-2&3\\\\[2pt]2&3&-5\\end{vmatrix}$$\n\n$\\hat i$ component: $(-2)(-5)-(3)(3)=10-9=1$.\n\n$\\hat j$ component: $-\\big[(1)(-5)-(3)(2)\\big]=-(-5-6)=11$.\n\n$\\hat k$ component: $(1)(3)-(-2)(2)=3+4=7$.\n\n$$\\vec v\\times\\vec B=\\hat i+11\\hat j+7\\hat k.$$\n\n**Magnitude.**\n\n$$\\left|\\vec v\\times\\vec B\\right|=\\sqrt{1^2+11^2+7^2}=\\sqrt{1+121+49}=\\sqrt{171}.$$\n\n**Force.**\n\n$$F=q\\left|\\vec v\\times\\vec B\\right|=10^{-6}\\sqrt{171}=\\sqrt{171}\\times10^{-6}\\ \\mathrm N.$$\n\nComparing with $\\sqrt\\alpha\\times10^{-6}$:\n\n$$\\alpha=171.$$\n\nThe usual slip is the middle term — remember the $\\hat j$ cofactor carries an extra minus sign, which here turns $-11$ into $+11$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q38",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "magnetic-force-does-no-work",
+   "format": "single",
+   "question": "A particle of charge $q$ and mass $m$ is projected from origin with an initial velocity $\\vec v=\\left(\\dfrac{v_0}{\\sqrt2}\\hat x+\\dfrac{v_0}{\\sqrt2}\\hat y\\right)$. There exists a uniform magnetic field $\\vec B=B_0\\hat z$ and a space varying electric field $\\vec E=E_0e^{-\\lambda x}\\hat x$ within the region $0\\le x\\le L$. After travelling a distance such that $x$-coordinate has changed from $x=0$ to $x=L$, the change in the kinetic energy is ________.",
+   "options": [
+    "$\\dfrac{qE_0}{\\lambda}\\left[1-e^{-\\lambda L}\\right]$",
+    "$\\left(\\dfrac{v_0qB_0}{2\\lambda}\\right)\\left[2-e^{-2\\lambda L}\\right]$",
+    "$\\dfrac{qE_0}{\\lambda}\\left[1+e^{-\\lambda L}\\right]$",
+    "$q\\left(\\dfrac{E_0+v_0B_0}{\\lambda}\\right)\\left[1-e^{-\\lambda L/2}\\right]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{qE_0}{\\lambda}\\left[1-e^{-\\lambda L}\\right]$"
+   },
+   "answer_source": "official",
+   "solution": "**The magnetic field can be ignored for energy.**\n\n$\\vec F_B=q(\\vec v\\times\\vec B)$ is perpendicular to $\\vec v$ at every instant, so $\\vec F_B\\cdot d\\vec r=0$ and the magnetic force does **zero** work. The path it produces may be complicated, but it changes no kinetic energy. Any option containing $B_0$ can be discarded on sight.\n\n**Only the electric force does work.**\n\n$\\vec E=E_0e^{-\\lambda x}\\hat x$ points along $x$, so\n\n$$\\Delta K=\\int \\vec F_E\\cdot d\\vec r=q\\int_{0}^{L}E_0e^{-\\lambda x}\\,dx.$$\n\nOnly the $x$-displacement matters, and the question tells us $x$ goes from $0$ to $L$ — we never need the actual trajectory.\n\n**Do the integral.**\n\n$$\\Delta K=qE_0\\left[\\frac{e^{-\\lambda x}}{-\\lambda}\\right]_0^{L}=\\frac{qE_0}{\\lambda}\\left(1-e^{-\\lambda L}\\right).$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "force-perpendicular-to-the-field",
+   "format": "numerical",
+   "question": "The charged particle moving in a uniform magnetic field of $\\left(3\\hat i+2\\hat j\\right)$ T has an acceleration $\\left(4\\hat i-\\dfrac{x}{2}\\hat j\\right)$ m/s$^2$. The value of $x$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 12,
+    "text": "12"
+   },
+   "answer_source": "official",
+   "solution": "**Use the one property that is always true.**\n\nThe magnetic force $\\vec F=q(\\vec v\\times\\vec B)$ is perpendicular to $\\vec B$ by the definition of a cross product. The only force here is magnetic, so $\\vec a\\parallel\\vec F$ and therefore\n\n$$\\vec a\\cdot\\vec B=0.$$\n\n**Take the dot product.**\n\n$$\\left(4\\hat i-\\frac{x}{2}\\hat j\\right)\\cdot\\left(3\\hat i+2\\hat j\\right)=0,$$\n\n$$12-\\frac{x}{2}\\times2=0,$$\n\n$$12-x=0\\quad\\Longrightarrow\\quad x=12.$$\n\nNeither the charge, the mass nor the velocity is needed — which is the hint that a perpendicularity condition is what the question wants.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "helical-path-and-pitch",
+   "format": "numerical",
+   "question": "A $5$ mg particle carrying a charge of $5\\pi\\times10^{-6}$ C is moving with velocity of $\\left(3\\hat i+2\\hat k\\right)\\times10^{-2}$ m/s in a region having magnetic field $\\vec B=0.1\\,\\hat k$ Wb/m$^2$. It moves a distance of $\\alpha$ meter along $\\hat k$ when it completes $5$ revolutions. The value of $\\alpha$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Split the velocity about the field direction.**\n\n$\\vec B$ is along $\\hat k$, so\n\n$$v_\\parallel=2\\times10^{-2}\\ \\mathrm{m/s}\\ (\\text{along }\\hat k),\\qquad v_\\perp=3\\times10^{-2}\\ \\mathrm{m/s}.$$\n\nThe perpendicular part is bent into a circle; the parallel part feels no force at all and stays constant. The result is a helix, and the advance along $\\hat k$ depends only on $v_\\parallel$.\n\n**Period of one revolution.**\n\n$$T=\\frac{2\\pi m}{qB}=\\frac{2\\pi\\times5\\times10^{-6}}{\\left(5\\pi\\times10^{-6}\\right)\\times0.1}=\\frac{10\\pi\\times10^{-6}}{5\\pi\\times10^{-7}}=20\\ \\mathrm s.$$\n\nNote $T$ does not depend on the speed — that is why only the number of revolutions is given.\n\n**Distance along the field in 5 revolutions.**\n\n$$\\alpha=5\\,v_\\parallel T=5\\times\\left(2\\times10^{-2}\\right)\\times20=2\\ \\mathrm m.$$\n\nThe $3\\times10^{-2}$ component never enters the answer; it only sets the radius of the helix.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

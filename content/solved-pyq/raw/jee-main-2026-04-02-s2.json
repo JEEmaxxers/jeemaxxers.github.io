@@ -894,22 +894,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "finding-velocity-from-the-lorentz-force",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A particle having charge $10^{-9}$ C moving in $x$-$y$ plane in fields of $0.4\\,\\hat j$ N/C and $4\\times10^{-3}\\,\\hat k$ T experiences a force of $\\left(4\\hat i+2\\hat j\\right)\\times10^{-10}$ N. The velocity of the particle at that instant is ________ m/s.",
+   "options": [
+    "$50\\hat i+100\\hat j$",
+    "$100\\hat i+50\\hat j$",
+    "$-50\\hat i+100\\hat j$",
+    "$50\\hat i-100\\hat j$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$50\\hat i+100\\hat j$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the Lorentz force with an unknown velocity.**\n\nThe motion is in the $x$-$y$ plane, so $\\vec v=v_x\\hat i+v_y\\hat j$, and\n\n$$\\vec F=q\\left(\\vec E+\\vec v\\times\\vec B\\right),\\qquad \\vec E=0.4\\hat j,\\quad \\vec B=4\\times10^{-3}\\hat k.$$\n\n**Expand the cross product.**\n\nUsing $\\hat i\\times\\hat k=-\\hat j$ and $\\hat j\\times\\hat k=\\hat i$,\n\n$$\\vec v\\times\\vec B=4\\times10^{-3}\\left(v_x(\\hat i\\times\\hat k)+v_y(\\hat j\\times\\hat k)\\right)=4\\times10^{-3}\\left(v_y\\hat i-v_x\\hat j\\right).$$\n\nSo\n\n$$\\vec F=10^{-9}\\Big[\\left(4\\times10^{-3}v_y\\right)\\hat i+\\left(0.4-4\\times10^{-3}v_x\\right)\\hat j\\Big].$$\n\n**Match components.**\n\n$\\hat i$: $\\;10^{-9}\\times4\\times10^{-3}v_y=4\\times10^{-10}\\Rightarrow 4\\times10^{-12}v_y=4\\times10^{-10}\\Rightarrow v_y=100$.\n\n$\\hat j$: $\\;10^{-9}\\left(0.4-4\\times10^{-3}v_x\\right)=2\\times10^{-10}\\Rightarrow 0.4-4\\times10^{-3}v_x=0.2\\Rightarrow v_x=50$.\n\n$$\\vec v=50\\hat i+100\\hat j\\ \\mathrm{m/s}.$$\n\nNotice the electric field only enters the $\\hat j$ equation — without it, $v_x$ would have come out negative.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q30",
