@@ -566,6 +566,57 @@
    "approach_note": "Carius estimation always reduces to one line: the whole of the element sits in the weighed precipitate, so take its mass fraction in the precipitate ($\\mathrm{S}$ in $\\mathrm{BaSO_4}$, $\\mathrm{Br}$ in $\\mathrm{AgBr}$), multiply by the precipitate mass, and divide by the mass of organic compound taken. If an empirical formula is wanted, convert every percentage to moles and scale to the smallest."
   }
  ],
+ "che.redox-electrochem.cell-potential-and-nernst": [
+  {
+   "id": "identifying-the-spontaneous-cell-reaction",
+   "name": "Identifying the spontaneous cell reaction",
+   "approach_note": "The half cell with the **higher** standard reduction potential is the cathode; reverse the other one for the anode. Then $E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}$, always with both values as *reduction* potentials and never multiplied by stoichiometric coefficients — potential is intensive."
+  },
+  {
+   "id": "nernst-equation-for-an-unknown-concentration",
+   "name": "Nernst equation for an unknown concentration",
+   "approach_note": "Write $E=E^\\circ-\\dfrac{0.059}{n}\\log Q$ with $Q$ built from the **balanced overall** reaction, then solve for whatever is unknown. Take care with the exponent in $Q$: a species with coefficient $2$ gives $\\log$ of a square, which pulls a factor of $2$ out and often cancels the $n$."
+  },
+  {
+   "id": "combining-half-cell-potentials-through-free-energy",
+   "name": "Combining half-cell potentials through free energy",
+   "approach_note": "Potentials are **not** additive, but $\\Delta G^\\circ=-nFE^\\circ$ is. Convert each half reaction to $\\Delta G^\\circ$, add or subtract them as the reactions require, then convert back using the $n$ of the target half reaction. This is the only safe way to get $E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}$ from $E^\\circ_{\\mathrm{Fe^{2+}/Fe}}$ and $E^\\circ_{\\mathrm{Fe^{3+}/Fe}}$."
+  },
+  {
+   "id": "electrical-work-from-a-cell",
+   "name": "Electrical work from a cell",
+   "approach_note": "The maximum work a cell can do is $w=nFE_{\\text{cell}}$, the charge moved multiplied by the potential it falls through. Apply any stated efficiency to that, and then set the result equal to whatever the work is being spent on — for compression against a constant pressure, $w=P\\,\\Delta V$."
+  },
+  {
+   "id": "reading-nernst-statements-and-graphs",
+   "name": "Reading Nernst statements and graphs",
+   "approach_note": "Rearranged, the Nernst equation reads $\\dfrac{E-E^\\circ}{RT/F}=-\\dfrac{2.303}{n}\\log_{10}Q$, a straight line through the origin whose slope is proportional to $1/n$. Statements about such plots are usually fine; the one to watch is any claim about work, which is charge **times** potential, never a ratio."
+  }
+ ],
+ "che.redox-electrochem.conductance-and-kohlrausch": [
+  {
+   "id": "concentration-from-conductance-measurements",
+   "name": "Concentration from conductance measurements",
+   "approach_note": "Chain the three definitions: $\\kappa=G\\times\\text{cell constant}$, then $\\Lambda_m=\\dfrac{1000\\,\\kappa}{C}$ gives $C$ in $\\mathrm{mol\\,L^{-1}}$. To turn that into a $w/w$ percentage use the density to find the mass of one litre of solution, and compare the mass of solute in it."
+  },
+  {
+   "id": "solubility-product-from-limiting-conductivity",
+   "name": "Solubility product from limiting conductivity",
+   "approach_note": "Build $\\Lambda^\\circ_m$ of the sparingly soluble salt from Kohlrausch's law using salts you do have data for, cancelling the spectator ions. Then the saturated solution's concentration is $S=\\dfrac{1000\\,\\kappa}{\\Lambda_m}$, and $K_{sp}$ follows from the ion product — $S^2$ for a 1:1 salt."
+  }
+ ],
+ "che.redox-electrochem.redox-titrations-and-equivalents": [
+  {
+   "id": "electrons-needed-to-oxidise-a-mixture",
+   "name": "Electrons needed to oxidise a mixture",
+   "approach_note": "Go species by species and count how many electrons each mole can **give up**: an ion already in its highest oxidation state gives none. Add them all, then divide by the electrons one mole of the oxidant accepts — $5$ for $\\mathrm{MnO_4^-}$ in acid. Working in electrons rather than in equivalents keeps the bookkeeping visible."
+  },
+  {
+   "id": "two-stage-redox-titration",
+   "name": "Two-stage redox titration",
+   "approach_note": "Electrons are conserved through the whole chain. Count the electrons the first oxidant takes, note that the same number were given up by the iodide, and carry them into the thiosulphate step where $2\\,\\mathrm{S_2O_3^{2-}}$ consume one $\\mathrm{I_2}$, i.e. one mole of thiosulphate per electron. Which product the oxidant goes to — and so how many electrons it takes — depends on the medium."
+  }
+ ],
  "che.solutions.concentration-and-raoults-law": [
   {
    "id": "mole-fraction-from-a-weight-percentage",

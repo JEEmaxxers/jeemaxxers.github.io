@@ -1815,22 +1815,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.conductance-and-kohlrausch",
+   "pattern_id": "solubility-product-from-limiting-conductivity",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following data.\n\n| Electrolyte | $\\Lambda^\\circ_m\\ (\\mathrm{S\\,cm^2\\,mol^{-1}})$ |\n|---|---|\n| $\\mathrm{BaCl_2}$ | $x_1$ |\n| $\\mathrm{H_2SO_4}$ | $x_2$ |\n| $\\mathrm{HCl}$ | $x_3$ |\n\n$\\mathrm{BaSO_4}$ is sparingly soluble in water. If the conductivity of the saturated $\\mathrm{BaSO_4}$ solution is $x\\ \\mathrm{S\\,cm^{-1}}$ then the solubility product of $\\mathrm{BaSO_4}$ can be given as\n\n(Here $\\Lambda_m=\\Lambda^\\circ_m$)",
+   "options": [
+    "$\\dfrac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}$",
+    "$\\dfrac{x^{2}}{\\left(x_1+x_2-2x_3\\right)^{2}}$",
+    "$\\dfrac{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}{10^{6}x^{2}}$",
+    "$\\dfrac{x^{2}}{\\left(x_1+x_2+2x_3\\right)^{2}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Build $\\Lambda^\\circ_m(\\mathrm{BaSO_4})$ by Kohlrausch's law.**\n\nLimiting molar conductivities are sums of independent ion contributions, so combine the three given salts to cancel the ions we do not want:\n\n$$\\Lambda^\\circ(\\mathrm{BaCl_2})+\\Lambda^\\circ(\\mathrm{H_2SO_4})-2\\Lambda^\\circ(\\mathrm{HCl})$$\n\n$$=\\left[\\lambda_{\\mathrm{Ba^{2+}}}+2\\lambda_{\\mathrm{Cl^-}}\\right]+\\left[2\\lambda_{\\mathrm{H^+}}+\\lambda_{\\mathrm{SO_4^{2-}}}\\right]-2\\left[\\lambda_{\\mathrm{H^+}}+\\lambda_{\\mathrm{Cl^-}}\\right]$$\n\n$$=\\lambda_{\\mathrm{Ba^{2+}}}+\\lambda_{\\mathrm{SO_4^{2-}}}=\\Lambda^\\circ_m(\\mathrm{BaSO_4})=x_1+x_2-2x_3.$$\n\n**Solubility from the conductivity.**\n\nIn general $\\Lambda_m=\\alpha\\Lambda^\\circ_m$, and\n\n$$\\Lambda_m=\\frac{1000\\,\\kappa}{S}\\quad\\Longrightarrow\\quad S=\\frac{1000\\,x}{\\alpha\\left(x_1+x_2-2x_3\\right)}\\ \\mathrm{mol\\,L^{-1}}.$$\n\nThe factor $1000$ is the usual $\\mathrm{cm^3\\to L}$ conversion; squaring it is where the $10^{6}$ in the answer comes from.\n\n**Solubility product.**\n\n$\\mathrm{BaSO_4}$ is a $1{:}1$ salt, so $[\\mathrm{Ba^{2+}}]=[\\mathrm{SO_4^{2-}}]=S$ and\n\n$$K_{sp}=S^{2}=\\frac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}.$$\n\nThe question's note that $\\Lambda_m=\\Lambda^\\circ_m$ means $\\alpha=1$ for this saturated solution, so the factor is harmless — but the option is written in the general form, and the $10^{6}$ is what separates it from option 2.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q59",

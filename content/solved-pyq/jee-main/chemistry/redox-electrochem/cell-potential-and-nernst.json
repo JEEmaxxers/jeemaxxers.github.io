@@ -1,0 +1,251 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.redox-electrochem",
+ "chapterSlug": "redox-electrochem",
+ "chapterFullSlug": "che-redox-electrochem",
+ "chapterName": "Redox Reactions & Electrochemistry",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+ "subtopicSlug": "cell-potential-and-nernst",
+ "subtopicName": "Cell potential and the Nernst equation",
+ "patterns": [
+  {
+   "id": "identifying-the-spontaneous-cell-reaction",
+   "name": "Identifying the spontaneous cell reaction",
+   "approach_note": "The half cell with the **higher** standard reduction potential is the cathode; reverse the other one for the anode. Then $E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}$, always with both values as *reduction* potentials and never multiplied by stoichiometric coefficients — potential is intensive.",
+   "count": 1
+  },
+  {
+   "id": "nernst-equation-for-an-unknown-concentration",
+   "name": "Nernst equation for an unknown concentration",
+   "approach_note": "Write $E=E^\\circ-\\dfrac{0.059}{n}\\log Q$ with $Q$ built from the **balanced overall** reaction, then solve for whatever is unknown. Take care with the exponent in $Q$: a species with coefficient $2$ gives $\\log$ of a square, which pulls a factor of $2$ out and often cancels the $n$.",
+   "count": 2
+  },
+  {
+   "id": "combining-half-cell-potentials-through-free-energy",
+   "name": "Combining half-cell potentials through free energy",
+   "approach_note": "Potentials are **not** additive, but $\\Delta G^\\circ=-nFE^\\circ$ is. Convert each half reaction to $\\Delta G^\\circ$, add or subtract them as the reactions require, then convert back using the $n$ of the target half reaction. This is the only safe way to get $E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}$ from $E^\\circ_{\\mathrm{Fe^{2+}/Fe}}$ and $E^\\circ_{\\mathrm{Fe^{3+}/Fe}}$.",
+   "count": 1
+  },
+  {
+   "id": "electrical-work-from-a-cell",
+   "name": "Electrical work from a cell",
+   "approach_note": "The maximum work a cell can do is $w=nFE_{\\text{cell}}$, the charge moved multiplied by the potential it falls through. Apply any stated efficiency to that, and then set the result equal to whatever the work is being spent on — for compression against a constant pressure, $w=P\\,\\Delta V$.",
+   "count": 1
+  },
+  {
+   "id": "reading-nernst-statements-and-graphs",
+   "name": "Reading Nernst statements and graphs",
+   "approach_note": "Rearranged, the Nernst equation reads $\\dfrac{E-E^\\circ}{RT/F}=-\\dfrac{2.303}{n}\\log_{10}Q$, a straight line through the origin whose slope is proportional to $1/n$. Statements about such plots are usually fine; the one to watch is any claim about work, which is charge **times** potential, never a ratio.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 6,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "identifying-the-spontaneous-cell-reaction",
+   "format": "single",
+   "question": "An electrochemical cell is constructed using half cells in the direction of spontaneous change\n\n$$\\mathrm{Fe(OH)_2(s)+2e^-\\rightarrow Fe(s)+2OH^-(aq)}\\qquad E^\\circ=-0.88\\ \\mathrm V$$\n\nand\n\n$$\\mathrm{AgBr(s)+e^-\\rightarrow Ag(s)+Br^-(aq)}\\qquad E^\\circ=+0.07\\ \\mathrm V$$\n\nWhich of the following option is **correct**?",
+   "options": [
+    "Overall reaction $\\mathrm{Fe(s)+2OH^-(aq)+2AgBr(s)\\rightleftharpoons Fe(OH)_2(s)+2Ag(s)+2Br^-(aq)}$",
+    "$E^\\circ_{\\text{cell}}=-0.95$ V",
+    "Fe is reduced in the electrochemical cell",
+    "$E^\\circ_{\\text{cell}}$ is an extensive property"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Overall reaction $\\mathrm{Fe(s)+2OH^-(aq)+2AgBr(s)\\rightleftharpoons Fe(OH)_2(s)+2Ag(s)+2Br^-(aq)}$"
+   },
+   "answer_source": "official",
+   "solution": "**Which half cell is the cathode?**\n\nThe one with the **higher** standard reduction potential is reduced:\n\n$$E^\\circ(\\mathrm{AgBr/Ag})=+0.07\\ \\mathrm V>E^\\circ(\\mathrm{Fe(OH)_2/Fe})=-0.88\\ \\mathrm V.$$\n\nSo silver bromide is reduced at the cathode and iron is oxidised at the anode.\n\n**The two half reactions as they actually run.**\n\nCathode (as written, doubled so the electrons match):\n\n$$\\mathrm{2AgBr(s)+2e^-\\rightarrow2Ag(s)+2Br^-(aq)}$$\n\nAnode (the iron half cell reversed):\n\n$$\\mathrm{Fe(s)+2OH^-(aq)\\rightarrow Fe(OH)_2(s)+2e^-}$$\n\n**Add them.**\n\n$$\\mathrm{Fe(s)+2OH^-(aq)+2AgBr(s)\\rightleftharpoons Fe(OH)_2(s)+2Ag(s)+2Br^-(aq)}$$\n\nThis is exactly option 1 — **correct**.\n\n**Why the others are wrong.**\n\n*Option 2:* $E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}=0.07-(-0.88)=+0.95$ V, positive as a spontaneous cell must be — not $-0.95$ V.\n\n*Option 3:* Iron goes from $0$ to $+2$; it is **oxidised**, and it is the anode.\n\n*Option 4:* Potential is an **intensive** property. Doubling the half reaction doubles $\\Delta G^\\circ$ and $n$ together, so $E^\\circ=-\\Delta G^\\circ/nF$ is unchanged — which is why the cathode value was not multiplied by $2$ above.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "electrical-work-from-a-cell",
+   "format": "numerical",
+   "question": "Consider the following two half-cell reactions along with the standard reduction potential given:\n\n$$\\mathrm{CO_2+6H^++6e^-\\longrightarrow CH_3OH+H_2O}\\qquad E^\\circ_{\\text{red}}=0.02\\ \\mathrm V$$\n\n$$\\tfrac12\\mathrm{O_2+2H^++2e^-\\longrightarrow H_2O}\\qquad E^\\circ_{\\text{red}}=1.23\\ \\mathrm V$$\n\nA fuel cell was set up using the above two reactions such that the cell operates under the standard condition of $1$ bar pressure and $298$ K temperature. The fuel cell works with $80\\%$ efficiency. If the work derived from the cell using $1$ mol of $\\mathrm{CH_3OH}$ is used to compress an ideal gas isothermally against a constant pressure of $1$ kPa, then the change in the volume of the gas, $\\Delta V=$ ________ $\\mathrm{m^3}$. (nearest integer)\n\nGiven: $F=96500\\ \\mathrm{C\\,mol^{-1}}$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 560,
+    "text": "560"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the fuel cell.**\n\nMethanol is the fuel, so it is **oxidised** at the anode — the first half reaction run backwards. Oxygen is reduced at the cathode.\n\n$$E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}=1.23-0.02=1.21\\ \\mathrm V.$$\n\n**Electrons per mole of methanol.**\n\nThe methanol half reaction involves $6$ electrons, so $n=6$ for one mole of $\\mathrm{CH_3OH}$.\n\n**Maximum work.**\n\n$$w_{\\max}=nFE^\\circ_{\\text{cell}}=6\\times96500\\times1.21.$$\n\nStep by step: $6\\times96500=579000$; $579000\\times1.21=700590$ J.\n\n**Apply the efficiency.**\n\n$$w=0.80\\times700590=560472\\ \\mathrm J.$$\n\n**Spend it on compression.**\n\nAgainst a constant external pressure, $w=P\\,\\Delta V$ with $P=1\\ \\mathrm{kPa}=1000\\ \\mathrm{Pa}$:\n\n$$\\Delta V=\\frac{560472}{1000}=560.5\\ \\mathrm{m^3}\\approx560\\ \\mathrm{m^3}.$$\n\nThe volume is enormous because the opposing pressure is a hundredth of an atmosphere — the arithmetic is right even though the number looks implausible for a laboratory.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "nernst-equation-for-an-unknown-concentration",
+   "format": "numerical",
+   "question": "An electrochemical cell consists of the following two redox couples, $\\mathrm{M^{x+}(aq)/M(s)}$ $\\left[E^\\circ_{\\text{red}}=+0.15\\ \\mathrm V\\right]$ and $\\mathrm{Fe^{3+}(aq)/Fe(s)}$ $\\left[E^\\circ_{\\text{red}}=-0.036\\ \\mathrm V\\right]$. The cell EMF ($E_{\\text{cell}}$) is recorded to be $0.2057$ V. If the reaction quotient of the electrochemical reaction is found to be $10^{-2}$, then the value of $x$ is ________. (Nearest integer)\n\n[Given: M is a p-block metal and $\\dfrac{2.303RT}{F}=0.059$ V]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the electrodes.**\n\nThe higher reduction potential is the cathode:\n\n$$E^\\circ_{\\text{cell}}=0.15-(-0.036)=0.186\\ \\mathrm V.$$\n\n**Apply the Nernst equation.**\n\n$$E_{\\text{cell}}=E^\\circ_{\\text{cell}}-\\frac{0.059}{n}\\log Q.$$\n\nWith $Q=10^{-2}$, $\\log Q=-2$:\n\n$$0.2057=0.186-\\frac{0.059}{n}\\times(-2)=0.186+\\frac{0.118}{n}.$$\n\n**Solve for $n$.**\n\n$$\\frac{0.118}{n}=0.2057-0.186=0.0197\\quad\\Longrightarrow\\quad n=\\frac{0.118}{0.0197}=5.99\\approx6.$$\n\n**Turn $n$ into $x$.**\n\nThe balanced cell reaction has to transfer whole electrons on both sides:\n\n$$3\\,\\mathrm{M^{x+}}+x\\,\\mathrm{Fe}\\rightarrow3\\,\\mathrm M+x\\,\\mathrm{Fe^{3+}},$$\n\nfor which $n=3x$. So\n\n$$3x=6\\quad\\Longrightarrow\\quad x=2.$$\n\nThe hint that M is a p-block metal is consistent: the common $+2$ p-block metal ions are $\\mathrm{Sn^{2+}}$ and $\\mathrm{Pb^{2+}}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "nernst-equation-for-an-unknown-concentration",
+   "format": "single",
+   "question": "One half cell in a voltaic cell is constructed by dipping silver rod in $\\mathrm{AgNO_3}$ solution of unknown concentration, other half cell is Zn rod dipped in $1$ molar solution of $\\mathrm{ZnSO_4}$.\n\nA voltage of $1.60$ V is measured at $298$ K for this cell. What is the concentration of $\\mathrm{Ag^+}$ ions used in terms of $\\log x$ $(x=[\\mathrm{Ag^+}])$?\n\n$$E^\\circ_{\\mathrm{Zn^{2+}/Zn}}=-0.76\\ \\mathrm V,\\qquad E^\\circ_{\\mathrm{Ag^+/Ag}}=+0.80\\ \\mathrm V,\\qquad \\frac{2.303RT}{F}=0.059\\ \\mathrm V$$",
+   "options": [
+    "$\\dfrac{2}{3.9}$",
+    "$\\dfrac{4}{5.9}$",
+    "$\\dfrac{2.9}{2}$",
+    "$\\dfrac{5.9}{4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{4}{5.9}$"
+   },
+   "answer_source": "official",
+   "solution": "**Standard cell potential.**\n\nSilver has the higher reduction potential, so it is the cathode and zinc the anode:\n\n$$E^\\circ_{\\text{cell}}=0.80-(-0.76)=1.56\\ \\mathrm V.$$\n\n**Balanced cell reaction and $Q$.**\n\n$$\\mathrm{Zn(s)+2Ag^+(aq)\\rightarrow Zn^{2+}(aq)+2Ag(s)},\\qquad n=2,$$\n\n$$Q=\\frac{[\\mathrm{Zn^{2+}}]}{[\\mathrm{Ag^+}]^{2}}=\\frac{1}{x^{2}}.$$\n\n**Nernst equation.**\n\n$$E=E^\\circ-\\frac{0.059}{2}\\log\\frac{1}{x^{2}}=1.56-\\frac{0.059}{2}\\left(-2\\log x\\right)=1.56+0.059\\log x.$$\n\nThe square in $Q$ cancels the $n=2$ — a small simplification worth spotting before substituting numbers.\n\n**Solve.**\n\n$$1.60=1.56+0.059\\log x\\quad\\Longrightarrow\\quad\\log x=\\frac{0.04}{0.059}=\\frac{4}{5.9}.$$\n\nSince $\\log x>0$, the silver ion concentration is **above** $1$ M, which is why the measured voltage exceeds the standard value.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "reading-nernst-statements-and-graphs",
+   "format": "single",
+   "question": "For a general redox reaction\n\n$$\\text{Anode}\\qquad \\mathrm{Red_1\\rightarrow Ox_1^{n_1+}+n_1e^-}$$\n\n$$\\text{Cathode}\\qquad \\mathrm{Ox_2+n_2e^-\\rightarrow Red_2^{n_2-}}$$\n\nWhich of the following statement is **incorrect**?",
+   "options": [
+    "The overall reaction can be written as $n_2\\mathrm{Red_1}+n_1\\mathrm{Ox_2}\\rightleftharpoons n_2\\mathrm{Ox_1^{n_1+}}+n_1\\mathrm{Red_2^{n_2-}}$",
+    "The electrons do not appear in the overall reaction because electrons produced at the anode are consumed at the cathode.",
+    "The plot of $(E-E^\\circ)\\big/(RT/F)$ against $\\log_{10}Q$ is a straight line of slope proportional to $1/n$, where $n$ is the number of electrons transferred in the redox reaction (graph below).",
+    "If the reaction is carried out reversibly, the electrical work done is equal to the ratio of charge and potential difference through which charge is moved."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "If the reaction is carried out reversibly, the electrical work done is equal to the ratio of charge and potential difference through which charge is moved."
+   },
+   "answer_source": "official",
+   "solution": "**Option 1 — the overall reaction.**\n\nMultiply the anode reaction by $n_2$ and the cathode reaction by $n_1$, so that each transfers $n_1n_2$ electrons:\n\n$$n_2\\mathrm{Red_1}\\rightarrow n_2\\mathrm{Ox_1^{n_1+}}+n_1n_2e^-,\\qquad n_1\\mathrm{Ox_2}+n_1n_2e^-\\rightarrow n_1\\mathrm{Red_2^{n_2-}}.$$\n\nAdding gives exactly the statement. **Correct.**\n\n**Option 2 — the electrons.**\n\nThat is precisely why the multipliers above were chosen: with $n_1n_2$ electrons on each side they cancel. **Correct.**\n\n**Option 3 — the graph.**\n\nThe Nernst equation is $E=E^\\circ-\\dfrac{2.303RT}{nF}\\log_{10}Q$, so\n\n$$\\frac{E-E^\\circ}{RT/F}=-\\frac{2.303}{n}\\log_{10}Q.$$\n\nA straight line through the origin whose slope $-2.303/n$ is proportional to $1/n$, steepest for $n=1$ — exactly the plot shown. **Correct.**\n\n**Option 4 — the work.**\n\nElectrical work is charge **multiplied** by the potential difference it falls through:\n\n$$w_{\\text{elec}}=q\\,E=nFE_{\\text{cell}},$$\n\nnot the *ratio* of the two. Calling it a ratio is dimensionally wrong as well — charge over volts is a capacitance, not an energy.\n\nSo the **incorrect** statement is option 4.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "",
+    "",
+    "<svg viewBox=\"0 0 340 250\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 60 130 L 260 130\"/><path d=\"M 150 214 L 150 38\"/><path d=\"M 115 50 L 185 210\"/><path d=\"M 81 50 L 219 210\"/><path d=\"M 70 69 L 230 191\"/><path d=\"M 70 126 L 70 134\"/><path d=\"M 110 126 L 110 134\"/><path d=\"M 190 126 L 190 134\"/><path d=\"M 230 126 L 230 134\"/><path d=\"M 146 50 L 154 50\"/><path d=\"M 146 90 L 154 90\"/><path d=\"M 146 170 L 154 170\"/><path d=\"M 146 210 L 154 210\"/><text x=\"150\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">(E − E°) / (RT/F)</text><text x=\"150\" y=\"236\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">log<tspan font-size=\"9\" dy=\"3.12\">10</tspan><tspan dy=\"-3.12\"> </tspan>Q</text><text x=\"70\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">−4</text><text x=\"110\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">−2</text><text x=\"160\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"190\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"230\" y=\"146\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"142\" y=\"50\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"142\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"142\" y=\"130\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"142\" y=\"170\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">−2</text><text x=\"142\" y=\"210\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">−4</text><text x=\"112\" y=\"38\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">n = 1</text><text x=\"78\" y=\"60\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">n = 2</text><text x=\"66\" y=\"82\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">n = 3</text><text x=\"212\" y=\"92\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">slope ∝ 1/n</text></svg>",
+    ""
+   ]
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "combining-half-cell-potentials-through-free-energy",
+   "format": "single",
+   "question": "Given at $298$ K:\n\n$$E^\\circ_{\\mathrm{Fe^{2+}/Fe}}=X\\ \\text{Volt},\\qquad E^\\circ_{\\mathrm{Fe^{3+}/Fe}}=Y\\ \\text{Volt}$$\n\nThe $E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}$ in Volt at $298$ K is given by:",
+   "options": [
+    "$2X-3Y$",
+    "$3Y-2X$",
+    "$3Y+2X$",
+    "$Y+X$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$3Y-2X$"
+   },
+   "answer_source": "official",
+   "solution": "**Potentials do not add — free energies do.**\n\nWrite each half reaction with its $\\Delta G^\\circ=-nFE^\\circ$.\n\n$$\\text{(i)}\\quad\\mathrm{Fe^{2+}+2e^-\\rightarrow Fe}:\\qquad\\Delta G_1^\\circ=-2FX$$\n\n$$\\text{(ii)}\\quad\\mathrm{Fe^{3+}+3e^-\\rightarrow Fe}:\\qquad\\Delta G_2^\\circ=-3FY$$\n\n**Target reaction.**\n\n$$\\mathrm{Fe^{3+}+e^-\\rightarrow Fe^{2+}}$$\n\nis (ii) minus (i): subtracting the first from the second leaves $\\mathrm{Fe^{3+}+e^-\\rightarrow Fe^{2+}}$, with the metallic iron cancelling.\n\n$$\\Delta G_3^\\circ=\\Delta G_2^\\circ-\\Delta G_1^\\circ=-3FY+2FX.$$\n\n**Convert back, with $n=1$.**\n\n$$\\Delta G_3^\\circ=-1\\cdot F\\cdot E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}\\quad\\Longrightarrow\\quad -FE^\\circ=-3FY+2FX,$$\n\n$$E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}=3Y-2X.$$\n\nSimply writing $Y-X$ (option 4 is even worse, $Y+X$) is the standard mistake: the electron counts $3$ and $2$ must be carried along, because only $nE^\\circ$ is additive.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.redox-electrochem",
+ "chapterSlug": "redox-electrochem",
+ "chapterFullSlug": "che-redox-electrochem",
+ "chapterName": "Redox Reactions & Electrochemistry",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.redox-electrochem.redox-titrations-and-equivalents",
+ "subtopicSlug": "redox-titrations-and-equivalents",
+ "subtopicName": "Redox titrations and electron balance",
+ "patterns": [
+  {
+   "id": "electrons-needed-to-oxidise-a-mixture",
+   "name": "Electrons needed to oxidise a mixture",
+   "approach_note": "Go species by species and count how many electrons each mole can **give up**: an ion already in its highest oxidation state gives none. Add them all, then divide by the electrons one mole of the oxidant accepts — $5$ for $\\mathrm{MnO_4^-}$ in acid. Working in electrons rather than in equivalents keeps the bookkeeping visible.",
+   "count": 1
+  },
+  {
+   "id": "two-stage-redox-titration",
+   "name": "Two-stage redox titration",
+   "approach_note": "Electrons are conserved through the whole chain. Count the electrons the first oxidant takes, note that the same number were given up by the iodide, and carry them into the thiosulphate step where $2\\,\\mathrm{S_2O_3^{2-}}$ consume one $\\mathrm{I_2}$, i.e. one mole of thiosulphate per electron. Which product the oxidant goes to — and so how many electrons it takes — depends on the medium.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q56",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.redox-titrations-and-equivalents",
+   "pattern_id": "electrons-needed-to-oxidise-a-mixture",
+   "format": "single",
+   "question": "In order to oxidise a mixture of $1$ mole each of $\\mathrm{FeC_2O_4}$, $\\mathrm{Fe_2(C_2O_4)_3}$, $\\mathrm{FeSO_4}$ and $\\mathrm{Fe_2(SO_4)_3}$ in acidic medium, the number of moles of $\\mathrm{KMnO_4}$ required is",
+   "options": [
+    "$3$",
+    "$2$",
+    "$5$",
+    "$7$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**Count the electrons each mole can give up.**\n\nTwo things get oxidised here: $\\mathrm{Fe^{2+}\\rightarrow Fe^{3+}}$ (one electron each) and $\\mathrm{C_2O_4^{2-}\\rightarrow2CO_2}$ (two electrons each). Iron already at $+3$ gives nothing.\n\n| Compound | $\\mathrm{Fe^{2+}}$ | Oxalate | Electrons |\n|---|---|---|---|\n| $\\mathrm{FeC_2O_4}$ | 1 | 1 | $1+2=3$ |\n| $\\mathrm{Fe_2(C_2O_4)_3}$ | 0 (Fe is $+3$) | 3 | $0+6=6$ |\n| $\\mathrm{FeSO_4}$ | 1 | 0 | $1$ |\n| $\\mathrm{Fe_2(SO_4)_3}$ | 0 (Fe is $+3$) | 0 | $0$ |\n\n$$\\text{Total}=3+6+1+0=10\\ \\text{mol of electrons}.$$\n\n**Electrons one mole of permanganate accepts.**\n\nIn acidic medium\n\n$$\\mathrm{MnO_4^-+8H^++5e^-\\rightarrow Mn^{2+}+4H_2O},$$\n\nso $5$ electrons per mole.\n\n**Moles needed.**\n\n$$n(\\mathrm{KMnO_4})=\\frac{10}{5}=2.$$\n\nThe two ferric compounds are decoys for the iron, but $\\mathrm{Fe_2(C_2O_4)_3}$ still contributes heavily — through its **oxalate**, which is easy to miss.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.redox-titrations-and-equivalents",
+   "pattern_id": "two-stage-redox-titration",
+   "format": "numerical",
+   "question": "$500$ mL of $0.2$ M $\\mathrm{MnO_4^-}$ solution in basic medium when mixed with $500$ mL of $1.5$ M KI solution, oxidises iodide ions to liberate molecular iodine. This liberated iodine is then titrated with a standard $x$ M thiosulphate solution in presence of starch till the end point. If $300$ mL of thiosulphate was consumed, then the value of $x$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Moles of each reagent.**\n\n$$n(\\mathrm{MnO_4^-})=0.500\\times0.2=0.1\\ \\mathrm{mol},\\qquad n(\\mathrm{I^-})=0.500\\times1.5=0.75\\ \\mathrm{mol}.$$\n\n**Electrons taken by permanganate in basic medium.**\n\nIn basic solution permanganate is reduced to manganese dioxide:\n\n$$\\mathrm{MnO_4^-+2H_2O+3e^-\\rightarrow MnO_2+4OH^-}$$\n\nso each mole accepts $3$ electrons:\n\n$$n(e^-)=0.1\\times3=0.3\\ \\mathrm{mol}.$$\n\n(That is well within what $0.75$ mol of iodide can supply, so permanganate is the limiting reagent.)\n\n**Iodine liberated.**\n\n$$\\mathrm{2I^-\\rightarrow I_2+2e^-}$$\n\ngives one mole of $\\mathrm{I_2}$ per two electrons:\n\n$$n(\\mathrm{I_2})=\\frac{0.3}{2}=0.15\\ \\mathrm{mol}.$$\n\n**Thiosulphate titration.**\n\n$$\\mathrm{I_2+2S_2O_3^{2-}\\rightarrow2I^-+S_4O_6^{2-}}$$\n\n$$n(\\mathrm{S_2O_3^{2-}})=2\\times0.15=0.3\\ \\mathrm{mol}.$$\n\n**Concentration.**\n\n$$x=\\frac{0.3}{0.300\\ \\mathrm L}=1\\ \\mathrm M.$$\n\nNotice the electron count carries straight through: the $0.3$ mol of electrons permanganate accepted equals the $0.3$ mol of thiosulphate needed at the end. The whole question turns on choosing the $3$-electron basic-medium reduction rather than the $5$-electron acidic one.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

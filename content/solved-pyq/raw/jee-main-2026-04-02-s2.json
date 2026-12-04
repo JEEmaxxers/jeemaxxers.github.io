@@ -2280,11 +2280,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "electrical-work-from-a-cell",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following two half-cell reactions along with the standard reduction potential given:\n\n$$\\mathrm{CO_2+6H^++6e^-\\longrightarrow CH_3OH+H_2O}\\qquad E^\\circ_{\\text{red}}=0.02\\ \\mathrm V$$\n\n$$\\tfrac12\\mathrm{O_2+2H^++2e^-\\longrightarrow H_2O}\\qquad E^\\circ_{\\text{red}}=1.23\\ \\mathrm V$$\n\nA fuel cell was set up using the above two reactions such that the cell operates under the standard condition of $1$ bar pressure and $298$ K temperature. The fuel cell works with $80\\%$ efficiency. If the work derived from the cell using $1$ mol of $\\mathrm{CH_3OH}$ is used to compress an ideal gas isothermally against a constant pressure of $1$ kPa, then the change in the volume of the gas, $\\Delta V=$ ________ $\\mathrm{m^3}$. (nearest integer)\n\nGiven: $F=96500\\ \\mathrm{C\\,mol^{-1}}$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2292,10 +2292,10 @@
     "text": "560"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the fuel cell.**\n\nMethanol is the fuel, so it is **oxidised** at the anode — the first half reaction run backwards. Oxygen is reduced at the cathode.\n\n$$E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}=1.23-0.02=1.21\\ \\mathrm V.$$\n\n**Electrons per mole of methanol.**\n\nThe methanol half reaction involves $6$ electrons, so $n=6$ for one mole of $\\mathrm{CH_3OH}$.\n\n**Maximum work.**\n\n$$w_{\\max}=nFE^\\circ_{\\text{cell}}=6\\times96500\\times1.21.$$\n\nStep by step: $6\\times96500=579000$; $579000\\times1.21=700590$ J.\n\n**Apply the efficiency.**\n\n$$w=0.80\\times700590=560472\\ \\mathrm J.$$\n\n**Spend it on compression.**\n\nAgainst a constant external pressure, $w=P\\,\\Delta V$ with $P=1\\ \\mathrm{kPa}=1000\\ \\mathrm{Pa}$:\n\n$$\\Delta V=\\frac{560472}{1000}=560.5\\ \\mathrm{m^3}\\approx560\\ \\mathrm{m^3}.$$\n\nThe volume is enormous because the opposing pressure is a hundredth of an atmosphere — the arithmetic is right even though the number looks implausible for a laboratory.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q74",

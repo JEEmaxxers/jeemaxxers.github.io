@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.redox-electrochem",
+ "chapterSlug": "redox-electrochem",
+ "chapterFullSlug": "che-redox-electrochem",
+ "chapterName": "Redox Reactions & Electrochemistry",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.redox-electrochem.conductance-and-kohlrausch",
+ "subtopicSlug": "conductance-and-kohlrausch",
+ "subtopicName": "Conductance and Kohlrausch's law",
+ "patterns": [
+  {
+   "id": "concentration-from-conductance-measurements",
+   "name": "Concentration from conductance measurements",
+   "approach_note": "Chain the three definitions: $\\kappa=G\\times\\text{cell constant}$, then $\\Lambda_m=\\dfrac{1000\\,\\kappa}{C}$ gives $C$ in $\\mathrm{mol\\,L^{-1}}$. To turn that into a $w/w$ percentage use the density to find the mass of one litre of solution, and compare the mass of solute in it.",
+   "count": 1
+  },
+  {
+   "id": "solubility-product-from-limiting-conductivity",
+   "name": "Solubility product from limiting conductivity",
+   "approach_note": "Build $\\Lambda^\\circ_m$ of the sparingly soluble salt from Kohlrausch's law using salts you do have data for, cancelling the spectator ions. Then the saturated solution's concentration is $S=\\dfrac{1000\\,\\kappa}{\\Lambda_m}$, and $K_{sp}$ follows from the ion product — $S^2$ for a 1:1 salt.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s2-q74",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.conductance-and-kohlrausch",
+   "pattern_id": "concentration-from-conductance-measurements",
+   "format": "numerical",
+   "question": "At $298$ K, the molar conductivity of $x\\%$ (w/w) MX solution (aqueous) is $123.5\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$. The conductance of same solution is $1.9\\times10^{-3}$ S. The value of $x$ is ________ $\\times10^{-2}$.\n\n(Given: cell constant $=1.3\\ \\mathrm{cm^{-1}}$; molar mass of MX is $75\\ \\mathrm{g\\,mol^{-1}}$, density of aqueous solution of MX at $298$ K is $1.0\\ \\mathrm{g\\,mL^{-1}}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 15,
+    "text": "15"
+   },
+   "answer_source": "official",
+   "solution": "**Conductivity from the conductance.**\n\n$$\\kappa=G\\times\\text{cell constant}=\\left(1.9\\times10^{-3}\\right)\\times1.3=2.47\\times10^{-3}\\ \\mathrm{S\\,cm^{-1}}.$$\n\n**Concentration from the molar conductivity.**\n\n$$\\Lambda_m=\\frac{1000\\,\\kappa}{C}\\quad\\Longrightarrow\\quad C=\\frac{1000\\times2.47\\times10^{-3}}{123.5}=\\frac{2.47}{123.5}=0.02\\ \\mathrm{mol\\,L^{-1}}.$$\n\n**Turn that into a weight percentage.**\n\nTake $1$ L of solution. With density $1.0\\ \\mathrm{g\\,mL^{-1}}$ its mass is $1000$ g, and it contains\n\n$$0.02\\ \\mathrm{mol}\\times75\\ \\mathrm{g\\,mol^{-1}}=1.5\\ \\mathrm g\\ \\text{of MX}.$$\n\n$$\\%\\ (w/w)=\\frac{1.5}{1000}\\times100=0.15\\%.$$\n\n**Match the requested form.**\n\n$$x\\times10^{-2}=0.15\\quad\\Longrightarrow\\quad x=15.$$\n\nThe density is what lets a concentration in $\\mathrm{mol\\,L^{-1}}$ be converted into a mass-per-mass figure at all.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q58",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.conductance-and-kohlrausch",
+   "pattern_id": "solubility-product-from-limiting-conductivity",
+   "format": "single",
+   "question": "Consider the following data.\n\n| Electrolyte | $\\Lambda^\\circ_m\\ (\\mathrm{S\\,cm^2\\,mol^{-1}})$ |\n|---|---|\n| $\\mathrm{BaCl_2}$ | $x_1$ |\n| $\\mathrm{H_2SO_4}$ | $x_2$ |\n| $\\mathrm{HCl}$ | $x_3$ |\n\n$\\mathrm{BaSO_4}$ is sparingly soluble in water. If the conductivity of the saturated $\\mathrm{BaSO_4}$ solution is $x\\ \\mathrm{S\\,cm^{-1}}$ then the solubility product of $\\mathrm{BaSO_4}$ can be given as\n\n(Here $\\Lambda_m=\\Lambda^\\circ_m$)",
+   "options": [
+    "$\\dfrac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}$",
+    "$\\dfrac{x^{2}}{\\left(x_1+x_2-2x_3\\right)^{2}}$",
+    "$\\dfrac{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}{10^{6}x^{2}}$",
+    "$\\dfrac{x^{2}}{\\left(x_1+x_2+2x_3\\right)^{2}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Build $\\Lambda^\\circ_m(\\mathrm{BaSO_4})$ by Kohlrausch's law.**\n\nLimiting molar conductivities are sums of independent ion contributions, so combine the three given salts to cancel the ions we do not want:\n\n$$\\Lambda^\\circ(\\mathrm{BaCl_2})+\\Lambda^\\circ(\\mathrm{H_2SO_4})-2\\Lambda^\\circ(\\mathrm{HCl})$$\n\n$$=\\left[\\lambda_{\\mathrm{Ba^{2+}}}+2\\lambda_{\\mathrm{Cl^-}}\\right]+\\left[2\\lambda_{\\mathrm{H^+}}+\\lambda_{\\mathrm{SO_4^{2-}}}\\right]-2\\left[\\lambda_{\\mathrm{H^+}}+\\lambda_{\\mathrm{Cl^-}}\\right]$$\n\n$$=\\lambda_{\\mathrm{Ba^{2+}}}+\\lambda_{\\mathrm{SO_4^{2-}}}=\\Lambda^\\circ_m(\\mathrm{BaSO_4})=x_1+x_2-2x_3.$$\n\n**Solubility from the conductivity.**\n\nIn general $\\Lambda_m=\\alpha\\Lambda^\\circ_m$, and\n\n$$\\Lambda_m=\\frac{1000\\,\\kappa}{S}\\quad\\Longrightarrow\\quad S=\\frac{1000\\,x}{\\alpha\\left(x_1+x_2-2x_3\\right)}\\ \\mathrm{mol\\,L^{-1}}.$$\n\nThe factor $1000$ is the usual $\\mathrm{cm^3\\to L}$ conversion; squaring it is where the $10^{6}$ in the answer comes from.\n\n**Solubility product.**\n\n$\\mathrm{BaSO_4}$ is a $1{:}1$ salt, so $[\\mathrm{Ba^{2+}}]=[\\mathrm{SO_4^{2-}}]=S$ and\n\n$$K_{sp}=S^{2}=\\frac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}.$$\n\nThe question's note that $\\Lambda_m=\\Lambda^\\circ_m$ means $\\alpha=1$ for this saturated solution, so the factor is harmless — but the option is written in the general form, and the $10^{6}$ is what separates it from option 2.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

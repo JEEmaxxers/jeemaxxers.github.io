@@ -1792,22 +1792,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "identifying-the-spontaneous-cell-reaction",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An electrochemical cell is constructed using half cells in the direction of spontaneous change\n\n$$\\mathrm{Fe(OH)_2(s)+2e^-\\rightarrow Fe(s)+2OH^-(aq)}\\qquad E^\\circ=-0.88\\ \\mathrm V$$\n\nand\n\n$$\\mathrm{AgBr(s)+e^-\\rightarrow Ag(s)+Br^-(aq)}\\qquad E^\\circ=+0.07\\ \\mathrm V$$\n\nWhich of the following option is **correct**?",
+   "options": [
+    "Overall reaction $\\mathrm{Fe(s)+2OH^-(aq)+2AgBr(s)\\rightleftharpoons Fe(OH)_2(s)+2Ag(s)+2Br^-(aq)}$",
+    "$E^\\circ_{\\text{cell}}=-0.95$ V",
+    "Fe is reduced in the electrochemical cell",
+    "$E^\\circ_{\\text{cell}}$ is an extensive property"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Overall reaction $\\mathrm{Fe(s)+2OH^-(aq)+2AgBr(s)\\rightleftharpoons Fe(OH)_2(s)+2Ag(s)+2Br^-(aq)}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Which half cell is the cathode?**\n\nThe one with the **higher** standard reduction potential is reduced:\n\n$$E^\\circ(\\mathrm{AgBr/Ag})=+0.07\\ \\mathrm V>E^\\circ(\\mathrm{Fe(OH)_2/Fe})=-0.88\\ \\mathrm V.$$\n\nSo silver bromide is reduced at the cathode and iron is oxidised at the anode.\n\n**The two half reactions as they actually run.**\n\nCathode (as written, doubled so the electrons match):\n\n$$\\mathrm{2AgBr(s)+2e^-\\rightarrow2Ag(s)+2Br^-(aq)}$$\n\nAnode (the iron half cell reversed):\n\n$$\\mathrm{Fe(s)+2OH^-(aq)\\rightarrow Fe(OH)_2(s)+2e^-}$$\n\n**Add them.**\n\n$$\\mathrm{Fe(s)+2OH^-(aq)+2AgBr(s)\\rightleftharpoons Fe(OH)_2(s)+2Ag(s)+2Br^-(aq)}$$\n\nThis is exactly option 1 — **correct**.\n\n**Why the others are wrong.**\n\n*Option 2:* $E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}=0.07-(-0.88)=+0.95$ V, positive as a spontaneous cell must be — not $-0.95$ V.\n\n*Option 3:* Iron goes from $0$ to $+2$; it is **oxidised**, and it is the anode.\n\n*Option 4:* Potential is an **intensive** property. Doubling the half reaction doubles $\\Delta G^\\circ$ and $n$ together, so $E^\\circ=-\\Delta G^\\circ/nF$ is unchanged — which is why the cathode value was not multiplied by $2$ above.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q58",

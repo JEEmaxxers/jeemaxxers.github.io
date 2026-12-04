@@ -2338,11 +2338,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "nernst-equation-for-an-unknown-concentration",
    "format": "numerical",
-   "question": "",
+   "question": "An electrochemical cell consists of the following two redox couples, $\\mathrm{M^{x+}(aq)/M(s)}$ $\\left[E^\\circ_{\\text{red}}=+0.15\\ \\mathrm V\\right]$ and $\\mathrm{Fe^{3+}(aq)/Fe(s)}$ $\\left[E^\\circ_{\\text{red}}=-0.036\\ \\mathrm V\\right]$. The cell EMF ($E_{\\text{cell}}$) is recorded to be $0.2057$ V. If the reaction quotient of the electrochemical reaction is found to be $10^{-2}$, then the value of $x$ is ________. (Nearest integer)\n\n[Given: M is a p-block metal and $\\dfrac{2.303RT}{F}=0.059$ V]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2350,10 +2350,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the electrodes.**\n\nThe higher reduction potential is the cathode:\n\n$$E^\\circ_{\\text{cell}}=0.15-(-0.036)=0.186\\ \\mathrm V.$$\n\n**Apply the Nernst equation.**\n\n$$E_{\\text{cell}}=E^\\circ_{\\text{cell}}-\\frac{0.059}{n}\\log Q.$$\n\nWith $Q=10^{-2}$, $\\log Q=-2$:\n\n$$0.2057=0.186-\\frac{0.059}{n}\\times(-2)=0.186+\\frac{0.118}{n}.$$\n\n**Solve for $n$.**\n\n$$\\frac{0.118}{n}=0.2057-0.186=0.0197\\quad\\Longrightarrow\\quad n=\\frac{0.118}{0.0197}=5.99\\approx6.$$\n\n**Turn $n$ into $x$.**\n\nThe balanced cell reaction has to transfer whole electrons on both sides:\n\n$$3\\,\\mathrm{M^{x+}}+x\\,\\mathrm{Fe}\\rightarrow3\\,\\mathrm M+x\\,\\mathrm{Fe^{3+}},$$\n\nfor which $n=3x$. So\n\n$$3x=6\\quad\\Longrightarrow\\quad x=2.$$\n\nThe hint that M is a p-block metal is consistent: the common $+2$ p-block metal ions are $\\mathrm{Sn^{2+}}$ and $\\mathrm{Pb^{2+}}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q74",
