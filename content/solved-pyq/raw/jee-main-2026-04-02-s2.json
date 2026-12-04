@@ -438,22 +438,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "foot-from-the-dot-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the point $A$ be the foot of perpendicular drawn from the point $P(a,b,0)$ on the line\n\n$$\\frac{x-1}{2}=\\frac{y-2}{1}=\\frac{z-\\alpha}{3}.$$\n\nIf the midpoint of the line segment $PA$ is $\\left(0,\\dfrac34,\\dfrac{-1}{4}\\right)$, then the value of $a^2+b^2+\\alpha^2$ is equal to:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$6$",
+    "$9$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$1$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the foot.** Write $A=(1+2t,\\ 2+t,\\ \\alpha+3t)$ for some parameter $t$.\n\n**Use the midpoint to express $a$, $b$ and $\\alpha$ in terms of $t$.** Averaging $P(a,b,0)$ with $A$ coordinate by coordinate:\n\n$$\\frac{a+1+2t}{2}=0\\ \\Rightarrow\\ a=-1-2t,$$\n$$\\frac{b+2+t}{2}=\\frac34\\ \\Rightarrow\\ b=-\\tfrac12-t,$$\n$$\\frac{\\alpha+3t}{2}=-\\frac14\\ \\Rightarrow\\ \\alpha+3t=-\\tfrac12.$$\n\n**Now impose perpendicularity.** The vector $\\vec{PA}$ must be perpendicular to the direction $(2,1,3)$. Using the three results above,\n\n$$\\vec{PA}=\\big(1+2t-a,\\ 2+t-b,\\ \\alpha+3t\\big)=\\left(2+4t,\\ \\tfrac52+2t,\\ -\\tfrac12\\right).$$\n\nSetting the dot product to zero:\n\n$$2(2+4t)+\\left(\\tfrac52+2t\\right)+3\\left(-\\tfrac12\\right)=10t+5=0\\ \\Rightarrow\\ t=-\\tfrac12.$$\n\n**Back-substitute.**\n\n$$a=-1+1=0,\\qquad b=-\\tfrac12+\\tfrac12=0,\\qquad \\alpha=-\\tfrac12+\\tfrac32=1.$$\n\n**Finish.** $a^2+b^2+\\alpha^2=0+0+1=1$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q16",

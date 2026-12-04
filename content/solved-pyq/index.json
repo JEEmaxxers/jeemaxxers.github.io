@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 51,
+   "count": 68,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 51,
+     "count": 68,
      "units": [
       {
        "name": "Algebra",
@@ -203,6 +203,97 @@
        ]
       },
       {
+       "name": "Coordinate Geometry",
+       "chapters": [
+        {
+         "id": "mat.3d",
+         "slug": "3d",
+         "fullSlug": "mat-3d",
+         "name": "Three-Dimensional Geometry (Lines & Planes)",
+         "count": 17,
+         "subtopics": [
+          {
+           "id": "mat.3d.foot-and-image",
+           "slug": "foot-and-image",
+           "name": "Foot of perpendicular and image of a point",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "foot-from-the-dot-product",
+             "name": "Find the foot by making the joining vector perpendicular",
+             "count": 3
+            },
+            {
+             "id": "image-is-twice-the-foot",
+             "name": "Image = 2 x foot - point",
+             "count": 4
+            }
+           ]
+          },
+          {
+           "id": "mat.3d.shortest-distance-and-angles",
+           "slug": "shortest-distance-and-angles",
+           "name": "Shortest distance and angles between lines",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "skew-lines-formula",
+             "name": "Shortest distance between two skew lines",
+             "count": 2
+            },
+            {
+             "id": "parallel-lines-distance",
+             "name": "Check whether the lines are parallel before using the formula",
+             "count": 1
+            },
+            {
+             "id": "common-perpendicular-direction",
+             "name": "Cross two directions, then take the angle",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.3d.lines-meeting",
+           "slug": "lines-meeting",
+           "name": "Where two lines meet",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "equate-the-two-parametrisations",
+             "name": "Give each line its own parameter and equate the points",
+             "count": 2
+            },
+            {
+             "id": "transversal-through-two-lines",
+             "name": "A third line cutting across two given lines",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.3d.distance-point-to-line",
+           "slug": "distance-point-to-line",
+           "name": "Distance from a point to a line",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "perpendicular-distance-by-projection",
+             "name": "Subtract the projection from the whole vector",
+             "count": 1
+            },
+            {
+             "id": "distance-along-a-given-direction",
+             "name": "Distance measured along another line, not perpendicular",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
        "name": "Calculus",
        "chapters": [
         {
@@ -312,10 +403,10 @@
   }
  },
  "totals": {
-  "published": 51,
+  "published": 68,
   "held": 0,
-  "notTranscribed": 624,
-  "subtopics": 15,
-  "patterns": 27
+  "notTranscribed": 607,
+  "subtopics": 19,
+  "patterns": 36
  }
 }

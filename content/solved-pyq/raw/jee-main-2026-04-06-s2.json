@@ -414,22 +414,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "skew-lines-formula",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The shortest distance between the lines\n\n$$\\frac{x-4}{1}=\\frac{y-3}{2}=\\frac{z-2}{-3}\\qquad\\text{and}\\qquad \\frac{x+2}{2}=\\frac{y-6}{4}=\\frac{z-5}{-5}$$\n\nis:",
+   "options": [
+    "$\\dfrac{5\\sqrt6}{6}$",
+    "$2\\sqrt5$",
+    "$3\\sqrt5$",
+    "$4\\sqrt5$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$3\\sqrt5$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read off the data.**\n\n$$\\vec a_1=(4,3,2),\\ \\vec b_1=(1,2,-3);\\qquad \\vec a_2=(-2,6,5),\\ \\vec b_2=(2,4,-5).$$\n\n*(The directions are nearly proportional — $1,2$ matches $2,4$ — but the third components $-3$ and $-5$ break it, so the lines are genuinely skew and the standard formula applies.)*\n\n**Cross the directions.**\n\n$$\\vec b_1\\times\\vec b_2=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&-3\\\\2&4&-5\\end{vmatrix}=\\hat i(-10+12)-\\hat j(-5+6)+\\hat k(4-4)=(2,-1,0),$$\n\nwith length $\\sqrt5$. The zero in the $\\hat k$ slot is what makes the rest easy.\n\n**Project the joining vector.**\n\n$$\\vec a_2-\\vec a_1=(-6,3,3),\\qquad (-6,3,3)\\cdot(2,-1,0)=-12-3+0=-15.$$\n\n**Finish.**\n\n$$d=\\frac{15}{\\sqrt5}=3\\sqrt5.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q15",
@@ -719,11 +724,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "image-is-twice-the-foot",
    "format": "numerical",
-   "question": "",
+   "question": "Let the image of the point $P(0,-5,0)$ in the line $\\dfrac{x-1}{2}=\\dfrac{y}{1}=\\dfrac{z+1}{-2}$ be the point $R$, and the image of the point $Q\\left(0,\\dfrac{-1}{2},0\\right)$ in the line $\\dfrac{x-1}{-1}=\\dfrac{y+9}{4}=\\dfrac{z+1}{1}$ be the point $S$. Then the square of the area of the parallelogram $PQRS$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -731,10 +736,10 @@
     "text": "162"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Reflect $P$ in the first line.** A general point is $(1+2t,\\ t,\\ -1-2t)$, so from $P(0,-5,0)$,\n\n$$\\vec{PF_1}=(1+2t,\\ t+5,\\ -1-2t).$$\n\nDotting with $(2,1,-2)$:\n\n$$2(1+2t)+(t+5)-2(-1-2t)=9t+9=0\\ \\Rightarrow\\ t=-1,$$\n\nso $F_1=(-1,-1,1)$ and\n\n$$R=2F_1-P=(-2,\\ 3,\\ 2).$$\n\n**Reflect $Q$ in the second line.** A general point is $(1-s,\\ -9+4s,\\ -1+s)$, so from $Q\\left(0,-\\tfrac12,0\\right)$,\n\n$$\\vec{QF_2}=\\left(1-s,\\ -\\tfrac{17}{2}+4s,\\ -1+s\\right).$$\n\nDotting with $(-1,4,1)$:\n\n$$-(1-s)+4\\left(-\\tfrac{17}{2}+4s\\right)+(-1+s)=18s-36=0\\ \\Rightarrow\\ s=2,$$\n\nso $F_2=(-1,-1,1)$ as well — the two lines share this foot — and\n\n$$S=2F_2-Q=\\left(-2,\\ -\\tfrac32,\\ 2\\right).$$\n\n**Check it really is a parallelogram.**\n\n$$\\vec{PQ}=\\left(0,\\tfrac92,0\\right),\\qquad \\vec{SR}=\\left(0,\\tfrac92,0\\right).\\ \\checkmark$$\n\n**Take the cross product.** With $\\vec{PS}=\\left(-2,\\ -\\tfrac32+5,\\ 2\\right)=\\left(-2,\\tfrac72,2\\right)$,\n\n$$\\vec{PQ}\\times\\vec{PS}=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\0&\\tfrac92&0\\\\-2&\\tfrac72&2\\end{vmatrix}=\\hat i(9-0)-\\hat j(0-0)+\\hat k(0+9)=(9,0,9).$$\n\n**Finish.** The area is $|(9,0,9)|=9\\sqrt2$, so its square is\n\n$$162.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q25",

@@ -1,0 +1,166 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.3d",
+ "chapterSlug": "3d",
+ "chapterFullSlug": "mat-3d",
+ "chapterName": "Three-Dimensional Geometry (Lines & Planes)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.3d.lines-meeting",
+ "subtopicSlug": "lines-meeting",
+ "subtopicName": "Where two lines meet",
+ "patterns": [
+  {
+   "id": "equate-the-two-parametrisations",
+   "name": "Give each line its own parameter and equate the points",
+   "approach_note": "Two lines are given and something about their common point is asked. Write a general point on each with *different* parameters, set the three coordinates equal, solve two of the equations and let the third one supply the remaining unknown. Using the same letter for both parameters is the classic way to lose the question.",
+   "count": 2
+  },
+  {
+   "id": "transversal-through-two-lines",
+   "name": "A third line cutting across two given lines",
+   "approach_note": "One line is only described by how it meets two others. Take a general point on each of those two; the vector joining them is the transversal, so set it parallel to whatever direction is prescribed (or perpendicular to both, when the transversal is a common perpendicular). Two proportionality equations fix both parameters.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.lines-meeting",
+   "pattern_id": "equate-the-two-parametrisations",
+   "format": "single",
+   "question": "If the point of intersection of the lines\n\n$$\\frac{x+1}{3}=\\frac{y+a}{5}=\\frac{z+b+1}{7}\\qquad\\text{and}\\qquad \\frac{x-2}{1}=\\frac{y-b}{4}=\\frac{z-2a}{7}$$\n\nlies on the $xy$-plane, then the value of $a+b$ is:",
+   "options": [
+    "$2$",
+    "$5$",
+    "$7$",
+    "$9$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$7$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up two parameters.** A general point on each line:\n\n$$P_1=(3t-1,\\ 5t-a,\\ 7t-b-1),\\qquad P_2=(s+2,\\ 4s+b,\\ 7s+2a).$$\n\n**Use the plane condition first.** Lying on the $xy$-plane means $z=0$, and this applies to the common point written either way:\n\n$$7t-b-1=0\\ \\Rightarrow\\ t=\\frac{b+1}{7},\\qquad 7s+2a=0\\ \\Rightarrow\\ s=-\\frac{2a}{7}.$$\n\n**Match the $x$ coordinates.**\n\n$$3t-1=s+2\\ \\Rightarrow\\ s=3t-3.$$\n\nSubstituting both expressions:\n\n$$-\\frac{2a}{7}=\\frac{3(b+1)}{7}-3\\ \\Longrightarrow\\ -2a=3b+3-21\\ \\Longrightarrow\\ 2a+3b=18.$$\n\n**Match the $y$ coordinates.**\n\n$$5t-a=4s+b\\ \\Longrightarrow\\ \\frac{5(b+1)}{7}-a=-\\frac{8a}{7}+b.$$\n\nMultiplying by $7$: $5b+5-7a=-8a+7b$, which tidies to\n\n$$a=2b-5.$$\n\n**Solve the pair.** Putting this into $2a+3b=18$:\n\n$$2(2b-5)+3b=18\\ \\Rightarrow\\ 7b=28\\ \\Rightarrow\\ b=4,\\quad a=3.$$\n\n**Finish.** $a+b=7$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q14",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.lines-meeting",
+   "pattern_id": "transversal-through-two-lines",
+   "format": "single",
+   "question": "A line with direction ratios $1,-1,2$ intersects the lines\n\n$$\\frac{x}{2}=\\frac{y}{3}=\\frac{z+1}{3}\\qquad\\text{and}\\qquad \\frac{x+1}{-1}=\\frac{y-2}{1}=\\frac{z}{4}$$\n\nat the points $P$ and $Q$, respectively. If the length of the line segment $PQ$ is $\\alpha$, then $225\\alpha^2$ is equal to:",
+   "options": [
+    "$1024$",
+    "$1014$",
+    "$1104$",
+    "$1204$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$1014$"
+   },
+   "answer_source": "official",
+   "solution": "**Put a parameter on each line.**\n\n$$P=(2p,\\ 3p,\\ 3p-1),\\qquad Q=(-1-q,\\ 2+q,\\ 4q).$$\n\n**The transversal condition.** $\\vec{PQ}$ must be parallel to $(1,-1,2)$, so for some $k$,\n\n$$(-1-q-2p,\\ 2+q-3p,\\ 4q-3p+1)=k(1,-1,2).$$\n\n**Exploit the $-1$.** The first two components are $k$ and $-k$, so they add to zero:\n\n$$(-1-q-2p)+(2+q-3p)=1-5p=0\\ \\Rightarrow\\ p=\\tfrac15.$$\n\nThe $q$ terms cancelled — that is why this is the step to take first.\n\n**Find $q$ from the third component.** With $2k=-2-2q-4p$,\n\n$$4q-3p+1=-2-2q-4p\\ \\Rightarrow\\ 6q=-3-p=-\\tfrac{16}{5}\\ \\Rightarrow\\ q=-\\tfrac{8}{15}.$$\n\n**Locate $P$ and $Q$.**\n\n$$P=\\left(\\tfrac25,\\ \\tfrac35,\\ -\\tfrac25\\right),\\qquad Q=\\left(-\\tfrac{7}{15},\\ \\tfrac{22}{15},\\ -\\tfrac{32}{15}\\right).$$\n\n$$\\vec{PQ}=\\left(-\\tfrac{13}{15},\\ \\tfrac{13}{15},\\ -\\tfrac{26}{15}\\right)=\\frac{13}{15}(-1,1,-2),$$\n\nwhich is indeed parallel to $(1,-1,2)$ — a useful check.\n\n**Finish.**\n\n$$\\alpha^2=\\frac{169+169+676}{225}=\\frac{1014}{225},\\qquad 225\\alpha^2=1014.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.lines-meeting",
+   "pattern_id": "equate-the-two-parametrisations",
+   "format": "single",
+   "question": "The square of the distance of the point of intersection of the lines\n\n$$\\vec r=(\\hat i+\\hat j-\\hat k)+\\lambda(a\\hat i-\\hat j),\\ a\\neq0\\qquad\\text{and}\\qquad \\vec r=(4\\hat i-\\hat k)+\\mu(2\\hat i+a\\hat k)$$\n\nfrom the origin is:",
+   "options": [
+    "$5$",
+    "$10$",
+    "$17$",
+    "$26$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$17$"
+   },
+   "answer_source": "official",
+   "solution": "**Write a general point on each line.**\n\n$$P_1=(1+a\\lambda,\\ 1-\\lambda,\\ -1),\\qquad P_2=(4+2\\mu,\\ 0,\\ -1+a\\mu).$$\n\n**Start with the coordinate that has the fewest unknowns.** The $z$ coordinates give\n\n$$-1=-1+a\\mu\\ \\Longrightarrow\\ a\\mu=0,$$\n\nand since $a\\neq0$ we get $\\mu=0$ immediately. That is the whole trick: the condition $a\\neq0$ is in the question to make this step work.\n\n**Then the $y$ coordinates.**\n\n$$1-\\lambda=0\\ \\Longrightarrow\\ \\lambda=1.$$\n\n**Finally the $x$ coordinates fix $a$.**\n\n$$1+a=4+0\\ \\Longrightarrow\\ a=3.$$\n\n**Finish.** The common point is $(4,0,-1)$, so its squared distance from the origin is\n\n$$16+0+1=17.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.lines-meeting",
+   "pattern_id": "transversal-through-two-lines",
+   "format": "numerical",
+   "question": "Let a line $L_1$ pass through the origin and be perpendicular to the lines\n\n$$L_2:\\ \\vec r=(3+t)\\hat i+(2t-1)\\hat j+(2t+4)\\hat k\\quad\\text{and}\\quad L_3:\\ \\vec r=(3+2s)\\hat i+(3+2s)\\hat j+(2+s)\\hat k,\\qquad t,s\\in\\mathbb{R}.$$\n\nIf $(a,b,c)$, $a\\in\\mathbb{Z}$, is the point on $L_3$ at a distance of $\\sqrt{17}$ from the point of intersection of $L_1$ and $L_2$, then $(a+b+c)^2$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Direction of $L_1$.** The directions of $L_2$ and $L_3$ are $(1,2,2)$ and $(2,2,1)$, so\n\n$$\\vec d_1=(1,2,2)\\times(2,2,1)=\\hat i(2-4)-\\hat j(1-4)+\\hat k(2-4)=(-2,3,-2).$$\n\nSince $L_1$ passes through the origin, its points are $u(-2,3,-2)$.\n\n**Intersect $L_1$ with $L_2$.** Setting $u(-2,3,-2)=(3+t,\\ 2t-1,\\ 2t+4)$:\n\n$$-2u=3+t,\\qquad 3u=2t-1,\\qquad -2u=2t+4.$$\n\nThe first and third have the same left side, so $3+t=2t+4$, giving $t=-1$. Then $-2u=2$, so $u=-1$, and the middle equation checks: $3(-1)=-3=2(-1)-1$. ✓\n\nThe meeting point is\n\n$$I=(2,-3,2).$$\n\n**Walk along $L_3$.** A point on $L_3$ is $(3+2s,\\ 3+2s,\\ 2+s)$, so\n\n$$\\vec{I\\!A}=(1+2s,\\ 6+2s,\\ s),$$\n\n$$|\\vec{I\\!A}|^2=(1+2s)^2+(6+2s)^2+s^2=9s^2+28s+37=17.$$\n\n**Solve and use the integer condition.**\n\n$$9s^2+28s+20=0\\ \\Longrightarrow\\ s=-2\\ \\text{or}\\ s=-\\tfrac{10}{9}.$$\n\nOnly $s=-2$ gives integer coordinates, which is why the question says $a\\in\\mathbb{Z}$:\n\n$$(a,b,c)=(-1,-1,0).$$\n\n**Finish.** $a+b+c=-2$, so $(a+b+c)^2=\\mathbf{4}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

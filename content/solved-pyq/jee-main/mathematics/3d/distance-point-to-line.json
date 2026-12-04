@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.3d",
+ "chapterSlug": "3d",
+ "chapterFullSlug": "mat-3d",
+ "chapterName": "Three-Dimensional Geometry (Lines & Planes)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.3d.distance-point-to-line",
+ "subtopicSlug": "distance-point-to-line",
+ "subtopicName": "Distance from a point to a line",
+ "patterns": [
+  {
+   "id": "perpendicular-distance-by-projection",
+   "name": "Subtract the projection from the whole vector",
+   "approach_note": "Take any convenient point A on the line and form AP. Pythagoras in the right triangle gives distance squared = |AP| squared - (projection of AP on the direction) squared, and the projection is the dot product over the length. No parameter and no foot are needed, which is why this is faster than the perpendicularity route.",
+   "count": 1
+  },
+  {
+   "id": "distance-along-a-given-direction",
+   "name": "Distance measured along another line, not perpendicular",
+   "approach_note": "The words *along the line* change the question completely — the segment is no longer perpendicular to the first line. Take a general point on the first line, form the vector to the given point, and set it parallel to the second direction. The parameter is fixed by proportionality, and the length of that vector is the answer.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.distance-point-to-line",
+   "pattern_id": "distance-along-a-given-direction",
+   "format": "single",
+   "question": "The square of the distance of the point $(-2,-8,6)$ from the line\n\n$$\\frac{x-1}{1}=\\frac{y-1}{2}=\\frac{z}{-1}$$\n\nalong the line\n\n$$\\frac{x+5}{1}=\\frac{y+5}{-1}=\\frac{z}{2}$$\n\nis equal to:",
+   "options": [
+    "$3$",
+    "$6$",
+    "$8$",
+    "$12$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$6$"
+   },
+   "answer_source": "official",
+   "solution": "**Read the question carefully.** *Along the line* means the segment is drawn in the direction $(1,-1,2)$ of the second line — it is **not** the perpendicular distance. The perpendicularity method would give the wrong number here.\n\n**Take a general point on the first line.**\n\n$$B=(1+t,\\ 1+2t,\\ -t).$$\n\nFrom $A(-2,-8,6)$,\n\n$$\\vec{AB}=(3+t,\\ 9+2t,\\ -t-6).$$\n\n**Make it parallel to $(1,-1,2)$.** Comparing the first two components,\n\n$$\\frac{3+t}{1}=\\frac{9+2t}{-1}\\ \\Longrightarrow\\ -3-t=9+2t\\ \\Longrightarrow\\ t=-4.$$\n\nCheck the third: $\\dfrac{-t-6}{2}=\\dfrac{4-6}{2}=-1$, and $\\dfrac{3+t}{1}=-1$ as well. All three ratios agree, so the direction really is $(1,-1,2)$.\n\n**Finish.** At $t=-4$, $\\vec{AB}=(-1,1,-2)$, so\n\n$$|AB|^2=1+1+4=6.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.distance-point-to-line",
+   "pattern_id": "perpendicular-distance-by-projection",
+   "format": "single",
+   "question": "The square of the distance of the point $P(5,6,7)$ from the line\n\n$$\\frac{x-2}{2}=\\frac{y-5}{3}=\\frac{z-2}{4}$$\n\nis equal to:",
+   "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$8$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$6$"
+   },
+   "answer_source": "official",
+   "solution": "**Use Pythagoras rather than finding the foot.** Take the obvious point $A=(2,5,2)$ on the line, with direction $\\vec d=(2,3,4)$.\n\n$$\\vec{AP}=(3,1,5).$$\n\n**The three quantities needed.**\n\n$$|\\vec{AP}|^2=9+1+25=35,\\qquad \\vec{AP}\\cdot\\vec d=6+3+20=29,\\qquad |\\vec d|^2=4+9+16=29.$$\n\n**Split $\\vec{AP}$ into its parts.** The component along the line has length $\\dfrac{\\vec{AP}\\cdot\\vec d}{|\\vec d|}=\\dfrac{29}{\\sqrt{29}}=\\sqrt{29}$, so its square is $29$.\n\n**Finish.** The perpendicular part is what is left:\n\n$$d^2=|\\vec{AP}|^2-\\frac{(\\vec{AP}\\cdot\\vec d)^2}{|\\vec d|^2}=35-29=6.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

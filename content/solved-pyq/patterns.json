@@ -1,4 +1,57 @@
 {
+ "mat.3d.distance-point-to-line": [
+  {
+   "id": "perpendicular-distance-by-projection",
+   "name": "Subtract the projection from the whole vector",
+   "approach_note": "Take any convenient point A on the line and form AP. Pythagoras in the right triangle gives distance squared = |AP| squared - (projection of AP on the direction) squared, and the projection is the dot product over the length. No parameter and no foot are needed, which is why this is faster than the perpendicularity route."
+  },
+  {
+   "id": "distance-along-a-given-direction",
+   "name": "Distance measured along another line, not perpendicular",
+   "approach_note": "The words *along the line* change the question completely — the segment is no longer perpendicular to the first line. Take a general point on the first line, form the vector to the given point, and set it parallel to the second direction. The parameter is fixed by proportionality, and the length of that vector is the answer."
+  }
+ ],
+ "mat.3d.foot-and-image": [
+  {
+   "id": "foot-from-the-dot-product",
+   "name": "Find the foot by making the joining vector perpendicular",
+   "approach_note": "Write the foot as a general point on the line, subtract the given point, and set the dot product with the line's direction to zero. That single linear equation gives the parameter, and everything else in the question follows from it. The foot is also the midpoint of the segment that any question about images is really about."
+  },
+  {
+   "id": "image-is-twice-the-foot",
+   "name": "Image = 2 x foot - point",
+   "approach_note": "Reflecting a point in a line means the foot of the perpendicular is the midpoint of the point and its image. So find the foot first, then double it and subtract. When the image is given and something in it is unknown, use the two conditions separately: the midpoint lies on the line, and the joining vector is perpendicular to it."
+  }
+ ],
+ "mat.3d.lines-meeting": [
+  {
+   "id": "equate-the-two-parametrisations",
+   "name": "Give each line its own parameter and equate the points",
+   "approach_note": "Two lines are given and something about their common point is asked. Write a general point on each with *different* parameters, set the three coordinates equal, solve two of the equations and let the third one supply the remaining unknown. Using the same letter for both parameters is the classic way to lose the question."
+  },
+  {
+   "id": "transversal-through-two-lines",
+   "name": "A third line cutting across two given lines",
+   "approach_note": "One line is only described by how it meets two others. Take a general point on each of those two; the vector joining them is the transversal, so set it parallel to whatever direction is prescribed (or perpendicular to both, when the transversal is a common perpendicular). Two proportionality equations fix both parameters."
+  }
+ ],
+ "mat.3d.shortest-distance-and-angles": [
+  {
+   "id": "skew-lines-formula",
+   "name": "Shortest distance between two skew lines",
+   "approach_note": "Cross the two directions to get the common perpendicular, then project the vector joining the two base points onto it: the distance is that scalar triple product divided by the length of the cross product. Convert each line to a point and a direction first — the fractions in the point are there to make the arithmetic look worse than it is."
+  },
+  {
+   "id": "parallel-lines-distance",
+   "name": "Check whether the lines are parallel before using the formula",
+   "approach_note": "If the two directions are proportional the skew-lines formula collapses to zero over zero and is useless. For parallel lines, take the vector joining the base points, cross it with the common direction, and divide by the length of that direction."
+  },
+  {
+   "id": "common-perpendicular-direction",
+   "name": "Cross two directions, then take the angle",
+   "approach_note": "A line described only as *perpendicular to both* has the cross product of the two directions as its own direction — simplify it to its smallest integer form. Then the angle with a third line comes from the dot product, and tan is got from cos via sin = sqrt(1 - cos squared)."
+  }
+ ],
  "mat.complex.algebra-and-conjugates": [
   {
    "id": "equate-parts",

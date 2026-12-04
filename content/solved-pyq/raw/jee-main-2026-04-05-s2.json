@@ -414,22 +414,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "foot-from-the-dot-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let a triangle $PQR$ be such that $P$ and $Q$ lie on the line\n\n$$\\frac{x+3}{8}=\\frac{y-4}{2}=\\frac{z+1}{2}$$\n\nand are at a distance of $6$ units from $R(1,2,3)$. If $(\\alpha,\\beta,\\gamma)$ is the centroid of $\\triangle PQR$, then $\\alpha+\\beta+\\gamma$ is equal to:",
+   "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$8$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$6$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Do not find $P$ and $Q$ separately.** They are equidistant from $R$, so the triangle is isosceles and the foot of the perpendicular from $R$ to the line is exactly the **midpoint** $M$ of $PQ$. The centroid only needs $P+Q=2M$, so $M$ is all we require — and the distance $6$ never has to be used.\n\n**Find $M$.** A general point on the line is $(-3+8t,\\ 4+2t,\\ -1+2t)$, so\n\n$$\\vec{RM}=(-4+8t,\\ 2+2t,\\ -4+2t).$$\n\nSetting its dot product with the direction $(8,2,2)$ to zero:\n\n$$8(-4+8t)+2(2+2t)+2(-4+2t)=72t-36=0\\ \\Rightarrow\\ t=\\tfrac12.$$\n\nHence $M=(1,5,0)$.\n\n*(A sanity check that two such points exist: $|RM|^2=0+9+9=18$, and $\\sqrt{18}<6$, so the circle of radius $6$ about $R$ does cut the line twice.)*\n\n**Finish.** The centroid is\n\n$$\\frac{P+Q+R}{3}=\\frac{2M+R}{3}=\\frac{(2,10,0)+(1,2,3)}{3}=(1,4,1),$$\n\nso $\\alpha+\\beta+\\gamma=6$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q15",
@@ -443,22 +448,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "image-is-twice-the-foot",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the distance of the point $(a,2,5)$ from the image of the point $(1,2,7)$ in the line\n\n$$\\frac{x}{1}=\\frac{y-1}{1}=\\frac{z-2}{2}$$\n\nis $4$, then the sum of all possible values of $a$ is equal to:",
+   "options": [
+    "$11$",
+    "$9$",
+    "$6$",
+    "$4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$6$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the foot of the perpendicular.** A general point on the line is $(t,\\ 1+t,\\ 2+2t)$, so from $A(1,2,7)$,\n\n$$\\vec{AF}=(t-1,\\ t-1,\\ 2t-5).$$\n\nSetting the dot product with $(1,1,2)$ to zero:\n\n$$(t-1)+(t-1)+2(2t-5)=6t-12=0\\ \\Rightarrow\\ t=2,$$\n\nso $F=(2,3,6)$.\n\n**Double it.** The image is\n\n$$B=2F-A=(4-1,\\ 6-2,\\ 12-7)=(3,4,5).$$\n\n**Impose the distance.** From $(a,2,5)$ to $(3,4,5)$:\n\n$$(a-3)^2+(2-4)^2+(5-5)^2=16\\ \\Longrightarrow\\ (a-3)^2=12.$$\n\n**Finish.** So $a=3\\pm2\\sqrt3$ — two values, and although each is irrational their sum is not:\n\n$$a_1+a_2=6.$$\n\n*(Because $(a-3)^2=12$ is a quadratic $a^2-6a-3=0$, the sum of roots is $6$ by Vieta — no need to take the square root at all.)*",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q16",

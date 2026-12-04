@@ -443,22 +443,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "parallel-lines-distance",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the foot of perpendicular from the point $(\\lambda,2,3)$ on the line\n\n$$\\frac{x-4}{1}=\\frac{y-9}{2}=\\frac{z-5}{1}$$\n\nbe the point $(1,\\mu,2)$. Then the distance between the lines\n\n$$\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z+4}{6}\\qquad\\text{and}\\qquad \\frac{x-\\lambda}{2}=\\frac{y-\\mu}{3}=\\frac{z+5}{6}$$\n\nis equal to:",
+   "options": [
+    "$\\dfrac{12}{7}$",
+    "$\\dfrac{\\sqrt{145}}{7}$",
+    "$\\dfrac{\\sqrt{146}}{7}$",
+    "$\\dfrac{\\sqrt{143}}{7}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{\\sqrt{146}}{7}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find $\\mu$ from the line alone.** A general point is $(4+t,\\ 9+2t,\\ 5+t)$. Matching the $x$ coordinate of the foot, $4+t=1$ gives $t=-3$, and then\n\n$$\\mu=9-6=3,\\qquad z=5-3=2\\ \\checkmark.$$\n\n**Find $\\lambda$ from perpendicularity.** The vector from $(\\lambda,2,3)$ to $(1,3,2)$ is $(1-\\lambda,\\ 1,\\ -1)$, and dotting with $(1,2,1)$:\n\n$$(1-\\lambda)+2-1=0\\ \\Longrightarrow\\ \\lambda=2.$$\n\n**Look at the two lines before reaching for a formula.** They are\n\n$$\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z+4}{6}\\qquad\\text{and}\\qquad \\frac{x-2}{2}=\\frac{y-3}{3}=\\frac{z+5}{6}.$$\n\nThe direction $(2,3,6)$ is **the same for both** — these lines are parallel, not skew, so the usual $\\vec b_1\\times\\vec b_2$ would be the zero vector and the skew formula would collapse.\n\n**Use the parallel-line formula.** With $\\vec{AB}=(1,1,-1)$ joining the base points and $\\vec d=(2,3,6)$, $|\\vec d|=7$:\n\n$$\\vec{AB}\\times\\vec d=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&1&-1\\\\2&3&6\\end{vmatrix}=\\hat i(6+3)-\\hat j(6+2)+\\hat k(3-2)=(9,-8,1).$$\n\n**Finish.**\n\n$$d=\\frac{\\sqrt{81+64+1}}{7}=\\frac{\\sqrt{146}}{7}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q16",
@@ -690,11 +695,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.3d",
    "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.3d.lines-meeting",
+   "pattern_id": "transversal-through-two-lines",
    "format": "numerical",
-   "question": "",
+   "question": "Let a line $L_1$ pass through the origin and be perpendicular to the lines\n\n$$L_2:\\ \\vec r=(3+t)\\hat i+(2t-1)\\hat j+(2t+4)\\hat k\\quad\\text{and}\\quad L_3:\\ \\vec r=(3+2s)\\hat i+(3+2s)\\hat j+(2+s)\\hat k,\\qquad t,s\\in\\mathbb{R}.$$\n\nIf $(a,b,c)$, $a\\in\\mathbb{Z}$, is the point on $L_3$ at a distance of $\\sqrt{17}$ from the point of intersection of $L_1$ and $L_2$, then $(a+b+c)^2$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -702,10 +707,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Direction of $L_1$.** The directions of $L_2$ and $L_3$ are $(1,2,2)$ and $(2,2,1)$, so\n\n$$\\vec d_1=(1,2,2)\\times(2,2,1)=\\hat i(2-4)-\\hat j(1-4)+\\hat k(2-4)=(-2,3,-2).$$\n\nSince $L_1$ passes through the origin, its points are $u(-2,3,-2)$.\n\n**Intersect $L_1$ with $L_2$.** Setting $u(-2,3,-2)=(3+t,\\ 2t-1,\\ 2t+4)$:\n\n$$-2u=3+t,\\qquad 3u=2t-1,\\qquad -2u=2t+4.$$\n\nThe first and third have the same left side, so $3+t=2t+4$, giving $t=-1$. Then $-2u=2$, so $u=-1$, and the middle equation checks: $3(-1)=-3=2(-1)-1$. ✓\n\nThe meeting point is\n\n$$I=(2,-3,2).$$\n\n**Walk along $L_3$.** A point on $L_3$ is $(3+2s,\\ 3+2s,\\ 2+s)$, so\n\n$$\\vec{I\\!A}=(1+2s,\\ 6+2s,\\ s),$$\n\n$$|\\vec{I\\!A}|^2=(1+2s)^2+(6+2s)^2+s^2=9s^2+28s+37=17.$$\n\n**Solve and use the integer condition.**\n\n$$9s^2+28s+20=0\\ \\Longrightarrow\\ s=-2\\ \\text{or}\\ s=-\\tfrac{10}{9}.$$\n\nOnly $s=-2$ gives integer coordinates, which is why the question says $a\\in\\mathbb{Z}$:\n\n$$(a,b,c)=(-1,-1,0).$$\n\n**Finish.** $a+b+c=-2$, so $(a+b+c)^2=\\mathbf{4}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q24",

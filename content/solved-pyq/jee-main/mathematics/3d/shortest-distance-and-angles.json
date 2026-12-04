@@ -1,0 +1,176 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.3d",
+ "chapterSlug": "3d",
+ "chapterFullSlug": "mat-3d",
+ "chapterName": "Three-Dimensional Geometry (Lines & Planes)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.3d.shortest-distance-and-angles",
+ "subtopicSlug": "shortest-distance-and-angles",
+ "subtopicName": "Shortest distance and angles between lines",
+ "patterns": [
+  {
+   "id": "skew-lines-formula",
+   "name": "Shortest distance between two skew lines",
+   "approach_note": "Cross the two directions to get the common perpendicular, then project the vector joining the two base points onto it: the distance is that scalar triple product divided by the length of the cross product. Convert each line to a point and a direction first — the fractions in the point are there to make the arithmetic look worse than it is.",
+   "count": 2
+  },
+  {
+   "id": "parallel-lines-distance",
+   "name": "Check whether the lines are parallel before using the formula",
+   "approach_note": "If the two directions are proportional the skew-lines formula collapses to zero over zero and is useless. For parallel lines, take the vector joining the base points, cross it with the common direction, and divide by the length of that direction.",
+   "count": 1
+  },
+  {
+   "id": "common-perpendicular-direction",
+   "name": "Cross two directions, then take the angle",
+   "approach_note": "A line described only as *perpendicular to both* has the cross product of the two directions as its own direction — simplify it to its smallest integer form. Then the angle with a third line comes from the dot product, and tan is got from cos via sin = sqrt(1 - cos squared).",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "skew-lines-formula",
+   "format": "single",
+   "question": "The shortest distance between the lines\n\n$$\\vec r=\\left(\\frac13\\hat i+2\\hat j+\\frac83\\hat k\\right)+\\lambda\\left(2\\hat i-5\\hat j+6\\hat k\\right)$$\n\nand\n\n$$\\vec r=\\left(-\\frac23\\hat i-\\frac13\\hat k\\right)+\\mu\\left(\\hat j-\\hat k\\right),\\qquad \\lambda,\\mu\\in\\mathbb{R},$$\n\nis:",
+   "options": [
+    "$\\sqrt5$",
+    "$3$",
+    "$2\\sqrt3$",
+    "$\\sqrt{15}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$3$"
+   },
+   "answer_source": "official",
+   "solution": "**Name the pieces.**\n\n$$\\vec a_1=\\left(\\tfrac13,2,\\tfrac83\\right),\\ \\vec b_1=(2,-5,6);\\qquad \\vec a_2=\\left(-\\tfrac23,0,-\\tfrac13\\right),\\ \\vec b_2=(0,1,-1).$$\n\n**The joining vector.** The thirds are designed to cancel:\n\n$$\\vec a_2-\\vec a_1=\\left(-\\tfrac23-\\tfrac13,\\ 0-2,\\ -\\tfrac13-\\tfrac83\\right)=(-1,-2,-3).$$\n\n**The common perpendicular.**\n\n$$\\vec b_1\\times\\vec b_2=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&-5&6\\\\0&1&-1\\end{vmatrix}=\\hat i(5-6)-\\hat j(-2-0)+\\hat k(2-0)=(-1,2,2),$$\n\nwhose length is $\\sqrt{1+4+4}=3$.\n\n**Project and divide.**\n\n$$(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)=(-1)(-1)+(-2)(2)+(-3)(2)=1-4-6=-9.$$\n\n**Finish.**\n\n$$d=\\frac{|-9|}{3}=3.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q14",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "skew-lines-formula",
+   "format": "single",
+   "question": "The shortest distance between the lines\n\n$$\\frac{x-4}{1}=\\frac{y-3}{2}=\\frac{z-2}{-3}\\qquad\\text{and}\\qquad \\frac{x+2}{2}=\\frac{y-6}{4}=\\frac{z-5}{-5}$$\n\nis:",
+   "options": [
+    "$\\dfrac{5\\sqrt6}{6}$",
+    "$2\\sqrt5$",
+    "$3\\sqrt5$",
+    "$4\\sqrt5$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$3\\sqrt5$"
+   },
+   "answer_source": "official",
+   "solution": "**Read off the data.**\n\n$$\\vec a_1=(4,3,2),\\ \\vec b_1=(1,2,-3);\\qquad \\vec a_2=(-2,6,5),\\ \\vec b_2=(2,4,-5).$$\n\n*(The directions are nearly proportional — $1,2$ matches $2,4$ — but the third components $-3$ and $-5$ break it, so the lines are genuinely skew and the standard formula applies.)*\n\n**Cross the directions.**\n\n$$\\vec b_1\\times\\vec b_2=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&-3\\\\2&4&-5\\end{vmatrix}=\\hat i(-10+12)-\\hat j(-5+6)+\\hat k(4-4)=(2,-1,0),$$\n\nwith length $\\sqrt5$. The zero in the $\\hat k$ slot is what makes the rest easy.\n\n**Project the joining vector.**\n\n$$\\vec a_2-\\vec a_1=(-6,3,3),\\qquad (-6,3,3)\\cdot(2,-1,0)=-12-3+0=-15.$$\n\n**Finish.**\n\n$$d=\\frac{15}{\\sqrt5}=3\\sqrt5.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "common-perpendicular-direction",
+   "format": "single",
+   "question": "Let a line $L$ be perpendicular to both the lines\n\n$$L_1:\\ \\frac{x+1}{3}=\\frac{y+3}{5}=\\frac{z+5}{7}\\qquad\\text{and}\\qquad L_2:\\ \\frac{x-2}{1}=\\frac{y-4}{4}=\\frac{z-6}{7}.$$\n\nIf $\\theta$ is the acute angle between the lines $L$ and\n\n$$L_3:\\ \\frac{x-\\frac87}{2}=\\frac{y-\\frac47}{1}=\\frac{z}{2},$$\n\nthen $\\tan\\theta$ is equal to:",
+   "options": [
+    "$\\dfrac32\\sqrt2$",
+    "$\\dfrac52\\sqrt2$",
+    "$\\dfrac53\\sqrt2$",
+    "$\\dfrac43\\sqrt2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac52\\sqrt2$"
+   },
+   "answer_source": "official",
+   "solution": "**Direction of $L$.** Perpendicular to both means the cross product of the two directions:\n\n$$\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\3&5&7\\\\1&4&7\\end{vmatrix}=\\hat i(35-28)-\\hat j(21-7)+\\hat k(12-5)=(7,-14,7).$$\n\nDivide by $7$: the direction is $(1,-2,1)$. Simplifying here keeps the rest of the arithmetic small.\n\n**Angle with $L_3$.** Its direction is $(2,1,2)$, so\n\n$$\\cos\\theta=\\frac{|2-2+2|}{\\sqrt{1+4+1}\\cdot\\sqrt{4+1+4}}=\\frac{2}{3\\sqrt6}.$$\n\n*(The base points of $L_3$ are irrelevant — only directions matter for an angle.)*\n\n**Convert to $\\tan$.**\n\n$$\\sin\\theta=\\sqrt{1-\\frac{4}{54}}=\\sqrt{\\frac{50}{54}}=\\sqrt{\\frac{25}{27}}=\\frac{5}{3\\sqrt3}.$$\n\n**Finish.**\n\n$$\\tan\\theta=\\frac{5/(3\\sqrt3)}{2/(3\\sqrt6)}=\\frac{5}{3\\sqrt3}\\cdot\\frac{3\\sqrt6}{2}=\\frac{5\\sqrt6}{2\\sqrt3}=\\frac{5\\sqrt2}{2}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "parallel-lines-distance",
+   "format": "single",
+   "question": "Let the foot of perpendicular from the point $(\\lambda,2,3)$ on the line\n\n$$\\frac{x-4}{1}=\\frac{y-9}{2}=\\frac{z-5}{1}$$\n\nbe the point $(1,\\mu,2)$. Then the distance between the lines\n\n$$\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z+4}{6}\\qquad\\text{and}\\qquad \\frac{x-\\lambda}{2}=\\frac{y-\\mu}{3}=\\frac{z+5}{6}$$\n\nis equal to:",
+   "options": [
+    "$\\dfrac{12}{7}$",
+    "$\\dfrac{\\sqrt{145}}{7}$",
+    "$\\dfrac{\\sqrt{146}}{7}$",
+    "$\\dfrac{\\sqrt{143}}{7}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{\\sqrt{146}}{7}$"
+   },
+   "answer_source": "official",
+   "solution": "**Find $\\mu$ from the line alone.** A general point is $(4+t,\\ 9+2t,\\ 5+t)$. Matching the $x$ coordinate of the foot, $4+t=1$ gives $t=-3$, and then\n\n$$\\mu=9-6=3,\\qquad z=5-3=2\\ \\checkmark.$$\n\n**Find $\\lambda$ from perpendicularity.** The vector from $(\\lambda,2,3)$ to $(1,3,2)$ is $(1-\\lambda,\\ 1,\\ -1)$, and dotting with $(1,2,1)$:\n\n$$(1-\\lambda)+2-1=0\\ \\Longrightarrow\\ \\lambda=2.$$\n\n**Look at the two lines before reaching for a formula.** They are\n\n$$\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z+4}{6}\\qquad\\text{and}\\qquad \\frac{x-2}{2}=\\frac{y-3}{3}=\\frac{z+5}{6}.$$\n\nThe direction $(2,3,6)$ is **the same for both** — these lines are parallel, not skew, so the usual $\\vec b_1\\times\\vec b_2$ would be the zero vector and the skew formula would collapse.\n\n**Use the parallel-line formula.** With $\\vec{AB}=(1,1,-1)$ joining the base points and $\\vec d=(2,3,6)$, $|\\vec d|=7$:\n\n$$\\vec{AB}\\times\\vec d=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&1&-1\\\\2&3&6\\end{vmatrix}=\\hat i(6+3)-\\hat j(6+2)+\\hat k(3-2)=(9,-8,1).$$\n\n**Finish.**\n\n$$d=\\frac{\\sqrt{81+64+1}}{7}=\\frac{\\sqrt{146}}{7}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

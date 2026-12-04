@@ -1,0 +1,265 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.3d",
+ "chapterSlug": "3d",
+ "chapterFullSlug": "mat-3d",
+ "chapterName": "Three-Dimensional Geometry (Lines & Planes)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.3d.foot-and-image",
+ "subtopicSlug": "foot-and-image",
+ "subtopicName": "Foot of perpendicular and image of a point",
+ "patterns": [
+  {
+   "id": "foot-from-the-dot-product",
+   "name": "Find the foot by making the joining vector perpendicular",
+   "approach_note": "Write the foot as a general point on the line, subtract the given point, and set the dot product with the line's direction to zero. That single linear equation gives the parameter, and everything else in the question follows from it. The foot is also the midpoint of the segment that any question about images is really about.",
+   "count": 3
+  },
+  {
+   "id": "image-is-twice-the-foot",
+   "name": "Image = 2 x foot - point",
+   "approach_note": "Reflecting a point in a line means the foot of the perpendicular is the midpoint of the point and its image. So find the foot first, then double it and subtract. When the image is given and something in it is unknown, use the two conditions separately: the midpoint lies on the line, and the joining vector is perpendicular to it.",
+   "count": 4
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 7,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "foot-from-the-dot-product",
+   "format": "single",
+   "question": "Let a line $L$ passing through the point $(1,1,1)$ be perpendicular to both the vectors $2\\hat{i}+2\\hat{j}+\\hat{k}$ and $\\hat{i}+2\\hat{j}+2\\hat{k}$. If $P(a,b,c)$ is the foot of perpendicular from the origin on the line $L$, then the value of $34(a+b+c)$ is:",
+   "options": [
+    "$50$",
+    "$80$",
+    "$100$",
+    "$120$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$100$"
+   },
+   "answer_source": "official",
+   "solution": "**Get the direction of $L$.** Perpendicular to both vectors means the cross product:\n\n$$\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&2&1\\\\1&2&2\\end{vmatrix}=\\hat i(4-2)-\\hat j(4-1)+\\hat k(4-2)=(2,-3,2).$$\n\nSo $L$ is\n\n$$(1+2t,\\ 1-3t,\\ 1+2t).$$\n\n**Make the vector from the origin perpendicular to $L$.** The foot $P$ is the point on $L$ whose position vector has zero dot product with the direction:\n\n$$2(1+2t)-3(1-3t)+2(1+2t)=0.$$\n\nExpanding: $2+4t-3+9t+2+4t=1+17t=0$, so $t=-\\dfrac{1}{17}$.\n\n**Read off $P$.**\n\n$$P=\\left(1-\\frac{2}{17},\\ 1+\\frac{3}{17},\\ 1-\\frac{2}{17}\\right)=\\left(\\frac{15}{17},\\ \\frac{20}{17},\\ \\frac{15}{17}\\right).$$\n\n**Finish.** $a+b+c=\\dfrac{50}{17}$, so\n\n$$34(a+b+c)=34\\cdot\\frac{50}{17}=100.$$\n\n*(The factor $34$ in the question is a hint that the answer has a $17$ in the denominator.)*",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "foot-from-the-dot-product",
+   "format": "single",
+   "question": "Let the point $A$ be the foot of perpendicular drawn from the point $P(a,b,0)$ on the line\n\n$$\\frac{x-1}{2}=\\frac{y-2}{1}=\\frac{z-\\alpha}{3}.$$\n\nIf the midpoint of the line segment $PA$ is $\\left(0,\\dfrac34,\\dfrac{-1}{4}\\right)$, then the value of $a^2+b^2+\\alpha^2$ is equal to:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$6$",
+    "$9$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$1$"
+   },
+   "answer_source": "official",
+   "solution": "**Name the foot.** Write $A=(1+2t,\\ 2+t,\\ \\alpha+3t)$ for some parameter $t$.\n\n**Use the midpoint to express $a$, $b$ and $\\alpha$ in terms of $t$.** Averaging $P(a,b,0)$ with $A$ coordinate by coordinate:\n\n$$\\frac{a+1+2t}{2}=0\\ \\Rightarrow\\ a=-1-2t,$$\n$$\\frac{b+2+t}{2}=\\frac34\\ \\Rightarrow\\ b=-\\tfrac12-t,$$\n$$\\frac{\\alpha+3t}{2}=-\\frac14\\ \\Rightarrow\\ \\alpha+3t=-\\tfrac12.$$\n\n**Now impose perpendicularity.** The vector $\\vec{PA}$ must be perpendicular to the direction $(2,1,3)$. Using the three results above,\n\n$$\\vec{PA}=\\big(1+2t-a,\\ 2+t-b,\\ \\alpha+3t\\big)=\\left(2+4t,\\ \\tfrac52+2t,\\ -\\tfrac12\\right).$$\n\nSetting the dot product to zero:\n\n$$2(2+4t)+\\left(\\tfrac52+2t\\right)+3\\left(-\\tfrac12\\right)=10t+5=0\\ \\Rightarrow\\ t=-\\tfrac12.$$\n\n**Back-substitute.**\n\n$$a=-1+1=0,\\qquad b=-\\tfrac12+\\tfrac12=0,\\qquad \\alpha=-\\tfrac12+\\tfrac32=1.$$\n\n**Finish.** $a^2+b^2+\\alpha^2=0+0+1=1$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q14",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "image-is-twice-the-foot",
+   "format": "single",
+   "question": "If $\\left(2\\alpha+1,\\ \\alpha^2-3\\alpha,\\ \\dfrac{\\alpha-1}{2}\\right)$ is the image of $(\\alpha,\\ 2\\alpha,\\ 1)$ in the line\n\n$$\\frac{x-2}{3}=\\frac{y-1}{2}=\\frac{z}{1},$$\n\nthen the possible value(s) of $\\alpha$ is (are)",
+   "options": [
+    "Only $3$",
+    "Only $3$ and $-1$",
+    "Only $3$, $\\dfrac14$ and $-1$",
+    "Only $3$ and $\\dfrac14$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Only $3$"
+   },
+   "answer_source": "official",
+   "solution": "**Two conditions, not one.** A point $B$ is the image of $A$ in a line exactly when (i) $\\vec{AB}$ is perpendicular to the line and (ii) the midpoint of $AB$ lies on the line. Both must be checked — this question is built on candidates that satisfy only the first.\n\n**Condition (i): perpendicularity.**\n\n$$\\vec{AB}=\\left(\\alpha+1,\\ \\alpha^2-5\\alpha,\\ \\frac{\\alpha-3}{2}\\right).$$\n\nDotting with $(3,2,1)$ and multiplying by $2$:\n\n$$6(\\alpha+1)+4(\\alpha^2-5\\alpha)+(\\alpha-3)=4\\alpha^2-13\\alpha+3=0.$$\n\nFactoring, $(\\alpha-3)(4\\alpha-1)=0$, so $\\alpha=3$ or $\\alpha=\\dfrac14$. Both options list these, so the question is decided entirely by the second condition.\n\n**Condition (ii): the midpoint lies on the line.**\n\n$$M=\\left(\\frac{3\\alpha+1}{2},\\ \\frac{\\alpha^2-\\alpha}{2},\\ \\frac{\\alpha+1}{4}\\right).$$\n\nFor $\\alpha=3$: $M=(5,3,1)$, and\n\n$$\\frac{5-2}{3}=1,\\qquad \\frac{3-1}{2}=1,\\qquad \\frac{1}{1}=1.\\ \\checkmark$$\n\nFor $\\alpha=\\dfrac14$: $M=\\left(\\dfrac78,\\ -\\dfrac{3}{32},\\ \\dfrac{5}{16}\\right)$, and\n\n$$\\frac{\\frac78-2}{3}=-\\frac38=-\\frac{6}{16},\\qquad\\text{but}\\qquad \\frac{z}{1}=\\frac{5}{16}.$$\n\nThese disagree, so $\\alpha=\\dfrac14$ fails — it makes $AB$ perpendicular to the line's direction, but $AB$ never actually crosses the line.\n\n**Finish.** Only $\\alpha=3$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q14",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "foot-from-the-dot-product",
+   "format": "single",
+   "question": "Let a triangle $PQR$ be such that $P$ and $Q$ lie on the line\n\n$$\\frac{x+3}{8}=\\frac{y-4}{2}=\\frac{z+1}{2}$$\n\nand are at a distance of $6$ units from $R(1,2,3)$. If $(\\alpha,\\beta,\\gamma)$ is the centroid of $\\triangle PQR$, then $\\alpha+\\beta+\\gamma$ is equal to:",
+   "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$8$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$6$"
+   },
+   "answer_source": "official",
+   "solution": "**Do not find $P$ and $Q$ separately.** They are equidistant from $R$, so the triangle is isosceles and the foot of the perpendicular from $R$ to the line is exactly the **midpoint** $M$ of $PQ$. The centroid only needs $P+Q=2M$, so $M$ is all we require — and the distance $6$ never has to be used.\n\n**Find $M$.** A general point on the line is $(-3+8t,\\ 4+2t,\\ -1+2t)$, so\n\n$$\\vec{RM}=(-4+8t,\\ 2+2t,\\ -4+2t).$$\n\nSetting its dot product with the direction $(8,2,2)$ to zero:\n\n$$8(-4+8t)+2(2+2t)+2(-4+2t)=72t-36=0\\ \\Rightarrow\\ t=\\tfrac12.$$\n\nHence $M=(1,5,0)$.\n\n*(A sanity check that two such points exist: $|RM|^2=0+9+9=18$, and $\\sqrt{18}<6$, so the circle of radius $6$ about $R$ does cut the line twice.)*\n\n**Finish.** The centroid is\n\n$$\\frac{P+Q+R}{3}=\\frac{2M+R}{3}=\\frac{(2,10,0)+(1,2,3)}{3}=(1,4,1),$$\n\nso $\\alpha+\\beta+\\gamma=6$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "image-is-twice-the-foot",
+   "format": "single",
+   "question": "If the distance of the point $(a,2,5)$ from the image of the point $(1,2,7)$ in the line\n\n$$\\frac{x}{1}=\\frac{y-1}{1}=\\frac{z-2}{2}$$\n\nis $4$, then the sum of all possible values of $a$ is equal to:",
+   "options": [
+    "$11$",
+    "$9$",
+    "$6$",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$6$"
+   },
+   "answer_source": "official",
+   "solution": "**Find the foot of the perpendicular.** A general point on the line is $(t,\\ 1+t,\\ 2+2t)$, so from $A(1,2,7)$,\n\n$$\\vec{AF}=(t-1,\\ t-1,\\ 2t-5).$$\n\nSetting the dot product with $(1,1,2)$ to zero:\n\n$$(t-1)+(t-1)+2(2t-5)=6t-12=0\\ \\Rightarrow\\ t=2,$$\n\nso $F=(2,3,6)$.\n\n**Double it.** The image is\n\n$$B=2F-A=(4-1,\\ 6-2,\\ 12-7)=(3,4,5).$$\n\n**Impose the distance.** From $(a,2,5)$ to $(3,4,5)$:\n\n$$(a-3)^2+(2-4)^2+(5-5)^2=16\\ \\Longrightarrow\\ (a-3)^2=12.$$\n\n**Finish.** So $a=3\\pm2\\sqrt3$ — two values, and although each is irrational their sum is not:\n\n$$a_1+a_2=6.$$\n\n*(Because $(a-3)^2=12$ is a quadratic $a^2-6a-3=0$, the sum of roots is $6$ by Vieta — no need to take the square root at all.)*",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "image-is-twice-the-foot",
+   "format": "single",
+   "question": "Let the image of the point $P(1,6,a)$ in the line\n\n$$L:\\ \\frac{x}{1}=\\frac{y-1}{2}=\\frac{z-a+1}{b},\\qquad b>0,$$\n\nbe $\\left(\\dfrac{a}{3},\\ 0,\\ a+c\\right)$. If $S(\\alpha,\\beta,\\gamma)$, $\\alpha>0$, is the point on $L$ such that the distance of $S$ from the foot of perpendicular from the point $P$ on $L$ is $2\\sqrt{14}$, then $\\alpha+\\beta+\\gamma$ is equal to:",
+   "options": [
+    "$19$",
+    "$20$",
+    "$21$",
+    "$22$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$21$"
+   },
+   "answer_source": "official",
+   "solution": "**The foot is the midpoint of $P$ and its image.**\n\n$$F=\\left(\\frac{1+\\frac a3}{2},\\ \\frac{6+0}{2},\\ \\frac{a+(a+c)}{2}\\right)=\\left(\\frac{1+\\frac a3}{2},\\ 3,\\ \\frac{2a+c}{2}\\right).$$\n\n**Use the $y$ coordinate to fix the parameter.** On $L$, a point is $(t,\\ 1+2t,\\ a-1+bt)$. Since $F$ has $y=3$, we get $1+2t=3$, so $t=1$ and therefore $F_x=1$.\n\n**That gives $a$.**\n\n$$\\frac{1+\\frac a3}{2}=1\\ \\Longrightarrow\\ \\frac a3=1\\ \\Longrightarrow\\ a=3.$$\n\nSo $P=(1,6,3)$ and $F=(1,3,2+b)$.\n\n**Perpendicularity gives $b$.**\n\n$$\\vec{PF}=(0,-3,b-1),\\qquad (0,-3,b-1)\\cdot(1,2,b)=-6+b^2-b=0.$$\n\nSo $b^2-b-6=0$, giving $b=3$ or $b=-2$; since $b>0$, $b=3$. Hence $F=(1,3,5)$.\n\n**Now walk along $L$.** The direction $(1,2,3)$ has length $\\sqrt{14}$, so moving a distance $2\\sqrt{14}$ from $F$ (which sits at $t=1$) means $|t-1|=2$:\n\n$$t=3\\ \\Rightarrow\\ S=(3,7,11),\\qquad t=-1\\ \\Rightarrow\\ S=(-1,-1,-1).$$\n\nThe condition $\\alpha>0$ picks the first.\n\n**Finish.** $\\alpha+\\beta+\\gamma=3+7+11=21$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.foot-and-image",
+   "pattern_id": "image-is-twice-the-foot",
+   "format": "numerical",
+   "question": "Let the image of the point $P(0,-5,0)$ in the line $\\dfrac{x-1}{2}=\\dfrac{y}{1}=\\dfrac{z+1}{-2}$ be the point $R$, and the image of the point $Q\\left(0,\\dfrac{-1}{2},0\\right)$ in the line $\\dfrac{x-1}{-1}=\\dfrac{y+9}{4}=\\dfrac{z+1}{1}$ be the point $S$. Then the square of the area of the parallelogram $PQRS$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 162,
+    "text": "162"
+   },
+   "answer_source": "official",
+   "solution": "**Reflect $P$ in the first line.** A general point is $(1+2t,\\ t,\\ -1-2t)$, so from $P(0,-5,0)$,\n\n$$\\vec{PF_1}=(1+2t,\\ t+5,\\ -1-2t).$$\n\nDotting with $(2,1,-2)$:\n\n$$2(1+2t)+(t+5)-2(-1-2t)=9t+9=0\\ \\Rightarrow\\ t=-1,$$\n\nso $F_1=(-1,-1,1)$ and\n\n$$R=2F_1-P=(-2,\\ 3,\\ 2).$$\n\n**Reflect $Q$ in the second line.** A general point is $(1-s,\\ -9+4s,\\ -1+s)$, so from $Q\\left(0,-\\tfrac12,0\\right)$,\n\n$$\\vec{QF_2}=\\left(1-s,\\ -\\tfrac{17}{2}+4s,\\ -1+s\\right).$$\n\nDotting with $(-1,4,1)$:\n\n$$-(1-s)+4\\left(-\\tfrac{17}{2}+4s\\right)+(-1+s)=18s-36=0\\ \\Rightarrow\\ s=2,$$\n\nso $F_2=(-1,-1,1)$ as well — the two lines share this foot — and\n\n$$S=2F_2-Q=\\left(-2,\\ -\\tfrac32,\\ 2\\right).$$\n\n**Check it really is a parallelogram.**\n\n$$\\vec{PQ}=\\left(0,\\tfrac92,0\\right),\\qquad \\vec{SR}=\\left(0,\\tfrac92,0\\right).\\ \\checkmark$$\n\n**Take the cross product.** With $\\vec{PS}=\\left(-2,\\ -\\tfrac32+5,\\ 2\\right)=\\left(-2,\\tfrac72,2\\right)$,\n\n$$\\vec{PQ}\\times\\vec{PS}=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\0&\\tfrac92&0\\\\-2&\\tfrac72&2\\end{vmatrix}=\\hat i(9-0)-\\hat j(0-0)+\\hat k(0+9)=(9,0,9).$$\n\n**Finish.** The area is $|(9,0,9)|=9\\sqrt2$, so its square is\n\n$$162.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
