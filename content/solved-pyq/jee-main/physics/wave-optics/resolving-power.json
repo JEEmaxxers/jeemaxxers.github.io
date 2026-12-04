@@ -1,0 +1,94 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.wave-optics",
+ "chapterSlug": "wave-optics",
+ "chapterFullSlug": "phy-wave-optics",
+ "chapterName": "Wave Optics",
+ "unit": "Optics",
+ "subtopic": "phy.wave-optics.resolving-power",
+ "subtopicSlug": "resolving-power",
+ "subtopicName": "Resolving power of a telescope",
+ "patterns": [
+  {
+   "id": "rayleigh-criterion",
+   "name": "Rayleigh's criterion for a telescope",
+   "approach_note": "One formula, $\\theta=\\dfrac{1.22\\lambda}{a}$, where $\\theta$ is the smallest resolvable angle in radians and $a$ the aperture diameter. A *smaller* $\\theta$ means better resolution and needs a *larger* aperture. Keep $\\lambda$ and $a$ in the same units and watch the metre-to-centimetre conversion the answer usually asks for.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q44",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 44,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.resolving-power",
+   "pattern_id": "rayleigh-criterion",
+   "format": "single",
+   "question": "A telescope with objective diameter $R$ is used to observe a distant star emitting light of wavelength $500\\ \\mathrm{nm}$, at a resolution of $5\\times10^{-7}$ radian. The value of $R$ is $\\underline{\\hphantom{xxxx}}$ cm.",
+   "options": [
+    "61",
+    "122",
+    "244",
+    "305"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "122"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Write Rayleigh's criterion.**\n\n$$\\theta=\\frac{1.22\\,\\lambda}{R}\\;\\Rightarrow\\;R=\\frac{1.22\\,\\lambda}{\\theta}$$\n\n**Step 2 — Substitute.** Both the wavelength and the resolution are given to the same power of ten, which makes the arithmetic trivial:\n\n$$R=\\frac{1.22\\times500\\times10^{-9}}{5\\times10^{-7}}=\\frac{1.22\\times5\\times10^{-7}}{5\\times10^{-7}}=1.22\\ \\mathrm{m}$$\n\n**Step 3 — Convert to centimetres.**\n\n$$R=122\\ \\mathrm{cm}$$\n\n**Option 2.** Option 1 drops the factor $1.22$ and halves the result, option 3 doubles it — both come from mishandling the single constant in the formula, so it is worth writing the criterion down before substituting anything.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.resolving-power",
+   "pattern_id": "rayleigh-criterion",
+   "format": "numerical",
+   "question": "Some distant star is to be observed by some telescope of diameter of objective lens $a$, at an angular resolution of $3.0\\times10^{-7}$ radian. If the wavelength of light from the star reaching the telescope is $500\\ \\mathrm{nm}$, the minimum diameter of the objective lens of the telescope is $\\underline{\\hphantom{xxxx}}$ cm. (nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 203,
+    "text": "203"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Rayleigh's criterion.**\n\n$$\\theta=\\frac{1.22\\,\\lambda}{a}\\;\\Rightarrow\\;a=\\frac{1.22\\,\\lambda}{\\theta}$$\n\nThe aperture that just achieves a stated resolution is the **minimum** usable one — a smaller lens would give a larger $\\theta$ and fail to separate the images.\n\n**Step 2 — Substitute.**\n\n$$a=\\frac{1.22\\times500\\times10^{-9}}{3.0\\times10^{-7}}=\\frac{6.10\\times10^{-7}}{3.0\\times10^{-7}}=2.033\\ \\mathrm{m}$$\n\n**Step 3 — Convert and round.**\n\n$$a=203.3\\ \\mathrm{cm}\\approx203\\ \\mathrm{cm}$$\n\n**Answer: $203$.**\n\nThe demanded resolution here is finer than in the $5\\times10^{-7}$ radian version of this problem, and the aperture duly grows — resolution and aperture are inversely proportional, so asking for an angle $5/3$ times smaller costs a lens $5/3$ times wider.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

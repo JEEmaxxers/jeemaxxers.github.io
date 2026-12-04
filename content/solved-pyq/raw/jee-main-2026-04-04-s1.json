@@ -990,22 +990,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.single-slit-diffraction",
+   "pattern_id": "single-slit-minima-and-widths",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A slit of width $a$ is illuminated by light of wavelength $\\lambda$. The linear separation between $1^{\\mathrm{st}}$ and $3^{\\mathrm{rd}}$ minima in the diffraction pattern produced on a screen placed at a distance $D$ from the slit system is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [
+    "$\\dfrac{D\\lambda}{a}$",
+    "$1.5\\dfrac{D\\lambda}{a}$",
+    "$2\\dfrac{D\\lambda}{a}$",
+    "$3\\dfrac{D\\lambda}{a}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$2\\dfrac{D\\lambda}{a}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Locate the minima.** For a single slit the $n$-th minimum satisfies $a\\sin\\theta_n=n\\lambda$. On a distant screen $\\sin\\theta\\approx\\tan\\theta=y/D$, so\n\n$$y_n=\\frac{nD\\lambda}{a}$$\n\n**Step 2 — Subtract.** The minima are equally spaced, and we want the third minus the first:\n\n$$y_3-y_1=\\frac{3D\\lambda}{a}-\\frac{1D\\lambda}{a}=\\frac{2D\\lambda}{a}$$\n\n**Option 3.**\n\nThe trap is option 4, which comes from reading \"$3^{\\mathrm{rd}}$ minimum\" as the separation itself. Note also that this $2D\\lambda/a$ happens to equal the width of the central maximum — the central peak spans exactly two of these minimum-to-minimum gaps, because it runs from the $-1$st to the $+1$st minimum.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q34",
@@ -1313,22 +1318,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.resolving-power",
+   "pattern_id": "rayleigh-criterion",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A telescope with objective diameter $R$ is used to observe a distant star emitting light of wavelength $500\\ \\mathrm{nm}$, at a resolution of $5\\times10^{-7}$ radian. The value of $R$ is $\\underline{\\hphantom{xxxx}}$ cm.",
+   "options": [
+    "61",
+    "122",
+    "244",
+    "305"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "122"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Write Rayleigh's criterion.**\n\n$$\\theta=\\frac{1.22\\,\\lambda}{R}\\;\\Rightarrow\\;R=\\frac{1.22\\,\\lambda}{\\theta}$$\n\n**Step 2 — Substitute.** Both the wavelength and the resolution are given to the same power of ten, which makes the arithmetic trivial:\n\n$$R=\\frac{1.22\\times500\\times10^{-9}}{5\\times10^{-7}}=\\frac{1.22\\times5\\times10^{-7}}{5\\times10^{-7}}=1.22\\ \\mathrm{m}$$\n\n**Step 3 — Convert to centimetres.**\n\n$$R=122\\ \\mathrm{cm}$$\n\n**Option 2.** Option 1 drops the factor $1.22$ and halves the result, option 3 doubles it — both come from mishandling the single constant in the formula, so it is worth writing the criterion down before substituting anything.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q45",
@@ -1342,22 +1352,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.polarisation",
+   "pattern_id": "brewster-angle-and-the-reflected-wave",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An unpolarized light is incident on the plane interface of air-dielectric medium shown in figure. If the incident angle is equal to Brewster angle, identify the expression representing reflected wave.",
+   "options": [
+    "$(E_x\\hat{i}+E_y\\hat{j})\\sin\\left(kx-kz-\\omega t\\right)$",
+    "$(E_x\\hat{i}+E_z\\hat{k})\\sin\\left(kx+ky-\\omega t\\right)$",
+    "$(E_x\\hat{j}+E_y\\hat{k})\\sin\\left(ky+kz-\\omega t\\right)$",
+    "$(E_x\\hat{i}+E_y\\hat{j}+E_z\\hat{k})\\sin\\left(kx+ky-kz-\\omega t\\right)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$(E_x\\hat{i}+E_y\\hat{j})\\sin\\left(kx-kz-\\omega t\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "Read the axes off the figure first: $x$ and $y$ lie **in** the interface, and $z$ points down **into** the medium. The light arrives from the air side travelling downwards, in the $x$–$z$ plane.\n\n**Step 1 — Which way does the reflected wave travel?** Reflection reverses the component along the normal and leaves the component in the surface untouched. The incident wave has positive $x$ and positive $z$ components of propagation, so the reflected wave has a positive $x$ component and a **negative** $z$ component. A wave travelling that way carries the phase\n\n$$\\sin\\!\\left(kx-kz-\\omega t\\right)$$\n\nThat already eliminates options 2 and 3, whose phases describe waves running along $+y$ — along the surface, which no reflected ray does.\n\n**Step 2 — What is the reflected wave's polarisation?** This is what the Brewster condition is for. At the Brewster angle the component polarised *in* the plane of incidence is transmitted entirely, and only the component polarised **perpendicular to the plane of incidence** is reflected. Perpendicular to the plane of incidence means lying in the plane of the interface — so the reflected field has **no component along the normal $\\hat{k}$**.\n\n**Step 3 — Eliminate option 4.** It retains an $E_z\\hat{k}$ term, which is exactly the component Brewster reflection removes. (It is also the only option describing an unpolarised beam, with all three components present — but the reflected beam at this angle is completely plane polarised.)\n\n**Option 1** is what survives: the right direction of travel, and an electric field confined to the plane of the surface.\n\nThe useful habit here is to settle the direction of propagation from the signs in the phase **before** thinking about polarisation at all; it usually halves the options in one step.",
+   "svg": "<svg viewBox=\"0 0 380 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Unpolarised light striking the horizontal air-dielectric interface, with x and y axes in the surface and z pointing down into the medium\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Unpolarised light striking the horizontal air-dielectric interface, with x and y axes in the surface and z pointing down into the medium</title><path d=\"M 70 140 L 250 140 L 320 92 L 140 92 Z\"/><line x1=\"70\" y1=\"140\" x2=\"70\" y2=\"196\"/><path d=\"M 70 202 L 66.5 194 L 73.5 194 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"250\" y1=\"140\" x2=\"276\" y2=\"140\"/><path d=\"M 282 140 L 274 136.5 L 274 143.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"140\" y1=\"92\" x2=\"160\" y2=\"78\"/><path d=\"M 165 74 L 156.5 76 L 160.5 81.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"96\" y1=\"42\" x2=\"150\" y2=\"104\"/><path d=\"M 155 110 L 146 106 L 151 101.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"112\" y1=\"38\" x2=\"166\" y2=\"100\"/><path d=\"M 171 106 L 162 102 L 167 97.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"128\" y1=\"34\" x2=\"182\" y2=\"96\"/><path d=\"M 187 102 L 178 98 L 183 93.5 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"28\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">incident light</text><text x=\"236\" y=\"112\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Air</text><text x=\"150\" y=\"168\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Medium</text><text x=\"170\" y=\"70\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"288\" y=\"144\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">y</text><text x=\"62\" y=\"214\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">z</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q46",

@@ -1377,11 +1377,11 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.single-slit-diffraction",
+   "pattern_id": "single-slit-minima-and-widths",
    "format": "numerical",
-   "question": "",
+   "question": "In single slit diffraction pattern, the wavelength of light used is $628\\ \\mathrm{nm}$ and slit width is $0.2\\ \\mathrm{mm}$, the angular width of central maximum is $\\alpha\\times10^{-2}$ degrees. The value of $\\alpha$ is $\\underline{\\hphantom{xxxx}}$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1389,10 +1389,10 @@
     "text": "36"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — The central maximum is bounded by the first minima.** The first minimum on either side lies at $\\sin\\theta=\\lambda/a$, so the full angular width is **twice** that:\n\n$$\\alpha_{\\text{ang}}=\\frac{2\\lambda}{a}$$\n\n**Step 2 — Put the numbers in, in SI units.**\n\n$$\\frac{2\\lambda}{a}=\\frac{2\\times628\\times10^{-9}}{0.2\\times10^{-3}}=\\frac{1256\\times10^{-9}}{2\\times10^{-4}}=6.28\\times10^{-3}\\ \\mathrm{rad}$$\n\n**Step 3 — Convert to degrees.** Notice that $6.28\\times10^{-3}=2\\pi\\times10^{-3}$, which makes the conversion exact:\n\n$$\\theta=2\\pi\\times10^{-3}\\times\\frac{180^\\circ}{\\pi}=360\\times10^{-3}=0.360^\\circ$$\n\n$$0.360^\\circ=36\\times10^{-2}\\ \\text{degrees}$$\n\n**Answer: $36$.**\n\nThe wavelength $628\\ \\mathrm{nm}$ was chosen precisely so that $2\\lambda/a$ comes out as a round multiple of $\\pi$ — a hint that the conversion is meant to be done exactly rather than with a calculator.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q47",

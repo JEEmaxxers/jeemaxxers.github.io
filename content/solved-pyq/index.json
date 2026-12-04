@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 170,
+   "count": 183,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 15,
+     "count": 28,
      "units": [
       {
        "name": "Optics",
@@ -111,6 +111,90 @@
              "id": "two-positions-same-magnification",
              "name": "The same magnification happens at two positions",
              "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.wave-optics",
+         "slug": "wave-optics",
+         "fullSlug": "phy-wave-optics",
+         "name": "Wave Optics",
+         "count": 13,
+         "subtopics": [
+          {
+           "id": "phy.wave-optics.intensity-and-path-difference",
+           "slug": "intensity-and-path-difference",
+           "name": "Intensity and path difference",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "intensity-from-the-phase-difference",
+             "name": "Intensity from the phase difference",
+             "count": 3
+            },
+            {
+             "id": "path-difference-from-the-geometry",
+             "name": "Getting the path difference from the geometry",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.wave-optics.polarisation",
+           "slug": "polarisation",
+           "name": "Polarisation and Malus's law",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "malus-law-through-a-stack",
+             "name": "Malus's law through a stack",
+             "count": 2
+            },
+            {
+             "id": "brewster-angle-and-the-reflected-wave",
+             "name": "Brewster angle and the reflected wave",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.wave-optics.fringe-width-and-fringe-shift",
+           "slug": "fringe-width-and-fringe-shift",
+           "name": "Fringe width and fringe shift",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "a-medium-changes-the-optical-path",
+             "name": "When a medium changes the optical path",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.wave-optics.resolving-power",
+           "slug": "resolving-power",
+           "name": "Resolving power of a telescope",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "rayleigh-criterion",
+             "name": "Rayleigh's criterion for a telescope",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.wave-optics.single-slit-diffraction",
+           "slug": "single-slit-diffraction",
+           "name": "Single-slit diffraction",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "single-slit-minima-and-widths",
+             "name": "Minima, and the width of the central maximum",
+             "count": 2
             }
            ]
           }
@@ -1066,10 +1150,10 @@
   }
  },
  "totals": {
-  "published": 170,
+  "published": 183,
   "held": 0,
-  "notTranscribed": 505,
-  "subtopics": 52,
-  "patterns": 96
+  "notTranscribed": 492,
+  "subtopics": 57,
+  "patterns": 103
  }
 }

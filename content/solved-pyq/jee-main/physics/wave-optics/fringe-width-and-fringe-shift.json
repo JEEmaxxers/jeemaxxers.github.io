@@ -1,0 +1,94 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.wave-optics",
+ "chapterSlug": "wave-optics",
+ "chapterFullSlug": "phy-wave-optics",
+ "chapterName": "Wave Optics",
+ "unit": "Optics",
+ "subtopic": "phy.wave-optics.fringe-width-and-fringe-shift",
+ "subtopicSlug": "fringe-width-and-fringe-shift",
+ "subtopicName": "Fringe width and fringe shift",
+ "patterns": [
+  {
+   "id": "a-medium-changes-the-optical-path",
+   "name": "When a medium changes the optical path",
+   "approach_note": "Two standard consequences. Immersing the whole apparatus divides the wavelength, and therefore the fringe width, by $\\mu$: $\\beta'=\\beta/\\mu$. Covering **one** slit with a slab of thickness $t$ adds an extra optical path $(\\mu-1)t$ to that arm, shifting the whole pattern by $(\\mu-1)t/\\lambda$ fringes without changing the fringe width.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q50",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.fringe-width-and-fringe-shift",
+   "pattern_id": "a-medium-changes-the-optical-path",
+   "format": "numerical",
+   "question": "In a double slit experiment, when one of the slits is covered by a transparent mica sheet of refractive index $1.56$, the central fringe shifts to the position of $7^{\\mathrm{th}}$ bright fringe, obtained with both slits uncovered. If the light source wavelength is $450\\ \\mathrm{nm}$, the thickness of mica sheet is $\\alpha\\times10^{-9}\\ \\mathrm{m}$. The value of $\\alpha$ is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5625,
+    "text": "5625"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — What the sheet does.** Light through the covered slit travels a geometrical distance $t$ inside the mica instead of through air, so its optical path grows by\n\n$$\\Delta_{\\text{extra}}=(\\mu-1)t$$\n\nThe whole pattern slides towards the covered slit, but the fringe width is unchanged — only the position of the zero-order fringe moves.\n\n**Step 2 — Translate the shift into a path difference.** The centre has moved to where the $7^{\\mathrm{th}}$ bright fringe used to be, and consecutive bright fringes differ by one wavelength of path:\n\n$$(\\mu-1)t=7\\lambda$$\n\n**Step 3 — Solve for $t$.**\n\n$$t=\\frac{7\\lambda}{\\mu-1}=\\frac{7\\times450\\times10^{-9}}{1.56-1}=\\frac{3150\\times10^{-9}}{0.56}$$\n\n$$t=5625\\times10^{-9}\\ \\mathrm{m}$$\n\n**Answer: $5625$.**\n\nA sanity check on the size: $5.6\\ \\mathrm{\\mu m}$ is about a hundredth of a millimetre, which is a plausible thickness for a thin mica flake — and it has to be many wavelengths thick to shift the pattern by seven whole fringes.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q39",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 39,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.fringe-width-and-fringe-shift",
+   "pattern_id": "a-medium-changes-the-optical-path",
+   "format": "single",
+   "question": "In Young's double slit experiment, the fringe width of the interference pattern produced on the screen is $2.4\\ \\mathrm{\\mu m}$. If the experiment is carried out in another medium having refractive index $1.2$, the fringe width will be $\\underline{\\hphantom{xxxx}}$ $\\mathrm{\\mu m}$.",
+   "options": [
+    "$1.2$",
+    "$2$",
+    "$2.4$",
+    "$2.88$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — What actually changes.** The fringe width is\n\n$$\\beta=\\frac{D\\lambda}{d}$$\n\nMoving the experiment into a medium leaves the geometry $D$ and $d$ alone. What changes is the wavelength: the frequency is set by the source and cannot change, while the speed falls by a factor $\\mu$, so\n\n$$\\lambda'=\\frac{\\lambda}{\\mu}$$\n\n**Step 2 — Scale the fringe width.**\n\n$$\\beta'=\\frac{\\beta}{\\mu}=\\frac{2.4}{1.2}=2\\ \\mathrm{\\mu m}$$\n\n**Option 2.**\n\nThe fringes get **closer together** in a denser medium, so any option larger than $2.4\\ \\mathrm{\\mu m}$ can be dismissed before any arithmetic — which removes option 4 immediately.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

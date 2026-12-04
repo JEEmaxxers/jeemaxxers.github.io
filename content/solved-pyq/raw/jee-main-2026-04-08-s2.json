@@ -1416,11 +1416,11 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.resolving-power",
+   "pattern_id": "rayleigh-criterion",
    "format": "numerical",
-   "question": "",
+   "question": "Some distant star is to be observed by some telescope of diameter of objective lens $a$, at an angular resolution of $3.0\\times10^{-7}$ radian. If the wavelength of light from the star reaching the telescope is $500\\ \\mathrm{nm}$, the minimum diameter of the objective lens of the telescope is $\\underline{\\hphantom{xxxx}}$ cm. (nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1428,10 +1428,10 @@
     "text": "203"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Rayleigh's criterion.**\n\n$$\\theta=\\frac{1.22\\,\\lambda}{a}\\;\\Rightarrow\\;a=\\frac{1.22\\,\\lambda}{\\theta}$$\n\nThe aperture that just achieves a stated resolution is the **minimum** usable one — a smaller lens would give a larger $\\theta$ and fail to separate the images.\n\n**Step 2 — Substitute.**\n\n$$a=\\frac{1.22\\times500\\times10^{-9}}{3.0\\times10^{-7}}=\\frac{6.10\\times10^{-7}}{3.0\\times10^{-7}}=2.033\\ \\mathrm{m}$$\n\n**Step 3 — Convert and round.**\n\n$$a=203.3\\ \\mathrm{cm}\\approx203\\ \\mathrm{cm}$$\n\n**Answer: $203$.**\n\nThe demanded resolution here is finer than in the $5\\times10^{-7}$ radian version of this problem, and the aperture duly grows — resolution and aperture are inversely proportional, so asking for an angle $5/3$ times smaller costs a lens $5/3$ times wider.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q48",

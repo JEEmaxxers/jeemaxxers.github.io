@@ -1367,11 +1367,11 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "intensity-from-the-phase-difference",
    "format": "numerical",
-   "question": "",
+   "question": "In a Young's double slit experiment, the intensity at some point on the screen is found to be $\\dfrac{3}{4}$ times of the maximum of the interference pattern. The path difference between the interfering waves at this point is $\\dfrac{\\lambda}{x}$ where $\\lambda$ is wavelength of the incident light. The value of $x$ is $\\underline{\\hphantom{xxxx}}$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1379,10 +1379,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — Use the intensity formula.** For two equal sources,\n\n$$I=I_{\\max}\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)$$\n\n**Step 2 — Solve for the phase difference.**\n\n$$\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=\\frac{3}{4}\\;\\Rightarrow\\;\\cos\\frac{\\phi}{2}=\\frac{\\sqrt3}{2}\\;\\Rightarrow\\;\\frac{\\phi}{2}=\\frac{\\pi}{6}\\;\\Rightarrow\\;\\phi=\\frac{\\pi}{3}$$\n\n**Step 3 — Convert the phase to a path difference.**\n\n$$\\Delta=\\frac{\\lambda}{2\\pi}\\,\\phi=\\frac{\\lambda}{2\\pi}\\cdot\\frac{\\pi}{3}=\\frac{\\lambda}{6}$$\n\nComparing with $\\Delta=\\lambda/x$ gives $x=6$.\n\n**Answer: $6$.**\n\nThe question asks for the path difference in the form $\\lambda/x$, which quietly tells you to take the smallest positive solution; $\\phi=5\\pi/3$ would satisfy the cosine equation too, but gives $\\Delta=5\\lambda/6$, not of the required form.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q47",

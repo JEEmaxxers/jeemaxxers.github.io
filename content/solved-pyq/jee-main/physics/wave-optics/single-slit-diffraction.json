@@ -1,0 +1,94 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.wave-optics",
+ "chapterSlug": "wave-optics",
+ "chapterFullSlug": "phy-wave-optics",
+ "chapterName": "Wave Optics",
+ "unit": "Optics",
+ "subtopic": "phy.wave-optics.single-slit-diffraction",
+ "subtopicSlug": "single-slit-diffraction",
+ "subtopicName": "Single-slit diffraction",
+ "patterns": [
+  {
+   "id": "single-slit-minima-and-widths",
+   "name": "Minima, and the width of the central maximum",
+   "approach_note": "Minima sit at $a\\sin\\theta=n\\lambda$, so on a screen at distance $D$ the $n$-th minimum is at $y_n=\\dfrac{nD\\lambda}{a}$ and consecutive minima are evenly spaced. The central maximum runs between the two first minima, so it is **twice** as wide as the others: angular width $2\\lambda/a$, linear width $2D\\lambda/a$.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q46",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.single-slit-diffraction",
+   "pattern_id": "single-slit-minima-and-widths",
+   "format": "numerical",
+   "question": "In single slit diffraction pattern, the wavelength of light used is $628\\ \\mathrm{nm}$ and slit width is $0.2\\ \\mathrm{mm}$, the angular width of central maximum is $\\alpha\\times10^{-2}$ degrees. The value of $\\alpha$ is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 36,
+    "text": "36"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — The central maximum is bounded by the first minima.** The first minimum on either side lies at $\\sin\\theta=\\lambda/a$, so the full angular width is **twice** that:\n\n$$\\alpha_{\\text{ang}}=\\frac{2\\lambda}{a}$$\n\n**Step 2 — Put the numbers in, in SI units.**\n\n$$\\frac{2\\lambda}{a}=\\frac{2\\times628\\times10^{-9}}{0.2\\times10^{-3}}=\\frac{1256\\times10^{-9}}{2\\times10^{-4}}=6.28\\times10^{-3}\\ \\mathrm{rad}$$\n\n**Step 3 — Convert to degrees.** Notice that $6.28\\times10^{-3}=2\\pi\\times10^{-3}$, which makes the conversion exact:\n\n$$\\theta=2\\pi\\times10^{-3}\\times\\frac{180^\\circ}{\\pi}=360\\times10^{-3}=0.360^\\circ$$\n\n$$0.360^\\circ=36\\times10^{-2}\\ \\text{degrees}$$\n\n**Answer: $36$.**\n\nThe wavelength $628\\ \\mathrm{nm}$ was chosen precisely so that $2\\lambda/a$ comes out as a round multiple of $\\pi$ — a hint that the conversion is meant to be done exactly rather than with a calculator.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.single-slit-diffraction",
+   "pattern_id": "single-slit-minima-and-widths",
+   "format": "single",
+   "question": "A slit of width $a$ is illuminated by light of wavelength $\\lambda$. The linear separation between $1^{\\mathrm{st}}$ and $3^{\\mathrm{rd}}$ minima in the diffraction pattern produced on a screen placed at a distance $D$ from the slit system is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [
+    "$\\dfrac{D\\lambda}{a}$",
+    "$1.5\\dfrac{D\\lambda}{a}$",
+    "$2\\dfrac{D\\lambda}{a}$",
+    "$3\\dfrac{D\\lambda}{a}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$2\\dfrac{D\\lambda}{a}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Locate the minima.** For a single slit the $n$-th minimum satisfies $a\\sin\\theta_n=n\\lambda$. On a distant screen $\\sin\\theta\\approx\\tan\\theta=y/D$, so\n\n$$y_n=\\frac{nD\\lambda}{a}$$\n\n**Step 2 — Subtract.** The minima are equally spaced, and we want the third minus the first:\n\n$$y_3-y_1=\\frac{3D\\lambda}{a}-\\frac{1D\\lambda}{a}=\\frac{2D\\lambda}{a}$$\n\n**Option 3.**\n\nThe trap is option 4, which comes from reading \"$3^{\\mathrm{rd}}$ minimum\" as the separation itself. Note also that this $2D\\lambda/a$ happens to equal the width of the central maximum — the central peak spans exactly two of these minimum-to-minimum gaps, because it runs from the $-1$st to the $+1$st minimum.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

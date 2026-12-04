@@ -1266,22 +1266,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.polarisation",
+   "pattern_id": "malus-law-through-a-stack",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An unpolarized light of certain intensity passes through a combination of two polarizers whose transmission axes are at $30^\\circ$ and $90^\\circ$, respectively, with respect to the horizontal axis. A third polarizer with its transmission axis at $60^\\circ$ with the horizontal axis is placed between the two existing polarizers. The ratio of the output intensities with and without the third polarizer is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [
+    "$3/4$",
+    "$4/3$",
+    "$9/4$",
+    "$4/9$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$9/4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The first polariser halves the unpolarised intensity in both arrangements, so let $I_1=I_0/2$ be the intensity after it. That common factor will cancel in the ratio, but it is worth writing down to keep the bookkeeping straight.\n\n**Without the third polariser.** The axes are at $30^\\circ$ and $90^\\circ$, so the angle between them is $60^\\circ$:\n\n$$I_{\\text{without}}=I_1\\cos^{2}60^\\circ=I_1\\cdot\\frac14=\\frac{I_0}{8}$$\n\n**With the third polariser.** Now the light passes $30^\\circ\\to60^\\circ\\to90^\\circ$, and **each** step turns the plane by only $30^\\circ$:\n\n$$I_{\\text{with}}=I_1\\cos^{2}30^\\circ\\cos^{2}30^\\circ=I_1\\left(\\frac34\\right)\\left(\\frac34\\right)=\\frac{9I_1}{16}=\\frac{9I_0}{32}$$\n\n**Ratio.**\n\n$$\\frac{I_{\\text{with}}}{I_{\\text{without}}}=\\frac{9I_0/32}{I_0/8}=\\frac{9}{32}\\times\\frac{8}{1}=\\frac{9}{4}$$\n\n**Option 3.**\n\nThe result is bigger than $1$, which is the counter-intuitive part: inserting an *extra* absorbing sheet lets **more** light through. Two $30^\\circ$ rotations cost less than one $60^\\circ$ rotation because $\\cos^2$ falls off faster than linearly. The same effect taken to its limit is how a stack of polarisers can turn light through a full $90^\\circ$ with almost no loss.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q43",
@@ -1498,11 +1503,11 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.fringe-width-and-fringe-shift",
+   "pattern_id": "a-medium-changes-the-optical-path",
    "format": "numerical",
-   "question": "",
+   "question": "In a double slit experiment, when one of the slits is covered by a transparent mica sheet of refractive index $1.56$, the central fringe shifts to the position of $7^{\\mathrm{th}}$ bright fringe, obtained with both slits uncovered. If the light source wavelength is $450\\ \\mathrm{nm}$, the thickness of mica sheet is $\\alpha\\times10^{-9}\\ \\mathrm{m}$. The value of $\\alpha$ is $\\underline{\\hphantom{xxxx}}$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1510,10 +1515,10 @@
     "text": "5625"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — What the sheet does.** Light through the covered slit travels a geometrical distance $t$ inside the mica instead of through air, so its optical path grows by\n\n$$\\Delta_{\\text{extra}}=(\\mu-1)t$$\n\nThe whole pattern slides towards the covered slit, but the fringe width is unchanged — only the position of the zero-order fringe moves.\n\n**Step 2 — Translate the shift into a path difference.** The centre has moved to where the $7^{\\mathrm{th}}$ bright fringe used to be, and consecutive bright fringes differ by one wavelength of path:\n\n$$(\\mu-1)t=7\\lambda$$\n\n**Step 3 — Solve for $t$.**\n\n$$t=\\frac{7\\lambda}{\\mu-1}=\\frac{7\\times450\\times10^{-9}}{1.56-1}=\\frac{3150\\times10^{-9}}{0.56}$$\n\n$$t=5625\\times10^{-9}\\ \\mathrm{m}$$\n\n**Answer: $5625$.**\n\nA sanity check on the size: $5.6\\ \\mathrm{\\mu m}$ is about a hundredth of a millimetre, which is a plausible thickness for a thin mica flake — and it has to be many wavelengths thick to shift the pattern by seven whole fringes.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q51",

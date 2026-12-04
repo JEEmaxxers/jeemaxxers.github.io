@@ -1353,22 +1353,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "intensity-from-the-phase-difference",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In a Young double slit experiment, the wavelength of incident light is $6000\\ \\mathrm{\\mathring{A}}$, the separation between slits $S_1$ and $S_2$ is $5\\ \\mathrm{cm}$ and the distance between slits plane and screen is $50\\ \\mathrm{cm}$, as shown in the figure below. If the resultant intensity at $P$ is equal to the intensity due to individual slits, the path difference between interfering waves is $\\underline{\\hphantom{xxxx}}$ $\\mathrm{\\mathring{A}}$.",
+   "options": [
+    "$4000$",
+    "$3000$",
+    "$2000$",
+    "$1000$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$4000\\ \\mathrm{\\mathring{A}}$ and $2000\\ \\mathrm{\\mathring{A}}$ — the official key accepts both options 1 and 3"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 — Write the condition.** Let $I_s$ be the intensity each slit would produce on its own. Two such sources interfering give\n\n$$I=4I_s\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)$$\n\nThe question states that the resultant at $P$ equals the single-slit intensity, so set $I=I_s$:\n\n$$4I_s\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=I_s\\;\\Rightarrow\\;\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=\\frac14$$\n\n**Step 2 — Both roots are physical.** Taking the square root gives\n\n$$\\cos\\frac{\\phi}{2}=\\pm\\frac12\\;\\Rightarrow\\;\\frac{\\phi}{2}=\\frac{\\pi}{3}\\ \\text{or}\\ \\frac{2\\pi}{3}\\;\\Rightarrow\\;\\phi=\\frac{2\\pi}{3}\\ \\text{or}\\ \\frac{4\\pi}{3}$$\n\nThis is the step that is easy to lose: the intensity depends on $\\cos^2$, so a negative cosine serves just as well, and there are **two** points in each fringe period where the intensity takes this value.\n\n**Step 3 — Convert each phase to a path difference.**\n\n$$\\Delta=\\frac{\\lambda}{2\\pi}\\,\\phi$$\n\n$$\\Delta_1=\\frac{\\lambda}{2\\pi}\\cdot\\frac{2\\pi}{3}=\\frac{\\lambda}{3}=\\frac{6000}{3}=2000\\ \\mathrm{\\mathring{A}}$$\n\n$$\\Delta_2=\\frac{\\lambda}{2\\pi}\\cdot\\frac{4\\pi}{3}=\\frac{2\\lambda}{3}=\\frac{2\\times6000}{3}=4000\\ \\mathrm{\\mathring{A}}$$\n\n**Both $2000\\ \\mathrm{\\mathring{A}}$ and $4000\\ \\mathrm{\\mathring{A}}$ are correct**, and the official key accepts options 1 and 3 alike.\n\nNotice that the slit separation and screen distance printed on the figure are never used. They fix *where* on the screen such a point lies, but the question only asks for the path difference, which follows from the intensity condition alone.",
+   "svg": "<svg viewBox=\"0 0 400 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Young's double slit layout: source S on the left, slits S1 and S2 in a screen plane, and a distant screen carrying the axial point O-prime and the off-axis point P\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Young's double slit layout: source S on the left, slits S1 and S2 in a screen plane, and a distant screen carrying the axial point O-prime and the off-axis point P</title><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"68\"/><line x1=\"150\" y1=\"78\" x2=\"150\" y2=\"120\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"162\"/><line x1=\"338\" y1=\"28\" x2=\"338\" y2=\"198\"/><circle cx=\"46\" cy=\"100\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"50\" y1=\"98\" x2=\"147\" y2=\"74\"/><line x1=\"50\" y1=\"102\" x2=\"147\" y2=\"124\"/><line x1=\"153\" y1=\"74\" x2=\"336\" y2=\"174\"/><line x1=\"153\" y1=\"124\" x2=\"336\" y2=\"174\"/><line x1=\"50\" y1=\"100\" x2=\"334\" y2=\"100\" stroke-dasharray=\"6 4\"/><line x1=\"156\" y1=\"56\" x2=\"332\" y2=\"56\" stroke-dasharray=\"5 3\"/><path d=\"M 150 56 L 158 52.6 L 158 59.4 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 338 56 L 330 52.6 L 330 59.4 Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"338\" cy=\"174\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"86\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"8\" y=\"124\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">λ = 6000 Å</text><text x=\"134\" y=\"66\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S₁</text><text x=\"134\" y=\"134\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S₂</text><text x=\"244\" y=\"48\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">50 cm</text><text x=\"348\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">O′</text><text x=\"348\" y=\"178\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text></svg>",
+   "status": "published",
+   "notes": "The official NTA key marks two options correct for this question, 4000 Å and 2000 Å, because the intensity condition has two solutions in one period. Our solution derives both."
   },
   {
    "id": "jee-main-2026-04-06-s2-q46",

@@ -1,0 +1,166 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.wave-optics",
+ "chapterSlug": "wave-optics",
+ "chapterFullSlug": "phy-wave-optics",
+ "chapterName": "Wave Optics",
+ "unit": "Optics",
+ "subtopic": "phy.wave-optics.intensity-and-path-difference",
+ "subtopicSlug": "intensity-and-path-difference",
+ "subtopicName": "Intensity and path difference",
+ "patterns": [
+  {
+   "id": "intensity-from-the-phase-difference",
+   "name": "Intensity from the phase difference",
+   "approach_note": "Convert the path difference to a phase with $\\phi=\\dfrac{2\\pi}{\\lambda}\\Delta$, then use $I=I_{\\max}\\cos^2(\\phi/2)$. Working backwards from a given intensity, remember that $\\cos(\\phi/2)$ can be negative as well as positive, so a question can have more than one valid path difference.",
+   "count": 3
+  },
+  {
+   "id": "path-difference-from-the-geometry",
+   "name": "Getting the path difference from the geometry",
+   "approach_note": "When the question describes a *position* rather than a fringe number, find $y$ from the geometry first and then use $\\Delta=\\dfrac{yd}{D}$. \"Opposite one slit\" means $y=d/2$; a point on the axis means $y=0$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q46",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "intensity-from-the-phase-difference",
+   "format": "numerical",
+   "question": "In a Young's double slit experiment, the intensity at some point on the screen is found to be $\\dfrac{3}{4}$ times of the maximum of the interference pattern. The path difference between the interfering waves at this point is $\\dfrac{\\lambda}{x}$ where $\\lambda$ is wavelength of the incident light. The value of $x$ is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 6,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Use the intensity formula.** For two equal sources,\n\n$$I=I_{\\max}\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)$$\n\n**Step 2 — Solve for the phase difference.**\n\n$$\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=\\frac{3}{4}\\;\\Rightarrow\\;\\cos\\frac{\\phi}{2}=\\frac{\\sqrt3}{2}\\;\\Rightarrow\\;\\frac{\\phi}{2}=\\frac{\\pi}{6}\\;\\Rightarrow\\;\\phi=\\frac{\\pi}{3}$$\n\n**Step 3 — Convert the phase to a path difference.**\n\n$$\\Delta=\\frac{\\lambda}{2\\pi}\\,\\phi=\\frac{\\lambda}{2\\pi}\\cdot\\frac{\\pi}{3}=\\frac{\\lambda}{6}$$\n\nComparing with $\\Delta=\\lambda/x$ gives $x=6$.\n\n**Answer: $6$.**\n\nThe question asks for the path difference in the form $\\lambda/x$, which quietly tells you to take the smallest positive solution; $\\phi=5\\pi/3$ would satisfy the cosine equation too, but gives $\\Delta=5\\lambda/6$, not of the required form.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q42",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "path-difference-from-the-geometry",
+   "format": "single",
+   "question": "The maximum intensity in a Young's double slit experiment is $I_o$. Distance between the slits $(d)$ is $5\\lambda$, where $\\lambda$ is the wavelength of light used. The intensity of the fringe, exactly opposite to one of the slits on the screen, placed at $D=10d$ is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [
+    "$\\dfrac{I_o}{4}$",
+    "$\\dfrac{I_o}{2}$",
+    "$I_o$",
+    "$\\dfrac{3I_o}{4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{I_o}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Turn the description into a value of $y$.** The centre of the pattern lies opposite the midpoint of the two slits, so a point directly opposite one slit is half the slit separation away from it:\n\n$$y=\\frac{d}{2}$$\n\n**Step 2 — Path difference.**\n\n$$\\Delta=\\frac{yd}{D}=\\frac{(d/2)\\,d}{D}=\\frac{d^{2}}{2D}$$\n\n**Step 3 — Put the given values in.** With $d=5\\lambda$ and $D=10d=50\\lambda$,\n\n$$\\Delta=\\frac{(5\\lambda)^{2}}{2(50\\lambda)}=\\frac{25\\lambda^{2}}{100\\lambda}=\\frac{\\lambda}{4}$$\n\n**Step 4 — Convert to a phase and then an intensity.**\n\n$$\\phi=\\frac{2\\pi}{\\lambda}\\cdot\\frac{\\lambda}{4}=\\frac{\\pi}{2}$$\n\n$$I=I_o\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=I_o\\cos^{2}\\frac{\\pi}{4}=\\frac{I_o}{2}$$\n\n**Option 2.**\n\nNote that this point is neither a bright nor a dark fringe — a quarter-wavelength of path puts it exactly halfway between the two, which is why the answer is a clean half of the maximum.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "intensity-from-the-phase-difference",
+   "format": "single",
+   "question": "In interference experiment the path difference between two interfering waves at a point $A$ on the screen is $\\lambda/3$, where $\\lambda$ is the wavelength of these waves, and at another point $B$ the path difference is $\\lambda/6$. The ratio of intensities at points $A$ and $B$ is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [
+    "$3$",
+    "$4$",
+    "$1/3$",
+    "$1/4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$1/3$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Convert each path difference to a phase.**\n\n$$\\phi=\\frac{2\\pi}{\\lambda}\\Delta$$\n\n$$\\phi_A=\\frac{2\\pi}{\\lambda}\\cdot\\frac{\\lambda}{3}=\\frac{2\\pi}{3},\\qquad \\phi_B=\\frac{2\\pi}{\\lambda}\\cdot\\frac{\\lambda}{6}=\\frac{\\pi}{3}$$\n\n**Step 2 — Apply $I=I_{\\max}\\cos^{2}(\\phi/2)$.**\n\n$$I_A=I_{\\max}\\cos^{2}\\frac{\\pi}{3}=I_{\\max}\\left(\\frac12\\right)^{2}=\\frac{I_{\\max}}{4}$$\n\n$$I_B=I_{\\max}\\cos^{2}\\frac{\\pi}{6}=I_{\\max}\\left(\\frac{\\sqrt3}{2}\\right)^{2}=\\frac{3I_{\\max}}{4}$$\n\n**Step 3 — Take the ratio.**\n\n$$\\frac{I_A}{I_B}=\\frac{1/4}{3/4}=\\frac{1}{3}$$\n\n**Option 3.**\n\nThe order matters: $A$ has the *larger* path difference, so it sits further from the bright fringe and is the *dimmer* point. Any answer greater than $1$ has the ratio upside down.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q45",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 45,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "intensity-from-the-phase-difference",
+   "format": "single",
+   "question": "In a Young double slit experiment, the wavelength of incident light is $6000\\ \\mathrm{\\mathring{A}}$, the separation between slits $S_1$ and $S_2$ is $5\\ \\mathrm{cm}$ and the distance between slits plane and screen is $50\\ \\mathrm{cm}$, as shown in the figure below. If the resultant intensity at $P$ is equal to the intensity due to individual slits, the path difference between interfering waves is $\\underline{\\hphantom{xxxx}}$ $\\mathrm{\\mathring{A}}$.",
+   "options": [
+    "$4000$",
+    "$3000$",
+    "$2000$",
+    "$1000$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$4000\\ \\mathrm{\\mathring{A}}$ and $2000\\ \\mathrm{\\mathring{A}}$ — the official key accepts both options 1 and 3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — Write the condition.** Let $I_s$ be the intensity each slit would produce on its own. Two such sources interfering give\n\n$$I=4I_s\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)$$\n\nThe question states that the resultant at $P$ equals the single-slit intensity, so set $I=I_s$:\n\n$$4I_s\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=I_s\\;\\Rightarrow\\;\\cos^{2}\\!\\left(\\frac{\\phi}{2}\\right)=\\frac14$$\n\n**Step 2 — Both roots are physical.** Taking the square root gives\n\n$$\\cos\\frac{\\phi}{2}=\\pm\\frac12\\;\\Rightarrow\\;\\frac{\\phi}{2}=\\frac{\\pi}{3}\\ \\text{or}\\ \\frac{2\\pi}{3}\\;\\Rightarrow\\;\\phi=\\frac{2\\pi}{3}\\ \\text{or}\\ \\frac{4\\pi}{3}$$\n\nThis is the step that is easy to lose: the intensity depends on $\\cos^2$, so a negative cosine serves just as well, and there are **two** points in each fringe period where the intensity takes this value.\n\n**Step 3 — Convert each phase to a path difference.**\n\n$$\\Delta=\\frac{\\lambda}{2\\pi}\\,\\phi$$\n\n$$\\Delta_1=\\frac{\\lambda}{2\\pi}\\cdot\\frac{2\\pi}{3}=\\frac{\\lambda}{3}=\\frac{6000}{3}=2000\\ \\mathrm{\\mathring{A}}$$\n\n$$\\Delta_2=\\frac{\\lambda}{2\\pi}\\cdot\\frac{4\\pi}{3}=\\frac{2\\lambda}{3}=\\frac{2\\times6000}{3}=4000\\ \\mathrm{\\mathring{A}}$$\n\n**Both $2000\\ \\mathrm{\\mathring{A}}$ and $4000\\ \\mathrm{\\mathring{A}}$ are correct**, and the official key accepts options 1 and 3 alike.\n\nNotice that the slit separation and screen distance printed on the figure are never used. They fix *where* on the screen such a point lies, but the question only asks for the path difference, which follows from the intensity condition alone.",
+   "svg": "<svg viewBox=\"0 0 400 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Young's double slit layout: source S on the left, slits S1 and S2 in a screen plane, and a distant screen carrying the axial point O-prime and the off-axis point P\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Young's double slit layout: source S on the left, slits S1 and S2 in a screen plane, and a distant screen carrying the axial point O-prime and the off-axis point P</title><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"68\"/><line x1=\"150\" y1=\"78\" x2=\"150\" y2=\"120\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"162\"/><line x1=\"338\" y1=\"28\" x2=\"338\" y2=\"198\"/><circle cx=\"46\" cy=\"100\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"50\" y1=\"98\" x2=\"147\" y2=\"74\"/><line x1=\"50\" y1=\"102\" x2=\"147\" y2=\"124\"/><line x1=\"153\" y1=\"74\" x2=\"336\" y2=\"174\"/><line x1=\"153\" y1=\"124\" x2=\"336\" y2=\"174\"/><line x1=\"50\" y1=\"100\" x2=\"334\" y2=\"100\" stroke-dasharray=\"6 4\"/><line x1=\"156\" y1=\"56\" x2=\"332\" y2=\"56\" stroke-dasharray=\"5 3\"/><path d=\"M 150 56 L 158 52.6 L 158 59.4 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 338 56 L 330 52.6 L 330 59.4 Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"338\" cy=\"174\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"86\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"8\" y=\"124\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">λ = 6000 Å</text><text x=\"134\" y=\"66\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S₁</text><text x=\"134\" y=\"134\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S₂</text><text x=\"244\" y=\"48\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">50 cm</text><text x=\"348\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">O′</text><text x=\"348\" y=\"178\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text></svg>",
+   "status": "published",
+   "notes": "The official NTA key marks two options correct for this question, 4000 Å and 2000 Å, because the intensity condition has two solutions in one period. Our solution derives both."
+  }
+ ]
+}

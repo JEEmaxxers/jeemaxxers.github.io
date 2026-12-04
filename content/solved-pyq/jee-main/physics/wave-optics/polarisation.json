@@ -1,0 +1,133 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.wave-optics",
+ "chapterSlug": "wave-optics",
+ "chapterFullSlug": "phy-wave-optics",
+ "chapterName": "Wave Optics",
+ "unit": "Optics",
+ "subtopic": "phy.wave-optics.polarisation",
+ "subtopicSlug": "polarisation",
+ "subtopicName": "Polarisation and Malus's law",
+ "patterns": [
+  {
+   "id": "malus-law-through-a-stack",
+   "name": "Malus's law through a stack",
+   "approach_note": "An unpolarised beam loses exactly half its intensity at the first polariser, whatever its orientation. After that apply $I=I_0\\cos^2\\theta$ at each element in turn, where $\\theta$ is the angle between **consecutive** transmission axes — never the angle back to the original horizontal.",
+   "count": 2
+  },
+  {
+   "id": "brewster-angle-and-the-reflected-wave",
+   "name": "Brewster angle and the reflected wave",
+   "approach_note": "At the Brewster angle the reflected beam is completely plane polarised **perpendicular to the plane of incidence**, which means its electric field lies in the plane of the interface. To pick the right expression, first fix the direction the reflected wave travels (that sets the signs inside the phase), then throw out any option whose $\\mathbf{E}$ still has a component along the normal.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q42",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.polarisation",
+   "pattern_id": "malus-law-through-a-stack",
+   "format": "single",
+   "question": "An unpolarized light of certain intensity passes through a combination of two polarizers whose transmission axes are at $30^\\circ$ and $90^\\circ$, respectively, with respect to the horizontal axis. A third polarizer with its transmission axis at $60^\\circ$ with the horizontal axis is placed between the two existing polarizers. The ratio of the output intensities with and without the third polarizer is $\\underline{\\hphantom{xxxx}}$.",
+   "options": [
+    "$3/4$",
+    "$4/3$",
+    "$9/4$",
+    "$4/9$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$9/4$"
+   },
+   "answer_source": "official",
+   "solution": "The first polariser halves the unpolarised intensity in both arrangements, so let $I_1=I_0/2$ be the intensity after it. That common factor will cancel in the ratio, but it is worth writing down to keep the bookkeeping straight.\n\n**Without the third polariser.** The axes are at $30^\\circ$ and $90^\\circ$, so the angle between them is $60^\\circ$:\n\n$$I_{\\text{without}}=I_1\\cos^{2}60^\\circ=I_1\\cdot\\frac14=\\frac{I_0}{8}$$\n\n**With the third polariser.** Now the light passes $30^\\circ\\to60^\\circ\\to90^\\circ$, and **each** step turns the plane by only $30^\\circ$:\n\n$$I_{\\text{with}}=I_1\\cos^{2}30^\\circ\\cos^{2}30^\\circ=I_1\\left(\\frac34\\right)\\left(\\frac34\\right)=\\frac{9I_1}{16}=\\frac{9I_0}{32}$$\n\n**Ratio.**\n\n$$\\frac{I_{\\text{with}}}{I_{\\text{without}}}=\\frac{9I_0/32}{I_0/8}=\\frac{9}{32}\\times\\frac{8}{1}=\\frac{9}{4}$$\n\n**Option 3.**\n\nThe result is bigger than $1$, which is the counter-intuitive part: inserting an *extra* absorbing sheet lets **more** light through. Two $30^\\circ$ rotations cost less than one $60^\\circ$ rotation because $\\cos^2$ falls off faster than linearly. The same effect taken to its limit is how a stack of polarisers can turn light through a full $90^\\circ$ with almost no loss.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q45",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 45,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.polarisation",
+   "pattern_id": "brewster-angle-and-the-reflected-wave",
+   "format": "single",
+   "question": "An unpolarized light is incident on the plane interface of air-dielectric medium shown in figure. If the incident angle is equal to Brewster angle, identify the expression representing reflected wave.",
+   "options": [
+    "$(E_x\\hat{i}+E_y\\hat{j})\\sin\\left(kx-kz-\\omega t\\right)$",
+    "$(E_x\\hat{i}+E_z\\hat{k})\\sin\\left(kx+ky-\\omega t\\right)$",
+    "$(E_x\\hat{j}+E_y\\hat{k})\\sin\\left(ky+kz-\\omega t\\right)$",
+    "$(E_x\\hat{i}+E_y\\hat{j}+E_z\\hat{k})\\sin\\left(kx+ky-kz-\\omega t\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$(E_x\\hat{i}+E_y\\hat{j})\\sin\\left(kx-kz-\\omega t\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "Read the axes off the figure first: $x$ and $y$ lie **in** the interface, and $z$ points down **into** the medium. The light arrives from the air side travelling downwards, in the $x$–$z$ plane.\n\n**Step 1 — Which way does the reflected wave travel?** Reflection reverses the component along the normal and leaves the component in the surface untouched. The incident wave has positive $x$ and positive $z$ components of propagation, so the reflected wave has a positive $x$ component and a **negative** $z$ component. A wave travelling that way carries the phase\n\n$$\\sin\\!\\left(kx-kz-\\omega t\\right)$$\n\nThat already eliminates options 2 and 3, whose phases describe waves running along $+y$ — along the surface, which no reflected ray does.\n\n**Step 2 — What is the reflected wave's polarisation?** This is what the Brewster condition is for. At the Brewster angle the component polarised *in* the plane of incidence is transmitted entirely, and only the component polarised **perpendicular to the plane of incidence** is reflected. Perpendicular to the plane of incidence means lying in the plane of the interface — so the reflected field has **no component along the normal $\\hat{k}$**.\n\n**Step 3 — Eliminate option 4.** It retains an $E_z\\hat{k}$ term, which is exactly the component Brewster reflection removes. (It is also the only option describing an unpolarised beam, with all three components present — but the reflected beam at this angle is completely plane polarised.)\n\n**Option 1** is what survives: the right direction of travel, and an electric field confined to the plane of the surface.\n\nThe useful habit here is to settle the direction of propagation from the signs in the phase **before** thinking about polarisation at all; it usually halves the options in one step.",
+   "svg": "<svg viewBox=\"0 0 380 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Unpolarised light striking the horizontal air-dielectric interface, with x and y axes in the surface and z pointing down into the medium\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Unpolarised light striking the horizontal air-dielectric interface, with x and y axes in the surface and z pointing down into the medium</title><path d=\"M 70 140 L 250 140 L 320 92 L 140 92 Z\"/><line x1=\"70\" y1=\"140\" x2=\"70\" y2=\"196\"/><path d=\"M 70 202 L 66.5 194 L 73.5 194 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"250\" y1=\"140\" x2=\"276\" y2=\"140\"/><path d=\"M 282 140 L 274 136.5 L 274 143.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"140\" y1=\"92\" x2=\"160\" y2=\"78\"/><path d=\"M 165 74 L 156.5 76 L 160.5 81.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"96\" y1=\"42\" x2=\"150\" y2=\"104\"/><path d=\"M 155 110 L 146 106 L 151 101.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"112\" y1=\"38\" x2=\"166\" y2=\"100\"/><path d=\"M 171 106 L 162 102 L 167 97.5 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"128\" y1=\"34\" x2=\"182\" y2=\"96\"/><path d=\"M 187 102 L 178 98 L 183 93.5 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"28\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">incident light</text><text x=\"236\" y=\"112\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Air</text><text x=\"150\" y=\"168\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Medium</text><text x=\"170\" y=\"70\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"288\" y=\"144\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">y</text><text x=\"62\" y=\"214\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">z</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.polarisation",
+   "pattern_id": "malus-law-through-a-stack",
+   "format": "numerical",
+   "question": "An unpolarized light of intensity $I_0$ passes through polarizer and then through a certain optically active solution and finally it goes to analyser. If the angle between analyser and polariser is $0^\\circ$ and intensity of light emerged from analyser is $\\dfrac{3}{8}I_0$, the angle of rotation of the light by the solution with respect to analyser is $\\underline{\\hphantom{xxxx}}$ degrees.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 30,
+    "text": "30"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — After the polariser.** Unpolarised light loses exactly half its intensity at the first polariser:\n\n$$I_1=\\frac{I_0}{2}$$\n\n**Step 2 — What the solution does.** An optically active solution rotates the plane of polarisation by some angle $\\theta$ but does not absorb, so the intensity reaching the analyser is still $I_0/2$ — only its plane has turned.\n\n**Step 3 — At the analyser.** The analyser's axis is parallel to the polariser's ($0^\\circ$ between them), so the angle between the light's plane and the analyser's axis is exactly the rotation $\\theta$:\n\n$$I=I_1\\cos^{2}\\theta=\\frac{I_0}{2}\\cos^{2}\\theta$$\n\n**Step 4 — Solve.**\n\n$$\\frac{I_0}{2}\\cos^{2}\\theta=\\frac{3}{8}I_0\\;\\Rightarrow\\;\\cos^{2}\\theta=\\frac34\\;\\Rightarrow\\;\\cos\\theta=\\frac{\\sqrt3}{2}$$\n\n$$\\theta=30^\\circ$$\n\n**Answer: $30$.**\n\nThe detail that makes this work is that the analyser is parallel to the polariser: it turns the analyser into a direct measuring instrument for the rotation, which is exactly how a polarimeter determines the concentration of a sugar solution.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
