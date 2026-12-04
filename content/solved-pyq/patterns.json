@@ -90,6 +90,54 @@
    "approach_note": "Spot it when the data itself is symmetric in the roots. Keep everything in terms of the sum and the product, use identities such as (b-a)^2 = (a+b)^2 - 4ab, and never solve the quadratic."
   }
  ],
+ "mat.conics.ellipse": [
+  {
+   "id": "read-off-a-b-and-e",
+   "name": "Recover a, b and e from whatever is given",
+   "approach_note": "Three numbers describe the ellipse and the data always gives two of them in disguise: a focus means ae, a directrix means a/e, and a point on the curve gives one equation. Combine with b squared = a squared (1 - e squared) and everything else — latus rectum, areas, distances — is arithmetic."
+  },
+  {
+   "id": "which-axis-is-major",
+   "name": "Decide which denominator is the larger one",
+   "approach_note": "An ellipse written with letters in both denominators is really a question about an inequality. *Major axis along y* means the y denominator is the bigger one; write that inequality, use any monotonicity you are given to strip off the function, and solve the quadratic that results."
+  }
+ ],
+ "mat.conics.hyperbola": [
+  {
+   "id": "read-off-a-b-and-e-hyperbola",
+   "name": "Combine foci, directrices and eccentricity to get a and b",
+   "approach_note": "The distance between the foci is 2ae and the distance between the directrices is 2a/e. Multiplying the two gives a squared and dividing gives e squared, so both drop out in one line. Then b squared = a squared (e squared - 1) — note the sign flip from the ellipse — and the latus rectum is 2b squared over a."
+  },
+  {
+   "id": "rectangular-hyperbola-parametric",
+   "name": "Points on xy = c squared, handled through sum and product",
+   "approach_note": "Write the two points as (p, c squared / p) and (q, c squared / q). A midpoint condition gives p + q and p q directly, and areas and chord lengths are symmetric in p and q — so use (p - q) squared = (p + q) squared - 4pq and never solve for p and q separately."
+  }
+ ],
+ "mat.conics.locus-and-linked-conics": [
+  {
+   "id": "chord-with-a-given-midpoint",
+   "name": "Use T = S1 for a chord with a given midpoint",
+   "approach_note": "Whenever the midpoint of a chord is the moving point, the chord's equation is T = S1 — the conic with one coordinate of each product replaced by the midpoint's. Impose whatever the chord must pass through, replace (h, k) by (x, y), and the locus falls out without ever solving a quadratic."
+  },
+  {
+   "id": "eliminate-the-parameter",
+   "name": "Write the moving point's coordinates, then eliminate",
+   "approach_note": "Express the moving point in terms of whatever varies — a parameter on a curve, or the position of a second point — then eliminate that variable between the two coordinate equations. Recognising the resulting equation as a standard conic is the whole answer; a geometric reading (a constant sum of distances, say) often gets there faster."
+  },
+  {
+   "id": "match-two-conics",
+   "name": "One conic's data defines the other",
+   "approach_note": "Two conics appear and a feature of one — its latus rectum, eccentricity or axis — is declared equal to a feature of the other. Write both features in their own letters, set them equal, and solve. Expect a quadratic in the eccentricity, and remember e < 1 for an ellipse and e > 1 for a hyperbola when choosing the root."
+  }
+ ],
+ "mat.conics.parabola": [
+  {
+   "id": "parametric-points-and-focal-chords",
+   "name": "Use the parametric point, and t1 t2 = -1 for a focal chord",
+   "approach_note": "Write every point on y squared = 4ax as (at squared, 2at). Slopes, chord lengths and areas all become polynomials in the parameters, and the one fact worth memorising is that a chord through the focus has t1 t2 = -1 — which hands you the second endpoint for free once you have the first."
+  }
+ ],
  "mat.definite-integration.area-under-curves": [
   {
    "id": "between-two-curves",

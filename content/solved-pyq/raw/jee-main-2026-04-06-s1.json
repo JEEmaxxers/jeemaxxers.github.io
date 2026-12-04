@@ -327,22 +327,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "read-off-a-b-and-e-hyperbola",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the eccentricity $e$ of the hyperbola $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$, passing through $\\left(6,4\\sqrt3\\right)$, satisfies $15\\big(e^2+1\\big)=34e$, then the length of the latus rectum of the hyperbola\n\n$$\\frac{x^2}{b^2}-\\frac{y^2}{2\\big(a^2+1\\big)}=1$$\n\nis:",
+   "options": [
+    "$10$",
+    "$20$",
+    "$25$",
+    "$30$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$10$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find $e$.** Rearranging, $15e^2-34e+15=0$, so\n\n$$e=\\frac{34\\pm\\sqrt{1156-900}}{30}=\\frac{34\\pm16}{30}=\\frac53\\ \\text{or}\\ \\frac35.$$\n\nA hyperbola needs $e>1$, so $e=\\dfrac53$.\n\n**Express $b^2$ through $a^2$.**\n\n$$b^2=a^2\\big(e^2-1\\big)=a^2\\left(\\frac{25}{9}-1\\right)=\\frac{16a^2}{9}.$$\n\n**Use the point.** Substituting $\\left(6,4\\sqrt3\\right)$, with $y^2=48$:\n\n$$\\frac{36}{a^2}-\\frac{48}{\\frac{16a^2}{9}}=1\\ \\Longrightarrow\\ \\frac{36}{a^2}-\\frac{27}{a^2}=1\\ \\Longrightarrow\\ \\frac{9}{a^2}=1.$$\n\nSo $a^2=9$ and $b^2=16$.\n\n**Build the second hyperbola.**\n\n$$\\frac{x^2}{16}-\\frac{y^2}{2(9+1)}=1,\\qquad\\text{i.e.}\\qquad \\frac{x^2}{16}-\\frac{y^2}{20}=1.$$\n\n**Finish.** Here $A=4$ and $B^2=20$, so\n\n$$\\text{latus rectum}=\\frac{2B^2}{A}=\\frac{40}{4}=10.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q12",
@@ -356,22 +361,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "parametric-points-and-focal-chords",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let a chord $PQ$ of length $3\\sqrt{13}$ of the parabola $y^2=12x$ be such that the ordinates of the points $P$ and $Q$ are in the ratio $1:2$. If the chord $PQ$ subtends an angle $\\alpha$ at the focus of the parabola, then $\\sin\\alpha$ is equal to:",
+   "options": [
+    "$\\dfrac35$",
+    "$\\dfrac45$",
+    "$\\dfrac{5}{13}$",
+    "$\\dfrac{12}{13}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac35$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Parametrise.** With $4a=12$, $a=3$ and points are $(3t^2,6t)$; the focus is $S(3,0)$.\n\n**Use the ratio of ordinates.** If $P$ is at $t$ then $Q$ is at $2t$, since $6t:6(2t)=1:2$.\n\n**Impose the length.**\n\n$$\\Delta x=3\\big(4t^2-t^2\\big)=9t^2,\\qquad \\Delta y=6(2t-t)=6t,$$\n\n$$81t^4+36t^2=\\big(3\\sqrt{13}\\big)^2=117.$$\n\nDividing by $9$: $9t^4+4t^2-13=0$, which factors as $\\big(t^2-1\\big)\\big(9t^2+13\\big)=0$, so $t^2=1$.\n\n**Locate the points.** Taking $t=1$ (the choice $t=-1$ is the mirror image and gives the same angle):\n\n$$P=(3,6),\\qquad Q=(12,12).$$\n\n**Take the angle at $S$.**\n\n$$\\vec{SP}=(0,6),\\qquad \\vec{SQ}=(9,12),\\ |\\vec{SQ}|=15.$$\n\n$$\\cos\\alpha=\\frac{0\\cdot9+6\\cdot12}{6\\cdot15}=\\frac{72}{90}=\\frac45.$$\n\n**Finish.** So $\\sin\\alpha=\\dfrac35$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q13",

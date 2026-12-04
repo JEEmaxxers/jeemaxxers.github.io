@@ -1,0 +1,228 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.locus-and-linked-conics",
+ "subtopicSlug": "locus-and-linked-conics",
+ "subtopicName": "Loci, and conics linked to each other",
+ "patterns": [
+  {
+   "id": "chord-with-a-given-midpoint",
+   "name": "Use T = S1 for a chord with a given midpoint",
+   "approach_note": "Whenever the midpoint of a chord is the moving point, the chord's equation is T = S1 — the conic with one coordinate of each product replaced by the midpoint's. Impose whatever the chord must pass through, replace (h, k) by (x, y), and the locus falls out without ever solving a quadratic.",
+   "count": 1
+  },
+  {
+   "id": "eliminate-the-parameter",
+   "name": "Write the moving point's coordinates, then eliminate",
+   "approach_note": "Express the moving point in terms of whatever varies — a parameter on a curve, or the position of a second point — then eliminate that variable between the two coordinate equations. Recognising the resulting equation as a standard conic is the whole answer; a geometric reading (a constant sum of distances, say) often gets there faster.",
+   "count": 3
+  },
+  {
+   "id": "match-two-conics",
+   "name": "One conic's data defines the other",
+   "approach_note": "Two conics appear and a feature of one — its latus rectum, eccentricity or axis — is declared equal to a feature of the other. Write both features in their own letters, set them equal, and solve. Expect a quadratic in the eccentricity, and remember e < 1 for an ellipse and e > 1 for a hyperbola when choosing the root.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 6,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "eliminate-the-parameter",
+   "format": "numerical",
+   "question": "Let $A$ be the point $(3,0)$, and let circles with variable diameter $AB$ touch the circle $x^2+y^2=36$ internally. Let the curve $C$ be the locus of the point $B$. If the eccentricity of $C$ is $e$, then $72e^2$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the tangency.** The small circle has $AB$ as diameter, so its centre is the midpoint $M$ of $AB$ and its radius is $r=\\dfrac{|AB|}{2}$. Touching the circle of centre $O$ and radius $6$ internally means\n\n$$|OM|=6-r.$$\n\n**Write both sides with $B$ as the only unknown.** Treating $A$ and $B$ as position vectors,\n\n$$|OM|=\\frac{|\\vec A+\\vec B|}{2},\\qquad r=\\frac{|\\vec B-\\vec A|}{2},$$\n\nso the condition becomes\n\n$$\\big|\\vec B+\\vec A\\big|+\\big|\\vec B-\\vec A\\big|=12.$$\n\n**Read it geometrically.** The first term is the distance from $B$ to $(-3,0)$ and the second is the distance from $B$ to $(3,0)$. So the sum of $B$'s distances from two fixed points is constant — that is the definition of an ellipse, with no algebra needed at all.\n\n**Extract the eccentricity.** The foci are $(\\pm3,0)$, so $ae=3$, and $2a=12$ gives $a=6$:\n\n$$e=\\frac36=\\frac12.$$\n\n**Finish.**\n\n$$72e^2=72\\cdot\\frac14=\\mathbf{18}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
+   "format": "numerical",
+   "question": "Consider the parabola $P:y^2=4kx$ and the ellipse $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$. Let the line segment joining the points of intersection of $P$ and $E$ be their latus rectums. If the eccentricity of $E$ is $e$, then $e^2+2\\sqrt2$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Write each latus rectum.** For the parabola, it is the vertical segment at $x=k$ with endpoints $(k,\\pm2k)$. For the ellipse, it is at $x=ae$ with endpoints $\\left(ae,\\pm\\dfrac{b^2}{a}\\right)$.\n\n**Being the same segment gives two equations.**\n\n$$k=ae,\\qquad 2k=\\frac{b^2}{a}.$$\n\n**Eliminate $k$.** Substituting the first into the second,\n\n$$2ae=\\frac{b^2}{a}\\ \\Longrightarrow\\ b^2=2a^2e.$$\n\n**Bring in the ellipse relation.** Since $b^2=a^2(1-e^2)$,\n\n$$a^2\\big(1-e^2\\big)=2a^2e\\ \\Longrightarrow\\ e^2+2e-1=0.$$\n\n**Solve.** The positive root is\n\n$$e=-1+\\sqrt2=\\sqrt2-1,$$\n\nwhich is indeed less than $1$, as an ellipse requires.\n\n**Finish.**\n\n$$e^2=\\big(\\sqrt2-1\\big)^2=3-2\\sqrt2,\\qquad e^2+2\\sqrt2=\\mathbf{3}.$$\n\n*(The $+2\\sqrt2$ in the question is there precisely to clear the surd.)*",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "eliminate-the-parameter",
+   "format": "numerical",
+   "question": "Let $A$, $B$ and $C$ be the vertices of a variable right-angled triangle inscribed in the parabola $y^2=16x$. Let the vertex $B$ containing the right angle be $(4,8)$, and let the locus of the centroid of $\\triangle ABC$ be a conic $C_0$. Then three times the length of latus rectum of $C_0$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 16,
+    "text": "16"
+   },
+   "answer_source": "official",
+   "solution": "**Parametrise the parabola.** With $4a=16$, points are $(4t^2,8t)$; the vertex $B=(4,8)$ is $t=1$. Let $A$ be at $p$ and $C$ at $q$.\n\n**Turn the right angle into one equation.** The slope of the chord from $t=1$ to $t=p$ is\n\n$$\\frac{8p-8}{4p^2-4}=\\frac{8(p-1)}{4(p-1)(p+1)}=\\frac{2}{p+1},$$\n\nand likewise $\\dfrac{2}{q+1}$ for $BC$. Perpendicularity gives\n\n$$\\frac{2}{p+1}\\cdot\\frac{2}{q+1}=-1\\ \\Longrightarrow\\ (p+1)(q+1)=-4.$$\n\nWriting $s=p+q$ and $m=pq$, this is $m+s+1=-4$, so $m=-5-s$.\n\n**Write the centroid.**\n\n$$x=\\frac{4p^2+4q^2+4}{3},\\qquad y=\\frac{8p+8q+8}{3}=\\frac{8(s+1)}{3}.$$\n\n**Eliminate the parameters.** From the $y$ equation, $s=\\dfrac{3y}{8}-1$, and\n\n$$p^2+q^2=s^2-2m=s^2+2s+10=s(s+2)+10=\\left(\\frac{3y}{8}-1\\right)\\left(\\frac{3y}{8}+1\\right)+10=\\frac{9y^2}{64}+9.$$\n\nSubstituting into the $x$ equation:\n\n$$3x=4\\left(\\frac{9y^2}{64}+9\\right)+4=\\frac{9y^2}{16}+40.$$\n\n**Read off the conic.**\n\n$$y^2=\\frac{16}{9}\\left(3x-40\\right)=\\frac{16}{3}\\left(x-\\frac{40}{3}\\right),$$\n\na parabola with latus rectum $\\dfrac{16}{3}$.\n\n**Finish.** Three times that is $\\mathbf{16}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
+   "format": "single",
+   "question": "The eccentricity of an ellipse $E$ with centre at the origin $O$ is $\\dfrac{\\sqrt3}{2}$ and its directrices are $x=\\pm\\dfrac{4\\sqrt6}{3}$. Let $H:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ be a hyperbola whose eccentricity is equal to the length of the semi-major axis of $E$, and whose length of latus rectum is equal to the length of the minor axis of $E$. Then the distance between the foci of $H$ is:",
+   "options": [
+    "$\\dfrac{4\\sqrt2}{\\sqrt7}$",
+    "$\\dfrac{4\\sqrt2}{7}$",
+    "$\\dfrac{4}{\\sqrt7}$",
+    "$\\dfrac87$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac87$"
+   },
+   "answer_source": "official",
+   "solution": "**Describe the ellipse.** A directrix at $x=\\dfrac{A}{e}$ gives\n\n$$A=e\\cdot\\frac{4\\sqrt6}{3}=\\frac{\\sqrt3}{2}\\cdot\\frac{4\\sqrt6}{3}=\\frac{4\\sqrt{18}}{6}=2\\sqrt2.$$\n\nThen\n\n$$B^2=A^2\\big(1-e^2\\big)=8\\left(1-\\frac34\\right)=2,$$\n\nso the semi-major axis is $2\\sqrt2$ and the **minor axis** (the full length) is $2\\sqrt2$ as well.\n\n**Transfer both numbers to the hyperbola.** Writing $E_H$ for its eccentricity,\n\n$$E_H=2\\sqrt2,\\qquad \\frac{2b^2}{a}=2\\sqrt2\\ \\Longrightarrow\\ b^2=\\sqrt2\\,a.$$\n\n**Use the hyperbola relation.** Since $b^2=a^2\\big(E_H^2-1\\big)=7a^2$,\n\n$$7a^2=\\sqrt2\\,a\\ \\Longrightarrow\\ a=\\frac{\\sqrt2}{7}.$$\n\n**Finish.** The distance between the foci is $2aE_H$:\n\n$$2\\cdot\\frac{\\sqrt2}{7}\\cdot2\\sqrt2=\\frac{8}{7}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "chord-with-a-given-midpoint",
+   "format": "single",
+   "question": "Let $x=9$ be a directrix of an ellipse $E$ whose centre is at the origin and whose eccentricity is $\\dfrac13$. Let $P(\\alpha,0)$, $\\alpha>0$, be a focus of $E$, and let $AB$ be a chord passing through $P$. Then the locus of the midpoint of $AB$ is:",
+   "options": [
+    "$9y^2=8x(1-x)$",
+    "$3y^2=4x(1-x)$",
+    "$9y^2=8x(x-1)$",
+    "$3y^2=4x(x-1)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$9y^2=8x(1-x)$"
+   },
+   "answer_source": "official",
+   "solution": "**Pin down the ellipse.** The directrix is $x=\\dfrac ae=9$, and $e=\\dfrac13$, so $a=3$ and\n\n$$b^2=a^2\\big(1-e^2\\big)=9\\left(1-\\frac19\\right)=8,\\qquad E:\\ \\frac{x^2}{9}+\\frac{y^2}{8}=1.$$\n\nThe focus is at $ae=1$, so $P=(1,0)$.\n\n**Write the chord with midpoint $(h,k)$.** The relation $T=S_1$ gives\n\n$$\\frac{hx}{9}+\\frac{ky}{8}=\\frac{h^2}{9}+\\frac{k^2}{8}.$$\n\nThis is the standard shortcut: it describes the chord directly, so no quadratic in the chord's slope is ever needed.\n\n**Make it pass through $P(1,0)$.**\n\n$$\\frac{h}{9}=\\frac{h^2}{9}+\\frac{k^2}{8}\\ \\Longrightarrow\\ \\frac{h-h^2}{9}=\\frac{k^2}{8}\\ \\Longrightarrow\\ 8h(1-h)=9k^2.$$\n\n**Finish.** Replacing $(h,k)$ by $(x,y)$:\n\n$$9y^2=8x(1-x).$$\n\n*(The factor $1-x$, not $x-1$, is what keeps the right-hand side non-negative for $0\\le x\\le1$ — the region the midpoint actually occupies.)*",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "eliminate-the-parameter",
+   "format": "single",
+   "question": "Let $O$ be the vertex of the parabola $y^2=4x$, and let its chords $OP$ and $OQ$ be perpendicular to each other. If the locus of the midpoint of the line segment $PQ$ is a conic $C$, then the length of its latus rectum is:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$4$",
+    "$8$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**Parametrise.** With $a=1$, write $P=(t_1^2,2t_1)$ and $Q=(t_2^2,2t_2)$; the vertex $O$ is the origin.\n\n**Turn the right angle into a product.** The slope of $OP$ is $\\dfrac{2t_1}{t_1^2}=\\dfrac{2}{t_1}$, and similarly for $OQ$, so\n\n$$\\frac{2}{t_1}\\cdot\\frac{2}{t_2}=-1\\ \\Longrightarrow\\ t_1t_2=-4.$$\n\n**Write the midpoint.** With $s=t_1+t_2$ and $p=t_1t_2=-4$:\n\n$$h=\\frac{t_1^2+t_2^2}{2}=\\frac{s^2-2p}{2}=\\frac{s^2+8}{2},\\qquad k=t_1+t_2=s.$$\n\n**Eliminate $s$.** It is already equal to $k$, so substituting straight in:\n\n$$2h=k^2+8\\ \\Longrightarrow\\ k^2=2(h-4).$$\n\n**Finish.** The locus is $y^2=2(x-4)$, a parabola with $4a=2$, so its latus rectum is $2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -332,22 +332,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "rectangular-hyperbola-parametric",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $O$ be the origin, and $P$ and $Q$ be two points on the rectangular hyperbola $xy=12$ such that the midpoint of the line segment $PQ$ is $\\left(\\dfrac12,-\\dfrac12\\right)$. Then the area of the triangle $OPQ$ equals:",
+   "options": [
+    "$\\dfrac32$",
+    "$\\dfrac52$",
+    "$\\dfrac72$",
+    "$\\dfrac92$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac72$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Parametrise.** Write $P=\\left(p,\\dfrac{12}{p}\\right)$ and $Q=\\left(q,\\dfrac{12}{q}\\right)$.\n\n**Turn the midpoint into symmetric functions.**\n\n$$\\frac{p+q}{2}=\\frac12\\ \\Longrightarrow\\ p+q=1,$$\n$$\\frac{1}{2}\\left(\\frac{12}{p}+\\frac{12}{q}\\right)=-\\frac12\\ \\Longrightarrow\\ \\frac{12(p+q)}{pq}=-1\\ \\Longrightarrow\\ pq=-12.$$\n\nNeither $p$ nor $q$ is needed individually — and solving for them would mean an ugly surd.\n\n**Write the area symmetrically.**\n\n$$[OPQ]=\\frac12\\left|p\\cdot\\frac{12}{q}-q\\cdot\\frac{12}{p}\\right|=\\frac12\\cdot12\\cdot\\frac{|p^2-q^2|}{|pq|}=\\frac{6\\,|p+q|\\,|p-q|}{|pq|}.$$\n\n**Get $|p-q|$ without solving.**\n\n$$(p-q)^2=(p+q)^2-4pq=1+48=49\\ \\Longrightarrow\\ |p-q|=7.$$\n\n**Finish.**\n\n$$[OPQ]=\\frac{6\\cdot1\\cdot7}{12}=\\frac72.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q12",
@@ -690,11 +695,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "eliminate-the-parameter",
    "format": "numerical",
-   "question": "",
+   "question": "Let $A$ be the point $(3,0)$, and let circles with variable diameter $AB$ touch the circle $x^2+y^2=36$ internally. Let the curve $C$ be the locus of the point $B$. If the eccentricity of $C$ is $e$, then $72e^2$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -702,10 +707,10 @@
     "text": "18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the tangency.** The small circle has $AB$ as diameter, so its centre is the midpoint $M$ of $AB$ and its radius is $r=\\dfrac{|AB|}{2}$. Touching the circle of centre $O$ and radius $6$ internally means\n\n$$|OM|=6-r.$$\n\n**Write both sides with $B$ as the only unknown.** Treating $A$ and $B$ as position vectors,\n\n$$|OM|=\\frac{|\\vec A+\\vec B|}{2},\\qquad r=\\frac{|\\vec B-\\vec A|}{2},$$\n\nso the condition becomes\n\n$$\\big|\\vec B+\\vec A\\big|+\\big|\\vec B-\\vec A\\big|=12.$$\n\n**Read it geometrically.** The first term is the distance from $B$ to $(-3,0)$ and the second is the distance from $B$ to $(3,0)$. So the sum of $B$'s distances from two fixed points is constant — that is the definition of an ellipse, with no algebra needed at all.\n\n**Extract the eccentricity.** The foci are $(\\pm3,0)$, so $ae=3$, and $2a=12$ gives $a=6$:\n\n$$e=\\frac36=\\frac12.$$\n\n**Finish.**\n\n$$72e^2=72\\cdot\\frac14=\\mathbf{18}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q24",

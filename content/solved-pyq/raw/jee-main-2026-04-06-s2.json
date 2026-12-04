@@ -332,22 +332,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The eccentricity of an ellipse $E$ with centre at the origin $O$ is $\\dfrac{\\sqrt3}{2}$ and its directrices are $x=\\pm\\dfrac{4\\sqrt6}{3}$. Let $H:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ be a hyperbola whose eccentricity is equal to the length of the semi-major axis of $E$, and whose length of latus rectum is equal to the length of the minor axis of $E$. Then the distance between the foci of $H$ is:",
+   "options": [
+    "$\\dfrac{4\\sqrt2}{\\sqrt7}$",
+    "$\\dfrac{4\\sqrt2}{7}$",
+    "$\\dfrac{4}{\\sqrt7}$",
+    "$\\dfrac87$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac87$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Describe the ellipse.** A directrix at $x=\\dfrac{A}{e}$ gives\n\n$$A=e\\cdot\\frac{4\\sqrt6}{3}=\\frac{\\sqrt3}{2}\\cdot\\frac{4\\sqrt6}{3}=\\frac{4\\sqrt{18}}{6}=2\\sqrt2.$$\n\nThen\n\n$$B^2=A^2\\big(1-e^2\\big)=8\\left(1-\\frac34\\right)=2,$$\n\nso the semi-major axis is $2\\sqrt2$ and the **minor axis** (the full length) is $2\\sqrt2$ as well.\n\n**Transfer both numbers to the hyperbola.** Writing $E_H$ for its eccentricity,\n\n$$E_H=2\\sqrt2,\\qquad \\frac{2b^2}{a}=2\\sqrt2\\ \\Longrightarrow\\ b^2=\\sqrt2\\,a.$$\n\n**Use the hyperbola relation.** Since $b^2=a^2\\big(E_H^2-1\\big)=7a^2$,\n\n$$7a^2=\\sqrt2\\,a\\ \\Longrightarrow\\ a=\\frac{\\sqrt2}{7}.$$\n\n**Finish.** The distance between the foci is $2aE_H$:\n\n$$2\\cdot\\frac{\\sqrt2}{7}\\cdot2\\sqrt2=\\frac{8}{7}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q12",
@@ -361,22 +366,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "chord-with-a-given-midpoint",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $x=9$ be a directrix of an ellipse $E$ whose centre is at the origin and whose eccentricity is $\\dfrac13$. Let $P(\\alpha,0)$, $\\alpha>0$, be a focus of $E$, and let $AB$ be a chord passing through $P$. Then the locus of the midpoint of $AB$ is:",
+   "options": [
+    "$9y^2=8x(1-x)$",
+    "$3y^2=4x(1-x)$",
+    "$9y^2=8x(x-1)$",
+    "$3y^2=4x(x-1)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$9y^2=8x(1-x)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Pin down the ellipse.** The directrix is $x=\\dfrac ae=9$, and $e=\\dfrac13$, so $a=3$ and\n\n$$b^2=a^2\\big(1-e^2\\big)=9\\left(1-\\frac19\\right)=8,\\qquad E:\\ \\frac{x^2}{9}+\\frac{y^2}{8}=1.$$\n\nThe focus is at $ae=1$, so $P=(1,0)$.\n\n**Write the chord with midpoint $(h,k)$.** The relation $T=S_1$ gives\n\n$$\\frac{hx}{9}+\\frac{ky}{8}=\\frac{h^2}{9}+\\frac{k^2}{8}.$$\n\nThis is the standard shortcut: it describes the chord directly, so no quadratic in the chord's slope is ever needed.\n\n**Make it pass through $P(1,0)$.**\n\n$$\\frac{h}{9}=\\frac{h^2}{9}+\\frac{k^2}{8}\\ \\Longrightarrow\\ \\frac{h-h^2}{9}=\\frac{k^2}{8}\\ \\Longrightarrow\\ 8h(1-h)=9k^2.$$\n\n**Finish.** Replacing $(h,k)$ by $(x,y)$:\n\n$$9y^2=8x(1-x).$$\n\n*(The factor $1-x$, not $x-1$, is what keeps the right-hand side non-negative for $0\\le x\\le1$ — the region the midpoint actually occupies.)*",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q13",

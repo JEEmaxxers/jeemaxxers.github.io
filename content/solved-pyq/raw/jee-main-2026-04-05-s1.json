@@ -279,22 +279,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "read-off-a-b-and-e",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let a focus of the ellipse $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ be $S(4,0)$ and its eccentricity be $\\dfrac45$. If the point $P(3,\\alpha)$ lies on $E$ and $O$ is the origin, then the area of $\\triangle POS$ is equal to:",
+   "options": [
+    "$\\dfrac{12}{5}$",
+    "$\\dfrac{14}{5}$",
+    "$\\dfrac{24}{5}$",
+    "$\\dfrac{48}{5}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{24}{5}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Get $a$ and $b$.** A focus at $(4,0)$ means $ae=4$, and $e=\\dfrac45$ gives $a=5$. Then\n\n$$b^2=a^2\\big(1-e^2\\big)=25\\left(1-\\frac{16}{25}\\right)=9.$$\n\n**Find $\\alpha$.** Substituting $P(3,\\alpha)$ into $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$:\n\n$$\\frac{9}{25}+\\frac{\\alpha^2}{9}=1\\ \\Longrightarrow\\ \\frac{\\alpha^2}{9}=\\frac{16}{25}\\ \\Longrightarrow\\ \\alpha=\\pm\\frac{12}{5}.$$\n\n**Use the convenient base.** Both $O$ and $S$ lie on the $x$-axis, so take $OS=4$ as the base; the height is then simply $|\\alpha|$ — no determinant needed, and the sign of $\\alpha$ does not matter.\n\n**Finish.**\n\n$$[POS]=\\frac12\\cdot4\\cdot\\frac{12}{5}=\\frac{24}{5}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q10",

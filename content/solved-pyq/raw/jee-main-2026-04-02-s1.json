@@ -303,22 +303,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "read-off-a-b-and-e",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let an ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$, $a<b$, pass through the point $(4,3)$ and have eccentricity $\\dfrac{\\sqrt5}{3}$. Then the length of its latus rectum is:",
+   "options": [
+    "$\\dfrac{4\\sqrt5}{3}$",
+    "$2\\sqrt5$",
+    "$\\dfrac{7\\sqrt5}{3}$",
+    "$\\dfrac{8\\sqrt5}{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{8\\sqrt5}{3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Note the orientation.** Since $a<b$, the **major axis is along $y$**, so the relation is\n\n$$a^2=b^2\\big(1-e^2\\big),\\qquad\\text{not the other way round.}$$\n\nWith $e^2=\\dfrac59$,\n\n$$\\frac{a^2}{b^2}=1-\\frac59=\\frac49.$$\n\n**Use the point.** Substituting $(4,3)$ into the equation and writing $a^2=\\dfrac{4b^2}{9}$:\n\n$$\\frac{16}{\\frac{4b^2}{9}}+\\frac{9}{b^2}=1\\ \\Longrightarrow\\ \\frac{36}{b^2}+\\frac{9}{b^2}=1\\ \\Longrightarrow\\ \\frac{45}{b^2}=1.$$\n\nSo $b^2=45$ and $a^2=20$.\n\n**Finish.** For a vertical major axis the latus rectum is $\\dfrac{2a^2}{b}$:\n\n$$\\frac{2(20)}{\\sqrt{45}}=\\frac{40}{3\\sqrt5}=\\frac{40\\sqrt5}{15}=\\frac{8\\sqrt5}{3}.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q11",

@@ -1,0 +1,137 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.ellipse",
+ "subtopicSlug": "ellipse",
+ "subtopicName": "Ellipse",
+ "patterns": [
+  {
+   "id": "read-off-a-b-and-e",
+   "name": "Recover a, b and e from whatever is given",
+   "approach_note": "Three numbers describe the ellipse and the data always gives two of them in disguise: a focus means ae, a directrix means a/e, and a point on the curve gives one equation. Combine with b squared = a squared (1 - e squared) and everything else — latus rectum, areas, distances — is arithmetic.",
+   "count": 2
+  },
+  {
+   "id": "which-axis-is-major",
+   "name": "Decide which denominator is the larger one",
+   "approach_note": "An ellipse written with letters in both denominators is really a question about an inequality. *Major axis along y* means the y denominator is the bigger one; write that inequality, use any monotonicity you are given to strip off the function, and solve the quadratic that results.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q10",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "read-off-a-b-and-e",
+   "format": "single",
+   "question": "Let an ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$, $a<b$, pass through the point $(4,3)$ and have eccentricity $\\dfrac{\\sqrt5}{3}$. Then the length of its latus rectum is:",
+   "options": [
+    "$\\dfrac{4\\sqrt5}{3}$",
+    "$2\\sqrt5$",
+    "$\\dfrac{7\\sqrt5}{3}$",
+    "$\\dfrac{8\\sqrt5}{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{8\\sqrt5}{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Note the orientation.** Since $a<b$, the **major axis is along $y$**, so the relation is\n\n$$a^2=b^2\\big(1-e^2\\big),\\qquad\\text{not the other way round.}$$\n\nWith $e^2=\\dfrac59$,\n\n$$\\frac{a^2}{b^2}=1-\\frac59=\\frac49.$$\n\n**Use the point.** Substituting $(4,3)$ into the equation and writing $a^2=\\dfrac{4b^2}{9}$:\n\n$$\\frac{16}{\\frac{4b^2}{9}}+\\frac{9}{b^2}=1\\ \\Longrightarrow\\ \\frac{36}{b^2}+\\frac{9}{b^2}=1\\ \\Longrightarrow\\ \\frac{45}{b^2}=1.$$\n\nSo $b^2=45$ and $a^2=20$.\n\n**Finish.** For a vertical major axis the latus rectum is $\\dfrac{2a^2}{b}$:\n\n$$\\frac{2(20)}{\\sqrt{45}}=\\frac{40}{3\\sqrt5}=\\frac{40\\sqrt5}{15}=\\frac{8\\sqrt5}{3}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "read-off-a-b-and-e",
+   "format": "single",
+   "question": "Let a focus of the ellipse $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ be $S(4,0)$ and its eccentricity be $\\dfrac45$. If the point $P(3,\\alpha)$ lies on $E$ and $O$ is the origin, then the area of $\\triangle POS$ is equal to:",
+   "options": [
+    "$\\dfrac{12}{5}$",
+    "$\\dfrac{14}{5}$",
+    "$\\dfrac{24}{5}$",
+    "$\\dfrac{48}{5}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{24}{5}$"
+   },
+   "answer_source": "official",
+   "solution": "**Get $a$ and $b$.** A focus at $(4,0)$ means $ae=4$, and $e=\\dfrac45$ gives $a=5$. Then\n\n$$b^2=a^2\\big(1-e^2\\big)=25\\left(1-\\frac{16}{25}\\right)=9.$$\n\n**Find $\\alpha$.** Substituting $P(3,\\alpha)$ into $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$:\n\n$$\\frac{9}{25}+\\frac{\\alpha^2}{9}=1\\ \\Longrightarrow\\ \\frac{\\alpha^2}{9}=\\frac{16}{25}\\ \\Longrightarrow\\ \\alpha=\\pm\\frac{12}{5}.$$\n\n**Use the convenient base.** Both $O$ and $S$ lie on the $x$-axis, so take $OS=4$ as the base; the height is then simply $|\\alpha|$ — no determinant needed, and the sign of $\\alpha$ does not matter.\n\n**Finish.**\n\n$$[POS]=\\frac12\\cdot4\\cdot\\frac{12}{5}=\\frac{24}{5}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q20",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "which-axis-is-major",
+   "format": "single",
+   "question": "Let\n\n$$\\frac{x^2}{f\\big(a^2+7a+3\\big)}+\\frac{y^2}{f(3a+15)}=1$$\n\nrepresent an ellipse with major axis along the $y$-axis, where $f$ is a strictly decreasing positive function on $\\mathbb{R}$. If the set of all possible values of $a$ is $\\mathbb{R}-[\\alpha,\\beta]$, then $\\alpha^2+\\beta^2$ is equal to:",
+   "options": [
+    "$28$",
+    "$40$",
+    "$61$",
+    "$24$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$40$"
+   },
+   "answer_source": "official",
+   "solution": "**What the conditions require.** Both denominators are positive automatically, since $f$ is a positive function — so the equation always represents an ellipse. The real content is the orientation: *major axis along $y$* means the denominator under $y^2$ is the larger one:\n\n$$f(3a+15)>f\\big(a^2+7a+3\\big).$$\n\n**Strip off $f$.** Because $f$ is **strictly decreasing**, a larger output means a smaller input, so the inequality reverses:\n\n$$3a+15<a^2+7a+3.$$\n\n**Solve the quadratic.**\n\n$$0<a^2+4a-12=(a+6)(a-2),$$\n\nwhich holds when $a<-6$ or $a>2$ — that is, for\n\n$$a\\in\\mathbb{R}-[-6,2].$$\n\n**Finish.** So $\\alpha=-6$ and $\\beta=2$:\n\n$$\\alpha^2+\\beta^2=36+4=40.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

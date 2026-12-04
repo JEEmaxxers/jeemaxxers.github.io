@@ -1,0 +1,170 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.hyperbola",
+ "subtopicSlug": "hyperbola",
+ "subtopicName": "Hyperbola",
+ "patterns": [
+  {
+   "id": "read-off-a-b-and-e-hyperbola",
+   "name": "Combine foci, directrices and eccentricity to get a and b",
+   "approach_note": "The distance between the foci is 2ae and the distance between the directrices is 2a/e. Multiplying the two gives a squared and dividing gives e squared, so both drop out in one line. Then b squared = a squared (e squared - 1) — note the sign flip from the ellipse — and the latus rectum is 2b squared over a.",
+   "count": 3
+  },
+  {
+   "id": "rectangular-hyperbola-parametric",
+   "name": "Points on xy = c squared, handled through sum and product",
+   "approach_note": "Write the two points as (p, c squared / p) and (q, c squared / q). A midpoint condition gives p + q and p q directly, and areas and chord lengths are symmetric in p and q — so use (p - q) squared = (p + q) squared - 4pq and never solve for p and q separately.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "rectangular-hyperbola-parametric",
+   "format": "single",
+   "question": "Let $O$ be the origin, and $P$ and $Q$ be two points on the rectangular hyperbola $xy=12$ such that the midpoint of the line segment $PQ$ is $\\left(\\dfrac12,-\\dfrac12\\right)$. Then the area of the triangle $OPQ$ equals:",
+   "options": [
+    "$\\dfrac32$",
+    "$\\dfrac52$",
+    "$\\dfrac72$",
+    "$\\dfrac92$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac72$"
+   },
+   "answer_source": "official",
+   "solution": "**Parametrise.** Write $P=\\left(p,\\dfrac{12}{p}\\right)$ and $Q=\\left(q,\\dfrac{12}{q}\\right)$.\n\n**Turn the midpoint into symmetric functions.**\n\n$$\\frac{p+q}{2}=\\frac12\\ \\Longrightarrow\\ p+q=1,$$\n$$\\frac{1}{2}\\left(\\frac{12}{p}+\\frac{12}{q}\\right)=-\\frac12\\ \\Longrightarrow\\ \\frac{12(p+q)}{pq}=-1\\ \\Longrightarrow\\ pq=-12.$$\n\nNeither $p$ nor $q$ is needed individually — and solving for them would mean an ugly surd.\n\n**Write the area symmetrically.**\n\n$$[OPQ]=\\frac12\\left|p\\cdot\\frac{12}{q}-q\\cdot\\frac{12}{p}\\right|=\\frac12\\cdot12\\cdot\\frac{|p^2-q^2|}{|pq|}=\\frac{6\\,|p+q|\\,|p-q|}{|pq|}.$$\n\n**Get $|p-q|$ without solving.**\n\n$$(p-q)^2=(p+q)^2-4pq=1+48=49\\ \\Longrightarrow\\ |p-q|=7.$$\n\n**Finish.**\n\n$$[OPQ]=\\frac{6\\cdot1\\cdot7}{12}=\\frac72.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "read-off-a-b-and-e-hyperbola",
+   "format": "single",
+   "question": "Let $H:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ be a hyperbola such that the distance between its foci is $6$ and the distance between its directrices is $\\dfrac83$. If the line $x=\\alpha$ intersects the hyperbola $H$ at the points $A$ and $B$ such that the area of the triangle $AOB$ is $4\\sqrt{15}$, where $O$ is the origin, then $\\alpha^2$ equals",
+   "options": [
+    "$12$",
+    "$16$",
+    "$24$",
+    "$25$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$16$"
+   },
+   "answer_source": "official",
+   "solution": "**Multiply and divide the two distances.**\n\n$$2ae=6\\ \\Rightarrow\\ ae=3,\\qquad \\frac{2a}{e}=\\frac83\\ \\Rightarrow\\ \\frac ae=\\frac43.$$\n\nMultiplying: $a^2=4$, so $a=2$. Dividing: $e^2=\\dfrac{3}{4/3}=\\dfrac94$, so $e=\\dfrac32$.\n\n**Then $b^2$.**\n\n$$b^2=a^2\\big(e^2-1\\big)=4\\left(\\frac94-1\\right)=5.$$\n\n**Set up the triangle.** On $x=\\alpha$ the hyperbola gives\n\n$$y^2=b^2\\left(\\frac{\\alpha^2}{a^2}-1\\right)=5\\left(\\frac{\\alpha^2}{4}-1\\right),$$\n\nso $A$ and $B$ are $(\\alpha,\\pm|y|)$. The base $AB=2|y|$ is vertical and $O$ is at horizontal distance $|\\alpha|$ from it:\n\n$$[AOB]=\\frac12\\cdot2|y|\\cdot|\\alpha|=|\\alpha|\\,|y|.$$\n\n**Solve.** Squaring $|\\alpha||y|=4\\sqrt{15}$:\n\n$$\\alpha^2\\cdot5\\left(\\frac{\\alpha^2}{4}-1\\right)=240\\ \\Longrightarrow\\ \\alpha^4-4\\alpha^2-192=0.$$\n\nWith $u=\\alpha^2$: $u^2-4u-192=0$, so $u=16$ or $u=-12$.\n\n**Finish.** A square cannot be negative, so $\\alpha^2=16$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "read-off-a-b-and-e-hyperbola",
+   "format": "single",
+   "question": "Let the eccentricity $e$ of a hyperbola satisfy the equation $6e^2-11e+3=0$. If the foci of the hyperbola are $(3,5)$ and $(3,-4)$, then the length of its latus rectum is:",
+   "options": [
+    "$\\dfrac{11}{3}$",
+    "$\\dfrac{17}{3}$",
+    "$\\dfrac{15}{2}$",
+    "$\\dfrac{17}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{15}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Solve for $e$, then discard.**\n\n$$6e^2-11e+3=0\\ \\Longrightarrow\\ (2e-3)(3e-1)=0\\ \\Longrightarrow\\ e=\\frac32\\ \\text{or}\\ e=\\frac13.$$\n\nA hyperbola has $e>1$, so $e=\\dfrac32$. *(The second root is the trap — it belongs to an ellipse.)*\n\n**Use the foci.** They are vertically separated, so the transverse axis is vertical, and the distance between them is $2ae$:\n\n$$2ae=\\sqrt{0+(5+4)^2}=9\\ \\Longrightarrow\\ ae=\\frac92\\ \\Longrightarrow\\ a=\\frac{9/2}{3/2}=3.$$\n\n**Then $b^2$.**\n\n$$b^2=a^2\\big(e^2-1\\big)=9\\left(\\frac94-1\\right)=\\frac{45}{4}.$$\n\n**Finish.**\n\n$$\\text{latus rectum}=\\frac{2b^2}{a}=\\frac{2\\cdot\\frac{45}{4}}{3}=\\frac{15}{2}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "read-off-a-b-and-e-hyperbola",
+   "format": "single",
+   "question": "If the eccentricity $e$ of the hyperbola $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$, passing through $\\left(6,4\\sqrt3\\right)$, satisfies $15\\big(e^2+1\\big)=34e$, then the length of the latus rectum of the hyperbola\n\n$$\\frac{x^2}{b^2}-\\frac{y^2}{2\\big(a^2+1\\big)}=1$$\n\nis:",
+   "options": [
+    "$10$",
+    "$20$",
+    "$25$",
+    "$30$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$10$"
+   },
+   "answer_source": "official",
+   "solution": "**Find $e$.** Rearranging, $15e^2-34e+15=0$, so\n\n$$e=\\frac{34\\pm\\sqrt{1156-900}}{30}=\\frac{34\\pm16}{30}=\\frac53\\ \\text{or}\\ \\frac35.$$\n\nA hyperbola needs $e>1$, so $e=\\dfrac53$.\n\n**Express $b^2$ through $a^2$.**\n\n$$b^2=a^2\\big(e^2-1\\big)=a^2\\left(\\frac{25}{9}-1\\right)=\\frac{16a^2}{9}.$$\n\n**Use the point.** Substituting $\\left(6,4\\sqrt3\\right)$, with $y^2=48$:\n\n$$\\frac{36}{a^2}-\\frac{48}{\\frac{16a^2}{9}}=1\\ \\Longrightarrow\\ \\frac{36}{a^2}-\\frac{27}{a^2}=1\\ \\Longrightarrow\\ \\frac{9}{a^2}=1.$$\n\nSo $a^2=9$ and $b^2=16$.\n\n**Build the second hyperbola.**\n\n$$\\frac{x^2}{16}-\\frac{y^2}{2(9+1)}=1,\\qquad\\text{i.e.}\\qquad \\frac{x^2}{16}-\\frac{y^2}{20}=1.$$\n\n**Finish.** Here $A=4$ and $B^2=20$, so\n\n$$\\text{latus rectum}=\\frac{2B^2}{A}=\\frac{40}{4}=10.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

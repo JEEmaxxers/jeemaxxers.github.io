@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 84,
+   "count": 99,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 84,
+     "count": 99,
      "units": [
       {
        "name": "Algebra",
@@ -300,6 +300,87 @@
        "name": "Coordinate Geometry",
        "chapters": [
         {
+         "id": "mat.conics",
+         "slug": "conics",
+         "fullSlug": "mat-conics",
+         "name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "mat.conics.locus-and-linked-conics",
+           "slug": "locus-and-linked-conics",
+           "name": "Loci, and conics linked to each other",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "chord-with-a-given-midpoint",
+             "name": "Use T = S1 for a chord with a given midpoint",
+             "count": 1
+            },
+            {
+             "id": "eliminate-the-parameter",
+             "name": "Write the moving point's coordinates, then eliminate",
+             "count": 3
+            },
+            {
+             "id": "match-two-conics",
+             "name": "One conic's data defines the other",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.conics.hyperbola",
+           "slug": "hyperbola",
+           "name": "Hyperbola",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "read-off-a-b-and-e-hyperbola",
+             "name": "Combine foci, directrices and eccentricity to get a and b",
+             "count": 3
+            },
+            {
+             "id": "rectangular-hyperbola-parametric",
+             "name": "Points on xy = c squared, handled through sum and product",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.conics.ellipse",
+           "slug": "ellipse",
+           "name": "Ellipse",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "read-off-a-b-and-e",
+             "name": "Recover a, b and e from whatever is given",
+             "count": 2
+            },
+            {
+             "id": "which-axis-is-major",
+             "name": "Decide which denominator is the larger one",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.conics.parabola",
+           "slug": "parabola",
+           "name": "Parabola",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "parametric-points-and-focal-chords",
+             "name": "Use the parametric point, and t1 t2 = -1 for a focal chord",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.3d",
          "slug": "3d",
          "fullSlug": "mat-3d",
@@ -497,10 +578,10 @@
   }
  },
  "totals": {
-  "published": 84,
+  "published": 99,
   "held": 0,
-  "notTranscribed": 591,
-  "subtopics": 24,
-  "patterns": 45
+  "notTranscribed": 576,
+  "subtopics": 28,
+  "patterns": 53
  }
 }

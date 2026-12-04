@@ -671,11 +671,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the parabola $P:y^2=4kx$ and the ellipse $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$. Let the line segment joining the points of intersection of $P$ and $E$ be their latus rectums. If the eccentricity of $E$ is $e$, then $e^2+2\\sqrt2$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -683,10 +683,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write each latus rectum.** For the parabola, it is the vertical segment at $x=k$ with endpoints $(k,\\pm2k)$. For the ellipse, it is at $x=ae$ with endpoints $\\left(ae,\\pm\\dfrac{b^2}{a}\\right)$.\n\n**Being the same segment gives two equations.**\n\n$$k=ae,\\qquad 2k=\\frac{b^2}{a}.$$\n\n**Eliminate $k$.** Substituting the first into the second,\n\n$$2ae=\\frac{b^2}{a}\\ \\Longrightarrow\\ b^2=2a^2e.$$\n\n**Bring in the ellipse relation.** Since $b^2=a^2(1-e^2)$,\n\n$$a^2\\big(1-e^2\\big)=2a^2e\\ \\Longrightarrow\\ e^2+2e-1=0.$$\n\n**Solve.** The positive root is\n\n$$e=-1+\\sqrt2=\\sqrt2-1,$$\n\nwhich is indeed less than $1$, as an ellipse requires.\n\n**Finish.**\n\n$$e^2=\\big(\\sqrt2-1\\big)^2=3-2\\sqrt2,\\qquad e^2+2\\sqrt2=\\mathbf{3}.$$\n\n*(The $+2\\sqrt2$ in the question is there precisely to clear the surd.)*",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q23",

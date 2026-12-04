@@ -1,0 +1,98 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.parabola",
+ "subtopicSlug": "parabola",
+ "subtopicName": "Parabola",
+ "patterns": [
+  {
+   "id": "parametric-points-and-focal-chords",
+   "name": "Use the parametric point, and t1 t2 = -1 for a focal chord",
+   "approach_note": "Write every point on y squared = 4ax as (at squared, 2at). Slopes, chord lengths and areas all become polynomials in the parameters, and the one fact worth memorising is that a chord through the focus has t1 t2 = -1 — which hands you the second endpoint for free once you have the first.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s2-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "parametric-points-and-focal-chords",
+   "format": "single",
+   "question": "Let the directrix of the parabola $P:y^2=8x$ cut the $x$-axis at the point $A$. Let $B(\\alpha,\\beta)$, $\\alpha>1$, be a point on $P$ such that the slope of $AB$ is $\\dfrac35$. If $BC$ is a focal chord of $P$, then six times the area of $\\triangle ABC$ is:",
+   "options": [
+    "$80$",
+    "$160$",
+    "$174$",
+    "$192$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$160$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up.** Here $4a=8$, so $a=2$: the directrix is $x=-2$, giving $A(-2,0)$, and the focus is $(2,0)$. Points on $P$ are $(2t^2,4t)$.\n\n**Find $B$ from the slope.**\n\n$$\\frac{4t-0}{2t^2+2}=\\frac{2t}{t^2+1}=\\frac35\\ \\Longrightarrow\\ 3t^2-10t+3=0\\ \\Longrightarrow\\ t=3\\ \\text{or}\\ t=\\tfrac13.$$\n\nThe condition $\\alpha>1$ decides it: $t=\\tfrac13$ gives $\\alpha=\\tfrac29$, too small. So $t=3$ and\n\n$$B=(18,12).$$\n\n**Use the focal-chord rule.** For $y^2=4ax$ a chord through the focus has $t_Bt_C=-1$, so $t_C=-\\dfrac13$ and\n\n$$C=\\left(\\frac29,\\ -\\frac43\\right).$$\n\n**Compute the area.** With $A(-2,0)$, $B(18,12)$, $C\\left(\\frac29,-\\frac43\\right)$:\n\n$$[ABC]=\\frac12\\left|(-2)\\left(12+\\frac43\\right)+18\\left(-\\frac43-0\\right)+\\frac29\\big(0-12\\big)\\right|$$\n\n$$=\\frac12\\left|-\\frac{80}{3}-24-\\frac83\\right|=\\frac12\\cdot\\frac{88+72}{3}=\\frac{80}{3}.$$\n\n**Finish.** Six times that is $160$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "parametric-points-and-focal-chords",
+   "format": "single",
+   "question": "Let a chord $PQ$ of length $3\\sqrt{13}$ of the parabola $y^2=12x$ be such that the ordinates of the points $P$ and $Q$ are in the ratio $1:2$. If the chord $PQ$ subtends an angle $\\alpha$ at the focus of the parabola, then $\\sin\\alpha$ is equal to:",
+   "options": [
+    "$\\dfrac35$",
+    "$\\dfrac45$",
+    "$\\dfrac{5}{13}$",
+    "$\\dfrac{12}{13}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac35$"
+   },
+   "answer_source": "official",
+   "solution": "**Parametrise.** With $4a=12$, $a=3$ and points are $(3t^2,6t)$; the focus is $S(3,0)$.\n\n**Use the ratio of ordinates.** If $P$ is at $t$ then $Q$ is at $2t$, since $6t:6(2t)=1:2$.\n\n**Impose the length.**\n\n$$\\Delta x=3\\big(4t^2-t^2\\big)=9t^2,\\qquad \\Delta y=6(2t-t)=6t,$$\n\n$$81t^4+36t^2=\\big(3\\sqrt{13}\\big)^2=117.$$\n\nDividing by $9$: $9t^4+4t^2-13=0$, which factors as $\\big(t^2-1\\big)\\big(9t^2+13\\big)=0$, so $t^2=1$.\n\n**Locate the points.** Taking $t=1$ (the choice $t=-1$ is the mirror image and gives the same angle):\n\n$$P=(3,6),\\qquad Q=(12,12).$$\n\n**Take the angle at $S$.**\n\n$$\\vec{SP}=(0,6),\\qquad \\vec{SQ}=(9,12),\\ |\\vec{SQ}|=15.$$\n\n$$\\cos\\alpha=\\frac{0\\cdot9+6\\cdot12}{6\\cdot15}=\\frac{72}{90}=\\frac45.$$\n\n**Finish.** So $\\sin\\alpha=\\dfrac35$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
