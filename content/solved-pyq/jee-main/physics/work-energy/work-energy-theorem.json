@@ -1,0 +1,182 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.work-energy",
+ "chapterSlug": "work-energy",
+ "chapterFullSlug": "phy-work-energy",
+ "chapterName": "Work, Energy & Power",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.work-energy.work-energy-theorem",
+ "subtopicSlug": "work-energy-theorem",
+ "subtopicName": "Work-energy theorem, resistive forces and loops",
+ "patterns": [
+  {
+   "id": "average-resistive-force-from-penetration-depth",
+   "name": "Average resisting force from the depth of penetration",
+   "approach_note": "The body ends at rest, so all the gravitational energy released over the *whole* drop - the free fall plus the penetration depth - is eaten by the resisting force over the penetration depth alone. Forgetting to add the depth to the height is the standard error.",
+   "count": 1
+  },
+  {
+   "id": "work-by-an-unknown-resistive-force-during-a-fall",
+   "name": "Work done by an unknown resistive force during a fall",
+   "approach_note": "Apply the work-energy theorem to the whole journey: $W_{\\text{gravity}} + W_{\\text{resistive}} = \\Delta K$. Everything but $W_{\\text{resistive}}$ is known, so just rearrange; the answer comes out negative because the force opposes the motion.",
+   "count": 1
+  },
+  {
+   "id": "work-from-a-velocity-position-law",
+   "name": "Work from a velocity-position law",
+   "approach_note": "When $v$ is given as a function of $x$ there is no need to find the force at all - the work-energy theorem turns the whole problem into evaluating $\\tfrac12 mv^2$ at the two end positions and subtracting.",
+   "count": 1
+  },
+  {
+   "id": "vertical-loop-minimum-release-height",
+   "name": "Release height for a prescribed force at the top of a loop",
+   "approach_note": "Two equations in sequence: Newton's second law at the top, where the normal reaction and the weight together supply $mv^2/R$, gives the speed there; then energy conservation from the release point to the top (height $2R$) gives the height. On a smooth track nothing is lost in between.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.work-energy",
+   "chapter_name": "Work, Energy & Power",
+   "subtopic": "phy.work-energy.work-energy-theorem",
+   "pattern_id": "average-resistive-force-from-penetration-depth",
+   "format": "single",
+   "question": "A spherical ball of mass $2\\ \\mathrm{kg}$ falls from a height of $10\\ \\mathrm{m}$ and is brought to rest after penetrating $10\\ \\mathrm{cm}$ into sand. The average force exerted by sand on the ball is ________ N.\n\n(Take $g = 10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "1980",
+    "2020",
+    "2000",
+    "1000"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "2020"
+   },
+   "answer_source": "official",
+   "solution": "The ball starts at rest and finishes at rest, so over the entire journey\n\n$$\\Delta K = 0 \\;\\Longrightarrow\\; W_{\\text{gravity}} + W_{\\text{sand}} = 0$$\n\n**Total fall.** The ball descends the $10\\ \\mathrm{m}$ in the air *and* the $0.10\\ \\mathrm{m}$ inside the sand, so gravity acts over\n\n$$h + d = 10 + 0.10 = 10.10\\ \\mathrm{m}$$\n\n$$W_{\\text{gravity}} = mg(h+d) = (2)(10)(10.10) = 202\\ \\mathrm{J}$$\n\n**Work done by the sand.** The resisting force $F$ acts upward while the ball moves down through $d = 0.10\\ \\mathrm{m}$ only, so $W_{\\text{sand}} = -Fd$. Setting the sum to zero,\n\n$$Fd = mg(h+d) \\;\\Longrightarrow\\; F = \\frac{mg(h+d)}{d} = \\frac{202}{0.10} = 2020\\ \\mathrm{N}$$\n\nSo the average force exerted by the sand is $2020\\ \\mathrm{N}$, the second option.\n\n*Where the other options come from:* $2000\\ \\mathrm{N}$ is what you get if you forget the extra $10\\ \\mathrm{cm}$ of descent inside the sand, and $1980\\ \\mathrm{N}$ if you quote the *net* retarding force $F - mg$ instead of the force from the sand. The question asks for the force exerted *by the sand*, so the weight must not be subtracted.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q28",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.work-energy",
+   "chapter_name": "Work, Energy & Power",
+   "subtopic": "phy.work-energy.work-energy-theorem",
+   "pattern_id": "work-by-an-unknown-resistive-force-during-a-fall",
+   "format": "single",
+   "question": "The rain drop of mass $1\\ \\mathrm{g}$, starts with zero velocity from a height of $1\\ \\mathrm{km}$. It hits the ground with a speed of $5\\ \\mathrm{m/s}$. The work done by the unknown resistive force is ________ J.\n\n(take $g = 10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$-8.75$",
+    "$-8.35$",
+    "$-9.55$",
+    "$-9.98$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$-9.98$"
+   },
+   "answer_source": "official",
+   "solution": "Apply the work-energy theorem over the whole fall. Two forces act - gravity and the resistive force - so\n\n$$W_{\\text{gravity}} + W_{\\text{resistive}} = \\Delta K = K_f - K_i$$\n\n**Work done by gravity.** With $m = 1\\ \\mathrm{g} = 10^{-3}\\ \\mathrm{kg}$ and $h = 1\\ \\mathrm{km} = 10^{3}\\ \\mathrm{m}$:\n\n$$W_{\\text{gravity}} = mgh = (10^{-3})(10)(10^{3}) = 10\\ \\mathrm{J}$$\n\n**Change in kinetic energy.** It starts from rest and lands at $5\\ \\mathrm{m/s}$:\n\n$$\\Delta K = \\tfrac12 mv^2 - 0 = \\tfrac12 (10^{-3})(25) = 0.0125\\ \\mathrm{J}$$\n\n**Rearrange.**\n\n$$W_{\\text{resistive}} = \\Delta K - W_{\\text{gravity}} = 0.0125 - 10 = -9.9875\\ \\mathrm{J}$$\n\nThe closest option is $-9.98\\ \\mathrm{J}$, the fourth one.\n\n*Physical reading:* of the $10\\ \\mathrm{J}$ released by gravity, air resistance dissipates all but $0.0125\\ \\mathrm{J}$. That is why real raindrops arrive at a modest terminal speed instead of the $\\sqrt{2gh} \\approx 141\\ \\mathrm{m/s}$ free fall would give.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.work-energy",
+   "chapter_name": "Work, Energy & Power",
+   "subtopic": "phy.work-energy.work-energy-theorem",
+   "pattern_id": "work-from-a-velocity-position-law",
+   "format": "single",
+   "question": "A body of mass $1\\ \\mathrm{kg}$ moves along a straight line with a velocity $v = 2x^2$. The work done by the body during displacement from $x = 0$ to $5\\ \\mathrm{m}$ is ________ J.",
+   "options": [
+    "0",
+    "250",
+    "1250",
+    "1000"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "1250"
+   },
+   "answer_source": "official",
+   "solution": "The velocity is given as a function of position, so the work-energy theorem settles the question without ever finding the force:\n\n$$W = \\Delta K = \\tfrac12 m v_f^2 - \\tfrac12 m v_i^2$$\n\n**At $x = 0$:** $v_i = 2(0)^2 = 0$, so $K_i = 0$.\n\n**At $x = 5\\ \\mathrm{m}$:** $v_f = 2(5)^2 = 50\\ \\mathrm{m/s}$, so\n\n$$K_f = \\tfrac12 (1)(50)^2 = \\tfrac12 (2500) = 1250\\ \\mathrm{J}$$\n\nHence\n\n$$W = 1250 - 0 = 1250\\ \\mathrm{J}$$\n\nwhich is the third option.\n\n*The longer route, for confirmation.* The force follows from $a = v\\,dv/dx$:\n\n$$a = (2x^2)\\frac{d}{dx}(2x^2) = (2x^2)(4x) = 8x^3, \\qquad F = ma = 8x^3\\ \\mathrm{N}$$\n\n$$W = \\int_0^5 8x^3\\,dx = \\left[2x^4\\right]_0^5 = 2(625) = 1250\\ \\mathrm{J}\\ \\checkmark$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q32",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.work-energy",
+   "chapter_name": "Work, Energy & Power",
+   "subtopic": "phy.work-energy.work-energy-theorem",
+   "pattern_id": "vertical-loop-minimum-release-height",
+   "format": "single",
+   "question": "A smooth inclined plane ends in a vertical circular loop, as shown in the figure. A small body is released from height $h$ as shown. If the body exerts a force of three times its weight on the plane at the highest point of circle then the height $h = \\alpha R$. The value of $\\alpha$ is ________.",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - the speed at the top of the loop.** By Newton's third law, if the body pushes on the track with three times its weight then the track pushes back on the body with $N = 3mg$. At the highest point both the normal reaction and the weight point downward, toward the centre, and together they supply the centripetal force:\n\n$$N + mg = \\frac{mv_{\\text{top}}^2}{R}$$\n\n$$3mg + mg = \\frac{mv_{\\text{top}}^2}{R} \\;\\Longrightarrow\\; v_{\\text{top}}^2 = 4gR$$\n\n**Step 2 - energy conservation.** The incline and the loop are smooth, so no energy is lost between the release point and the top of the loop. Measuring heights from the ground, the body starts at rest at height $h$ and reaches the top of the loop at height $2R$:\n\n$$mgh = mg(2R) + \\tfrac12 mv_{\\text{top}}^2$$\n\n$$gh = 2gR + \\tfrac12(4gR) = 2gR + 2gR = 4gR$$\n\n$$h = 4R$$\n\nSo $\\alpha = \\mathbf{4}$, the second option.\n\n*Comparison worth remembering:* the smallest height that merely lets the body complete the loop is $h = 2.5R$, which corresponds to $N = 0$ and $v_{\\text{top}}^2 = gR$ at the top. Demanding a normal reaction of $3mg$ instead of zero pushes the release height up from $2.5R$ to $4R$.",
+   "svg": "<svg viewBox=\"0 0 330 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"46\" cy=\"36\" r=\"3\" fill=\"currentColor\"/><circle cx=\"235\" cy=\"145\" r=\"3\" fill=\"currentColor\"/><path d=\"M 30 108 L 30 36\"/><path d=\"M 30 36 L 33.6 43 L 26.4 43 Z\" fill=\"currentColor\"/><path d=\"M 30 108 L 30 180\"/><path d=\"M 30 180 L 26.4 173 L 33.6 173 Z\" fill=\"currentColor\"/><path d=\"M 235 145 L 235 112\"/><path d=\"M 235 112 L 238.6 119 L 231.4 119 Z\" fill=\"currentColor\"/><path d=\"M 20 180 L 312 180\" stroke-dasharray=\"6 5\"/><path d=\"M 46 36 L 200 180\"/><path d=\"M 200 145 A 35 35 0 1 0 270 145 A 35 35 0 1 0 200 145\"/><text x=\"24\" y=\"113\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">h</text><text x=\"243\" y=\"152\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

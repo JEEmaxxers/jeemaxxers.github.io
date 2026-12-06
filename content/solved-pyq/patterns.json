@@ -2767,5 +2767,44 @@
    "name": "Minima, and the width of the central maximum",
    "approach_note": "Minima sit at $a\\sin\\theta=n\\lambda$, so on a screen at distance $D$ the $n$-th minimum is at $y_n=\\dfrac{nD\\lambda}{a}$ and consecutive minima are evenly spaced. The central maximum runs between the two first minima, so it is **twice** as wide as the others: angular width $2\\lambda/a$, linear width $2D\\lambda/a$."
   }
+ ],
+ "phy.work-energy.work-and-power-from-forces": [
+  {
+   "id": "work-from-a-dot-product",
+   "name": "Work as a dot product of resultant force and displacement",
+   "approach_note": "Add the forces into one resultant first, then build the displacement vector by multiplying the given distance by the *unit* vector of the stated direction. Only then take the dot product - the commonest slip is using the direction vector without normalising it."
+  },
+  {
+   "id": "instantaneous-power-from-a-time-dependent-force",
+   "name": "Instantaneous power from a time-dependent force",
+   "approach_note": "Power is $\\vec F\\cdot\\vec v$ at that instant, so you need the velocity, not the displacement. Integrate $\\vec a = \\vec F/m$ from rest to get $\\vec v(t)$, evaluate both vectors at the quoted time, and dot them."
+  },
+  {
+   "id": "work-done-by-friction-on-a-moving-support",
+   "name": "Work done by friction when the whole support moves",
+   "approach_note": "The friction force is whatever holds the block in place on the incline, so find it from equilibrium along the slope. Its direction stays along the slope even though the displacement is in another direction, so the work is the dot product of the two - not force times distance."
+  }
+ ],
+ "phy.work-energy.work-energy-theorem": [
+  {
+   "id": "average-resistive-force-from-penetration-depth",
+   "name": "Average resisting force from the depth of penetration",
+   "approach_note": "The body ends at rest, so all the gravitational energy released over the *whole* drop - the free fall plus the penetration depth - is eaten by the resisting force over the penetration depth alone. Forgetting to add the depth to the height is the standard error."
+  },
+  {
+   "id": "work-by-an-unknown-resistive-force-during-a-fall",
+   "name": "Work done by an unknown resistive force during a fall",
+   "approach_note": "Apply the work-energy theorem to the whole journey: $W_{\\text{gravity}} + W_{\\text{resistive}} = \\Delta K$. Everything but $W_{\\text{resistive}}$ is known, so just rearrange; the answer comes out negative because the force opposes the motion."
+  },
+  {
+   "id": "work-from-a-velocity-position-law",
+   "name": "Work from a velocity-position law",
+   "approach_note": "When $v$ is given as a function of $x$ there is no need to find the force at all - the work-energy theorem turns the whole problem into evaluating $\\tfrac12 mv^2$ at the two end positions and subtracting."
+  },
+  {
+   "id": "vertical-loop-minimum-release-height",
+   "name": "Release height for a prescribed force at the top of a loop",
+   "approach_note": "Two equations in sequence: Newton's second law at the top, where the normal reaction and the weight together supply $mv^2/R$, gives the speed there; then energy conservation from the release point to the top (height $2R$) gives the height. On a smooth track nothing is lost in between."
+  }
  ]
 }

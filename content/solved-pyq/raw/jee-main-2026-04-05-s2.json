@@ -915,22 +915,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.work-energy",
    "chapter_name": "Work, Energy & Power",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.work-energy.work-and-power-from-forces",
+   "pattern_id": "work-done-by-friction-on-a-moving-support",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A mass of $1\\ \\mathrm{kg}$ is kept on a inclined plane with $30^\\circ$ inclination with respect to horizontal plane and it is at rest initially. Then the whole assembly is moved up with constant velocity of $4\\ \\mathrm{m/s}$. The work done by the frictional force in time $2\\ \\mathrm{s}$ is ________ J. (Take $g = 10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "20",
+    "25",
+    "30",
+    "10"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "20"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - how big is the friction?** The block sits at rest on the incline and the assembly then moves with *constant* velocity, so the block has no acceleration at any stage. Resolving along the slope, the only two forces with components there are the weight component $mg\\sin\\theta$ down the slope and static friction $f$ up the slope:\n\n$$f = mg\\sin 30^\\circ = (1)(10)\\left(\\tfrac12\\right) = 5\\ \\mathrm{N}$$\n\ndirected **up along the slope**.\n\n**Step 2 - what is the displacement?** The whole assembly rises vertically at $4\\ \\mathrm{m/s}$, so in $2\\ \\mathrm{s}$\n\n$$\\vec d = 8\\ \\mathrm{m}\\ \\text{vertically upward}$$\n\n**Step 3 - the dot product.** The friction force points up the slope, which makes an angle $30^\\circ$ with the horizontal, so its vertical component is\n\n$$f_{\\text{vertical}} = f\\sin 30^\\circ = (5)\\left(\\tfrac12\\right) = 2.5\\ \\mathrm{N}$$\n\nThe horizontal component of $f$ does no work because the displacement is purely vertical. Hence\n\n$$W_f = \\vec f\\cdot\\vec d = f_{\\text{vertical}}\\times d = (2.5)(8) = 20\\ \\mathrm{J}$$\n\nThe work done by friction is $+20\\ \\mathrm{J}$, the first option.\n\n*Why it is positive:* friction acts up the slope and the block moves upward, so the two have a positive component in common. This is the useful reminder that friction is not always a negative-work force - here it is the agent lifting the block.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q29",

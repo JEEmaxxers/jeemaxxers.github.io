@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 614,
+   "count": 621,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 189,
+     "count": 196,
      "units": [
       {
        "name": "General & Mechanics",
@@ -470,6 +470,66 @@
             {
              "id": "position-after-a-constant-force",
              "name": "Position reached under a constant vector force",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.work-energy",
+         "slug": "work-energy",
+         "fullSlug": "phy-work-energy",
+         "name": "Work, Energy & Power",
+         "count": 7,
+         "subtopics": [
+          {
+           "id": "phy.work-energy.work-energy-theorem",
+           "slug": "work-energy-theorem",
+           "name": "Work-energy theorem, resistive forces and loops",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "average-resistive-force-from-penetration-depth",
+             "name": "Average resisting force from the depth of penetration",
+             "count": 1
+            },
+            {
+             "id": "work-by-an-unknown-resistive-force-during-a-fall",
+             "name": "Work done by an unknown resistive force during a fall",
+             "count": 1
+            },
+            {
+             "id": "work-from-a-velocity-position-law",
+             "name": "Work from a velocity-position law",
+             "count": 1
+            },
+            {
+             "id": "vertical-loop-minimum-release-height",
+             "name": "Release height for a prescribed force at the top of a loop",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.work-energy.work-and-power-from-forces",
+           "slug": "work-and-power-from-forces",
+           "name": "Work and power computed straight from the force",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "work-from-a-dot-product",
+             "name": "Work as a dot product of resultant force and displacement",
+             "count": 1
+            },
+            {
+             "id": "instantaneous-power-from-a-time-dependent-force",
+             "name": "Instantaneous power from a time-dependent force",
+             "count": 1
+            },
+            {
+             "id": "work-done-by-friction-on-a-moving-support",
+             "name": "Work done by friction when the whole support moves",
              "count": 1
             }
            ]
@@ -4560,10 +4620,10 @@
   }
  },
  "totals": {
-  "published": 614,
+  "published": 621,
   "held": 5,
-  "notTranscribed": 56,
-  "subtopics": 197,
-  "patterns": 475
+  "notTranscribed": 49,
+  "subtopics": 199,
+  "patterns": 482
  }
 }

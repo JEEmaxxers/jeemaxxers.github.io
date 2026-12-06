@@ -1516,11 +1516,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.work-energy",
    "chapter_name": "Work, Energy & Power",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.work-energy.work-and-power-from-forces",
+   "pattern_id": "work-from-a-dot-product",
    "format": "numerical",
-   "question": "",
+   "question": "A $1\\ \\mathrm{kg}$ block subjected to two simultaneous forces $\\left(2\\hat{i} + 3\\hat{j} + 4\\hat{k}\\right)\\ \\mathrm{N}$ and $\\left(3\\hat{i} - \\hat{j} - 2\\hat{k}\\right)\\ \\mathrm{N}$ is moved a distance of $25\\ \\mathrm{m}$ along $\\left(3\\hat{i} - 4\\hat{j}\\right)$ direction. The work done in this process is ________ J.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1528,10 +1528,10 @@
     "text": "35"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - resultant force.** Add the two forces component by component:\n\n$$\\vec F = (2+3)\\hat i + (3-1)\\hat j + (4-2)\\hat k = 5\\hat i + 2\\hat j + 2\\hat k\\ \\mathrm{N}$$\n\n**Step 2 - displacement vector.** The direction $3\\hat i - 4\\hat j$ has magnitude $\\sqrt{3^2+4^2} = 5$, so the unit vector along it is\n\n$$\\hat n = \\frac{3\\hat i - 4\\hat j}{5}$$\n\nand a displacement of $25\\ \\mathrm{m}$ in that direction is\n\n$$\\vec d = 25\\,\\hat n = 25\\cdot\\frac{3\\hat i - 4\\hat j}{5} = 15\\hat i - 20\\hat j\\ \\mathrm{m}$$\n\n(Check: $|\\vec d| = \\sqrt{15^2 + 20^2} = 25\\ \\mathrm{m}$. ✓)\n\n**Step 3 - dot product.**\n\n$$W = \\vec F\\cdot\\vec d = (5)(15) + (2)(-20) + (2)(0) = 75 - 40 = 35\\ \\mathrm{J}$$\n\nThe work done is $\\mathbf{35\\ J}$.\n\n*Note:* the mass is not needed - work depends only on force and displacement. It would matter only if the question had asked for the final speed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q47",
@@ -1603,11 +1603,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.work-energy",
    "chapter_name": "Work, Energy & Power",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.work-energy.work-and-power-from-forces",
+   "pattern_id": "instantaneous-power-from-a-time-dependent-force",
    "format": "numerical",
-   "question": "",
+   "question": "A body of mass $2\\ \\mathrm{kg}$ begins to move under the influence of time dependent force $\\vec F = \\left(2t\\,\\hat i + 6t^2\\,\\hat j\\right)\\ \\mathrm{N}$, where $\\hat i$ and $\\hat j$ are unit vectors along $x$ and $y$-axis respectively. The power produced by the force at $t = 2\\ \\mathrm{s}$ is ________ W.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1615,10 +1615,10 @@
     "text": "200"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Instantaneous power is $P = \\vec F\\cdot\\vec v$, so the velocity at $t = 2\\ \\mathrm{s}$ is needed first.\n\n**Step 1 - acceleration.**\n\n$$\\vec a = \\frac{\\vec F}{m} = \\frac{2t\\,\\hat i + 6t^2\\,\\hat j}{2} = t\\,\\hat i + 3t^2\\,\\hat j$$\n\n**Step 2 - velocity.** \"Begins to move\" means it starts from rest, so integrating from $0$ to $t$ with $\\vec v(0) = 0$:\n\n$$\\vec v = \\int_0^t \\left(t'\\,\\hat i + 3t'^2\\,\\hat j\\right)dt' = \\frac{t^2}{2}\\,\\hat i + t^3\\,\\hat j$$\n\n**Step 3 - evaluate both at $t = 2\\ \\mathrm{s}$.**\n\n$$\\vec v = \\frac{4}{2}\\hat i + 8\\hat j = 2\\hat i + 8\\hat j\\ \\mathrm{m/s}, \\qquad \\vec F = 2(2)\\hat i + 6(4)\\hat j = 4\\hat i + 24\\hat j\\ \\mathrm{N}$$\n\n**Step 4 - power.**\n\n$$P = \\vec F\\cdot\\vec v = (4)(2) + (24)(8) = 8 + 192 = 200\\ \\mathrm{W}$$\n\nThe power produced at $t = 2\\ \\mathrm{s}$ is $\\mathbf{200\\ W}$.\n\n*Watch out:* this is the *instantaneous* power, not the average. The average power up to $t=2\\ \\mathrm{s}$ would be the total work $\\tfrac12 m v^2 = \\tfrac12(2)(4+64) = 68\\ \\mathrm{J}$ divided by $2\\ \\mathrm{s}$, i.e. $34\\ \\mathrm{W}$ - a very different number.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q50",

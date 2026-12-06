@@ -944,22 +944,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.work-energy",
    "chapter_name": "Work, Energy & Power",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.work-energy.work-energy-theorem",
+   "pattern_id": "work-from-a-velocity-position-law",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A body of mass $1\\ \\mathrm{kg}$ moves along a straight line with a velocity $v = 2x^2$. The work done by the body during displacement from $x = 0$ to $5\\ \\mathrm{m}$ is ________ J.",
+   "options": [
+    "0",
+    "250",
+    "1250",
+    "1000"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "1250"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The velocity is given as a function of position, so the work-energy theorem settles the question without ever finding the force:\n\n$$W = \\Delta K = \\tfrac12 m v_f^2 - \\tfrac12 m v_i^2$$\n\n**At $x = 0$:** $v_i = 2(0)^2 = 0$, so $K_i = 0$.\n\n**At $x = 5\\ \\mathrm{m}$:** $v_f = 2(5)^2 = 50\\ \\mathrm{m/s}$, so\n\n$$K_f = \\tfrac12 (1)(50)^2 = \\tfrac12 (2500) = 1250\\ \\mathrm{J}$$\n\nHence\n\n$$W = 1250 - 0 = 1250\\ \\mathrm{J}$$\n\nwhich is the third option.\n\n*The longer route, for confirmation.* The force follows from $a = v\\,dv/dx$:\n\n$$a = (2x^2)\\frac{d}{dx}(2x^2) = (2x^2)(4x) = 8x^3, \\qquad F = ma = 8x^3\\ \\mathrm{N}$$\n\n$$W = \\int_0^5 8x^3\\,dx = \\left[2x^4\\right]_0^5 = 2(625) = 1250\\ \\mathrm{J}\\ \\checkmark$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q30",
