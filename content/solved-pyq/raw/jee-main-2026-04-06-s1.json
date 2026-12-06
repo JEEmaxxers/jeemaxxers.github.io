@@ -2282,11 +2282,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.periodicity",
    "chapter_name": "Classification of Elements & Periodicity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "ionisation-energy-for-a-given-mass",
    "format": "numerical",
-   "question": "",
+   "question": "First and second ionization enthalpies of lithium are 520 kJ mol$^{-1}$ and 7297 kJ mol$^{-1}$ respectively. The energy required to convert 3.5 mg of lithium (g) into $\\mathrm{Li}^{2+}$(g), i.e. for $\\mathrm{Li}(g) \\rightarrow \\mathrm{Li}^{2+}(g)$, is ________ kJ. (nearest integer)\n\n[Molar mass of Li $= 7$ g mol$^{-1}$]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2294,10 +2294,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Energy per mole.** The overall change strips two electrons, so it is the sum of the first two ionisation enthalpies:\n\n$$\\mathrm{Li}(g) \\rightarrow \\mathrm{Li}^{+}(g) + e^{-} \\qquad 520 \\ \\text{kJ mol}^{-1}$$\n$$\\mathrm{Li}^{+}(g) \\rightarrow \\mathrm{Li}^{2+}(g) + e^{-} \\qquad 7297 \\ \\text{kJ mol}^{-1}$$\n\n$$\\Delta H = 520 + 7297 = 7817 \\ \\text{kJ mol}^{-1}$$\n\nThe second value is fourteen times the first because the second electron comes out of the filled $1s$ shell of $\\mathrm{Li}^{+}$, which already has the helium configuration.\n\n**Moles in the sample.**\n\n$$n = \\frac{3.5 \\times 10^{-3}\\ \\text{g}}{7\\ \\text{g mol}^{-1}} = 5 \\times 10^{-4}\\ \\text{mol}$$\n\n**Energy required.**\n\n$$E = 7817 \\times 5\\times10^{-4} = 3.9085\\ \\text{kJ}$$\n\nTo the nearest integer, $\\boxed{4}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The printed question writes the blank's unit as kJ mol$^{-1}$, but the quantity asked for is the energy needed for a weighed 3.5 mg sample, so the answer is an energy in kJ. The arithmetic and the official answer of 4 are unaffected."
   },
   {
    "id": "jee-main-2026-04-06-s1-q72",

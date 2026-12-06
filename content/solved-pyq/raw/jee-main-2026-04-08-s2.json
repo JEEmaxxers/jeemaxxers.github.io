@@ -1896,22 +1896,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.periodicity",
    "chapter_name": "Classification of Elements & Periodicity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "matching-configurations-to-ionisation-energies",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match **List - I** with **List - II**.\n\n| | List - I<br>Electronic configuration of neutral atom (where $n = 2$) | | List - II<br>1st Ionization Energy (kJ mol$^{-1}$) |\n|---|---|---|---|\n| A. | $ns^2$ | I. | 2080 |\n| B. | $ns^2np^1$ | II. | 899 |\n| C. | $ns^2np^3$ | III. | 800 |\n| D. | $ns^2np^6$ | IV. | 1402 |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-IV, D-I",
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-II, C-IV, D-I",
+    "A-III, B-II, C-I, D-IV"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A-II, B-III, C-IV, D-I"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "With $n = 2$ the four configurations name four elements of period 2:\n\n| | configuration | element |\n|---|---|---|\n| A | $2s^2$ | Be |\n| B | $2s^2 2p^1$ | B |\n| C | $2s^2 2p^3$ | N |\n| D | $2s^2 2p^6$ | Ne |\n\nNow order their first ionisation energies. Across the period the general trend is a rise, Be < B < N < Ne, but there is one anomaly that matters here:\n\n- **Be ($2s^2$) is higher than B ($2s^2 2p^1$).** Beryllium's $2s$ subshell is filled and therefore extra stable, while boron's lone $2p$ electron is higher in energy and well shielded by the $2s$ pair. So B is the *easiest* of the four to ionise.\n- **N ($2p^3$) is high** because the half-filled $p$ subshell is itself a stable arrangement.\n- **Ne ($2p^6$) is highest** — a complete octet.\n\nThat gives the ascending order\n\n$$\\text{B } (800) < \\text{Be } (899) < \\text{N } (1402) < \\text{Ne } (2080)$$\n\nmatching each list entry:\n\n- A (Be) → 899 = **II**\n- B (boron) → 800 = **III**\n- C (N) → 1402 = **IV**\n- D (Ne) → 2080 = **I**\n\nSo A-II, B-III, C-IV, D-I.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q59",

@@ -1854,22 +1854,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.periodicity",
    "chapter_name": "Classification of Elements & Periodicity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.periodicity.electronegativity-oxides-and-position",
+   "pattern_id": "electronegativity-order-and-oxidation-state",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** The correct order of electronegativity of fluorine, oxygen and nitrogen is F > O > N.\n\n**Statement II:** The oxidation state of oxygen in OF$_2$ is $+2$ and in Na$_2$O is $-2$.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** Nitrogen, oxygen and fluorine are consecutive elements of period 2. Across a period the nuclear charge grows while the valence electrons stay in the same shell, so the atoms get smaller and more electronegative. On the Pauling scale\n\n$$\\text{N } 3.0 < \\text{O } 3.5 < \\text{F } 4.0$$\n\nFluorine is the most electronegative element there is. The order F > O > N is correct, so **Statement I is true**.\n\n**Statement II.** Oxidation state goes to the *more* electronegative atom in every bond.\n\n- In **OF$_2$** fluorine is more electronegative than oxygen, so each F takes $-1$ and the oxygen is left with\n$$x + 2(-1) = 0 \\;\\Rightarrow\\; x = +2$$\nThis is the standard example of oxygen in a positive oxidation state, and it only happens with fluorine.\n- In **Na$_2$O** oxygen is the more electronegative partner, sodium takes its usual $+1$:\n$$2(+1) + x = 0 \\;\\Rightarrow\\; x = -2$$\n\nBoth assignments are right, so **Statement II is true**.\n\nBoth statements are true. (Note that Statement II is in fact *explained* by Statement I — the positive oxidation state of oxygen in OF$_2$ follows directly from F being above O in electronegativity.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q59",

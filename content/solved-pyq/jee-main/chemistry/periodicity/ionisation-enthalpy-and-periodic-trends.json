@@ -1,0 +1,256 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.periodicity",
+ "chapterSlug": "periodicity",
+ "chapterFullSlug": "che-periodicity",
+ "chapterName": "Classification of Elements & Periodicity",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+ "subtopicSlug": "ionisation-enthalpy-and-periodic-trends",
+ "subtopicName": "Ionisation enthalpy and trends across a period",
+ "patterns": [
+  {
+   "id": "first-ionisation-enthalpy-order-in-a-period",
+   "name": "Order of first ionisation enthalpy within a period",
+   "approach_note": "A statement quotes an order such as Na > Mg > Cl > Ar. Ionisation enthalpy **rises** left to right, so any order that starts with the alkali metal is backwards — read the direction before checking the small irregularities.",
+   "count": 1
+  },
+  {
+   "id": "successive-ionisation-enthalpy-down-a-group",
+   "name": "Successive ionisation enthalpy down a group",
+   "approach_note": "Here the quoted order is for a *second* or *third* ionisation, not the first. Ask what configuration the ion already has: removing an electron from a filled or half-filled shell, or from an ion that would become noble-gas-like, costs far more than the smooth trend suggests.",
+   "count": 1
+  },
+  {
+   "id": "estimating-the-next-ionisation-enthalpy",
+   "name": "Estimating the next ionisation enthalpy from the previous one",
+   "approach_note": "No data table is needed. Every ionisation enthalpy is **positive**, and each successive one is larger than the last, so a single sign-and-size check usually eliminates three options outright.",
+   "count": 1
+  },
+  {
+   "id": "ionisation-energy-for-a-given-mass",
+   "name": "Energy to ionise a weighed sample",
+   "approach_note": "Add the successive ionisation enthalpies to get the cost per mole of the stated overall change, then multiply by the moles in the sample. Watch the mass unit — milligrams against a molar mass in grams.",
+   "count": 1
+  },
+  {
+   "id": "matching-configurations-to-ionisation-energies",
+   "name": "Matching electronic configurations to ionisation energies",
+   "approach_note": "Name the elements first from the given $n$, then order them. The two anomalies do the work: a filled $ns^2$ beats the following $ns^2np^1$, and a half-filled $np^3$ beats the following $np^4$.",
+   "count": 1
+  },
+  {
+   "id": "extremes-of-a-period",
+   "name": "The two extremes of a period compared",
+   "approach_note": "Left-hand end is the alkali metal, right-hand end (ignoring noble gases) the halogen. The metal has the period's lowest ionisation enthalpy; the halogen the most negative electron gain enthalpy — be careful whether the option is asking about the magnitude or the signed value.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 6,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q59",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 59,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "first-ionisation-enthalpy-order-in-a-period",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** The first ionisation enthalpy of Na, Mg, Cl and Ar follows the order Na > Mg > Cl > Ar.\n\n**Statement II:** Among Ca, Al, Fe and B, the third ionisation enthalpy is very high for Ca.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** Na, Mg, Cl and Ar all lie in period 3, and the first ionisation enthalpy *increases* from left to right as the nuclear charge grows while the electrons are added to the same shell:\n\n$$\\text{Na } 496 < \\text{Mg } 738 < \\text{Cl } 1251 < \\text{Ar } 1521 \\ \\text{kJ mol}^{-1}$$\n\nThe true order is therefore Ar > Cl > Mg > Na — exactly the reverse of what the statement claims. **Statement I is false.**\n\n**Statement II.** The third ionisation removes an electron from the dipositive ion. Write the configurations of the $\\mathrm{M}^{2+}$ ions:\n\n| element | $\\mathrm{M}^{2+}$ configuration | comment |\n|---|---|---|\n| Ca | $[\\mathrm{Ar}]$ | complete noble-gas shell |\n| Al | $[\\mathrm{Ne}]3s^1$ | one loose $s$ electron left |\n| Fe | $[\\mathrm{Ar}]3d^6$ | electron available in the $d$ shell |\n| B | $[\\mathrm{He}]2s^1$ | one loose $s$ electron left |\n\nOnly $\\mathrm{Ca}^{2+}$ has already reached a noble-gas configuration, so its third electron must be torn out of a complete argon shell. That makes the third ionisation enthalpy of calcium enormous ($\\approx 4912$ kJ mol$^{-1}$) compared with Al ($\\approx 2745$), B ($\\approx 3660$) and Fe ($\\approx 2957$). **Statement II is true.**\n\nStatement I false, Statement II true.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q59",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 59,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "successive-ionisation-enthalpy-down-a-group",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** The second ionisation enthalpy of B, Al and Ga is in the order B > Al > Ga.\n\n**Statement II:** The correct order in terms of first ionisation enthalpy is Si < Ge < Pb < Sn.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Both Statement I and Statement II are false"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** The second ionisation removes an electron from $\\mathrm{M}^{+}$, whose configuration is $ns^2$ for all three group-13 elements. The measured values are\n\n$$\\text{B } 2427, \\qquad \\text{Al } 1817, \\qquad \\text{Ga } 1979 \\ \\text{kJ mol}^{-1}$$\n\nBoron is highest, as the small-size argument predicts, but gallium is **above** aluminium, not below it: the ten $3d$ electrons that appear between Al and Ga shield the nucleus poorly, so $\\mathrm{Ga}^{+}$ holds its remaining $4s$ electron more tightly than $\\mathrm{Al}^{+}$ holds its $3s$ one. The actual order is B > Ga > Al, so the claimed B > Al > Ga is wrong. **Statement I is false.**\n\n**Statement II.** For group 14 the first ionisation enthalpies are\n\n$$\\text{Si } 786, \\qquad \\text{Ge } 762, \\qquad \\text{Sn } 709, \\qquad \\text{Pb } 716 \\ \\text{kJ mol}^{-1}$$\n\nso the increasing order is Sn < Pb < Ge < Si — the general decrease down the group, with lead slightly above tin because of the poorly shielding $4f$ electrons and the inert-pair effect. The statement gives Si < Ge < Pb < Sn, which is this order read backwards. **Statement II is false.**\n\nBoth statements are false.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q57",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "estimating-the-next-ionisation-enthalpy",
+   "format": "single",
+   "question": "The 1st ionization enthalpy for Mg is $+737$ kJ/mol. The most probable estimated value of the 2nd ionization enthalpy of Mg is ________.",
+   "options": [
+    "$-906$ kJ/mol",
+    "$-856$ kJ/mol",
+    "$+1450$ kJ/mol",
+    "$+590$ kJ/mol"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$+1450$ kJ/mol"
+   },
+   "answer_source": "official",
+   "solution": "Two facts settle this without any table.\n\n**1. Ionisation is always endothermic.** Pulling an electron away from a nucleus that attracts it costs energy, so every ionisation enthalpy is **positive**. That rules out the two negative options at once.\n\n**2. Each successive ionisation enthalpy is larger than the one before it.** After the first electron leaves, the remaining electrons are held by the same nuclear charge but there is now one fewer of them to shield and repel, so the ion is smaller and holds on harder:\n\n$$\\Delta_i H_2 > \\Delta_i H_1 = 737 \\ \\text{kJ mol}^{-1}$$\n\nThat rules out $+590$ kJ/mol, which is smaller than the first value.\n\nThe only value that is both positive and larger than 737 is **$+1450$ kJ/mol** — and indeed the measured second ionisation enthalpy of magnesium is $1451$ kJ mol$^{-1}$, roughly double the first, as expected for removing the second $3s$ electron.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q58",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "extremes-of-a-period",
+   "format": "single",
+   "question": "In a period, the first ionisation enthalpy of the element at the extreme left and the negative electron gain enthalpy of the extreme right element, except noble gases, are respectively:",
+   "options": [
+    "lowest and lowest",
+    "highest and lowest",
+    "lowest and highest",
+    "highest and highest"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "lowest and highest"
+   },
+   "answer_source": "official",
+   "solution": "Identify the two elements first.\n\n**Extreme left of a period** is the **alkali metal**. It has a single electron outside a noble-gas core; losing it gives a stable closed shell, and the effective nuclear charge acting on it is the smallest in the period. So the alkali metal has the **lowest** first ionisation enthalpy of the period — this is the left-hand end of the rising trend across the row.\n\n**Extreme right, excluding the noble gases**, is the **halogen**. It is one electron short of a closed shell, and it is the smallest atom in the period with the largest effective nuclear charge. Adding an electron releases the most energy of any element in the row, so the halogen has the **highest** negative electron gain enthalpy.\n\n(The noble gas is excluded precisely because its shell is already full: adding an electron there would need a new shell, making its electron gain enthalpy positive and breaking the trend.)\n\nSo: lowest and highest.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q71",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 71,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "ionisation-energy-for-a-given-mass",
+   "format": "numerical",
+   "question": "First and second ionization enthalpies of lithium are 520 kJ mol$^{-1}$ and 7297 kJ mol$^{-1}$ respectively. The energy required to convert 3.5 mg of lithium (g) into $\\mathrm{Li}^{2+}$(g), i.e. for $\\mathrm{Li}(g) \\rightarrow \\mathrm{Li}^{2+}(g)$, is ________ kJ. (nearest integer)\n\n[Molar mass of Li $= 7$ g mol$^{-1}$]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Energy per mole.** The overall change strips two electrons, so it is the sum of the first two ionisation enthalpies:\n\n$$\\mathrm{Li}(g) \\rightarrow \\mathrm{Li}^{+}(g) + e^{-} \\qquad 520 \\ \\text{kJ mol}^{-1}$$\n$$\\mathrm{Li}^{+}(g) \\rightarrow \\mathrm{Li}^{2+}(g) + e^{-} \\qquad 7297 \\ \\text{kJ mol}^{-1}$$\n\n$$\\Delta H = 520 + 7297 = 7817 \\ \\text{kJ mol}^{-1}$$\n\nThe second value is fourteen times the first because the second electron comes out of the filled $1s$ shell of $\\mathrm{Li}^{+}$, which already has the helium configuration.\n\n**Moles in the sample.**\n\n$$n = \\frac{3.5 \\times 10^{-3}\\ \\text{g}}{7\\ \\text{g mol}^{-1}} = 5 \\times 10^{-4}\\ \\text{mol}$$\n\n**Energy required.**\n\n$$E = 7817 \\times 5\\times10^{-4} = 3.9085\\ \\text{kJ}$$\n\nTo the nearest integer, $\\boxed{4}$.",
+   "svg": null,
+   "status": "published",
+   "notes": "The printed question writes the blank's unit as kJ mol$^{-1}$, but the quantity asked for is the energy needed for a weighed 3.5 mg sample, so the answer is an energy in kJ. The arithmetic and the official answer of 4 are unaffected."
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q58",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "matching-configurations-to-ionisation-energies",
+   "format": "single",
+   "question": "Match **List - I** with **List - II**.\n\n| | List - I<br>Electronic configuration of neutral atom (where $n = 2$) | | List - II<br>1st Ionization Energy (kJ mol$^{-1}$) |\n|---|---|---|---|\n| A. | $ns^2$ | I. | 2080 |\n| B. | $ns^2np^1$ | II. | 899 |\n| C. | $ns^2np^3$ | III. | 800 |\n| D. | $ns^2np^6$ | IV. | 1402 |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-IV, D-I",
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-II, C-IV, D-I",
+    "A-III, B-II, C-I, D-IV"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A-II, B-III, C-IV, D-I"
+   },
+   "answer_source": "official",
+   "solution": "With $n = 2$ the four configurations name four elements of period 2:\n\n| | configuration | element |\n|---|---|---|\n| A | $2s^2$ | Be |\n| B | $2s^2 2p^1$ | B |\n| C | $2s^2 2p^3$ | N |\n| D | $2s^2 2p^6$ | Ne |\n\nNow order their first ionisation energies. Across the period the general trend is a rise, Be < B < N < Ne, but there is one anomaly that matters here:\n\n- **Be ($2s^2$) is higher than B ($2s^2 2p^1$).** Beryllium's $2s$ subshell is filled and therefore extra stable, while boron's lone $2p$ electron is higher in energy and well shielded by the $2s$ pair. So B is the *easiest* of the four to ionise.\n- **N ($2p^3$) is high** because the half-filled $p$ subshell is itself a stable arrangement.\n- **Ne ($2p^6$) is highest** — a complete octet.\n\nThat gives the ascending order\n\n$$\\text{B } (800) < \\text{Be } (899) < \\text{N } (1402) < \\text{Ne } (2080)$$\n\nmatching each list entry:\n\n- A (Be) → 899 = **II**\n- B (boron) → 800 = **III**\n- C (N) → 1402 = **IV**\n- D (Ne) → 2080 = **I**\n\nSo A-II, B-III, C-IV, D-I.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

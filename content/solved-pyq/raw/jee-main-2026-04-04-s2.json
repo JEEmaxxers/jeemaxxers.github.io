@@ -1837,22 +1837,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.periodicity",
    "chapter_name": "Classification of Elements & Periodicity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "estimating-the-next-ionisation-enthalpy",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The 1st ionization enthalpy for Mg is $+737$ kJ/mol. The most probable estimated value of the 2nd ionization enthalpy of Mg is ________.",
+   "options": [
+    "$-906$ kJ/mol",
+    "$-856$ kJ/mol",
+    "$+1450$ kJ/mol",
+    "$+590$ kJ/mol"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$+1450$ kJ/mol"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Two facts settle this without any table.\n\n**1. Ionisation is always endothermic.** Pulling an electron away from a nucleus that attracts it costs energy, so every ionisation enthalpy is **positive**. That rules out the two negative options at once.\n\n**2. Each successive ionisation enthalpy is larger than the one before it.** After the first electron leaves, the remaining electrons are held by the same nuclear charge but there is now one fewer of them to shield and repel, so the ion is smaller and holds on harder:\n\n$$\\Delta_i H_2 > \\Delta_i H_1 = 737 \\ \\text{kJ mol}^{-1}$$\n\nThat rules out $+590$ kJ/mol, which is smaller than the first value.\n\nThe only value that is both positive and larger than 737 is **$+1450$ kJ/mol** — and indeed the measured second ionisation enthalpy of magnesium is $1451$ kJ mol$^{-1}$, roughly double the first, as expected for removing the second $3s$ electron.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q58",
