@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 628,
+   "count": 633,
    "years": [
     2026
    ],
@@ -1670,7 +1670,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 211,
+     "count": 216,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3204,6 +3204,56 @@
            ]
           }
          ]
+        },
+        {
+         "id": "che.alcohols-ethers",
+         "slug": "alcohols-ethers",
+         "fullSlug": "che-alcohols-ethers",
+         "name": "Alcohols, Phenols & Ethers",
+         "count": 5,
+         "subtopics": [
+          {
+           "id": "che.alcohols-ethers.phenols",
+           "slug": "phenols",
+           "name": "Phenols: acidity, nitration and reduction",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "counting-compounds-soluble-in-aqueous-naoh",
+             "name": "Counting the compounds soluble in aqueous NaOH",
+             "count": 1
+            },
+            {
+             "id": "nitration-of-phenol-and-the-steam-volatile-isomer",
+             "name": "Nitration of phenol and the steam-volatile isomer",
+             "count": 1
+            },
+            {
+             "id": "phenol-to-arene-with-zinc-dust",
+             "name": "Phenol to arene with zinc dust, with a yield",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.alcohols-ethers.alcohols-and-ethers",
+           "slug": "alcohols-and-ethers",
+           "name": "Reactions of alcohols and cleavage of ethers",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "dehydration-of-alcohols-and-diols",
+             "name": "Acid dehydration of an alcohol and of a diol",
+             "count": 1
+            },
+            {
+             "id": "ether-cleavage-by-hi",
+             "name": "Which bond of an ether does HI break",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       }
@@ -4680,10 +4730,10 @@
   }
  },
  "totals": {
-  "published": 628,
-  "held": 5,
-  "notTranscribed": 42,
-  "subtopics": 201,
-  "patterns": 489
+  "published": 633,
+  "held": 6,
+  "notTranscribed": 36,
+  "subtopics": 203,
+  "patterns": 495
  }
 }

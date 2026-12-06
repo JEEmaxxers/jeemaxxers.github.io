@@ -1,0 +1,134 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.alcohols-ethers",
+ "chapterSlug": "alcohols-ethers",
+ "chapterFullSlug": "che-alcohols-ethers",
+ "chapterName": "Alcohols, Phenols & Ethers",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.alcohols-ethers.phenols",
+ "subtopicSlug": "phenols",
+ "subtopicName": "Phenols: acidity, nitration and reduction",
+ "patterns": [
+  {
+   "id": "counting-compounds-soluble-in-aqueous-naoh",
+   "name": "Counting the compounds soluble in aqueous NaOH",
+   "approach_note": "Aqueous NaOH dissolves only what it can deprotonate at room temperature - carboxylic acids and phenols. Alcohols, aldehydes, amines and plain hydrocarbons stay out, so go through the list and tick only the $\\mathrm{Ar{-}OH}$ and $\\mathrm{{-}COOH}$ groups.",
+   "count": 1
+  },
+  {
+   "id": "nitration-of-phenol-and-the-steam-volatile-isomer",
+   "name": "Nitration of phenol and the steam-volatile isomer",
+   "approach_note": "Dilute nitric acid at room temperature gives the *ortho* and *para* mononitrophenols. Steam distillation separates them: the *ortho* isomer is intramolecularly hydrogen bonded, so it is volatile, while the *para* isomer is held in an intermolecular network and stays behind.",
+   "count": 1
+  },
+  {
+   "id": "phenol-to-arene-with-zinc-dust",
+   "name": "Phenol to arene with zinc dust, with a yield",
+   "approach_note": "Zinc dust strips the $\\mathrm{{-}OH}$ from phenol and gives benzene. Convert the mass to moles, apply the stated percentage completion, and watch the power of ten the answer is to be reported in.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q66",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.alcohols-ethers",
+   "chapter_name": "Alcohols, Phenols & Ethers",
+   "subtopic": "che.alcohols-ethers.phenols",
+   "pattern_id": "counting-compounds-soluble-in-aqueous-naoh",
+   "format": "single",
+   "question": "Amongst the following, the total number of compounds soluble in aqueous NaOH at room temperature is:\n\n| | Compound |\n| --- | --- |\n| I | benzaldehyde, $\\mathrm{C_6H_5CHO}$ |\n| II | naphthalen-1-ol (1-naphthol) |\n| III | 4-(dimethylamino)phenol |\n| IV | 4-methylphenol ($p$-cresol) |\n| V | benzoic acid, $\\mathrm{C_6H_5COOH}$ |\n| VI | $N,N$-dimethylcyclohexanamine |\n| VII | naphthalene-1-carboxylic acid |\n| VIII | 1,4-di-*tert*-butylbenzene |\n| IX | naphthalen-1-ylmethanol (1-naphthylmethanol) |",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "Aqueous NaOH is a moderately strong base. At room temperature it dissolves a compound only if it can **deprotonate** it to give a water-soluble sodium salt. That means two classes qualify:\n\n- **carboxylic acids** ($\\mathrm{p}K_a \\approx 4$-$5$), and\n- **phenols** ($\\mathrm{p}K_a \\approx 10$), because the phenoxide ion is resonance-stabilised by the ring.\n\nEverything else - alcohols ($\\mathrm{p}K_a \\approx 16$, too weak), aldehydes, amines and hydrocarbons - is not touched.\n\nGoing through the list:\n\n| | Compound | Acidic group? | Soluble in NaOH? |\n| --- | --- | --- | --- |\n| I | benzaldehyde | none | no |\n| II | 1-naphthol | phenolic OH | **yes** |\n| III | 4-(dimethylamino)phenol | phenolic OH | **yes** |\n| IV | $p$-cresol | phenolic OH | **yes** |\n| V | benzoic acid | COOH | **yes** |\n| VI | $N,N$-dimethylcyclohexanamine | amine (basic) | no |\n| VII | naphthalene-1-carboxylic acid | COOH | **yes** |\n| VIII | 1,4-di-*tert*-butylbenzene | none | no |\n| IX | 1-naphthylmethanol | alcoholic OH | no |\n\nThat gives **5** soluble compounds - II, III, IV, V and VII - which is the first option.\n\n**Two traps worth noting.** Compound IX carries an $\\mathrm{{-}OH}$, but it is a *benzylic alcohol*, not a phenol: the oxygen is attached to an $sp^3$ carbon, there is no resonance stabilisation of the alkoxide, and NaOH cannot deprotonate it. Compound III also carries a basic dimethylamino group, but a molecule only needs **one** acidic site to dissolve, and the phenolic OH provides it.",
+   "svg": null,
+   "status": "published",
+   "notes": "The nine compounds were printed as structural drawings; they are named here in words so that the question can be published as text rather than as a copy of the paper's figure."
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.alcohols-ethers",
+   "chapter_name": "Alcohols, Phenols & Ethers",
+   "subtopic": "che.alcohols-ethers.phenols",
+   "pattern_id": "nitration-of-phenol-and-the-steam-volatile-isomer",
+   "format": "numerical",
+   "question": "One mole of phenol is treated with dilute $\\mathrm{HNO_3}$ at $298\\ \\mathrm{K}$ to give a mixture of products. The mixture is separated by steam distillation. The steam volatile compound (X) is separated. The increase in percentage of oxygen in (X) with respect to phenol is ________ $\\times10^{-1}\\ \\%$\n\n(Given molar mass in $\\mathrm{g\\ mol^{-1}}$ H:1, C:12, N:14, O:16)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 175,
+    "text": "175"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - identify X.** Phenol with *dilute* nitric acid at room temperature undergoes mononitration, giving a mixture of **2-nitrophenol** and **4-nitrophenol** (the $\\mathrm{{-}OH}$ group is strongly *ortho*/*para* directing).\n\nSteam distillation separates them because of hydrogen bonding:\n\n- In **2-nitrophenol** the $\\mathrm{{-}OH}$ and the adjacent $\\mathrm{{-}NO_2}$ form an **intramolecular** hydrogen bond (a six-membered chelate ring). The molecules are not tied to one another, so the compound is volatile and comes over with the steam.\n- In **4-nitrophenol** the two groups are too far apart for that, so the molecules hydrogen bond to **each other**; the compound is much less volatile and stays in the flask.\n\nSo $\\mathrm{X} = $ **2-nitrophenol (*o*-nitrophenol)**, $\\mathrm{C_6H_5NO_3}$.\n\n**Step 2 - percentage of oxygen in each.**\n\nPhenol, $\\mathrm{C_6H_6O}$:\n\n$$M = 6(12) + 6(1) + 16 = 94 \\qquad \\%\\mathrm{O} = \\frac{16}{94}\\times100 = 17.021\\,\\%$$\n\n2-Nitrophenol, $\\mathrm{C_6H_5NO_3}$:\n\n$$M = 6(12) + 5(1) + 14 + 3(16) = 72 + 5 + 14 + 48 = 139$$\n\n$$\\%\\mathrm{O} = \\frac{48}{139}\\times100 = 34.532\\,\\%$$\n\n**Step 3 - the increase.**\n\n$$\\Delta = 34.532 - 17.021 = 17.51\\,\\%$$\n\nThe answer is wanted in units of $10^{-1}\\,\\%$, so\n\n$$\\frac{17.51}{0.1} = 175.1 \\;\\longrightarrow\\; \\mathbf{175}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q73",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.alcohols-ethers",
+   "chapter_name": "Alcohols, Phenols & Ethers",
+   "subtopic": "che.alcohols-ethers.phenols",
+   "pattern_id": "phenol-to-arene-with-zinc-dust",
+   "format": "numerical",
+   "question": "$4.7\\ \\mathrm{g}$ of phenol is heated with Zn to give product X. If this reaction goes to $60\\%$ completion then the number of moles of compound X formed will be ________ $\\times10^{-2}$. (Nearest Integer)\n\n(Given molar mass in $\\mathrm{g\\ mol^{-1}}$: H:1, C:12, O:16)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - the reaction.** Heating phenol with zinc dust removes the hydroxyl group as zinc oxide and leaves the bare aromatic ring:\n\n$$\\mathrm{C_6H_5OH} + \\mathrm{Zn} \\xrightarrow{\\ \\Delta\\ } \\mathrm{C_6H_6} + \\mathrm{ZnO}$$\n\nSo $\\mathrm{X} = $ **benzene**, and the stoichiometry is one-to-one.\n\n**Step 2 - moles of phenol.** $M(\\mathrm{C_6H_6O}) = 6(12) + 6(1) + 16 = 94\\ \\mathrm{g\\,mol^{-1}}$:\n\n$$n = \\frac{4.7}{94} = 0.05\\ \\mathrm{mol}$$\n\n**Step 3 - apply the yield.** The reaction goes to $60\\%$ completion:\n\n$$n(\\mathrm{X}) = 0.60\\times0.05 = 0.03\\ \\mathrm{mol}$$\n\n**Step 4 - express in the required units.**\n\n$$0.03 = 3\\times10^{-2}\\ \\mathrm{mol}$$\n\nSo the answer to be entered is $\\mathbf{3}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

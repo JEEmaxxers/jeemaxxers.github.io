@@ -2206,22 +2206,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.alcohols-ethers",
    "chapter_name": "Alcohols, Phenols & Ethers",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.alcohols-ethers.alcohols-and-ethers",
+   "pattern_id": "dehydration-of-alcohols-and-diols",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider compounds A, B and C with following structural formulae\n\n$\\mathrm{A} = \\mathrm{CH_3{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}OH}$\n\n$\\mathrm{B} = \\mathrm{CH_2{=}CH{-}CH_2{-}CH_2{-}CH_3}$\n\n$\\mathrm{C} = \\mathrm{HO{-}CH_2{-}CH_2{-}CH(OH){-}CH_3}$\n\nFor the conversion of B from A, reagent (D) required is ________ and structural formula of product (E) obtained when C undergoes same reaction using excess reagent (D) is ________.",
+   "options": [
+    "D: Conc. $\\mathrm{H_2SO_4}$;  E: $\\mathrm{CH_2{=}CH{-}CH(OH)CH_3}$",
+    "D: PCC;  E: $\\mathrm{HO{-}CH_2{-}CH_2{-}CH{=}CH_2}$",
+    "D: PCC;  E: $\\mathrm{CH_2{=}CH{-}CH{=}CH_2}$",
+    "D: Conc. $\\mathrm{H_2SO_4}$ or $\\mathrm{H_3PO_4}$;  E: $\\mathrm{CH_2{=}CH{-}CH{=}CH_2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "D: Conc. $\\mathrm{H_2SO_4}$ or $\\mathrm{H_3PO_4}$;  E: $\\mathrm{CH_2{=}CH{-}CH{=}CH_2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - identify the reaction A $\\to$ B.** A is pentan-1-ol, $\\mathrm{C_5H_{12}O}$; B is pentene, $\\mathrm{C_5H_{10}}$. The change is the loss of one molecule of water:\n\n$$\\mathrm{C_5H_{11}OH} \\longrightarrow \\mathrm{C_5H_{10}} + \\mathrm{H_2O}$$\n\nThat is **dehydration**, and the reagent for it is a hot concentrated mineral acid - conc. $\\mathrm{H_2SO_4}$ or $\\mathrm{H_3PO_4}$.\n\nThis already eliminates the two PCC options: pyridinium chlorochromate is an **oxidising** agent and would convert a primary alcohol to the aldehyde $\\mathrm{CH_3CH_2CH_2CH_2CHO}$, not to an alkene.\n\n**Step 2 - apply the same reaction to C.** C is butane-1,3-diol,\n\n$$\\mathrm{HO{-}CH_2{-}CH_2{-}CH(OH){-}CH_3}$$\n\nwith **two** hydroxyl groups. With *excess* dehydrating acid each one is removed in turn:\n\n- first dehydration (at the secondary carbon, the easier one) gives $\\mathrm{HO{-}CH_2{-}CH_2{-}CH{=}CH_2}$ or the isomeric alkenol;\n- the second dehydration removes the remaining $\\mathrm{{-}OH}$.\n\nThe skeleton has four carbons, so the fully dehydrated product is\n\n$$\\mathrm{E} = \\mathrm{CH_2{=}CH{-}CH{=}CH_2}$$\n\nbuta-1,3-diene - the conjugated diene, which is also the thermodynamically favoured arrangement of the two double bonds.\n\nSo D is conc. $\\mathrm{H_2SO_4}$ or $\\mathrm{H_3PO_4}$ and E is buta-1,3-diene - the fourth option.\n\n*Why not the first option:* it gets the reagent right but stops after one dehydration, which contradicts the word \"excess\" in the question.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q68",
@@ -2395,11 +2400,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.alcohols-ethers",
    "chapter_name": "Alcohols, Phenols & Ethers",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.alcohols-ethers.phenols",
+   "pattern_id": "nitration-of-phenol-and-the-steam-volatile-isomer",
    "format": "numerical",
-   "question": "",
+   "question": "One mole of phenol is treated with dilute $\\mathrm{HNO_3}$ at $298\\ \\mathrm{K}$ to give a mixture of products. The mixture is separated by steam distillation. The steam volatile compound (X) is separated. The increase in percentage of oxygen in (X) with respect to phenol is ________ $\\times10^{-1}\\ \\%$\n\n(Given molar mass in $\\mathrm{g\\ mol^{-1}}$ H:1, C:12, N:14, O:16)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2407,10 +2412,10 @@
     "text": "175"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - identify X.** Phenol with *dilute* nitric acid at room temperature undergoes mononitration, giving a mixture of **2-nitrophenol** and **4-nitrophenol** (the $\\mathrm{{-}OH}$ group is strongly *ortho*/*para* directing).\n\nSteam distillation separates them because of hydrogen bonding:\n\n- In **2-nitrophenol** the $\\mathrm{{-}OH}$ and the adjacent $\\mathrm{{-}NO_2}$ form an **intramolecular** hydrogen bond (a six-membered chelate ring). The molecules are not tied to one another, so the compound is volatile and comes over with the steam.\n- In **4-nitrophenol** the two groups are too far apart for that, so the molecules hydrogen bond to **each other**; the compound is much less volatile and stays in the flask.\n\nSo $\\mathrm{X} = $ **2-nitrophenol (*o*-nitrophenol)**, $\\mathrm{C_6H_5NO_3}$.\n\n**Step 2 - percentage of oxygen in each.**\n\nPhenol, $\\mathrm{C_6H_6O}$:\n\n$$M = 6(12) + 6(1) + 16 = 94 \\qquad \\%\\mathrm{O} = \\frac{16}{94}\\times100 = 17.021\\,\\%$$\n\n2-Nitrophenol, $\\mathrm{C_6H_5NO_3}$:\n\n$$M = 6(12) + 5(1) + 14 + 3(16) = 72 + 5 + 14 + 48 = 139$$\n\n$$\\%\\mathrm{O} = \\frac{48}{139}\\times100 = 34.532\\,\\%$$\n\n**Step 3 - the increase.**\n\n$$\\Delta = 34.532 - 17.021 = 17.51\\,\\%$$\n\nThe answer is wanted in units of $10^{-1}\\,\\%$, so\n\n$$\\frac{17.51}{0.1} = 175.1 \\;\\longrightarrow\\; \\mathbf{175}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q74",

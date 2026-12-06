@@ -2177,22 +2177,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.alcohols-ethers",
    "chapter_name": "Alcohols, Phenols & Ethers",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.alcohols-ethers.phenols",
+   "pattern_id": "counting-compounds-soluble-in-aqueous-naoh",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Amongst the following, the total number of compounds soluble in aqueous NaOH at room temperature is:\n\n| | Compound |\n| --- | --- |\n| I | benzaldehyde, $\\mathrm{C_6H_5CHO}$ |\n| II | naphthalen-1-ol (1-naphthol) |\n| III | 4-(dimethylamino)phenol |\n| IV | 4-methylphenol ($p$-cresol) |\n| V | benzoic acid, $\\mathrm{C_6H_5COOH}$ |\n| VI | $N,N$-dimethylcyclohexanamine |\n| VII | naphthalene-1-carboxylic acid |\n| VIII | 1,4-di-*tert*-butylbenzene |\n| IX | naphthalen-1-ylmethanol (1-naphthylmethanol) |",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Aqueous NaOH is a moderately strong base. At room temperature it dissolves a compound only if it can **deprotonate** it to give a water-soluble sodium salt. That means two classes qualify:\n\n- **carboxylic acids** ($\\mathrm{p}K_a \\approx 4$-$5$), and\n- **phenols** ($\\mathrm{p}K_a \\approx 10$), because the phenoxide ion is resonance-stabilised by the ring.\n\nEverything else - alcohols ($\\mathrm{p}K_a \\approx 16$, too weak), aldehydes, amines and hydrocarbons - is not touched.\n\nGoing through the list:\n\n| | Compound | Acidic group? | Soluble in NaOH? |\n| --- | --- | --- | --- |\n| I | benzaldehyde | none | no |\n| II | 1-naphthol | phenolic OH | **yes** |\n| III | 4-(dimethylamino)phenol | phenolic OH | **yes** |\n| IV | $p$-cresol | phenolic OH | **yes** |\n| V | benzoic acid | COOH | **yes** |\n| VI | $N,N$-dimethylcyclohexanamine | amine (basic) | no |\n| VII | naphthalene-1-carboxylic acid | COOH | **yes** |\n| VIII | 1,4-di-*tert*-butylbenzene | none | no |\n| IX | 1-naphthylmethanol | alcoholic OH | no |\n\nThat gives **5** soluble compounds - II, III, IV, V and VII - which is the first option.\n\n**Two traps worth noting.** Compound IX carries an $\\mathrm{{-}OH}$, but it is a *benzylic alcohol*, not a phenol: the oxygen is attached to an $sp^3$ carbon, there is no resonance stabilisation of the alkoxide, and NaOH cannot deprotonate it. Compound III also carries a basic dimethylamino group, but a molecule only needs **one** acidic site to dissolve, and the phenolic OH provides it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The nine compounds were printed as structural drawings; they are named here in words so that the question can be published as text rather than as a copy of the paper's figure."
   },
   {
    "id": "jee-main-2026-04-04-s1-q67",

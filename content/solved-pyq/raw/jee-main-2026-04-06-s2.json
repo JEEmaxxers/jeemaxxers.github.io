@@ -2178,22 +2178,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.alcohols-ethers",
    "chapter_name": "Alcohols, Phenols & Ethers",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.alcohols-ethers.alcohols-and-ethers",
+   "pattern_id": "ether-cleavage-by-hi",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following reaction: benzyl phenyl ether, $\\mathrm{C_6H_5{-}O{-}CH_2{-}C_6H_5}$, treated with HI gives a product.\n\n**Statement I:** In the above reaction, product formed will be a mixture of benzyl alcohol and iodobenzene.\n\n**Statement II:** In the above reaction, the $\\mathrm{{-}O{-}CH_2{-}}$ bond is cleaved to give the product.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The substrate is an **alkyl aryl ether**, $\\mathrm{C_6H_5{-}O{-}CH_2{-}C_6H_5}$, with two different bonds to oxygen.\n\n**Which bond breaks?** The $\\mathrm{O{-}C_{aryl}}$ bond does not. The oxygen lone pair is conjugated into the ring, giving that bond partial double-bond character, and the carbon is $sp^2$ - a nucleophile cannot displace an aryl group. The $\\mathrm{O{-}CH_2}$ bond, by contrast, is an ordinary bond to an $sp^3$ carbon, and a benzylic one at that, so it is cleaved readily.\n\n**The mechanism.** The ether oxygen is protonated by HI, and iodide then attacks the benzylic carbon:\n\n$$\\mathrm{C_6H_5{-}O{-}CH_2C_6H_5} \\xrightarrow{\\ \\mathrm{H^+}\\ } \\mathrm{C_6H_5{-}\\overset{+}{O}H{-}CH_2C_6H_5} \\xrightarrow{\\ \\mathrm{I^-}\\ } \\mathrm{C_6H_5OH} + \\mathrm{C_6H_5CH_2I}$$\n\nSo the products are **phenol** and **benzyl iodide**.\n\n**Statement I** claims benzyl alcohol and iodobenzene - the exact opposite split, with the aryl group taking the iodine. That would require breaking the $\\mathrm{O{-}C_{aryl}}$ bond, which does not happen. **False.**\n\n**Statement II** says the $\\mathrm{{-}O{-}CH_2{-}}$ bond is cleaved. That is precisely right. **True.**\n\nStatement I false, Statement II true - the fourth option.\n\n*The rule to carry away:* in any alkyl aryl ether, HI (or HBr) always gives the **phenol** plus the **alkyl halide**, never the alcohol plus the aryl halide.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q67",
