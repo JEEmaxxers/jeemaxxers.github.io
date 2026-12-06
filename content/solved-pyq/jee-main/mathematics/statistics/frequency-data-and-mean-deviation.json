@@ -69,9 +69,9 @@
     "$2x^2 - 35x + 98 = 0$"
    ],
    "answer": {
-    "kind": "value",
-    "value": "3",
-    "text": "3"
+    "kind": "option",
+    "index": 2,
+    "text": "$2x^2 - 19x - 10 = 0$"
    },
    "answer_source": "official",
    "solution": "**Use class mid-points.** The six classes have mid-points $7.5,\\;12.5,\\;17.5,\\;22.5,\\;27.5,\\;32.5$.\n\n**Total frequency.**\n$$\\sum f_i = 2 + k + 28 + 54 + (k+1) + 5 = 90 + 2k.$$\n\n**Weighted total.**\n$$\\sum f_i x_i = 2(7.5) + k(12.5) + 28(17.5) + 54(22.5) + (k+1)(27.5) + 5(32.5).$$\nThe constant part is $15 + 490 + 1215 + 27.5 + 162.5 = 1910$, and the $k$ part is $12.5k + 27.5k = 40k$, so\n$$\\sum f_i x_i = 1910 + 40k.$$\n\n**Impose the mean.** $\\bar x = 21$ means $\\sum f_i x_i = 21\\sum f_i$:\n$$1910 + 40k = 21(90 + 2k) = 1890 + 42k \\;\\Longrightarrow\\; 2k = 20 \\;\\Longrightarrow\\; k = 10.$$\n\n**Which equation has 10 as a root?** Substituting $x=10$:\n\n- $2(100) - 23(10) - 10 = 200 - 230 - 10 = -40 \\ne 0$\n- $4(100) - 35(10) + 24 = 400 - 350 + 24 = 74 \\ne 0$\n- $2(100) - 19(10) - 10 = 200 - 190 - 10 = 0$ ✓\n- $2(100) - 35(10) + 98 = 200 - 350 + 98 = -52 \\ne 0$\n\nSo $k=10$ is a root of $2x^2 - 19x - 10 = 0$ (its other root is $-\\tfrac12$).\n\n**Answer: option 3.**",
@@ -102,9 +102,9 @@
     "131"
    ],
    "answer": {
-    "kind": "value",
-    "value": "4",
-    "text": "4"
+    "kind": "option",
+    "index": 3,
+    "text": "131"
    },
    "answer_source": "official",
    "solution": "**From the mean.** There are nine numbers, so $\\sum x_i = 9 \\times 40 = 360$. The seven known values sum to\n$$21 + 8 + 17 + 51 + 103 + 13 + 67 = 280,$$\nhence\n$$a + b = 80. \\tag{1}$$\n\n**From the mean deviation about the median $M = 21$.** We need $\\sum |x_i - 21| = 9 \\times 26 = 234$. The known values contribute\n$$|21-21| + |8-21| + |17-21| + |51-21| + |103-21| + |13-21| + |67-21|$$\n$$= 0 + 13 + 4 + 30 + 82 + 8 + 46 = 183,$$\nso\n$$|a - 21| + |b - 21| = 234 - 183 = 51. \\tag{2}$$\n\n**Place $a$ and $b$ relative to the median.** Of the seven known values, three ($8, 13, 17$) are below 21 and three ($51, 67, 103$) are above it, with 21 itself in the middle. For the median of all nine to stay at 21, one of $a,b$ must fall on each side. Since $a > b$, that means $a > 21 > b$, and (2) becomes\n$$(a - 21) + (21 - b) = a - b = 51. \\tag{3}$$\n\n**Solve (1) and (3).** Adding, $2a = 131$ — which is exactly what is asked — and $a = 65.5$, $b = 14.5$.\n\n**Check the median.** Sorted: $8,\\,13,\\,14.5,\\,17,\\,\\mathbf{21},\\,51,\\,65.5,\\,67,\\,103$. The fifth value is 21 ✓, both numbers are non-negative ✓, and $a > b$ ✓.\n\n**Answer: option 4.**",
@@ -135,9 +135,9 @@
     "$\\frac{46}{13}$"
    ],
    "answer": {
-    "kind": "value",
-    "value": "3",
-    "text": "3"
+    "kind": "option",
+    "index": 2,
+    "text": "$\\frac{44}{13}$"
    },
    "answer_source": "official",
    "solution": "**Total frequency.**\n$$N = \\sum f_i = 8 + 6 + 2 + 2 + 2 + 6 = 26.$$\n\n**Mean.**\n$$\\sum f_i x_i = 8(5) + 6(7) + 2(9) + 2(10) + 2(12) + 6(15)$$\n$$= 40 + 42 + 18 + 20 + 24 + 90 = 234,$$\n$$\\bar x = \\frac{234}{26} = 9.$$\n\n**Absolute deviations about $\\bar x = 9$.**\n\n| $x_i$ | 5 | 7 | 9 | 10 | 12 | 15 |\n| --- | --- | --- | --- | --- | --- | --- |\n| $\\lvert x_i - 9\\rvert$ | 4 | 2 | 0 | 1 | 3 | 6 |\n| $f_i\\lvert x_i - 9\\rvert$ | 32 | 12 | 0 | 2 | 6 | 36 |\n\n$$\\sum f_i |x_i - \\bar x| = 32 + 12 + 0 + 2 + 6 + 36 = 88.$$\n\n**Mean deviation.**\n$$\\text{M.D.}(\\bar x) = \\frac{88}{26} = \\frac{44}{13}.$$\n\n**Answer: option 3.**",
@@ -168,9 +168,9 @@
     "90"
    ],
    "answer": {
-    "kind": "value",
-    "value": "1",
-    "text": "1"
+    "kind": "option",
+    "index": 0,
+    "text": "56"
    },
    "answer_source": "official",
    "solution": "**Read the pattern.** The listed values $0, 0, 2, 6, 12, 20, \\ldots$ are $r(r-1)$ for $r = 0, 1, 2, \\ldots, n$, and the frequency attached to $r(r-1)$ is $\\binom{n}{r}$.\n\n**Total frequency.**\n$$N = \\sum_{r=0}^{n} \\binom{n}{r} = 2^n.$$\n\n**Mean.** Using $\\binom{n}{r} r(r-1) = n(n-1)\\binom{n-2}{r-2}$,\n$$\\sum_{r=0}^{n} \\binom{n}{r} r(r-1) = n(n-1)\\sum_{r=2}^{n}\\binom{n-2}{r-2} = n(n-1)\\,2^{\\,n-2}.$$\nTherefore\n$$\\bar X = \\frac{n(n-1)2^{\\,n-2}}{2^{\\,n}} = \\frac{n(n-1)}{4}.$$\n\n**Fix $n$.** Setting $\\bar X = 60$ gives $n(n-1) = 240$, so $n = 16$ (since $16 \\times 15 = 240$).\n\n**Median.** The value $r(r-1)$ increases with $r$, so the data are already in ascending order of $r$. The median is the value of $X$ at the middle of the cumulative frequency $N = 2^{16} = 65536$, i.e. at position $32768$. The binomial coefficients $\\binom{16}{r}$ are symmetric about $r = 8$, and\n$$\\sum_{r=0}^{7}\\binom{16}{r} = \\frac{2^{16} - \\binom{16}{8}}{2} = \\frac{65536 - 12870}{2} = 26333 < 32768,$$\n$$\\sum_{r=0}^{8}\\binom{16}{r} = 26333 + 12870 = 39203 > 32768.$$\nSo the middle observation sits in the block $r = 8$, and the median value is\n$$X = 8 \\times 7 = 56.$$\n\n**Answer: option 1.**",

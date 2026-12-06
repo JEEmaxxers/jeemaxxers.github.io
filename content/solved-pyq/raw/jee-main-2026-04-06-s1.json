@@ -306,9 +306,9 @@
     "4:1"
    ],
    "answer": {
-    "kind": "value",
-    "value": "2",
-    "text": "2"
+    "kind": "option",
+    "index": 1,
+    "text": "3:1"
    },
    "answer_source": "official",
    "solution": "**Expand both sums** with $S_1 = \\sum x_i$, $S_2 = \\sum x_i^2$, $n = 20$:\n$$\\sum (x_i + 5)^2 = S_2 + 10S_1 + 25(20) = S_2 + 10S_1 + 500 = 2500,$$\n$$\\sum (x_i - 5)^2 = S_2 - 10S_1 + 500 = 100.$$\n\n**Subtract** — the shifts are equal and opposite, so $S_2$ and the constant both cancel:\n$$20S_1 = 2400 \\;\\Longrightarrow\\; S_1 = 120, \\qquad \\bar x = \\frac{120}{20} = 6.$$\n\n**Add** — now $S_1$ cancels:\n$$2S_2 + 1000 = 2600 \\;\\Longrightarrow\\; S_2 = 800.$$\n\n**Variance.**\n$$\\sigma^2 = \\frac{S_2}{n} - \\bar x^2 = \\frac{800}{20} - 36 = 40 - 36 = 4, \\qquad \\sigma = 2.$$\n\n**Ratio.**\n$$\\frac{\\bar x}{\\sigma} = \\frac{6}{2} = 3, \\quad\\text{i.e. } 3:1.$$\n\n**Answer: option 2.**",

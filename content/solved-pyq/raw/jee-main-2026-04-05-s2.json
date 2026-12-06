@@ -335,9 +335,9 @@
     "90"
    ],
    "answer": {
-    "kind": "value",
-    "value": "1",
-    "text": "1"
+    "kind": "option",
+    "index": 0,
+    "text": "56"
    },
    "answer_source": "official",
    "solution": "**Read the pattern.** The listed values $0, 0, 2, 6, 12, 20, \\ldots$ are $r(r-1)$ for $r = 0, 1, 2, \\ldots, n$, and the frequency attached to $r(r-1)$ is $\\binom{n}{r}$.\n\n**Total frequency.**\n$$N = \\sum_{r=0}^{n} \\binom{n}{r} = 2^n.$$\n\n**Mean.** Using $\\binom{n}{r} r(r-1) = n(n-1)\\binom{n-2}{r-2}$,\n$$\\sum_{r=0}^{n} \\binom{n}{r} r(r-1) = n(n-1)\\sum_{r=2}^{n}\\binom{n-2}{r-2} = n(n-1)\\,2^{\\,n-2}.$$\nTherefore\n$$\\bar X = \\frac{n(n-1)2^{\\,n-2}}{2^{\\,n}} = \\frac{n(n-1)}{4}.$$\n\n**Fix $n$.** Setting $\\bar X = 60$ gives $n(n-1) = 240$, so $n = 16$ (since $16 \\times 15 = 240$).\n\n**Median.** The value $r(r-1)$ increases with $r$, so the data are already in ascending order of $r$. The median is the value of $X$ at the middle of the cumulative frequency $N = 2^{16} = 65536$, i.e. at position $32768$. The binomial coefficients $\\binom{16}{r}$ are symmetric about $r = 8$, and\n$$\\sum_{r=0}^{7}\\binom{16}{r} = \\frac{2^{16} - \\binom{16}{8}}{2} = \\frac{65536 - 12870}{2} = 26333 < 32768,$$\n$$\\sum_{r=0}^{8}\\binom{16}{r} = 26333 + 12870 = 39203 > 32768.$$\nSo the middle observation sits in the block $r = 8$, and the median value is\n$$X = 8 \\times 7 = 56.$$\n\n**Answer: option 1.**",
