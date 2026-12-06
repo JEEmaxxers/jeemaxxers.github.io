@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.vectors",
+ "chapterSlug": "vectors",
+ "chapterFullSlug": "mat-vectors",
+ "chapterName": "Vector Algebra",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.vectors.magnitudes-areas-and-maxima",
+ "subtopicSlug": "magnitudes-areas-and-maxima",
+ "subtopicName": "Magnitudes, areas and maxima",
+ "patterns": [
+  {
+   "id": "maximising-a-combination-of-two-magnitudes",
+   "name": "Maximising a weighted sum of |p+q| and |p−q|",
+   "approach_note": "When $|\\vec p|=|\\vec q|$, the two magnitudes become $2|\\vec p|\\cos\\tfrac\\theta2$ and $2|\\vec p|\\sin\\tfrac\\theta2$. A weighted sum $m\\cos\\phi+n\\sin\\phi$ then has maximum $\\sqrt{m^2+n^2}$ — the whole problem reduces to spotting that the two magnitudes are a cosine and a sine of the **same** half-angle.",
+   "count": 1
+  },
+  {
+   "id": "area-of-a-triangle-from-combined-sides",
+   "name": "Area of a triangle whose sides are combinations of a and b",
+   "approach_note": "Expand $(m\\vec a+n\\vec b)\\times(p\\vec a+q\\vec b)$ using $\\vec a\\times\\vec a=\\vec b\\times\\vec b=\\vec 0$ and $\\vec b\\times\\vec a=-\\vec a\\times\\vec b$; everything collapses to $(mq-np)(\\vec a\\times\\vec b)$. Compute $\\vec a\\times\\vec b$ once and the rest is arithmetic. The triangle takes a factor $\\tfrac12$, the parallelogram does not.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q14",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.magnitudes-areas-and-maxima",
+   "pattern_id": "maximising-a-combination-of-two-magnitudes",
+   "format": "single",
+   "question": "If $\\vec{a}$ and $\\vec{b}$ are two vectors such that $|\\vec{a}| = 2$ and $|\\vec{b}| = 3$, then the maximum value of $3\\left|\\left(3\\vec{a} + 2\\vec{b}\\right)\\right| + 4\\left|\\left(3\\vec{a} - 2\\vec{b}\\right)\\right|$ is:",
+   "options": [
+    "30",
+    "36",
+    "60",
+    "72"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "60"
+   },
+   "answer_source": "official",
+   "solution": "**Rename the two vectors.** Put $\\vec p = 3\\vec a$ and $\\vec q = 2\\vec b$. Then\n$$|\\vec p| = 3(2) = 6, \\qquad |\\vec q| = 2(3) = 6,$$\nso $\\vec p$ and $\\vec q$ have the **same** magnitude — which is what makes the problem collapse.\n\n**Express both magnitudes with the half-angle.** Let $\\theta$ be the angle between them.\n$$|\\vec p + \\vec q|^2 = 36 + 36 + 72\\cos\\theta = 72(1 + \\cos\\theta) = 144\\cos^2\\frac{\\theta}{2},$$\n$$|\\vec p - \\vec q|^2 = 72(1 - \\cos\\theta) = 144\\sin^2\\frac{\\theta}{2}.$$\nWith $\\tfrac{\\theta}{2} \\in [0, \\tfrac{\\pi}{2}]$ both sine and cosine are non-negative, so\n$$|\\vec p + \\vec q| = 12\\cos\\frac{\\theta}{2}, \\qquad |\\vec p - \\vec q| = 12\\sin\\frac{\\theta}{2}.$$\n\n**Maximise.** The expression is\n$$3\\left(12\\cos\\frac{\\theta}{2}\\right) + 4\\left(12\\sin\\frac{\\theta}{2}\\right) = 12\\left(3\\cos\\frac{\\theta}{2} + 4\\sin\\frac{\\theta}{2}\\right).$$\nThe bracket is of the form $m\\cos\\phi + n\\sin\\phi$, whose maximum is $\\sqrt{m^2+n^2} = \\sqrt{9+16} = 5$. That maximum is attained at $\\tan\\tfrac{\\theta}{2} = \\tfrac43$, which does correspond to an admissible $\\theta$.\n\n**Therefore**\n$$\\text{maximum} = 12 \\times 5 = 60.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q15",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.magnitudes-areas-and-maxima",
+   "pattern_id": "area-of-a-triangle-from-combined-sides",
+   "format": "single",
+   "question": "Let $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 6\\hat{i} + 3\\hat{j} + 3\\hat{k}$. Then the square of the area of the triangle with adjacent sides determined by the vectors $\\left(2\\vec{a} + 3\\vec{b}\\right)$ and $\\left(\\vec{a} - \\vec{b}\\right)$ is:",
+   "options": [
+    "450",
+    "900",
+    "1800",
+    "2400"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "1800"
+   },
+   "answer_source": "official",
+   "solution": "**Expand the cross product symbolically.** Using $\\vec a \\times \\vec a = \\vec b \\times \\vec b = \\vec 0$ and $\\vec b \\times \\vec a = -\\,\\vec a \\times \\vec b$:\n$$\\left(2\\vec a + 3\\vec b\\right) \\times \\left(\\vec a - \\vec b\\right) = -2\\left(\\vec a \\times \\vec b\\right) + 3\\left(\\vec b \\times \\vec a\\right) = -5\\left(\\vec a \\times \\vec b\\right).$$\n\n**Compute $\\vec a \\times \\vec b$ once.**\n$$\\vec a \\times \\vec b = \\begin{vmatrix} \\hat i & \\hat j & \\hat k \\\\ 2 & 3 & 3 \\\\ 6 & 3 & 3 \\end{vmatrix} = \\hat i(9 - 9) - \\hat j(6 - 18) + \\hat k(6 - 18) = 12\\hat j - 12\\hat k,$$\n$$\\left|\\vec a \\times \\vec b\\right| = \\sqrt{144 + 144} = 12\\sqrt2.$$\n\n**Area of the triangle.**\n$$\\text{Area} = \\frac12\\left|-5\\left(\\vec a \\times \\vec b\\right)\\right| = \\frac52 \\left(12\\sqrt2\\right) = 30\\sqrt2.$$\n\n**Square it.**\n$$\\text{Area}^2 = \\left(30\\sqrt2\\right)^2 = 900 \\times 2 = 1800.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

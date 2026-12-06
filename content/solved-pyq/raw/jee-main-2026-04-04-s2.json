@@ -493,22 +493,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "expressing-a-scalar-via-dot-products",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\hat{u}$ and $\\hat{v}$ be unit vectors inclined at an acute angle such that $\\left|\\hat{u} \\times \\hat{v}\\right| = \\dfrac{\\sqrt3}{2}$. If $\\vec{A} = \\lambda\\hat{u} + \\hat{v} + \\left(\\hat{u} \\times \\hat{v}\\right)$, then $\\lambda$ is equal to:",
+   "options": [
+    "$\\frac43\\left(\\vec{A}\\cdot\\hat{u}\\right) - \\frac23\\left(\\vec{A}\\cdot\\hat{v}\\right)$",
+    "$\\frac23\\left(\\vec{A}\\cdot\\hat{u}\\right) - \\frac13\\left(\\vec{A}\\cdot\\hat{v}\\right)$",
+    "$\\frac43\\left(\\vec{A}\\cdot\\hat{u}\\right) + \\frac23\\left(\\vec{A}\\cdot\\hat{v}\\right)$",
+    "$\\left(\\vec{A}\\cdot\\hat{u}\\right) - \\frac12\\left(\\vec{A}\\cdot\\hat{v}\\right)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\frac43\\left(\\vec{A}\\cdot\\hat{u}\\right) - \\frac23\\left(\\vec{A}\\cdot\\hat{v}\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the angle.** For unit vectors, $\\left|\\hat u \\times \\hat v\\right| = \\sin\\theta = \\dfrac{\\sqrt3}{2}$, and $\\theta$ is acute, so\n$$\\theta = 60^\\circ, \\qquad \\hat u \\cdot \\hat v = \\cos 60^\\circ = \\frac12.$$\n\n**Dot with $\\hat u$.** Since $\\hat u \\times \\hat v$ is perpendicular to $\\hat u$, that term vanishes:\n$$\\vec A \\cdot \\hat u = \\lambda(1) + \\frac12 + 0 = \\lambda + \\frac12. \\tag{1}$$\n\n**Dot with $\\hat v$.** Likewise the cross term vanishes:\n$$\\vec A \\cdot \\hat v = \\lambda\\left(\\frac12\\right) + 1 + 0 = \\frac{\\lambda}{2} + 1. \\tag{2}$$\n\n**Eliminate the constants.** Take $\\tfrac43 \\times (1) - \\tfrac23 \\times (2)$:\n$$\\frac43\\left(\\lambda + \\frac12\\right) - \\frac23\\left(\\frac{\\lambda}{2} + 1\\right) = \\left(\\frac{4\\lambda}{3} + \\frac23\\right) - \\left(\\frac{\\lambda}{3} + \\frac23\\right) = \\lambda.$$\n\nSo\n$$\\lambda = \\frac43\\left(\\vec A \\cdot \\hat u\\right) - \\frac23\\left(\\vec A \\cdot \\hat v\\right).$$\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q16",

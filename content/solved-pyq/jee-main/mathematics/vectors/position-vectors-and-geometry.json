@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.vectors",
+ "chapterSlug": "vectors",
+ "chapterFullSlug": "mat-vectors",
+ "chapterName": "Vector Algebra",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.vectors.position-vectors-and-geometry",
+ "subtopicSlug": "position-vectors-and-geometry",
+ "subtopicName": "Position vectors and plane geometry",
+ "patterns": [
+  {
+   "id": "section-points-and-difference-vectors",
+   "name": "Section points written as difference vectors",
+   "approach_note": "Translate each condition into a position vector measured from the origin, one at a time, then form the required vector as a difference of positions. Read relations like $\\overrightarrow{OP}=5\\,\\overrightarrow{OR}$ in the stated direction — reversing the ratio is the usual slip.",
+   "count": 1
+  },
+  {
+   "id": "angle-between-adjacent-sides-of-a-parallelogram",
+   "name": "Rotating a side of a parallelogram to a right angle",
+   "approach_note": "Get the angle between the two given sides from the dot product. Rotating one side until it is perpendicular to the other changes that angle to $90^\\circ$, so the rotation is the difference. For the trigonometric expression that follows, $\\sin^2A-\\sin^2B=\\sin(A+B)\\sin(A-B)$ saves all the arithmetic.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.position-vectors-and-geometry",
+   "pattern_id": "angle-between-adjacent-sides-of-a-parallelogram",
+   "format": "single",
+   "question": "Two adjacent sides of a parallelogram $PQRS$ are given by $\\overrightarrow{PQ} = \\hat{j} + \\hat{k}$ and $\\overrightarrow{PS} = \\hat{i} - \\hat{j}$. If the side $PS$ is rotated about the point $P$ by an acute angle $\\alpha$ in the plane of the parallelogram so that it becomes perpendicular to the side $PQ$, then $\\sin^2\\left(\\dfrac{5\\alpha}{2}\\right) - \\sin^2\\left(\\dfrac{\\alpha}{2}\\right)$ is equal to:",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{\\sqrt3}{2}$",
+    "$\\frac{\\sqrt3}{4}$",
+    "$\\frac{2\\sqrt3}{5}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\frac{\\sqrt3}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Angle between the two sides.**\n$$\\overrightarrow{PQ}\\cdot\\overrightarrow{PS} = (0)(1) + (1)(-1) + (1)(0) = -1,$$\n$$\\left|\\overrightarrow{PQ}\\right| = \\sqrt2, \\qquad \\left|\\overrightarrow{PS}\\right| = \\sqrt2,$$\nso\n$$\\cos\\angle QPS = \\frac{-1}{\\sqrt2 \\cdot \\sqrt2} = -\\frac12 \\quad\\Longrightarrow\\quad \\angle QPS = 120^\\circ.$$\n\n**How far must $PS$ turn?** Rotating $PS$ in the plane until it is perpendicular to $PQ$ changes the angle from $120^\\circ$ to $90^\\circ$, so the rotation is\n$$\\alpha = 120^\\circ - 90^\\circ = 30^\\circ,$$\nwhich is indeed acute, as required.\n\n**Evaluate the expression.** With $\\alpha = 30^\\circ$,\n$$\\sin^2\\frac{5\\alpha}{2} - \\sin^2\\frac{\\alpha}{2} = \\sin^2 75^\\circ - \\sin^2 15^\\circ.$$\nUsing $\\sin^2 A - \\sin^2 B = \\sin(A+B)\\sin(A-B)$,\n$$= \\sin 90^\\circ \\cdot \\sin 60^\\circ = 1 \\cdot \\frac{\\sqrt3}{2} = \\frac{\\sqrt3}{2}.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q16",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.position-vectors-and-geometry",
+   "pattern_id": "section-points-and-difference-vectors",
+   "format": "single",
+   "question": "Let $O$ be the origin, $\\overrightarrow{OP} = \\vec{a}$ and $\\overrightarrow{OQ} = \\vec{b}$. If $R$ is the point on $\\overrightarrow{OP}$ such that $\\overrightarrow{OP} = 5\\,\\overrightarrow{OR}$, and $M$ is the point such that $\\overrightarrow{OQ} = 5\\,\\overrightarrow{RM}$, then $\\overrightarrow{PM}$ is equal to:",
+   "options": [
+    "$\\frac15\\left(\\vec{a} - 4\\vec{b}\\right)$",
+    "$\\frac15\\left(\\vec{b} - 4\\vec{a}\\right)$",
+    "$\\frac15\\left(-\\vec{a} + 4\\vec{b}\\right)$",
+    "$\\frac15\\left(-\\vec{b} + 4\\vec{a}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\frac15\\left(\\vec{b} - 4\\vec{a}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Locate $R$.** The condition $\\overrightarrow{OP} = 5\\,\\overrightarrow{OR}$ says $R$ is one fifth of the way from $O$ to $P$:\n$$\\overrightarrow{OR} = \\frac{\\vec a}{5}.$$\n\n**Locate $M$.** The condition $\\overrightarrow{OQ} = 5\\,\\overrightarrow{RM}$ gives the displacement from $R$ to $M$:\n$$\\overrightarrow{RM} = \\frac{\\vec b}{5},$$\nso the position vector of $M$ is\n$$\\overrightarrow{OM} = \\overrightarrow{OR} + \\overrightarrow{RM} = \\frac{\\vec a}{5} + \\frac{\\vec b}{5}.$$\n\n**Form the required vector.**\n$$\\overrightarrow{PM} = \\overrightarrow{OM} - \\overrightarrow{OP} = \\frac{\\vec a + \\vec b}{5} - \\vec a = \\frac{\\vec a + \\vec b - 5\\vec a}{5} = \\frac{\\vec b - 4\\vec a}{5}.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

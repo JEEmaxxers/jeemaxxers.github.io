@@ -750,11 +750,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "dotting-with-the-cross-product-to-kill-a-term",
    "format": "numerical",
-   "question": "",
+   "question": "If $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, $\\vec{b} = \\hat{j} - \\hat{k}$ and $\\vec{c}$ be three vectors such that $\\vec{a} \\times \\vec{c} = \\vec{b}$ and $\\vec{a}\\cdot\\vec{c} = 3$, then $\\vec{c}\\cdot\\left(\\vec{a} - 2\\vec{b}\\right)$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -762,10 +762,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Expand the target.**\n$$\\vec c \\cdot \\left(\\vec a - 2\\vec b\\right) = \\vec c \\cdot \\vec a - 2\\,\\vec c \\cdot \\vec b.$$\n\n**The second term is automatically zero.** We are told $\\vec b = \\vec a \\times \\vec c$, and a cross product is perpendicular to both of its factors — in particular to $\\vec c$. Hence\n$$\\vec c \\cdot \\vec b = \\vec c \\cdot \\left(\\vec a \\times \\vec c\\right) = 0.$$\n*(Equivalently: the scalar triple product $[\\vec c\\ \\vec a\\ \\vec c]$ has a repeated vector, so it vanishes.)*\n\n**Substitute the given dot product.**\n$$\\vec c \\cdot \\left(\\vec a - 2\\vec b\\right) = \\vec a \\cdot \\vec c - 0 = 3.$$\n\nNotice that the components of $\\vec a$ and $\\vec b$ were never needed — and in fact $\\vec c$ itself is not uniquely determined, only this combination is.\n\n**Answer: 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q24",

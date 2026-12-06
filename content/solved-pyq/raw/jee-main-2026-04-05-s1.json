@@ -454,22 +454,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "cross-product-equation-with-a-dot-constraint",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\vec{a} = \\sqrt{7}\\,\\hat{i} + \\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{j} + 2\\hat{k}$. If $\\vec{r}$ is a vector such that $\\vec{r} \\times \\vec{a} + \\vec{a} \\times \\vec{b} = \\vec{0}$ and $\\vec{r}\\cdot\\vec{a} = 0$, then $\\left|3\\vec{r}\\right|^2$ is equal to:",
+   "options": [
+    "44",
+    "54",
+    "86",
+    "132"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "44"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Turn the cross equation into a parallel condition.** Since $\\vec a \\times \\vec b = -\\,\\vec b \\times \\vec a$,\n$$\\vec r \\times \\vec a = \\vec b \\times \\vec a \\quad\\Longrightarrow\\quad \\left(\\vec r - \\vec b\\right) \\times \\vec a = \\vec 0,$$\nso $\\vec r - \\vec b$ is parallel to $\\vec a$:\n$$\\vec r = \\vec b + t\\,\\vec a \\quad\\text{for some scalar } t.$$\n\n**Use the dot constraint.** The two dot products we need are\n$$\\vec a \\cdot \\vec b = \\sqrt7(0) + (1)(1) + (-1)(2) = -1, \\qquad \\left|\\vec a\\right|^2 = 7 + 1 + 1 = 9.$$\nThen $\\vec r \\cdot \\vec a = 0$ gives\n$$\\vec b \\cdot \\vec a + t\\left|\\vec a\\right|^2 = -1 + 9t = 0 \\;\\Longrightarrow\\; t = \\frac19.$$\n\n**Compute $\\left|\\vec r\\right|^2$.** With $\\left|\\vec b\\right|^2 = 0 + 1 + 4 = 5$,\n$$\\left|\\vec r\\right|^2 = \\left|\\vec b\\right|^2 + 2t\\left(\\vec a\\cdot\\vec b\\right) + t^2\\left|\\vec a\\right|^2 = 5 + \\frac29(-1) + \\frac{9}{81} = 5 - \\frac29 + \\frac19 = 5 - \\frac19 = \\frac{44}{9}.$$\n\n**Scale up.**\n$$\\left|3\\vec r\\right|^2 = 9\\left|\\vec r\\right|^2 = 9 \\cdot \\frac{44}{9} = 44.$$\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q15",

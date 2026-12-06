@@ -449,22 +449,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "two-cross-products-summing-to-zero",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\vec{a} = 4\\hat{i} - \\hat{j} + 3\\hat{k}$, $\\vec{b} = 10\\hat{i} + 2\\hat{j} - \\hat{k}$ and a vector $\\vec{c}$ be such that $2\\left(\\vec{a} \\times \\vec{b}\\right) + 3\\left(\\vec{b} \\times \\vec{c}\\right) = \\vec{0}$. If $\\vec{a}\\cdot\\vec{c} = 15$, then $\\vec{c}\\cdot\\left(\\hat{i} + \\hat{j} - 3\\hat{k}\\right)$ is equal to:",
+   "options": [
+    "$-6$",
+    "$-5$",
+    "$-4$",
+    "$-3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$-5$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Collect both terms over $\\vec b$.** Writing $\\vec a \\times \\vec b = -\\,\\vec b \\times \\vec a$,\n$$-2\\left(\\vec b \\times \\vec a\\right) + 3\\left(\\vec b \\times \\vec c\\right) = \\vec 0 \\quad\\Longrightarrow\\quad \\vec b \\times \\left(3\\vec c - 2\\vec a\\right) = \\vec 0.$$\nSo $3\\vec c - 2\\vec a$ is parallel to $\\vec b$:\n$$3\\vec c = 2\\vec a + t\\,\\vec b \\quad\\text{for some scalar } t.$$\n\n**Fix $t$ with the dot condition.** Dotting with $\\vec a$,\n$$3\\left(\\vec a \\cdot \\vec c\\right) = 2\\left|\\vec a\\right|^2 + t\\left(\\vec a \\cdot \\vec b\\right).$$\nHere $\\left|\\vec a\\right|^2 = 16 + 1 + 9 = 26$ and $\\vec a \\cdot \\vec b = 40 - 2 - 3 = 35$, while $\\vec a \\cdot \\vec c = 15$, so\n$$45 = 52 + 35t \\;\\Longrightarrow\\; t = -\\frac15.$$\n\n**Write $\\vec c$.**\n$$3\\vec c = 2\\vec a - \\frac{\\vec b}{5} = \\frac{10\\vec a - \\vec b}{5},$$\n$$10\\vec a - \\vec b = (40, -10, 30) - (10, 2, -1) = (30, -12, 31),$$\n$$\\vec c = \\frac{(30, -12, 31)}{15}.$$\n\n**Evaluate the required dot product.**\n$$\\vec c \\cdot \\left(\\hat i + \\hat j - 3\\hat k\\right) = \\frac{30 - 12 - 93}{15} = \\frac{-75}{15} = -5.$$\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q15",

@@ -459,22 +459,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.magnitudes-areas-and-maxima",
+   "pattern_id": "maximising-a-combination-of-two-magnitudes",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $\\vec{a}$ and $\\vec{b}$ are two vectors such that $|\\vec{a}| = 2$ and $|\\vec{b}| = 3$, then the maximum value of $3\\left|\\left(3\\vec{a} + 2\\vec{b}\\right)\\right| + 4\\left|\\left(3\\vec{a} - 2\\vec{b}\\right)\\right|$ is:",
+   "options": [
+    "30",
+    "36",
+    "60",
+    "72"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "60"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Rename the two vectors.** Put $\\vec p = 3\\vec a$ and $\\vec q = 2\\vec b$. Then\n$$|\\vec p| = 3(2) = 6, \\qquad |\\vec q| = 2(3) = 6,$$\nso $\\vec p$ and $\\vec q$ have the **same** magnitude — which is what makes the problem collapse.\n\n**Express both magnitudes with the half-angle.** Let $\\theta$ be the angle between them.\n$$|\\vec p + \\vec q|^2 = 36 + 36 + 72\\cos\\theta = 72(1 + \\cos\\theta) = 144\\cos^2\\frac{\\theta}{2},$$\n$$|\\vec p - \\vec q|^2 = 72(1 - \\cos\\theta) = 144\\sin^2\\frac{\\theta}{2}.$$\nWith $\\tfrac{\\theta}{2} \\in [0, \\tfrac{\\pi}{2}]$ both sine and cosine are non-negative, so\n$$|\\vec p + \\vec q| = 12\\cos\\frac{\\theta}{2}, \\qquad |\\vec p - \\vec q| = 12\\sin\\frac{\\theta}{2}.$$\n\n**Maximise.** The expression is\n$$3\\left(12\\cos\\frac{\\theta}{2}\\right) + 4\\left(12\\sin\\frac{\\theta}{2}\\right) = 12\\left(3\\cos\\frac{\\theta}{2} + 4\\sin\\frac{\\theta}{2}\\right).$$\nThe bracket is of the form $m\\cos\\phi + n\\sin\\phi$, whose maximum is $\\sqrt{m^2+n^2} = \\sqrt{9+16} = 5$. That maximum is attained at $\\tan\\tfrac{\\theta}{2} = \\tfrac43$, which does correspond to an admissible $\\theta$.\n\n**Therefore**\n$$\\text{maximum} = 12 \\times 5 = 60.$$\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q15",

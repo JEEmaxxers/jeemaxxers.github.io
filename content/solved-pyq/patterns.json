@@ -1456,6 +1456,57 @@
    "approach_note": "Substitute $t=\\cos x$ with $t\\in[-1,1]$ and treat the problem as the range of a quadratic on a closed interval. Check where the vertex lies: if it falls outside $[-1,1]$ the function is monotonic there and the range is just the two endpoint values."
   }
  ],
+ "mat.vectors.magnitudes-areas-and-maxima": [
+  {
+   "id": "maximising-a-combination-of-two-magnitudes",
+   "name": "Maximising a weighted sum of |p+q| and |p−q|",
+   "approach_note": "When $|\\vec p|=|\\vec q|$, the two magnitudes become $2|\\vec p|\\cos\\tfrac\\theta2$ and $2|\\vec p|\\sin\\tfrac\\theta2$. A weighted sum $m\\cos\\phi+n\\sin\\phi$ then has maximum $\\sqrt{m^2+n^2}$ — the whole problem reduces to spotting that the two magnitudes are a cosine and a sine of the **same** half-angle."
+  },
+  {
+   "id": "area-of-a-triangle-from-combined-sides",
+   "name": "Area of a triangle whose sides are combinations of a and b",
+   "approach_note": "Expand $(m\\vec a+n\\vec b)\\times(p\\vec a+q\\vec b)$ using $\\vec a\\times\\vec a=\\vec b\\times\\vec b=\\vec 0$ and $\\vec b\\times\\vec a=-\\vec a\\times\\vec b$; everything collapses to $(mq-np)(\\vec a\\times\\vec b)$. Compute $\\vec a\\times\\vec b$ once and the rest is arithmetic. The triangle takes a factor $\\tfrac12$, the parallelogram does not."
+  }
+ ],
+ "mat.vectors.position-vectors-and-geometry": [
+  {
+   "id": "section-points-and-difference-vectors",
+   "name": "Section points written as difference vectors",
+   "approach_note": "Translate each condition into a position vector measured from the origin, one at a time, then form the required vector as a difference of positions. Read relations like $\\overrightarrow{OP}=5\\,\\overrightarrow{OR}$ in the stated direction — reversing the ratio is the usual slip."
+  },
+  {
+   "id": "angle-between-adjacent-sides-of-a-parallelogram",
+   "name": "Rotating a side of a parallelogram to a right angle",
+   "approach_note": "Get the angle between the two given sides from the dot product. Rotating one side until it is perpendicular to the other changes that angle to $90^\\circ$, so the rotation is the difference. For the trigonometric expression that follows, $\\sin^2A-\\sin^2B=\\sin(A+B)\\sin(A-B)$ saves all the arithmetic."
+  }
+ ],
+ "mat.vectors.solving-vector-equations": [
+  {
+   "id": "unknown-coefficients-from-two-dot-conditions",
+   "name": "Unknown coefficients of a linear combination from two dot conditions",
+   "approach_note": "Write $\\vec c=\\lambda\\vec a+\\mu\\vec b$ in components once, then each dot condition becomes a linear equation in $\\lambda,\\mu$. Two conditions, two unknowns — solve and substitute back. Resist dotting the symbols before you have components; the arithmetic is shorter in coordinates."
+  },
+  {
+   "id": "expressing-a-scalar-via-dot-products",
+   "name": "Expressing an unknown scalar through A·u and A·v",
+   "approach_note": "Dot the defining expression with each unit vector in turn. Since $\\vec u\\times\\vec v$ is perpendicular to both, it drops out, leaving two linear equations in the unknown scalar and the known $\\cos\\theta$. Eliminate to get the scalar as a combination of $\\vec A\\cdot\\hat u$ and $\\vec A\\cdot\\hat v$."
+  },
+  {
+   "id": "cross-product-equation-with-a-dot-constraint",
+   "name": "r×a = given, plus a dot constraint",
+   "approach_note": "Rewrite the equation as $(\\vec r-\\vec w)\\times\\vec a=\\vec 0$ for some known $\\vec w$, which forces $\\vec r=\\vec w+t\\vec a$. The dot constraint then fixes the single scalar $t$. A cross-product equation never determines $\\vec r$ on its own — it always leaves this one-parameter family."
+  },
+  {
+   "id": "dotting-with-the-cross-product-to-kill-a-term",
+   "name": "Using c·(a×c) = 0 to kill a term",
+   "approach_note": "If $\\vec a\\times\\vec c=\\vec b$, then $\\vec b$ is perpendicular to $\\vec c$, so $\\vec c\\cdot\\vec b=0$ automatically. Any expression of the form $\\vec c\\cdot(\\vec a - k\\vec b)$ therefore reduces instantly to $\\vec c\\cdot\\vec a$. Look for this before computing a single component."
+  },
+  {
+   "id": "two-cross-products-summing-to-zero",
+   "name": "Two cross products summing to zero",
+   "approach_note": "Collect both terms over the common vector: $m(\\vec a\\times\\vec b)+n(\\vec b\\times\\vec c)=\\vec 0$ becomes $\\vec b\\times(n\\vec c-m\\vec a)=\\vec 0$, so $n\\vec c-m\\vec a$ is parallel to $\\vec b$. That gives $\\vec c$ with one free scalar, which the dot condition then pins down."
+  }
+ ],
  "phy.atoms-nuclei.bohr-model": [
   {
    "id": "quantised-quantity-to-n",
