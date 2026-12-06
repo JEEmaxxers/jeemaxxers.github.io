@@ -697,11 +697,11 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "counting-arithmetic-progressions",
    "format": "numerical",
-   "question": "",
+   "question": "From a month of 31 days, 3 different dates are selected at random. If the probability that these dates are in an increasing A.P. is equal to $\\dfrac{a}{b}$, where $a, b \\in \\mathbb{N}$ and $\\gcd(a, b) = 1$, then $a + b$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -709,10 +709,10 @@
     "text": "944"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Sample space.** Choosing 3 different dates from 31:\n$$\\binom{31}{3} = \\frac{31 \\cdot 30 \\cdot 29}{6} = 4495.$$\n\n**Count the arithmetic progressions.** An increasing three-term A.P. is $a,\\; a+d,\\; a+2d$ with $d \\ge 1$, and it fits inside $\\{1,\\ldots,31\\}$ when $a + 2d \\le 31$, i.e. $a \\le 31 - 2d$. So each $d$ contributes $31 - 2d$ progressions, and $d$ can run from $1$ to $15$:\n$$\\sum_{d=1}^{15}(31 - 2d) = 15(31) - 2\\left(\\frac{15 \\cdot 16}{2}\\right) = 465 - 240 = 225.$$\n\n*(Each such progression is one **set** of three dates, so it is counted once in the sample space — the word 'increasing' has already fixed the order.)*\n\n**Probability and reduction.**\n$$P = \\frac{225}{4495}.$$\nFactorising, $4495 = 5 \\cdot 29 \\cdot 31$ and $225 = 3^2 \\cdot 5^2$, so the common factor is 5:\n$$P = \\frac{45}{899}, \\qquad \\gcd(45, 899) = 1 \\;(899 = 29 \\cdot 31).$$\n\n**Finish.**\n$$a + b = 45 + 899 = 944.$$\n\n**Answer: 944.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q22",

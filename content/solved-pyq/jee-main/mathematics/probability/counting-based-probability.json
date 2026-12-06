@@ -1,0 +1,134 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.counting-based-probability",
+ "subtopicSlug": "counting-based-probability",
+ "subtopicName": "Probability by counting favourable cases",
+ "patterns": [
+  {
+   "id": "counting-favourable-integer-triples",
+   "name": "Counting integer triples that satisfy an inequality",
+   "approach_note": "Translate the stated condition into a clean inequality in the parameters first — for a quadratic positive everywhere with positive leading coefficient, that is simply the discriminant being negative. Then count by fixing one variable at a time and enumerating; the sample space is small, so a careful sweep beats cleverness.",
+   "count": 1
+  },
+  {
+   "id": "counting-arithmetic-progressions",
+   "name": "Counting three-term arithmetic progressions",
+   "approach_note": "An increasing three-term A.P. inside $\\{1,\\ldots,N\\}$ is determined by its first term and common difference $d$, with $a+2d\\le N$. Summing $N-2d$ over the admissible $d$ gives the count. Divide by $\\binom{N}{3}$ — the selection is of a **set**, so the ordering is already fixed by 'increasing'.",
+   "count": 1
+  },
+  {
+   "id": "probability-of-a-perfect-pairing",
+   "name": "Probability that every drawn pair is mixed",
+   "approach_note": "Count the total number of ways to split the objects into unordered pairs placed in order, $\\dfrac{(2n)!}{2^n}$, and the favourable ones, $(n!)^2$ — one factor for choosing which object of each type lands in each pair. Dividing is far safer than chaining conditional probabilities draw by draw.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "counting-favourable-integer-triples",
+   "format": "numerical",
+   "question": "Let $a, b, c \\in \\{1, 2, 3, 4\\}$. If the probability that $ax^2 + 2\\sqrt2\\,bx + c > 0$ for all $x \\in \\mathbb{R}$ is $\\dfrac{m}{n}$, $\\gcd(m, n) = 1$, then $m + n$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 81,
+    "text": "81"
+   },
+   "answer_source": "official",
+   "solution": "**What the condition means.** The leading coefficient $a$ is always positive here (it comes from $\\{1,2,3,4\\}$), so the quadratic is positive for every real $x$ exactly when its discriminant is negative:\n$$\\left(2\\sqrt2\\,b\\right)^2 - 4ac < 0 \\;\\Longrightarrow\\; 8b^2 < 4ac \\;\\Longrightarrow\\; ac > 2b^2.$$\n\n**Sample space.** $4^3 = 64$ equally likely triples.\n\n**Count by fixing $b$.**\n\n- **$b = 1$:** need $ac > 2$. The only failures are $ac \\le 2$: $(a,c) = (1,1), (1,2), (2,1)$ — 3 of the 16 pairs. So **13** work.\n- **$b = 2$:** need $ac > 8$. Sweeping $a$: for $a = 1$ the largest product is 4; for $a = 2$ the largest is 8 (not $>8$); for $a = 3$, $c = 3, 4$ give $9, 12$; for $a = 4$, $c = 3, 4$ give $12, 16$. So **4** work.\n- **$b = 3$:** need $ac > 18$, but $ac \\le 16$. **0**.\n- **$b = 4$:** need $ac > 32$. **0**.\n\n**Probability.**\n$$P = \\frac{13 + 4}{64} = \\frac{17}{64},$$\nand $\\gcd(17, 64) = 1$, so $m = 17$, $n = 64$.\n\n$$m + n = 81.$$\n\n**Answer: 81.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "counting-arithmetic-progressions",
+   "format": "numerical",
+   "question": "From a month of 31 days, 3 different dates are selected at random. If the probability that these dates are in an increasing A.P. is equal to $\\dfrac{a}{b}$, where $a, b \\in \\mathbb{N}$ and $\\gcd(a, b) = 1$, then $a + b$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 944,
+    "text": "944"
+   },
+   "answer_source": "official",
+   "solution": "**Sample space.** Choosing 3 different dates from 31:\n$$\\binom{31}{3} = \\frac{31 \\cdot 30 \\cdot 29}{6} = 4495.$$\n\n**Count the arithmetic progressions.** An increasing three-term A.P. is $a,\\; a+d,\\; a+2d$ with $d \\ge 1$, and it fits inside $\\{1,\\ldots,31\\}$ when $a + 2d \\le 31$, i.e. $a \\le 31 - 2d$. So each $d$ contributes $31 - 2d$ progressions, and $d$ can run from $1$ to $15$:\n$$\\sum_{d=1}^{15}(31 - 2d) = 15(31) - 2\\left(\\frac{15 \\cdot 16}{2}\\right) = 465 - 240 = 225.$$\n\n*(Each such progression is one **set** of three dates, so it is counted once in the sample space — the word 'increasing' has already fixed the order.)*\n\n**Probability and reduction.**\n$$P = \\frac{225}{4495}.$$\nFactorising, $4495 = 5 \\cdot 29 \\cdot 31$ and $225 = 3^2 \\cdot 5^2$, so the common factor is 5:\n$$P = \\frac{45}{899}, \\qquad \\gcd(45, 899) = 1 \\;(899 = 29 \\cdot 31).$$\n\n**Finish.**\n$$a + b = 45 + 899 = 944.$$\n\n**Answer: 944.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "probability-of-a-perfect-pairing",
+   "format": "single",
+   "question": "A bag contains 6 blue and 6 green balls. Pairs of balls are drawn without replacement until the bag is empty. The probability that each drawn pair consists of one blue and one green ball is:",
+   "options": [
+    "$\\frac{63}{925}$",
+    "$\\frac{17}{231}$",
+    "$\\frac{16}{231}$",
+    "$\\frac{64}{925}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\frac{16}{231}$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the sample space.** Treat the balls as distinguishable and count the ways to deal the 12 balls into 6 successive pairs (the pairs come out in order; the two balls within a pair are unordered):\n$$\\frac{12!}{2^6} = \\frac{479001600}{64} = 7\\,484\\,400.$$\n\n**Count the favourable outcomes.** Each of the 6 draws must take one blue and one green. Going through the draws in order, pick the blue ball for draw 1 ($6$ ways) and the green ball for draw 1 ($6$ ways), then $5 \\times 5$ for draw 2, and so on:\n$$6! \\times 6! = 720 \\times 720 = 518\\,400.$$\n\n**Divide.**\n$$P = \\frac{518400}{7484400} = \\frac{432}{6237} = \\frac{16}{231}.$$\n*(Both steps divide out: first by $1200$, then by $27$.)*\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

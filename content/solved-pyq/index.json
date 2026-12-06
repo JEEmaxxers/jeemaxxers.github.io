@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 477,
+   "count": 486,
    "years": [
     2026
    ],
@@ -2048,7 +2048,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 198,
+     "count": 207,
      "units": [
       {
        "name": "Algebra",
@@ -3368,6 +3368,84 @@
            ]
           }
          ]
+        },
+        {
+         "id": "mat.probability",
+         "slug": "probability",
+         "fullSlug": "mat-probability",
+         "name": "Probability & Probability Distributions",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "mat.probability.total-probability-and-bayes",
+           "slug": "total-probability-and-bayes",
+           "name": "Total probability and Bayes' theorem",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "total-probability-two-branches",
+             "name": "Total probability over two branches",
+             "count": 1
+            },
+            {
+             "id": "total-probability-to-find-a-parameter",
+             "name": "Total probability solved backwards for a parameter",
+             "count": 1
+            },
+            {
+             "id": "bayes-from-a-letter-fragment",
+             "name": "Bayes with evidence counted inside each word",
+             "count": 1
+            },
+            {
+             "id": "bayes-with-three-branches",
+             "name": "Bayes' theorem with three branches",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.probability.counting-based-probability",
+           "slug": "counting-based-probability",
+           "name": "Probability by counting favourable cases",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "counting-favourable-integer-triples",
+             "name": "Counting integer triples that satisfy an inequality",
+             "count": 1
+            },
+            {
+             "id": "counting-arithmetic-progressions",
+             "name": "Counting three-term arithmetic progressions",
+             "count": 1
+            },
+            {
+             "id": "probability-of-a-perfect-pairing",
+             "name": "Probability that every drawn pair is mixed",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.probability.repeated-trials",
+           "slug": "repeated-trials",
+           "name": "Repeated trials and coin tosses",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "recurrence-for-reaching-an-exact-score",
+             "name": "Recurrence for hitting an exact running total",
+             "count": 1
+            },
+            {
+             "id": "overlapping-windows-of-tosses",
+             "name": "Two overlapping windows of tosses",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       }
@@ -3377,10 +3455,10 @@
   }
  },
  "totals": {
-  "published": 477,
+  "published": 486,
   "held": 2,
-  "notTranscribed": 196,
-  "subtopics": 152,
-  "patterns": 341
+  "notTranscribed": 187,
+  "subtopics": 155,
+  "patterns": 350
  }
 }

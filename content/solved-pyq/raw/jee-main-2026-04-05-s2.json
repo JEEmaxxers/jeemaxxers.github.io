@@ -260,22 +260,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "total-probability-two-branches",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The probabilities that players A and B of a team are selected for the captaincy for a tournament are 0.6 and 0.4, respectively. If A is selected the captain, the probability that the team wins the tournament is 0.8 and if B is selected the captain, the probability that the team wins the tournament is 0.7. Then the probability, that the team wins the tournament, is:",
+   "options": [
+    "0.74",
+    "0.76",
+    "0.72",
+    "0.78"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "0.76"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Check the branches.** Exactly one of A or B is captain, and $0.6 + 0.4 = 1$, so the two cases are exhaustive and mutually exclusive — the law of total probability applies directly.\n\n**Apply it.**\n$$P(W) = P(A)\\,P(W \\mid A) + P(B)\\,P(W \\mid B)$$\n$$= (0.6)(0.8) + (0.4)(0.7)$$\n$$= 0.48 + 0.28 = 0.76.$$\n\n*(Sanity check: the answer must lie between the two conditional values $0.7$ and $0.8$, closer to $0.8$ because A is the more likely captain — and $0.76$ does.)*\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q09",

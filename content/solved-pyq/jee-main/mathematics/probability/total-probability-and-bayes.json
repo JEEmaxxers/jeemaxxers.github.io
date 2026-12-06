@@ -1,0 +1,182 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.total-probability-and-bayes",
+ "subtopicSlug": "total-probability-and-bayes",
+ "subtopicName": "Total probability and Bayes' theorem",
+ "patterns": [
+  {
+   "id": "total-probability-two-branches",
+   "name": "Total probability over two branches",
+   "approach_note": "The branch probabilities are given and so are the conditional ones, so the answer is just $P(A)P(E|A)+P(B)P(E|B)$. The only thing to check is that the branches really are exhaustive and mutually exclusive — if they sum to 1, they are.",
+   "count": 1
+  },
+  {
+   "id": "total-probability-to-find-a-parameter",
+   "name": "Total probability solved backwards for a parameter",
+   "approach_note": "Write the overall probability as a function of the unknown count, simplify it to a single rational expression, and set it equal to the given value. One linear equation results — the unknown almost never enters quadratically, so if it does, re-check the setup.",
+   "count": 1
+  },
+  {
+   "id": "bayes-from-a-letter-fragment",
+   "name": "Bayes with evidence counted inside each word",
+   "approach_note": "The conditional probability of the evidence is a **count** within each source: how many positions of the required fragment, out of how many positions in total. Count both carefully (a word of $L$ letters has $L-1$ consecutive pairs), then apply Bayes with equal priors.",
+   "count": 1
+  },
+  {
+   "id": "bayes-with-three-branches",
+   "name": "Bayes' theorem with three branches",
+   "approach_note": "Tabulate $P(\\text{branch}) \\times P(\\text{evidence}\\mid\\text{branch})$ for all three branches, put them over a common denominator, and the posterior is one row divided by the column total. Working with a common denominator from the start removes almost all the arithmetic risk.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "bayes-from-a-letter-fragment",
+   "format": "single",
+   "question": "A letter is known to have arrived by post either from KANPUR or from ANANTPUR. On the envelope just two consecutive letters AN are visible. The probability, that the letter came from ANANTPUR, is:",
+   "options": [
+    "$\\frac{7}{10}$",
+    "$\\frac{10}{17}$",
+    "$\\frac{12}{19}$",
+    "$\\frac{7}{19}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\frac{10}{17}$"
+   },
+   "answer_source": "official",
+   "solution": "**Count the consecutive pairs in each name.** A word of $L$ letters has $L-1$ consecutive pairs.\n\n- **KANPUR** (6 letters, 5 pairs): KA, **AN**, NP, PU, UR — the fragment AN appears **1** time.\n- **ANANTPUR** (8 letters, 7 pairs): **AN**, NA, **AN**, NT, TP, PU, UR — the fragment AN appears **2** times.\n\n**Conditional probabilities.** If the visible pair is equally likely to be any one of the pairs of the name,\n$$P(\\text{AN} \\mid \\text{KANPUR}) = \\frac15, \\qquad P(\\text{AN} \\mid \\text{ANANTPUR}) = \\frac27.$$\n\n**Bayes with equal priors.** With $P(\\text{KANPUR}) = P(\\text{ANANTPUR}) = \\tfrac12$, the halves cancel:\n$$P(\\text{ANANTPUR} \\mid \\text{AN}) = \\frac{\\frac27}{\\frac27 + \\frac15} = \\frac{\\frac{10}{35}}{\\frac{10}{35} + \\frac{7}{35}} = \\frac{10}{17}.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "total-probability-two-branches",
+   "format": "single",
+   "question": "The probabilities that players A and B of a team are selected for the captaincy for a tournament are 0.6 and 0.4, respectively. If A is selected the captain, the probability that the team wins the tournament is 0.8 and if B is selected the captain, the probability that the team wins the tournament is 0.7. Then the probability, that the team wins the tournament, is:",
+   "options": [
+    "0.74",
+    "0.76",
+    "0.72",
+    "0.78"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "0.76"
+   },
+   "answer_source": "official",
+   "solution": "**Check the branches.** Exactly one of A or B is captain, and $0.6 + 0.4 = 1$, so the two cases are exhaustive and mutually exclusive — the law of total probability applies directly.\n\n**Apply it.**\n$$P(W) = P(A)\\,P(W \\mid A) + P(B)\\,P(W \\mid B)$$\n$$= (0.6)(0.8) + (0.4)(0.7)$$\n$$= 0.48 + 0.28 = 0.76.$$\n\n*(Sanity check: the answer must lie between the two conditional values $0.7$ and $0.8$, closer to $0.8$ because A is the more likely captain — and $0.76$ does.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q10",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "total-probability-to-find-a-parameter",
+   "format": "single",
+   "question": "A bag contains $(N+1)$ coins — $N$ fair coins, and one coin with 'Head' on both sides. A coin is selected at random and tossed. If the probability of getting 'Head' is $\\dfrac{9}{16}$, then $N$ is equal to:",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "7"
+   },
+   "answer_source": "official",
+   "solution": "**Total probability over the two kinds of coin.** A fair coin is chosen with probability $\\dfrac{N}{N+1}$ and gives a head with probability $\\tfrac12$; the two-headed coin is chosen with probability $\\dfrac{1}{N+1}$ and gives a head with certainty:\n$$P(H) = \\frac{N}{N+1}\\cdot\\frac12 + \\frac{1}{N+1}\\cdot 1 = \\frac{\\tfrac{N}{2} + 1}{N+1} = \\frac{N+2}{2(N+1)}.$$\n\n**Set it equal to the given value.**\n$$\\frac{N+2}{2(N+1)} = \\frac{9}{16} \\;\\Longrightarrow\\; 16(N+2) = 18(N+1)$$\n$$16N + 32 = 18N + 18 \\;\\Longrightarrow\\; 2N = 14 \\;\\Longrightarrow\\; N = 7.$$\n\n**Check.** With $N = 7$ there are 8 coins and $P(H) = \\dfrac{9}{16}$ ✓ — slightly above $\\tfrac12$, as it must be.\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "bayes-with-three-branches",
+   "format": "single",
+   "question": "A candidate has to go to the examination centre to appear in an examination. The candidate uses only one means of transportation for the entire distance out of bus, scooter and car. The probabilities of the candidate going by bus, scooter and car, respectively, are $\\dfrac{2}{5}$, $\\dfrac{1}{5}$ and $\\dfrac{2}{5}$. The probabilities that the candidate reaches late at the examination centre are $\\dfrac{1}{5}$, $\\dfrac{1}{3}$ and $\\dfrac{1}{4}$ if the candidate uses bus, scooter and car, respectively. Given that the candidate reached late at the examination centre, the probability that the candidate travelled by bus is:",
+   "options": [
+    "$\\frac{11}{37}$",
+    "$\\frac{12}{37}$",
+    "$\\frac{13}{37}$",
+    "$\\frac{14}{37}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\frac{12}{37}$"
+   },
+   "answer_source": "official",
+   "solution": "**Tabulate each branch's contribution** $P(\\text{mode}) \\times P(\\text{late} \\mid \\text{mode})$, then put everything over the common denominator $150$:\n\n| Mode | $P(\\text{mode})$ | $P(\\text{late} \\mid \\text{mode})$ | product | over 150 |\n| --- | --- | --- | --- | --- |\n| Bus | $\\frac25$ | $\\frac15$ | $\\frac{2}{25}$ | $\\frac{12}{150}$ |\n| Scooter | $\\frac15$ | $\\frac13$ | $\\frac{1}{15}$ | $\\frac{10}{150}$ |\n| Car | $\\frac25$ | $\\frac14$ | $\\frac{1}{10}$ | $\\frac{15}{150}$ |\n\n**Total probability of being late.**\n$$P(L) = \\frac{12 + 10 + 15}{150} = \\frac{37}{150}.$$\n\n**Bayes.** The posterior is the bus row divided by the column total — the $150$s cancel:\n$$P(\\text{bus} \\mid L) = \\frac{12/150}{37/150} = \\frac{12}{37}.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

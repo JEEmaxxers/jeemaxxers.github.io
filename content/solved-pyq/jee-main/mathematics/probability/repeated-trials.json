@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.repeated-trials",
+ "subtopicSlug": "repeated-trials",
+ "subtopicName": "Repeated trials and coin tosses",
+ "patterns": [
+  {
+   "id": "recurrence-for-reaching-an-exact-score",
+   "name": "Recurrence for hitting an exact running total",
+   "approach_note": "Let $a_n$ be the probability of ever landing exactly on $n$. Conditioning on the last step gives a linear recurrence — with steps of $1$ and $2$, $a_n=\\tfrac12 a_{n-1}+\\tfrac12 a_{n-2}$. Solve it in closed form rather than iterating, and rescale the scores so that the steps become small integers.",
+   "count": 1
+  },
+  {
+   "id": "overlapping-windows-of-tosses",
+   "name": "Two overlapping windows of tosses",
+   "approach_note": "When the two stated windows overlap, split the tosses into three blocks — before, shared, after — and sum over the number of heads $k$ in the shared block. Each term is a product of three binomial coefficients, and the range of $k$ is set by requiring every block count to be feasible.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "recurrence-for-reaching-an-exact-score",
+   "format": "single",
+   "question": "A man throws a fair coin repeatedly. He gets 10 points for each head he throws and 5 points for each tail he throws. If the probability that he gets exactly 30 points is $\\dfrac{m}{n}$, $\\gcd(m, n) = 1$, then $m + n$ is equal to:",
+   "options": [
+    "53",
+    "55",
+    "107",
+    "105"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "107"
+   },
+   "answer_source": "official",
+   "solution": "**Rescale.** Every score is a multiple of 5, so measure in units of 5 points: a head is a step of $+2$, a tail a step of $+1$, each with probability $\\tfrac12$. We want the probability of ever landing exactly on $6$ units (= 30 points).\n\n**Set up a recurrence.** Let $a_n$ be the probability that the running total ever equals exactly $n$. The total reaches $n$ precisely by arriving from $n-1$ with a tail or from $n-2$ with a head, and these are mutually exclusive, so\n$$a_n = \\tfrac12 a_{n-1} + \\tfrac12 a_{n-2}, \\qquad a_0 = 1,\\; a_1 = \\tfrac12.$$\n\n**Solve it.** The characteristic equation $2t^2 - t - 1 = 0$ has roots $t = 1$ and $t = -\\tfrac12$, so $a_n = A + B\\left(-\\tfrac12\\right)^n$. From $a_0 = 1$ and $a_1 = \\tfrac12$:\n$$A + B = 1, \\qquad A - \\tfrac{B}{2} = \\tfrac12 \\;\\Longrightarrow\\; A = \\tfrac23,\\; B = \\tfrac13,$$\n$$a_n = \\frac23 + \\frac13\\left(-\\frac12\\right)^n.$$\n\n*(Sanity check at $n = 2$: the formula gives $\\tfrac23 + \\tfrac1{12} = \\tfrac34$. Directly — a first head lands on 2 straight away (probability $\\tfrac12$); a first tail leaves the total at 1, from which only a second tail lands on 2 (probability $\\tfrac12 \\cdot \\tfrac12$). Total $\\tfrac12 + \\tfrac14 = \\tfrac34$ ✓.)*\n\n**Evaluate at $n = 6$.**\n$$a_6 = \\frac23 + \\frac13 \\cdot \\frac{1}{64} = \\frac{128}{192} + \\frac{1}{192} = \\frac{129}{192} = \\frac{43}{64}.$$\n\n**Finish.** $\\gcd(43, 64) = 1$, so $m = 43$, $n = 64$ and\n$$m + n = 107.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q21",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 21,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "overlapping-windows-of-tosses",
+   "format": "numerical",
+   "question": "A coin is tossed 8 times. If the probability that exactly 4 heads appear in the first six tosses and exactly 3 heads appear in the last five tosses is $p$, then $96p$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 9,
+    "text": "9"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the blocks.** The first six tosses are $1$–$6$ and the last five are $4$–$8$, so they **overlap** in tosses $4, 5, 6$. Split the eight tosses into\n$$X = \\{1,2,3\\}, \\qquad Y = \\{4,5,6\\}, \\qquad Z = \\{7,8\\},$$\nand let $x, k, z$ be the number of heads in each block.\n\n**Translate the two conditions.**\n$$x + k = 4 \\quad\\text{(first six)}, \\qquad k + z = 3 \\quad\\text{(last five)}.$$\n\n**Which $k$ are feasible?** We need $0 \\le x = 4-k \\le 3$ and $0 \\le z = 3-k \\le 2$, which together force $k \\in \\{1, 2, 3\\}$.\n\n**Count the sequences.** For each $k$ the number of head-patterns is $\\binom{3}{x}\\binom{3}{k}\\binom{2}{z}$:\n\n| $k$ | $x$ | $z$ | count |\n| --- | --- | --- | --- |\n| 1 | 3 | 2 | $1 \\times 3 \\times 1 = 3$ |\n| 2 | 2 | 1 | $3 \\times 3 \\times 2 = 18$ |\n| 3 | 1 | 0 | $3 \\times 1 \\times 1 = 3$ |\n\nTotal favourable sequences $= 3 + 18 + 3 = 24$.\n\n**Probability.** All $2^8 = 256$ sequences are equally likely, so\n$$p = \\frac{24}{256} = \\frac{3}{32}, \\qquad 96p = 96 \\cdot \\frac{3}{32} = 9.$$\n\n**Answer: 9.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

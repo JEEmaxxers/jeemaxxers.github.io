@@ -1210,6 +1210,57 @@
    "approach_note": "Condition on the game at which the winner's $n$-th win arrives. If the series ends at game $n+k$, the winner must take the last game and exactly $n-1$ of the first $n+k-1$, giving $\\binom{n+k-1}{n-1}$ sequences. Sum over $k = 0, 1, \\dots, n-1$."
   }
  ],
+ "mat.probability.counting-based-probability": [
+  {
+   "id": "counting-favourable-integer-triples",
+   "name": "Counting integer triples that satisfy an inequality",
+   "approach_note": "Translate the stated condition into a clean inequality in the parameters first — for a quadratic positive everywhere with positive leading coefficient, that is simply the discriminant being negative. Then count by fixing one variable at a time and enumerating; the sample space is small, so a careful sweep beats cleverness."
+  },
+  {
+   "id": "counting-arithmetic-progressions",
+   "name": "Counting three-term arithmetic progressions",
+   "approach_note": "An increasing three-term A.P. inside $\\{1,\\ldots,N\\}$ is determined by its first term and common difference $d$, with $a+2d\\le N$. Summing $N-2d$ over the admissible $d$ gives the count. Divide by $\\binom{N}{3}$ — the selection is of a **set**, so the ordering is already fixed by 'increasing'."
+  },
+  {
+   "id": "probability-of-a-perfect-pairing",
+   "name": "Probability that every drawn pair is mixed",
+   "approach_note": "Count the total number of ways to split the objects into unordered pairs placed in order, $\\dfrac{(2n)!}{2^n}$, and the favourable ones, $(n!)^2$ — one factor for choosing which object of each type lands in each pair. Dividing is far safer than chaining conditional probabilities draw by draw."
+  }
+ ],
+ "mat.probability.repeated-trials": [
+  {
+   "id": "recurrence-for-reaching-an-exact-score",
+   "name": "Recurrence for hitting an exact running total",
+   "approach_note": "Let $a_n$ be the probability of ever landing exactly on $n$. Conditioning on the last step gives a linear recurrence — with steps of $1$ and $2$, $a_n=\\tfrac12 a_{n-1}+\\tfrac12 a_{n-2}$. Solve it in closed form rather than iterating, and rescale the scores so that the steps become small integers."
+  },
+  {
+   "id": "overlapping-windows-of-tosses",
+   "name": "Two overlapping windows of tosses",
+   "approach_note": "When the two stated windows overlap, split the tosses into three blocks — before, shared, after — and sum over the number of heads $k$ in the shared block. Each term is a product of three binomial coefficients, and the range of $k$ is set by requiring every block count to be feasible."
+  }
+ ],
+ "mat.probability.total-probability-and-bayes": [
+  {
+   "id": "total-probability-two-branches",
+   "name": "Total probability over two branches",
+   "approach_note": "The branch probabilities are given and so are the conditional ones, so the answer is just $P(A)P(E|A)+P(B)P(E|B)$. The only thing to check is that the branches really are exhaustive and mutually exclusive — if they sum to 1, they are."
+  },
+  {
+   "id": "total-probability-to-find-a-parameter",
+   "name": "Total probability solved backwards for a parameter",
+   "approach_note": "Write the overall probability as a function of the unknown count, simplify it to a single rational expression, and set it equal to the given value. One linear equation results — the unknown almost never enters quadratically, so if it does, re-check the setup."
+  },
+  {
+   "id": "bayes-from-a-letter-fragment",
+   "name": "Bayes with evidence counted inside each word",
+   "approach_note": "The conditional probability of the evidence is a **count** within each source: how many positions of the required fragment, out of how many positions in total. Count both carefully (a word of $L$ letters has $L-1$ consecutive pairs), then apply Bayes with equal priors."
+  },
+  {
+   "id": "bayes-with-three-branches",
+   "name": "Bayes' theorem with three branches",
+   "approach_note": "Tabulate $P(\\text{branch}) \\times P(\\text{evidence}\\mid\\text{branch})$ for all three branches, put them over a common denominator, and the posterior is one row divided by the column total. Working with a common denominator from the start removes almost all the arithmetic risk."
+  }
+ ],
  "mat.quadratic.location-of-roots": [
   {
    "id": "sign-and-interval-conditions",

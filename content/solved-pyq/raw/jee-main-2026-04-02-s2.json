@@ -260,22 +260,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "recurrence-for-reaching-an-exact-score",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A man throws a fair coin repeatedly. He gets 10 points for each head he throws and 5 points for each tail he throws. If the probability that he gets exactly 30 points is $\\dfrac{m}{n}$, $\\gcd(m, n) = 1$, then $m + n$ is equal to:",
+   "options": [
+    "53",
+    "55",
+    "107",
+    "105"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "107"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Rescale.** Every score is a multiple of 5, so measure in units of 5 points: a head is a step of $+2$, a tail a step of $+1$, each with probability $\\tfrac12$. We want the probability of ever landing exactly on $6$ units (= 30 points).\n\n**Set up a recurrence.** Let $a_n$ be the probability that the running total ever equals exactly $n$. The total reaches $n$ precisely by arriving from $n-1$ with a tail or from $n-2$ with a head, and these are mutually exclusive, so\n$$a_n = \\tfrac12 a_{n-1} + \\tfrac12 a_{n-2}, \\qquad a_0 = 1,\\; a_1 = \\tfrac12.$$\n\n**Solve it.** The characteristic equation $2t^2 - t - 1 = 0$ has roots $t = 1$ and $t = -\\tfrac12$, so $a_n = A + B\\left(-\\tfrac12\\right)^n$. From $a_0 = 1$ and $a_1 = \\tfrac12$:\n$$A + B = 1, \\qquad A - \\tfrac{B}{2} = \\tfrac12 \\;\\Longrightarrow\\; A = \\tfrac23,\\; B = \\tfrac13,$$\n$$a_n = \\frac23 + \\frac13\\left(-\\frac12\\right)^n.$$\n\n*(Sanity check at $n = 2$: the formula gives $\\tfrac23 + \\tfrac1{12} = \\tfrac34$. Directly — a first head lands on 2 straight away (probability $\\tfrac12$); a first tail leaves the total at 1, from which only a second tail lands on 2 (probability $\\tfrac12 \\cdot \\tfrac12$). Total $\\tfrac12 + \\tfrac14 = \\tfrac34$ ✓.)*\n\n**Evaluate at $n = 6$.**\n$$a_6 = \\frac23 + \\frac13 \\cdot \\frac{1}{64} = \\frac{128}{192} + \\frac{1}{192} = \\frac{129}{192} = \\frac{43}{64}.$$\n\n**Finish.** $\\gcd(43, 64) = 1$, so $m = 43$, $n = 64$ and\n$$m + n = 107.$$\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q09",

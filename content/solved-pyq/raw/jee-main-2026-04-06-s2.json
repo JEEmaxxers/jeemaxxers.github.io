@@ -294,22 +294,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "probability-of-a-perfect-pairing",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A bag contains 6 blue and 6 green balls. Pairs of balls are drawn without replacement until the bag is empty. The probability that each drawn pair consists of one blue and one green ball is:",
+   "options": [
+    "$\\frac{63}{925}$",
+    "$\\frac{17}{231}$",
+    "$\\frac{16}{231}$",
+    "$\\frac{64}{925}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\frac{16}{231}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the sample space.** Treat the balls as distinguishable and count the ways to deal the 12 balls into 6 successive pairs (the pairs come out in order; the two balls within a pair are unordered):\n$$\\frac{12!}{2^6} = \\frac{479001600}{64} = 7\\,484\\,400.$$\n\n**Count the favourable outcomes.** Each of the 6 draws must take one blue and one green. Going through the draws in order, pick the blue ball for draw 1 ($6$ ways) and the green ball for draw 1 ($6$ ways), then $5 \\times 5$ for draw 2, and so on:\n$$6! \\times 6! = 720 \\times 720 = 518\\,400.$$\n\n**Divide.**\n$$P = \\frac{518400}{7484400} = \\frac{432}{6237} = \\frac{16}{231}.$$\n*(Both steps divide out: first by $1200$, then by $27$.)*\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q10",

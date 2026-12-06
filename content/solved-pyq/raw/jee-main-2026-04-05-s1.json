@@ -226,22 +226,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "bayes-from-a-letter-fragment",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A letter is known to have arrived by post either from KANPUR or from ANANTPUR. On the envelope just two consecutive letters AN are visible. The probability, that the letter came from ANANTPUR, is:",
+   "options": [
+    "$\\frac{7}{10}$",
+    "$\\frac{10}{17}$",
+    "$\\frac{12}{19}$",
+    "$\\frac{7}{19}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\frac{10}{17}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the consecutive pairs in each name.** A word of $L$ letters has $L-1$ consecutive pairs.\n\n- **KANPUR** (6 letters, 5 pairs): KA, **AN**, NP, PU, UR — the fragment AN appears **1** time.\n- **ANANTPUR** (8 letters, 7 pairs): **AN**, NA, **AN**, NT, TP, PU, UR — the fragment AN appears **2** times.\n\n**Conditional probabilities.** If the visible pair is equally likely to be any one of the pairs of the name,\n$$P(\\text{AN} \\mid \\text{KANPUR}) = \\frac15, \\qquad P(\\text{AN} \\mid \\text{ANANTPUR}) = \\frac27.$$\n\n**Bayes with equal priors.** With $P(\\text{KANPUR}) = P(\\text{ANANTPUR}) = \\tfrac12$, the halves cancel:\n$$P(\\text{ANANTPUR} \\mid \\text{AN}) = \\frac{\\frac27}{\\frac27 + \\frac15} = \\frac{\\frac{10}{35}}{\\frac{10}{35} + \\frac{7}{35}} = \\frac{10}{17}.$$\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q08",
