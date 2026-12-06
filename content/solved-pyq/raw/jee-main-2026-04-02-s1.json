@@ -1949,22 +1949,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "oxidising-power-of-halogens-and-the-layer-test",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement (I):** Oxidising power of halogens decreases in the order F$_2$ > Cl$_2$ > Br$_2$ > I$_2$, which is the basis of the \"Layer test\".\n\n**Statement (II):** The \"Layer test\" to identify Br$^-$ and I$^-$ in aqueous solution involves the oxidation of bromide or iodide into Br$_2$ or I$_2$ respectively with Cl$_2$, which is a type of displacement redox reaction.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** Oxidising power is the tendency to be reduced to the halide ion, measured by the standard reduction potential:\n\n$$F_2\\,(+2.87\\ \\mathrm{V}) > Cl_2\\,(+1.36) > Br_2\\,(+1.09) > I_2\\,(+0.54)$$\n\nso fluorine is the strongest oxidising agent and iodine the weakest. The order given is correct, and it is exactly what makes the layer test work. **True.**\n\n**Statement II.** In the layer test, chlorine water is added to the solution under test together with a little CS$_2$, CHCl$_3$ or CCl$_4$. Because Cl$_2$ sits above Br$_2$ and I$_2$ in the order above, it oxidises the halide ion to the free halogen:\n\n$$\\mathrm{Cl_2 + 2Br^- \\longrightarrow 2Cl^- + Br_2}$$\n$$\\mathrm{Cl_2 + 2I^- \\longrightarrow 2Cl^- + I_2}$$\n\nThe liberated halogen dissolves in the organic layer, which is coloured orange-brown by Br$_2$ and violet by I$_2$ — this is the \"layer\" the test is named for. Chlorine is reduced while the halide is oxidised, so it is indeed a **displacement redox reaction**. **True.**\n\nBoth statements are true, and Statement II is correctly explained by Statement I.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q61",

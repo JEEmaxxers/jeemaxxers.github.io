@@ -1888,22 +1888,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "anomalous-behaviour-of-nitrogen",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "**Correct** statements from the following are:\n\nA. Nitrogen in oxidation states from $+1$ to $+4$ disproportionates in acid medium.\n\nB. Nitrogen has the ability to form $d\\pi$–$p\\pi$ multiple bonds with itself and other elements with small size and high electronegativity.\n\nC. N–N single bond is stronger than P–P single bond.\n\nD. Nitrogen has the highest density in its group due to small size.\n\nE. The maximum covalency of nitrogen is four since it has only four valence orbitals for bonding.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, C and D Only",
+    "C, D and E Only",
+    "A, C and E Only",
+    "A and E Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A and E Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Take the statements one at a time.\n\n**A — true.** Nitrogen has oxidation states from $-3$ to $+5$, and the intermediate ones are unstable with respect to disproportionation in acid. The standard example is nitrous acid:\n$$\\mathrm{3HNO_2 \\longrightarrow HNO_3 + H_2O + 2NO}$$\nwhere N($+3$) goes to N($+5$) and N($+2$) simultaneously.\n\n**B — false.** Nitrogen is a second-period element with **no $d$ orbitals** in its valence shell, so $d\\pi$–$p\\pi$ bonding is impossible for it. What nitrogen does form, uniquely well in its group, is $p\\pi$–$p\\pi$ multiple bonding — that is why N$_2$ has a triple bond while phosphorus prefers P$_4$ single bonds.\n\n**C — false.** The trend is the other way round:\n$$\\mathrm{N\\!-\\!N} \\approx 159\\ \\mathrm{kJ\\,mol^{-1}} \\;<\\; \\mathrm{P\\!-\\!P} \\approx 213\\ \\mathrm{kJ\\,mol^{-1}}$$\nNitrogen is so small that the lone pairs on the two bonded atoms are forced close together, and their repulsion weakens the single bond. The same effect weakens O–O and F–F.\n\n**D — false.** Density increases *down* group 15 as atomic mass grows faster than atomic volume; nitrogen is a diatomic **gas** at room temperature and has by far the lowest density of the group, not the highest.\n\n**E — true.** Nitrogen's valence shell is $2s^2 2p^3$ — four orbitals in total ($2s$ and three $2p$) and no $2d$. It can therefore use at most four orbitals for bonding, giving a maximum covalency of four, as in NH$_4^+$. The heavier members have $d$ orbitals available and can exceed this, which is why PCl$_5$ exists but NCl$_5$ does not.\n\nOnly A and E are correct.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q60",

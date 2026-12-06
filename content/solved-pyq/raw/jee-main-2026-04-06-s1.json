@@ -1894,22 +1894,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "electropositive-character-across-group-13",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** Aluminium is more electropositive than thallium as the standard electrode potential value of $E^\\circ_{\\mathrm{Al}^{3+}/\\mathrm{Al}}$ is negative and $E^\\circ_{\\mathrm{Tl}^{3+}/\\mathrm{Tl}}$ is positive.\n\n**Statement II:** The sum of the first three ionization enthalpies of boron is very high when compared to that of aluminium. Due to this reason boron forms covalent compounds only and aluminium forms the Al$^{3+}$ ion.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** A negative $E^\\circ_{\\mathrm{M}^{n+}/\\mathrm{M}}$ means the metal is oxidised in preference to hydrogen — it gives up electrons readily, i.e. it is electropositive. The values are\n\n$$E^\\circ_{\\mathrm{Al^{3+}/Al}} = -1.66\\ \\mathrm{V}, \\qquad E^\\circ_{\\mathrm{Tl^{3+}/Tl}} = +0.72\\ \\mathrm{V}$$\n\nAluminium's is strongly negative and thallium's is positive, so aluminium is much the more electropositive of the two. (The reversal down the group is the inert pair effect again: thallium holds its $6s^2$ pair so tightly that reaching the $+3$ state costs more than it gains.) **True.**\n\n**Statement II.** Compare the cost of reaching the $+3$ state:\n\n$$\\text{B: } 801 + 2427 + 3660 = 6888\\ \\mathrm{kJ\\,mol^{-1}}$$\n$$\\text{Al: } 577 + 1816 + 2744 = 5137\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nBoron's total is some 1750 kJ mol$^{-1}$ higher, because boron is a very small second-period atom whose electrons are held close to the nucleus. No lattice or hydration energy can repay that much, so a free B$^{3+}$ ion is never formed and boron's compounds are **covalent** throughout. Aluminium's total is low enough to be repaid by the large hydration enthalpy of the small, triply charged Al$^{3+}$, so aluminium does form the ion. **True.**\n\nBoth statements are true, and the second correctly explains why only boron is restricted to covalency.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q60",

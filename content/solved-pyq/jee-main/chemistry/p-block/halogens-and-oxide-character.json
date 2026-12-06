@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.p-block",
+ "chapterSlug": "p-block",
+ "chapterFullSlug": "che-p-block",
+ "chapterName": "p-Block Elements (Groups 13–18)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.p-block.halogens-and-oxide-character",
+ "subtopicSlug": "halogens-and-oxide-character",
+ "subtopicName": "Halogens and the acid-base character of oxides",
+ "patterns": [
+  {
+   "id": "oxidising-power-of-halogens-and-the-layer-test",
+   "name": "Oxidising power of the halogens and the layer test",
+   "approach_note": "The halogen higher in the group displaces the one below it from its halide. That single fact is both the oxidising-power order and the whole basis of the layer test, so statements asserting the two are related are normally both true.",
+   "count": 1
+  },
+  {
+   "id": "pairs-of-oxides-of-the-same-nature",
+   "name": "Counting pairs of oxides with the same character",
+   "approach_note": "Classify each oxide separately, then compare within the pair. High oxidation state means acidic whatever the metal, so Mn$_2$O$_7$ sits with Cl$_2$O$_7$; a low-oxidation-state transition metal oxide like V$_2$O$_3$ is basic.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "oxidising-power-of-halogens-and-the-layer-test",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement (I):** Oxidising power of halogens decreases in the order F$_2$ > Cl$_2$ > Br$_2$ > I$_2$, which is the basis of the \"Layer test\".\n\n**Statement (II):** The \"Layer test\" to identify Br$^-$ and I$^-$ in aqueous solution involves the oxidation of bromide or iodide into Br$_2$ or I$_2$ respectively with Cl$_2$, which is a type of displacement redox reaction.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** Oxidising power is the tendency to be reduced to the halide ion, measured by the standard reduction potential:\n\n$$F_2\\,(+2.87\\ \\mathrm{V}) > Cl_2\\,(+1.36) > Br_2\\,(+1.09) > I_2\\,(+0.54)$$\n\nso fluorine is the strongest oxidising agent and iodine the weakest. The order given is correct, and it is exactly what makes the layer test work. **True.**\n\n**Statement II.** In the layer test, chlorine water is added to the solution under test together with a little CS$_2$, CHCl$_3$ or CCl$_4$. Because Cl$_2$ sits above Br$_2$ and I$_2$ in the order above, it oxidises the halide ion to the free halogen:\n\n$$\\mathrm{Cl_2 + 2Br^- \\longrightarrow 2Cl^- + Br_2}$$\n$$\\mathrm{Cl_2 + 2I^- \\longrightarrow 2Cl^- + I_2}$$\n\nThe liberated halogen dissolves in the organic layer, which is coloured orange-brown by Br$_2$ and violet by I$_2$ — this is the \"layer\" the test is named for. Chlorine is reduced while the halide is oxidised, so it is indeed a **displacement redox reaction**. **True.**\n\nBoth statements are true, and Statement II is correctly explained by Statement I.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q58",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "pairs-of-oxides-of-the-same-nature",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** The number of pairs among [Al$_2$O$_3$, Cr$_2$O$_3$], [Cl$_2$O$_7$, Mn$_2$O$_7$], [Na$_2$O, V$_2$O$_3$] and [CO, N$_2$O] that contain oxides of the same nature (acidic, basic, neutral or amphoteric) is 4.\n\n**Statement II:** Among Na$_2$O, Al$_2$O$_3$, CO and Cl$_2$O$_7$, the most basic and the most acidic oxides are Na$_2$O and Cl$_2$O$_7$ respectively.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** Classify each oxide, then compare within its pair.\n\n| pair | characters | same? |\n|---|---|---|\n| Al$_2$O$_3$, Cr$_2$O$_3$ | amphoteric, amphoteric | yes |\n| Cl$_2$O$_7$, Mn$_2$O$_7$ | acidic, acidic | yes |\n| Na$_2$O, V$_2$O$_3$ | basic, basic | yes |\n| CO, N$_2$O | neutral, neutral | yes |\n\nThe two points worth pausing on are both transition-metal oxides, where the **oxidation state** decides the character rather than the metallic nature of the element:\n\n- Mn in Mn$_2$O$_7$ is at $+7$, its highest state, so the oxide is strongly acidic — it is the anhydride of HMnO$_4$, just as Cl$_2$O$_7$ is the anhydride of HClO$_4$.\n- V in V$_2$O$_3$ is at the low $+3$ state and the oxide is basic. (Had the pair used V$_2$O$_5$, with vanadium at $+5$, the oxide would have been amphoteric and the pair would not have matched.)\n\nAll four pairs match, so the count really is 4. **True.**\n\n**Statement II.** Across period 3 the oxides run from basic to acidic as the element becomes less metallic:\n$$\\underset{\\text{basic}}{\\mathrm{Na_2O}} \\;\\rightarrow\\; \\underset{\\text{amphoteric}}{\\mathrm{Al_2O_3}} \\;\\rightarrow\\; \\underset{\\text{acidic}}{\\mathrm{Cl_2O_7}}$$\nwith CO neutral. So among the four listed, Na$_2$O is the most basic and Cl$_2$O$_7$ the most acidic. **True.**\n\nBoth statements are true.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

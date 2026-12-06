@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.p-block",
+ "chapterSlug": "p-block",
+ "chapterFullSlug": "che-p-block",
+ "chapterName": "p-Block Elements (Groups 13–18)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.p-block.groups-13-and-14",
+ "subtopicSlug": "groups-13-and-14",
+ "subtopicName": "Groups 13 and 14: inert pair effect and aluminium chemistry",
+ "patterns": [
+  {
+   "id": "identifying-thallium-from-the-inert-pair-effect",
+   "name": "Identifying a group 13 element from inert-pair behaviour",
+   "approach_note": "A group 13 element is hidden behind a clue such as its electronegativity. If the statements talk about the $+3$ ion being an oxidant with a positive electrode potential, the element is thallium — the inert pair effect makes Tl$^+$, not Tl$^{3+}$, the stable state.",
+   "count": 1
+  },
+  {
+   "id": "electropositive-character-across-group-13",
+   "name": "Electropositive character and ionisation enthalpies in group 13",
+   "approach_note": "Compare the elements through the sign of $E^\\circ_{\\mathrm{M}^{3+}/\\mathrm{M}}$: negative means the metal gives up electrons readily. Separately, the very large sum of boron's first three ionisation enthalpies is the standard reason boron never forms a simple $\\mathrm{B}^{3+}$ ion.",
+   "count": 1
+  },
+  {
+   "id": "aluminate-formula-and-halogen-ion-geometry",
+   "name": "Formula of the aluminate ion, plus halogen-ion shapes",
+   "approach_note": "Aluminium in excess alkali gives the tetrahedral $[\\mathrm{Al(OH)}_4]^-$, not a six-coordinate ion — a formula slip that is easy to miss. The second statement is a routine VSEPR count: total the valence electrons, add the charge, and subtract the bond pairs.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q58",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "identifying-thallium-from-the-inert-pair-effect",
+   "format": "single",
+   "question": "The electronegativity of a group 13 element 'E' is the same as that of Ge (on the Pauling scale and upto one decimal point). The **CORRECT** statements about E$^{3+}$ are:\n\nA. It can act as a reducing agent.\n\nB. It can act as an oxidizing agent.\n\nC. E$^{3+}$ is more stable than E$^{+}$.\n\nD. The standard electrode potential value for E$^{3+}$/E is positive.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and C Only",
+    "B and C Only",
+    "B and D Only",
+    "A and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "B and D Only"
+   },
+   "answer_source": "official",
+   "solution": "**Identify E.** Germanium's Pauling electronegativity is $2.01$, i.e. $2.0$ to one decimal place. Running down group 13:\n\n$$\\text{B } 2.04, \\quad \\text{Al } 1.61, \\quad \\text{Ga } 1.81, \\quad \\text{In } 1.78, \\quad \\text{Tl } 2.04$$\n\nBoron is not a candidate here because B$^{3+}$ as a free ion does not exist — boron's ionisation enthalpies are far too large, and it forms only covalent compounds, so statements about \"E$^{3+}$\" acting as an oxidant or having an electrode potential would be meaningless. The element meant is **thallium**, whose electronegativity also rounds to $2.0$ and which does have a well-defined $+3$ aqueous chemistry.\n\n**Apply the inert pair effect.** Down group 13 the $ns^2$ pair becomes progressively reluctant to take part in bonding, so the $+1$ state grows more stable and the $+3$ state less so. For thallium the $+1$ state is the stable one.\n\nNow each statement:\n\n- **A.** A reducing agent is itself oxidised. Tl$^{3+}$ is already in the group's highest oxidation state and cannot be oxidised further. **False.**\n- **B.** Tl$^{3+}$ readily accepts two electrons to drop to the stable Tl$^{+}$, so it is a strong **oxidising agent**:\n$$\\mathrm{Tl^{3+} + 2e^- \\longrightarrow Tl^+} \\qquad E^\\circ = +1.25\\ \\mathrm{V}$$\n**True.**\n- **C.** The inert pair effect says the opposite: Tl$^{+}$ is *more* stable than Tl$^{3+}$. **False.**\n- **D.** $E^\\circ_{\\mathrm{Tl^{3+}/Tl}} = +0.72$ V — **positive**, unlike the negative values for Al, Ga and In, and the sign that thallium is the least electropositive member of the group. **True.**\n\nSo B and D only.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q59",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 59,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "aluminate-formula-and-halogen-ion-geometry",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** Aluminium upon reaction with NaOH forms $[\\mathrm{Al(OH)}_6]^{3-}$ ion.\n\n**Statement II:** The geometry of $\\mathrm{ICl}_4^-$, $\\mathrm{ClO}_3^-$ and $\\mathrm{IBr}_2^-$ is square planar, pyramidal and linear respectively.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** Aluminium is amphoteric and dissolves in hot aqueous alkali with evolution of hydrogen, but the product is the **tetra**hydroxido complex, not a six-coordinate one:\n\n$$\\mathrm{2Al + 2NaOH + 6H_2O \\longrightarrow 2Na^+[Al(OH)_4]^- + 3H_2}$$\n\nThe ion formed is $[\\mathrm{Al(OH)}_4]^-$, sodium tetrahydroxidoaluminate(III), which is tetrahedral. **Statement I is false.**\n\n**Statement II.** Count the electron pairs around the central atom in each ion.\n\n*$\\mathrm{ICl}_4^-$* — iodine contributes 7 valence electrons, the four chlorines 4, and the charge 1, giving 12 electrons, i.e. **6 pairs**: 4 bond pairs and 2 lone pairs. An octahedral arrangement with the two lone pairs opposite each other leaves the four bonds in a plane — **square planar**. ✓\n\n*$\\mathrm{ClO}_3^-$* — chlorine has 7 valence electrons and the charge adds 1, giving 8 electrons, i.e. **4 pairs**: 3 bond pairs to oxygen and 1 lone pair. A tetrahedral arrangement with one position taken by a lone pair gives a **trigonal pyramidal** shape. ✓\n\n*$\\mathrm{IBr}_2^-$* — iodine contributes 7, the two bromines 2, the charge 1, giving 10 electrons, i.e. **5 pairs**: 2 bond pairs and 3 lone pairs. In a trigonal bipyramid the three lone pairs occupy the equatorial plane, leaving the two bonds axial — **linear**. ✓\n\nAll three assignments are correct, so **Statement II is true.**\n\nStatement I false, Statement II true.",
+   "svg": null,
+   "status": "published",
+   "notes": "Source data filed this under the d- and f-block chapter; the question is about aluminium's reaction with alkali and the shapes of halogen species, so it has been retagged to the p-Block chapter and will be transcribed with that batch."
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q59",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 59,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "electropositive-character-across-group-13",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** Aluminium is more electropositive than thallium as the standard electrode potential value of $E^\\circ_{\\mathrm{Al}^{3+}/\\mathrm{Al}}$ is negative and $E^\\circ_{\\mathrm{Tl}^{3+}/\\mathrm{Tl}}$ is positive.\n\n**Statement II:** The sum of the first three ionization enthalpies of boron is very high when compared to that of aluminium. Due to this reason boron forms covalent compounds only and aluminium forms the Al$^{3+}$ ion.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** A negative $E^\\circ_{\\mathrm{M}^{n+}/\\mathrm{M}}$ means the metal is oxidised in preference to hydrogen — it gives up electrons readily, i.e. it is electropositive. The values are\n\n$$E^\\circ_{\\mathrm{Al^{3+}/Al}} = -1.66\\ \\mathrm{V}, \\qquad E^\\circ_{\\mathrm{Tl^{3+}/Tl}} = +0.72\\ \\mathrm{V}$$\n\nAluminium's is strongly negative and thallium's is positive, so aluminium is much the more electropositive of the two. (The reversal down the group is the inert pair effect again: thallium holds its $6s^2$ pair so tightly that reaching the $+3$ state costs more than it gains.) **True.**\n\n**Statement II.** Compare the cost of reaching the $+3$ state:\n\n$$\\text{B: } 801 + 2427 + 3660 = 6888\\ \\mathrm{kJ\\,mol^{-1}}$$\n$$\\text{Al: } 577 + 1816 + 2744 = 5137\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nBoron's total is some 1750 kJ mol$^{-1}$ higher, because boron is a very small second-period atom whose electrons are held close to the nucleus. No lattice or hydration energy can repay that much, so a free B$^{3+}$ ion is never formed and boron's compounds are **covalent** throughout. Aluminium's total is low enough to be repaid by the large hydration enthalpy of the small, triply charged Al$^{3+}$, so aluminium does form the ion. **True.**\n\nBoth statements are true, and the second correctly explains why only boron is restricted to covalency.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

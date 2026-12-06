@@ -1871,22 +1871,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "identifying-thallium-from-the-inert-pair-effect",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The electronegativity of a group 13 element 'E' is the same as that of Ge (on the Pauling scale and upto one decimal point). The **CORRECT** statements about E$^{3+}$ are:\n\nA. It can act as a reducing agent.\n\nB. It can act as an oxidizing agent.\n\nC. E$^{3+}$ is more stable than E$^{+}$.\n\nD. The standard electrode potential value for E$^{3+}$/E is positive.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and C Only",
+    "B and C Only",
+    "B and D Only",
+    "A and D Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "B and D Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify E.** Germanium's Pauling electronegativity is $2.01$, i.e. $2.0$ to one decimal place. Running down group 13:\n\n$$\\text{B } 2.04, \\quad \\text{Al } 1.61, \\quad \\text{Ga } 1.81, \\quad \\text{In } 1.78, \\quad \\text{Tl } 2.04$$\n\nBoron is not a candidate here because B$^{3+}$ as a free ion does not exist — boron's ionisation enthalpies are far too large, and it forms only covalent compounds, so statements about \"E$^{3+}$\" acting as an oxidant or having an electrode potential would be meaningless. The element meant is **thallium**, whose electronegativity also rounds to $2.0$ and which does have a well-defined $+3$ aqueous chemistry.\n\n**Apply the inert pair effect.** Down group 13 the $ns^2$ pair becomes progressively reluctant to take part in bonding, so the $+1$ state grows more stable and the $+3$ state less so. For thallium the $+1$ state is the stable one.\n\nNow each statement:\n\n- **A.** A reducing agent is itself oxidised. Tl$^{3+}$ is already in the group's highest oxidation state and cannot be oxidised further. **False.**\n- **B.** Tl$^{3+}$ readily accepts two electrons to drop to the stable Tl$^{+}$, so it is a strong **oxidising agent**:\n$$\\mathrm{Tl^{3+} + 2e^- \\longrightarrow Tl^+} \\qquad E^\\circ = +1.25\\ \\mathrm{V}$$\n**True.**\n- **C.** The inert pair effect says the opposite: Tl$^{+}$ is *more* stable than Tl$^{3+}$. **False.**\n- **D.** $E^\\circ_{\\mathrm{Tl^{3+}/Tl}} = +0.72$ V — **positive**, unlike the negative values for Al, Ga and In, and the sign that thallium is the least electropositive member of the group. **True.**\n\nSo B and D only.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q59",

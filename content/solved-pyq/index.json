@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 538,
+   "count": 547,
    "years": [
     2026
    ],
@@ -1166,7 +1166,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 187,
+     "count": 196,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -1895,6 +1895,79 @@
          ]
         },
         {
+         "id": "che.p-block",
+         "slug": "p-block",
+         "fullSlug": "che-p-block",
+         "name": "p-Block Elements (Groups 13–18)",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "che.p-block.groups-13-and-14",
+           "slug": "groups-13-and-14",
+           "name": "Groups 13 and 14: inert pair effect and aluminium chemistry",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "identifying-thallium-from-the-inert-pair-effect",
+             "name": "Identifying a group 13 element from inert-pair behaviour",
+             "count": 1
+            },
+            {
+             "id": "electropositive-character-across-group-13",
+             "name": "Electropositive character and ionisation enthalpies in group 13",
+             "count": 1
+            },
+            {
+             "id": "aluminate-formula-and-halogen-ion-geometry",
+             "name": "Formula of the aluminate ion, plus halogen-ion shapes",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.groups-15-and-16",
+           "slug": "groups-15-and-16",
+           "name": "Groups 15 and 16: anomalous behaviour and hydrides",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "anomalous-behaviour-of-oxygen",
+             "name": "Why oxygen differs from the rest of group 16",
+             "count": 1
+            },
+            {
+             "id": "anomalous-behaviour-of-nitrogen",
+             "name": "Correct statements about nitrogen's anomalous behaviour",
+             "count": 1
+            },
+            {
+             "id": "trends-in-group-15-hydrides",
+             "name": "Trends down the group 15 hydrides",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.halogens-and-oxide-character",
+           "slug": "halogens-and-oxide-character",
+           "name": "Halogens and the acid-base character of oxides",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "oxidising-power-of-halogens-and-the-layer-test",
+             "name": "Oxidising power of the halogens and the layer test",
+             "count": 1
+            },
+            {
+             "id": "pairs-of-oxides-of-the-same-nature",
+             "name": "Counting pairs of oxides with the same character",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.d-f-block",
          "slug": "d-f-block",
          "fullSlug": "che-d-f-block",
@@ -1988,13 +2061,13 @@
          "slug": "coordination",
          "fullSlug": "che-coordination",
          "name": "Coordination Compounds",
-         "count": 14,
+         "count": 15,
          "subtopics": [
           {
            "id": "che.coordination.crystal-field-theory-and-cfse",
            "slug": "crystal-field-theory-and-cfse",
            "name": "Crystal field theory and CFSE",
-           "count": 5,
+           "count": 6,
            "patterns": [
             {
              "id": "order-complexes-by-delta",
@@ -2004,7 +2077,7 @@
             {
              "id": "energy-order-within-the-split-d-set",
              "name": "Which orbitals sit where after splitting",
-             "count": 2
+             "count": 3
             },
             {
              "id": "compute-cfse-from-the-electron-occupancy",
@@ -3902,10 +3975,10 @@
   }
  },
  "totals": {
-  "published": 538,
+  "published": 547,
   "held": 4,
-  "notTranscribed": 133,
-  "subtopics": 171,
-  "patterns": 402
+  "notTranscribed": 124,
+  "subtopics": 174,
+  "patterns": 410
  }
 }

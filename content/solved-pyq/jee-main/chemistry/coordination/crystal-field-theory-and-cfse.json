@@ -23,7 +23,7 @@
    "id": "energy-order-within-the-split-d-set",
    "name": "Which orbitals sit where after splitting",
    "approach_note": "Fix the geometry first. Octahedral: $t_{2g}$ ($d_{xy},d_{yz},d_{xz}$) drops by $0.4\\Delta_o$ and $e_g$ ($d_{z^2},d_{x^2-y^2}$) rises by $0.6\\Delta_o$. Tetrahedral: the labels swap — the $e$ set ($d_{z^2},d_{x^2-y^2}$) is now the **lower** one. Orbitals within a set stay exactly degenerate, so any statement that splits them further is false.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "compute-cfse-from-the-electron-occupancy",
@@ -38,7 +38,7 @@
  "formats": [
   "single"
  ],
- "count": 5,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q62",
@@ -105,6 +105,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q60",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.crystal-field-theory-and-cfse",
+   "pattern_id": "energy-order-within-the-split-d-set",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** The presence of a large number of unpaired electrons in transition metal atoms results in higher enthalpies of their atomisation.\n\n**Statement II:** $d_{xy} = d_{xz} = d_{yz} < d_{x^2-y^2} = d_{z^2}$ and $d_{x^2-y^2} = d_{z^2} < d_{xy} = d_{xz} = d_{yz}$ are the $d$-orbital splittings in $[\\mathrm{Fe(H_2O)_6}]^{3+}$ and $[\\mathrm{NiCl_4}]^{2-}$ complex ions respectively.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are correct"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** The enthalpy of atomisation measures the strength of the metallic bonding that must be broken to free gaseous atoms. In the transition series the $(n-1)d$ electrons join the $ns$ electrons in that bonding, and unpaired $d$ electrons are the ones available to do so. A metal with many unpaired electrons therefore has strong interatomic bonds and a high $\\Delta_a H$ — which is why the values peak near the middle of each series (Cr, Mo, W) and fall away at zinc, whose $3d^{10}$ shell is completely paired and takes no part in bonding at all. **Correct.**\n\n**Statement II.** Check the geometry of each complex.\n\n*$[\\mathrm{Fe(H_2O)_6}]^{3+}$ is **octahedral**.* The six ligands approach along the axes, so they point straight at $d_{x^2-y^2}$ and $d_{z^2}$ and in between the lobes of $d_{xy}$, $d_{xz}$, $d_{yz}$. The axial pair is repelled more and rises:\n\n$$\\underbrace{d_{xy} = d_{xz} = d_{yz}}_{t_{2g}} \\;<\\; \\underbrace{d_{x^2-y^2} = d_{z^2}}_{e_g}$$\n\nwhich is what the statement says. ✓\n\n*$[\\mathrm{NiCl_4}]^{2-}$ is **tetrahedral**.* Here no ligand lies on an axis; the four ligands sit in alternate corners of a cube and come closer to the between-the-axes orbitals. The splitting is therefore inverted:\n\n$$\\underbrace{d_{x^2-y^2} = d_{z^2}}_{e} \\;<\\; \\underbrace{d_{xy} = d_{xz} = d_{yz}}_{t_2}$$\n\nalso as stated. ✓\n\n**Statement II is correct.** Both statements are correct.",
+   "svg": null,
+   "status": "published",
+   "notes": "This question was filed under the p-block in our first pass on the paper; it is really a d-block and coordination-chemistry question, and it is published here under Coordination Compounds."
   },
   {
    "id": "jee-main-2026-04-05-s1-q62",
