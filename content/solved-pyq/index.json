@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 555,
+   "count": 564,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 152,
+     "count": 161,
      "units": [
       {
        "name": "General & Mechanics",
@@ -805,6 +805,79 @@
             {
              "id": "field-midway-between-parallel-wires",
              "name": "Field midway between two parallel wires",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.current-electricity",
+         "slug": "current-electricity",
+         "fullSlug": "phy-current-electricity",
+         "name": "Current Electricity",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "phy.current-electricity.networks-and-kirchhoffs-laws",
+           "slug": "networks-and-kirchhoffs-laws",
+           "name": "Resistor networks and Kirchhoff's laws",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "bulb-in-parallel-with-a-series-resistor",
+             "name": "A rated bulb placed across one of two series resistors",
+             "count": 1
+            },
+            {
+             "id": "identical-branches-in-parallel-feeding-a-resistor",
+             "name": "Several identical source branches in parallel feeding one resistive branch",
+             "count": 2
+            },
+            {
+             "id": "node-voltages-in-a-bridge-with-two-cells",
+             "name": "Branch currents in a bridge network driven by two cells",
+             "count": 1
+            },
+            {
+             "id": "heat-in-one-branch-of-a-two-loop-circuit",
+             "name": "Heat produced in one branch of a two-loop circuit",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.current-electricity.cells-emf-and-internal-resistance",
+           "slug": "cells-emf-and-internal-resistance",
+           "name": "Cells, emf and internal resistance",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "internal-resistance-from-two-loads",
+             "name": "Internal resistance from two external resistances",
+             "count": 1
+            },
+            {
+             "id": "cells-in-parallel-with-one-reversed",
+             "name": "Two unequal cells in parallel, one of them reversed",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.current-electricity.meters-and-instruments",
+           "slug": "meters-and-instruments",
+           "name": "Galvanometers, ammeters and voltmeters",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "extending-a-voltmeter-range",
+             "name": "Extending the range of a voltmeter",
+             "count": 1
+            },
+            {
+             "id": "galvanometer-resistance-from-shunt-and-series-data",
+             "name": "Galvanometer resistance from a shunt and a series measurement",
              "count": 1
             }
            ]
@@ -4043,10 +4116,10 @@
   }
  },
  "totals": {
-  "published": 555,
+  "published": 564,
   "held": 5,
-  "notTranscribed": 115,
-  "subtopics": 177,
-  "patterns": 417
+  "notTranscribed": 106,
+  "subtopics": 180,
+  "patterns": 425
  }
 }

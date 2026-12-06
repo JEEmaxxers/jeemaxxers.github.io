@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.current-electricity",
+ "chapterSlug": "current-electricity",
+ "chapterFullSlug": "phy-current-electricity",
+ "chapterName": "Current Electricity",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.current-electricity.meters-and-instruments",
+ "subtopicSlug": "meters-and-instruments",
+ "subtopicName": "Galvanometers, ammeters and voltmeters",
+ "patterns": [
+  {
+   "id": "extending-a-voltmeter-range",
+   "name": "Extending the range of a voltmeter",
+   "approach_note": "The full-scale current through the coil is fixed, so $I_g = V_1/x = V_2/(x+R)$. Solving gives $R = x(V_2/V_1 - 1)$, always a resistance **in series** — a parallel resistor would lower the range, not raise it.",
+   "count": 1
+  },
+  {
+   "id": "galvanometer-resistance-from-shunt-and-series-data",
+   "name": "Galvanometer resistance from a shunt and a series measurement",
+   "approach_note": "Each arrangement gives one equation in the two unknowns $I_g$ and $R_g$: the shunt divides the current, the series resistor sets the voltage. Eliminate $I_g$ between them.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q37",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.meters-and-instruments",
+   "pattern_id": "extending-a-voltmeter-range",
+   "format": "single",
+   "question": "A voltmeter with internal resistance of $x\\ \\Omega$ can be used to measure upto 20 V. In order to increase its measuring range to 30 V, the required modification is to ________.",
+   "options": [
+    "connect resistor of $\\dfrac{x}{2}\\ \\Omega$, in series with voltmeter.",
+    "connect resistor of $\\dfrac{x}{2}\\ \\Omega$, in parallel to voltmeter.",
+    "connect a resistor of $x\\ \\Omega$ in series with voltmeter.",
+    "connect resistor of $2x\\ \\Omega$ in parallel to voltmeter."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "connect resistor of $\\dfrac{x}{2}\\ \\Omega$, in series with voltmeter."
+   },
+   "answer_source": "official",
+   "solution": "**What stays fixed.** A voltmeter is a galvanometer that deflects fully at one particular *current* through its coil. That full-scale current cannot be changed, so whatever we attach must be arranged so that 30 V across the new instrument still sends exactly the same current through the coil.\n\nAt present 20 V across the resistance $x$ gives full scale:\n\n$$I_g = \\frac{20}{x}$$\n\n**Series or parallel?** To read a *larger* voltage the instrument must take a smaller share of it, so extra resistance has to be put **in series**, dropping the surplus. A resistor in parallel would draw current away from the coil without changing the voltage across it, which is how an *ammeter* range is extended, not a voltmeter's.\n\n**Find the series resistor.** With $R$ in series, 30 V across the pair must give the same $I_g$:\n\n$$I_g = \\frac{30}{x + R} = \\frac{20}{x}$$\n\n$$20(x + R) = 30x \\;\\Longrightarrow\\; 20R = 10x \\;\\Longrightarrow\\; R = \\frac{x}{2}$$\n\nSo a resistor of $x/2\\ \\Omega$ must be connected in series with the voltmeter. In general $R = x\\left(\\dfrac{V_2}{V_1} - 1\\right)$, which here is $x(1.5 - 1) = x/2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.meters-and-instruments",
+   "pattern_id": "galvanometer-resistance-from-shunt-and-series-data",
+   "format": "numerical",
+   "question": "A moving coil galvanometer when shunted with a 2 $\\Omega$ resistance gives a full scale deflection for a current of 500 mA. When a resistance of 470 $\\Omega$ is connected in series it gives a full scale deflection for 10 V potential applied on it. The value of resistance of the galvanometer coil is ________ $\\Omega$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 50,
+    "text": "50"
+   },
+   "answer_source": "official",
+   "solution": "Call the coil's resistance $R_g$ and the current that gives full-scale deflection $I_g$. Both arrangements produce full-scale deflection, so the **same** $I_g$ flows through the coil in each.\n\n**Arrangement 1 — shunted ammeter.** The 2 $\\Omega$ shunt is in parallel with the coil, and the total current is $0.5$ A. The two parallel paths carry the same potential difference:\n\n$$I_g R_g = (0.5 - I_g) \\times 2$$\n$$I_g R_g = 1 - 2I_g \\;\\Longrightarrow\\; I_g (R_g + 2) = 1 \\;\\Longrightarrow\\; I_g = \\frac{1}{R_g + 2}$$\n\n**Arrangement 2 — series voltmeter.** Now 470 $\\Omega$ is in series and 10 V is across the pair:\n\n$$I_g = \\frac{10}{470 + R_g}$$\n\n**Eliminate $I_g$.**\n\n$$\\frac{1}{R_g + 2} = \\frac{10}{470 + R_g}$$\n$$470 + R_g = 10R_g + 20$$\n$$450 = 9R_g \\;\\Longrightarrow\\; R_g = 50\\ \\Omega$$\n\n**Check.** $I_g = 1/52 \\approx 19.2$ mA from the first relation, and $10/520 \\approx 19.2$ mA from the second — consistent.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

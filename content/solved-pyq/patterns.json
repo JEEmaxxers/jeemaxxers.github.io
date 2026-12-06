@@ -1750,6 +1750,52 @@
    "approach_note": "Test each statement against the two facts the experiment actually established: the nucleus is tiny compared with the atom but carries all the positive charge, and the scattering angle is set by the **impact parameter** — a near-zero impact parameter gives a near head-on collision and a large deflection. Statements that blame the alpha particles' energy or charge rather than the geometry are the usual distractors."
   }
  ],
+ "phy.current-electricity.cells-emf-and-internal-resistance": [
+  {
+   "id": "internal-resistance-from-two-loads",
+   "name": "Internal resistance from two external resistances",
+   "approach_note": "Write $\\varepsilon = I(R+r)$ for each measurement. The emf is the same both times, so equating the two expressions leaves one equation in $r$ alone."
+  },
+  {
+   "id": "cells-in-parallel-with-one-reversed",
+   "name": "Two unequal cells in parallel, one of them reversed",
+   "approach_note": "Replace the pair by a single cell: $\\varepsilon_{\\text{eq}} = (\\varepsilon_1 r_2 + \\varepsilon_2 r_1)/(r_1+r_2)$ and $r_{\\text{eq}} = r_1 r_2/(r_1+r_2)$. Reversing a cell only flips the sign of its $\\varepsilon$ in the numerator — $r_{\\text{eq}}$ is untouched."
+  }
+ ],
+ "phy.current-electricity.meters-and-instruments": [
+  {
+   "id": "extending-a-voltmeter-range",
+   "name": "Extending the range of a voltmeter",
+   "approach_note": "The full-scale current through the coil is fixed, so $I_g = V_1/x = V_2/(x+R)$. Solving gives $R = x(V_2/V_1 - 1)$, always a resistance **in series** — a parallel resistor would lower the range, not raise it."
+  },
+  {
+   "id": "galvanometer-resistance-from-shunt-and-series-data",
+   "name": "Galvanometer resistance from a shunt and a series measurement",
+   "approach_note": "Each arrangement gives one equation in the two unknowns $I_g$ and $R_g$: the shunt divides the current, the series resistor sets the voltage. Eliminate $I_g$ between them."
+  }
+ ],
+ "phy.current-electricity.networks-and-kirchhoffs-laws": [
+  {
+   "id": "bulb-in-parallel-with-a-series-resistor",
+   "name": "A rated bulb placed across one of two series resistors",
+   "approach_note": "Turn the rating into a resistance with $R = V^2/P$ first, combine it in parallel with the resistor it bridges, and then use the potential divider. The bulb almost never runs at its rated voltage."
+  },
+  {
+   "id": "identical-branches-in-parallel-feeding-a-resistor",
+   "name": "Several identical source branches in parallel feeding one resistive branch",
+   "approach_note": "Collapse the $n$ identical (emf $\\varepsilon$, resistance $R$) branches into one source of emf $\\varepsilon$ and internal resistance $R/n$ — the emf does not multiply. The remaining resistive branch is then just the load on that source."
+  },
+  {
+   "id": "node-voltages-in-a-bridge-with-two-cells",
+   "name": "Branch currents in a bridge network driven by two cells",
+   "approach_note": "Name the potential at every junction, take one node as zero, and write one current-balance equation per unknown node. Two equations in two unknowns beat any attempt to spot series and parallel groupings in a network this tangled."
+  },
+  {
+   "id": "heat-in-one-branch-of-a-two-loop-circuit",
+   "name": "Heat produced in one branch of a two-loop circuit",
+   "approach_note": "Get the potential difference across the parallel section, then the current in the branch you care about, and only then use $Q = I^2Rt$. A cell inside one of the parallel branches shifts that branch's current but not the other's."
+  }
+ ],
  "phy.dual-nature.de-broglie-wavelength": [
   {
    "id": "de-broglie-wavelength-after-acceleration",

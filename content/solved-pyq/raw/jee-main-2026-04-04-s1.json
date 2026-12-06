@@ -1190,22 +1190,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.meters-and-instruments",
+   "pattern_id": "extending-a-voltmeter-range",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A voltmeter with internal resistance of $x\\ \\Omega$ can be used to measure upto 20 V. In order to increase its measuring range to 30 V, the required modification is to ________.",
+   "options": [
+    "connect resistor of $\\dfrac{x}{2}\\ \\Omega$, in series with voltmeter.",
+    "connect resistor of $\\dfrac{x}{2}\\ \\Omega$, in parallel to voltmeter.",
+    "connect a resistor of $x\\ \\Omega$ in series with voltmeter.",
+    "connect resistor of $2x\\ \\Omega$ in parallel to voltmeter."
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "connect resistor of $\\dfrac{x}{2}\\ \\Omega$, in series with voltmeter."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What stays fixed.** A voltmeter is a galvanometer that deflects fully at one particular *current* through its coil. That full-scale current cannot be changed, so whatever we attach must be arranged so that 30 V across the new instrument still sends exactly the same current through the coil.\n\nAt present 20 V across the resistance $x$ gives full scale:\n\n$$I_g = \\frac{20}{x}$$\n\n**Series or parallel?** To read a *larger* voltage the instrument must take a smaller share of it, so extra resistance has to be put **in series**, dropping the surplus. A resistor in parallel would draw current away from the coil without changing the voltage across it, which is how an *ammeter* range is extended, not a voltmeter's.\n\n**Find the series resistor.** With $R$ in series, 30 V across the pair must give the same $I_g$:\n\n$$I_g = \\frac{30}{x + R} = \\frac{20}{x}$$\n\n$$20(x + R) = 30x \\;\\Longrightarrow\\; 20R = 10x \\;\\Longrightarrow\\; R = \\frac{x}{2}$$\n\nSo a resistor of $x/2\\ \\Omega$ must be connected in series with the voltmeter. In general $R = x\\left(\\dfrac{V_2}{V_1} - 1\\right)$, which here is $x(1.5 - 1) = x/2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q38",
@@ -1384,22 +1389,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.networks-and-kirchhoffs-laws",
+   "pattern_id": "identical-branches-in-parallel-feeding-a-resistor",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The voltage and the current between points $A$ and $B$ shown in the circuit are ________.\n\n(All five branches run between the same two nodes $A$ and $B$. Four of them contain cells totalling 27 V in series with a 3 $\\Omega$ resistor, all driving current the same way; the fifth contains only two 3 $\\Omega$ resistors.)",
+   "options": [
+    "24 V, 12 A",
+    "24 V, 4 A",
+    "18 V, 12 A",
+    "27 V, 4 A"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "24 V, 4 A"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Sort the branches.** Everything here is connected between the same two nodes $A$ and $B$, so the five branches are simply in parallel.\n\n- Three branches each hold a single 27 V cell in series with 3 $\\Omega$.\n- One branch holds 14 V and 13 V in series, i.e. $14 + 13 = 27$ V, again with 3 $\\Omega$.\n- The last branch holds $3 + 3 = 6\\ \\Omega$ and no cell at all.\n\nSo there are **four identical sources** of 27 V and 3 $\\Omega$, all driving current the same way, and one 6 $\\Omega$ resistor across them.\n\n**Collapse the four sources.** Identical cells in parallel keep the same emf but share the internal resistance:\n\n$$\\varepsilon_{\\text{eq}} = 27\\ \\mathrm{V}, \\qquad r_{\\text{eq}} = \\frac{3}{4} = 0.75\\ \\Omega$$\n\nThe emf does **not** become $4 \\times 27$ — that is the series result. (A check: Millman's theorem gives $\\varepsilon_{\\text{eq}} = \\dfrac{4 \\times (27/3)}{4 \\times (1/3)} = 27$ V and $r_{\\text{eq}} = \\dfrac{1}{4/3} = 0.75\\ \\Omega$, the same.)\n\n**Load the source with the 6 $\\Omega$ branch.**\n\n$$V_{AB} = \\varepsilon_{\\text{eq}} \\times \\frac{6}{6 + 0.75} = 27 \\times \\frac{6}{6.75} = 24\\ \\mathrm{V}$$\n\n$$I = \\frac{V_{AB}}{6} = \\frac{24}{6} = 4\\ \\mathrm{A}$$\n\nSo 24 V and 4 A. (Each of the four cells supplies $(27-24)/3 = 1$ A, and the four together deliver the 4 A that flows through the resistive branch — a useful consistency check.)",
+   "svg": "<svg viewBox=\"0 0 370 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Five branches connected in parallel between node A on the left rail and node B on the right rail. The first, second and fifth branches each carry a 27 volt cell and a 3 ohm resistor; the third carries a 14 volt and a 13 volt cell in series with a 3 ohm resistor; the fourth carries two 3 ohm resistors and no cell.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Five branches connected in parallel between node A on the left rail and node B on the right rail. The first, second and fifth branches each carry a 27 volt cell and a 3 ohm resistor; the third carries a 14 volt and a 13 volt cell in series with a 3 ohm resistor; the fourth carries two 3 ohm resistors and no cell.</title><path d=\"M 40 50 L 40 230\"/><path d=\"M 330 50 L 330 230\"/><path d=\"M 40 50 L 75 50\"/><path d=\"M 115 50 L 210 50\"/><path d=\"M 250 50 L 330 50\"/><path d=\"M 40 95 L 75 95\"/><path d=\"M 115 95 L 210 95\"/><path d=\"M 250 95 L 330 95\"/><path d=\"M 40 140 L 60 140\"/><path d=\"M 100 140 L 110 140\"/><path d=\"M 150 140 L 220 140\"/><path d=\"M 260 140 L 330 140\"/><path d=\"M 40 185 L 120 185\"/><path d=\"M 160 185 L 220 185\"/><path d=\"M 260 185 L 330 185\"/><path d=\"M 40 230 L 75 230\"/><path d=\"M 115 230 L 210 230\"/><path d=\"M 250 230 L 330 230\"/><g transform=\"translate(95,50) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"95\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">27 V</text><g transform=\"translate(230,50) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"230\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><g transform=\"translate(95,95) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"95\" y=\"77\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">27 V</text><g transform=\"translate(230,95) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"230\" y=\"77\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><g transform=\"translate(80,140) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"80\" y=\"122\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">14 V</text><g transform=\"translate(130,140) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"130\" y=\"122\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">13 V</text><g transform=\"translate(240,140) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"240\" y=\"122\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><g transform=\"translate(140,185) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"140\" y=\"167\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><g transform=\"translate(240,185) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"240\" y=\"167\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><g transform=\"translate(95,230) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"95\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">27 V</text><g transform=\"translate(230,230) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"230\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><circle cx=\"40\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"40\" cy=\"95\" r=\"3\" fill=\"currentColor\"/><circle cx=\"40\" cy=\"140\" r=\"3\" fill=\"currentColor\"/><circle cx=\"40\" cy=\"185\" r=\"3\" fill=\"currentColor\"/><circle cx=\"40\" cy=\"230\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"95\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"140\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"185\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"230\" r=\"3\" fill=\"currentColor\"/><text x=\"28\" y=\"230\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"342\" y=\"230\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q44",

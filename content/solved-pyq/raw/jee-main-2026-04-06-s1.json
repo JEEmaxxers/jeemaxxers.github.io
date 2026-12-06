@@ -1482,11 +1482,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.networks-and-kirchhoffs-laws",
+   "pattern_id": "heat-in-one-branch-of-a-two-loop-circuit",
    "format": "numerical",
-   "question": "",
+   "question": "Refer to the circuit diagram given below. The heat generated across the 6 $\\Omega$ resistance in 100 seconds is $\\dfrac{\\alpha}{100}$ J. The value of $\\alpha$ is ________. (Nearest integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1494,10 +1494,10 @@
     "text": "3477"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Read the circuit.** The 2 V cell drives current up the left side and through the 3 $\\Omega$ resistor to node $M$. From $M$ two branches run in parallel to node $N$: the 4 $\\Omega$ resistor on its own, and the 6 $\\Omega$ resistor in series with a 3 V cell whose positive plate faces $M$, so this cell **opposes** going from $M$ to $N$.\n\nLet $U = V_M - V_N$ and let $I$ be the current arriving at $M$ through the 3 $\\Omega$.\n\n**The two parallel branches.**\n\n$$I_4 = \\frac{U}{4}$$\n\nFor the upper branch, walking from $M$ to $N$ we lose $6I_6$ in the resistor and a further 3 V at the cell:\n\n$$V_M - 6I_6 - 3 = V_N \\;\\Longrightarrow\\; I_6 = \\frac{U - 3}{6}$$\n\n**Kirchhoff round the main loop.** The 2 V cell drives $I$ through the 3 $\\Omega$ and then through the parallel section:\n\n$$2 = 3I + U, \\qquad I = I_4 + I_6 = \\frac{U}{4} + \\frac{U-3}{6} = \\frac{5U - 6}{12}$$\n\nSubstituting,\n\n$$2 = \\frac{3(5U-6)}{12} + U = \\frac{5U-6}{4} + U = \\frac{9U - 6}{4}$$\n\n$$8 = 9U - 6 \\;\\Longrightarrow\\; U = \\frac{14}{9}\\ \\mathrm{V}$$\n\n**Current in the 6 $\\Omega$.**\n\n$$I_6 = \\frac{\\tfrac{14}{9} - 3}{6} = \\frac{-\\tfrac{13}{9}}{6} = -\\frac{13}{54}\\ \\mathrm{A}$$\n\nThe minus sign means the 3 V cell is winning in that branch and pushing current from $N$ to $M$ — but only the magnitude matters for heating.\n\n**Heat in 100 s.**\n\n$$Q = I_6^2 R t = \\left(\\frac{13}{54}\\right)^2 \\times 6 \\times 100 = \\frac{169}{2916} \\times 600 = 34.774\\ \\mathrm{J}$$\n\nSince $Q = \\alpha/100$,\n\n$$\\alpha = 3477.4 \\approx 3477$$",
+   "svg": "<svg viewBox=\"0 0 380 278\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 2 volt cell in the bottom wire drives current up the left side through a 3 ohm resistor to node M. From M two branches run in parallel to node N: the upper one carries a 6 ohm resistor and a 3 volt cell opposing the first, the lower one a 4 ohm resistor. N connects back down the right side to the cell.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 2 volt cell in the bottom wire drives current up the left side through a 3 ohm resistor to node M. From M two branches run in parallel to node N: the upper one carries a 6 ohm resistor and a 3 volt cell opposing the first, the lower one a 4 ohm resistor. N connects back down the right side to the cell.</title><path d=\"M 50 130 L 50 230\"/><path d=\"M 50 230 L 110 230\"/><path d=\"M 154 230 L 330 230\"/><path d=\"M 330 130 L 330 230\"/><path d=\"M 50 130 L 85 130\"/><path d=\"M 125 130 L 170 130\"/><path d=\"M 170 130 L 228 130\"/><path d=\"M 272 130 L 330 130\"/><path d=\"M 170 130 L 170 70 L 205 70\"/><path d=\"M 255 70 L 270 70\"/><path d=\"M 314 70 L 330 70 L 330 130\"/><g transform=\"translate(105,130) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"105\" y=\"112\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 Ω</text><g transform=\"translate(250,130) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"250\" y=\"150\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(230,70) rotate(0)\"><path d=\"M -25 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 25 0\"/></g><text x=\"230\" y=\"52\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 Ω</text><g transform=\"translate(292,70) rotate(0)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"292\" y=\"52\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 V</text><g transform=\"translate(132,230) rotate(0)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"132\" y=\"252\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 V</text><circle cx=\"170\" cy=\"130\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"130\" r=\"3\" fill=\"currentColor\"/><text x=\"164\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"340\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">N</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q47",

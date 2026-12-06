@@ -1,0 +1,94 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.current-electricity",
+ "chapterSlug": "current-electricity",
+ "chapterFullSlug": "phy-current-electricity",
+ "chapterName": "Current Electricity",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+ "subtopicSlug": "cells-emf-and-internal-resistance",
+ "subtopicName": "Cells, emf and internal resistance",
+ "patterns": [
+  {
+   "id": "internal-resistance-from-two-loads",
+   "name": "Internal resistance from two external resistances",
+   "approach_note": "Write $\\varepsilon = I(R+r)$ for each measurement. The emf is the same both times, so equating the two expressions leaves one equation in $r$ alone.",
+   "count": 1
+  },
+  {
+   "id": "cells-in-parallel-with-one-reversed",
+   "name": "Two unequal cells in parallel, one of them reversed",
+   "approach_note": "Replace the pair by a single cell: $\\varepsilon_{\\text{eq}} = (\\varepsilon_1 r_2 + \\varepsilon_2 r_1)/(r_1+r_2)$ and $r_{\\text{eq}} = r_1 r_2/(r_1+r_2)$. Reversing a cell only flips the sign of its $\\varepsilon$ in the numerator — $r_{\\text{eq}}$ is untouched.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s2-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+   "pattern_id": "internal-resistance-from-two-loads",
+   "format": "numerical",
+   "question": "When an external resistance of 5 $\\Omega$ is connected across the terminals of a cell, a current of 0.25 A flows through it. When the 5 $\\Omega$ resistor is replaced by a 2 $\\Omega$ resistor, a current of 0.5 A flows through it. The internal resistance of the cell is ________ $\\Omega$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "For a cell of emf $\\varepsilon$ and internal resistance $r$ driving an external resistance $R$,\n\n$$\\varepsilon = I(R + r)$$\n\nThe cell is the same in both experiments, so $\\varepsilon$ is the same number both times.\n\n**First measurement:**\n$$\\varepsilon = 0.25(5 + r)$$\n\n**Second measurement:**\n$$\\varepsilon = 0.5(2 + r)$$\n\n**Equate them:**\n$$0.25(5+r) = 0.5(2+r)$$\n$$1.25 + 0.25r = 1 + 0.5r$$\n$$0.25 = 0.25r \\;\\Longrightarrow\\; r = 1\\ \\Omega$$\n\n**Check.** With $r = 1\\ \\Omega$, the emf is $0.25 \\times 6 = 1.5$ V from the first reading and $0.5 \\times 3 = 1.5$ V from the second — consistent.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+   "pattern_id": "cells-in-parallel-with-one-reversed",
+   "format": "numerical",
+   "question": "Two cells of emfs 1 V and 2 V and internal resistances 2 $\\Omega$ and 1 $\\Omega$ respectively, connected in parallel, gave a current of 1 A through an external resistance. If the polarity of one cell is reversed, then the value of the current through the external resistance will be $\\dfrac{\\alpha}{5}$ A. The value of $\\alpha$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Replace the pair by one cell.** For two cells in parallel, both driving the same way,\n\n$$\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2}, \\qquad r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2}$$\n\nWith $\\varepsilon_1 = 1$ V, $r_1 = 2\\ \\Omega$, $\\varepsilon_2 = 2$ V, $r_2 = 1\\ \\Omega$:\n\n$$\\varepsilon_{\\text{eq}} = \\frac{(1)(1) + (2)(2)}{3} = \\frac{5}{3}\\ \\mathrm{V}, \\qquad r_{\\text{eq}} = \\frac{2 \\times 1}{3} = \\frac{2}{3}\\ \\Omega$$\n\n**Find the external resistance from the given current.**\n\n$$I = \\frac{\\varepsilon_{\\text{eq}}}{r_{\\text{eq}} + R} = 1 \\;\\Longrightarrow\\; \\frac{5/3}{2/3 + R} = 1 \\;\\Longrightarrow\\; \\frac{5}{3} = \\frac{2}{3} + R \\;\\Longrightarrow\\; R = 1\\ \\Omega$$\n\n**Reverse one cell.** Reversing a cell flips the sign of its emf in the numerator; the internal resistances are unchanged, so $r_{\\text{eq}}$ stays at $2/3\\ \\Omega$. Reversing the 1 V cell:\n\n$$\\varepsilon_{\\text{eq}}' = \\frac{(-1)(1) + (2)(2)}{3} = \\frac{3}{3} = 1\\ \\mathrm{V}$$\n\n$$I' = \\frac{1}{\\tfrac23 + 1} = \\frac{1}{\\tfrac53} = \\frac{3}{5}\\ \\mathrm{A}$$\n\nSince $I' = \\alpha/5$,\n\n$$\\alpha = 3$$\n\n(Reversing the 2 V cell instead gives $\\varepsilon_{\\text{eq}}' = (1 - 4)/3 = -1$ V, i.e. the same $3/5$ A flowing the other way, so $\\alpha = 3$ either way.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

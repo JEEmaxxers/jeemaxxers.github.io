@@ -1579,11 +1579,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+   "pattern_id": "internal-resistance-from-two-loads",
    "format": "numerical",
-   "question": "",
+   "question": "When an external resistance of 5 $\\Omega$ is connected across the terminals of a cell, a current of 0.25 A flows through it. When the 5 $\\Omega$ resistor is replaced by a 2 $\\Omega$ resistor, a current of 0.5 A flows through it. The internal resistance of the cell is ________ $\\Omega$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1591,10 +1591,10 @@
     "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "For a cell of emf $\\varepsilon$ and internal resistance $r$ driving an external resistance $R$,\n\n$$\\varepsilon = I(R + r)$$\n\nThe cell is the same in both experiments, so $\\varepsilon$ is the same number both times.\n\n**First measurement:**\n$$\\varepsilon = 0.25(5 + r)$$\n\n**Second measurement:**\n$$\\varepsilon = 0.5(2 + r)$$\n\n**Equate them:**\n$$0.25(5+r) = 0.5(2+r)$$\n$$1.25 + 0.25r = 1 + 0.5r$$\n$$0.25 = 0.25r \\;\\Longrightarrow\\; r = 1\\ \\Omega$$\n\n**Check.** With $r = 1\\ \\Omega$, the emf is $0.25 \\times 6 = 1.5$ V from the first reading and $0.5 \\times 3 = 1.5$ V from the second — consistent.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q50",

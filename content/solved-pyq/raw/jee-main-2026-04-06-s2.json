@@ -1545,11 +1545,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.meters-and-instruments",
+   "pattern_id": "galvanometer-resistance-from-shunt-and-series-data",
    "format": "numerical",
-   "question": "",
+   "question": "A moving coil galvanometer when shunted with a 2 $\\Omega$ resistance gives a full scale deflection for a current of 500 mA. When a resistance of 470 $\\Omega$ is connected in series it gives a full scale deflection for 10 V potential applied on it. The value of resistance of the galvanometer coil is ________ $\\Omega$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1557,10 +1557,10 @@
     "text": "50"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Call the coil's resistance $R_g$ and the current that gives full-scale deflection $I_g$. Both arrangements produce full-scale deflection, so the **same** $I_g$ flows through the coil in each.\n\n**Arrangement 1 — shunted ammeter.** The 2 $\\Omega$ shunt is in parallel with the coil, and the total current is $0.5$ A. The two parallel paths carry the same potential difference:\n\n$$I_g R_g = (0.5 - I_g) \\times 2$$\n$$I_g R_g = 1 - 2I_g \\;\\Longrightarrow\\; I_g (R_g + 2) = 1 \\;\\Longrightarrow\\; I_g = \\frac{1}{R_g + 2}$$\n\n**Arrangement 2 — series voltmeter.** Now 470 $\\Omega$ is in series and 10 V is across the pair:\n\n$$I_g = \\frac{10}{470 + R_g}$$\n\n**Eliminate $I_g$.**\n\n$$\\frac{1}{R_g + 2} = \\frac{10}{470 + R_g}$$\n$$470 + R_g = 10R_g + 20$$\n$$450 = 9R_g \\;\\Longrightarrow\\; R_g = 50\\ \\Omega$$\n\n**Check.** $I_g = 1/52 \\approx 19.2$ mA from the first relation, and $10/520 \\approx 19.2$ mA from the second — consistent.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q49",
@@ -1574,11 +1574,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+   "pattern_id": "cells-in-parallel-with-one-reversed",
    "format": "numerical",
-   "question": "",
+   "question": "Two cells of emfs 1 V and 2 V and internal resistances 2 $\\Omega$ and 1 $\\Omega$ respectively, connected in parallel, gave a current of 1 A through an external resistance. If the polarity of one cell is reversed, then the value of the current through the external resistance will be $\\dfrac{\\alpha}{5}$ A. The value of $\\alpha$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1586,10 +1586,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Replace the pair by one cell.** For two cells in parallel, both driving the same way,\n\n$$\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2}, \\qquad r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2}$$\n\nWith $\\varepsilon_1 = 1$ V, $r_1 = 2\\ \\Omega$, $\\varepsilon_2 = 2$ V, $r_2 = 1\\ \\Omega$:\n\n$$\\varepsilon_{\\text{eq}} = \\frac{(1)(1) + (2)(2)}{3} = \\frac{5}{3}\\ \\mathrm{V}, \\qquad r_{\\text{eq}} = \\frac{2 \\times 1}{3} = \\frac{2}{3}\\ \\Omega$$\n\n**Find the external resistance from the given current.**\n\n$$I = \\frac{\\varepsilon_{\\text{eq}}}{r_{\\text{eq}} + R} = 1 \\;\\Longrightarrow\\; \\frac{5/3}{2/3 + R} = 1 \\;\\Longrightarrow\\; \\frac{5}{3} = \\frac{2}{3} + R \\;\\Longrightarrow\\; R = 1\\ \\Omega$$\n\n**Reverse one cell.** Reversing a cell flips the sign of its emf in the numerator; the internal resistances are unchanged, so $r_{\\text{eq}}$ stays at $2/3\\ \\Omega$. Reversing the 1 V cell:\n\n$$\\varepsilon_{\\text{eq}}' = \\frac{(-1)(1) + (2)(2)}{3} = \\frac{3}{3} = 1\\ \\mathrm{V}$$\n\n$$I' = \\frac{1}{\\tfrac23 + 1} = \\frac{1}{\\tfrac53} = \\frac{3}{5}\\ \\mathrm{A}$$\n\nSince $I' = \\alpha/5$,\n\n$$\\alpha = 3$$\n\n(Reversing the 2 V cell instead gives $\\varepsilon_{\\text{eq}}' = (1 - 4)/3 = -1$ V, i.e. the same $3/5$ A flowing the other way, so $\\alpha = 3$ either way.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q50",
