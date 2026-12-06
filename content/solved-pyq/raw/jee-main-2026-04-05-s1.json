@@ -1453,22 +1453,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.ac",
    "chapter_name": "Alternating Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ac.series-lcr-impedance",
+   "pattern_id": "current-change-when-the-frequency-changes",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An a.c. source of angular frequency $\\omega$ is connected across a resistor $R$ and a capacitor $C$ in series. The current is observed as $I$. Now the frequency of the source is changed to $\\omega/4$, (keeping the voltage unchanged) the current is found to be $I/3$. The ratio of resistance to reactance at frequency $\\omega$ is",
+   "options": [
+    "$\\sqrt{\\dfrac{6}{7}}$",
+    "$\\sqrt{\\dfrac{3}{5}}$",
+    "$\\sqrt{\\dfrac{7}{8}}$",
+    "$\\sqrt{\\dfrac{3}{4}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\sqrt{\\dfrac{7}{8}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Let $X = \\dfrac{1}{\\omega C}$ be the capacitive reactance at the original frequency.\n\n**At frequency $\\omega$:**\n\n$$I = \\frac{V}{\\sqrt{R^2 + X^2}}$$\n\n**At frequency $\\omega/4$:** the capacitive reactance is inversely proportional to frequency, so it becomes $4X$:\n\n$$\\frac{I}{3} = \\frac{V}{\\sqrt{R^2 + (4X)^2}} = \\frac{V}{\\sqrt{R^2 + 16X^2}}$$\n\n**Divide the two.** The voltage cancels:\n\n$$3 = \\frac{\\sqrt{R^2 + 16X^2}}{\\sqrt{R^2 + X^2}}$$\n\nSquare both sides:\n\n$$9\\left(R^2 + X^2\\right) = R^2 + 16X^2$$\n\n$$9R^2 + 9X^2 = R^2 + 16X^2 \\;\\Longrightarrow\\; 8R^2 = 7X^2$$\n\n$$\\frac{R^2}{X^2} = \\frac{7}{8} \\;\\Longrightarrow\\; \\frac{R}{X} = \\sqrt{\\frac{7}{8}}$$\n\nSo the ratio of resistance to reactance at frequency $\\omega$ is $\\sqrt{7/8}$, the third option.\n\n*Sanity check:* $\\sqrt{7/8} \\approx 0.935$, so $R$ and $X$ are comparable. Lowering the frequency fourfold then raises the reactance to $4X \\approx 4.3R$, which dominates the impedance and cuts the current to about a third - consistent with what the question states.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q45",

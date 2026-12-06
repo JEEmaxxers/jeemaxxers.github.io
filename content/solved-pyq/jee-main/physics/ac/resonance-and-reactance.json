@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ac",
+ "chapterSlug": "ac",
+ "chapterFullSlug": "phy-ac",
+ "chapterName": "Alternating Current",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.ac.resonance-and-reactance",
+ "subtopicSlug": "resonance-and-reactance",
+ "subtopicName": "Reactance and resonance",
+ "patterns": [
+  {
+   "id": "reactance-at-the-resonant-frequency",
+   "name": "Reactance at the resonant frequency",
+   "approach_note": "At resonance $X_L = X_C$, so find $\\omega_0 = 1/\\sqrt{LC}$ first and then evaluate either reactance. Computing both is a free check that they really do come out equal.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s2-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.ac",
+   "chapter_name": "Alternating Current",
+   "subtopic": "phy.ac.resonance-and-reactance",
+   "pattern_id": "reactance-at-the-resonant-frequency",
+   "format": "numerical",
+   "question": "A series LCR circuit with $R = 20\\ \\Omega$, $L = 1.6\\ \\mathrm{H}$ and $C = 40\\ \\mu\\mathrm{F}$ is connected to a variable frequency a.c. source. The inductive reactance at resonant frequency is ________ $\\Omega$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 200,
+    "text": "200"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - the resonant frequency.** At resonance the two reactances are equal:\n\n$$\\omega_0 L = \\frac{1}{\\omega_0 C} \\;\\Longrightarrow\\; \\omega_0 = \\frac{1}{\\sqrt{LC}}$$\n\nWith $L = 1.6\\ \\mathrm{H}$ and $C = 40\\ \\mu\\mathrm{F} = 40\\times10^{-6}\\ \\mathrm{F}$:\n\n$$LC = (1.6)\\left(40\\times10^{-6}\\right) = 64\\times10^{-6}$$\n\n$$\\sqrt{LC} = 8\\times10^{-3}\\ \\mathrm{s} \\;\\Longrightarrow\\; \\omega_0 = \\frac{1}{8\\times10^{-3}} = 125\\ \\mathrm{rad/s}$$\n\n**Step 2 - the inductive reactance there.**\n\n$$X_L = \\omega_0 L = (125)(1.6) = 200\\ \\Omega$$\n\n**Check with the capacitor.**\n\n$$X_C = \\frac{1}{\\omega_0 C} = \\frac{1}{(125)\\left(40\\times10^{-6}\\right)} = \\frac{1}{5\\times10^{-3}} = 200\\ \\Omega \\ \\checkmark$$\n\nThe two are equal, as they must be at resonance, so the inductive reactance is $\\mathbf{200\\ \\Omega}$.\n\n*Note:* $R$ plays no part in locating the resonance or in the value of $X_L$ there - it only controls how sharp the resonance peak is.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

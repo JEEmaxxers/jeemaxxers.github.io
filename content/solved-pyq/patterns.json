@@ -1867,6 +1867,35 @@
    "approach_note": "Collect both terms over the common vector: $m(\\vec a\\times\\vec b)+n(\\vec b\\times\\vec c)=\\vec 0$ becomes $\\vec b\\times(n\\vec c-m\\vec a)=\\vec 0$, so $n\\vec c-m\\vec a$ is parallel to $\\vec b$. That gives $\\vec c$ with one free scalar, which the dot condition then pins down."
   }
  ],
+ "phy.ac.resonance-and-reactance": [
+  {
+   "id": "reactance-at-the-resonant-frequency",
+   "name": "Reactance at the resonant frequency",
+   "approach_note": "At resonance $X_L = X_C$, so find $\\omega_0 = 1/\\sqrt{LC}$ first and then evaluate either reactance. Computing both is a free check that they really do come out equal."
+  }
+ ],
+ "phy.ac.series-lcr-impedance": [
+  {
+   "id": "power-factor-from-r-and-the-reactances",
+   "name": "Power factor straight from R and the reactances",
+   "approach_note": "Combine the reactances first - they oppose each other, so what matters is $X_L - X_C$ - then $Z = \\sqrt{R^2 + (X_L-X_C)^2}$ and $\\cos\\phi = R/Z$. The sign of $X_L - X_C$ tells you whether the circuit leads or lags, but not the power factor."
+  },
+  {
+   "id": "reactance-difference-from-a-given-power-factor",
+   "name": "Reactance difference from a given power factor",
+   "approach_note": "Run the power-factor formula backwards: $\\cos\\phi = R/Z$ gives $Z$, and then $|X_L - X_C| = \\sqrt{Z^2 - R^2}$. The quoted $L$, $C$ and frequency are not needed once the power factor is given."
+  },
+  {
+   "id": "two-switch-settings-and-two-phase-angles",
+   "name": "Two switch settings giving two phase angles",
+   "approach_note": "Work out which elements each switch shorts out, then write $\\tan\\phi = (X_L - X_C)/R$ once for each configuration. The combination the question asks for is usually arranged so that the unknown $R$ cancels between the two equations."
+  },
+  {
+   "id": "current-change-when-the-frequency-changes",
+   "name": "How the current changes when the frequency changes",
+   "approach_note": "Write $I = V/\\sqrt{R^2 + X^2}$ at both frequencies, remembering that $X_C$ scales as $1/\\omega$ while $X_L$ scales as $\\omega$. Dividing the two expressions leaves a single equation in the ratio $R/X$."
+  }
+ ],
  "phy.atoms-nuclei.bohr-model": [
   {
    "id": "quantised-quantity-to-n",

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 638,
+   "count": 643,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 208,
+     "count": 213,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1231,6 +1231,56 @@
             {
              "id": "galvanometer-resistance-from-shunt-and-series-data",
              "name": "Galvanometer resistance from a shunt and a series measurement",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.ac",
+         "slug": "ac",
+         "fullSlug": "phy-ac",
+         "name": "Alternating Current",
+         "count": 5,
+         "subtopics": [
+          {
+           "id": "phy.ac.series-lcr-impedance",
+           "slug": "series-lcr-impedance",
+           "name": "Series LCR: impedance, phase angle and power factor",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "power-factor-from-r-and-the-reactances",
+             "name": "Power factor straight from R and the reactances",
+             "count": 1
+            },
+            {
+             "id": "reactance-difference-from-a-given-power-factor",
+             "name": "Reactance difference from a given power factor",
+             "count": 1
+            },
+            {
+             "id": "two-switch-settings-and-two-phase-angles",
+             "name": "Two switch settings giving two phase angles",
+             "count": 1
+            },
+            {
+             "id": "current-change-when-the-frequency-changes",
+             "name": "How the current changes when the frequency changes",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ac.resonance-and-reactance",
+           "slug": "resonance-and-reactance",
+           "name": "Reactance and resonance",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "reactance-at-the-resonant-frequency",
+             "name": "Reactance at the resonant frequency",
              "count": 1
             }
            ]
@@ -4780,10 +4830,10 @@
   }
  },
  "totals": {
-  "published": 638,
+  "published": 643,
   "held": 6,
-  "notTranscribed": 31,
-  "subtopics": 205,
-  "patterns": 500
+  "notTranscribed": 26,
+  "subtopics": 207,
+  "patterns": 505
  }
 }

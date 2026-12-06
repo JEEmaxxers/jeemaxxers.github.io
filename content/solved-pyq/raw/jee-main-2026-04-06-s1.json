@@ -1483,22 +1483,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.ac",
    "chapter_name": "Alternating Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ac.series-lcr-impedance",
+   "pattern_id": "power-factor-from-r-and-the-reactances",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A LCR series circuit driven with $E_{rms} = 90\\ \\mathrm{V}$ at frequency $f_d = 30\\ \\mathrm{Hz}$ has resistance $R = 80\\ \\Omega$, an inductance with inductive reactance $X_L = 20.0\\ \\Omega$ and capacitance with capacitive reactance $X_C = 80.0\\ \\Omega$. The power factor of the circuit is ________.",
+   "options": [
+    "0.8",
+    "0.64",
+    "0.9",
+    "0.5"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "0.8"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - net reactance.** The inductor and the capacitor pull the phase in opposite directions, so only their difference counts:\n\n$$X = X_L - X_C = 20.0 - 80.0 = -60.0\\ \\Omega$$\n\nThe negative sign says the circuit is capacitive - the current leads the voltage - but the magnitude $60\\ \\Omega$ is what enters the impedance.\n\n**Step 2 - impedance.**\n\n$$Z = \\sqrt{R^2 + \\left(X_L - X_C\\right)^2} = \\sqrt{(80)^2 + (60)^2} = \\sqrt{6400 + 3600} = \\sqrt{10000} = 100\\ \\Omega$$\n\n**Step 3 - power factor.**\n\n$$\\cos\\phi = \\frac{R}{Z} = \\frac{80}{100} = 0.8$$\n\nSo the power factor is $0.8$, the first option.\n\n*Two remarks.* The power factor is always positive, whichever reactance dominates - it measures how much of the apparent power is actually dissipated, not whether the current leads or lags. And neither $E_{rms}$ nor $f_d$ is needed here: the reactances have already been given at the working frequency.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q46",
