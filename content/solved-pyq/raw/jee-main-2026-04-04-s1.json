@@ -890,22 +890,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "sliding-time-ratio-on-a-rough-incline",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The time taken by a block of mass $m$ to slide down from the highest point to the lowest point on a rough inclined plane is 50 % more compared to the time taken by the same block on an identical smooth inclined plane. Both inclined planes are at $45^\\circ$ with the horizontal. The coefficient of kinetic friction between the rough inclined surface and the block is ________.",
+   "options": [
+    "3/4",
+    "2/3",
+    "5/9",
+    "4/9"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "5/9"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Accelerations.** On a smooth incline of angle $\\theta$ only the component of gravity acts along the slope:\n\n$$a_{\\text{smooth}} = g\\sin\\theta$$\n\nOn a rough incline kinetic friction $\\mu N = \\mu mg\\cos\\theta$ opposes the motion:\n\n$$a_{\\text{rough}} = g(\\sin\\theta - \\mu\\cos\\theta)$$\n\n**Times.** Both blocks start from rest and cover the same slope length $L$, so $L = \\tfrac12 a t^2$ and\n\n$$t = \\sqrt{\\frac{2L}{a}} \\;\\Longrightarrow\\; t \\propto \\frac{1}{\\sqrt{a}}$$\n\nThe rough time is 50 % more, i.e. $t_{\\text{rough}} = 1.5\\, t_{\\text{smooth}}$, so\n\n$$\\frac{t_{\\text{rough}}}{t_{\\text{smooth}}} = \\sqrt{\\frac{a_{\\text{smooth}}}{a_{\\text{rough}}}} = 1.5 \\;\\Longrightarrow\\; \\frac{a_{\\text{smooth}}}{a_{\\text{rough}}} = 2.25 = \\frac{9}{4}$$\n\n**Solve.** With $\\theta = 45^\\circ$ the sine and cosine are equal and cancel:\n\n$$\\frac{g\\sin 45^\\circ}{g(\\sin 45^\\circ - \\mu\\cos 45^\\circ)} = \\frac{1}{1-\\mu} = \\frac{9}{4}$$\n\n$$1 - \\mu = \\frac{4}{9} \\;\\Longrightarrow\\; \\mu = \\frac{5}{9}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q29",

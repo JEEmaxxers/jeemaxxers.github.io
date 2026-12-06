@@ -928,22 +928,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.connected-bodies-and-pulleys",
+   "pattern_id": "tension-ratio-in-a-stacked-atwood-machine",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Three masses $m_1 = 4$ kg, $m_2 = 4$ kg and $m_3 = 6$ kg are suspended from a fixed smooth frictionless pulley as shown in the figure below. The value of $T_1/T_2$ is ________.\n\n(take $g = 10$ m/s$^2$)",
+   "options": [
+    "5/3",
+    "2/3",
+    "3/5",
+    "2/5"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "5/3"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Which way does it move?** The left-hand string carries 4 kg. The right-hand string carries $m_2$ together with $m_3$ hanging below it, i.e. $4 + 6 = 10$ kg. The right side is heavier, so the right side descends and $m_1$ rises.\n\n**Common acceleration.** The string is inextensible, so all three masses share the same magnitude of acceleration. Taking the whole system,\n\n$$a = \\frac{(m_2+m_3)g - m_1 g}{m_1+m_2+m_3} = \\frac{(10-4)(10)}{14} = \\frac{60}{14} = \\frac{30}{7}\\ \\mathrm{m\\,s^{-2}}$$\n\n**$T_1$ — from the rising block.** For $m_1$, moving up with acceleration $a$:\n\n$$T_1 - m_1 g = m_1 a \\;\\Longrightarrow\\; T_1 = m_1(g + a) = 4\\left(10 + \\tfrac{30}{7}\\right) = 4 \\times \\frac{100}{7} = \\frac{400}{7}\\ \\mathrm{N}$$\n\n**$T_2$ — from the lowest block.** The lower string has only $m_3$ below it. For $m_3$, falling with acceleration $a$:\n\n$$m_3 g - T_2 = m_3 a \\;\\Longrightarrow\\; T_2 = m_3(g - a) = 6\\left(10 - \\tfrac{30}{7}\\right) = 6 \\times \\frac{40}{7} = \\frac{240}{7}\\ \\mathrm{N}$$\n\n**Ratio.**\n\n$$\\frac{T_1}{T_2} = \\frac{400/7}{240/7} = \\frac{400}{240} = \\frac{5}{3}$$",
+   "svg": "<svg viewBox=\"0 0 280 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pulley fixed to the ceiling. The string over it carries a 4 kg mass on the left under tension T one, and on the right a 4 kg mass under tension T one, from which a 6 kg mass hangs by a second string under tension T two.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A pulley fixed to the ceiling. The string over it carries a 4 kg mass on the left under tension T one, and on the right a 4 kg mass under tension T one, from which a 6 kg mass hangs by a second string under tension T two.</title><circle cx=\"120\" cy=\"80\" r=\"3\" fill=\"currentColor\"/><path d=\"M 40 22 H 200\"/><path d=\"M 46 22 L 38 12\"/><path d=\"M 62 22 L 54 12\"/><path d=\"M 78 22 L 70 12\"/><path d=\"M 94 22 L 86 12\"/><path d=\"M 110 22 L 102 12\"/><path d=\"M 126 22 L 118 12\"/><path d=\"M 142 22 L 134 12\"/><path d=\"M 158 22 L 150 12\"/><path d=\"M 174 22 L 166 12\"/><path d=\"M 190 22 L 182 12\"/><path d=\"M 120 22 V 44\"/><path d=\"M 84 80 A 36 36 0 1 0 156 80 A 36 36 0 1 0 84 80\"/><path d=\"M 84 80 V 158\"/><path d=\"M 156 80 V 158\"/><path d=\"M 60 158 H 108 V 186 H 60 Z\"/><path d=\"M 132 158 H 180 V 186 H 132 Z\"/><path d=\"M 156 186 V 226\"/><path d=\"M 132 226 H 180 V 254 H 132 Z\"/><text x=\"76\" y=\"122\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">T<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"164\" y=\"122\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">T<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"164\" y=\"208\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">T<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"84\" y=\"172\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">m<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"156\" y=\"172\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">m<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"156\" y=\"240\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">m<tspan font-size=\"10\" dy=\"3.38\">3</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"52\" y=\"172\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4 kg</text><text x=\"188\" y=\"172\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4 kg</text><text x=\"188\" y=\"240\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6 kg</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q30",
@@ -957,22 +962,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.connected-bodies-and-pulleys",
+   "pattern_id": "friction-inside-an-accelerating-frame",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A wedge $Y$ of mass 10 kg with all surfaces frictionless has its inclined surface making $37^\\circ$ with the horizontal. A block $X$ of mass 2 kg is placed at the highest point of the wedge and is at rest. At $t = 0$ the wedge $Y$ is pulled towards the right with a constant force $f$ of 24 N. Taking the block $X$ at rest at $t = 0$, the time taken by it to slide down 8.8 m on the slope, while $Y$ is on the move, is ________ s.\n\n(take $\\tan 37^\\circ = 3/4$ and $g = 10$ m/s$^2$)",
+   "options": [
+    "2",
+    "4",
+    "$\\sqrt{2}$",
+    ""
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Held — our independent solution does not reproduce the official answer. See the note below.",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD. Working in the wedge's frame and assuming the wedge accelerates at $A = f/(M+m) = 24/12 = 2$ m s$^{-2}$ gives a down-slope acceleration of $g\\sin 37^\\circ - A\\cos 37^\\circ = 6 - 1.6 = 4.4$ m s$^{-2}$ and hence $t = 2$ s, which is the official answer. But that assumption is not consistent with the problem: once the block slides on a frictionless wedge its horizontal acceleration is not the wedge's, so the pair does not move as a 12 kg body. Solving the wedge and block equations together (block: $0.6N = m(A + 0.8a_r)$ and $0.8N - mg = -0.6 m a_r$; wedge: $f - 0.6N = MA$) gives $a_r = 4.93$ m s$^{-2}$, $A = 1.34$ m s$^{-2}$, and $t = \\sqrt{2(8.8)/4.93} = 1.89$ s — which is not among the options. We have not published this question."
   },
   {
    "id": "jee-main-2026-04-05-s1-q31",

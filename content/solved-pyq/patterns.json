@@ -2047,6 +2047,47 @@
    "approach_note": "Decide first whose frame each stated speed belongs to — \"a person in car B throws a stone with speed $v$\" means $v$ is measured from B. Then convert everything to one frame, keeping consistent units, before subtracting."
   }
  ],
+ "phy.laws-of-motion.connected-bodies-and-pulleys": [
+  {
+   "id": "tension-ratio-in-a-stacked-atwood-machine",
+   "name": "Tension ratio when masses hang in a chain",
+   "approach_note": "Treat everything below the pulley on one side as a single mass to get the common acceleration, then go back to the individual blocks for the tensions. The lower string only ever has to accelerate the mass hanging below it."
+  },
+  {
+   "id": "atwood-impact-speed",
+   "name": "Speed at which a falling block of an Atwood machine lands",
+   "approach_note": "Find the common acceleration from the net driving weight over the total mass, then use $v^2 = 2as$ with $s$ the drop height. The block resting on the ground still counts in the total mass — the string lifts it."
+  },
+  {
+   "id": "friction-inside-an-accelerating-frame",
+   "name": "Blocks held stationary inside an accelerating body",
+   "approach_note": "Work in the accelerating frame and add a pseudo-force $ma$ opposite to the acceleration on every block. The block on the smooth top surface fixes the tension; the block on the vertical face then needs friction for the vertical balance and the normal force for the horizontal one."
+  }
+ ],
+ "phy.laws-of-motion.force-and-acceleration": [
+  {
+   "id": "position-after-a-constant-force",
+   "name": "Position reached under a constant vector force",
+   "approach_note": "Divide the force vector by the mass to get the acceleration vector, then apply $\\vec{s} = \\tfrac12 \\vec{a} t^2$ component by component. Watch the mass unit — grams against newtons."
+  }
+ ],
+ "phy.laws-of-motion.friction-and-circular-constraints": [
+  {
+   "id": "rotor-minimum-speed-and-friction",
+   "name": "Rotor: minimum spin speed that holds a body on the wall",
+   "approach_note": "At the minimum speed, static friction is at its limit and supports the full weight, while the wall's normal force supplies the whole centripetal force. Setting $\\mu N = mg$ with $N = m\\omega^2 r$ cancels the mass straight away."
+  },
+  {
+   "id": "sliding-time-ratio-on-a-rough-incline",
+   "name": "Ratio of sliding times, rough against smooth incline",
+   "approach_note": "Same distance from rest means $s = \\tfrac12 a t^2$, so $t \\propto 1/\\sqrt{a}$ and the time ratio squared is the inverse acceleration ratio. At $45^\\circ$ the $\\sin$ and $\\cos$ cancel and the relation collapses to $1/(1-\\mu)$."
+  },
+  {
+   "id": "pendulum-in-a-turning-vehicle",
+   "name": "Pendulum hanging in a vehicle on a circular turn",
+   "approach_note": "In the car's frame the bob hangs along the resultant of gravity and the outward pseudo-force, so $\\tan\\theta = a/g = v^2/rg$. Convert km/h to m/s first — that is where most of the marks are lost."
+  }
+ ],
  "phy.magnetic-effects.field-produced-by-currents": [
   {
    "id": "field-of-a-bent-wire-with-an-arc",

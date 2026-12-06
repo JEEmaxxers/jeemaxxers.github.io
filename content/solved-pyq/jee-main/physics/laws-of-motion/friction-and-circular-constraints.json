@@ -1,0 +1,172 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.laws-of-motion",
+ "chapterSlug": "laws-of-motion",
+ "chapterFullSlug": "phy-laws-of-motion",
+ "chapterName": "Laws of Motion & Friction",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+ "subtopicSlug": "friction-and-circular-constraints",
+ "subtopicName": "Friction, rotors and banked turns",
+ "patterns": [
+  {
+   "id": "rotor-minimum-speed-and-friction",
+   "name": "Rotor: minimum spin speed that holds a body on the wall",
+   "approach_note": "At the minimum speed, static friction is at its limit and supports the full weight, while the wall's normal force supplies the whole centripetal force. Setting $\\mu N = mg$ with $N = m\\omega^2 r$ cancels the mass straight away.",
+   "count": 1
+  },
+  {
+   "id": "sliding-time-ratio-on-a-rough-incline",
+   "name": "Ratio of sliding times, rough against smooth incline",
+   "approach_note": "Same distance from rest means $s = \\tfrac12 a t^2$, so $t \\propto 1/\\sqrt{a}$ and the time ratio squared is the inverse acceleration ratio. At $45^\\circ$ the $\\sin$ and $\\cos$ cancel and the relation collapses to $1/(1-\\mu)$.",
+   "count": 2
+  },
+  {
+   "id": "pendulum-in-a-turning-vehicle",
+   "name": "Pendulum hanging in a vehicle on a circular turn",
+   "approach_note": "In the car's frame the bob hangs along the resultant of gravity and the outward pseudo-force, so $\\tan\\theta = a/g = v^2/rg$. Convert km/h to m/s first — that is where most of the marks are lost.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q27",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "rotor-minimum-speed-and-friction",
+   "format": "single",
+   "question": "A 0.5 kg mass is in contact against the inner wall of a cylindrical drum of radius 4 m rotating about its vertical axis. The minimum rotational speed of the drum to enable the mass to remain stuck to the wall (without falling) is 5 rad/s. The coefficient of friction between the drum's inner wall surface and the mass is ________. (Take $g = 10$ m/s$^2$)",
+   "options": [
+    "0.1",
+    "0.5",
+    "0.7",
+    "0.3"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "0.1"
+   },
+   "answer_source": "official",
+   "solution": "This is the \"rotor\" or \"wall of death\" arrangement. Two forces act on the mass horizontally and vertically:\n\n- The wall pushes inwards with a normal force $N$. Nothing else points towards the axis, so $N$ alone supplies the centripetal force:\n$$N = m\\omega^2 r$$\n- Vertically, the weight $mg$ pulls down and **static friction** along the wall holds the mass up.\n\nAt the *minimum* rotational speed the mass is on the point of slipping, so friction is at its limiting value $f = \\mu N$, and it must exactly balance the weight:\n\n$$\\mu N = mg \\;\\Longrightarrow\\; \\mu\\, m\\omega^2 r = mg$$\n\nThe mass cancels — the answer does not depend on it:\n\n$$\\mu = \\frac{g}{\\omega^2 r}$$\n\nSubstituting $g = 10$ m/s$^2$, $\\omega = 5$ rad/s and $r = 4$ m:\n\n$$\\mu = \\frac{10}{(5)^2 \\times 4} = \\frac{10}{100} = 0.1$$\n\nThe 0.5 kg is not needed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q28",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "sliding-time-ratio-on-a-rough-incline",
+   "format": "single",
+   "question": "The time taken by a block of mass $m$ to slide down from the highest point to the lowest point on a rough inclined plane is 50 % more compared to the time taken by the same block on an identical smooth inclined plane. Both inclined planes are at $45^\\circ$ with the horizontal. The coefficient of kinetic friction between the rough inclined surface and the block is ________.",
+   "options": [
+    "3/4",
+    "2/3",
+    "5/9",
+    "4/9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "5/9"
+   },
+   "answer_source": "official",
+   "solution": "**Accelerations.** On a smooth incline of angle $\\theta$ only the component of gravity acts along the slope:\n\n$$a_{\\text{smooth}} = g\\sin\\theta$$\n\nOn a rough incline kinetic friction $\\mu N = \\mu mg\\cos\\theta$ opposes the motion:\n\n$$a_{\\text{rough}} = g(\\sin\\theta - \\mu\\cos\\theta)$$\n\n**Times.** Both blocks start from rest and cover the same slope length $L$, so $L = \\tfrac12 a t^2$ and\n\n$$t = \\sqrt{\\frac{2L}{a}} \\;\\Longrightarrow\\; t \\propto \\frac{1}{\\sqrt{a}}$$\n\nThe rough time is 50 % more, i.e. $t_{\\text{rough}} = 1.5\\, t_{\\text{smooth}}$, so\n\n$$\\frac{t_{\\text{rough}}}{t_{\\text{smooth}}} = \\sqrt{\\frac{a_{\\text{smooth}}}{a_{\\text{rough}}}} = 1.5 \\;\\Longrightarrow\\; \\frac{a_{\\text{smooth}}}{a_{\\text{rough}}} = 2.25 = \\frac{9}{4}$$\n\n**Solve.** With $\\theta = 45^\\circ$ the sine and cosine are equal and cancel:\n\n$$\\frac{g\\sin 45^\\circ}{g(\\sin 45^\\circ - \\mu\\cos 45^\\circ)} = \\frac{1}{1-\\mu} = \\frac{9}{4}$$\n\n$$1 - \\mu = \\frac{4}{9} \\;\\Longrightarrow\\; \\mu = \\frac{5}{9}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q46",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "sliding-time-ratio-on-a-rough-incline",
+   "format": "numerical",
+   "question": "A block takes time $t$ to slide down a plane inclined at $45^\\circ$ to the horizontal. If the surface is made smooth (frictionless), the block takes time $\\dfrac{t}{2}$ to slide down the plane. The coefficient of friction between the block and the inclined plane is $\\left(\\dfrac{\\alpha}{100}\\right)$. The value of $\\alpha$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 75,
+    "text": "75"
+   },
+   "answer_source": "official",
+   "solution": "**Accelerations.** With friction present,\n\n$$a_{\\text{rough}} = g(\\sin\\theta - \\mu\\cos\\theta)$$\n\nand with the surface smooth,\n\n$$a_{\\text{smooth}} = g\\sin\\theta$$\n\n**Use the times.** The same slope length is covered from rest in each case, so $L = \\tfrac12 a t^2$ gives $t \\propto 1/\\sqrt{a}$. Here the smooth time is **half** the rough time:\n\n$$\\frac{t_{\\text{rough}}}{t_{\\text{smooth}}} = 2 = \\sqrt{\\frac{a_{\\text{smooth}}}{a_{\\text{rough}}}} \\;\\Longrightarrow\\; \\frac{a_{\\text{smooth}}}{a_{\\text{rough}}} = 4$$\n\n**Solve at $45^\\circ$.** The sine and cosine are equal and cancel:\n\n$$\\frac{\\sin 45^\\circ}{\\sin 45^\\circ - \\mu\\cos 45^\\circ} = \\frac{1}{1-\\mu} = 4$$\n\n$$1 - \\mu = \\frac14 \\;\\Longrightarrow\\; \\mu = \\frac34 = 0.75$$\n\nSince $\\mu = \\alpha/100$,\n\n$$\\alpha = 75$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q28",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "pendulum-in-a-turning-vehicle",
+   "format": "single",
+   "question": "A car moving with a speed of 54 km/h takes a turn of radius 20 m. A simple pendulum is suspended from the ceiling of the car. Determine the angle made by the string of the pendulum with the vertical during the turning. (Take $g = 10$ m/s$^2$)",
+   "options": [
+    "$\\tan^{-1}(0.5)$",
+    "$\\tan^{-1}(0.75)$",
+    "$\\tan^{-1}(1.125)$",
+    "$\\tan^{-1}(0.25)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\tan^{-1}(1.125)$"
+   },
+   "answer_source": "official",
+   "solution": "**Convert the speed.**\n\n$$v = 54\\ \\mathrm{km/h} = 54 \\times \\frac{5}{18} = 15\\ \\mathrm{m\\,s^{-1}}$$\n\n**The bob in the car's frame.** The car is going round a bend, so its frame accelerates towards the centre at\n\n$$a_c = \\frac{v^2}{r}$$\n\nIn that frame the bob feels a pseudo-force $ma_c$ pointing **away** from the centre, together with its weight $mg$ downwards. The bob hangs at rest along the resultant of the two, which is also the direction of the string, and the tension balances that resultant.\n\nResolving along and perpendicular to the vertical, with $\\theta$ the angle of the string from the vertical:\n\n$$T\\sin\\theta = \\frac{mv^2}{r}, \\qquad T\\cos\\theta = mg$$\n\nDividing,\n\n$$\\tan\\theta = \\frac{v^2}{rg}$$\n\n**Substitute.**\n\n$$\\tan\\theta = \\frac{15^2}{20 \\times 10} = \\frac{225}{200} = 1.125$$\n\n$$\\theta = \\tan^{-1}(1.125)$$\n\nThe string leans outwards, away from the centre of the turn. (Had the speed been left in km/h, $\\tan\\theta$ would have come out as $54^2/200 = 14.6$ — nowhere near an option, which is the quickest check that the conversion was needed.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

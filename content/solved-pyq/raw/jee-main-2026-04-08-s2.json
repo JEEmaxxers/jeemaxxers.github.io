@@ -905,22 +905,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "pendulum-in-a-turning-vehicle",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A car moving with a speed of 54 km/h takes a turn of radius 20 m. A simple pendulum is suspended from the ceiling of the car. Determine the angle made by the string of the pendulum with the vertical during the turning. (Take $g = 10$ m/s$^2$)",
+   "options": [
+    "$\\tan^{-1}(0.5)$",
+    "$\\tan^{-1}(0.75)$",
+    "$\\tan^{-1}(1.125)$",
+    "$\\tan^{-1}(0.25)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\tan^{-1}(1.125)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Convert the speed.**\n\n$$v = 54\\ \\mathrm{km/h} = 54 \\times \\frac{5}{18} = 15\\ \\mathrm{m\\,s^{-1}}$$\n\n**The bob in the car's frame.** The car is going round a bend, so its frame accelerates towards the centre at\n\n$$a_c = \\frac{v^2}{r}$$\n\nIn that frame the bob feels a pseudo-force $ma_c$ pointing **away** from the centre, together with its weight $mg$ downwards. The bob hangs at rest along the resultant of the two, which is also the direction of the string, and the tension balances that resultant.\n\nResolving along and perpendicular to the vertical, with $\\theta$ the angle of the string from the vertical:\n\n$$T\\sin\\theta = \\frac{mv^2}{r}, \\qquad T\\cos\\theta = mg$$\n\nDividing,\n\n$$\\tan\\theta = \\frac{v^2}{rg}$$\n\n**Substitute.**\n\n$$\\tan\\theta = \\frac{15^2}{20 \\times 10} = \\frac{225}{200} = 1.125$$\n\n$$\\theta = \\tan^{-1}(1.125)$$\n\nThe string leans outwards, away from the centre of the turn. (Had the speed been left in km/h, $\\tan\\theta$ would have come out as $54^2/200 = 14.6$ — nowhere near an option, which is the quickest check that the conversion was needed.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q29",

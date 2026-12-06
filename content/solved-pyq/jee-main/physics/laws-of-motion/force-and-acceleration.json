@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.laws-of-motion",
+ "chapterSlug": "laws-of-motion",
+ "chapterFullSlug": "phy-laws-of-motion",
+ "chapterName": "Laws of Motion & Friction",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.laws-of-motion.force-and-acceleration",
+ "subtopicSlug": "force-and-acceleration",
+ "subtopicName": "Force, acceleration and displacement",
+ "patterns": [
+  {
+   "id": "position-after-a-constant-force",
+   "name": "Position reached under a constant vector force",
+   "approach_note": "Divide the force vector by the mass to get the acceleration vector, then apply $\\vec{s} = \\tfrac12 \\vec{a} t^2$ component by component. Watch the mass unit — grams against newtons.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q28",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.force-and-acceleration",
+   "pattern_id": "position-after-a-constant-force",
+   "format": "single",
+   "question": "At $t = 0$, a body of mass 100 g starts moving under the influence of a force $(5\\hat{i} + 10\\hat{j})$ N. After 2 s its position is $(2x\\hat{i} + 5y\\hat{j})$ m. The ratio $x : y$ is ________.",
+   "options": [
+    "1 : 2",
+    "2 : 5",
+    "5 : 2",
+    "5 : 4"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "5 : 4"
+   },
+   "answer_source": "official",
+   "solution": "**Acceleration.** The mass is $100$ g $= 0.1$ kg, so\n\n$$\\vec{a} = \\frac{\\vec{F}}{m} = \\frac{5\\hat{i} + 10\\hat{j}}{0.1} = (50\\hat{i} + 100\\hat{j})\\ \\mathrm{m\\,s^{-2}}$$\n\n**Displacement.** The body starts from rest, so after $t = 2$ s\n\n$$\\vec{s} = \\tfrac12 \\vec{a}\\, t^2 = \\tfrac12 (50\\hat{i} + 100\\hat{j})(4) = (100\\hat{i} + 200\\hat{j})\\ \\mathrm{m}$$\n\n**Match the components.** The position is given as $2x\\hat{i} + 5y\\hat{j}$:\n\n$$2x = 100 \\;\\Longrightarrow\\; x = 50$$\n$$5y = 200 \\;\\Longrightarrow\\; y = 40$$\n\n$$x : y = 50 : 40 = 5 : 4$$\n\nThe trap is to read off $100 : 200 = 1:2$ without dividing by the 2 and the 5 that the question attached to the components.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

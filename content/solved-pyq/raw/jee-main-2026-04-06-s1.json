@@ -934,22 +934,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.connected-bodies-and-pulleys",
+   "pattern_id": "friction-inside-an-accelerating-frame",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two blocks ($P$ and $Q$) with respective masses 2 kg and 1.5 kg are joined by a massless thread. These blocks are mounted on a frictionless pulley which is fixed on the edge of a cube ($S$), as shown in the figure below. Block $P$ is positioned on the top surface, which has no friction, and block $Q$ is in contact with the side surface, having coefficient of friction $\\mu$. The cube ($S$) moves towards the right with an acceleration of $\\dfrac{g}{2}$, where $g$ is the gravitational acceleration. During this movement the blocks $P$ and $Q$ remain stationary. The value of $\\mu$ is ________.\n\n(take $g = 10$ m/s$^2$)",
+   "options": [
+    "0.33",
+    "0.67",
+    "1",
+    "0.5"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "0.67"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "Both blocks stay put **relative to the cube**, so work in the cube's frame. That frame accelerates to the right at $a = g/2 = 5$ m s$^{-2}$, so every block carries a pseudo-force $ma$ pointing to the **left**, and in this frame each block is in equilibrium.\n\n**Block $P$ fixes the tension.** $P$ sits on the smooth top face, so the only horizontal forces on it are the thread, pulling it to the right towards the pulley at the edge, and the pseudo-force to the left:\n\n$$T = m_P a = 2 \\times 5 = 10\\ \\mathrm{N}$$\n\nThe thread passes over a frictionless pulley, so block $Q$ is pulled **upwards** with the same 10 N.\n\n**Block $Q$, vertically.** Its weight is $m_Q g = 1.5 \\times 10 = 15$ N down and the tension is 10 N up, so friction from the wall must make up the difference:\n\n$$f = m_Q g - T = 15 - 10 = 5\\ \\mathrm{N \\ (upwards)}$$\n\n**Block $Q$, horizontally.** The wall pushes $Q$ to the right with a normal force $N$, and the pseudo-force pulls it to the left:\n\n$$N = m_Q a = 1.5 \\times 5 = 7.5\\ \\mathrm{N}$$\n\nThis is the key step — in this geometry the normal force comes entirely from the acceleration, not from gravity. If the cube were not accelerating, the wall could press on $Q$ with no force at all and nothing would hold it up.\n\n**Friction condition.** Static friction cannot exceed $\\mu N$:\n\n$$f \\le \\mu N \\;\\Longrightarrow\\; 5 \\le 7.5\\,\\mu \\;\\Longrightarrow\\; \\mu \\ge \\frac{5}{7.5} = \\frac{2}{3} \\approx 0.67$$\n\nThe value of $\\mu$ that just holds the blocks is $0.67$.",
+   "svg": "<svg viewBox=\"0 0 330 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A cube labelled S drawn in oblique view. A 2 kg block P rests on its frictionless top face, joined by a thread running over a small pulley at the top right edge to a 1.5 kg block Q pressed against the right-hand vertical face. An arrow at the lower right shows the cube accelerating to the right at g over two.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A cube labelled S drawn in oblique view. A 2 kg block P rests on its frictionless top face, joined by a thread running over a small pulley at the top right edge to a 1.5 kg block Q pressed against the right-hand vertical face. An arrow at the lower right shows the cube accelerating to the right at g over two.</title><circle cx=\"206\" cy=\"81\" r=\"3\" fill=\"currentColor\"/><path d=\"M 252 215 L 312 215\"/><path d=\"M 312 215 L 305 218.6 L 305 211.4 Z\" fill=\"currentColor\"/><path d=\"M 50 95 H 190 V 232 H 50 Z\"/><path d=\"M 50 95 L 108 46 H 248 L 190 95\"/><path d=\"M 248 46 V 183 L 190 232\"/><path d=\"M 130 54 H 172 V 76 H 130 Z\" fill=\"currentColor\" fill-opacity=\"0.12\"/><path d=\"M 172 65 L 203 78\"/><path d=\"M 208 86 V 118\"/><path d=\"M 186 118 H 230 V 142 H 186 Z\" fill=\"currentColor\" fill-opacity=\"0.12\"/><text x=\"151\" y=\"65\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"151\" y=\"88\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2 kg</text><text x=\"208\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"208\" y=\"158\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1.5 kg</text><text x=\"86\" y=\"200\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"282\" y=\"200\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">a = g/2</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q30",

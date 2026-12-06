@@ -1419,22 +1419,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.connected-bodies-and-pulleys",
+   "pattern_id": "atwood-impact-speed",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The velocity at which the 6 kg mass (shown in the figure) strikes the ground when it is released from a height of 6 m above the ground is ________ m/s. Assume the pulley is massless and the string is light and inextensible. (Take $g = 10$ m/s$^2$)",
+   "options": [
+    "7.74",
+    "7.20",
+    "6.55",
+    "4.50"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "7.74"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Set up the Atwood machine.** The 6 kg block hangs free; the 2 kg block rests on the ground but is tied to the other end of the string. When released, the heavier block falls and the string lifts the lighter one, so both move with the same acceleration $a$ and both masses have to be accelerated.\n\nFor the whole system, the net driving force is the difference of the two weights and the mass being moved is the sum:\n\n$$a = \\frac{(m_1 - m_2)g}{m_1 + m_2} = \\frac{(6-2)(10)}{6+2} = \\frac{40}{8} = 5\\ \\mathrm{m\\,s^{-2}}$$\n\n(If you prefer the block equations: $6g - T = 6a$ and $T - 2g = 2a$; adding them eliminates $T$ and gives the same result.)\n\n**Speed after falling 6 m.** The acceleration is constant and the block starts from rest, so\n\n$$v^2 = u^2 + 2as = 0 + 2(5)(6) = 60$$\n\n$$v = \\sqrt{60} = 2\\sqrt{15} \\approx 7.746\\ \\mathrm{m\\,s^{-1}}$$\n\nTo the given precision, $v \\approx 7.74$ m/s.\n\nNote that this is well short of the $\\sqrt{2gh} = \\sqrt{120} \\approx 10.95$ m/s a free fall through 6 m would give — the string has to accelerate the 2 kg block upwards as well, which costs more than half the available acceleration.",
+   "svg": "<svg viewBox=\"0 0 250 285\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pulley hanging from the ceiling. A 6 kg block hangs on the left-hand string, 6 metres above the ground, and a 2 kg block on the right-hand string rests on the ground.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A pulley hanging from the ceiling. A 6 kg block hangs on the left-hand string, 6 metres above the ground, and a 2 kg block on the right-hand string rests on the ground.</title><circle cx=\"120\" cy=\"72\" r=\"3\" fill=\"currentColor\"/><path d=\"M 96 178 L 96 238\"/><path d=\"M 96 238 L 92.4 231 L 99.6 231 Z\" fill=\"currentColor\"/><path d=\"M 96 230 L 96 170\"/><path d=\"M 96 170 L 99.6 177 L 92.4 177 Z\" fill=\"currentColor\"/><path d=\"M 55 20 H 185\"/><path d=\"M 61 20 L 53 10\"/><path d=\"M 77 20 L 69 10\"/><path d=\"M 93 20 L 85 10\"/><path d=\"M 109 20 L 101 10\"/><path d=\"M 125 20 L 117 10\"/><path d=\"M 141 20 L 133 10\"/><path d=\"M 157 20 L 149 10\"/><path d=\"M 173 20 L 165 10\"/><path d=\"M 120 20 V 48\"/><path d=\"M 96 72 A 24 24 0 1 0 144 72 A 24 24 0 1 0 96 72\"/><path d=\"M 96 72 V 140\"/><path d=\"M 144 72 V 212\"/><path d=\"M 74 140 H 118 V 168 H 74 Z\"/><path d=\"M 122 212 H 166 V 240 H 122 Z\"/><path d=\"M 35 240 H 215\"/><path d=\"M 41 240 L 33 250\"/><path d=\"M 57 240 L 49 250\"/><path d=\"M 73 240 L 65 250\"/><path d=\"M 89 240 L 81 250\"/><path d=\"M 105 240 L 97 250\"/><path d=\"M 121 240 L 113 250\"/><path d=\"M 137 240 L 129 250\"/><path d=\"M 153 240 L 145 250\"/><path d=\"M 169 240 L 161 250\"/><path d=\"M 185 240 L 177 250\"/><path d=\"M 201 240 L 193 250\"/><path d=\"M 96 168 V 240\" stroke-dasharray=\"5 4\"/><text x=\"96\" y=\"154\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">6 kg</text><text x=\"144\" y=\"226\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">2 kg</text><text x=\"84\" y=\"204\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">6 m</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q45",
@@ -1482,11 +1487,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "sliding-time-ratio-on-a-rough-incline",
    "format": "numerical",
-   "question": "",
+   "question": "A block takes time $t$ to slide down a plane inclined at $45^\\circ$ to the horizontal. If the surface is made smooth (frictionless), the block takes time $\\dfrac{t}{2}$ to slide down the plane. The coefficient of friction between the block and the inclined plane is $\\left(\\dfrac{\\alpha}{100}\\right)$. The value of $\\alpha$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1494,10 +1499,10 @@
     "text": "75"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Accelerations.** With friction present,\n\n$$a_{\\text{rough}} = g(\\sin\\theta - \\mu\\cos\\theta)$$\n\nand with the surface smooth,\n\n$$a_{\\text{smooth}} = g\\sin\\theta$$\n\n**Use the times.** The same slope length is covered from rest in each case, so $L = \\tfrac12 a t^2$ gives $t \\propto 1/\\sqrt{a}$. Here the smooth time is **half** the rough time:\n\n$$\\frac{t_{\\text{rough}}}{t_{\\text{smooth}}} = 2 = \\sqrt{\\frac{a_{\\text{smooth}}}{a_{\\text{rough}}}} \\;\\Longrightarrow\\; \\frac{a_{\\text{smooth}}}{a_{\\text{rough}}} = 4$$\n\n**Solve at $45^\\circ$.** The sine and cosine are equal and cancel:\n\n$$\\frac{\\sin 45^\\circ}{\\sin 45^\\circ - \\mu\\cos 45^\\circ} = \\frac{1}{1-\\mu} = 4$$\n\n$$1 - \\mu = \\frac14 \\;\\Longrightarrow\\; \\mu = \\frac34 = 0.75$$\n\nSince $\\mu = \\alpha/100$,\n\n$$\\alpha = 75$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q47",

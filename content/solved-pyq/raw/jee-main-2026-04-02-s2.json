@@ -871,22 +871,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "rotor-minimum-speed-and-friction",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A 0.5 kg mass is in contact against the inner wall of a cylindrical drum of radius 4 m rotating about its vertical axis. The minimum rotational speed of the drum to enable the mass to remain stuck to the wall (without falling) is 5 rad/s. The coefficient of friction between the drum's inner wall surface and the mass is ________. (Take $g = 10$ m/s$^2$)",
+   "options": [
+    "0.1",
+    "0.5",
+    "0.7",
+    "0.3"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "0.1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "This is the \"rotor\" or \"wall of death\" arrangement. Two forces act on the mass horizontally and vertically:\n\n- The wall pushes inwards with a normal force $N$. Nothing else points towards the axis, so $N$ alone supplies the centripetal force:\n$$N = m\\omega^2 r$$\n- Vertically, the weight $mg$ pulls down and **static friction** along the wall holds the mass up.\n\nAt the *minimum* rotational speed the mass is on the point of slipping, so friction is at its limiting value $f = \\mu N$, and it must exactly balance the weight:\n\n$$\\mu N = mg \\;\\Longrightarrow\\; \\mu\\, m\\omega^2 r = mg$$\n\nThe mass cancels — the answer does not depend on it:\n\n$$\\mu = \\frac{g}{\\omega^2 r}$$\n\nSubstituting $g = 10$ m/s$^2$, $\\omega = 5$ rad/s and $r = 4$ m:\n\n$$\\mu = \\frac{10}{(5)^2 \\times 4} = \\frac{10}{100} = 0.1$$\n\nThe 0.5 kg is not needed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q28",
