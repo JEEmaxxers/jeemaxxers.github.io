@@ -881,22 +881,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.experimental",
    "chapter_name": "Experimental Skills & Measuring Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.experimental.error-propagation",
+   "pattern_id": "error-from-instrument-least-counts",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In an experiment to determine the resistance of a given wire using Ohm's law, the voltmeter and ammeter readings are noted as 10 V and 5 A respectively. The least counts of the voltmeter and ammeter are 500 mV and 200 mA respectively. The estimated error in the resistance measurement is ________ $\\Omega$.",
+   "options": [
+    "0.25",
+    "2",
+    "2.5",
+    "0.18"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "0.18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The measured resistance.**\n\n$$R = \\frac{V}{I} = \\frac{10}{5} = 2\\ \\Omega$$\n\n**Fractional error.** For a quotient the fractional errors add:\n\n$$\\frac{\\Delta R}{R} = \\frac{\\Delta V}{V} + \\frac{\\Delta I}{I}$$\n\nWith nothing better to go on, each uncertainty is taken as the instrument's least count:\n\n$$\\Delta V = 500\\ \\mathrm{mV} = 0.5\\ \\mathrm{V}, \\qquad \\Delta I = 200\\ \\mathrm{mA} = 0.2\\ \\mathrm{A}$$\n\n$$\\frac{\\Delta R}{R} = \\frac{0.5}{10} + \\frac{0.2}{5} = 0.05 + 0.04 = 0.09$$\n\n**Absolute error.**\n\n$$\\Delta R = 0.09 \\times 2 = 0.18\\ \\Omega$$\n\nThe result would be quoted as $R = 2.00 \\pm 0.18\\ \\Omega$, a 9 % measurement. Note that 0.25 is what you get by forgetting to convert the millivolts and milliamps consistently, and 2.5 is the *percentage* misread as an absolute error.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q28",

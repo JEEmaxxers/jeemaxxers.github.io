@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 579,
+   "count": 586,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 161,
+     "count": 168,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1077,6 +1077,66 @@
       {
        "name": "Modern Physics",
        "chapters": [
+        {
+         "id": "phy.experimental",
+         "slug": "experimental",
+         "fullSlug": "phy-experimental",
+         "name": "Experimental Skills & Measuring Instruments",
+         "count": 7,
+         "subtopics": [
+          {
+           "id": "phy.experimental.error-propagation",
+           "slug": "error-propagation",
+           "name": "Propagating errors through a formula",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "percentage-error-from-a-power-law",
+             "name": "Percentage error when a quantity depends on a power",
+             "count": 1
+            },
+            {
+             "id": "error-in-a-product-quotient-formula",
+             "name": "Error in a quantity built from several measurements",
+             "count": 1
+            },
+            {
+             "id": "error-from-instrument-least-counts",
+             "name": "Error estimated from the least counts of the instruments",
+             "count": 1
+            },
+            {
+             "id": "error-in-youngs-modulus-from-a-wire-experiment",
+             "name": "Error in Young's modulus from a stretched-wire experiment",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.experimental.screw-gauge-and-vernier",
+           "slug": "screw-gauge-and-vernier",
+           "name": "Screw gauge and vernier callipers: least count and zero error",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "least-count-from-rotations-and-travel",
+             "name": "Least count from the travel over several rotations",
+             "count": 1
+            },
+            {
+             "id": "screw-gauge-reading-with-zero-error",
+             "name": "A screw gauge reading corrected for zero error",
+             "count": 1
+            },
+            {
+             "id": "sign-of-a-vernier-zero-error",
+             "name": "Sign and size of a vernier zero error",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "phy.semiconductors",
          "slug": "semiconductors",
@@ -4249,10 +4309,10 @@
   }
  },
  "totals": {
-  "published": 579,
+  "published": 586,
   "held": 5,
-  "notTranscribed": 91,
-  "subtopics": 185,
-  "patterns": 441
+  "notTranscribed": 84,
+  "subtopics": 187,
+  "patterns": 448
  }
 }

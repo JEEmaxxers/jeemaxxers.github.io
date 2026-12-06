@@ -2089,6 +2089,45 @@
    "approach_note": "Do not go near the exponential. Kirchhoff's loop law gives $V_L = \\varepsilon - iR$ at every instant, so the voltage follows directly from the current you are told. The inductance only sets how fast that current is reached."
   }
  ],
+ "phy.experimental.error-propagation": [
+  {
+   "id": "percentage-error-from-a-power-law",
+   "name": "Percentage error when a quantity depends on a power",
+   "approach_note": "Each exponent multiplies the corresponding fractional error, and the signs are ignored because errors add in the worst case. A cube brings a factor of three, a square a factor of two."
+  },
+  {
+   "id": "error-in-a-product-quotient-formula",
+   "name": "Error in a quantity built from several measurements",
+   "approach_note": "Take logs of the formula and differentiate: every factor contributes its own fractional error, weighted by its exponent. Add the contributions, then multiply by the computed value if an absolute error is wanted."
+  },
+  {
+   "id": "error-from-instrument-least-counts",
+   "name": "Error estimated from the least counts of the instruments",
+   "approach_note": "When nothing better is given, take the least count as the uncertainty of each reading. For $R = V/I$ the fractional errors simply add, and the absolute error follows from the computed resistance."
+  },
+  {
+   "id": "error-in-youngs-modulus-from-a-wire-experiment",
+   "name": "Error in Young's modulus from a stretched-wire experiment",
+   "approach_note": "Write $Y = 4FL/(\\pi d^2 \\Delta L)$ and note that the diameter enters squared, so its small absolute error dominates. Compute $Y$ itself first, then multiply by the summed fractional error."
+  }
+ ],
+ "phy.experimental.screw-gauge-and-vernier": [
+  {
+   "id": "least-count-from-rotations-and-travel",
+   "name": "Least count from the travel over several rotations",
+   "approach_note": "Divide the total linear travel by the number of rotations to get the pitch, then divide the pitch by the number of circular divisions. Dividing the travel straight by the divisions is the mistake the distractors are built on."
+  },
+  {
+   "id": "screw-gauge-reading-with-zero-error",
+   "name": "A screw gauge reading corrected for zero error",
+   "approach_note": "Compute the least count, read the instrument, then **subtract** the zero error. A circular scale sitting below the reference line with the studs closed is a positive error, so the true value is smaller than the reading."
+  },
+  {
+   "id": "sign-of-a-vernier-zero-error",
+   "name": "Sign and size of a vernier zero error",
+   "approach_note": "The size is the coinciding division number times the least count. For the sign, ask which way the vernier zero has moved: to the right of the main-scale zero means the instrument already reads high, i.e. a positive error."
+  }
+ ],
  "phy.fluids.buoyancy-and-pressure": [
   {
    "id": "extra-load-on-a-floating-body",

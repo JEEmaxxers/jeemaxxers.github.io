@@ -841,22 +841,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.experimental",
    "chapter_name": "Experimental Skills & Measuring Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.experimental.screw-gauge-and-vernier",
+   "pattern_id": "sign-of-a-vernier-zero-error",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In a vernier callipers, when both jaws touch each other, the zero of the vernier scale is shifted to the right of the zero of the main scale and the 7$^{\\text{th}}$ vernier division coincides with a main scale reading. If the value of 1 main scale division is 1 mm and there are 10 vernier scale divisions, then the vernier calliper has:",
+   "options": [
+    "0.07 cm negative zero error",
+    "0.7 cm negative zero error",
+    "0.07 cm positive zero error",
+    "0.7 cm positive zero error"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "0.07 cm positive zero error"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Least count.**\n\n$$\\mathrm{LC} = \\frac{1\\ \\text{main scale division}}{\\text{number of vernier divisions}} = \\frac{1\\ \\mathrm{mm}}{10} = 0.1\\ \\mathrm{mm} = 0.01\\ \\mathrm{cm}$$\n\n**Size of the error.** The jaws are closed, so a perfect instrument would show the two zeros exactly aligned. Here the 7th vernier division is the one that lines up, so\n\n$$\\text{zero error} = 7 \\times \\mathrm{LC} = 7 \\times 0.01 = 0.07\\ \\mathrm{cm}$$\n\n**Sign of the error.** The vernier zero has moved to the **right** of the main-scale zero. With the jaws shut the instrument is already showing a reading above zero, so every subsequent reading comes out too large: the error is **positive**, and it must be subtracted from measurements.\n\n(If the vernier zero sat to the *left* of the main-scale zero the error would be negative, and the size would be found from $(10 - n)\\times\\mathrm{LC}$ rather than $n \\times \\mathrm{LC}$.)\n\nSo: **0.07 cm positive zero error.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q27",

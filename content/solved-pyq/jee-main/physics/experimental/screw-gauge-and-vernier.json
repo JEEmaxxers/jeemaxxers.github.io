@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.experimental",
+ "chapterSlug": "experimental",
+ "chapterFullSlug": "phy-experimental",
+ "chapterName": "Experimental Skills & Measuring Instruments",
+ "unit": "Modern Physics",
+ "subtopic": "phy.experimental.screw-gauge-and-vernier",
+ "subtopicSlug": "screw-gauge-and-vernier",
+ "subtopicName": "Screw gauge and vernier callipers: least count and zero error",
+ "patterns": [
+  {
+   "id": "least-count-from-rotations-and-travel",
+   "name": "Least count from the travel over several rotations",
+   "approach_note": "Divide the total linear travel by the number of rotations to get the pitch, then divide the pitch by the number of circular divisions. Dividing the travel straight by the divisions is the mistake the distractors are built on.",
+   "count": 1
+  },
+  {
+   "id": "screw-gauge-reading-with-zero-error",
+   "name": "A screw gauge reading corrected for zero error",
+   "approach_note": "Compute the least count, read the instrument, then **subtract** the zero error. A circular scale sitting below the reference line with the studs closed is a positive error, so the true value is smaller than the reading.",
+   "count": 1
+  },
+  {
+   "id": "sign-of-a-vernier-zero-error",
+   "name": "Sign and size of a vernier zero error",
+   "approach_note": "The size is the coinciding division number times the least count. For the sign, ask which way the vernier zero has moved: to the right of the main-scale zero means the instrument already reads high, i.e. a positive error.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q32",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.experimental",
+   "chapter_name": "Experimental Skills & Measuring Instruments",
+   "subtopic": "phy.experimental.screw-gauge-and-vernier",
+   "pattern_id": "screw-gauge-reading-with-zero-error",
+   "format": "single",
+   "question": "In a screw gauge the zero of the main scale reference line coincides with the fifth division of the circular scale when the two studs are in contact. There are 100 divisions in the circular scale and the pitch of the screw gauge is 0.1 mm. When the diameter of a sphere is measured, the reading of the main scale is 5 mm and the 50$^{\\text{th}}$ division of the circular scale coincides with the reference line of the main scale. The diameter of the sphere is ________ mm.",
+   "options": [
+    "5.045",
+    "5.055",
+    "5.450",
+    "5.550"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "5.045"
+   },
+   "answer_source": "official",
+   "solution": "**Least count.**\n\n$$\\mathrm{LC} = \\frac{\\text{pitch}}{\\text{number of circular divisions}} = \\frac{0.1\\ \\mathrm{mm}}{100} = 0.001\\ \\mathrm{mm}$$\n\n**Zero error.** With the studs touching, the instrument should read zero, but the reference line sits against the 5th circular division. The gauge therefore reads $5$ divisions too much:\n\n$$\\text{zero error} = +5 \\times 0.001 = +0.005\\ \\mathrm{mm}$$\n\nThis is a **positive** zero error, so it must be *subtracted* from every reading.\n\n**Observed reading.**\n\n$$\\text{MSR} + \\text{CSR} \\times \\mathrm{LC} = 5 + 50 \\times 0.001 = 5.050\\ \\mathrm{mm}$$\n\n**Corrected diameter.**\n\n$$5.050 - 0.005 = 5.045\\ \\mathrm{mm}$$\n\nThe other options come from forgetting the correction (5.050, not offered), adding instead of subtracting (5.055), or using the pitch itself as the least count (5.450 and 5.550).",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.experimental",
+   "chapter_name": "Experimental Skills & Measuring Instruments",
+   "subtopic": "phy.experimental.screw-gauge-and-vernier",
+   "pattern_id": "least-count-from-rotations-and-travel",
+   "format": "single",
+   "question": "In a screw gauge, when the circular scale is given five complete rotations it moves linearly by 2.5 mm. If the circular scale has 100 divisions, the least count of the screw gauge is ________ mm.",
+   "options": [
+    "$1 \\times 10^{-2}$",
+    "$1 \\times 10^{-3}$",
+    "$5 \\times 10^{-2}$",
+    "$5 \\times 10^{-3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$5 \\times 10^{-3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Pitch.** The pitch is the linear distance moved in **one** complete rotation:\n\n$$\\text{pitch} = \\frac{2.5\\ \\mathrm{mm}}{5} = 0.5\\ \\mathrm{mm}$$\n\n**Least count.** One circular division is the fraction $1/100$ of a rotation, so\n\n$$\\mathrm{LC} = \\frac{\\text{pitch}}{\\text{number of divisions}} = \\frac{0.5}{100} = 0.005\\ \\mathrm{mm} = 5\\times10^{-3}\\ \\mathrm{mm}$$\n\nThe trap is to divide the 2.5 mm directly by 100 and get $2.5\\times10^{-2}$ mm, or to forget the five rotations and divide 2.5 by 100 after taking it as the pitch. The five rotations must be undone first.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.experimental",
+   "chapter_name": "Experimental Skills & Measuring Instruments",
+   "subtopic": "phy.experimental.screw-gauge-and-vernier",
+   "pattern_id": "sign-of-a-vernier-zero-error",
+   "format": "single",
+   "question": "In a vernier callipers, when both jaws touch each other, the zero of the vernier scale is shifted to the right of the zero of the main scale and the 7$^{\\text{th}}$ vernier division coincides with a main scale reading. If the value of 1 main scale division is 1 mm and there are 10 vernier scale divisions, then the vernier calliper has:",
+   "options": [
+    "0.07 cm negative zero error",
+    "0.7 cm negative zero error",
+    "0.07 cm positive zero error",
+    "0.7 cm positive zero error"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "0.07 cm positive zero error"
+   },
+   "answer_source": "official",
+   "solution": "**Least count.**\n\n$$\\mathrm{LC} = \\frac{1\\ \\text{main scale division}}{\\text{number of vernier divisions}} = \\frac{1\\ \\mathrm{mm}}{10} = 0.1\\ \\mathrm{mm} = 0.01\\ \\mathrm{cm}$$\n\n**Size of the error.** The jaws are closed, so a perfect instrument would show the two zeros exactly aligned. Here the 7th vernier division is the one that lines up, so\n\n$$\\text{zero error} = 7 \\times \\mathrm{LC} = 7 \\times 0.01 = 0.07\\ \\mathrm{cm}$$\n\n**Sign of the error.** The vernier zero has moved to the **right** of the main-scale zero. With the jaws shut the instrument is already showing a reading above zero, so every subsequent reading comes out too large: the error is **positive**, and it must be subtracted from measurements.\n\n(If the vernier zero sat to the *left* of the main-scale zero the error would be negative, and the size would be found from $(10 - n)\\times\\mathrm{LC}$ rather than $n \\times \\mathrm{LC}$.)\n\nSo: **0.07 cm positive zero error.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
