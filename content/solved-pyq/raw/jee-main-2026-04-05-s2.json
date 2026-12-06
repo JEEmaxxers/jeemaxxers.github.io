@@ -1201,22 +1201,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "capacitor-branch-in-steady-state",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Under steady state conditions the potential difference across the capacitor in the circuit shown is ________ V.",
+   "options": [
+    "0.5",
+    "1.5",
+    "0",
+    "2"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "0.5"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Steady state means no current in the capacitor branch.** A fully charged capacitor passes no direct current, so the middle branch is dead: the 4 $\\Omega$ resistor in series with it carries **zero** current and therefore drops **zero** volts.\n\n**The live circuit.** What is left is a single loop: the 2 V cell, the 6 $\\Omega$ in its branch, and the 2 $\\Omega$ along the top, connected by the two rails.\n\n$$I = \\frac{2}{6 + 2} = 0.25\\ \\mathrm{A}$$\n\n**Where the capacitor sits.** Call the left rail $L$ and the right rail $R$. One plate of the capacitor is connected to $L$; the other plate reaches $R$ through the currentless 4 $\\Omega$, so that plate is at exactly the potential of $R$. Hence\n\n$$V_{\\text{capacitor}} = |V_L - V_R|$$\n\n**Read that off the 2 $\\Omega$.** The top branch joins the same two rails, so the rail-to-rail potential difference is just the drop across the 2 $\\Omega$:\n\n$$V_L - V_R = I \\times 2 = 0.25 \\times 2 = 0.5\\ \\mathrm{V}$$\n\nThe potential difference across the capacitor is **0.5 V**, and its charge is $2\\ \\mu\\mathrm{F} \\times 0.5\\ \\mathrm{V} = 1\\ \\mu\\mathrm{C}$. The 4 $\\Omega$ is there purely as a distractor.",
+   "svg": "<svg viewBox=\"0 0 340 236\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three branches in parallel between a left rail and a right rail. The top branch is a 2 ohm resistor, the middle branch a 2 microfarad capacitor in series with a 4 ohm resistor, and the bottom branch a 2 volt cell in series with a 6 ohm resistor.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Three branches in parallel between a left rail and a right rail. The top branch is a 2 ohm resistor, the middle branch a 2 microfarad capacitor in series with a 4 ohm resistor, and the bottom branch a 2 volt cell in series with a 6 ohm resistor.</title><path d=\"M 50 50 L 50 200\"/><path d=\"M 290 50 L 290 200\"/><path d=\"M 50 50 L 118 50\"/><path d=\"M 162 50 L 290 50\"/><path d=\"M 50 125 L 78 125\"/><path d=\"M 122 125 L 178 125\"/><path d=\"M 222 125 L 290 125\"/><path d=\"M 50 200 L 78 200\"/><path d=\"M 122 200 L 178 200\"/><path d=\"M 222 200 L 290 200\"/><g transform=\"translate(140,50) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"140\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><g transform=\"translate(100,125) rotate(0)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"100\" y=\"147\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 μF</text><g transform=\"translate(200,125) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"200\" y=\"107\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(100,200) rotate(0)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"100\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 V</text><g transform=\"translate(200,200) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"200\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 Ω</text><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"125\" r=\"3\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"125\" r=\"3\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"200\" r=\"3\" fill=\"currentColor\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q38",

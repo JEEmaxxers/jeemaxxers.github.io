@@ -1196,22 +1196,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "redrawing-a-capacitor-network-with-shorting-wires",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "From the circuit given below, the capacitance between terminals $A$ and $B$ shown in the circuit is ________ $\\mu$F.\n\n(take $C_1 = C_2 = C_3 = 1\\ \\mu$F and $C_4 = 2\\ \\mu$F.)",
+   "options": [
+    "2",
+    "7/2",
+    "7/3",
+    "5/2"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Name the junctions.** Going along the row: $A$, then $M$ between $C_1$ and $C_2$, then $N$ between $C_2$ and $C_3$, then $B$.\n\n**Spot the short.** The wire over the top runs straight from $A$ to $N$ with nothing in it, so\n\n$$N \\equiv A$$\n\nThey are the same node. The lower wire runs from $M$ through $C_4$ to $B$.\n\n**Rewrite every capacitor in terms of the three real nodes $A$, $M$, $B$.**\n\n| capacitor | between | after merging |\n|---|---|---|\n| $C_1$ | $A$ and $M$ | $A$–$M$ |\n| $C_2$ | $M$ and $N$ | $M$–$A$ |\n| $C_3$ | $N$ and $B$ | $A$–$B$ |\n| $C_4$ | $M$ and $B$ | $M$–$B$ |\n\nThe picture is now simple.\n\n**Combine.** $C_1$ and $C_2$ both join $A$ to $M$, so they are in **parallel**:\n\n$$C_{12} = 1 + 1 = 2\\ \\mu\\mathrm{F}$$\n\nThis sits in **series** with $C_4$ along the path $A \\to M \\to B$:\n\n$$C_{124} = \\frac{2 \\times 2}{2 + 2} = 1\\ \\mu\\mathrm{F}$$\n\nFinally $C_3$ bridges $A$ to $B$ directly, in **parallel** with that path:\n\n$$C_{AB} = 1 + 1 = 2\\ \\mu\\mathrm{F}$$",
+   "svg": "<svg viewBox=\"0 0 360 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Capacitors C one, C two and C three in a row from terminal A to terminal B, with junction M between C one and C two and junction N between C two and C three. A plain wire runs over the top from A to N. A second wire runs from M down and through capacitor C four to terminal B.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Capacitors C one, C two and C three in a row from terminal A to terminal B, with junction M between C one and C two and junction N between C two and C three. A plain wire runs over the top from A to N. A second wire runs from M down and through capacitor C four to terminal B.</title><path d=\"M 40 110 L 72 110\"/><path d=\"M 108 110 L 162 110\"/><path d=\"M 198 110 L 252 110\"/><path d=\"M 288 110 L 320 110\"/><path d=\"M 40 110 L 40 55 L 230 55 L 230 110\"/><path d=\"M 140 110 L 140 175 L 212 175\"/><path d=\"M 248 175 L 320 175 L 320 110\"/><g transform=\"translate(90,110) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"90\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(180,110) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"180\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(270,110) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"270\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">3</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(230,175) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"230\" y=\"197\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">4</tspan><tspan dy=\"-3.38\"> </tspan></text><circle cx=\"40\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"140\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"320\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><text x=\"30\" y=\"122\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"332\" y=\"122\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"140\" y=\"95\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"244\" y=\"97\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">N</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q38",

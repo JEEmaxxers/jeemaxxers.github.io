@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.capacitance",
+ "chapterSlug": "capacitance",
+ "chapterFullSlug": "phy-capacitance",
+ "chapterName": "Capacitors & Dielectrics",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.capacitance.dielectrics-and-plate-geometry",
+ "subtopicSlug": "dielectrics-and-plate-geometry",
+ "subtopicName": "Dielectrics and plate geometry",
+ "patterns": [
+  {
+   "id": "partly-filled-capacitor-in-series",
+   "name": "A capacitor part-filled with a dielectric slab",
+   "approach_note": "A slab lying parallel to the plates splits the gap into two capacitors **in series**, each with its own thickness. Work out the two capacitances in terms of the original $C$ and combine them — never just multiply $C$ by $K$.",
+   "count": 1
+  },
+  {
+   "id": "permittivity-from-capacitance-and-resistance",
+   "name": "Relative permittivity from capacitance and leakage resistance",
+   "approach_note": "The same slab gives $C = \\varepsilon_0\\varepsilon_r A/d$ and $R = \\rho d/A$. Use the resistance to extract the unknown area first, then feed it into the capacitance — the product $RC = \\rho\\varepsilon_0\\varepsilon_r$ is the shortcut if you spot it.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q32",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.dielectrics-and-plate-geometry",
+   "pattern_id": "partly-filled-capacitor-in-series",
+   "format": "single",
+   "question": "A parallel plate air capacitor has a capacitance $C$. When it is half filled as shown in the figure with a dielectric of constant $K = 5$, the percentage increase in the capacitance is ________.",
+   "options": [
+    "33.34",
+    "66.67",
+    "200",
+    "400"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "66.67"
+   },
+   "answer_source": "official",
+   "solution": "**Treat it as two capacitors in series.** The slab lies parallel to the plates, so the gap is divided into two regions one above the other, each of thickness $d/2$. The interface between them is an equipotential surface, so the arrangement is two capacitors **in series**.\n\nLet the original air capacitance be\n\n$$C = \\frac{\\varepsilon_0 A}{d}$$\n\n**Dielectric half** (thickness $d/2$, constant $K = 5$):\n$$C_1 = \\frac{K\\varepsilon_0 A}{d/2} = 2K\\,C = 10C$$\n\n**Air half** (thickness $d/2$):\n$$C_2 = \\frac{\\varepsilon_0 A}{d/2} = 2C$$\n\n**Combine in series.**\n\n$$\\frac{1}{C'} = \\frac{1}{10C} + \\frac{1}{2C} = \\frac{1 + 5}{10C} = \\frac{6}{10C}$$\n\n$$C' = \\frac{10C}{6} = \\frac{5C}{3}$$\n\n**Percentage increase.**\n\n$$\\frac{C' - C}{C} \\times 100 = \\left(\\frac53 - 1\\right) \\times 100 = \\frac23 \\times 100 = 66.67\\,\\%$$\n\nThe air half acts as a bottleneck: however large $K$ is, the series combination can never exceed $2C$, so the increase can never reach 100 %. That alone rules out the 200 % and 400 % options.",
+   "svg": "<svg viewBox=\"0 0 300 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A parallel plate capacitor of plate separation d. The upper half of the gap, of thickness d over two, is filled with a dielectric of constant K equals five; the lower half is air. Leads run from the top plate to a positive terminal and from the bottom plate to a negative terminal.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A parallel plate capacitor of plate separation d. The upper half of the gap, of thickness d over two, is filled with a dielectric of constant K equals five; the lower half is air. Leads run from the top plate to a positive terminal and from the bottom plate to a negative terminal.</title><path d=\"M 40 96 L 40 116\"/><path d=\"M 40 116 L 36.4 109 L 43.6 109 Z\" fill=\"currentColor\"/><path d=\"M 40 110 L 40 90\"/><path d=\"M 40 90 L 43.6 97 L 36.4 97 Z\" fill=\"currentColor\"/><path d=\"M 262 96 L 262 146\"/><path d=\"M 262 146 L 258.4 139 L 265.6 139 Z\" fill=\"currentColor\"/><path d=\"M 262 140 L 262 90\"/><path d=\"M 262 90 L 265.6 97 L 258.4 97 Z\" fill=\"currentColor\"/><path d=\"M 60 88 H 240 V 148 H 60 Z\"/><path d=\"M 60 118 H 240\"/><path d=\"M 60 88 H 240 V 118 H 60 Z\" fill=\"currentColor\" fill-opacity=\"0.14\"/><path d=\"M 150 88 V 48\"/><path d=\"M 150 148 V 188\"/><text x=\"150\" y=\"103\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">K = 5</text><text x=\"30\" y=\"103\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">d/2</text><text x=\"272\" y=\"118\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">d</text><text x=\"150\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\">+</text><text x=\"150\" y=\"200\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\">−</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q46",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.dielectrics-and-plate-geometry",
+   "pattern_id": "permittivity-from-capacitance-and-resistance",
+   "format": "numerical",
+   "question": "A parallel plate capacitor has a separation between the plates of 0.885 mm. It has a capacitance of 1 $\\mu$F when the space between the plates is filled with an insulating material of resistivity $1 \\times 10^{13}\\ \\Omega$m and resistance $17.7 \\times 10^{14}\\ \\Omega$. The relative permittivity of the insulating material is $\\alpha \\times 10^{7}$. The value of $\\alpha$ is ________.\n\n(Take the permittivity of free space $= 8.85 \\times 10^{-12}$ F/m)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Get the plate area from the resistance.** The leakage path runs straight across the gap, so its length is $d$ and its cross-section is the plate area $A$:\n\n$$R = \\frac{\\rho d}{A} \\;\\Longrightarrow\\; A = \\frac{\\rho d}{R} = \\frac{(1\\times10^{13})(8.85\\times10^{-4})}{17.7\\times10^{14}}$$\n\n$$A = \\frac{8.85\\times10^{9}}{1.77\\times10^{15}} = 5\\times10^{-6}\\ \\mathrm{m^2}$$\n\n**Now use the capacitance.**\n\n$$C = \\frac{\\varepsilon_0 \\varepsilon_r A}{d} \\;\\Longrightarrow\\; \\varepsilon_r = \\frac{C d}{\\varepsilon_0 A}$$\n\n$$\\varepsilon_r = \\frac{(1\\times10^{-6})(8.85\\times10^{-4})}{(8.85\\times10^{-12})(5\\times10^{-6})} = \\frac{8.85\\times10^{-10}}{4.425\\times10^{-17}} = 2\\times10^{7}$$\n\n$$\\alpha = 2$$\n\n**A faster route.** Multiplying the two relations, the geometry cancels completely:\n\n$$RC = \\frac{\\rho d}{A}\\cdot\\frac{\\varepsilon_0\\varepsilon_r A}{d} = \\rho\\,\\varepsilon_0\\,\\varepsilon_r$$\n\n$$\\varepsilon_r = \\frac{RC}{\\rho\\varepsilon_0} = \\frac{(17.7\\times10^{14})(10^{-6})}{(10^{13})(8.85\\times10^{-12})} = \\frac{1.77\\times10^{9}}{88.5} = 2\\times10^{7}$$\n\nNeither $A$ nor $d$ is needed at all.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

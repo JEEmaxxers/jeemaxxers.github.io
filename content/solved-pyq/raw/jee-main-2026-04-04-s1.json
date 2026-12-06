@@ -1307,22 +1307,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.energy-stored-in-capacitors",
+   "pattern_id": "rate-of-change-of-energy-while-plates-move",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A parallel plate air capacitor is connected to a battery. The plates are pulled apart at uniform speed $v$. If $x$ is the separation between the plates at any instant, then the time rate of change of electrostatic energy of the capacitor is proportional to $x^\\alpha$, where $\\alpha$ is ________.",
+   "options": [
+    "−2",
+    "1",
+    "−1",
+    "2"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "−2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What is held constant?** The battery stays connected, so the potential difference $V$ across the plates is fixed. (If the battery had been removed it would be the *charge* that stayed fixed, and the answer would be different.)\n\n**Energy as a function of $x$.**\n\n$$C = \\frac{\\varepsilon_0 A}{x}, \\qquad U = \\tfrac12 C V^2 = \\frac{\\varepsilon_0 A V^2}{2x}$$\n\nSo $U \\propto x^{-1}$ — pulling the plates apart at constant voltage *reduces* the stored energy.\n\n**Differentiate with respect to time.** With $\\dfrac{dx}{dt} = v$ constant,\n\n$$\\frac{dU}{dt} = \\frac{dU}{dx}\\cdot\\frac{dx}{dt} = -\\frac{\\varepsilon_0 A V^2}{2x^2}\\,v$$\n\n$$\\left|\\frac{dU}{dt}\\right| \\propto \\frac{1}{x^2} = x^{-2}$$\n\n$$\\alpha = -2$$\n\nDifferentiating always makes the power one step more negative, so a $U \\propto x^{-1}$ gives a rate $\\propto x^{-2}$. The negative sign confirms that the stored energy falls away as the gap grows — the charge drains back into the battery faster than the work done pulling the plates can replace it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q41",

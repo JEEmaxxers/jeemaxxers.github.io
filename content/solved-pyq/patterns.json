@@ -1840,6 +1840,47 @@
    "approach_note": "Test each statement against the two facts the experiment actually established: the nucleus is tiny compared with the atom but carries all the positive charge, and the scattering angle is set by the **impact parameter** — a near-zero impact parameter gives a near head-on collision and a large deflection. Statements that blame the alpha particles' energy or charge rather than the geometry are the usual distractors."
   }
  ],
+ "phy.capacitance.dielectrics-and-plate-geometry": [
+  {
+   "id": "partly-filled-capacitor-in-series",
+   "name": "A capacitor part-filled with a dielectric slab",
+   "approach_note": "A slab lying parallel to the plates splits the gap into two capacitors **in series**, each with its own thickness. Work out the two capacitances in terms of the original $C$ and combine them — never just multiply $C$ by $K$."
+  },
+  {
+   "id": "permittivity-from-capacitance-and-resistance",
+   "name": "Relative permittivity from capacitance and leakage resistance",
+   "approach_note": "The same slab gives $C = \\varepsilon_0\\varepsilon_r A/d$ and $R = \\rho d/A$. Use the resistance to extract the unknown area first, then feed it into the capacitance — the product $RC = \\rho\\varepsilon_0\\varepsilon_r$ is the shortcut if you spot it."
+  }
+ ],
+ "phy.capacitance.energy-stored-in-capacitors": [
+  {
+   "id": "rate-of-change-of-energy-while-plates-move",
+   "name": "Rate of change of stored energy as the plates separate",
+   "approach_note": "Decide first what is held constant: with the battery still connected it is $V$, so use $U = \\tfrac12 CV^2$ with $C = \\varepsilon_0 A/x$. Differentiating in time brings down one power of $x$, so the answer is one power steeper than $U$ itself."
+  },
+  {
+   "id": "energy-lost-when-two-conductors-share-charge",
+   "name": "Energy change when two conductors share charge",
+   "approach_note": "Charge is conserved, energy is not. Compute $U_i = \\tfrac12 CV^2$ before and $U_f = Q^2/2C_{\\text{total}}$ after; with two identical bodies the stored energy always halves."
+  }
+ ],
+ "phy.capacitance.networks-and-steady-state": [
+  {
+   "id": "redrawing-a-capacitor-network-with-shorting-wires",
+   "name": "Capacitor network with wires that short two nodes together",
+   "approach_note": "Name every junction first and see which wires join two of them directly — those nodes are one node, and a capacitor between them is short-circuited or moved. Redrawing with the merged labels turns a confusing picture into plain series and parallel groups."
+  },
+  {
+   "id": "capacitor-branch-in-steady-state",
+   "name": "Potential across a capacitor in a steady-state DC circuit",
+   "approach_note": "No current flows in the capacitor's branch, so any resistor in series with it carries no current and drops nothing. Solve the remaining purely resistive circuit and read the potential difference straight off the nodes the capacitor spans."
+  },
+  {
+   "id": "charge-on-a-capacitor-in-a-resistor-ladder",
+   "name": "Charge on a capacitor hanging off a resistor ladder",
+   "approach_note": "Drop the capacitor branch and every resistor made idle by it, then do node-voltage analysis on what is left. The capacitor's charge is $C$ times the potential difference between the two nodes it is tied to."
+  }
+ ],
  "phy.current-electricity.cells-emf-and-internal-resistance": [
   {
    "id": "internal-resistance-from-two-loads",

@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.capacitance",
+ "chapterSlug": "capacitance",
+ "chapterFullSlug": "phy-capacitance",
+ "chapterName": "Capacitors & Dielectrics",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.capacitance.energy-stored-in-capacitors",
+ "subtopicSlug": "energy-stored-in-capacitors",
+ "subtopicName": "Energy stored, and energy lost on sharing charge",
+ "patterns": [
+  {
+   "id": "rate-of-change-of-energy-while-plates-move",
+   "name": "Rate of change of stored energy as the plates separate",
+   "approach_note": "Decide first what is held constant: with the battery still connected it is $V$, so use $U = \\tfrac12 CV^2$ with $C = \\varepsilon_0 A/x$. Differentiating in time brings down one power of $x$, so the answer is one power steeper than $U$ itself.",
+   "count": 1
+  },
+  {
+   "id": "energy-lost-when-two-conductors-share-charge",
+   "name": "Energy change when two conductors share charge",
+   "approach_note": "Charge is conserved, energy is not. Compute $U_i = \\tfrac12 CV^2$ before and $U_f = Q^2/2C_{\\text{total}}$ after; with two identical bodies the stored energy always halves.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.energy-stored-in-capacitors",
+   "pattern_id": "rate-of-change-of-energy-while-plates-move",
+   "format": "single",
+   "question": "A parallel plate air capacitor is connected to a battery. The plates are pulled apart at uniform speed $v$. If $x$ is the separation between the plates at any instant, then the time rate of change of electrostatic energy of the capacitor is proportional to $x^\\alpha$, where $\\alpha$ is ________.",
+   "options": [
+    "−2",
+    "1",
+    "−1",
+    "2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "−2"
+   },
+   "answer_source": "official",
+   "solution": "**What is held constant?** The battery stays connected, so the potential difference $V$ across the plates is fixed. (If the battery had been removed it would be the *charge* that stayed fixed, and the answer would be different.)\n\n**Energy as a function of $x$.**\n\n$$C = \\frac{\\varepsilon_0 A}{x}, \\qquad U = \\tfrac12 C V^2 = \\frac{\\varepsilon_0 A V^2}{2x}$$\n\nSo $U \\propto x^{-1}$ — pulling the plates apart at constant voltage *reduces* the stored energy.\n\n**Differentiate with respect to time.** With $\\dfrac{dx}{dt} = v$ constant,\n\n$$\\frac{dU}{dt} = \\frac{dU}{dx}\\cdot\\frac{dx}{dt} = -\\frac{\\varepsilon_0 A V^2}{2x^2}\\,v$$\n\n$$\\left|\\frac{dU}{dt}\\right| \\propto \\frac{1}{x^2} = x^{-2}$$\n\n$$\\alpha = -2$$\n\nDifferentiating always makes the power one step more negative, so a $U \\propto x^{-1}$ gives a rate $\\propto x^{-2}$. The negative sign confirms that the stored energy falls away as the gap grows — the charge drains back into the battery faster than the work done pulling the plates can replace it.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.energy-stored-in-capacitors",
+   "pattern_id": "energy-lost-when-two-conductors-share-charge",
+   "format": "single",
+   "question": "A sphere of capacitance 100 pF is charged to a potential of 100 V. Another identical uncharged metal sphere is brought in contact with the charged sphere; the change in the total energy stored on these spheres when they touch is $\\alpha \\times 10^{-7}$ J. The value of $\\alpha$ is ________.\n\n(combined capacitance of the spheres is 200 pF)",
+   "options": [
+    "5",
+    "$\\dfrac{5}{2}$",
+    "$\\dfrac{7}{2}$",
+    "$\\dfrac{9}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{5}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Before contact.**\n\n$$Q = CV = (100\\times10^{-12})(100) = 10^{-8}\\ \\mathrm{C}$$\n\n$$U_i = \\tfrac12 C V^2 = \\tfrac12 (100\\times10^{-12})(100)^2 = 5\\times10^{-7}\\ \\mathrm{J}$$\n\n**After contact.** Charge is conserved — the total is still $10^{-8}$ C — but it now sits on a combined capacitance of 200 pF:\n\n$$U_f = \\frac{Q^2}{2C_{\\text{total}}} = \\frac{(10^{-8})^2}{2 \\times 200\\times10^{-12}} = \\frac{10^{-16}}{4\\times10^{-10}} = 2.5\\times10^{-7}\\ \\mathrm{J}$$\n\n**Change.**\n\n$$|\\Delta U| = U_i - U_f = 5\\times10^{-7} - 2.5\\times10^{-7} = 2.5\\times10^{-7}\\ \\mathrm{J}$$\n\n$$\\alpha = \\frac{5}{2}$$\n\nThe stored energy has **halved** — a general result for two identical conductors, one charged and one not. Since the charge is fixed and $U = Q^2/2C$, doubling the capacitance halves the energy. The missing half is lost as heat and radiation in the brief current that flows while the charge redistributes.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.capacitance",
+ "chapterSlug": "capacitance",
+ "chapterFullSlug": "phy-capacitance",
+ "chapterName": "Capacitors & Dielectrics",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.capacitance.networks-and-steady-state",
+ "subtopicSlug": "networks-and-steady-state",
+ "subtopicName": "Capacitor networks and steady-state circuits",
+ "patterns": [
+  {
+   "id": "redrawing-a-capacitor-network-with-shorting-wires",
+   "name": "Capacitor network with wires that short two nodes together",
+   "approach_note": "Name every junction first and see which wires join two of them directly — those nodes are one node, and a capacitor between them is short-circuited or moved. Redrawing with the merged labels turns a confusing picture into plain series and parallel groups.",
+   "count": 1
+  },
+  {
+   "id": "capacitor-branch-in-steady-state",
+   "name": "Potential across a capacitor in a steady-state DC circuit",
+   "approach_note": "No current flows in the capacitor's branch, so any resistor in series with it carries no current and drops nothing. Solve the remaining purely resistive circuit and read the potential difference straight off the nodes the capacitor spans.",
+   "count": 1
+  },
+  {
+   "id": "charge-on-a-capacitor-in-a-resistor-ladder",
+   "name": "Charge on a capacitor hanging off a resistor ladder",
+   "approach_note": "Drop the capacitor branch and every resistor made idle by it, then do node-voltage analysis on what is left. The capacitor's charge is $C$ times the potential difference between the two nodes it is tied to.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q37",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "redrawing-a-capacitor-network-with-shorting-wires",
+   "format": "single",
+   "question": "From the circuit given below, the capacitance between terminals $A$ and $B$ shown in the circuit is ________ $\\mu$F.\n\n(take $C_1 = C_2 = C_3 = 1\\ \\mu$F and $C_4 = 2\\ \\mu$F.)",
+   "options": [
+    "2",
+    "7/2",
+    "7/3",
+    "5/2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Name the junctions.** Going along the row: $A$, then $M$ between $C_1$ and $C_2$, then $N$ between $C_2$ and $C_3$, then $B$.\n\n**Spot the short.** The wire over the top runs straight from $A$ to $N$ with nothing in it, so\n\n$$N \\equiv A$$\n\nThey are the same node. The lower wire runs from $M$ through $C_4$ to $B$.\n\n**Rewrite every capacitor in terms of the three real nodes $A$, $M$, $B$.**\n\n| capacitor | between | after merging |\n|---|---|---|\n| $C_1$ | $A$ and $M$ | $A$–$M$ |\n| $C_2$ | $M$ and $N$ | $M$–$A$ |\n| $C_3$ | $N$ and $B$ | $A$–$B$ |\n| $C_4$ | $M$ and $B$ | $M$–$B$ |\n\nThe picture is now simple.\n\n**Combine.** $C_1$ and $C_2$ both join $A$ to $M$, so they are in **parallel**:\n\n$$C_{12} = 1 + 1 = 2\\ \\mu\\mathrm{F}$$\n\nThis sits in **series** with $C_4$ along the path $A \\to M \\to B$:\n\n$$C_{124} = \\frac{2 \\times 2}{2 + 2} = 1\\ \\mu\\mathrm{F}$$\n\nFinally $C_3$ bridges $A$ to $B$ directly, in **parallel** with that path:\n\n$$C_{AB} = 1 + 1 = 2\\ \\mu\\mathrm{F}$$",
+   "svg": "<svg viewBox=\"0 0 360 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Capacitors C one, C two and C three in a row from terminal A to terminal B, with junction M between C one and C two and junction N between C two and C three. A plain wire runs over the top from A to N. A second wire runs from M down and through capacitor C four to terminal B.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Capacitors C one, C two and C three in a row from terminal A to terminal B, with junction M between C one and C two and junction N between C two and C three. A plain wire runs over the top from A to N. A second wire runs from M down and through capacitor C four to terminal B.</title><path d=\"M 40 110 L 72 110\"/><path d=\"M 108 110 L 162 110\"/><path d=\"M 198 110 L 252 110\"/><path d=\"M 288 110 L 320 110\"/><path d=\"M 40 110 L 40 55 L 230 55 L 230 110\"/><path d=\"M 140 110 L 140 175 L 212 175\"/><path d=\"M 248 175 L 320 175 L 320 110\"/><g transform=\"translate(90,110) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"90\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(180,110) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"180\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(270,110) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"270\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">3</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(230,175) rotate(0)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"230\" y=\"197\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">4</tspan><tspan dy=\"-3.38\"> </tspan></text><circle cx=\"40\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"140\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"320\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><text x=\"30\" y=\"122\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"332\" y=\"122\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"140\" y=\"95\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"244\" y=\"97\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">N</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q37",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "capacitor-branch-in-steady-state",
+   "format": "single",
+   "question": "Under steady state conditions the potential difference across the capacitor in the circuit shown is ________ V.",
+   "options": [
+    "0.5",
+    "1.5",
+    "0",
+    "2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "0.5"
+   },
+   "answer_source": "official",
+   "solution": "**Steady state means no current in the capacitor branch.** A fully charged capacitor passes no direct current, so the middle branch is dead: the 4 $\\Omega$ resistor in series with it carries **zero** current and therefore drops **zero** volts.\n\n**The live circuit.** What is left is a single loop: the 2 V cell, the 6 $\\Omega$ in its branch, and the 2 $\\Omega$ along the top, connected by the two rails.\n\n$$I = \\frac{2}{6 + 2} = 0.25\\ \\mathrm{A}$$\n\n**Where the capacitor sits.** Call the left rail $L$ and the right rail $R$. One plate of the capacitor is connected to $L$; the other plate reaches $R$ through the currentless 4 $\\Omega$, so that plate is at exactly the potential of $R$. Hence\n\n$$V_{\\text{capacitor}} = |V_L - V_R|$$\n\n**Read that off the 2 $\\Omega$.** The top branch joins the same two rails, so the rail-to-rail potential difference is just the drop across the 2 $\\Omega$:\n\n$$V_L - V_R = I \\times 2 = 0.25 \\times 2 = 0.5\\ \\mathrm{V}$$\n\nThe potential difference across the capacitor is **0.5 V**, and its charge is $2\\ \\mu\\mathrm{F} \\times 0.5\\ \\mathrm{V} = 1\\ \\mu\\mathrm{C}$. The 4 $\\Omega$ is there purely as a distractor.",
+   "svg": "<svg viewBox=\"0 0 340 236\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three branches in parallel between a left rail and a right rail. The top branch is a 2 ohm resistor, the middle branch a 2 microfarad capacitor in series with a 4 ohm resistor, and the bottom branch a 2 volt cell in series with a 6 ohm resistor.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Three branches in parallel between a left rail and a right rail. The top branch is a 2 ohm resistor, the middle branch a 2 microfarad capacitor in series with a 4 ohm resistor, and the bottom branch a 2 volt cell in series with a 6 ohm resistor.</title><path d=\"M 50 50 L 50 200\"/><path d=\"M 290 50 L 290 200\"/><path d=\"M 50 50 L 118 50\"/><path d=\"M 162 50 L 290 50\"/><path d=\"M 50 125 L 78 125\"/><path d=\"M 122 125 L 178 125\"/><path d=\"M 222 125 L 290 125\"/><path d=\"M 50 200 L 78 200\"/><path d=\"M 122 200 L 178 200\"/><path d=\"M 222 200 L 290 200\"/><g transform=\"translate(140,50) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"140\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><g transform=\"translate(100,125) rotate(0)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"100\" y=\"147\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 μF</text><g transform=\"translate(200,125) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"200\" y=\"107\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(100,200) rotate(0)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"100\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 V</text><g transform=\"translate(200,200) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><text x=\"200\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 Ω</text><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"125\" r=\"3\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"125\" r=\"3\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"200\" r=\"3\" fill=\"currentColor\"/></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q49",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "charge-on-a-capacitor-in-a-resistor-ladder",
+   "format": "numerical",
+   "question": "The stored charge in the capacitor in the steady state of the circuit shown below is ________ $\\mu$C.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 200,
+    "text": "200"
+   },
+   "answer_source": "official",
+   "solution": "**Kill the dead branches.** In the steady state no current flows into the capacitor, so the 10 $\\Omega$ at the top right carries nothing either — $S$ is reached only through it. That means\n\n$$V_S = V_R$$\n\nand the capacitor's potential difference is the one across the 4 $\\Omega$ rung, between $R$ and the bottom wire beneath it.\n\n**Label the nodes.** Take the battery's negative terminal as zero. The left rail runs unbroken to $P$ at the top and to the foot of the 12 $\\Omega$ at the bottom, so\n\n$$V_P = 12, \\qquad V_{P'} = 0$$\n\nwhere a prime marks the bottom of a rung. Likewise the bottom wire runs unbroken from the foot of the 4 $\\Omega$ rung to the capacitor's lower plate, so $R'$ is the capacitor's other node. The unknowns are $V_Q$, $V_R$, $V_{Q'}$, $V_{R'}$.\n\n(The 12 $\\Omega$ rung sits straight across the ideal battery and draws its own current, but it cannot change any node potential, so it plays no part.)\n\n**Node equations.**\n\nAt $Q$: $\\quad \\dfrac{V_Q - 12}{5} + \\dfrac{V_Q - V_R}{4} + \\dfrac{V_Q - V_{Q'}}{10} = 0$\n\nAt $R$: $\\quad \\dfrac{V_R - V_Q}{4} + \\dfrac{V_R - V_{R'}}{4} = 0 \\;\\Longrightarrow\\; V_R = \\dfrac{V_Q + V_{R'}}{2}$\n\nAt $R'$: $\\quad \\dfrac{V_{R'} - V_R}{4} + \\dfrac{V_{R'} - V_{Q'}}{2} = 0 \\;\\Longrightarrow\\; 3V_{R'} = V_R + 2V_{Q'}$\n\nAt $Q'$: $\\quad \\dfrac{V_{Q'} - V_Q}{10} + \\dfrac{V_{Q'} - V_{R'}}{2} + \\dfrac{V_{Q'}}{2} = 0 \\;\\Longrightarrow\\; 11V_{Q'} = V_Q + 5V_{R'}$\n\n**Solve.** Putting $V_R = (V_Q + V_{R'})/2$ into the $R'$ equation gives\n\n$$5V_{R'} = V_Q + 4V_{Q'}$$\n\nand combining that with the $Q'$ equation,\n\n$$11V_{Q'} = V_Q + (V_Q + 4V_{Q'}) \\;\\Longrightarrow\\; 7V_{Q'} = 2V_Q \\;\\Longrightarrow\\; V_{Q'} = \\tfrac{2}{7}V_Q$$\n$$5V_{R'} = V_Q + \\tfrac{8}{7}V_Q = \\tfrac{15}{7}V_Q \\;\\Longrightarrow\\; V_{R'} = \\tfrac{3}{7}V_Q$$\n\nSubstituting these into the $Q$ equation (multiplied through by 20):\n\n$$17V_Q - 5V_{R'} - 4V_{Q'} = 96 \\;\\Longrightarrow\\; 17V_Q - \\tfrac{15}{7}V_Q - \\tfrac{8}{7}V_Q = 96$$\n$$\\frac{96}{7}V_Q = 96 \\;\\Longrightarrow\\; V_Q = 7\\ \\mathrm{V}$$\n\nso $V_{Q'} = 2$ V, $V_{R'} = 3$ V and $V_R = \\tfrac{7+3}{2} = 5$ V.\n\n**The capacitor.**\n\n$$V_C = V_R - V_{R'} = 5 - 3 = 2\\ \\mathrm{V}$$\n\n$$Q = CV = 100\\ \\mu\\mathrm{F} \\times 2\\ \\mathrm{V} = 200\\ \\mu\\mathrm{C}$$",
+   "svg": "<svg viewBox=\"0 0 540 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 12 volt cell on the left rail drives a ladder. The top wire carries a 5 ohm, a 4 ohm and a 10 ohm resistor in series between junctions P, Q, R and S. Vertical rungs of 12 ohm, 10 ohm and 4 ohm hang from P, Q and R, and a 100 microfarad capacitor hangs from S. The bottom wire carries two 2 ohm resistors between the feet of the rungs.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 12 volt cell on the left rail drives a ladder. The top wire carries a 5 ohm, a 4 ohm and a 10 ohm resistor in series between junctions P, Q, R and S. Vertical rungs of 12 ohm, 10 ohm and 4 ohm hang from P, Q and R, and a 100 microfarad capacitor hangs from S. The bottom wire carries two 2 ohm resistors between the feet of the rungs.</title><path d=\"M 50 60 L 110 60\"/><path d=\"M 50 200 L 110 200\"/><path d=\"M 50 60 L 50 108\"/><path d=\"M 50 152 L 50 200\"/><path d=\"M 350 200 L 470 200\"/><g transform=\"translate(50,130) rotate(90)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"36\" y=\"130\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">12 V</text><g transform=\"translate(170,60) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"170\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">5 Ω</text><g transform=\"translate(290,60) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"290\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(410,60) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"410\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 Ω</text><g transform=\"translate(110,130) rotate(90)\"><path d=\"M -70 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 70 0\"/></g><text x=\"126\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">12 Ω</text><g transform=\"translate(230,130) rotate(90)\"><path d=\"M -70 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 70 0\"/></g><text x=\"246\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 Ω</text><g transform=\"translate(350,130) rotate(90)\"><path d=\"M -70 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 70 0\"/></g><text x=\"366\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(470,130) rotate(90)\"><path d=\"M -70 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 70 0\"/></g><text x=\"484\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">100 μF</text><g transform=\"translate(170,200) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"170\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><g transform=\"translate(290,200) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"290\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><circle cx=\"110\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"350\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"470\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"110\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><circle cx=\"350\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><text x=\"104\" y=\"48\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"236\" y=\"48\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"356\" y=\"48\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"476\" y=\"48\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

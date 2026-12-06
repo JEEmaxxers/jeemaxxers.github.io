@@ -1523,11 +1523,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.dielectrics-and-plate-geometry",
+   "pattern_id": "permittivity-from-capacitance-and-resistance",
    "format": "numerical",
-   "question": "",
+   "question": "A parallel plate capacitor has a separation between the plates of 0.885 mm. It has a capacitance of 1 $\\mu$F when the space between the plates is filled with an insulating material of resistivity $1 \\times 10^{13}\\ \\Omega$m and resistance $17.7 \\times 10^{14}\\ \\Omega$. The relative permittivity of the insulating material is $\\alpha \\times 10^{7}$. The value of $\\alpha$ is ________.\n\n(Take the permittivity of free space $= 8.85 \\times 10^{-12}$ F/m)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1535,10 +1535,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Get the plate area from the resistance.** The leakage path runs straight across the gap, so its length is $d$ and its cross-section is the plate area $A$:\n\n$$R = \\frac{\\rho d}{A} \\;\\Longrightarrow\\; A = \\frac{\\rho d}{R} = \\frac{(1\\times10^{13})(8.85\\times10^{-4})}{17.7\\times10^{14}}$$\n\n$$A = \\frac{8.85\\times10^{9}}{1.77\\times10^{15}} = 5\\times10^{-6}\\ \\mathrm{m^2}$$\n\n**Now use the capacitance.**\n\n$$C = \\frac{\\varepsilon_0 \\varepsilon_r A}{d} \\;\\Longrightarrow\\; \\varepsilon_r = \\frac{C d}{\\varepsilon_0 A}$$\n\n$$\\varepsilon_r = \\frac{(1\\times10^{-6})(8.85\\times10^{-4})}{(8.85\\times10^{-12})(5\\times10^{-6})} = \\frac{8.85\\times10^{-10}}{4.425\\times10^{-17}} = 2\\times10^{7}$$\n\n$$\\alpha = 2$$\n\n**A faster route.** Multiplying the two relations, the geometry cancels completely:\n\n$$RC = \\frac{\\rho d}{A}\\cdot\\frac{\\varepsilon_0\\varepsilon_r A}{d} = \\rho\\,\\varepsilon_0\\,\\varepsilon_r$$\n\n$$\\varepsilon_r = \\frac{RC}{\\rho\\varepsilon_0} = \\frac{(17.7\\times10^{14})(10^{-6})}{(10^{13})(8.85\\times10^{-12})} = \\frac{1.77\\times10^{9}}{88.5} = 2\\times10^{7}$$\n\nNeither $A$ nor $d$ is needed at all.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q47",
@@ -1610,11 +1610,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "charge-on-a-capacitor-in-a-resistor-ladder",
    "format": "numerical",
-   "question": "",
+   "question": "The stored charge in the capacitor in the steady state of the circuit shown below is ________ $\\mu$C.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1622,10 +1622,10 @@
     "text": "200"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Kill the dead branches.** In the steady state no current flows into the capacitor, so the 10 $\\Omega$ at the top right carries nothing either — $S$ is reached only through it. That means\n\n$$V_S = V_R$$\n\nand the capacitor's potential difference is the one across the 4 $\\Omega$ rung, between $R$ and the bottom wire beneath it.\n\n**Label the nodes.** Take the battery's negative terminal as zero. The left rail runs unbroken to $P$ at the top and to the foot of the 12 $\\Omega$ at the bottom, so\n\n$$V_P = 12, \\qquad V_{P'} = 0$$\n\nwhere a prime marks the bottom of a rung. Likewise the bottom wire runs unbroken from the foot of the 4 $\\Omega$ rung to the capacitor's lower plate, so $R'$ is the capacitor's other node. The unknowns are $V_Q$, $V_R$, $V_{Q'}$, $V_{R'}$.\n\n(The 12 $\\Omega$ rung sits straight across the ideal battery and draws its own current, but it cannot change any node potential, so it plays no part.)\n\n**Node equations.**\n\nAt $Q$: $\\quad \\dfrac{V_Q - 12}{5} + \\dfrac{V_Q - V_R}{4} + \\dfrac{V_Q - V_{Q'}}{10} = 0$\n\nAt $R$: $\\quad \\dfrac{V_R - V_Q}{4} + \\dfrac{V_R - V_{R'}}{4} = 0 \\;\\Longrightarrow\\; V_R = \\dfrac{V_Q + V_{R'}}{2}$\n\nAt $R'$: $\\quad \\dfrac{V_{R'} - V_R}{4} + \\dfrac{V_{R'} - V_{Q'}}{2} = 0 \\;\\Longrightarrow\\; 3V_{R'} = V_R + 2V_{Q'}$\n\nAt $Q'$: $\\quad \\dfrac{V_{Q'} - V_Q}{10} + \\dfrac{V_{Q'} - V_{R'}}{2} + \\dfrac{V_{Q'}}{2} = 0 \\;\\Longrightarrow\\; 11V_{Q'} = V_Q + 5V_{R'}$\n\n**Solve.** Putting $V_R = (V_Q + V_{R'})/2$ into the $R'$ equation gives\n\n$$5V_{R'} = V_Q + 4V_{Q'}$$\n\nand combining that with the $Q'$ equation,\n\n$$11V_{Q'} = V_Q + (V_Q + 4V_{Q'}) \\;\\Longrightarrow\\; 7V_{Q'} = 2V_Q \\;\\Longrightarrow\\; V_{Q'} = \\tfrac{2}{7}V_Q$$\n$$5V_{R'} = V_Q + \\tfrac{8}{7}V_Q = \\tfrac{15}{7}V_Q \\;\\Longrightarrow\\; V_{R'} = \\tfrac{3}{7}V_Q$$\n\nSubstituting these into the $Q$ equation (multiplied through by 20):\n\n$$17V_Q - 5V_{R'} - 4V_{Q'} = 96 \\;\\Longrightarrow\\; 17V_Q - \\tfrac{15}{7}V_Q - \\tfrac{8}{7}V_Q = 96$$\n$$\\frac{96}{7}V_Q = 96 \\;\\Longrightarrow\\; V_Q = 7\\ \\mathrm{V}$$\n\nso $V_{Q'} = 2$ V, $V_{R'} = 3$ V and $V_R = \\tfrac{7+3}{2} = 5$ V.\n\n**The capacitor.**\n\n$$V_C = V_R - V_{R'} = 5 - 3 = 2\\ \\mathrm{V}$$\n\n$$Q = CV = 100\\ \\mu\\mathrm{F} \\times 2\\ \\mathrm{V} = 200\\ \\mu\\mathrm{C}$$",
+   "svg": "<svg viewBox=\"0 0 540 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 12 volt cell on the left rail drives a ladder. The top wire carries a 5 ohm, a 4 ohm and a 10 ohm resistor in series between junctions P, Q, R and S. Vertical rungs of 12 ohm, 10 ohm and 4 ohm hang from P, Q and R, and a 100 microfarad capacitor hangs from S. The bottom wire carries two 2 ohm resistors between the feet of the rungs.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 12 volt cell on the left rail drives a ladder. The top wire carries a 5 ohm, a 4 ohm and a 10 ohm resistor in series between junctions P, Q, R and S. Vertical rungs of 12 ohm, 10 ohm and 4 ohm hang from P, Q and R, and a 100 microfarad capacitor hangs from S. The bottom wire carries two 2 ohm resistors between the feet of the rungs.</title><path d=\"M 50 60 L 110 60\"/><path d=\"M 50 200 L 110 200\"/><path d=\"M 50 60 L 50 108\"/><path d=\"M 50 152 L 50 200\"/><path d=\"M 350 200 L 470 200\"/><g transform=\"translate(50,130) rotate(90)\"><path d=\"M -22 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 22 0\"/></g><text x=\"36\" y=\"130\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">12 V</text><g transform=\"translate(170,60) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"170\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">5 Ω</text><g transform=\"translate(290,60) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"290\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(410,60) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"410\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 Ω</text><g transform=\"translate(110,130) rotate(90)\"><path d=\"M -70 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 70 0\"/></g><text x=\"126\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">12 Ω</text><g transform=\"translate(230,130) rotate(90)\"><path d=\"M -70 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 70 0\"/></g><text x=\"246\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 Ω</text><g transform=\"translate(350,130) rotate(90)\"><path d=\"M -70 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 70 0\"/></g><text x=\"366\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4 Ω</text><g transform=\"translate(470,130) rotate(90)\"><path d=\"M -70 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 70 0\"/></g><text x=\"484\" y=\"130\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">100 μF</text><g transform=\"translate(170,200) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"170\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><g transform=\"translate(290,200) rotate(0)\"><path d=\"M -60 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 60 0\"/></g><text x=\"290\" y=\"222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><circle cx=\"110\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"350\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"470\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"110\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><circle cx=\"350\" cy=\"200\" r=\"3\" fill=\"currentColor\"/><text x=\"104\" y=\"48\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"236\" y=\"48\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"356\" y=\"48\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"476\" y=\"48\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q50",
