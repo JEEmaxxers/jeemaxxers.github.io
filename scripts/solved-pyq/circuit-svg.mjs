@@ -97,6 +97,21 @@ const ELEM = {
     d += ` L ${a + 22} 0`;
     return [seg(-L / 2, 0, a, 0), path(d), seg(11, 0, L / 2, 0)];
   },
+  // Inductor: four semicircular bumps, sized to whatever lead length the spec asks for.
+  ind: (L) => {
+    const w = Math.max(16, Math.min(40, L - 8)), r = w / 8;
+    let d = `M ${n2(-w / 2)} 0`;
+    for (let k = 0; k < 4; k++) d += ` a ${n2(r)} ${n2(r)} 0 0 1 ${n2(2 * r)} 0`;
+    return [seg(-L / 2, 0, -w / 2, 0), path(d), seg(w / 2, 0, L / 2, 0)];
+  },
+  // Open switch: two contacts with the blade lifted off the right one.
+  sw: (L) => [
+    seg(-L / 2, 0, -8, 0),
+    path("M -8 0 L 7 -11"),
+    `<circle cx="-8" cy="0" r="2.6" fill="currentColor"/>`,
+    `<circle cx="8" cy="0" r="2.6" fill="currentColor"/>`,
+    seg(8, 0, L / 2, 0),
+  ],
   diode: (L) => [
     seg(-L / 2, 0, -5, 0),
     path("M -5 -7 L -5 7 L 5 0 Z", TRI),

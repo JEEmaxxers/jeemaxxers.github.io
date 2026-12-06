@@ -1,0 +1,178 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.emi",
+ "chapterSlug": "emi",
+ "chapterFullSlug": "phy-emi",
+ "chapterName": "Electromagnetic Induction",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.emi.induced-emf-and-current",
+ "subtopicSlug": "induced-emf-and-current",
+ "subtopicName": "Induced emf and induced current",
+ "patterns": [
+  {
+   "id": "power-dissipated-when-the-coil-is-rescaled",
+   "name": "Power dissipated when every dimension of the coil is rescaled",
+   "approach_note": "Track $P = \\varepsilon^2/R_{\\text{coil}}$ through the scaling. The emf scales as $NA$, while the coil's own resistance scales as $\\dfrac{N\\sqrt A}{r^2}$ — the wire length goes as turns $\\times$ perimeter, and perimeter goes as $\\sqrt{A}$. Missing that $\\sqrt{A}$ is the usual slip.",
+   "count": 1
+  },
+  {
+   "id": "emf-of-a-rod-in-a-non-uniform-field",
+   "name": "Rotating rod in a radially varying field",
+   "approach_note": "The field is not constant along the rod, so integrate: $\\varepsilon = \\int_0^L B(r)\\,\\omega r\\,dr$. With an exponential $B(r)$ this is a standard integration by parts — do it symbolically and only then compare with the options.",
+   "count": 1
+  },
+  {
+   "id": "induced-current-from-a-time-varying-field",
+   "name": "Induced current from a polynomial B(t)",
+   "approach_note": "Differentiate $B(t)$, evaluate at the required instant, then $\\varepsilon = A\\,\\dfrac{dB}{dt}$ and $I = \\varepsilon/R$. The area stays constant, so it comes straight out of the derivative — the only care is converting the radius to metres.",
+   "count": 1
+  },
+  {
+   "id": "maximum-emf-from-a-sinusoidal-field",
+   "name": "Maximum emf from a sinusoidal field at an angle",
+   "approach_note": "The flux is $BA\\cos\\theta$ with $\\theta$ the angle between the **normal** and the field, so the $\\cos\\theta$ is a constant factor. Differentiating a $\\sin(\\omega t)$ brings down $\\omega$, and the peak emf is $B_0 A \\omega \\cos\\theta$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q38",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "power-dissipated-when-the-coil-is-rescaled",
+   "format": "single",
+   "question": "When a coil is placed in a time dependent magnetic field the power dissipated in it is $P$. The number of turns, area of the coil and radius of the coil wire are $N$, $A$ and $r$ respectively. For a second coil number of turns, area of the coil and radius of the coil wire are $2N$, $2A$ and $3r$ respectively. When the first coil is replaced with second coil the power dissipated in it is $\\sqrt2\\,\\alpha P$. The value of $\\alpha$ is ______.",
+   "options": [
+    "36",
+    "$128\\sqrt2$",
+    "16",
+    "64"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "36"
+   },
+   "answer_source": "official",
+   "solution": "**How the emf scales.** For a coil of $N$ turns and area $A$ in a changing field,\n$$\\varepsilon = NA\\,\\frac{dB}{dt} \\;\\propto\\; NA.$$\nDoubling both $N$ and $A$ therefore multiplies the emf by 4.\n\n**How the coil's own resistance scales.** The wire's length is turns $\\times$ perimeter, and for a fixed shape the perimeter goes as $\\sqrt A$, so\n$$R_{\\text{coil}} = \\frac{\\rho\\,\\ell}{\\pi r^2} \\;\\propto\\; \\frac{N\\sqrt A}{r^2}.$$\nWith $N \\to 2N$, $A \\to 2A$, $r \\to 3r$:\n$$\\frac{R_2}{R_1} = \\frac{2 \\cdot \\sqrt2}{3^2} = \\frac{2\\sqrt2}{9}.$$\n\n**Put them together.**\n$$\\frac{P_2}{P_1} = \\frac{\\varepsilon_2^2/R_2}{\\varepsilon_1^2/R_1} = \\frac{4^2}{\\;2\\sqrt2/9\\;} = \\frac{16 \\times 9}{2\\sqrt2} = \\frac{144}{2\\sqrt2} = \\frac{72}{\\sqrt2} = 36\\sqrt2.$$\n\n**Compare with the given form** $P_2 = \\sqrt2\\,\\alpha P$:\n$$\\alpha = 36.$$\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "emf-of-a-rod-in-a-non-uniform-field",
+   "format": "single",
+   "question": "A metal rod of length $L$ rotates about one end at origin with a uniform angular velocity $\\omega$. The magnetic field radially falls off as $B(r) = B_0 e^{-\\lambda r}$; $\\lambda$ being a positive constant. The emf induced (neglecting the centripetal force on electrons in the rod) is:",
+   "options": [
+    "$B_0\\omega\\left[\\frac{1}{\\lambda^2} - e^{-\\lambda L}\\left(\\frac{1}{\\lambda^2} + \\frac{L}{\\lambda}\\right)\\right]$",
+    "$B_0\\omega\\left[\\frac{1}{\\lambda^2} + e^{-\\lambda L}\\left(\\frac{1}{\\lambda^2} + \\frac{L}{\\lambda}\\right)\\right]$",
+    "$B_0\\omega\\left[\\frac{4}{\\lambda^2} - e^{-2\\lambda L}\\left(\\frac{1}{\\lambda^2} + \\frac{2L}{\\lambda}\\right)\\right]$",
+    "$B_0\\omega\\left[\\frac{3}{\\lambda^2} - e^{-3\\lambda L}\\left(\\frac{3}{\\lambda^2} + \\frac{L}{\\lambda}\\right)\\right]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$B_0\\omega\\left[\\frac{1}{\\lambda^2} - e^{-\\lambda L}\\left(\\frac{1}{\\lambda^2} + \\frac{L}{\\lambda}\\right)\\right]$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the integral.** An element $dr$ at distance $r$ from the pivot moves with speed $v = \\omega r$ through a field $B(r)$, contributing $d\\varepsilon = B(r)\\,v\\,dr$. So\n$$\\varepsilon = \\int_0^L B_0 e^{-\\lambda r}\\,\\omega r\\,dr = B_0\\omega \\int_0^L r\\,e^{-\\lambda r}\\,dr.$$\n\n**Integrate by parts** with $u = r$, $dv = e^{-\\lambda r}dr$:\n$$\\int_0^L r e^{-\\lambda r}dr = \\left[-\\frac{r}{\\lambda}e^{-\\lambda r}\\right]_0^L + \\frac1\\lambda\\int_0^L e^{-\\lambda r}dr$$\n$$= -\\frac{L}{\\lambda}e^{-\\lambda L} + \\frac{1}{\\lambda}\\cdot\\frac{1 - e^{-\\lambda L}}{\\lambda}$$\n$$= \\frac{1}{\\lambda^2} - e^{-\\lambda L}\\left(\\frac{1}{\\lambda^2} + \\frac{L}{\\lambda}\\right).$$\n\n**Therefore**\n$$\\varepsilon = B_0\\omega\\left[\\frac{1}{\\lambda^2} - e^{-\\lambda L}\\left(\\frac{1}{\\lambda^2} + \\frac{L}{\\lambda}\\right)\\right].$$\n\n*(Limit check: as $\\lambda \\to 0$ the bracket tends to $L^2/2$, recovering the familiar uniform-field result $\\varepsilon = \\tfrac12 B\\omega L^2$.)*\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q50",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "induced-current-from-a-time-varying-field",
+   "format": "numerical",
+   "question": "A circular loop of radius 20 cm and resistance 2 $\\Omega$ is placed in a time varying magnetic field $\\vec{B} = \\left(2t^2 + 2t + 3\\right)$ T. At $t = 0$, for the plane of the loop being perpendicular to the magnetic field and, the induced current in the loop at $t = 3$ s is $\\dfrac{\\alpha}{50}$ A. The value of $\\alpha$ is ______. (Take $\\pi = 22/7$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 44,
+    "text": "44"
+   },
+   "answer_source": "official",
+   "solution": "**Area of the loop.**\n$$A = \\pi r^2 = \\frac{22}{7}(0.2)^2 = \\frac{22}{7}(0.04)\\ \\mathrm{m^2}.$$\n\n**Rate of change of the field.**\n$$\\frac{dB}{dt} = 4t + 2 \\;\\Longrightarrow\\; \\left.\\frac{dB}{dt}\\right|_{t=3} = 14\\ \\mathrm{T/s}.$$\n\n**Induced emf.** The field stays perpendicular to the plane, so the flux is simply $BA$:\n$$\\varepsilon = A\\,\\frac{dB}{dt} = \\frac{22}{7}(0.04)(14) = 22 \\times 0.04 \\times 2 = 1.76\\ \\mathrm{V}.$$\n\n**Induced current.**\n$$I = \\frac{\\varepsilon}{R} = \\frac{1.76}{2} = 0.88\\ \\mathrm{A} = \\frac{44}{50}\\ \\mathrm{A}.$$\n\n$$\\alpha = 44.$$\n\n**Answer: 44.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q39",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 39,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "maximum-emf-from-a-sinusoidal-field",
+   "format": "single",
+   "question": "A square loop of side 2 cm is placed in a time varying magnetic field with magnitude as $B = 0.4\\sin(300t)$ Tesla. The normal to the plane of loop makes an angle of 60° with the field. The maximum induced emf produced in the loop is ______ mV.",
+   "options": [
+    "12",
+    "18",
+    "21",
+    "24"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "24"
+   },
+   "answer_source": "official",
+   "solution": "**Flux through the loop.** With $A = (0.02)^2 = 4\\times10^{-4}\\ \\mathrm{m^2}$ and the normal at $60^\\circ$ to the field,\n$$\\Phi = BA\\cos 60^\\circ = 0.4\\sin(300t) \\times 4\\times10^{-4} \\times \\tfrac12.$$\nThe $\\cos 60^\\circ$ is a fixed geometric factor — the loop does not rotate.\n\n**Differentiate.**\n$$\\varepsilon = -\\frac{d\\Phi}{dt} = -0.4(300)\\cos(300t) \\times 4\\times10^{-4} \\times \\tfrac12.$$\n\n**Peak value.** Taking $|\\cos(300t)| = 1$:\n$$\\varepsilon_{\\max} = 0.4 \\times 300 \\times 4\\times10^{-4} \\times 0.5 = 120 \\times 4\\times10^{-4} \\times 0.5 = 0.024\\ \\mathrm{V} = 24\\ \\mathrm{mV}.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1370,22 +1370,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.inductance-and-mutual-inductance",
+   "pattern_id": "mutual-inductance-of-nested-loops",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A circular current loop of radius $R$ is placed inside square loop of side length $L$ $(L \\gg R)$ such that they are co-planar and their centers coincide. The permeability of free space is $\\mu_0$. The mutual inductance between circular loop and square loop is ______.",
+   "options": [
+    "$2\\sqrt2\\,\\frac{\\mu_0 L^2}{R}$",
+    "$\\sqrt2\\,\\frac{\\mu_0 L^2}{R}$",
+    "$\\sqrt2\\,\\frac{\\mu_0 R^2}{L}$",
+    "$2\\sqrt2\\,\\frac{\\mu_0 R^2}{L}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$2\\sqrt2\\,\\frac{\\mu_0 R^2}{L}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Drive the big loop, not the small one.** Mutual inductance is symmetric, and since $L \\gg R$ the square's field is essentially uniform across the tiny circle — so this direction is the easy one.\n\n**Field at the centre of the square.** Each side is a finite straight wire of length $L$ at perpendicular distance $L/2$, subtending $45^\\circ$ on each side of the centre:\n$$B_{\\text{side}} = \\frac{\\mu_0 I}{4\\pi (L/2)}\\left(\\sin 45^\\circ + \\sin 45^\\circ\\right) = \\frac{\\mu_0 I}{2\\pi L}\\cdot\\sqrt2.$$\nAll four sides contribute in the same sense:\n$$B = 4 \\times \\frac{\\sqrt2\\,\\mu_0 I}{2\\pi L} = \\frac{2\\sqrt2\\,\\mu_0 I}{\\pi L}.$$\n\n**Flux through the circular loop.** With $B$ uniform over its area $\\pi R^2$,\n$$\\Phi = B\\,\\pi R^2 = \\frac{2\\sqrt2\\,\\mu_0 I}{\\pi L}\\cdot\\pi R^2 = \\frac{2\\sqrt2\\,\\mu_0 I R^2}{L}.$$\n\n**Mutual inductance.**\n$$M = \\frac{\\Phi}{I} = 2\\sqrt2\\,\\frac{\\mu_0 R^2}{L}.$$\n\n*(A dimension check settles it even faster: inductance must go as $\\mu_0 \\times$ length, and only the options with $R^2/L$ do that.)*\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q44",

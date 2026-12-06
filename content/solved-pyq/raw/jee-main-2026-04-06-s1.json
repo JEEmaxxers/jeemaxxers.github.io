@@ -1346,22 +1346,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.magnetic-energy-and-lr-circuits",
+   "pattern_id": "magnetic-energy-density-in-a-small-volume",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A small cube of side 1 mm is placed at the centre of a circular loop of radius 10 cm carrying a current of 2 A. The magnetic energy stored inside the cube is $\\alpha \\times 10^{-14}$ J. The value of $\\alpha$ is ______. ($\\mu_0 = 4\\pi \\times 10^{-7}$ Tm/A, $\\pi = 3.14$)",
+   "options": [
+    "6.28",
+    "$6.28 \\times 10^{-6}$",
+    "628",
+    "$6.28 \\times 10^{-4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "6.28"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Field at the centre of the loop.**\n$$B = \\frac{\\mu_0 I}{2R} = \\frac{\\left(4\\pi\\times10^{-7}\\right)(2)}{2(0.1)} = 4\\pi\\times10^{-6}\\ \\mathrm{T}.$$\n\n**Energy density.** The cube is 1 mm across against a loop radius of 10 cm, so the field inside it is effectively uniform at that central value:\n$$u = \\frac{B^2}{2\\mu_0} = \\frac{\\left(4\\pi\\times10^{-6}\\right)^2}{2\\left(4\\pi\\times10^{-7}\\right)} = \\frac{16\\pi^2\\times10^{-12}}{8\\pi\\times10^{-7}} = 2\\pi \\times 10^{-5}\\ \\mathrm{J/m^3}.$$\n\n**Multiply by the volume.**\n$$V = \\left(10^{-3}\\right)^3 = 10^{-9}\\ \\mathrm{m^3},$$\n$$U = uV = 2\\pi\\times10^{-5} \\times 10^{-9} = 2\\pi \\times 10^{-14} = 6.28\\times10^{-14}\\ \\mathrm{J}.$$\n\n$$\\alpha = 6.28.$$\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q43",
@@ -1375,22 +1380,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.magnetic-energy-and-lr-circuits",
+   "pattern_id": "inductor-voltage-during-lr-growth",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An inductor of inductance 10 mH having resistance of 100 $\\Omega$ is connected to battery of E.M.F. 1.0 V through a switch as shown in the figure below. After switch is closed, the ratio of instantaneous voltages across the inductor when the current passing through it is 2 mA and 4 mA is ______.",
+   "options": [
+    "4/3",
+    "3/4",
+    "5/3",
+    "3/5"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "4/3"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Use the loop law, not the exponential.** At every instant the battery emf is shared between the resistance and the inductor:\n$$\\varepsilon = iR + V_L \\;\\Longrightarrow\\; V_L = \\varepsilon - iR.$$\n\n**At $i = 2$ mA.**\n$$V_L = 1.0 - \\left(2\\times10^{-3}\\right)(100) = 1.0 - 0.2 = 0.8\\ \\mathrm{V}.$$\n\n**At $i = 4$ mA.**\n$$V_L = 1.0 - \\left(4\\times10^{-3}\\right)(100) = 1.0 - 0.4 = 0.6\\ \\mathrm{V}.$$\n\n**Ratio.**\n$$\\frac{V_L(2\\ \\mathrm{mA})}{V_L(4\\ \\mathrm{mA})} = \\frac{0.8}{0.6} = \\frac43.$$\n\n*(The inductance of 10 mH fixes only how quickly the current climbs towards its final $\\varepsilon/R = 10$ mA; it never enters this ratio.)*\n\n**Answer: option 1.**",
+   "svg": "<svg viewBox=\"0 0 330 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An inductor and a battery in series with a switch, forming a single loop\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>An inductor and a battery in series with a switch, forming a single loop</title><path d=\"M 40 50 L 95 50\"/><path d=\"M 155 50 L 195 50\"/><path d=\"M 235 50 L 290 50\"/><path d=\"M 290 50 L 290 130\"/><path d=\"M 290 130 L 215 130\"/><path d=\"M 155 130 L 40 130\"/><path d=\"M 40 130 L 40 50\"/><g transform=\"translate(125,50) rotate(0)\"><path d=\"M -30 0 L -20 0\"/><path d=\"M -20 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0\"/><path d=\"M 20 0 L 30 0\"/></g><g transform=\"translate(215,50) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 20 0\"/></g><g transform=\"translate(185,130) rotate(0)\"><path d=\"M -30 0 L -8 0\"/><path d=\"M -8 0 L 7 -11\"/><circle cx=\"-8\" cy=\"0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"8\" cy=\"0\" r=\"2.6\" fill=\"currentColor\"/><path d=\"M 8 0 L 30 0\"/></g></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q44",

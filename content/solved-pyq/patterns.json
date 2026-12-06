@@ -1758,6 +1758,57 @@
    "approach_note": "Balance weight against electric force: $qE=mg$ with $m=\\rho\\cdot\\tfrac43\\pi r^3$, then convert the field to a potential difference with $V=Ed$. Finish by deciding which plate must be at the higher potential — the field has to push the charge upward, so for a positive drop the field points up and the lower plate is the positive one."
   }
  ],
+ "phy.emi.induced-emf-and-current": [
+  {
+   "id": "power-dissipated-when-the-coil-is-rescaled",
+   "name": "Power dissipated when every dimension of the coil is rescaled",
+   "approach_note": "Track $P = \\varepsilon^2/R_{\\text{coil}}$ through the scaling. The emf scales as $NA$, while the coil's own resistance scales as $\\dfrac{N\\sqrt A}{r^2}$ — the wire length goes as turns $\\times$ perimeter, and perimeter goes as $\\sqrt{A}$. Missing that $\\sqrt{A}$ is the usual slip."
+  },
+  {
+   "id": "emf-of-a-rod-in-a-non-uniform-field",
+   "name": "Rotating rod in a radially varying field",
+   "approach_note": "The field is not constant along the rod, so integrate: $\\varepsilon = \\int_0^L B(r)\\,\\omega r\\,dr$. With an exponential $B(r)$ this is a standard integration by parts — do it symbolically and only then compare with the options."
+  },
+  {
+   "id": "induced-current-from-a-time-varying-field",
+   "name": "Induced current from a polynomial B(t)",
+   "approach_note": "Differentiate $B(t)$, evaluate at the required instant, then $\\varepsilon = A\\,\\dfrac{dB}{dt}$ and $I = \\varepsilon/R$. The area stays constant, so it comes straight out of the derivative — the only care is converting the radius to metres."
+  },
+  {
+   "id": "maximum-emf-from-a-sinusoidal-field",
+   "name": "Maximum emf from a sinusoidal field at an angle",
+   "approach_note": "The flux is $BA\\cos\\theta$ with $\\theta$ the angle between the **normal** and the field, so the $\\cos\\theta$ is a constant factor. Differentiating a $\\sin(\\omega t)$ brings down $\\omega$, and the peak emf is $B_0 A \\omega \\cos\\theta$."
+  }
+ ],
+ "phy.emi.inductance-and-mutual-inductance": [
+  {
+   "id": "mutual-inductance-of-nested-loops",
+   "name": "Mutual inductance of a small loop inside a large one",
+   "approach_note": "Always drive the **large** loop and compute the flux through the **small** one — because $L \\gg R$, the field is essentially uniform over the small loop and the flux is just $B \\times \\pi R^2$. Mutual inductance is symmetric, so this gives the same $M$ as the impossible other direction."
+  },
+  {
+   "id": "emf-of-a-solenoid-from-its-self-inductance",
+   "name": "Solenoid emf from its self-inductance",
+   "approach_note": "Compute $L = \\mu_0 n^2 A \\ell$ with $n$ as turns **per metre**, then $\\varepsilon = L\\,\\dfrac{\\Delta I}{\\Delta t}$. Converting 10 turns/cm to 1000 turns/m before squaring is where this question is won or lost."
+  }
+ ],
+ "phy.emi.magnetic-energy-and-lr-circuits": [
+  {
+   "id": "energy-split-between-series-and-parallel-inductors",
+   "name": "Energy split between series and parallel inductors",
+   "approach_note": "Find the equivalent inductance for the total energy $\\tfrac12 L_{\\text{eq}}I^2$, then note that the parallel branches each carry only **half** the current, so each stores $\\tfrac12 L(I/2)^2$. The factor of four from the halved current is what makes the ratio come out as it does."
+  },
+  {
+   "id": "magnetic-energy-density-in-a-small-volume",
+   "name": "Magnetic energy stored in a small volume",
+   "approach_note": "The region is tiny compared with the loop, so the field inside it is uniform at its central value $B = \\mu_0I/2R$. Then the energy is simply $u \\times V$ with $u = B^2/2\\mu_0$ — no integration is needed, which is the point of making the cube small."
+  },
+  {
+   "id": "inductor-voltage-during-lr-growth",
+   "name": "Inductor voltage at a given current during LR growth",
+   "approach_note": "Do not go near the exponential. Kirchhoff's loop law gives $V_L = \\varepsilon - iR$ at every instant, so the voltage follows directly from the current you are told. The inductance only sets how fast that current is reached."
+  }
+ ],
  "phy.fluids.buoyancy-and-pressure": [
   {
    "id": "extra-load-on-a-floating-body",

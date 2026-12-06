@@ -1254,22 +1254,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "maximum-emf-from-a-sinusoidal-field",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A square loop of side 2 cm is placed in a time varying magnetic field with magnitude as $B = 0.4\\sin(300t)$ Tesla. The normal to the plane of loop makes an angle of 60° with the field. The maximum induced emf produced in the loop is ______ mV.",
+   "options": [
+    "12",
+    "18",
+    "21",
+    "24"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "24"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Flux through the loop.** With $A = (0.02)^2 = 4\\times10^{-4}\\ \\mathrm{m^2}$ and the normal at $60^\\circ$ to the field,\n$$\\Phi = BA\\cos 60^\\circ = 0.4\\sin(300t) \\times 4\\times10^{-4} \\times \\tfrac12.$$\nThe $\\cos 60^\\circ$ is a fixed geometric factor — the loop does not rotate.\n\n**Differentiate.**\n$$\\varepsilon = -\\frac{d\\Phi}{dt} = -0.4(300)\\cos(300t) \\times 4\\times10^{-4} \\times \\tfrac12.$$\n\n**Peak value.** Taking $|\\cos(300t)| = 1$:\n$$\\varepsilon_{\\max} = 0.4 \\times 300 \\times 4\\times10^{-4} \\times 0.5 = 120 \\times 4\\times10^{-4} \\times 0.5 = 0.024\\ \\mathrm{V} = 24\\ \\mathrm{mV}.$$\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q40",

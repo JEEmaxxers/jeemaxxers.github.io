@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 511,
+   "count": 520,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 135,
+     "count": 144,
      "units": [
       {
        "name": "General & Mechanics",
@@ -576,6 +576,84 @@
             {
              "id": "dipole-oscillating-in-a-uniform-field",
              "name": "Dipole oscillating in a uniform field",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.emi",
+         "slug": "emi",
+         "fullSlug": "phy-emi",
+         "name": "Electromagnetic Induction",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "phy.emi.induced-emf-and-current",
+           "slug": "induced-emf-and-current",
+           "name": "Induced emf and induced current",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "power-dissipated-when-the-coil-is-rescaled",
+             "name": "Power dissipated when every dimension of the coil is rescaled",
+             "count": 1
+            },
+            {
+             "id": "emf-of-a-rod-in-a-non-uniform-field",
+             "name": "Rotating rod in a radially varying field",
+             "count": 1
+            },
+            {
+             "id": "induced-current-from-a-time-varying-field",
+             "name": "Induced current from a polynomial B(t)",
+             "count": 1
+            },
+            {
+             "id": "maximum-emf-from-a-sinusoidal-field",
+             "name": "Maximum emf from a sinusoidal field at an angle",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.emi.magnetic-energy-and-lr-circuits",
+           "slug": "magnetic-energy-and-lr-circuits",
+           "name": "Magnetic energy and LR circuits",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "energy-split-between-series-and-parallel-inductors",
+             "name": "Energy split between series and parallel inductors",
+             "count": 1
+            },
+            {
+             "id": "magnetic-energy-density-in-a-small-volume",
+             "name": "Magnetic energy stored in a small volume",
+             "count": 1
+            },
+            {
+             "id": "inductor-voltage-during-lr-growth",
+             "name": "Inductor voltage at a given current during LR growth",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.emi.inductance-and-mutual-inductance",
+           "slug": "inductance-and-mutual-inductance",
+           "name": "Self and mutual inductance",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "mutual-inductance-of-nested-loops",
+             "name": "Mutual inductance of a small loop inside a large one",
+             "count": 1
+            },
+            {
+             "id": "emf-of-a-solenoid-from-its-self-inductance",
+             "name": "Solenoid emf from its self-inductance",
              "count": 1
             }
            ]
@@ -3684,10 +3762,10 @@
   }
  },
  "totals": {
-  "published": 511,
+  "published": 520,
   "held": 4,
-  "notTranscribed": 160,
-  "subtopics": 164,
-  "patterns": 375
+  "notTranscribed": 151,
+  "subtopics": 167,
+  "patterns": 384
  }
 }

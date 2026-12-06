@@ -1587,11 +1587,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.magnetic-energy-and-lr-circuits",
+   "pattern_id": "energy-split-between-series-and-parallel-inductors",
    "format": "numerical",
-   "question": "",
+   "question": "In the given circuit below inductance values of $L_1$, $L_2$ and $L_3$ are same. The magnetic energy stored in the entire circuit is $(U_t)$ and that stored in the $L_2$ inductor is $(U_l)$. $U_t / U_l$ is ______. (Ignore the mutual inductance if any)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1599,10 +1599,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Equivalent inductance.** $L_2$ and $L_3$ are in parallel, each of value $L$, so that pair is $L/2$. In series with $L_1$:\n$$L_{\\text{eq}} = L + \\frac{L}{2} = \\frac{3L}{2}.$$\n\n**Total energy.** The full current $I$ flows through $L_1$ and then into the pair, so\n$$U_t = \\frac12 L_{\\text{eq}} I^2 = \\frac12\\cdot\\frac{3L}{2}\\cdot I^2 = \\frac34 L I^2.$$\n\n**Energy in $L_2$ alone.** The two equal parallel inductors split the current equally, so each carries $I/2$:\n$$U_l = \\frac12 L \\left(\\frac{I}{2}\\right)^2 = \\frac{LI^2}{8}.$$\n\n**Ratio.**\n$$\\frac{U_t}{U_l} = \\frac{\\tfrac34 LI^2}{\\tfrac18 LI^2} = \\frac34 \\times 8 = 6.$$\n\n*(Check by adding up the parts: $L_1$ stores $\\tfrac12 LI^2$, and $L_2$ and $L_3$ store $\\tfrac18 LI^2$ each — total $\\tfrac34 LI^2$ ✓.)*\n\n**Answer: 6.**",
+   "svg": "<svg viewBox=\"0 0 330 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Inductor L1 in series with a parallel pair L2 and L3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Inductor L1 in series with a parallel pair L2 and L3</title><path d=\"M 102 80 L 135 80\"/><path d=\"M 135 42 L 135 118\"/><path d=\"M 135 42 L 155 42\"/><path d=\"M 215 42 L 240 42\"/><path d=\"M 135 118 L 155 118\"/><path d=\"M 215 118 L 240 118\"/><path d=\"M 240 42 L 240 118\"/><g transform=\"translate(80,80) rotate(0)\"><path d=\"M -22 0 L -18 0\"/><path d=\"M -18 0 a 4.5 4.5 0 0 1 9 0 a 4.5 4.5 0 0 1 9 0 a 4.5 4.5 0 0 1 9 0 a 4.5 4.5 0 0 1 9 0\"/><path d=\"M 18 0 L 22 0\"/></g><text x=\"80\" y=\"63\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">L<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(185,42) rotate(0)\"><path d=\"M -30 0 L -20 0\"/><path d=\"M -20 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0\"/><path d=\"M 20 0 L 30 0\"/></g><text x=\"185\" y=\"24\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">L<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(185,118) rotate(0)\"><path d=\"M -30 0 L -20 0\"/><path d=\"M -20 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0\"/><path d=\"M 20 0 L 30 0\"/></g><text x=\"185\" y=\"138\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">L<tspan font-size=\"10\" dy=\"3.38\">3</tspan><tspan dy=\"-3.38\"> </tspan></text><circle cx=\"135\" cy=\"80\" r=\"3\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"80\" r=\"3\" fill=\"currentColor\"/><path d=\"M 20 80 L 58 80\"/><path d=\"M 58 80 L 51 83.6 L 51 76.4 Z\" fill=\"currentColor\"/><path d=\"M 240 80 L 300 80\"/><path d=\"M 300 80 L 293 83.6 L 293 76.4 Z\" fill=\"currentColor\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q51",

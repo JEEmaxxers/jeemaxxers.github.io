@@ -1303,22 +1303,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.inductance-and-mutual-inductance",
+   "pattern_id": "emf-of-a-solenoid-from-its-self-inductance",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A 30 cm long solenoid has 10 turns per cm and area of 5 cm$^2$. The current through the solenoid coil varies from 2 A to 4 A in 3.14 s. The e.m.f. induced in the coil is $\\alpha \\times 10^{-5}$ V. The value $\\alpha$ is ______.",
+   "options": [
+    "60",
+    "12",
+    "120",
+    "34"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Convert everything to SI.**\n$$\\ell = 0.3\\ \\mathrm{m}, \\qquad n = 10\\ \\text{turns/cm} = 1000\\ \\text{turns/m}, \\qquad A = 5\\times10^{-4}\\ \\mathrm{m^2}.$$\n\n**Self-inductance.**\n$$L = \\mu_0 n^2 A \\ell = \\left(4\\pi\\times10^{-7}\\right)\\left(10^{6}\\right)\\left(5\\times10^{-4}\\right)(0.3)$$\n$$= 4\\pi\\times10^{-7} \\times 10^{6} \\times 1.5\\times10^{-4} = 6\\pi \\times 10^{-5}\\ \\mathrm{H}.$$\n\n**Rate of change of current.**\n$$\\frac{\\Delta I}{\\Delta t} = \\frac{4 - 2}{3.14} = \\frac{2}{\\pi}\\ \\mathrm{A/s}.$$\n\n**Induced emf.** The $\\pi$ cancels — which is why 3.14 s was chosen:\n$$\\varepsilon = L\\,\\frac{\\Delta I}{\\Delta t} = 6\\pi\\times10^{-5} \\times \\frac{2}{\\pi} = 12\\times10^{-5}\\ \\mathrm{V}.$$\n\n$$\\alpha = 12.$$\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q41",
