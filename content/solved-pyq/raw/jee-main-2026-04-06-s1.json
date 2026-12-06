@@ -1622,22 +1622,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.mole-concept",
    "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "empirical-formula-from-percentage-composition",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An oxide of iron contains 69.9% iron, its empirical formula, is: (Given: Molar mass of Fe and O are 56 and 16 g mol$^{-1}$ respectively.)",
+   "options": [
+    "FeO",
+    "Fe$_2$O$_3$",
+    "Fe$_3$O$_4$",
+    "FeO$_3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "Fe$_2$O$_3$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Take 100 g of the oxide.**\n$$m_{\\mathrm{Fe}} = 69.9\\ \\mathrm{g}, \\qquad m_{\\mathrm{O}} = 30.1\\ \\mathrm{g}.$$\n\n**Convert to moles.**\n$$n_{\\mathrm{Fe}} = \\frac{69.9}{56} = 1.248, \\qquad n_{\\mathrm{O}} = \\frac{30.1}{16} = 1.881.$$\n\n**Simplest ratio.**\n$$\\mathrm{Fe} : \\mathrm{O} = 1 : \\frac{1.881}{1.248} = 1 : 1.507 \\approx 2 : 3.$$\n\nSo the empirical formula is $\\mathrm{Fe_2O_3}$.\n\n**Cross-check the candidates' own iron percentages.**\n\n| Formula | % Fe |\n| --- | --- |\n| FeO | $56/72 = 77.8\\%$ |\n| Fe$_2$O$_3$ | $112/160 = 70.0\\%$ |\n| Fe$_3$O$_4$ | $168/232 = 72.4\\%$ |\n\nOnly Fe$_2$O$_3$ is close to 69.9%.\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q52",

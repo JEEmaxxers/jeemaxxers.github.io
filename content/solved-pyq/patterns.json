@@ -521,6 +521,55 @@
    "approach_note": "A zero-order plot of $[R]$ against $t$ is a straight line; any curve that bends is of higher order. With the same starting concentration, the curve that falls fastest belongs to the largest $k$ — but only if the two curves have the same order, since otherwise $k$ carries different units and cannot be compared at all."
   }
  ],
+ "che.mole-concept.moles-volumes-and-atom-counts": [
+  {
+   "id": "moles-and-molecules-from-a-gas-volume",
+   "name": "Moles and molecules from a gas volume at STP",
+   "approach_note": "Divide the volume by the molar volume, then multiply by $N_A$. Check which molar volume the numbers were built on — dividing the given volume by both 22.4 L and 22.7 L and seeing which lands on a clean option takes seconds."
+  },
+  {
+   "id": "ordering-samples-by-total-atom-count",
+   "name": "Ordering samples by total number of atoms",
+   "approach_note": "Reduce every entry to **moles of atoms**: moles of substance times atoms per formula unit. Sucrose has 45 atoms per molecule against cyclohexane's 18, which usually decides the order before any gas volume is even converted."
+  },
+  {
+   "id": "samples-with-equal-atom-counts",
+   "name": "Which samples contain equally many atoms",
+   "approach_note": "Compute moles of atoms for each entry and look for repeats. Note that a diatomic gas contributes two atoms per molecule, so equal **molar** amounts of O$_2$ and H$_2$ do contain equally many atoms — that equality is usually the point of the question."
+  },
+  {
+   "id": "matching-masses-to-atom-counts",
+   "name": "Matching masses to numbers of atoms",
+   "approach_note": "Each mass here is chosen to give a round number of moles, so divide by the molar mass first and the arithmetic collapses. Then multiply by the atoms per formula unit — 3 for water, 7 for sulphuric acid, 2 for NaCl, 1 for carbon."
+  }
+ ],
+ "che.mole-concept.stoichiometry-and-composition": [
+  {
+   "id": "mass-from-a-balanced-equation",
+   "name": "Mass of a reactant from the balanced equation",
+   "approach_note": "Balance first, convert the given mass to moles, then use the coefficient ratio. When one reactant is stated to be in excess, the other one sets the scale and no limiting-reagent comparison is needed."
+  },
+  {
+   "id": "combustion-product-from-an-empirical-ratio",
+   "name": "Combustion product from a C : H mass ratio",
+   "approach_note": "Turn the mass ratio into a mole ratio by dividing by the atomic masses — a 12 : 1 mass ratio is a 1 : 1 mole ratio, i.e. empirical CH. The stated number of carbons then fixes the molecular formula, and every carbon becomes one CO$_2$."
+  },
+  {
+   "id": "residue-after-thermal-decomposition",
+   "name": "Residue left after thermal decomposition",
+   "approach_note": "Write the decomposition and ask which product stays in the crucible — the gases leave. For silver carbonate the residue is silver **metal**, not the oxide, which is why the answer is smaller than a careless calculation suggests."
+  },
+  {
+   "id": "limiting-reagent-with-an-impure-reagent",
+   "name": "Limiting reagent with an impure, solution-phase reagent",
+   "approach_note": "Convert volume to mass with the density, apply the purity to get the mass of the actual reagent, and only then take moles. Compare with the other reactant's moles against the equation's ratio; the smaller supply limits the product."
+  },
+  {
+   "id": "empirical-formula-from-percentage-composition",
+   "name": "Empirical formula from percentage composition",
+   "approach_note": "Take 100 g, divide each percentage by its atomic mass, and scale the smallest to 1. A ratio near 1 : 1.5 means 2 : 3, not 1 : 2 — and a quick cross-check of the candidate formulas' own iron percentages settles any doubt."
+  }
+ ],
  "che.practical-organic.chromatography": [
   {
    "id": "rf-after-a-change-in-polarity",

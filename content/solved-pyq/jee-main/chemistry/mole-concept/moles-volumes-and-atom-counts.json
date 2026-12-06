@@ -1,0 +1,182 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.mole-concept",
+ "chapterSlug": "mole-concept",
+ "chapterFullSlug": "che-mole-concept",
+ "chapterName": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.mole-concept.moles-volumes-and-atom-counts",
+ "subtopicSlug": "moles-volumes-and-atom-counts",
+ "subtopicName": "Moles, gas volumes and atom counts",
+ "patterns": [
+  {
+   "id": "moles-and-molecules-from-a-gas-volume",
+   "name": "Moles and molecules from a gas volume at STP",
+   "approach_note": "Divide the volume by the molar volume, then multiply by $N_A$. Check which molar volume the numbers were built on — dividing the given volume by both 22.4 L and 22.7 L and seeing which lands on a clean option takes seconds.",
+   "count": 1
+  },
+  {
+   "id": "ordering-samples-by-total-atom-count",
+   "name": "Ordering samples by total number of atoms",
+   "approach_note": "Reduce every entry to **moles of atoms**: moles of substance times atoms per formula unit. Sucrose has 45 atoms per molecule against cyclohexane's 18, which usually decides the order before any gas volume is even converted.",
+   "count": 1
+  },
+  {
+   "id": "samples-with-equal-atom-counts",
+   "name": "Which samples contain equally many atoms",
+   "approach_note": "Compute moles of atoms for each entry and look for repeats. Note that a diatomic gas contributes two atoms per molecule, so equal **molar** amounts of O$_2$ and H$_2$ do contain equally many atoms — that equality is usually the point of the question.",
+   "count": 1
+  },
+  {
+   "id": "matching-masses-to-atom-counts",
+   "name": "Matching masses to numbers of atoms",
+   "approach_note": "Each mass here is chosen to give a round number of moles, so divide by the molar mass first and the arithmetic collapses. Then multiply by the atoms per formula unit — 3 for water, 7 for sulphuric acid, 2 for NaCl, 1 for carbon.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.moles-volumes-and-atom-counts",
+   "pattern_id": "moles-and-molecules-from-a-gas-volume",
+   "format": "single",
+   "question": "Number of moles and number of molecules in 1.4187 L of SO$_2$ at STP respectively are",
+   "options": [
+    "0.1266; $3.812 \\times 10^{22}$",
+    "0.0633; $3.812 \\times 10^{22}$",
+    "0.1266; $7.6238 \\times 10^{22}$",
+    "0.0633; $7.6238 \\times 10^{22}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "0.0633; $3.812 \\times 10^{22}$"
+   },
+   "answer_source": "official",
+   "solution": "**Moles from the molar volume.** Taking the molar volume at STP as 22.4 L mol$^{-1}$,\n$$n = \\frac{1.4187}{22.4} = 0.0633\\ \\mathrm{mol}.$$\n\n**Molecules.**\n$$N = n\\,N_A = 0.0633 \\times 6.022\\times10^{23} = 3.812\\times10^{22}.$$\n\n*(Which molar volume? Dividing by 22.7 L mol$^{-1}$ would give 0.0625 mol, which matches no option, so this paper is working with 22.4 L mol$^{-1}$. Note that the 04 April shift 2 paper uses 22.7 L mol$^{-1}$ instead — always check against the options.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.moles-volumes-and-atom-counts",
+   "pattern_id": "ordering-samples-by-total-atom-count",
+   "format": "single",
+   "question": "The correct order of total number of atoms present in\n\n(A) 2 moles of cyclohexane\n\n(B) 684 g of sucrose\n\n(C) 90.8 L of dihydrogen at STP\n\nis:",
+   "options": [
+    "C > A > B",
+    "C > B > A",
+    "B > C > A",
+    "B > A > C"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "B > A > C"
+   },
+   "answer_source": "official",
+   "solution": "**(A) Cyclohexane.** $\\mathrm{C_6H_{12}}$ has $6 + 12 = 18$ atoms per molecule, so\n$$2\\ \\mathrm{mol} \\times 18 = 36\\ \\text{mol of atoms}.$$\n\n**(B) Sucrose.** $\\mathrm{C_{12}H_{22}O_{11}}$ has $M = 342\\ \\mathrm{g\\,mol^{-1}}$ and $12 + 22 + 11 = 45$ atoms per molecule:\n$$\\frac{684}{342} = 2\\ \\mathrm{mol} \\;\\Longrightarrow\\; 2 \\times 45 = 90\\ \\text{mol of atoms}.$$\n\n**(C) Dihydrogen.** The volume 90.8 L is exactly $4 \\times 22.7$, so this paper uses the 22.7 L mol$^{-1}$ molar volume:\n$$n = \\frac{90.8}{22.7} = 4\\ \\mathrm{mol} \\;\\Longrightarrow\\; 4 \\times 2 = 8\\ \\text{mol of atoms}.$$\n\n**Order.**\n$$90 > 36 > 8 \\;\\Longrightarrow\\; \\mathrm{B} > \\mathrm{A} > \\mathrm{C}.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.moles-volumes-and-atom-counts",
+   "pattern_id": "samples-with-equal-atom-counts",
+   "format": "single",
+   "question": "Which of the following contain the same number of atoms? (Given: Molar mass in g mol$^{-1}$ of H, He, O and S are 1, 4, 16 and 32 respectively)\n\nA. 2 g of O$_2$ gas\n\nB. 4 g of SO$_2$ gas\n\nC. 1400 mL of O$_2$ at STP\n\nD. 0.05 L of He at STP\n\nE. 0.0625 mol of H$_2$ gas\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A and B only",
+    "B and C only",
+    "C and D only",
+    "A, C and E only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A, C and E only"
+   },
+   "answer_source": "official",
+   "solution": "**Reduce each entry to moles of atoms** (molar volume 22.4 L mol$^{-1}$):\n\n| | Sample | Moles of substance | Atoms per unit | Moles of atoms |\n| --- | --- | --- | --- | --- |\n| A | 2 g O$_2$ | $2/32 = 0.0625$ | 2 | **0.125** |\n| B | 4 g SO$_2$ | $4/64 = 0.0625$ | 3 | 0.1875 |\n| C | 1.4 L O$_2$ | $1.4/22.4 = 0.0625$ | 2 | **0.125** |\n| D | 0.05 L He | $0.05/22.4 = 0.00223$ | 1 | 0.00223 |\n| E | 0.0625 mol H$_2$ | 0.0625 | 2 | **0.125** |\n\n**Read off the matches.** A, C and E all come to 0.125 mol of atoms. B has the same number of *molecules* but three atoms in each, and D is smaller by a factor of about 56.\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.moles-volumes-and-atom-counts",
+   "pattern_id": "matching-masses-to-atom-counts",
+   "format": "single",
+   "question": "Match **List - I** with **List - II**.\n\n| | List - I (Mass of substance) | | List - II (Number of atoms) |\n| --- | --- | --- | --- |\n| A. | 1.8 mg water | I. | $2 \\times 10^{-4} \\times N_A$ |\n| B. | 9.8 mg sulphuric acid | II. | $1.5 \\times 10^{-4} \\times N_A$ |\n| C. | 1.8 mg carbon | III. | $3 \\times 10^{-4} \\times N_A$ |\n| D. | 5.85 mg salt (NaCl) | IV. | $7 \\times 10^{-4} \\times N_A$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-IV, B-III, C-I, D-II",
+    "A-III, B-II, C-IV, D-I",
+    "A-III, B-IV, C-II, D-I",
+    "A-III, B-IV, C-I, D-II"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A-III, B-IV, C-II, D-I"
+   },
+   "answer_source": "official",
+   "solution": "**Each mass is chosen to give a round number of moles.**\n\n**A — water.** $M = 18$, so $n = \\dfrac{1.8\\times10^{-3}}{18} = 10^{-4}$ mol. H$_2$O has 3 atoms:\n$$3\\times10^{-4}\\,N_A \\;\\Rightarrow\\; \\mathbf{A\\text{–}III}.$$\n\n**B — sulphuric acid.** $M = 98$, so $n = \\dfrac{9.8\\times10^{-3}}{98} = 10^{-4}$ mol. H$_2$SO$_4$ has $2+1+4 = 7$ atoms:\n$$7\\times10^{-4}\\,N_A \\;\\Rightarrow\\; \\mathbf{B\\text{–}IV}.$$\n\n**C — carbon.** $M = 12$, so $n = \\dfrac{1.8\\times10^{-3}}{12} = 1.5\\times10^{-4}$ mol, and carbon is monatomic:\n$$1.5\\times10^{-4}\\,N_A \\;\\Rightarrow\\; \\mathbf{C\\text{–}II}.$$\n\n**D — sodium chloride.** $M = 58.5$, so $n = \\dfrac{5.85\\times10^{-3}}{58.5} = 10^{-4}$ mol, with 2 atoms per formula unit:\n$$2\\times10^{-4}\\,N_A \\;\\Rightarrow\\; \\mathbf{D\\text{–}I}.$$\n\n**Collecting:** A-III, B-IV, C-II, D-I.\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 520,
+   "count": 529,
    "years": [
     2026
    ],
@@ -1166,11 +1166,81 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 169,
+     "count": 178,
      "units": [
       {
        "name": "Physical Chemistry",
        "chapters": [
+        {
+         "id": "che.mole-concept",
+         "slug": "mole-concept",
+         "fullSlug": "che-mole-concept",
+         "name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "che.mole-concept.stoichiometry-and-composition",
+           "slug": "stoichiometry-and-composition",
+           "name": "Reaction stoichiometry and composition",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "mass-from-a-balanced-equation",
+             "name": "Mass of a reactant from the balanced equation",
+             "count": 1
+            },
+            {
+             "id": "combustion-product-from-an-empirical-ratio",
+             "name": "Combustion product from a C : H mass ratio",
+             "count": 1
+            },
+            {
+             "id": "residue-after-thermal-decomposition",
+             "name": "Residue left after thermal decomposition",
+             "count": 1
+            },
+            {
+             "id": "limiting-reagent-with-an-impure-reagent",
+             "name": "Limiting reagent with an impure, solution-phase reagent",
+             "count": 1
+            },
+            {
+             "id": "empirical-formula-from-percentage-composition",
+             "name": "Empirical formula from percentage composition",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.mole-concept.moles-volumes-and-atom-counts",
+           "slug": "moles-volumes-and-atom-counts",
+           "name": "Moles, gas volumes and atom counts",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "moles-and-molecules-from-a-gas-volume",
+             "name": "Moles and molecules from a gas volume at STP",
+             "count": 1
+            },
+            {
+             "id": "ordering-samples-by-total-atom-count",
+             "name": "Ordering samples by total number of atoms",
+             "count": 1
+            },
+            {
+             "id": "samples-with-equal-atom-counts",
+             "name": "Which samples contain equally many atoms",
+             "count": 1
+            },
+            {
+             "id": "matching-masses-to-atom-counts",
+             "name": "Matching masses to numbers of atoms",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "che.atomic-structure",
          "slug": "atomic-structure",
@@ -3762,10 +3832,10 @@
   }
  },
  "totals": {
-  "published": 520,
+  "published": 529,
   "held": 4,
-  "notTranscribed": 151,
-  "subtopics": 167,
-  "patterns": 384
+  "notTranscribed": 142,
+  "subtopics": 169,
+  "patterns": 393
  }
 }

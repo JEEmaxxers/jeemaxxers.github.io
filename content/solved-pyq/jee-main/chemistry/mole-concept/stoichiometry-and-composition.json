@@ -1,0 +1,221 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.mole-concept",
+ "chapterSlug": "mole-concept",
+ "chapterFullSlug": "che-mole-concept",
+ "chapterName": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.mole-concept.stoichiometry-and-composition",
+ "subtopicSlug": "stoichiometry-and-composition",
+ "subtopicName": "Reaction stoichiometry and composition",
+ "patterns": [
+  {
+   "id": "mass-from-a-balanced-equation",
+   "name": "Mass of a reactant from the balanced equation",
+   "approach_note": "Balance first, convert the given mass to moles, then use the coefficient ratio. When one reactant is stated to be in excess, the other one sets the scale and no limiting-reagent comparison is needed.",
+   "count": 1
+  },
+  {
+   "id": "combustion-product-from-an-empirical-ratio",
+   "name": "Combustion product from a C : H mass ratio",
+   "approach_note": "Turn the mass ratio into a mole ratio by dividing by the atomic masses — a 12 : 1 mass ratio is a 1 : 1 mole ratio, i.e. empirical CH. The stated number of carbons then fixes the molecular formula, and every carbon becomes one CO$_2$.",
+   "count": 1
+  },
+  {
+   "id": "residue-after-thermal-decomposition",
+   "name": "Residue left after thermal decomposition",
+   "approach_note": "Write the decomposition and ask which product stays in the crucible — the gases leave. For silver carbonate the residue is silver **metal**, not the oxide, which is why the answer is smaller than a careless calculation suggests.",
+   "count": 1
+  },
+  {
+   "id": "limiting-reagent-with-an-impure-reagent",
+   "name": "Limiting reagent with an impure, solution-phase reagent",
+   "approach_note": "Convert volume to mass with the density, apply the purity to get the mass of the actual reagent, and only then take moles. Compare with the other reactant's moles against the equation's ratio; the smaller supply limits the product.",
+   "count": 1
+  },
+  {
+   "id": "empirical-formula-from-percentage-composition",
+   "name": "Empirical formula from percentage composition",
+   "approach_note": "Take 100 g, divide each percentage by its atomic mass, and scale the smallest to 1. A ratio near 1 : 1.5 means 2 : 3, not 1 : 2 — and a quick cross-check of the candidate formulas' own iron percentages settles any doubt.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "mass-from-a-balanced-equation",
+   "format": "single",
+   "question": "The mass of iron converted into Fe$_3$O$_4$ by the action of 18 g of steam is: (Given: Molar mass of H, O and Fe are 1, 16 and 56 g mol$^{-1}$ respectively) Assume iron is present in excess:",
+   "options": [
+    "2.1 g",
+    "4.2 g",
+    "21 g",
+    "42 g"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "42 g"
+   },
+   "answer_source": "official",
+   "solution": "**Balanced equation.** Steam on hot iron gives the magnetic oxide and hydrogen:\n$$3\\mathrm{Fe} + 4\\mathrm{H_2O} \\longrightarrow \\mathrm{Fe_3O_4} + 4\\mathrm{H_2}.$$\n\n**Moles of steam.** With $M(\\mathrm{H_2O}) = 18\\ \\mathrm{g\\,mol^{-1}}$,\n$$n_{\\mathrm{H_2O}} = \\frac{18}{18} = 1\\ \\mathrm{mol}.$$\n\n**Use the coefficient ratio.** Iron is in excess, so the steam fixes the extent of reaction. Four moles of steam consume three moles of iron, so\n$$n_{\\mathrm{Fe}} = \\frac34 \\times 1 = 0.75\\ \\mathrm{mol}.$$\n\n**Convert to mass.**\n$$m_{\\mathrm{Fe}} = 0.75 \\times 56 = 42\\ \\mathrm{g}.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "combustion-product-from-an-empirical-ratio",
+   "format": "single",
+   "question": "The ratio of mass percentage (w/w) of C : H in a hydrocarbon is 12 : 1. It has two carbon atoms. The weight (in g) of CO$_2$(g) formed when 3.38 g of this hydrocarbon is completely burnt in oxygen is: (Given: Molar mass in g mol$^{-1}$ C : 12, H : 1, O : 16)",
+   "options": [
+    "5.68",
+    "11.44",
+    "22.74",
+    "17.05"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "11.44"
+   },
+   "answer_source": "official",
+   "solution": "**Mass ratio to mole ratio.**\n$$\\mathrm{C} : \\mathrm{H} = \\frac{12}{12} : \\frac{1}{1} = 1 : 1,$$\nso the empirical formula is CH.\n\n**Molecular formula.** With two carbon atoms, the hydrocarbon is $\\mathrm{C_2H_2}$ (ethyne), of molar mass\n$$M = 2(12) + 2(1) = 26\\ \\mathrm{g\\,mol^{-1}}.$$\n\n**Moles burnt.**\n$$n = \\frac{3.38}{26} = 0.13\\ \\mathrm{mol}.$$\n\n**Carbon dioxide produced.** Every carbon atom becomes one CO$_2$, so\n$$n_{\\mathrm{CO_2}} = 2 \\times 0.13 = 0.26\\ \\mathrm{mol},$$\n$$m_{\\mathrm{CO_2}} = 0.26 \\times 44 = 11.44\\ \\mathrm{g}.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "residue-after-thermal-decomposition",
+   "format": "single",
+   "question": "How many grams of residue is obtained by heating 2.76 g of silver carbonate? (Given: Molar mass of C, O and Ag are 12, 16 and 108 g mol$^{-1}$ respectively)",
+   "options": [
+    "1.08 g",
+    "2.16 g",
+    "3.24 g",
+    "4.32 g"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "2.16 g"
+   },
+   "answer_source": "official",
+   "solution": "**What is left behind.** Silver carbonate decomposes on heating all the way to the **metal** — silver oxide is itself unstable at that temperature:\n$$\\mathrm{Ag_2CO_3} \\longrightarrow 2\\mathrm{Ag} + \\mathrm{CO_2} + \\tfrac12\\mathrm{O_2}.$$\nBoth products other than silver are gases and escape, so the residue is silver.\n\n**Moles of carbonate.**\n$$M(\\mathrm{Ag_2CO_3}) = 2(108) + 12 + 3(16) = 276\\ \\mathrm{g\\,mol^{-1}},$$\n$$n = \\frac{2.76}{276} = 0.01\\ \\mathrm{mol}.$$\n\n**Mass of silver.** Each mole of carbonate gives two moles of Ag:\n$$m = 0.02 \\times 108 = 2.16\\ \\mathrm{g}.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "limiting-reagent-with-an-impure-reagent",
+   "format": "single",
+   "question": "What volume of hydrogen gas at STP would be liberated by action of 50 mL of H$_2$SO$_4$ of 50% purity (density = 1.3 g mL$^{-1}$) on 20 g of zinc? Given: Molar mass of H, O, S, Zn are 1, 16, 32, 65 g mol$^{-1}$ respectively.",
+   "options": [
+    "5.824 L",
+    "7.428 L",
+    "6.892 L",
+    "8.375 L"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "6.892 L"
+   },
+   "answer_source": "official",
+   "solution": "**Moles of acid actually present.**\n$$\\text{mass of solution} = 50 \\times 1.3 = 65\\ \\mathrm{g}, \\qquad \\text{pure } \\mathrm{H_2SO_4} = 50\\% \\text{ of } 65 = 32.5\\ \\mathrm{g},$$\n$$n_{\\mathrm{H_2SO_4}} = \\frac{32.5}{98} = 0.3316\\ \\mathrm{mol}.$$\n\n**Moles of zinc.**\n$$n_{\\mathrm{Zn}} = \\frac{20}{65} = 0.3077\\ \\mathrm{mol}.$$\n\n**Which runs out first?** The reaction is 1 : 1,\n$$\\mathrm{Zn} + \\mathrm{H_2SO_4} \\longrightarrow \\mathrm{ZnSO_4} + \\mathrm{H_2},$$\nand $0.3077 < 0.3316$, so **zinc** is limiting.\n\n**Hydrogen liberated.**\n$$n_{\\mathrm{H_2}} = 0.3077\\ \\mathrm{mol}, \\qquad V = 0.3077 \\times 22.4 = 6.892\\ \\mathrm{L}.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q51",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "empirical-formula-from-percentage-composition",
+   "format": "single",
+   "question": "An oxide of iron contains 69.9% iron, its empirical formula, is: (Given: Molar mass of Fe and O are 56 and 16 g mol$^{-1}$ respectively.)",
+   "options": [
+    "FeO",
+    "Fe$_2$O$_3$",
+    "Fe$_3$O$_4$",
+    "FeO$_3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Fe$_2$O$_3$"
+   },
+   "answer_source": "official",
+   "solution": "**Take 100 g of the oxide.**\n$$m_{\\mathrm{Fe}} = 69.9\\ \\mathrm{g}, \\qquad m_{\\mathrm{O}} = 30.1\\ \\mathrm{g}.$$\n\n**Convert to moles.**\n$$n_{\\mathrm{Fe}} = \\frac{69.9}{56} = 1.248, \\qquad n_{\\mathrm{O}} = \\frac{30.1}{16} = 1.881.$$\n\n**Simplest ratio.**\n$$\\mathrm{Fe} : \\mathrm{O} = 1 : \\frac{1.881}{1.248} = 1 : 1.507 \\approx 2 : 3.$$\n\nSo the empirical formula is $\\mathrm{Fe_2O_3}$.\n\n**Cross-check the candidates' own iron percentages.**\n\n| Formula | % Fe |\n| --- | --- |\n| FeO | $56/72 = 77.8\\%$ |\n| Fe$_2$O$_3$ | $112/160 = 70.0\\%$ |\n| Fe$_3$O$_4$ | $168/232 = 72.4\\%$ |\n\nOnly Fe$_2$O$_3$ is close to 69.9%.\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1627,22 +1627,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.mole-concept",
    "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.mole-concept.moles-volumes-and-atom-counts",
+   "pattern_id": "samples-with-equal-atom-counts",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following contain the same number of atoms? (Given: Molar mass in g mol$^{-1}$ of H, He, O and S are 1, 4, 16 and 32 respectively)\n\nA. 2 g of O$_2$ gas\n\nB. 4 g of SO$_2$ gas\n\nC. 1400 mL of O$_2$ at STP\n\nD. 0.05 L of He at STP\n\nE. 0.0625 mol of H$_2$ gas\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A and B only",
+    "B and C only",
+    "C and D only",
+    "A, C and E only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A, C and E only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Reduce each entry to moles of atoms** (molar volume 22.4 L mol$^{-1}$):\n\n| | Sample | Moles of substance | Atoms per unit | Moles of atoms |\n| --- | --- | --- | --- | --- |\n| A | 2 g O$_2$ | $2/32 = 0.0625$ | 2 | **0.125** |\n| B | 4 g SO$_2$ | $4/64 = 0.0625$ | 3 | 0.1875 |\n| C | 1.4 L O$_2$ | $1.4/22.4 = 0.0625$ | 2 | **0.125** |\n| D | 0.05 L He | $0.05/22.4 = 0.00223$ | 1 | 0.00223 |\n| E | 0.0625 mol H$_2$ | 0.0625 | 2 | **0.125** |\n\n**Read off the matches.** A, C and E all come to 0.125 mol of atoms. B has the same number of *molecules* but three atoms in each, and D is smaller by a factor of about 56.\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q52",
