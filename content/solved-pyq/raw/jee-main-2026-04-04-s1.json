@@ -2341,11 +2341,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "aromatic-sequence-then-a-mass-from-gas-volume",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following sequence of reactions on benzene to give the major product (X):\n\n(i) CH$_3$Cl / anhydrous AlCl$_3$  (ii) Cl$_2$ / FeCl$_3$  (iii) K$_2$Cr$_2$O$_7$ / H$_2$SO$_4$\n\n$P$ g of the major product (X) formed is reacted with NaHCO$_3$ solution to liberate a gas which occupied 11.2 dm$^3$ at STP. $P$ = ________ g.\n\n(Given molar mass in g mol$^{-1}$ — H : 1, C : 12, O : 16, Cl : 35.5)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2353,10 +2353,10 @@
     "text": "78"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step (i) — Friedel–Crafts alkylation.** Benzene with CH$_3$Cl and anhydrous AlCl$_3$ gives **toluene**.\n\n**Step (ii) — chlorination.** The methyl group is an activating, *ortho/para*-directing substituent, and the para product dominates because the ortho positions are crowded. The major product is **4-chlorotoluene**.\n\n**Step (iii) — side-chain oxidation.** Acidified dichromate oxidises an alkyl side chain attached to a benzene ring all the way to COOH, leaving the ring and the chlorine untouched. X is **4-chlorobenzoic acid**, C$_7$H$_5$ClO$_2$.\n\n**Molar mass of X.**\n\n$$M = 7(12) + 5(1) + 35.5 + 2(16) = 84 + 5 + 35.5 + 32 = 156.5\\ \\mathrm{g\\,mol^{-1}}$$\n\n**Moles of CO$_2$.** A carboxylic acid is strong enough to liberate CO$_2$ from bicarbonate, one mole of gas per mole of acid:\n\n$$\\mathrm{ArCOOH + NaHCO_3 \\longrightarrow ArCOONa + H_2O + CO_2}$$\n\n$$n(\\mathrm{CO_2}) = \\frac{11.2\\ \\mathrm{dm^3}}{22.4\\ \\mathrm{dm^3\\,mol^{-1}}} = 0.5\\ \\mathrm{mol}$$\n\n**Mass of X.**\n\n$$P = 0.5 \\times 156.5 = 78.25 \\approx 78\\ \\mathrm{g}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q73",

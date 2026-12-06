@@ -2197,22 +2197,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "selective-reduction-then-amide-hydrolysis",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following reaction. The starting material is piperidin-2-one whose ring nitrogen carries a –CH(CH$_3$)–CHO side chain:\n\n$\\mathrm{(ring)\\ N\\!-\\!CH(CH_3)\\!-\\!CHO}$ → (i) NaBH$_4$/MeOH  (ii) NaOH(aq.), $\\Delta$  (iii) H$_3$O$^+$ → (P)\n\nThe major product (P) formed is:",
+   "options": [
+    "The intact lactam ring with an N–CH(CH$_3$)–CH$_2$OH side chain",
+    "The lactam ring hydroxylated on the ring, side chain still –CH(CH$_3$)–CHO",
+    "HOOC–(CH$_2$)$_4$–NH–CH(CH$_3$)–CH$_2$OH",
+    "HOCH$_2$–(CH$_2$)$_4$–NH–CH(CH$_3$)–CH$_2$OH"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "HOOC–(CH$_2$)$_4$–NH–CH(CH$_3$)–CH$_2$OH"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The starting material has two carbonyls of very different kinds: an **aldehyde** on the side chain and an **amide** (the lactam C=O inside the six-membered ring). Each step touches only one of them.\n\n**(i) NaBH$_4$/MeOH.** Sodium borohydride is a mild hydride donor. It reduces aldehydes and ketones readily, but it does **not** reduce amides, esters or carboxylic acids — the amide carbonyl is stabilised by the nitrogen lone pair and is far less electrophilic. So only the side-chain CHO is reduced:\n\n$$\\mathrm{N\\!-\\!CH(CH_3)\\!-\\!CHO} \\longrightarrow \\mathrm{N\\!-\\!CH(CH_3)\\!-\\!CH_2OH}$$\n\nThe ring is untouched.\n\n**(ii) NaOH(aq), $\\Delta$.** Hot aqueous alkali hydrolyses the amide. Because the amide is a **lactam**, hydrolysis does not split off two separate molecules — it simply opens the ring, leaving the carboxylate and the amine tethered by the old ring carbons:\n\n$$\\mathrm{{}^-OOC\\!-\\!(CH_2)_4\\!-\\!NH\\!-\\!CH(CH_3)\\!-\\!CH_2OH}$$\n\nThe ring had six atoms: the nitrogen, the carbonyl carbon and four CH$_2$ groups, so the acid chain is five carbons long.\n\n**(iii) H$_3$O$^+$.** Acidification simply protonates the carboxylate:\n\n$$\\mathrm{HOOC\\!-\\!(CH_2)_4\\!-\\!NH\\!-\\!CH(CH_3)\\!-\\!CH_2OH}$$\n\nThis is option 3. Option 4 — with a primary alcohol in place of the acid — would require NaBH$_4$ to have reduced the amide as well, which it cannot do.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q68",
@@ -2357,11 +2362,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "crossed-aldol-and-counting-pi-electrons",
    "format": "numerical",
-   "question": "",
+   "question": "'$x$' is the product obtained from benzene by reacting it with carbon monoxide and hydrogen chloride in the presence of cuprous chloride. '$y$' is the major product obtained from benzene by reacting it with ethanoyl chloride in the presence of anhydrous AlCl$_3$. The major product obtained by heating $x$ and $y$ in the presence of alkali is $z$. The total number of $\\pi$ (pi) electrons in $z$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2369,10 +2374,10 @@
     "text": "16"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find $x$ — the Gattermann–Koch reaction.** Carbon monoxide and HCl with a CuCl catalyst and AlCl$_3$ formylate benzene directly:\n\n$$\\mathrm{C_6H_6 + CO + HCl} \\xrightarrow{\\ \\mathrm{CuCl}\\ } \\mathrm{C_6H_5CHO}$$\n\n$x$ is **benzaldehyde**.\n\n**Find $y$ — Friedel–Crafts acylation.**\n\n$$\\mathrm{C_6H_6 + CH_3COCl} \\xrightarrow{\\ \\mathrm{anhyd.\\ AlCl_3}\\ } \\mathrm{C_6H_5COCH_3}$$\n\n$y$ is **acetophenone**.\n\n**The condensation.** Benzaldehyde has no $\\alpha$-hydrogen, so it cannot supply the carbanion; acetophenone's CH$_3$ can. The crossed condensation therefore has only one outcome (the Claisen–Schmidt reaction), and heating dehydrates the aldol to the conjugated enone:\n\n$$\\mathrm{C_6H_5CHO + CH_3COC_6H_5} \\xrightarrow{\\ \\mathrm{OH^-},\\,\\Delta\\ } \\mathrm{C_6H_5\\!-\\!CH{=}CH\\!-\\!CO\\!-\\!C_6H_5}$$\n\n$z$ is **chalcone** (1,3-diphenylprop-2-en-1-one), C$_{15}$H$_{12}$O.\n\n**Count the $\\pi$ electrons.**\n\n| part of $z$ | $\\pi$ bonds | $\\pi$ electrons |\n|---|---|---|\n| first benzene ring | 3 | 6 |\n| second benzene ring | 3 | 6 |\n| the C=C of the chain | 1 | 2 |\n| the C=O | 1 | 2 |\n| **total** | **8** | **16** |\n\nEvery $\\pi$ bond holds two electrons, so eight $\\pi$ bonds give\n\n$$16$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q73",

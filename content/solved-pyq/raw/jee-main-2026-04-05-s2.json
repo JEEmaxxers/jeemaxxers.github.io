@@ -2113,22 +2113,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "nitrile-to-alpha-halo-acid",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Complete the following reaction sequence and give the name of the major product 'P'.\n\nCH$_3$CH$_2$C≡N  →  (i) OH$^-$/H$_2$O/$\\Delta$  (ii) H$_3$O$^+$  (iii) Cl$_2$/Red P  (iv) H$_2$O  →  P (major product)",
+   "options": [
+    "2-Chloropropanoic acid",
+    "3-Chloropropanoic acid",
+    "1-Chloropropane",
+    "2-Chloropropane"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "2-Chloropropanoic acid"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Steps (i) and (ii) — nitrile hydrolysis.** Hot aqueous alkali converts a nitrile to the carboxylate, and acidification then gives the free acid. The nitrile carbon *becomes* the carboxyl carbon, so the chain length does not change:\n\n$$\\mathrm{CH_3CH_2C\\!\\equiv\\!N} \\xrightarrow{\\ \\mathrm{OH^-/H_2O},\\,\\Delta\\ } \\mathrm{CH_3CH_2COO^-} \\xrightarrow{\\ \\mathrm{H_3O^+}\\ } \\mathrm{CH_3CH_2COOH}$$\n\nPropanenitrile gives **propanoic acid**.\n\n**Steps (iii) and (iv) — Hell–Volhard–Zelinsky.** Cl$_2$ with a trace of red phosphorus halogenates a carboxylic acid specifically at the **$\\alpha$ carbon**, the one next to COOH. Phosphorus converts the acid to the acyl chloride, which enolises far more readily than the acid itself; the enol picks up the halogen, and the final aqueous work-up hydrolyses the acyl chloride back to the acid:\n\n$$\\mathrm{CH_3CH_2COOH} \\xrightarrow{\\ \\mathrm{Cl_2/red\\ P}\\ } \\mathrm{CH_3CHCl\\text{-}COCl} \\xrightarrow{\\ \\mathrm{H_2O}\\ } \\mathrm{CH_3CHCl\\text{-}COOH}$$\n\nThe product is **2-chloropropanoic acid**. The $\\beta$ position is untouched, which rules out 3-chloropropanoic acid, and the COOH group survives, which rules out both chloropropanes.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q66",
@@ -2142,22 +2147,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "which-nitrogen-of-a-derivative-reagent-attacks",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** The condensation reaction between CH$_3$–CH=O and semicarbazide, H$_2$N–NH–CO–NH$_2$, under optimum pH will produce CH$_3$–CH=N–CO–NH–NH$_2$.\n\n**Statement II:** The molecule Ph–CH(OH)(OCH$_3$) will generate Ph–CH=O in the presence of dilute acid.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** Semicarbazide has three nitrogen atoms, but **only one of them attacks a carbonyl**. The two NH$_2$ groups attached directly to the C=O are amide nitrogens: their lone pairs are delocalised into the carbonyl, so they are poor nucleophiles. The terminal NH$_2$ joined to another nitrogen is not conjugated to anything and keeps its lone pair available.\n\nCondensation therefore occurs at that terminal NH$_2$, and the product is the **semicarbazone**\n\n$$\\mathrm{CH_3\\!-\\!CH{=}N\\!-\\!NH\\!-\\!CO\\!-\\!NH_2}$$\n\nwith the new C=N bond next to a nitrogen, and the carbonyl of the reagent still intact at the far end. The structure printed in the statement, CH$_3$–CH=N–CO–NH–NH$_2$, has condensed at one of the *amide* nitrogens instead. **Statement I is false.**\n\n**Statement II.** Ph–CH(OH)(OCH$_3$) has one OH and one OCH$_3$ on the same carbon — this is a **hemiacetal**, the intermediate formed when one equivalent of methanol adds to benzaldehyde. Hemiacetals are unstable with respect to their carbonyl, and dilute acid reverses the addition at once:\n\n$$\\mathrm{Ph\\!-\\!CH(OH)(OCH_3)} \\xrightarrow{\\ \\mathrm{dil.\\ H^+}\\ } \\mathrm{Ph\\!-\\!CHO + CH_3OH}$$\n\n(A full **acetal**, Ph–CH(OCH$_3$)$_2$, would also hydrolyse in acid but is stable to base; the hemiacetal is labile to both.) **Statement II is true.**\n\nStatement I false, Statement II true.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q67",

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 564,
+   "count": 572,
    "years": [
     2026
    ],
@@ -1307,7 +1307,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 196,
+     "count": 204,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2695,6 +2695,79 @@
             {
              "id": "friedel-crafts-limitations",
              "name": "Limitations of Friedel–Crafts alkylation",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.carbonyls",
+         "slug": "carbonyls",
+         "fullSlug": "che-carbonyls",
+         "name": "Aldehydes, Ketones & Carboxylic Acids",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "che.carbonyls.condensation-and-cannizzaro",
+           "slug": "condensation-and-cannizzaro",
+           "name": "Aldol, Cannizzaro and crossed condensations",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "intramolecular-cannizzaro-of-a-dialdehyde",
+             "name": "Intramolecular Cannizzaro of a dialdehyde",
+             "count": 1
+            },
+            {
+             "id": "self-aldol-of-a-ketone-to-an-enone",
+             "name": "Self-aldol condensation of a ketone",
+             "count": 1
+            },
+            {
+             "id": "crossed-aldol-and-counting-pi-electrons",
+             "name": "Crossed aldol between two aromatic carbonyls, then counting $\\pi$ electrons",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.carbonyls.nucleophilic-addition-and-derivatives",
+           "slug": "nucleophilic-addition-and-derivatives",
+           "name": "Nucleophilic addition, acetals and carbonyl derivatives",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "hydrolysis-of-an-enol-ether-to-two-carbonyls",
+             "name": "Acid hydrolysis of an enol ether into two carbonyl compounds",
+             "count": 1
+            },
+            {
+             "id": "which-nitrogen-of-a-derivative-reagent-attacks",
+             "name": "Which nitrogen of a carbonyl reagent does the attacking",
+             "count": 1
+            },
+            {
+             "id": "selective-reduction-then-amide-hydrolysis",
+             "name": "Selective reduction of an aldehyde beside an amide, then hydrolysis",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.carbonyls.preparation-and-reaction-sequences",
+           "slug": "preparation-and-reaction-sequences",
+           "name": "Preparing carbonyls and acids: multi-step sequences",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "nitrile-to-alpha-halo-acid",
+             "name": "Nitrile to acid to $\\alpha$-halo acid",
+             "count": 1
+            },
+            {
+             "id": "aromatic-sequence-then-a-mass-from-gas-volume",
+             "name": "An aromatic substitution sequence, then a mass from a gas volume",
              "count": 1
             }
            ]
@@ -4116,10 +4189,10 @@
   }
  },
  "totals": {
-  "published": 564,
+  "published": 572,
   "held": 5,
-  "notTranscribed": 106,
-  "subtopics": 180,
-  "patterns": 425
+  "notTranscribed": 98,
+  "subtopics": 183,
+  "patterns": 434
  }
 }

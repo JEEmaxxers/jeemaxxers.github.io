@@ -2127,22 +2127,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "intramolecular-cannizzaro-of-a-dialdehyde",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An organic compound \"$x$\", in which the molar ratio of C, O and H are equal, on treatment with 50 % KOH under reflux followed by acidification produced \"$y$\". The most likely structure of \"$y$\" is:\n\n[Molar mass of $x$ is 58 g mol$^{-1}$]",
+   "options": [
+    "CH$_2$=CH–COOH",
+    "CH$_3$–CH=CH–CHO",
+    "HOOC–CH$_2$–OH",
+    "CH$_3$–COOH"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "HOOC–CH$_2$–OH"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify $x$.** Equal molar amounts of C, O and H means the empirical formula is CHO, of mass\n\n$$12 + 1 + 16 = 29$$\n\nThe molar mass is 58, so the molecular formula is $(\\mathrm{CHO})_2 = \\mathrm{C_2H_2O_2}$. With two carbons, two oxygens and only two hydrogens, the only reasonable structure is **glyoxal**:\n\n$$\\mathrm{OHC\\!-\\!CHO}$$\n\n**What 50 % KOH does.** Concentrated alkali with an aldehyde that has **no $\\alpha$-hydrogen** means the Cannizzaro reaction — one molecule of the aldehyde is oxidised to a carboxylate and another reduced to an alcohol. Glyoxal's two carbons are both carbonyl carbons, so neither has an $\\alpha$-hydrogen, and the two halves of the *same* molecule take the two roles. This is the **intramolecular Cannizzaro**:\n\n$$\\mathrm{OHC\\!-\\!CHO} \\xrightarrow{\\ \\mathrm{conc.\\ KOH}\\ } \\mathrm{HOCH_2\\!-\\!COO^-K^+}$$\n\nOne CHO becomes CH$_2$OH, the other becomes COO$^-$.\n\n**Acidify.**\n\n$$\\mathrm{HOCH_2\\!-\\!COO^-K^+} \\xrightarrow{\\ \\mathrm{H^+}\\ } \\mathrm{HOCH_2\\!-\\!COOH}$$\n\nThe product $y$ is **glycolic acid** (hydroxyethanoic acid), written in the options as HOOC–CH$_2$–OH. Note that it still has C$_2$H$_4$O$_3$ — the Cannizzaro adds the elements of water, so the carbon skeleton is unchanged.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q67",
@@ -2156,22 +2161,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "hydrolysis-of-an-enol-ether-to-two-carbonyls",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A molecule (X), of structure CH$_3$–CH=CH–O–C(CH$_3$)=CH$_2$, under mild acidic conditions is hydrolysed to produce (Y) and (Z). Identify the correct statements about (Y) and (Z).\n\nA. Both (Y) and (Z) have the same molar mass.\n\nB. (Y) and (Z) can be distinguished from each other by NaHCO$_3$.\n\nC. (Y) and (Z) react with HCN with the same rates.\n\nD. (Y) and (Z) undergo addition reaction with 2,4-DNP.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and C Only",
+    "B and C Only",
+    "C and D Only",
+    "A and D Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A and D Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Hydrolyse the molecule.** X is a double enol ether — the single oxygen sits between two carbons that each carry a C=C. Mild acid hydrolyses both enol ether linkages, and each $\\mathrm{C{=}C{-}O}$ unit collapses to a carbonyl:\n\n- The left half, CH$_3$–CH=CH–O–, gives the enol CH$_3$–CH=CH–OH, which tautomerises to **propanal**, CH$_3$CH$_2$CHO.\n- The right half, –O–C(CH$_3$)=CH$_2$, gives the enol CH$_2$=C(CH$_3$)–OH, which tautomerises to **propanone (acetone)**, CH$_3$COCH$_3$.\n\nSo Y and Z are propanal and acetone.\n\nNow test the statements.\n\n**A — true.** Both are C$_3$H$_6$O, molar mass $58$ g mol$^{-1}$. They are structural isomers.\n\n**B — false.** Sodium bicarbonate reacts only with acids strong enough to liberate CO$_2$, i.e. carboxylic acids. Neither an aldehyde nor a ketone gives any reaction with NaHCO$_3$, so it cannot tell them apart. (Tollens' or Fehling's reagent would.)\n\n**C — false.** This is the standard reactivity order for nucleophilic addition. The ketone's two alkyl groups both donate electron density to the carbonyl carbon and crowd it sterically, while the aldehyde has only one. Propanal therefore adds HCN considerably **faster** than acetone — the rates are not the same.\n\n**D — true.** 2,4-dinitrophenylhydrazine reacts with the C=O of both aldehydes and ketones, giving the orange 2,4-DNP derivatives. (Strictly it is addition followed by loss of water, but both compounds do react.)\n\nA and D only.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q68",

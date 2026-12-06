@@ -207,6 +207,57 @@
    "approach_note": "Count the electrons **around the central atom** in the accepted structure. More than eight means the octet is expanded, which only elements from period 3 onwards can do. For the lone-pair half, go set by set and reject a set as soon as one member has the wrong count."
   }
  ],
+ "che.carbonyls.condensation-and-cannizzaro": [
+  {
+   "id": "intramolecular-cannizzaro-of-a-dialdehyde",
+   "name": "Intramolecular Cannizzaro of a dialdehyde",
+   "approach_note": "Concentrated alkali plus a carbonyl with no $\\alpha$-hydrogen means Cannizzaro. When both carbonyls sit in the same small molecule, one is oxidised and the other reduced, so the product is a single hydroxy acid rather than two separate compounds."
+  },
+  {
+   "id": "self-aldol-of-a-ketone-to-an-enone",
+   "name": "Self-aldol condensation of a ketone",
+   "approach_note": "Identify the carbonyl both reagents give — often the same one by two different routes — then let it condense with itself. Heating dehydrates the aldol, so the answer is the $\\alpha,\\beta$-unsaturated ketone, and the numbering starts from the carbonyl end."
+  },
+  {
+   "id": "crossed-aldol-and-counting-pi-electrons",
+   "name": "Crossed aldol between two aromatic carbonyls, then counting $\\pi$ electrons",
+   "approach_note": "Only the partner with $\\alpha$-hydrogens can supply the carbanion, so a crossed condensation of an aryl aldehyde with an aryl ketone gives one clean chalcone. For the count, each benzene ring supplies 6 $\\pi$ electrons and each remaining double bond 2."
+  }
+ ],
+ "che.carbonyls.nucleophilic-addition-and-derivatives": [
+  {
+   "id": "hydrolysis-of-an-enol-ether-to-two-carbonyls",
+   "name": "Acid hydrolysis of an enol ether into two carbonyl compounds",
+   "approach_note": "Cut the molecule at the C–O bonds and put the oxygen back on the carbon that carried the double bond: each $\\mathrm{C{=}C{-}O}$ fragment becomes a carbonyl. Then test the statements on the two products you actually get, not on the starting material."
+  },
+  {
+   "id": "which-nitrogen-of-a-derivative-reagent-attacks",
+   "name": "Which nitrogen of a carbonyl reagent does the attacking",
+   "approach_note": "In semicarbazide and similar reagents only the $\\mathrm{NH_2}$ joined to another nitrogen is nucleophilic; the ones conjugated to the C=O are tied up in amide resonance. A printed product that condensed at the wrong nitrogen is the usual false statement."
+  },
+  {
+   "id": "selective-reduction-then-amide-hydrolysis",
+   "name": "Selective reduction of an aldehyde beside an amide, then hydrolysis",
+   "approach_note": "NaBH$_4$ reduces aldehydes and ketones but leaves amides and esters alone — work out which group survives before moving on. Hot aqueous alkali then opens the lactam, and acidification gives the free acid, not the alcohol."
+  }
+ ],
+ "che.carbonyls.preparation-and-reaction-sequences": [
+  {
+   "id": "formula-from-ratio-then-reaction-product",
+   "name": "Deducing a formula from an element ratio, then its reaction",
+   "approach_note": "Turn the stated atom ratio into an empirical formula, scale it to the given molar mass, and only then ask what the reagent does. A molecular formula like C$_2$H$_2$O$_2$ has essentially one sensible structure."
+  },
+  {
+   "id": "nitrile-to-alpha-halo-acid",
+   "name": "Nitrile to acid to $\\alpha$-halo acid",
+   "approach_note": "Alkaline hydrolysis of a nitrile adds no carbon: the nitrile carbon becomes the COOH carbon. Cl$_2$/red P is the Hell–Volhard–Zelinsky reaction, which halogenates the $\\alpha$ carbon and nowhere else."
+  },
+  {
+   "id": "aromatic-sequence-then-a-mass-from-gas-volume",
+   "name": "An aromatic substitution sequence, then a mass from a gas volume",
+   "approach_note": "Follow the directing effects step by step — an alkyl group sends the next substituent para, and dichromate oxidises a side chain all the way to COOH. Then one mole of acid gives one mole of CO$_2$ with bicarbonate."
+  }
+ ],
  "che.coordination.bonding-theories-and-metal-carbonyls": [
   {
    "id": "hybridisation-geometry-and-spin-from-vbt",

@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.carbonyls",
+ "chapterSlug": "carbonyls",
+ "chapterFullSlug": "che-carbonyls",
+ "chapterName": "Aldehydes, Ketones & Carboxylic Acids",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+ "subtopicSlug": "preparation-and-reaction-sequences",
+ "subtopicName": "Preparing carbonyls and acids: multi-step sequences",
+ "patterns": [
+  {
+   "id": "nitrile-to-alpha-halo-acid",
+   "name": "Nitrile to acid to $\\alpha$-halo acid",
+   "approach_note": "Alkaline hydrolysis of a nitrile adds no carbon: the nitrile carbon becomes the COOH carbon. Cl$_2$/red P is the Hell–Volhard–Zelinsky reaction, which halogenates the $\\alpha$ carbon and nowhere else.",
+   "count": 1
+  },
+  {
+   "id": "aromatic-sequence-then-a-mass-from-gas-volume",
+   "name": "An aromatic substitution sequence, then a mass from a gas volume",
+   "approach_note": "Follow the directing effects step by step — an alkyl group sends the next substituent para, and dichromate oxidises a side chain all the way to COOH. Then one mole of acid gives one mole of CO$_2$ with bicarbonate.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "aromatic-sequence-then-a-mass-from-gas-volume",
+   "format": "numerical",
+   "question": "Consider the following sequence of reactions on benzene to give the major product (X):\n\n(i) CH$_3$Cl / anhydrous AlCl$_3$  (ii) Cl$_2$ / FeCl$_3$  (iii) K$_2$Cr$_2$O$_7$ / H$_2$SO$_4$\n\n$P$ g of the major product (X) formed is reacted with NaHCO$_3$ solution to liberate a gas which occupied 11.2 dm$^3$ at STP. $P$ = ________ g.\n\n(Given molar mass in g mol$^{-1}$ — H : 1, C : 12, O : 16, Cl : 35.5)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 78,
+    "text": "78"
+   },
+   "answer_source": "official",
+   "solution": "**Step (i) — Friedel–Crafts alkylation.** Benzene with CH$_3$Cl and anhydrous AlCl$_3$ gives **toluene**.\n\n**Step (ii) — chlorination.** The methyl group is an activating, *ortho/para*-directing substituent, and the para product dominates because the ortho positions are crowded. The major product is **4-chlorotoluene**.\n\n**Step (iii) — side-chain oxidation.** Acidified dichromate oxidises an alkyl side chain attached to a benzene ring all the way to COOH, leaving the ring and the chlorine untouched. X is **4-chlorobenzoic acid**, C$_7$H$_5$ClO$_2$.\n\n**Molar mass of X.**\n\n$$M = 7(12) + 5(1) + 35.5 + 2(16) = 84 + 5 + 35.5 + 32 = 156.5\\ \\mathrm{g\\,mol^{-1}}$$\n\n**Moles of CO$_2$.** A carboxylic acid is strong enough to liberate CO$_2$ from bicarbonate, one mole of gas per mole of acid:\n\n$$\\mathrm{ArCOOH + NaHCO_3 \\longrightarrow ArCOONa + H_2O + CO_2}$$\n\n$$n(\\mathrm{CO_2}) = \\frac{11.2\\ \\mathrm{dm^3}}{22.4\\ \\mathrm{dm^3\\,mol^{-1}}} = 0.5\\ \\mathrm{mol}$$\n\n**Mass of X.**\n\n$$P = 0.5 \\times 156.5 = 78.25 \\approx 78\\ \\mathrm{g}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q65",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "nitrile-to-alpha-halo-acid",
+   "format": "single",
+   "question": "Complete the following reaction sequence and give the name of the major product 'P'.\n\nCH$_3$CH$_2$C≡N  →  (i) OH$^-$/H$_2$O/$\\Delta$  (ii) H$_3$O$^+$  (iii) Cl$_2$/Red P  (iv) H$_2$O  →  P (major product)",
+   "options": [
+    "2-Chloropropanoic acid",
+    "3-Chloropropanoic acid",
+    "1-Chloropropane",
+    "2-Chloropropane"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "2-Chloropropanoic acid"
+   },
+   "answer_source": "official",
+   "solution": "**Steps (i) and (ii) — nitrile hydrolysis.** Hot aqueous alkali converts a nitrile to the carboxylate, and acidification then gives the free acid. The nitrile carbon *becomes* the carboxyl carbon, so the chain length does not change:\n\n$$\\mathrm{CH_3CH_2C\\!\\equiv\\!N} \\xrightarrow{\\ \\mathrm{OH^-/H_2O},\\,\\Delta\\ } \\mathrm{CH_3CH_2COO^-} \\xrightarrow{\\ \\mathrm{H_3O^+}\\ } \\mathrm{CH_3CH_2COOH}$$\n\nPropanenitrile gives **propanoic acid**.\n\n**Steps (iii) and (iv) — Hell–Volhard–Zelinsky.** Cl$_2$ with a trace of red phosphorus halogenates a carboxylic acid specifically at the **$\\alpha$ carbon**, the one next to COOH. Phosphorus converts the acid to the acyl chloride, which enolises far more readily than the acid itself; the enol picks up the halogen, and the final aqueous work-up hydrolyses the acyl chloride back to the acid:\n\n$$\\mathrm{CH_3CH_2COOH} \\xrightarrow{\\ \\mathrm{Cl_2/red\\ P}\\ } \\mathrm{CH_3CHCl\\text{-}COCl} \\xrightarrow{\\ \\mathrm{H_2O}\\ } \\mathrm{CH_3CHCl\\text{-}COOH}$$\n\nThe product is **2-chloropropanoic acid**. The $\\beta$ position is untouched, which rules out 3-chloropropanoic acid, and the COOH group survives, which rules out both chloropropanes.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

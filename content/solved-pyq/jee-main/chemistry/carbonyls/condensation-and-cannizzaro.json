@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.carbonyls",
+ "chapterSlug": "carbonyls",
+ "chapterFullSlug": "che-carbonyls",
+ "chapterName": "Aldehydes, Ketones & Carboxylic Acids",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+ "subtopicSlug": "condensation-and-cannizzaro",
+ "subtopicName": "Aldol, Cannizzaro and crossed condensations",
+ "patterns": [
+  {
+   "id": "intramolecular-cannizzaro-of-a-dialdehyde",
+   "name": "Intramolecular Cannizzaro of a dialdehyde",
+   "approach_note": "Concentrated alkali plus a carbonyl with no $\\alpha$-hydrogen means Cannizzaro. When both carbonyls sit in the same small molecule, one is oxidised and the other reduced, so the product is a single hydroxy acid rather than two separate compounds.",
+   "count": 1
+  },
+  {
+   "id": "self-aldol-of-a-ketone-to-an-enone",
+   "name": "Self-aldol condensation of a ketone",
+   "approach_note": "Identify the carbonyl both reagents give — often the same one by two different routes — then let it condense with itself. Heating dehydrates the aldol, so the answer is the $\\alpha,\\beta$-unsaturated ketone, and the numbering starts from the carbonyl end.",
+   "count": 1
+  },
+  {
+   "id": "crossed-aldol-and-counting-pi-electrons",
+   "name": "Crossed aldol between two aromatic carbonyls, then counting $\\pi$ electrons",
+   "approach_note": "Only the partner with $\\alpha$-hydrogens can supply the carbanion, so a crossed condensation of an aryl aldehyde with an aryl ketone gives one clean chalcone. For the count, each benzene ring supplies 6 $\\pi$ electrons and each remaining double bond 2.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q66",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "intramolecular-cannizzaro-of-a-dialdehyde",
+   "format": "single",
+   "question": "An organic compound \"$x$\", in which the molar ratio of C, O and H are equal, on treatment with 50 % KOH under reflux followed by acidification produced \"$y$\". The most likely structure of \"$y$\" is:\n\n[Molar mass of $x$ is 58 g mol$^{-1}$]",
+   "options": [
+    "CH$_2$=CH–COOH",
+    "CH$_3$–CH=CH–CHO",
+    "HOOC–CH$_2$–OH",
+    "CH$_3$–COOH"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "HOOC–CH$_2$–OH"
+   },
+   "answer_source": "official",
+   "solution": "**Identify $x$.** Equal molar amounts of C, O and H means the empirical formula is CHO, of mass\n\n$$12 + 1 + 16 = 29$$\n\nThe molar mass is 58, so the molecular formula is $(\\mathrm{CHO})_2 = \\mathrm{C_2H_2O_2}$. With two carbons, two oxygens and only two hydrogens, the only reasonable structure is **glyoxal**:\n\n$$\\mathrm{OHC\\!-\\!CHO}$$\n\n**What 50 % KOH does.** Concentrated alkali with an aldehyde that has **no $\\alpha$-hydrogen** means the Cannizzaro reaction — one molecule of the aldehyde is oxidised to a carboxylate and another reduced to an alcohol. Glyoxal's two carbons are both carbonyl carbons, so neither has an $\\alpha$-hydrogen, and the two halves of the *same* molecule take the two roles. This is the **intramolecular Cannizzaro**:\n\n$$\\mathrm{OHC\\!-\\!CHO} \\xrightarrow{\\ \\mathrm{conc.\\ KOH}\\ } \\mathrm{HOCH_2\\!-\\!COO^-K^+}$$\n\nOne CHO becomes CH$_2$OH, the other becomes COO$^-$.\n\n**Acidify.**\n\n$$\\mathrm{HOCH_2\\!-\\!COO^-K^+} \\xrightarrow{\\ \\mathrm{H^+}\\ } \\mathrm{HOCH_2\\!-\\!COOH}$$\n\nThe product $y$ is **glycolic acid** (hydroxyethanoic acid), written in the options as HOOC–CH$_2$–OH. Note that it still has C$_2$H$_4$O$_3$ — the Cannizzaro adds the elements of water, so the carbon skeleton is unchanged.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q64",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "self-aldol-of-a-ketone-to-an-enone",
+   "format": "single",
+   "question": "'$x$' is the product obtained by the hydrolysis of prop-1-yne in the presence of mercuric sulphate under dilute acidic medium at 333 K. '$y$' is the product obtained by the reaction of ethane nitrile with methyl magnesium bromide in dry ether followed by hydrolysis. The IUPAC name of the product obtained from '$x$' and '$y$' in the presence of barium hydroxide followed by heating is:",
+   "options": [
+    "2-Methylpent-4-en-3-one",
+    "4-Methylpent-3-en-2-one",
+    "4-Methylpent-1-ene",
+    "2-Methylpent-3-one"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "4-Methylpent-3-en-2-one"
+   },
+   "answer_source": "official",
+   "solution": "**Find $x$.** Hydration of an alkyne over Hg$^{2+}$ in dilute acid follows Markovnikov's rule: the OH goes to the more substituted carbon. The enol then tautomerises.\n\n$$\\mathrm{CH_3\\!-\\!C\\!\\equiv\\!CH} \\xrightarrow{\\ \\mathrm{H_2O/HgSO_4/H_2SO_4}\\ } [\\mathrm{CH_3\\!-\\!C(OH){=}CH_2}] \\longrightarrow \\mathrm{CH_3\\!-\\!CO\\!-\\!CH_3}$$\n\n$x$ is **propanone (acetone)**. Only a terminal alkyne with the triple bond at C-1 of propyne gives a ketone here; ethyne would give acetaldehyde.\n\n**Find $y$.** A Grignard reagent adds once to a nitrile to give a ketimine salt, which hydrolyses to a ketone:\n\n$$\\mathrm{CH_3C\\!\\equiv\\!N} \\xrightarrow{\\ \\mathrm{CH_3MgBr}\\ } \\mathrm{CH_3\\!-\\!C({=}NMgBr)\\!-\\!CH_3} \\xrightarrow{\\ \\mathrm{H_3O^+}\\ } \\mathrm{CH_3\\!-\\!CO\\!-\\!CH_3}$$\n\n$y$ is **also acetone**. The two routes converge, so what follows is a *self*-condensation, not a crossed one.\n\n**The condensation.** Barium hydroxide is the classic base for the aldol reaction of acetone. One molecule gives up an $\\alpha$-hydrogen; the carbanion adds to the carbonyl of the other:\n\n$$2\\,\\mathrm{CH_3COCH_3} \\xrightarrow{\\ \\mathrm{Ba(OH)_2}\\ } \\underset{\\text{diacetone alcohol}}{\\mathrm{(CH_3)_2C(OH)\\!-\\!CH_2\\!-\\!CO\\!-\\!CH_3}}$$\n\n**Heating** dehydrates the aldol to the conjugated enone:\n\n$$\\xrightarrow{\\ \\Delta,\\ -\\mathrm{H_2O}\\ } \\mathrm{(CH_3)_2C{=}CH\\!-\\!CO\\!-\\!CH_3}$$\n\n**Name it.** The chain is five carbons long with a methyl branch. Numbering from the end that gives the carbonyl the lower locant: C-1 and C-2 are the CH$_3$–CO, the double bond runs from C-3 to C-4, and the extra methyl sits on C-4. That is **4-methylpent-3-en-2-one** (mesityl oxide).",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "crossed-aldol-and-counting-pi-electrons",
+   "format": "numerical",
+   "question": "'$x$' is the product obtained from benzene by reacting it with carbon monoxide and hydrogen chloride in the presence of cuprous chloride. '$y$' is the major product obtained from benzene by reacting it with ethanoyl chloride in the presence of anhydrous AlCl$_3$. The major product obtained by heating $x$ and $y$ in the presence of alkali is $z$. The total number of $\\pi$ (pi) electrons in $z$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 16,
+    "text": "16"
+   },
+   "answer_source": "official",
+   "solution": "**Find $x$ — the Gattermann–Koch reaction.** Carbon monoxide and HCl with a CuCl catalyst and AlCl$_3$ formylate benzene directly:\n\n$$\\mathrm{C_6H_6 + CO + HCl} \\xrightarrow{\\ \\mathrm{CuCl}\\ } \\mathrm{C_6H_5CHO}$$\n\n$x$ is **benzaldehyde**.\n\n**Find $y$ — Friedel–Crafts acylation.**\n\n$$\\mathrm{C_6H_6 + CH_3COCl} \\xrightarrow{\\ \\mathrm{anhyd.\\ AlCl_3}\\ } \\mathrm{C_6H_5COCH_3}$$\n\n$y$ is **acetophenone**.\n\n**The condensation.** Benzaldehyde has no $\\alpha$-hydrogen, so it cannot supply the carbanion; acetophenone's CH$_3$ can. The crossed condensation therefore has only one outcome (the Claisen–Schmidt reaction), and heating dehydrates the aldol to the conjugated enone:\n\n$$\\mathrm{C_6H_5CHO + CH_3COC_6H_5} \\xrightarrow{\\ \\mathrm{OH^-},\\,\\Delta\\ } \\mathrm{C_6H_5\\!-\\!CH{=}CH\\!-\\!CO\\!-\\!C_6H_5}$$\n\n$z$ is **chalcone** (1,3-diphenylprop-2-en-1-one), C$_{15}$H$_{12}$O.\n\n**Count the $\\pi$ electrons.**\n\n| part of $z$ | $\\pi$ bonds | $\\pi$ electrons |\n|---|---|---|\n| first benzene ring | 3 | 6 |\n| second benzene ring | 3 | 6 |\n| the C=C of the chain | 1 | 2 |\n| the C=O | 1 | 2 |\n| **total** | **8** | **16** |\n\nEvery $\\pi$ bond holds two electrons, so eight $\\pi$ bonds give\n\n$$16$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
