@@ -1109,22 +1109,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "expansion-coefficient-from-a-polytropic-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An ideal gas at pressure $P$ and temperature $T$ is expanding such that $PT^3 = $ constant. The coefficient of volume expansion of the gas is ________.",
+   "options": [
+    "$\\dfrac{2}{T}$",
+    "$\\dfrac{1}{T}$",
+    "$\\dfrac{4}{T}$",
+    "$\\dfrac{3}{T}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{4}{T}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The coefficient of volume expansion is defined as\n\n$$\\gamma_V = \\frac{1}{V}\\frac{dV}{dT}$$\n\nso the job is to express $V$ in terms of $T$ alone.\n\n**Step 1 - eliminate $P$.** From the ideal gas law $PV = nRT$,\n\n$$P = \\frac{nRT}{V}$$\n\n**Step 2 - substitute into the given relation.**\n\n$$PT^3 = \\text{constant} \\;\\Longrightarrow\\; \\frac{nRT}{V}\\,T^3 = \\text{constant} \\;\\Longrightarrow\\; \\frac{T^4}{V} = \\text{constant}$$\n\nso\n\n$$V = cT^4$$\n\nfor some constant $c$.\n\n**Step 3 - differentiate.**\n\n$$\\frac{dV}{dT} = 4cT^3 \\;\\Longrightarrow\\; \\gamma_V = \\frac{1}{V}\\frac{dV}{dT} = \\frac{4cT^3}{cT^4} = \\frac{4}{T}$$\n\nSo $\\gamma_V = 4/T$, the third option.\n\n*Shortcut worth remembering:* whenever the gas law reduces the process to $V \\propto T^{\\,k}$, the expansion coefficient is just $k/T$. Here $k = 4$; for an ordinary isobaric process $k = 1$ and $\\gamma_V = 1/T$, the familiar result.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q35",

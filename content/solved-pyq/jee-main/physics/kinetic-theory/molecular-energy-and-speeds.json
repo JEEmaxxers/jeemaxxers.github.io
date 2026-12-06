@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.kinetic-theory",
+ "chapterSlug": "kinetic-theory",
+ "chapterFullSlug": "phy-kinetic-theory",
+ "chapterName": "Kinetic Theory of Gases & Radiation",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+ "subtopicSlug": "molecular-energy-and-speeds",
+ "subtopicName": "Molecular energy, speeds and degrees of freedom",
+ "patterns": [
+  {
+   "id": "kinetic-energy-versus-rms-speed-assertion",
+   "name": "Average kinetic energy against r.m.s. speed",
+   "approach_note": "Average kinetic energy per molecule depends only on temperature, but r.m.s. speed also carries a $1/\\sqrt{M}$. In an assertion-reason pair the assertion is usually the mass-free statement and the trap is a reason that forgets the molar mass.",
+   "count": 1
+  },
+  {
+   "id": "internal-energy-and-gamma-relations",
+   "name": "Internal energy, Cv and the gamma-f relation",
+   "approach_note": "Check each standard formula separately: $\\Delta U = nC_V\\Delta T$ with $C_V = R/(\\gamma-1)$, and $\\gamma = 1 + 2/f$. Both can be true while one is not the *reason* for the other - $C_V = R/(\\gamma-1)$ comes from Mayer's relation, not from counting degrees of freedom.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+   "pattern_id": "kinetic-energy-versus-rms-speed-assertion",
+   "format": "single",
+   "question": "Given below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** If the average kinetic energy of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules, kept in two different sized containers are same, then their temperatures will be same.\n\n**Reason R:** The r.m.s. speed of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules are same at same temperature.\n\nChoose the correct answer from the options given below",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A is true but R is false"
+   },
+   "answer_source": "official",
+   "solution": "**Assertion A.** The average kinetic energy of a molecule depends only on the temperature and the number of degrees of freedom:\n\n$$\\langle E\\rangle = \\frac{f}{2}k_BT$$\n\nFor the translational part this is $\\tfrac{3}{2}k_BT$ for *any* gas, and $\\mathrm{H_2}$ and $\\mathrm{O_2}$ are both diatomic, so even counting rotation they share the same $f = 5$. Nothing in the expression involves the mass of the molecule or the size of the container. So equal average kinetic energy does force equal temperature. **A is true.**\n\n**Reason R.** The r.m.s. speed is\n\n$$v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$$\n\nwhich carries a $1/\\sqrt{M}$. At the same temperature,\n\n$$\\frac{v_{\\text{rms}}(\\mathrm{H_2})}{v_{\\text{rms}}(\\mathrm{O_2})} = \\sqrt{\\frac{M_{\\mathrm{O_2}}}{M_{\\mathrm{H_2}}}} = \\sqrt{\\frac{32}{2}} = 4$$\n\nHydrogen molecules move four times as fast as oxygen molecules at the same temperature. **R is false.**\n\nA true, R false - the third option.\n\n*The point of the question:* the same temperature means the same average kinetic *energy*, not the same *speed*. Because $\\tfrac12 mv_{\\text{rms}}^2$ is fixed, a lighter molecule must move faster to carry the same energy.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q32",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+   "pattern_id": "internal-energy-and-gamma-relations",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** Change in internal energy of a system containing $n$ mole of ideal gas can be written as $\\Delta U = nC_V(T_f - T_i) = \\dfrac{nR}{\\gamma - 1}(T_f - T_i)$, where $\\gamma = \\dfrac{C_p}{C_V}$, $T_i$ = initial temperature, $T_f$ = final temperature.\n\n**Statement II:** Relation between degree of freedom $f$ and $\\gamma\\ (= C_p/C_V)$ is $\\left(\\gamma = 1 + \\dfrac{2}{f}\\right)$.\n\nChoose the correct answer from the options given below",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Both A and R are true but R is NOT the correct explanation of A"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** For an ideal gas the internal energy depends on temperature alone, so whatever the path,\n\n$$\\Delta U = nC_V(T_f - T_i)$$\n\nThe second form follows from Mayer's relation $C_p - C_V = R$. Dividing it by $C_V$,\n\n$$\\frac{C_p}{C_V} - 1 = \\frac{R}{C_V} \\;\\Longrightarrow\\; \\gamma - 1 = \\frac{R}{C_V} \\;\\Longrightarrow\\; C_V = \\frac{R}{\\gamma - 1}$$\n\nso $\\Delta U = \\dfrac{nR}{\\gamma-1}(T_f - T_i)$ as printed. **Statement I is true.**\n\n**Statement II.** By equipartition each degree of freedom carries $\\tfrac12 RT$ per mole, so\n\n$$C_V = \\frac{f}{2}R, \\qquad C_p = C_V + R = \\left(\\frac{f}{2} + 1\\right)R$$\n\n$$\\gamma = \\frac{C_p}{C_V} = \\frac{(f/2) + 1}{f/2} = 1 + \\frac{2}{f}$$\n\nwhich is exactly what is written. **Statement II is true.** (Quick check: monatomic $f = 3$ gives $\\gamma = 5/3$; diatomic $f = 5$ gives $\\gamma = 7/5$.)\n\n**Is II the explanation of I?** No. Statement I rests on two things: that $U$ of an ideal gas is a function of $T$ only, and that $C_V = R/(\\gamma - 1)$, which comes from Mayer's relation. Neither step needs to know how many degrees of freedom the molecule has - $\\gamma$ enters only as the measured ratio $C_p/C_V$. Statement II tells you how to *compute* $\\gamma$ from a molecular model, which is an extra piece of information, not the reason Statement I holds.\n\nBoth true, but II is not the correct explanation - the second option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

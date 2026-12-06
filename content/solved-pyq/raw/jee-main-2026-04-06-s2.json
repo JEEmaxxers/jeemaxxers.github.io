@@ -1138,22 +1138,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "temperature-of-a-mixture-of-two-gas-samples",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If 2 mole of an ideal monoatomic gas at temperature $T$, is mixed with 6 mole of another ideal monoatomic gas at temperature $2T$ then the temperature of mixture is:",
+   "options": [
+    "$\\dfrac{5}{2}T$",
+    "$\\dfrac{5}{4}T$",
+    "$\\dfrac{7}{2}T$",
+    "$\\dfrac{7}{4}T$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{7}{4}T$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Mixing in an isolated container does no work on the outside and exchanges no heat with it, so the total internal energy is unchanged:\n\n$$U_1 + U_2 = U_{\\text{mix}}$$\n\nBoth gases are monatomic, so both have $C_V = \\tfrac32 R$ and that factor cancels throughout:\n\n$$n_1C_VT_1 + n_2C_VT_2 = (n_1 + n_2)C_VT$$\n\n$$T = \\frac{n_1T_1 + n_2T_2}{n_1 + n_2}$$\n\nSubstituting $n_1 = 2$, $T_1 = T$, $n_2 = 6$, $T_2 = 2T$:\n\n$$T_{\\text{mix}} = \\frac{2(T) + 6(2T)}{2 + 6} = \\frac{2T + 12T}{8} = \\frac{14T}{8} = \\frac{7}{4}T$$\n\nSo the mixture settles at $\\tfrac74 T = 1.75\\,T$, the fourth option.\n\n*Sanity check:* the answer must lie between $T$ and $2T$, and because three quarters of the gas arrives at $2T$ it should sit much nearer $2T$ than $T$ - which $1.75\\,T$ does. The plain average $1.5\\,T$ would only be right for equal mole numbers.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q36",

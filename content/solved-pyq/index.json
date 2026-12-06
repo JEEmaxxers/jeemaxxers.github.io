@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 607,
+   "count": 614,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 182,
+     "count": 189,
      "units": [
       {
        "name": "General & Mechanics",
@@ -548,6 +548,61 @@
             {
              "id": "temperature-from-a-given-P-V-relation",
              "name": "Temperature from a prescribed P–V relation",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.kinetic-theory",
+         "slug": "kinetic-theory",
+         "fullSlug": "phy-kinetic-theory",
+         "name": "Kinetic Theory of Gases & Radiation",
+         "count": 7,
+         "subtopics": [
+          {
+           "id": "phy.kinetic-theory.ideal-gas-and-mixtures",
+           "slug": "ideal-gas-and-mixtures",
+           "name": "Ideal gas equation, mixtures and connected vessels",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "moles-of-each-component-in-a-gas-mixture",
+             "name": "Splitting a gas mixture into its two components",
+             "count": 1
+            },
+            {
+             "id": "temperature-of-a-mixture-of-two-gas-samples",
+             "name": "Temperature when two gas samples are mixed",
+             "count": 2
+            },
+            {
+             "id": "two-connected-vessels-at-different-temperatures",
+             "name": "Two joined vessels held at different temperatures",
+             "count": 1
+            },
+            {
+             "id": "expansion-coefficient-from-a-polytropic-relation",
+             "name": "Volume expansion coefficient from a P-T relation",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.kinetic-theory.molecular-energy-and-speeds",
+           "slug": "molecular-energy-and-speeds",
+           "name": "Molecular energy, speeds and degrees of freedom",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "kinetic-energy-versus-rms-speed-assertion",
+             "name": "Average kinetic energy against r.m.s. speed",
+             "count": 1
+            },
+            {
+             "id": "internal-energy-and-gamma-relations",
+             "name": "Internal energy, Cv and the gamma-f relation",
              "count": 1
             }
            ]
@@ -4505,10 +4560,10 @@
   }
  },
  "totals": {
-  "published": 607,
+  "published": 614,
   "held": 5,
-  "notTranscribed": 63,
-  "subtopics": 195,
-  "patterns": 469
+  "notTranscribed": 56,
+  "subtopics": 197,
+  "patterns": 475
  }
 }

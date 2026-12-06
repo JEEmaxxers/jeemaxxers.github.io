@@ -1,0 +1,215 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.kinetic-theory",
+ "chapterSlug": "kinetic-theory",
+ "chapterFullSlug": "phy-kinetic-theory",
+ "chapterName": "Kinetic Theory of Gases & Radiation",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+ "subtopicSlug": "ideal-gas-and-mixtures",
+ "subtopicName": "Ideal gas equation, mixtures and connected vessels",
+ "patterns": [
+  {
+   "id": "moles-of-each-component-in-a-gas-mixture",
+   "name": "Splitting a gas mixture into its two components",
+   "approach_note": "Two unknowns, two equations: $PV = nRT$ fixes the *total* number of moles and the given mass fixes the weighted sum $M_1n_1 + M_2n_2$. Solve the pair - no kinetic theory beyond the ideal gas law is needed.",
+   "count": 1
+  },
+  {
+   "id": "temperature-of-a-mixture-of-two-gas-samples",
+   "name": "Temperature when two gas samples are mixed",
+   "approach_note": "Mixing in an insulated container conserves internal energy, so for gases with the same $C_V$ the answer is the mole-weighted mean $T = (n_1T_1 + n_2T_2)/(n_1+n_2)$. When the data are pressures and volumes instead of moles, substitute $n = PV/RT$ and simplify.",
+   "count": 2
+  },
+  {
+   "id": "two-connected-vessels-at-different-temperatures",
+   "name": "Two joined vessels held at different temperatures",
+   "approach_note": "Gas moves between the vessels until the *pressure* is common, but each vessel keeps its own temperature. Conserve the total number of moles: $n_{\\text{before}} = PV/RT_1 + PV/RT_2$, and solve for $P$.",
+   "count": 1
+  },
+  {
+   "id": "expansion-coefficient-from-a-polytropic-relation",
+   "name": "Volume expansion coefficient from a P-T relation",
+   "approach_note": "Use $PV = nRT$ to turn the given relation between $P$ and $T$ into one between $V$ and $T$ alone. If it comes out as $V \\propto T^{\\,k}$, then $\\gamma_V = (1/V)(dV/dT) = k/T$ immediately.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "moles-of-each-component-in-a-gas-mixture",
+   "format": "single",
+   "question": "A mixture of carbon dioxide and oxygen has volume $8310\\ \\mathrm{cm^3}$, temperature $300\\ \\mathrm{K}$, pressure $100\\ \\mathrm{kPa}$ and mass $13.2\\ \\mathrm{g}$. The number of moles of carbon dioxide and oxygen gases in the mixture respectively are ________.\n\n(Assume both carbon dioxide and oxygen gases behave like ideal gases) $[R = 8.31\\ \\mathrm{J/mol\\,K}]$",
+   "options": [
+    "0.15 and 0.18",
+    "0.25 and 0.08",
+    "0.21 and 0.12",
+    "0.13 and 0.20"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "0.21 and 0.12"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - total number of moles from the gas law.** The mixture as a whole obeys $PV = nRT$ with\n\n$$V = 8310\\ \\mathrm{cm^3} = 8.310\\times10^{-3}\\ \\mathrm{m^3}, \\qquad P = 1.00\\times10^{5}\\ \\mathrm{Pa}, \\qquad T = 300\\ \\mathrm{K}$$\n\n$$n = \\frac{PV}{RT} = \\frac{(1.00\\times10^{5})(8.310\\times10^{-3})}{(8.31)(300)} = \\frac{831}{2493} = \\frac{1}{3} \\approx 0.333\\ \\mathrm{mol}$$\n\n**Step 2 - use the mass.** Let $n_1$ be the moles of $\\mathrm{CO_2}$ ($M = 44$) and $n_2$ the moles of $\\mathrm{O_2}$ ($M = 32$):\n\n$$n_1 + n_2 = 0.3333, \\qquad 44n_1 + 32n_2 = 13.2$$\n\nSubstituting $n_2 = 0.3333 - n_1$ into the second equation:\n\n$$44n_1 + 32(0.3333 - n_1) = 13.2 \\;\\Longrightarrow\\; 12n_1 + 10.667 = 13.2 \\;\\Longrightarrow\\; 12n_1 = 2.533$$\n\n$$n_1 = 0.211\\ \\mathrm{mol}, \\qquad n_2 = 0.3333 - 0.211 = 0.122\\ \\mathrm{mol}$$\n\n**Check:** $44(0.211) + 32(0.122) = 9.29 + 3.91 = 13.2\\ \\mathrm{g}$. ✓\n\nSo the answer is $0.21$ mol of $\\mathrm{CO_2}$ and $0.12$ mol of $\\mathrm{O_2}$ - the third option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q35",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "temperature-of-a-mixture-of-two-gas-samples",
+   "format": "single",
+   "question": "One gas of $n_1$ mole of molecules at temperature $T_1$, volume $V_1$, and pressure $P_1$, and another gas of $n_2$ mole of molecules at temperature $T_2$, volume $V_2$, and pressure $P_2$, are mixed resulting in pressure $P$ and volume $V$ of the mixture. The temperature of the mixture is ________.",
+   "options": [
+    "$(T_1 + T_2)/2$",
+    "$T_1T_2\\,PV/(T_2P_1V_1 + T_1P_2V_2)$",
+    "$(T_2P_1V_1 + T_1P_2V_2)/(T_1T_2\\,PV)$",
+    "$|T_1 - T_2|/2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$T_1T_2\\,PV/(T_2P_1V_1 + T_1P_2V_2)$"
+   },
+   "answer_source": "official",
+   "solution": "Mixing does not create or destroy molecules, so the moles simply add:\n\n$$n = n_1 + n_2$$\n\nWrite each piece with the gas law. Before mixing,\n\n$$n_1 = \\frac{P_1V_1}{RT_1}, \\qquad n_2 = \\frac{P_2V_2}{RT_2}$$\n\nand after mixing, if $T$ is the temperature of the mixture,\n\n$$n = \\frac{PV}{RT}$$\n\nPutting these into $n = n_1 + n_2$ and cancelling $R$:\n\n$$\\frac{PV}{T} = \\frac{P_1V_1}{T_1} + \\frac{P_2V_2}{T_2}$$\n\nThis is the key relation. Combine the right side over the common denominator $T_1T_2$:\n\n$$\\frac{PV}{T} = \\frac{T_2P_1V_1 + T_1P_2V_2}{T_1T_2}$$\n\nand invert to get $T$:\n\n$$\\boxed{\\,T = \\frac{T_1T_2\\,PV}{T_2P_1V_1 + T_1P_2V_2}\\,}$$\n\nwhich is the second option.\n\n**Why the simple average is wrong.** $(T_1+T_2)/2$ would only be right if the two samples had equal mole numbers *and* equal molar heat capacities; in general the answer is the mole-weighted mean $T = (n_1T_1 + n_2T_2)/(n_1+n_2)$, and the expression above is exactly that written in terms of the measured $P$'s and $V$'s. Option 3 is the reciprocal of the correct answer, so it does not even have the dimensions of temperature.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "expansion-coefficient-from-a-polytropic-relation",
+   "format": "single",
+   "question": "An ideal gas at pressure $P$ and temperature $T$ is expanding such that $PT^3 = $ constant. The coefficient of volume expansion of the gas is ________.",
+   "options": [
+    "$\\dfrac{2}{T}$",
+    "$\\dfrac{1}{T}$",
+    "$\\dfrac{4}{T}$",
+    "$\\dfrac{3}{T}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{4}{T}$"
+   },
+   "answer_source": "official",
+   "solution": "The coefficient of volume expansion is defined as\n\n$$\\gamma_V = \\frac{1}{V}\\frac{dV}{dT}$$\n\nso the job is to express $V$ in terms of $T$ alone.\n\n**Step 1 - eliminate $P$.** From the ideal gas law $PV = nRT$,\n\n$$P = \\frac{nRT}{V}$$\n\n**Step 2 - substitute into the given relation.**\n\n$$PT^3 = \\text{constant} \\;\\Longrightarrow\\; \\frac{nRT}{V}\\,T^3 = \\text{constant} \\;\\Longrightarrow\\; \\frac{T^4}{V} = \\text{constant}$$\n\nso\n\n$$V = cT^4$$\n\nfor some constant $c$.\n\n**Step 3 - differentiate.**\n\n$$\\frac{dV}{dT} = 4cT^3 \\;\\Longrightarrow\\; \\gamma_V = \\frac{1}{V}\\frac{dV}{dT} = \\frac{4cT^3}{cT^4} = \\frac{4}{T}$$\n\nSo $\\gamma_V = 4/T$, the third option.\n\n*Shortcut worth remembering:* whenever the gas law reduces the process to $V \\propto T^{\\,k}$, the expansion coefficient is just $k/T$. Here $k = 4$; for an ordinary isobaric process $k = 1$ and $\\gamma_V = 1/T$, the familiar result.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q35",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "two-connected-vessels-at-different-temperatures",
+   "format": "single",
+   "question": "Two closed vessels of same volume are joined through a narrow tube and both vessels are filled with air of pressure $90\\ \\mathrm{kPa}$ and temperature $400\\ \\mathrm{K}$. Keeping the temperature of one vessel constant at $400\\ \\mathrm{K}$ the second vessel temperature is raised to $500\\ \\mathrm{K}$. The final pressure in the vessels is ________ kPa.",
+   "options": [
+    "100",
+    "120",
+    "90",
+    "105"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "100"
+   },
+   "answer_source": "official",
+   "solution": "The two vessels are connected, so after heating they share one common pressure $P$ - but each keeps its own temperature, $400\\ \\mathrm{K}$ and $500\\ \\mathrm{K}$. The quantity that is conserved is the **total number of moles**, since the gas can only move from one vessel to the other.\n\n**Before.** Each vessel of volume $V$ holds\n\n$$n_0 = \\frac{P_0V}{RT_0} = \\frac{(90)V}{R(400)}$$\n\nso the total is\n\n$$n_{\\text{total}} = \\frac{2(90)V}{400R} = \\frac{180V}{400R}$$\n\n**After.** The cold vessel holds $PV/(400R)$ and the hot one $PV/(500R)$:\n\n$$n_{\\text{total}} = \\frac{PV}{R}\\left(\\frac{1}{400} + \\frac{1}{500}\\right) = \\frac{PV}{R}\\cdot\\frac{5 + 4}{2000} = \\frac{9PV}{2000R}$$\n\n**Equate.**\n\n$$\\frac{9PV}{2000R} = \\frac{180V}{400R} \\;\\Longrightarrow\\; \\frac{9P}{2000} = \\frac{180}{400} = 0.45$$\n\n$$P = \\frac{0.45\\times2000}{9} = 100\\ \\mathrm{kPa}$$\n\nSo the final pressure is $100\\ \\mathrm{kPa}$, the first option.\n\n*Sanity check:* heating one half must raise the pressure above $90\\ \\mathrm{kPa}$, but not as far as the $112.5\\ \\mathrm{kPa}$ you would get by heating *both* vessels to $500\\ \\mathrm{K}$. $100\\ \\mathrm{kPa}$ sits sensibly between the two.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q35",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "temperature-of-a-mixture-of-two-gas-samples",
+   "format": "single",
+   "question": "If 2 mole of an ideal monoatomic gas at temperature $T$, is mixed with 6 mole of another ideal monoatomic gas at temperature $2T$ then the temperature of mixture is:",
+   "options": [
+    "$\\dfrac{5}{2}T$",
+    "$\\dfrac{5}{4}T$",
+    "$\\dfrac{7}{2}T$",
+    "$\\dfrac{7}{4}T$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{7}{4}T$"
+   },
+   "answer_source": "official",
+   "solution": "Mixing in an isolated container does no work on the outside and exchanges no heat with it, so the total internal energy is unchanged:\n\n$$U_1 + U_2 = U_{\\text{mix}}$$\n\nBoth gases are monatomic, so both have $C_V = \\tfrac32 R$ and that factor cancels throughout:\n\n$$n_1C_VT_1 + n_2C_VT_2 = (n_1 + n_2)C_VT$$\n\n$$T = \\frac{n_1T_1 + n_2T_2}{n_1 + n_2}$$\n\nSubstituting $n_1 = 2$, $T_1 = T$, $n_2 = 6$, $T_2 = 2T$:\n\n$$T_{\\text{mix}} = \\frac{2(T) + 6(2T)}{2 + 6} = \\frac{2T + 12T}{8} = \\frac{14T}{8} = \\frac{7}{4}T$$\n\nSo the mixture settles at $\\tfrac74 T = 1.75\\,T$, the fourth option.\n\n*Sanity check:* the answer must lie between $T$ and $2T$, and because three quarters of the gas arrives at $2T$ it should sit much nearer $2T$ than $T$ - which $1.75\\,T$ does. The plain average $1.5\\,T$ would only be right for equal mole numbers.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

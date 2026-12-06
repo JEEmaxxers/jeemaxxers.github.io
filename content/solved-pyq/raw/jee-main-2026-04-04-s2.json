@@ -1075,22 +1075,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+   "pattern_id": "kinetic-energy-versus-rms-speed-assertion",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** If the average kinetic energy of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules, kept in two different sized containers are same, then their temperatures will be same.\n\n**Reason R:** The r.m.s. speed of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules are same at same temperature.\n\nChoose the correct answer from the options given below",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A is true but R is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Assertion A.** The average kinetic energy of a molecule depends only on the temperature and the number of degrees of freedom:\n\n$$\\langle E\\rangle = \\frac{f}{2}k_BT$$\n\nFor the translational part this is $\\tfrac{3}{2}k_BT$ for *any* gas, and $\\mathrm{H_2}$ and $\\mathrm{O_2}$ are both diatomic, so even counting rotation they share the same $f = 5$. Nothing in the expression involves the mass of the molecule or the size of the container. So equal average kinetic energy does force equal temperature. **A is true.**\n\n**Reason R.** The r.m.s. speed is\n\n$$v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$$\n\nwhich carries a $1/\\sqrt{M}$. At the same temperature,\n\n$$\\frac{v_{\\text{rms}}(\\mathrm{H_2})}{v_{\\text{rms}}(\\mathrm{O_2})} = \\sqrt{\\frac{M_{\\mathrm{O_2}}}{M_{\\mathrm{H_2}}}} = \\sqrt{\\frac{32}{2}} = 4$$\n\nHydrogen molecules move four times as fast as oxygen molecules at the same temperature. **R is false.**\n\nA true, R false - the third option.\n\n*The point of the question:* the same temperature means the same average kinetic *energy*, not the same *speed*. Because $\\tfrac12 mv_{\\text{rms}}^2$ is fixed, a lighter molecule must move faster to carry the same energy.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q34",

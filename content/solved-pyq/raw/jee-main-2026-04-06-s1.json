@@ -1133,22 +1133,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "two-connected-vessels-at-different-temperatures",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two closed vessels of same volume are joined through a narrow tube and both vessels are filled with air of pressure $90\\ \\mathrm{kPa}$ and temperature $400\\ \\mathrm{K}$. Keeping the temperature of one vessel constant at $400\\ \\mathrm{K}$ the second vessel temperature is raised to $500\\ \\mathrm{K}$. The final pressure in the vessels is ________ kPa.",
+   "options": [
+    "100",
+    "120",
+    "90",
+    "105"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "100"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The two vessels are connected, so after heating they share one common pressure $P$ - but each keeps its own temperature, $400\\ \\mathrm{K}$ and $500\\ \\mathrm{K}$. The quantity that is conserved is the **total number of moles**, since the gas can only move from one vessel to the other.\n\n**Before.** Each vessel of volume $V$ holds\n\n$$n_0 = \\frac{P_0V}{RT_0} = \\frac{(90)V}{R(400)}$$\n\nso the total is\n\n$$n_{\\text{total}} = \\frac{2(90)V}{400R} = \\frac{180V}{400R}$$\n\n**After.** The cold vessel holds $PV/(400R)$ and the hot one $PV/(500R)$:\n\n$$n_{\\text{total}} = \\frac{PV}{R}\\left(\\frac{1}{400} + \\frac{1}{500}\\right) = \\frac{PV}{R}\\cdot\\frac{5 + 4}{2000} = \\frac{9PV}{2000R}$$\n\n**Equate.**\n\n$$\\frac{9PV}{2000R} = \\frac{180V}{400R} \\;\\Longrightarrow\\; \\frac{9P}{2000} = \\frac{180}{400} = 0.45$$\n\n$$P = \\frac{0.45\\times2000}{9} = 100\\ \\mathrm{kPa}$$\n\nSo the final pressure is $100\\ \\mathrm{kPa}$, the first option.\n\n*Sanity check:* heating one half must raise the pressure above $90\\ \\mathrm{kPa}$, but not as far as the $112.5\\ \\mathrm{kPa}$ you would get by heating *both* vessels to $500\\ \\mathrm{K}$. $100\\ \\mathrm{kPa}$ sits sensibly between the two.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q36",
