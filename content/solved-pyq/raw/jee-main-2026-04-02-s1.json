@@ -2105,22 +2105,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.haloalkanes",
    "chapter_name": "Haloalkanes & Haloarenes",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.haloalkanes.substitution-reactivity",
+   "pattern_id": "sn1-rate-from-carbocation-stability",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement (I):** Benzyl chloride reacts faster in $S_N1$ mechanism than ethyl chloride.\n\n**Statement (II):** Ethyl carbocation intermediate is less stabilized by hyperconjugation than benzyl carbocation by resonance.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Both reactions are $S_N1$, so the rate is decided entirely by the stability of the carbocation formed when the chloride leaves.\n\n**Statement I.** Benzyl chloride, $\\mathrm{C_6H_5CH_2{-}Cl}$, ionises to the benzyl cation $\\mathrm{C_6H_5\\overset{+}{C}H_2}$. The empty $p$ orbital overlaps the ring $\\pi$ system, so the positive charge is delocalised onto the *ortho* and *para* carbons - four resonance structures in all. Ethyl chloride gives the primary ethyl cation $\\mathrm{CH_3\\overset{+}{C}H_2}$, which has only the three C-H bonds of the methyl group to hyperconjugate with and no resonance at all. The benzyl cation is far more stable, the ionisation step is much faster, and so benzyl chloride does react faster by $S_N1$. **True.**\n\n**Statement II.** This is simply the reason behind Statement I, stated the other way round: hyperconjugation in the ethyl cation is a weaker stabilising effect than resonance delocalisation in the benzyl cation. **True**, and it is the correct explanation of Statement I.\n\nBoth statements are true, so the answer is the first option.\n\n*Side note:* the contrast is sharp enough that benzyl halides undergo $S_N1$ readily despite being primary - one of the few primary substrates that do.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q65",

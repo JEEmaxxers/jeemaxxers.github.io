@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.haloalkanes",
+ "chapterSlug": "haloalkanes",
+ "chapterFullSlug": "che-haloalkanes",
+ "chapterName": "Haloalkanes & Haloarenes",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.haloalkanes.physical-properties",
+ "subtopicSlug": "physical-properties",
+ "subtopicName": "Boiling points, melting points and symmetry",
+ "patterns": [
+  {
+   "id": "boiling-and-melting-point-order",
+   "name": "Boiling point versus melting point order",
+   "approach_note": "Boiling point tracks molecular size and van der Waals contact area; melting point tracks how well the molecules pack in the crystal, so symmetry can flip the order. Treat the two properties separately - the same pair of isomers can rank one way for one and the other way for the other.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-08-s2-q66",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.physical-properties",
+   "pattern_id": "boiling-and-melting-point-order",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** Due to increase in van der Waals forces, the order of boiling points is $\\mathrm{CH_3CH_2CH_2I > CH_3CH_2I > CH_3I}$.\n\n**Statement II:** As *para*-dichlorobenzene is more symmetric, its melting point is higher than that of *ortho*-dichlorobenzene; however its boiling point is lower than that of *ortho*-dichlorobenzene.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** The three iodides differ only in chain length. A longer chain means more electrons and a larger surface over which the molecules touch, so the London (van der Waals) attraction grows and more energy is needed to separate them:\n\n$$\\mathrm{CH_3I}\\ (42\\,^\\circ\\mathrm{C}) < \\mathrm{CH_3CH_2I}\\ (72\\,^\\circ\\mathrm{C}) < \\mathrm{CH_3CH_2CH_2I}\\ (102\\,^\\circ\\mathrm{C})$$\n\nThe order printed is exactly this, with the reason correctly given. **True.**\n\n**Statement II.** The two dichlorobenzenes are isomers of identical molar mass, so the two properties separate out.\n\n- *Melting* point is governed by how neatly the molecules pack into a crystal. The *para* isomer is linear and symmetric, fits tightly into the lattice, and melts at $53\\,^\\circ\\mathrm{C}$; the bent *ortho* isomer packs poorly and melts at $-17\\,^\\circ\\mathrm{C}$. So *para* melts higher - correct.\n- *Boiling* point depends on intermolecular attraction in the liquid. The symmetric *para* isomer has its two C-Cl dipoles opposed and so has essentially no net dipole moment, while the *ortho* isomer keeps a sizeable one and gets extra dipole-dipole attraction. *para* boils at $174\\,^\\circ\\mathrm{C}$, *ortho* at $180\\,^\\circ\\mathrm{C}$, so *para* boils lower - also correct.\n\nBoth halves of Statement II hold. **True.**\n\nBoth statements are true, so the answer is the first option.\n\n*Note:* this pair is the standard reminder that high symmetry raises a melting point but does not raise a boiling point - the two depend on different things.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

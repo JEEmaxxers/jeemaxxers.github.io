@@ -1,0 +1,178 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.haloalkanes",
+ "chapterSlug": "haloalkanes",
+ "chapterFullSlug": "che-haloalkanes",
+ "chapterName": "Haloalkanes & Haloarenes",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.haloalkanes.preparation-and-name-reactions",
+ "subtopicSlug": "preparation-and-name-reactions",
+ "subtopicName": "Preparation, name reactions and product counting",
+ "patterns": [
+  {
+   "id": "match-name-reaction-to-reagent",
+   "name": "Matching a name reaction to its reagent",
+   "approach_note": "Four classic halide name reactions, four reagents. Fix the two you are surest of, then use elimination: the diazonium reactions take copper salts, the halogen-exchange ones take an inorganic iodide or fluoride, and sodium in dry ether is always a coupling.",
+   "count": 1
+  },
+  {
+   "id": "grignard-hydrolysis-into-a-multi-step-chain",
+   "name": "Grignard hydrolysis, then a chain of reactions to a molar mass",
+   "approach_note": "Hydrolysing RMgX gives the alkane RH, and a gas volume per gram at STP pins down its molar mass, hence R. After that just follow the arrows - iodination, then a Wurtz coupling - and add up the final formula.",
+   "count": 1
+  },
+  {
+   "id": "statement-pair-on-addition-and-diazonium-routes",
+   "name": "Statement pair on HBr addition and diazonium routes",
+   "approach_note": "Split the pair: one statement is a Markovnikov-addition question (which carbocation forms, is the product chiral), the other is a scope question about Sandmeyer versus Gattermann. Check what each name reaction is actually defined to deliver before calling it true.",
+   "count": 1
+  },
+  {
+   "id": "counting-dihalogenated-products",
+   "name": "Counting distinct dihalogenated products",
+   "approach_note": "Identify the first product from the clue given (optical activity usually means the substitution happened at a carbon that became a stereocentre), then replace one hydrogen at a time on every distinct carbon of that product and name each result. Structures that name the same compound count once.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q65",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.preparation-and-name-reactions",
+   "pattern_id": "match-name-reaction-to-reagent",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| List-I (Name of reaction) | List-II (Reagent or catalyst used) |\n| --- | --- |\n| A. Finkelstein reaction | I. $\\mathrm{SbF_3}$ |\n| B. Swarts reaction | II. Na, dry ether |\n| C. Sandmeyer's reaction | III. $\\mathrm{NaI}$ |\n| D. Fittig reaction | IV. $\\mathrm{Cu_2Cl_2}$ |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-IV, C-III, D-II",
+    "A-III, B-I, C-IV, D-II",
+    "A-IV, B-II, C-I, D-III",
+    "A-I, B-III, C-II, D-IV"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "A-III, B-I, C-IV, D-II"
+   },
+   "answer_source": "official",
+   "solution": "Each of the four is a standard halide name reaction with a single characteristic reagent.\n\n**A. Finkelstein** - halogen exchange to make an alkyl iodide: $\\mathrm{R{-}Cl} + \\mathrm{NaI} \\xrightarrow{\\text{dry acetone}} \\mathrm{R{-}I} + \\mathrm{NaCl}$. It works because NaI dissolves in dry acetone while NaCl precipitates out, dragging the equilibrium across. Reagent **III**.\n\n**B. Swarts** - halogen exchange to make an alkyl *fluoride*, using a heavy-metal fluoride such as $\\mathrm{AgF}$, $\\mathrm{Hg_2F_2}$, $\\mathrm{CoF_2}$ or $\\mathrm{SbF_3}$: $\\mathrm{CH_3{-}Br} + \\mathrm{AgF} \\to \\mathrm{CH_3{-}F} + \\mathrm{AgBr}$. Reagent **I**.\n\n**C. Sandmeyer** - a benzenediazonium salt is warmed with the corresponding cuprous halide: $\\mathrm{C_6H_5N_2^+Cl^-} + \\mathrm{Cu_2Cl_2}/\\mathrm{HCl} \\to \\mathrm{C_6H_5Cl} + \\mathrm{N_2}$. Reagent **IV**.\n\n**D. Fittig** - sodium in dry ether couples two aryl halides into a biaryl: $2\\,\\mathrm{C_6H_5Br} + 2\\mathrm{Na} \\to \\mathrm{C_6H_5{-}C_6H_5} + 2\\mathrm{NaBr}$. (The mixed aryl-alkyl version is Wurtz-Fittig.) Reagent **II**.\n\nSo A-III, B-I, C-IV, D-II, which is the second option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q72",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.preparation-and-name-reactions",
+   "pattern_id": "grignard-hydrolysis-into-a-multi-step-chain",
+   "format": "numerical",
+   "question": "$\\mathrm{RMgI}$ when treated with ice cold water liberated a gas which occupied $1.4\\ \\mathrm{dm^3/g}$ at STP. The gas produced is further reacted with iodine in presence of $\\mathrm{HIO_3}$ to give compound $(X)$. Compound $(X)$ in presence of Na and dry ether produced compound $(Y)$. Molar mass of compound $(Y)$ is ________ $\\mathrm{g\\ mol^{-1}}$. (Nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 30,
+    "text": "30"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - identify the gas.** A Grignard reagent is destroyed by any source of acidic hydrogen, and water is enough:\n\n$$\\mathrm{R{-}MgI} + \\mathrm{H_2O} \\longrightarrow \\mathrm{R{-}H} + \\mathrm{Mg(OH)I}$$\n\nso the gas is the alkane $\\mathrm{R{-}H}$.\n\nThe volume quoted is $1.4\\ \\mathrm{dm^3}$ per **gram**. One mole of any gas occupies $22.4\\ \\mathrm{dm^3}$ at STP, so\n\n$$M = \\frac{22.4\\ \\mathrm{dm^3\\,mol^{-1}}}{1.4\\ \\mathrm{dm^3\\,g^{-1}}} = 16\\ \\mathrm{g\\,mol^{-1}}$$\n\n$M = 16$ is methane, $\\mathrm{CH_4}$. So $\\mathrm{R} = \\mathrm{CH_3}$ and the Grignard reagent was $\\mathrm{CH_3MgI}$.\n\n**Step 2 - iodination.** Direct iodination of an alkane is reversible, because the $\\mathrm{HI}$ formed reduces the alkyl iodide straight back. Carrying it out in the presence of an oxidising agent such as $\\mathrm{HIO_3}$ (or $\\mathrm{HNO_3}$, $\\mathrm{HgO}$) destroys the $\\mathrm{HI}$ as it forms and pushes the reaction forward:\n\n$$\\mathrm{CH_4} + \\mathrm{I_2} \\xrightarrow{\\ \\mathrm{HIO_3}\\ } \\mathrm{CH_3I} + \\mathrm{HI}$$\n\nso $(X) = \\mathrm{CH_3I}$, iodomethane.\n\n**Step 3 - Wurtz coupling.** Sodium in dry ether couples two alkyl halides:\n\n$$2\\,\\mathrm{CH_3I} + 2\\mathrm{Na} \\xrightarrow{\\text{dry ether}} \\mathrm{CH_3{-}CH_3} + 2\\mathrm{NaI}$$\n\nso $(Y) = \\mathrm{C_2H_6}$, ethane.\n\n**Step 4 - molar mass.**\n\n$$M(\\mathrm{C_2H_6}) = 2(12) + 6(1) = \\mathbf{30}\\ \\mathrm{g\\,mol^{-1}}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q66",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.preparation-and-name-reactions",
+   "pattern_id": "statement-pair-on-addition-and-diazonium-routes",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** 3-phenylpropene reacts with HBr and gives secondary alkyl bromide having a chiral carbon atom as the major product.\n\n**Statement II:** Aryl chlorides and aryl cyanides can be prepared by Sandmeyer reaction as well as Gattermann reaction.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Statement I is true but Statement II is false"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** 3-Phenylpropene (allylbenzene) is $\\mathrm{C_6H_5{-}CH_2{-}CH{=}CH_2}$. HBr adds by the usual two-step electrophilic route, and the proton goes on so as to leave the more stable carbocation.\n\n- Proton on the terminal $\\mathrm{CH_2}$ gives the *secondary* cation $\\mathrm{C_6H_5CH_2{-}\\overset{+}{C}H{-}CH_3}$.\n- Proton on the middle carbon would give a *primary* cation, which is far worse.\n\nSo bromide captures the secondary cation and the major product is $\\mathrm{C_6H_5CH_2{-}CHBr{-}CH_3}$, 2-bromo-1-phenylpropane. Its C-2 carries four different groups - H, $\\mathrm{Br}$, $\\mathrm{CH_3}$ and $\\mathrm{CH_2C_6H_5}$ - so it is a chiral centre. That is a secondary alkyl bromide with a chiral carbon, exactly as stated. **True.**\n\n(Even if the secondary cation shifts a hydride to become the still more stable benzylic cation, the product $\\mathrm{C_6H_5{-}CHBr{-}CH_2CH_3}$ is *also* a chiral secondary bromide, so the description holds either way.)\n\n**Statement II.** Both reactions start from a benzenediazonium salt, but they do not have the same scope.\n\n- **Sandmeyer:** the diazonium salt is warmed with the cuprous halide or cuprous cyanide. It delivers $\\mathrm{Ar{-}Cl}$ ($\\mathrm{Cu_2Cl_2}/\\mathrm{HCl}$), $\\mathrm{Ar{-}Br}$ ($\\mathrm{Cu_2Br_2}/\\mathrm{HBr}$) **and** $\\mathrm{Ar{-}CN}$ ($\\mathrm{CuCN}/\\mathrm{KCN}$).\n- **Gattermann:** the same conversion run with copper *powder* and the halogen acid, $\\mathrm{Cu}/\\mathrm{HCl}$ or $\\mathrm{Cu}/\\mathrm{HBr}$. As defined, it is a halide reaction only - it gives $\\mathrm{Ar{-}Cl}$ and $\\mathrm{Ar{-}Br}$, not aryl cyanides.\n\nBecause aryl cyanides are outside the Gattermann reaction, the statement as written is **false.**\n\nStatement I true, Statement II false - the third option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q65",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.preparation-and-name-reactions",
+   "pattern_id": "counting-dihalogenated-products",
+   "format": "single",
+   "question": "n-Butane on monochlorination under photochemical condition gives an optically active compound \"P\". \"P\" on further chlorination gives dichloro compounds.\n\nThe number of dichloro compounds obtained (ignore stereoisomers) is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - find P.** Free-radical monochlorination of $\\mathrm{CH_3CH_2CH_2CH_3}$ can touch a terminal carbon or an internal one:\n\n- substitution at C-1 gives 1-chlorobutane, $\\mathrm{ClCH_2CH_2CH_2CH_3}$ - the chlorine-bearing carbon has two hydrogens, so it is not a stereocentre;\n- substitution at C-2 gives 2-chlorobutane, $\\mathrm{CH_3{-}CHCl{-}CH_2CH_3}$ - that carbon carries $\\mathrm{H}$, $\\mathrm{Cl}$, $\\mathrm{CH_3}$ and $\\mathrm{C_2H_5}$, four different groups.\n\nOnly the second is chiral, so the optically active product is $P = $ **2-chlorobutane**.\n\n**Step 2 - chlorinate P once more.** Number P as $\\mathrm{C^1H_3{-}C^2HCl{-}C^3H_2{-}C^4H_3}$ and replace one hydrogen at each distinct carbon in turn:\n\n| H replaced at | Product | Name |\n| --- | --- | --- |\n| C-1 | $\\mathrm{ClCH_2{-}CHCl{-}CH_2CH_3}$ | 1,2-dichlorobutane |\n| C-2 | $\\mathrm{CH_3{-}CCl_2{-}CH_2CH_3}$ | 2,2-dichlorobutane |\n| C-3 | $\\mathrm{CH_3{-}CHCl{-}CHCl{-}CH_3}$ | 2,3-dichlorobutane |\n| C-4 | $\\mathrm{CH_3{-}CHCl{-}CH_2{-}CH_2Cl}$ | 1,3-dichlorobutane |\n\nThe four carbons of P are all different from one another, so no two entries collapse onto the same compound, and all four names are distinct.\n\nIgnoring stereoisomers, the count is **4**, the second option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

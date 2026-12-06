@@ -2108,22 +2108,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.haloalkanes",
    "chapter_name": "Haloalkanes & Haloarenes",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.haloalkanes.substitution-reactivity",
+   "pattern_id": "multi-statement-check-on-alkyl-halide-facts",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Correct statements regarding alkyl halides $(\\mathrm{R{-}X})$ among the following are:\n\n**A.** Alcohol being less polar solvent as compared to water, alcoholic KOH favours elimination reaction with $\\mathrm{R{-}X}$.\n\n**B.** Order of reactivity towards $S_N1$ mechanism is $\\mathrm{C_6H_5{-}CH_2{-}Cl > C_6H_5{-}CHCl{-}C_6H_5}$.\n\n**C.** Non substituted aryl halides exhibit properties similar to alkyl halides.\n\n**D.** Vinyl chloride is an example of haloalkene and allyl chloride is an example of haloalkyne.\n\n**E.** $\\mathrm{R{-}Cl}$ can be prepared by reacting $\\mathrm{R{-}OH}$ with $\\mathrm{SOCl_2}$ but $\\mathrm{Ar{-}Cl}$ cannot be prepared by reacting $\\mathrm{Ar{-}OH}$ with $\\mathrm{SOCl_2}$.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and C Only",
+    "B and D Only",
+    "A and E Only",
+    "D and E Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A and E Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Take the statements one at a time.\n\n**A - correct.** Aqueous KOH supplies $\\mathrm{OH^-}$, a good nucleophile, and the polar water keeps it free, so substitution to the alcohol dominates. In alcoholic KOH the medium is less polar and the alkoxide/hydroxide behaves more as a base, abstracting a $\\beta$-hydrogen; the product is the alkene. This is exactly the comparison NCERT draws.\n\n**B - wrong.** The two cations in question are benzyl, $\\mathrm{C_6H_5\\overset{+}{C}H_2}$, and benzhydryl (diphenylmethyl), $\\mathrm{(C_6H_5)_2\\overset{+}{C}H}$. The second has *two* rings delocalising the charge, so it is the more stable cation and $\\mathrm{C_6H_5{-}CHCl{-}C_6H_5}$ is the faster $S_N1$ substrate. The order printed is reversed.\n\n**C - wrong.** Unsubstituted aryl halides are notoriously *unlike* alkyl halides: the C-X bond has partial double-bond character from resonance, the carbon is $sp^2$ and so holds the halogen more tightly, and the ring repels approaching nucleophiles. Chlorobenzene will not do the simple $S_N$ chemistry that chloroethane does.\n\n**D - wrong.** Vinyl chloride, $\\mathrm{CH_2{=}CH{-}Cl}$, is indeed a haloalkene. But allyl chloride, $\\mathrm{CH_2{=}CH{-}CH_2{-}Cl}$, has a double bond, not a triple one - it is a haloalkene too, not a haloalkyne.\n\n**E - correct.** $\\mathrm{SOCl_2}$ converts alcohols to chlorides cleanly (the by-products $\\mathrm{SO_2}$ and $\\mathrm{HCl}$ escape as gases). Phenol does not behave this way: the C-O bond has partial double-bond character from conjugation with the ring, so it is not broken by $\\mathrm{SOCl_2}$, and chlorobenzene cannot be made from phenol this way.\n\nOnly **A** and **E** survive, so the answer is the third option.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q66",

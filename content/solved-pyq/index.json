@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 600,
+   "count": 607,
    "years": [
     2026
    ],
@@ -1495,7 +1495,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 204,
+     "count": 211,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2557,6 +2557,74 @@
             {
              "id": "rf-after-a-change-in-polarity",
              "name": "R_f after a change in polarity",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.haloalkanes",
+         "slug": "haloalkanes",
+         "fullSlug": "che-haloalkanes",
+         "name": "Haloalkanes & Haloarenes",
+         "count": 7,
+         "subtopics": [
+          {
+           "id": "che.haloalkanes.preparation-and-name-reactions",
+           "slug": "preparation-and-name-reactions",
+           "name": "Preparation, name reactions and product counting",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "match-name-reaction-to-reagent",
+             "name": "Matching a name reaction to its reagent",
+             "count": 1
+            },
+            {
+             "id": "grignard-hydrolysis-into-a-multi-step-chain",
+             "name": "Grignard hydrolysis, then a chain of reactions to a molar mass",
+             "count": 1
+            },
+            {
+             "id": "statement-pair-on-addition-and-diazonium-routes",
+             "name": "Statement pair on HBr addition and diazonium routes",
+             "count": 1
+            },
+            {
+             "id": "counting-dihalogenated-products",
+             "name": "Counting distinct dihalogenated products",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.haloalkanes.substitution-reactivity",
+           "slug": "substitution-reactivity",
+           "name": "Nucleophilic substitution and reactivity of C-X",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "sn1-rate-from-carbocation-stability",
+             "name": "Ranking SN1 rates by carbocation stability",
+             "count": 1
+            },
+            {
+             "id": "multi-statement-check-on-alkyl-halide-facts",
+             "name": "Which statements about alkyl halides are correct",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.haloalkanes.physical-properties",
+           "slug": "physical-properties",
+           "name": "Boiling points, melting points and symmetry",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "boiling-and-melting-point-order",
+             "name": "Boiling point versus melting point order",
              "count": 1
             }
            ]
@@ -4437,10 +4505,10 @@
   }
  },
  "totals": {
-  "published": 600,
+  "published": 607,
   "held": 5,
-  "notTranscribed": 70,
-  "subtopics": 192,
-  "patterns": 462
+  "notTranscribed": 63,
+  "subtopics": 195,
+  "patterns": 469
  }
 }

@@ -2142,22 +2142,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.haloalkanes",
    "chapter_name": "Haloalkanes & Haloarenes",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.haloalkanes.preparation-and-name-reactions",
+   "pattern_id": "statement-pair-on-addition-and-diazonium-routes",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** 3-phenylpropene reacts with HBr and gives secondary alkyl bromide having a chiral carbon atom as the major product.\n\n**Statement II:** Aryl chlorides and aryl cyanides can be prepared by Sandmeyer reaction as well as Gattermann reaction.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** 3-Phenylpropene (allylbenzene) is $\\mathrm{C_6H_5{-}CH_2{-}CH{=}CH_2}$. HBr adds by the usual two-step electrophilic route, and the proton goes on so as to leave the more stable carbocation.\n\n- Proton on the terminal $\\mathrm{CH_2}$ gives the *secondary* cation $\\mathrm{C_6H_5CH_2{-}\\overset{+}{C}H{-}CH_3}$.\n- Proton on the middle carbon would give a *primary* cation, which is far worse.\n\nSo bromide captures the secondary cation and the major product is $\\mathrm{C_6H_5CH_2{-}CHBr{-}CH_3}$, 2-bromo-1-phenylpropane. Its C-2 carries four different groups - H, $\\mathrm{Br}$, $\\mathrm{CH_3}$ and $\\mathrm{CH_2C_6H_5}$ - so it is a chiral centre. That is a secondary alkyl bromide with a chiral carbon, exactly as stated. **True.**\n\n(Even if the secondary cation shifts a hydride to become the still more stable benzylic cation, the product $\\mathrm{C_6H_5{-}CHBr{-}CH_2CH_3}$ is *also* a chiral secondary bromide, so the description holds either way.)\n\n**Statement II.** Both reactions start from a benzenediazonium salt, but they do not have the same scope.\n\n- **Sandmeyer:** the diazonium salt is warmed with the cuprous halide or cuprous cyanide. It delivers $\\mathrm{Ar{-}Cl}$ ($\\mathrm{Cu_2Cl_2}/\\mathrm{HCl}$), $\\mathrm{Ar{-}Br}$ ($\\mathrm{Cu_2Br_2}/\\mathrm{HBr}$) **and** $\\mathrm{Ar{-}CN}$ ($\\mathrm{CuCN}/\\mathrm{KCN}$).\n- **Gattermann:** the same conversion run with copper *powder* and the halogen acid, $\\mathrm{Cu}/\\mathrm{HCl}$ or $\\mathrm{Cu}/\\mathrm{HBr}$. As defined, it is a halide reaction only - it gives $\\mathrm{Ar{-}Cl}$ and $\\mathrm{Ar{-}Br}$, not aryl cyanides.\n\nBecause aryl cyanides are outside the Gattermann reaction, the statement as written is **false.**\n\nStatement I true, Statement II false - the third option.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q67",

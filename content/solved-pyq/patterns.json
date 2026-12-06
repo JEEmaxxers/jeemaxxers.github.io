@@ -466,6 +466,47 @@
    "approach_note": "Draw the first carbocation the reagents can give, then compare its skeleton with the product's. If the product's carbon framework or the position of the charge has moved, a hydride or alkyl shift happened; if the first cation is already tertiary and the skeleton is unchanged, it did not."
   }
  ],
+ "che.haloalkanes.physical-properties": [
+  {
+   "id": "boiling-and-melting-point-order",
+   "name": "Boiling point versus melting point order",
+   "approach_note": "Boiling point tracks molecular size and van der Waals contact area; melting point tracks how well the molecules pack in the crystal, so symmetry can flip the order. Treat the two properties separately - the same pair of isomers can rank one way for one and the other way for the other."
+  }
+ ],
+ "che.haloalkanes.preparation-and-name-reactions": [
+  {
+   "id": "match-name-reaction-to-reagent",
+   "name": "Matching a name reaction to its reagent",
+   "approach_note": "Four classic halide name reactions, four reagents. Fix the two you are surest of, then use elimination: the diazonium reactions take copper salts, the halogen-exchange ones take an inorganic iodide or fluoride, and sodium in dry ether is always a coupling."
+  },
+  {
+   "id": "grignard-hydrolysis-into-a-multi-step-chain",
+   "name": "Grignard hydrolysis, then a chain of reactions to a molar mass",
+   "approach_note": "Hydrolysing RMgX gives the alkane RH, and a gas volume per gram at STP pins down its molar mass, hence R. After that just follow the arrows - iodination, then a Wurtz coupling - and add up the final formula."
+  },
+  {
+   "id": "statement-pair-on-addition-and-diazonium-routes",
+   "name": "Statement pair on HBr addition and diazonium routes",
+   "approach_note": "Split the pair: one statement is a Markovnikov-addition question (which carbocation forms, is the product chiral), the other is a scope question about Sandmeyer versus Gattermann. Check what each name reaction is actually defined to deliver before calling it true."
+  },
+  {
+   "id": "counting-dihalogenated-products",
+   "name": "Counting distinct dihalogenated products",
+   "approach_note": "Identify the first product from the clue given (optical activity usually means the substitution happened at a carbon that became a stereocentre), then replace one hydrogen at a time on every distinct carbon of that product and name each result. Structures that name the same compound count once."
+  }
+ ],
+ "che.haloalkanes.substitution-reactivity": [
+  {
+   "id": "sn1-rate-from-carbocation-stability",
+   "name": "Ranking SN1 rates by carbocation stability",
+   "approach_note": "An $S_N1$ rate question is really a carbocation-stability question: draw the cation left behind when the halide leaves and ask what delocalises it. Resonance into a ring beats hyperconjugation from a couple of C-H bonds every time."
+  },
+  {
+   "id": "multi-statement-check-on-alkyl-halide-facts",
+   "name": "Which statements about alkyl halides are correct",
+   "approach_note": "Work through the lettered statements one at a time and stop at the first thing that is wrong in each - a reversed reactivity order, a mislabelled class of compound, a reagent used on the wrong substrate. Only then look at which option matches the surviving set."
+  }
+ ],
  "che.hydrocarbons.alkanes": [
   {
    "id": "monochloro-product-count",
