@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.statistics",
+ "chapterSlug": "statistics",
+ "chapterFullSlug": "mat-statistics",
+ "chapterName": "Statistics (Mean, Variance, Dispersion)",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.statistics.unknown-observations",
+ "subtopicSlug": "unknown-observations",
+ "subtopicName": "Recovering unknown observations and sample size",
+ "patterns": [
+  {
+   "id": "sample-size-from-partial-sums",
+   "name": "Finding n from mean, variance and partial sums",
+   "approach_note": "Mean and variance give $\\sum x_i$ and $\\sum x_i^2$ as multiples of $n$. Partial sums over the first $n-1$ observations then isolate the last observation two different ways — once from the totals and once from its square — and equating them leaves a quadratic in $n$. Reject the non-integer root.",
+   "count": 1
+  },
+  {
+   "id": "two-unknown-observations",
+   "name": "Two unknown observations from mean and variance",
+   "approach_note": "With two unknowns $\\alpha,\\beta$ in the list, the mean gives $\\alpha+\\beta$ and the variance gives $\\alpha^2+\\beta^2$. From those, $2\\alpha\\beta=(\\alpha+\\beta)^2-(\\alpha^2+\\beta^2)$, so $\\alpha,\\beta$ are the roots of a quadratic you can write down immediately. The ordering condition $\\alpha<\\beta$ then fixes which is which.",
+   "count": 1
+  },
+  {
+   "id": "variance-of-combined-data-sets",
+   "name": "Variance of two combined data sets",
+   "approach_note": "Never average the two variances. Use $\\sigma^2=\\dfrac{n_1(\\sigma_1^2+d_1^2)+n_2(\\sigma_2^2+d_2^2)}{n_1+n_2}$, where $d_i=\\bar x_i-\\bar x$ is each group's mean measured from the combined mean. The $d_i^2$ terms are the between-group spread, and leaving them out is the standard trap.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.statistics",
+   "chapter_name": "Statistics (Mean, Variance, Dispersion)",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "sample-size-from-partial-sums",
+   "format": "single",
+   "question": "The mean and variance of $n$ observations are 8 and 16, respectively. If the sum of the first $(n-1)$ observations is 48 and the sum of squares of the first $(n-1)$ observations is 496, then the value of $n$ is:",
+   "options": [
+    "21",
+    "16",
+    "13",
+    "7"
+   ],
+   "answer": {
+    "kind": "value",
+    "value": "4",
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Totals from the mean and variance.**\n$$\\sum_{i=1}^{n} x_i = n\\bar x = 8n,$$\n$$\\frac{\\sum x_i^2}{n} - \\bar x^2 = 16 \\;\\Longrightarrow\\; \\sum_{i=1}^{n} x_i^2 = n(16 + 64) = 80n.$$\n\n**Isolate the last observation two ways.** Subtracting the given partial sums,\n$$x_n = 8n - 48, \\qquad x_n^2 = 80n - 496.$$\n\n**Equate.**\n$$(8n - 48)^2 = 80n - 496$$\n$$64n^2 - 768n + 2304 = 80n - 496$$\n$$64n^2 - 848n + 2800 = 0.$$\nDividing by 16,\n$$4n^2 - 53n + 175 = 0.$$\n\n**Solve.** The discriminant is $53^2 - 4(4)(175) = 2809 - 2800 = 9$, so\n$$n = \\frac{53 \\pm 3}{8} = 7 \\quad\\text{or}\\quad \\frac{50}{8} = 6.25.$$\nA sample size must be a positive integer, so $n = 7$.\n\n**Check.** With $n=7$: $\\sum x_i = 56$, so $x_7 = 8$; $\\sum x_i^2 = 560$, so $x_7^2 = 64$ ✓.\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.statistics",
+   "chapter_name": "Statistics (Mean, Variance, Dispersion)",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "two-unknown-observations",
+   "format": "single",
+   "question": "Let the mean and the variance of seven observations $2,\\,4,\\,\\alpha,\\,8,\\,\\beta,\\,12,\\,14$, $\\alpha < \\beta$, be 8 and 16 respectively. Then the quadratic equation whose roots are $3\\alpha + 2$ and $2\\beta + 1$ is:",
+   "options": [
+    "$x^2 - 35x + 306 = 0$",
+    "$x^2 - 41x + 420 = 0$",
+    "$x^2 - 45x + 506 = 0$",
+    "$x^2 - 37x + 342 = 0$"
+   ],
+   "answer": {
+    "kind": "value",
+    "value": "2",
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**From the mean.** $\\sum x_i = 7 \\times 8 = 56$, and the five known values give $2+4+8+12+14 = 40$, so\n$$\\alpha + \\beta = 16. \\tag{1}$$\n\n**From the variance.**\n$$\\frac{\\sum x_i^2}{7} - 8^2 = 16 \\;\\Longrightarrow\\; \\sum x_i^2 = 7(16 + 64) = 560.$$\nThe known squares are $4 + 16 + 64 + 144 + 196 = 424$, so\n$$\\alpha^2 + \\beta^2 = 136. \\tag{2}$$\n\n**Get the product.** From (1), $(\\alpha+\\beta)^2 = 256$, so\n$$2\\alpha\\beta = 256 - 136 = 120 \\;\\Longrightarrow\\; \\alpha\\beta = 60.$$\nHence $\\alpha,\\beta$ are the roots of $t^2 - 16t + 60 = 0$, i.e. $t = 6$ or $t = 10$. Since $\\alpha < \\beta$,\n$$\\alpha = 6, \\qquad \\beta = 10.$$\n\n**Build the required equation.** The new roots are\n$$3\\alpha + 2 = 20, \\qquad 2\\beta + 1 = 21.$$\nTheir sum is $41$ and their product is $420$, so the quadratic is\n$$x^2 - 41x + 420 = 0.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.statistics",
+   "chapter_name": "Statistics (Mean, Variance, Dispersion)",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "variance-of-combined-data-sets",
+   "format": "single",
+   "question": "A set of four observations has mean 1 and variance 13. Another set of six observations has mean 2 and variance 1. Then, the variance of all these 10 observations is equal to:",
+   "options": [
+    "5.96",
+    "6.14",
+    "6.04",
+    "6.24"
+   ],
+   "answer": {
+    "kind": "value",
+    "value": "3",
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Combined mean.**\n$$\\bar x = \\frac{n_1\\bar x_1 + n_2\\bar x_2}{n_1 + n_2} = \\frac{4(1) + 6(2)}{10} = \\frac{16}{10} = 1.6.$$\n\n**Deviations of the group means from the combined mean.**\n$$d_1 = \\bar x_1 - \\bar x = 1 - 1.6 = -0.6, \\qquad d_2 = \\bar x_2 - \\bar x = 2 - 1.6 = 0.4.$$\n\n**Combined variance.** The within-group spread and the between-group spread add:\n$$\\sigma^2 = \\frac{n_1(\\sigma_1^2 + d_1^2) + n_2(\\sigma_2^2 + d_2^2)}{n_1 + n_2}.$$\nSubstituting,\n$$\\sigma^2 = \\frac{4(13 + 0.36) + 6(1 + 0.16)}{10} = \\frac{4(13.36) + 6(1.16)}{10} = \\frac{53.44 + 6.96}{10} = \\frac{60.40}{10} = 6.04.$$\n\n**Why the $d_i^2$ matter.** Simply averaging the two variances would give $\\dfrac{4(13)+6(1)}{10} = 5.8$ — too small, because it ignores the fact that the two groups are centred at different places. The correction $\\dfrac{4(0.36)+6(0.16)}{10} = 0.24$ is exactly that between-group contribution.\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

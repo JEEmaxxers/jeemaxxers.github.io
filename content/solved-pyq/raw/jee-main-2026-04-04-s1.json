@@ -328,22 +328,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.statistics",
    "chapter_name": "Statistics (Mean, Variance, Dispersion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.statistics.frequency-data-and-mean-deviation",
+   "pattern_id": "mean-deviation-about-the-median",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Suppose that the mean and median of the non-negative numbers $21,\\,8,\\,17,\\,a,\\,51,\\,103,\\,b,\\,13,\\,67$, $(a > b)$, are 40 and 21, respectively. If the mean deviation about the median is 26, then $2a$ is equal to:",
+   "options": [
+    "109",
+    "117",
+    "161",
+    "131"
+   ],
    "answer": {
-    "kind": "option",
-    "index": 3,
-    "text": ""
+    "kind": "value",
+    "value": "4",
+    "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**From the mean.** There are nine numbers, so $\\sum x_i = 9 \\times 40 = 360$. The seven known values sum to\n$$21 + 8 + 17 + 51 + 103 + 13 + 67 = 280,$$\nhence\n$$a + b = 80. \\tag{1}$$\n\n**From the mean deviation about the median $M = 21$.** We need $\\sum |x_i - 21| = 9 \\times 26 = 234$. The known values contribute\n$$|21-21| + |8-21| + |17-21| + |51-21| + |103-21| + |13-21| + |67-21|$$\n$$= 0 + 13 + 4 + 30 + 82 + 8 + 46 = 183,$$\nso\n$$|a - 21| + |b - 21| = 234 - 183 = 51. \\tag{2}$$\n\n**Place $a$ and $b$ relative to the median.** Of the seven known values, three ($8, 13, 17$) are below 21 and three ($51, 67, 103$) are above it, with 21 itself in the middle. For the median of all nine to stay at 21, one of $a,b$ must fall on each side. Since $a > b$, that means $a > 21 > b$, and (2) becomes\n$$(a - 21) + (21 - b) = a - b = 51. \\tag{3}$$\n\n**Solve (1) and (3).** Adding, $2a = 131$ — which is exactly what is asked — and $a = 65.5$, $b = 14.5$.\n\n**Check the median.** Sorted: $8,\\,13,\\,14.5,\\,17,\\,\\mathbf{21},\\,51,\\,65.5,\\,67,\\,103$. The fifth value is 21 ✓, both numbers are non-negative ✓, and $a > b$ ✓.\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q11",

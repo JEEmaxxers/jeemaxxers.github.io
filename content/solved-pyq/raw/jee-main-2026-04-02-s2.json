@@ -289,22 +289,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.statistics",
    "chapter_name": "Statistics (Mean, Variance, Dispersion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "sample-size-from-partial-sums",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The mean and variance of $n$ observations are 8 and 16, respectively. If the sum of the first $(n-1)$ observations is 48 and the sum of squares of the first $(n-1)$ observations is 496, then the value of $n$ is:",
+   "options": [
+    "21",
+    "16",
+    "13",
+    "7"
+   ],
    "answer": {
-    "kind": "option",
-    "index": 3,
-    "text": ""
+    "kind": "value",
+    "value": "4",
+    "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Totals from the mean and variance.**\n$$\\sum_{i=1}^{n} x_i = n\\bar x = 8n,$$\n$$\\frac{\\sum x_i^2}{n} - \\bar x^2 = 16 \\;\\Longrightarrow\\; \\sum_{i=1}^{n} x_i^2 = n(16 + 64) = 80n.$$\n\n**Isolate the last observation two ways.** Subtracting the given partial sums,\n$$x_n = 8n - 48, \\qquad x_n^2 = 80n - 496.$$\n\n**Equate.**\n$$(8n - 48)^2 = 80n - 496$$\n$$64n^2 - 768n + 2304 = 80n - 496$$\n$$64n^2 - 848n + 2800 = 0.$$\nDividing by 16,\n$$4n^2 - 53n + 175 = 0.$$\n\n**Solve.** The discriminant is $53^2 - 4(4)(175) = 2809 - 2800 = 9$, so\n$$n = \\frac{53 \\pm 3}{8} = 7 \\quad\\text{or}\\quad \\frac{50}{8} = 6.25.$$\nA sample size must be a positive integer, so $n = 7$.\n\n**Check.** With $n=7$: $\\sum x_i = 56$, so $x_7 = 8$; $\\sum x_i^2 = 560$, so $x_7^2 = 64$ ✓.\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q10",

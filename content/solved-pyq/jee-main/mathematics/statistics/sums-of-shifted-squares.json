@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.statistics",
+ "chapterSlug": "statistics",
+ "chapterFullSlug": "mat-statistics",
+ "chapterName": "Statistics (Mean, Variance, Dispersion)",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.statistics.sums-of-shifted-squares",
+ "subtopicSlug": "sums-of-shifted-squares",
+ "subtopicName": "Mean and spread from shifted sums",
+ "patterns": [
+  {
+   "id": "sd-from-two-shifted-sums",
+   "name": "Standard deviation from two shifted sums of squares",
+   "approach_note": "You are handed $\\sum (x_i+a)^2$ and $\\sum (x_i-b)^2$ and nothing else. Expand both: each is $\\sum x_i^2 \\pm 2c\\sum x_i + nc^2$. Subtracting the two equations kills $\\sum x_i^2$ and gives $\\sum x_i$; substituting back gives $\\sum x_i^2$. Variance is then $\\frac{\\sum x_i^2}{n}-\\bar x^2$.",
+   "count": 1
+  },
+  {
+   "id": "mean-to-sd-ratio-from-shifted-sums",
+   "name": "Ratio of mean to standard deviation",
+   "approach_note": "Same two-equation trick, but the question asks for $\\bar x/\\sigma$ rather than $\\sigma$ alone. Here the shifts are equal and opposite, so the **difference** of the two sums is $4c\\sum x_i$ and the **sum** is $2\\sum x_i^2 + 2nc^2$ — read both off before doing any arithmetic.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.statistics",
+   "chapter_name": "Statistics (Mean, Variance, Dispersion)",
+   "subtopic": "mat.statistics.sums-of-shifted-squares",
+   "pattern_id": "sd-from-two-shifted-sums",
+   "format": "single",
+   "question": "For 10 observations $x_1, x_2, \\ldots, x_{10}$, if $\\displaystyle\\sum_{i=1}^{10}(x_i + 2)^2 = 180$ and $\\displaystyle\\sum_{i=1}^{10}(x_i - 1)^2 = 90$, then their standard deviation is:",
+   "options": [
+    "2",
+    "$\\sqrt{3}$",
+    "$2\\sqrt{2}$",
+    "3"
+   ],
+   "answer": {
+    "kind": "value",
+    "value": "4",
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Expand both sums.** Write $S_1 = \\sum x_i$ and $S_2 = \\sum x_i^2$, with $n = 10$:\n$$\\sum (x_i + 2)^2 = S_2 + 4S_1 + 4(10) = S_2 + 4S_1 + 40 = 180,$$\n$$\\sum (x_i - 1)^2 = S_2 - 2S_1 + 1(10) = S_2 - 2S_1 + 10 = 90.$$\n\n**Subtract to kill $S_2$.**\n$$(S_2 + 4S_1 + 40) - (S_2 - 2S_1 + 10) = 180 - 90$$\n$$6S_1 + 30 = 90 \\;\\Longrightarrow\\; S_1 = 10,$$\nso the mean is $\\bar x = 10/10 = 1$.\n\n**Back-substitute for $S_2$.** From the second equation,\n$$S_2 = 90 + 2(10) - 10 = 100.$$\n\n**Variance and standard deviation.**\n$$\\sigma^2 = \\frac{S_2}{n} - \\bar x^2 = \\frac{100}{10} - 1^2 = 10 - 1 = 9,$$\n$$\\sigma = 3.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.statistics",
+   "chapter_name": "Statistics (Mean, Variance, Dispersion)",
+   "subtopic": "mat.statistics.sums-of-shifted-squares",
+   "pattern_id": "mean-to-sd-ratio-from-shifted-sums",
+   "format": "single",
+   "question": "A data consists of 20 observations $x_1, x_2, \\ldots, x_{20}$. If $\\displaystyle\\sum_{i=1}^{20}(x_i + 5)^2 = 2500$ and $\\displaystyle\\sum_{i=1}^{20}(x_i - 5)^2 = 100$, then the ratio of mean to standard deviation of this data is:",
+   "options": [
+    "2:1",
+    "3:1",
+    "3:2",
+    "4:1"
+   ],
+   "answer": {
+    "kind": "value",
+    "value": "2",
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Expand both sums** with $S_1 = \\sum x_i$, $S_2 = \\sum x_i^2$, $n = 20$:\n$$\\sum (x_i + 5)^2 = S_2 + 10S_1 + 25(20) = S_2 + 10S_1 + 500 = 2500,$$\n$$\\sum (x_i - 5)^2 = S_2 - 10S_1 + 500 = 100.$$\n\n**Subtract** — the shifts are equal and opposite, so $S_2$ and the constant both cancel:\n$$20S_1 = 2400 \\;\\Longrightarrow\\; S_1 = 120, \\qquad \\bar x = \\frac{120}{20} = 6.$$\n\n**Add** — now $S_1$ cancels:\n$$2S_2 + 1000 = 2600 \\;\\Longrightarrow\\; S_2 = 800.$$\n\n**Variance.**\n$$\\sigma^2 = \\frac{S_2}{n} - \\bar x^2 = \\frac{800}{20} - 36 = 40 - 36 = 4, \\qquad \\sigma = 2.$$\n\n**Ratio.**\n$$\\frac{\\bar x}{\\sigma} = \\frac{6}{2} = 3, \\quad\\text{i.e. } 3:1.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

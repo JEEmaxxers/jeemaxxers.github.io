@@ -1354,6 +1354,57 @@
    "approach_note": "Substitute the value that kills the most terms — usually $x = 0$ — to get a closed formula for $f$ in one step. Then put that formula back into the original equation and compare coefficients to pin down any remaining parameter."
   }
  ],
+ "mat.statistics.frequency-data-and-mean-deviation": [
+  {
+   "id": "unknown-frequency-from-grouped-mean",
+   "name": "Unknown frequency from the mean of a grouped table",
+   "approach_note": "Replace each class by its mid-point, then write $\\sum f_i x_i$ and $\\sum f_i$ as linear expressions in the unknown frequency. Setting $\\sum f_i x_i = \\bar x \\sum f_i$ gives one linear equation — the unknown is never quadratic here, however the options are dressed up."
+  },
+  {
+   "id": "mean-deviation-about-the-mean",
+   "name": "Mean deviation about the mean of a frequency table",
+   "approach_note": "Two passes over the table: first $\\bar x = \\sum f_i x_i/\\sum f_i$, then $\\text{M.D.}=\\sum f_i|x_i-\\bar x|/\\sum f_i$. Keep the denominator $\\sum f_i$ unsimplified — the options are usually fractions with exactly that denominator, which is a quick sanity check."
+  },
+  {
+   "id": "mean-deviation-about-the-median",
+   "name": "Mean deviation about the median with unknown entries",
+   "approach_note": "The median pins down where the unknowns sit in the sorted order, and the mean gives their sum. Writing the mean deviation splits $|a-M|+|b-M|$ according to which side of the median each unknown lies on, turning it into $a-b$ (or $a+b$). Two linear equations, done."
+  },
+  {
+   "id": "variable-with-binomial-frequencies",
+   "name": "A variable with binomial coefficient frequencies",
+   "approach_note": "Frequencies $\\binom{n}{r}$ sum to $2^n$, and $\\sum \\binom{n}{r} r(r-1) = n(n-1)2^{n-2}$, so the mean collapses to $n(n-1)/4$ and fixes $n$. For the median, note the values increase with $r$, so you only need the value of $r$ at which the cumulative binomial frequency passes half of $2^n$ — by symmetry that is $r=n/2$."
+  }
+ ],
+ "mat.statistics.sums-of-shifted-squares": [
+  {
+   "id": "sd-from-two-shifted-sums",
+   "name": "Standard deviation from two shifted sums of squares",
+   "approach_note": "You are handed $\\sum (x_i+a)^2$ and $\\sum (x_i-b)^2$ and nothing else. Expand both: each is $\\sum x_i^2 \\pm 2c\\sum x_i + nc^2$. Subtracting the two equations kills $\\sum x_i^2$ and gives $\\sum x_i$; substituting back gives $\\sum x_i^2$. Variance is then $\\frac{\\sum x_i^2}{n}-\\bar x^2$."
+  },
+  {
+   "id": "mean-to-sd-ratio-from-shifted-sums",
+   "name": "Ratio of mean to standard deviation",
+   "approach_note": "Same two-equation trick, but the question asks for $\\bar x/\\sigma$ rather than $\\sigma$ alone. Here the shifts are equal and opposite, so the **difference** of the two sums is $4c\\sum x_i$ and the **sum** is $2\\sum x_i^2 + 2nc^2$ — read both off before doing any arithmetic."
+  }
+ ],
+ "mat.statistics.unknown-observations": [
+  {
+   "id": "sample-size-from-partial-sums",
+   "name": "Finding n from mean, variance and partial sums",
+   "approach_note": "Mean and variance give $\\sum x_i$ and $\\sum x_i^2$ as multiples of $n$. Partial sums over the first $n-1$ observations then isolate the last observation two different ways — once from the totals and once from its square — and equating them leaves a quadratic in $n$. Reject the non-integer root."
+  },
+  {
+   "id": "two-unknown-observations",
+   "name": "Two unknown observations from mean and variance",
+   "approach_note": "With two unknowns $\\alpha,\\beta$ in the list, the mean gives $\\alpha+\\beta$ and the variance gives $\\alpha^2+\\beta^2$. From those, $2\\alpha\\beta=(\\alpha+\\beta)^2-(\\alpha^2+\\beta^2)$, so $\\alpha,\\beta$ are the roots of a quadratic you can write down immediately. The ordering condition $\\alpha<\\beta$ then fixes which is which."
+  },
+  {
+   "id": "variance-of-combined-data-sets",
+   "name": "Variance of two combined data sets",
+   "approach_note": "Never average the two variances. Use $\\sigma^2=\\dfrac{n_1(\\sigma_1^2+d_1^2)+n_2(\\sigma_2^2+d_2^2)}{n_1+n_2}$, where $d_i=\\bar x_i-\\bar x$ is each group's mean measured from the combined mean. The $d_i^2$ terms are the between-group spread, and leaving them out is the standard trap."
+  }
+ ],
  "phy.atoms-nuclei.bohr-model": [
   {
    "id": "quantised-quantity-to-n",

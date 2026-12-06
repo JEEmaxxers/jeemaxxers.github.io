@@ -260,22 +260,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.statistics",
    "chapter_name": "Statistics (Mean, Variance, Dispersion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.statistics.frequency-data-and-mean-deviation",
+   "pattern_id": "unknown-frequency-from-grouped-mean",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the mean of the data\n\n| Class | 5-10 | 10-15 | 15-20 | 20-25 | 25-30 | 30-35 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Frequency | 2 | $k$ | 28 | 54 | $k+1$ | 5 |\n\nis 21, then $k$ is one of the roots of the equation:",
+   "options": [
+    "$2x^2 - 23x - 10 = 0$",
+    "$4x^2 - 35x + 24 = 0$",
+    "$2x^2 - 19x - 10 = 0$",
+    "$2x^2 - 35x + 98 = 0$"
+   ],
    "answer": {
-    "kind": "option",
-    "index": 2,
-    "text": ""
+    "kind": "value",
+    "value": "3",
+    "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Use class mid-points.** The six classes have mid-points $7.5,\\;12.5,\\;17.5,\\;22.5,\\;27.5,\\;32.5$.\n\n**Total frequency.**\n$$\\sum f_i = 2 + k + 28 + 54 + (k+1) + 5 = 90 + 2k.$$\n\n**Weighted total.**\n$$\\sum f_i x_i = 2(7.5) + k(12.5) + 28(17.5) + 54(22.5) + (k+1)(27.5) + 5(32.5).$$\nThe constant part is $15 + 490 + 1215 + 27.5 + 162.5 = 1910$, and the $k$ part is $12.5k + 27.5k = 40k$, so\n$$\\sum f_i x_i = 1910 + 40k.$$\n\n**Impose the mean.** $\\bar x = 21$ means $\\sum f_i x_i = 21\\sum f_i$:\n$$1910 + 40k = 21(90 + 2k) = 1890 + 42k \\;\\Longrightarrow\\; 2k = 20 \\;\\Longrightarrow\\; k = 10.$$\n\n**Which equation has 10 as a root?** Substituting $x=10$:\n\n- $2(100) - 23(10) - 10 = 200 - 230 - 10 = -40 \\ne 0$\n- $4(100) - 35(10) + 24 = 400 - 350 + 24 = 74 \\ne 0$\n- $2(100) - 19(10) - 10 = 200 - 190 - 10 = 0$ ✓\n- $2(100) - 35(10) + 98 = 200 - 350 + 98 = -52 \\ne 0$\n\nSo $k=10$ is a root of $2x^2 - 19x - 10 = 0$ (its other root is $-\\tfrac12$).\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q09",

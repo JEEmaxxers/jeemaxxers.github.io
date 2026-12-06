@@ -221,22 +221,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.statistics",
    "chapter_name": "Statistics (Mean, Variance, Dispersion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "variance-of-combined-data-sets",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A set of four observations has mean 1 and variance 13. Another set of six observations has mean 2 and variance 1. Then, the variance of all these 10 observations is equal to:",
+   "options": [
+    "5.96",
+    "6.14",
+    "6.04",
+    "6.24"
+   ],
    "answer": {
-    "kind": "option",
-    "index": 2,
-    "text": ""
+    "kind": "value",
+    "value": "3",
+    "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Combined mean.**\n$$\\bar x = \\frac{n_1\\bar x_1 + n_2\\bar x_2}{n_1 + n_2} = \\frac{4(1) + 6(2)}{10} = \\frac{16}{10} = 1.6.$$\n\n**Deviations of the group means from the combined mean.**\n$$d_1 = \\bar x_1 - \\bar x = 1 - 1.6 = -0.6, \\qquad d_2 = \\bar x_2 - \\bar x = 2 - 1.6 = 0.4.$$\n\n**Combined variance.** The within-group spread and the between-group spread add:\n$$\\sigma^2 = \\frac{n_1(\\sigma_1^2 + d_1^2) + n_2(\\sigma_2^2 + d_2^2)}{n_1 + n_2}.$$\nSubstituting,\n$$\\sigma^2 = \\frac{4(13 + 0.36) + 6(1 + 0.16)}{10} = \\frac{4(13.36) + 6(1.16)}{10} = \\frac{53.44 + 6.96}{10} = \\frac{60.40}{10} = 6.04.$$\n\n**Why the $d_i^2$ matter.** Simply averaging the two variances would give $\\dfrac{4(13)+6(1)}{10} = 5.8$ — too small, because it ignores the fact that the two groups are centred at different places. The correction $\\dfrac{4(0.36)+6(0.16)}{10} = 0.24$ is exactly that between-group contribution.\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q08",

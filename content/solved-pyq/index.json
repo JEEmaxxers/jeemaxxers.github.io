@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 450,
+   "count": 459,
    "years": [
     2026
    ],
@@ -2048,7 +2048,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 171,
+     "count": 180,
      "units": [
       {
        "name": "Algebra",
@@ -3126,6 +3126,89 @@
          ]
         }
        ]
+      },
+      {
+       "name": "Statistics & Probability",
+       "chapters": [
+        {
+         "id": "mat.statistics",
+         "slug": "statistics",
+         "fullSlug": "mat-statistics",
+         "name": "Statistics (Mean, Variance, Dispersion)",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "mat.statistics.frequency-data-and-mean-deviation",
+           "slug": "frequency-data-and-mean-deviation",
+           "name": "Frequency distributions and mean deviation",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "unknown-frequency-from-grouped-mean",
+             "name": "Unknown frequency from the mean of a grouped table",
+             "count": 1
+            },
+            {
+             "id": "mean-deviation-about-the-mean",
+             "name": "Mean deviation about the mean of a frequency table",
+             "count": 1
+            },
+            {
+             "id": "mean-deviation-about-the-median",
+             "name": "Mean deviation about the median with unknown entries",
+             "count": 1
+            },
+            {
+             "id": "variable-with-binomial-frequencies",
+             "name": "A variable with binomial coefficient frequencies",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.statistics.unknown-observations",
+           "slug": "unknown-observations",
+           "name": "Recovering unknown observations and sample size",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "sample-size-from-partial-sums",
+             "name": "Finding n from mean, variance and partial sums",
+             "count": 1
+            },
+            {
+             "id": "two-unknown-observations",
+             "name": "Two unknown observations from mean and variance",
+             "count": 1
+            },
+            {
+             "id": "variance-of-combined-data-sets",
+             "name": "Variance of two combined data sets",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.statistics.sums-of-shifted-squares",
+           "slug": "sums-of-shifted-squares",
+           "name": "Mean and spread from shifted sums",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "sd-from-two-shifted-sums",
+             "name": "Standard deviation from two shifted sums of squares",
+             "count": 1
+            },
+            {
+             "id": "mean-to-sd-ratio-from-shifted-sums",
+             "name": "Ratio of mean to standard deviation",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -3133,10 +3216,10 @@
   }
  },
  "totals": {
-  "published": 450,
+  "published": 459,
   "held": 2,
-  "notTranscribed": 223,
-  "subtopics": 143,
-  "patterns": 314
+  "notTranscribed": 214,
+  "subtopics": 146,
+  "patterns": 323
  }
 }

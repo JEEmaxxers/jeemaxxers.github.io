@@ -260,22 +260,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.statistics",
    "chapter_name": "Statistics (Mean, Variance, Dispersion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "two-unknown-observations",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the mean and the variance of seven observations $2,\\,4,\\,\\alpha,\\,8,\\,\\beta,\\,12,\\,14$, $\\alpha < \\beta$, be 8 and 16 respectively. Then the quadratic equation whose roots are $3\\alpha + 2$ and $2\\beta + 1$ is:",
+   "options": [
+    "$x^2 - 35x + 306 = 0$",
+    "$x^2 - 41x + 420 = 0$",
+    "$x^2 - 45x + 506 = 0$",
+    "$x^2 - 37x + 342 = 0$"
+   ],
    "answer": {
-    "kind": "option",
-    "index": 1,
-    "text": ""
+    "kind": "value",
+    "value": "2",
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**From the mean.** $\\sum x_i = 7 \\times 8 = 56$, and the five known values give $2+4+8+12+14 = 40$, so\n$$\\alpha + \\beta = 16. \\tag{1}$$\n\n**From the variance.**\n$$\\frac{\\sum x_i^2}{7} - 8^2 = 16 \\;\\Longrightarrow\\; \\sum x_i^2 = 7(16 + 64) = 560.$$\nThe known squares are $4 + 16 + 64 + 144 + 196 = 424$, so\n$$\\alpha^2 + \\beta^2 = 136. \\tag{2}$$\n\n**Get the product.** From (1), $(\\alpha+\\beta)^2 = 256$, so\n$$2\\alpha\\beta = 256 - 136 = 120 \\;\\Longrightarrow\\; \\alpha\\beta = 60.$$\nHence $\\alpha,\\beta$ are the roots of $t^2 - 16t + 60 = 0$, i.e. $t = 6$ or $t = 10$. Since $\\alpha < \\beta$,\n$$\\alpha = 6, \\qquad \\beta = 10.$$\n\n**Build the required equation.** The new roots are\n$$3\\alpha + 2 = 20, \\qquad 2\\beta + 1 = 21.$$\nTheir sum is $41$ and their product is $420$, so the quadratic is\n$$x^2 - 41x + 420 = 0.$$\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q09",

@@ -260,22 +260,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.statistics",
    "chapter_name": "Statistics (Mean, Variance, Dispersion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.statistics.sums-of-shifted-squares",
+   "pattern_id": "sd-from-two-shifted-sums",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For 10 observations $x_1, x_2, \\ldots, x_{10}$, if $\\displaystyle\\sum_{i=1}^{10}(x_i + 2)^2 = 180$ and $\\displaystyle\\sum_{i=1}^{10}(x_i - 1)^2 = 90$, then their standard deviation is:",
+   "options": [
+    "2",
+    "$\\sqrt{3}$",
+    "$2\\sqrt{2}$",
+    "3"
+   ],
    "answer": {
-    "kind": "option",
-    "index": 3,
-    "text": ""
+    "kind": "value",
+    "value": "4",
+    "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Expand both sums.** Write $S_1 = \\sum x_i$ and $S_2 = \\sum x_i^2$, with $n = 10$:\n$$\\sum (x_i + 2)^2 = S_2 + 4S_1 + 4(10) = S_2 + 4S_1 + 40 = 180,$$\n$$\\sum (x_i - 1)^2 = S_2 - 2S_1 + 1(10) = S_2 - 2S_1 + 10 = 90.$$\n\n**Subtract to kill $S_2$.**\n$$(S_2 + 4S_1 + 40) - (S_2 - 2S_1 + 10) = 180 - 90$$\n$$6S_1 + 30 = 90 \\;\\Longrightarrow\\; S_1 = 10,$$\nso the mean is $\\bar x = 10/10 = 1$.\n\n**Back-substitute for $S_2$.** From the second equation,\n$$S_2 = 90 + 2(10) - 10 = 100.$$\n\n**Variance and standard deviation.**\n$$\\sigma^2 = \\frac{S_2}{n} - \\bar x^2 = \\frac{100}{10} - 1^2 = 10 - 1 = 9,$$\n$$\\sigma = 3.$$\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q09",
