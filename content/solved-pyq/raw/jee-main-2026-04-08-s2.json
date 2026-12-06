@@ -250,22 +250,27 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "dividing-a-binomial-coefficient-by-r-plus-one",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $26\\left(\\dfrac{2^{3}}{3}\\left({}^{12}C_2\\right)+\\dfrac{2^{5}}{5}\\left({}^{12}C_4\\right)+\\dfrac{2^{7}}{7}\\left({}^{12}C_6\\right)+\\cdots+\\dfrac{2^{13}}{13}\\left({}^{12}C_{12}\\right)\\right)=3^{13}-\\alpha$, then $\\alpha$ is equal to:",
+   "options": [
+    "$45$",
+    "$48$",
+    "$51$",
+    "$54$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$51$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Shift the index to absorb the denominator.**\n\nThe typical term is $\\dfrac{2^{k+1}}{k+1}\\,{}^{12}C_k$ with $k=2,4,\\dots,12$. Use\n\n$$\\frac{1}{k+1}\\,{}^{12}C_k=\\frac{1}{13}\\,{}^{13}C_{k+1},$$\n\nwhich follows from $\\dfrac{1}{k+1}\\cdot\\dfrac{12!}{k!(12-k)!}=\\dfrac{1}{13}\\cdot\\dfrac{13!}{(k+1)!(12-k)!}$.\n\nSo the bracket becomes, writing $j=k+1$ (odd, from $3$ to $13$),\n\n$$S=\\frac{1}{13}\\sum_{\\substack{j\\ \\text{odd}\\\\ 3\\le j\\le13}}2^{j}\\,{}^{13}C_j.$$\n\n**Sum the odd-index terms.**\n\n$$\\sum_{\\substack{j\\ \\text{odd}\\\\ 1\\le j\\le13}}2^{j}\\,{}^{13}C_j=\\frac{(1+2)^{13}-(1-2)^{13}}{2}=\\frac{3^{13}-(-1)}{2}=\\frac{3^{13}+1}{2}.$$\n\nThe sum we need starts at $j=3$, so remove the $j=1$ term, $2\\cdot{}^{13}C_1=26$:\n\n$$S=\\frac{1}{13}\\left[\\frac{3^{13}+1}{2}-26\\right].$$\n\n**Multiply by $26$.**\n\n$$26S=\\frac{26}{13}\\left[\\frac{3^{13}+1}{2}-26\\right]=2\\left[\\frac{3^{13}+1}{2}-26\\right]=\\left(3^{13}+1\\right)-52=3^{13}-51.$$\n\nThe factor $26=2\\times13$ was put there precisely to cancel both the $13$ and the $2$.\n\n**Compare.**\n\n$$3^{13}-51=3^{13}-\\alpha\\quad\\Longrightarrow\\quad\\alpha=51.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q09",

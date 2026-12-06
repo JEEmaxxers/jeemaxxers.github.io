@@ -294,22 +294,27 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "hockey-stick-sum-of-coefficients",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the smallest value of $k\\in\\mathbb N$, for which the coefficient of $x^{3}$ in\n\n$$(1+x)^{3}+(1+x)^{4}+(1+x)^{5}+\\cdots+(1+x)^{99}+(1+kx)^{100},\\quad x\\ne0,$$\n\nis $\\left(43n+\\dfrac{101}{4}\\right)\\left({}^{100}C_3\\right)$ for some $n\\in\\mathbb N$, be $p$. Then the value of $p+n$ is:",
+   "options": [
+    "$10$",
+    "$11$",
+    "$12$",
+    "$13$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$11$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Coefficient of $x^3$ from the chain of expansions.**\n\nFrom $(1+x)^j$ it is $^{j}C_3$, so the chain contributes\n\n$$\\sum_{j=3}^{99}{}^{j}C_3={}^{100}C_4$$\n\nby the hockey-stick identity $\\displaystyle\\sum_{j=k}^{m}\\binom{j}{k}=\\binom{m+1}{k+1}$.\n\n**Coefficient from the last term.**\n\n$$(1+kx)^{100}\\ \\Longrightarrow\\ {}^{100}C_3\\,k^{3}.$$\n\n**Put the two together, in units of $^{100}C_3$.**\n\n$$^{100}C_4=\\frac{100!}{4!\\,96!}=\\frac{97}{4}\\cdot\\frac{100!}{3!\\,97!}=\\frac{97}{4}\\,{}^{100}C_3,$$\n\nso the total coefficient is\n\n$$\\left(\\frac{97}{4}+k^{3}\\right){}^{100}C_3.$$\n\n**Match the given form.**\n\n$$\\frac{97}{4}+k^{3}=43n+\\frac{101}{4}\\quad\\Longrightarrow\\quad k^{3}=43n+\\frac{101-97}{4}=43n+1.$$\n\nSo we need $k^{3}\\equiv1\\pmod{43}$, with $n=\\dfrac{k^3-1}{43}\\in\\mathbb N$ — which rules out $k=1$, since that gives $n=0$.\n\n**Find the smallest such $k>1$.**\n\n$k^3\\equiv1$ means $k=1$ or $k^{2}+k+1\\equiv0\\pmod{43}$. Completing the square,\n\n$$(2k+1)^{2}\\equiv-3\\equiv40\\pmod{43},$$\n\nand $13^{2}=169=3\\times43+40$, so $2k+1\\equiv\\pm13$, giving $k\\equiv6$ or $k\\equiv36\\pmod{43}$.\n\nThe smallest is $k=6$:\n\n$$6^{3}=216=43\\times5+1\\quad\\Longrightarrow\\quad n=5.$$\n\n**Answer.**\n\n$$p=6,\\quad n=5\\quad\\Longrightarrow\\quad p+n=11.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q10",

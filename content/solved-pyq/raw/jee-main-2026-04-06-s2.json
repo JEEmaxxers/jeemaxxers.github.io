@@ -711,11 +711,11 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "re-expanding-around-a-different-base",
    "format": "numerical",
-   "question": "",
+   "question": "If $\\left(1-x^{3}\\right)^{10}=\\displaystyle\\sum_{r=0}^{10}a_r\\,x^{r}\\left(1-x\\right)^{30-2r}$, then $\\dfrac{9a_9}{a_{10}}$ is equal to ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -723,10 +723,10 @@
     "text": "30"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Factorise so that $(1-x)$ appears.**\n\n$$1-x^{3}=(1-x)\\left(1+x+x^{2}\\right)\\quad\\Longrightarrow\\quad\\left(1-x^{3}\\right)^{10}=(1-x)^{10}\\left(1+x+x^{2}\\right)^{10}.$$\n\n**Write the quadratic in terms of $(1-x)$ as well.**\n\n$$1+x+x^{2}=\\left(1-2x+x^{2}\\right)+3x=(1-x)^{2}+3x.$$\n\nThis is the key step: both bases of the required expansion are now present.\n\n**Expand by the binomial theorem.**\n\n$$\\left(1+x+x^{2}\\right)^{10}=\\sum_{r=0}^{10}{}^{10}C_r\\,(3x)^{r}\\left[(1-x)^{2}\\right]^{10-r}=\\sum_{r=0}^{10}{}^{10}C_r\\,3^{r}x^{r}(1-x)^{20-2r}.$$\n\n**Multiply back by $(1-x)^{10}$.**\n\n$$\\left(1-x^{3}\\right)^{10}=\\sum_{r=0}^{10}{}^{10}C_r\\,3^{r}\\,x^{r}\\,(1-x)^{30-2r},$$\n\nwhich matches the given form term by term, so\n\n$$a_r={}^{10}C_r\\,3^{r}.$$\n\n**Evaluate.**\n\n$$a_9={}^{10}C_9\\,3^{9}=10\\cdot3^{9},\\qquad a_{10}={}^{10}C_{10}\\,3^{10}=3^{10},$$\n\n$$\\frac{9a_9}{a_{10}}=\\frac{9\\times10\\times3^{9}}{3^{10}}=\\frac{90}{3}=30.$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q23",

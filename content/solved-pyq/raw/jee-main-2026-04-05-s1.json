@@ -725,11 +725,11 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "sum-of-two-coefficients-vanishing",
    "format": "numerical",
-   "question": "",
+   "question": "If the sum of the coefficients of $x^{7}$ and $x^{14}$ in the expansion of $\\left(\\dfrac{1}{x^{3}}-x^{4}\\right)^{n}$, $x\\ne0$, is zero, then the value of $n$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -737,10 +737,10 @@
     "text": "21"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**General term.**\n\n$$T_{r+1}={}^{n}C_r\\left(x^{-3}\\right)^{n-r}\\left(-x^{4}\\right)^{r}={}^{n}C_r\\,(-1)^{r}\\,x^{-3(n-r)+4r}={}^{n}C_r\\,(-1)^{r}\\,x^{7r-3n}.$$\n\n**Locate the two powers.**\n\n$$7r-3n=7\\quad\\text{and}\\quad 7r'-3n=14.$$\n\nSubtracting, $7(r'-r)=7$, so $r'=r+1$: the two terms are **adjacent**, and their signs $(-1)^r$ and $(-1)^{r+1}$ are opposite.\n\n**Impose that the coefficients sum to zero.**\n\n$$(-1)^{r}\\,{}^{n}C_r+(-1)^{r+1}\\,{}^{n}C_{r+1}=0\\quad\\Longrightarrow\\quad{}^{n}C_r={}^{n}C_{r+1}.$$\n\nBy the symmetry $^{n}C_a={}^{n}C_b\\Leftrightarrow a=b$ or $a+b=n$, and here $r\\ne r+1$, so\n\n$$r+(r+1)=n\\quad\\Longrightarrow\\quad n=2r+1.$$\n\n**Combine with the exponent condition.**\n\n$$7r=7+3n=7+3(2r+1)=6r+10\\quad\\Longrightarrow\\quad r=10,$$\n\n$$n=2(10)+1=21.$$\n\nCheck: with $n=21$ the two powers are $x^{7}$ at $r=10$ and $x^{14}$ at $r=11$, and $^{21}C_{10}={}^{21}C_{11}$, so the two coefficients are indeed equal and opposite.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q24",

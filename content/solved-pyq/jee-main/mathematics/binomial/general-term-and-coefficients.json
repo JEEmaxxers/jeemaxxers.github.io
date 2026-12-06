@@ -1,0 +1,178 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.binomial",
+ "chapterSlug": "binomial",
+ "chapterFullSlug": "mat-binomial",
+ "chapterName": "Binomial Theorem",
+ "unit": "Algebra",
+ "subtopic": "mat.binomial.general-term-and-coefficients",
+ "subtopicSlug": "general-term-and-coefficients",
+ "subtopicName": "General term and particular coefficients",
+ "patterns": [
+  {
+   "id": "term-independent-of-x",
+   "name": "Term independent of x",
+   "approach_note": "Write the general term $T_{r+1}=\\binom{n}{r}a^{n-r}b^{r}$, collect every power of $x$ into a single exponent, and set that exponent to zero. Only then substitute, so you never expand terms you are going to throw away. The same method with a non-zero target exponent gives any particular coefficient.",
+   "count": 1
+  },
+  {
+   "id": "coefficient-of-a-given-power",
+   "name": "Coefficient of a given power of x",
+   "approach_note": "Exactly as above but solving the exponent equation for the power you want. Check that the $r$ you get is a non-negative integer not exceeding $n$ — if it is not, the coefficient is simply zero, which is sometimes the whole point of the question.",
+   "count": 1
+  },
+  {
+   "id": "coefficients-of-middle-terms",
+   "name": "Coefficients of middle terms",
+   "approach_note": "For $(1+x)^n$ with $n$ **even** there is a single middle term, the $\\left(\\tfrac n2+1\\right)$th; with $n$ **odd** there are two. Getting the index right is most of the work — after that, equating two such coefficients leaves a single power of the unknown to divide out.",
+   "count": 1
+  },
+  {
+   "id": "sum-of-two-coefficients-vanishing",
+   "name": "Two coefficients that cancel",
+   "approach_note": "Find the two values of $r$ from the two exponent conditions; because the exponents differ by one step of the general term, the $r$ values differ by one and the signs $(-1)^r$ are opposite. The sum then vanishes when the two binomial coefficients are **equal**, which by symmetry means their lower indices add to $n$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "term-independent-of-x",
+   "format": "single",
+   "question": "In the expansion of $\\left(9x-\\dfrac{1}{3\\sqrt x}\\right)^{18}$, $x>0$, if the term independent of $x$ is $(221)k$, then $k$ is equal to:",
+   "options": [
+    "$84$",
+    "$78$",
+    "$168$",
+    "$198$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$84$"
+   },
+   "answer_source": "official",
+   "solution": "**General term.**\n\n$$T_{r+1}={}^{18}C_r\\,(9x)^{18-r}\\left(-\\frac{1}{3\\sqrt x}\\right)^{r}={}^{18}C_r\\,9^{18-r}\\,(-1)^{r}\\,3^{-r}\\,x^{18-r-\\frac r2}.$$\n\n**Set the exponent to zero.**\n\n$$18-r-\\frac r2=0\\quad\\Longrightarrow\\quad 18=\\frac{3r}{2}\\quad\\Longrightarrow\\quad r=12.$$\n\n**Evaluate that term.**\n\n$$T_{13}={}^{18}C_{12}\\,9^{6}\\,(-1)^{12}\\,3^{-12}={}^{18}C_{12}\\cdot\\frac{3^{12}}{3^{12}}={}^{18}C_{12}.$$\n\nThe $9^6=3^{12}$ cancels the $3^{-12}$ exactly — the coefficients were chosen so that it would.\n\n$$^{18}C_{12}={}^{18}C_{6}=18564.$$\n\n**Solve for $k$.**\n\n$$221k=18564\\quad\\Longrightarrow\\quad k=\\frac{18564}{221}=84,$$\n\nsince $221=13\\times17$ and $18564=221\\times84$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "coefficient-of-a-given-power",
+   "format": "single",
+   "question": "The coefficient of $x^{2}$ in the expansion of $\\left(2x^{2}+\\dfrac{1}{x}\\right)^{10}$, $x\\ne0$, is:",
+   "options": [
+    "$3240$",
+    "$3360$",
+    "$3480$",
+    "$3600$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$3360$"
+   },
+   "answer_source": "official",
+   "solution": "**General term.**\n\n$$T_{r+1}={}^{10}C_r\\left(2x^{2}\\right)^{10-r}\\left(\\frac1x\\right)^{r}={}^{10}C_r\\,2^{10-r}\\,x^{20-2r-r}={}^{10}C_r\\,2^{10-r}\\,x^{20-3r}.$$\n\n**Set the exponent to $2$.**\n\n$$20-3r=2\\quad\\Longrightarrow\\quad r=6,$$\n\nwhich is a valid index, $0\\le6\\le10$.\n\n**Evaluate.**\n\n$$^{10}C_6\\,2^{4}=210\\times16=3360.$$\n\nThe power of $2$ is easy to lose here — the term carries $2^{10-r}$, not $2^{10}$, and dropping it would give $210$ instead.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "sum-of-two-coefficients-vanishing",
+   "format": "numerical",
+   "question": "If the sum of the coefficients of $x^{7}$ and $x^{14}$ in the expansion of $\\left(\\dfrac{1}{x^{3}}-x^{4}\\right)^{n}$, $x\\ne0$, is zero, then the value of $n$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 21,
+    "text": "21"
+   },
+   "answer_source": "official",
+   "solution": "**General term.**\n\n$$T_{r+1}={}^{n}C_r\\left(x^{-3}\\right)^{n-r}\\left(-x^{4}\\right)^{r}={}^{n}C_r\\,(-1)^{r}\\,x^{-3(n-r)+4r}={}^{n}C_r\\,(-1)^{r}\\,x^{7r-3n}.$$\n\n**Locate the two powers.**\n\n$$7r-3n=7\\quad\\text{and}\\quad 7r'-3n=14.$$\n\nSubtracting, $7(r'-r)=7$, so $r'=r+1$: the two terms are **adjacent**, and their signs $(-1)^r$ and $(-1)^{r+1}$ are opposite.\n\n**Impose that the coefficients sum to zero.**\n\n$$(-1)^{r}\\,{}^{n}C_r+(-1)^{r+1}\\,{}^{n}C_{r+1}=0\\quad\\Longrightarrow\\quad{}^{n}C_r={}^{n}C_{r+1}.$$\n\nBy the symmetry $^{n}C_a={}^{n}C_b\\Leftrightarrow a=b$ or $a+b=n$, and here $r\\ne r+1$, so\n\n$$r+(r+1)=n\\quad\\Longrightarrow\\quad n=2r+1.$$\n\n**Combine with the exponent condition.**\n\n$$7r=7+3n=7+3(2r+1)=6r+10\\quad\\Longrightarrow\\quad r=10,$$\n\n$$n=2(10)+1=21.$$\n\nCheck: with $n=21$ the two powers are $x^{7}$ at $r=10$ and $x^{14}$ at $r=11$, and $^{21}C_{10}={}^{21}C_{11}$, so the two coefficients are indeed equal and opposite.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "coefficients-of-middle-terms",
+   "format": "single",
+   "question": "If the coefficients of the middle terms in the binomial expansions of $(1+\\alpha x)^{26}$ and $(1-\\alpha x)^{28}$, $\\alpha\\ne0$, are equal, then the value of $\\alpha$ is:",
+   "options": [
+    "$1$",
+    "$\\dfrac{14}{13}$",
+    "$\\dfrac{27}{7}$",
+    "$\\dfrac{7}{27}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{7}{27}$"
+   },
+   "answer_source": "official",
+   "solution": "**Locate each middle term.**\n\nBoth exponents are even, so each expansion has a single middle term.\n\nFor $(1+\\alpha x)^{26}$ it is the $14$th term, $r=13$:\n\n$$^{26}C_{13}\\,\\alpha^{13}.$$\n\nFor $(1-\\alpha x)^{28}$ it is the $15$th term, $r=14$:\n\n$$^{28}C_{14}\\,(-\\alpha)^{14}={}^{28}C_{14}\\,\\alpha^{14},$$\n\nthe minus sign disappearing because the power is even.\n\n**Equate them.**\n\n$$^{26}C_{13}\\,\\alpha^{13}={}^{28}C_{14}\\,\\alpha^{14}\\quad\\Longrightarrow\\quad\\alpha=\\frac{^{26}C_{13}}{^{28}C_{14}},$$\n\nusing $\\alpha\\ne0$ to divide by $\\alpha^{13}$.\n\n**Simplify the ratio.**\n\n$$\\frac{^{28}C_{14}}{^{26}C_{13}}=\\frac{28!}{14!\\,14!}\\cdot\\frac{13!\\,13!}{26!}=\\frac{28\\times27}{14\\times14}=\\frac{756}{196}=\\frac{27}{7}.$$\n\n$$\\alpha=\\frac{7}{27}.$$\n\nOption 3 is the reciprocal — the ratio taken the wrong way round, which is the mistake the question is set up to catch.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.binomial",
+ "chapterSlug": "binomial",
+ "chapterFullSlug": "mat-binomial",
+ "chapterName": "Binomial Theorem",
+ "unit": "Algebra",
+ "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+ "subtopicSlug": "identities-and-sums-of-coefficients",
+ "subtopicName": "Binomial identities and sums of coefficients",
+ "patterns": [
+  {
+   "id": "ratio-identity-between-consecutive-binomials",
+   "name": "Ratio identity between consecutive binomial coefficients",
+   "approach_note": "Use $\\binom{n+1}{r+1}=\\dfrac{n+1}{r+1}\\binom{n}{r}$ to turn an equation between binomial coefficients of different upper indices into a plain algebraic one. Then impose the integrality and range conditions ($0\\le r\\le n$) to count how many solutions actually exist.",
+   "count": 1
+  },
+  {
+   "id": "pascal-telescoping-of-a-weighted-sum",
+   "name": "Pascal telescoping of a weighted sum",
+   "approach_note": "A sum like $\\binom{n}{a}+3\\binom{n}{a+1}+3\\binom{n}{a+2}+\\binom{n}{a+3}$ has the binomial weights $1,3,3,1$, so it collapses by applying $\\binom{n}{k}+\\binom{n}{k+1}=\\binom{n+1}{k+1}$ three times. Split the middle terms deliberately to make the pairs appear.",
+   "count": 1
+  },
+  {
+   "id": "hockey-stick-sum-of-coefficients",
+   "name": "Summing a column of binomial coefficients",
+   "approach_note": "$\\displaystyle\\sum_{j=k}^{m}\\binom{j}{k}=\\binom{m+1}{k+1}$ — the hockey-stick identity. It is what turns a sum of coefficients taken from many different expansions $(1+x)^j$ into a single binomial coefficient.",
+   "count": 1
+  },
+  {
+   "id": "dividing-a-binomial-coefficient-by-r-plus-one",
+   "name": "Sums with a 1/(r+1) weight",
+   "approach_note": "The weight $\\dfrac{1}{r+1}$ is handled by $\\dfrac{1}{r+1}\\binom{n}{r}=\\dfrac{1}{n+1}\\binom{n+1}{r+1}$, which shifts everything up by one and leaves a clean binomial sum. Odd- or even-index sums are then picked out with $\\dfrac{(1+x)^n\\pm(1-x)^n}{2}$.",
+   "count": 1
+  },
+  {
+   "id": "re-expanding-around-a-different-base",
+   "name": "Re-expanding around a different base",
+   "approach_note": "When an expansion is demanded in powers of $x$ **and** $(1-x)$, factorise so the second base appears: here $1-x^3=(1-x)(1+x+x^2)$ and $1+x+x^2=(1-x)^2+3x$. Expanding the second bracket by the binomial theorem then reads the coefficients straight off.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "pascal-telescoping-of-a-weighted-sum",
+   "format": "single",
+   "question": "If for $3\\le r\\le30$, $\\left({}^{30}C_{30-r}\\right)+3\\left({}^{30}C_{31-r}\\right)+3\\left({}^{30}C_{32-r}\\right)+\\left({}^{30}C_{33-r}\\right)={}^{m}C_{r}$, then $m$ equals:",
+   "options": [
+    "$31$",
+    "$32$",
+    "$33$",
+    "$34$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$33$"
+   },
+   "answer_source": "official",
+   "solution": "**Spot the weights.**\n\nThe coefficients $1,3,3,1$ are those of $(1+1)^3$, which is the signal to apply Pascal's rule\n\n$$^{n}C_{k}+{}^{n}C_{k+1}={}^{n+1}C_{k+1}$$\n\nthree times. Split the two middle terms as $3=1+2$ and $3=2+1$ to make the pairs:\n\n$$\\left[{}^{30}C_{30-r}+{}^{30}C_{31-r}\\right]+2\\left[{}^{30}C_{31-r}+{}^{30}C_{32-r}\\right]+\\left[{}^{30}C_{32-r}+{}^{30}C_{33-r}\\right].$$\n\n**First application.**\n\n$$={}^{31}C_{31-r}+2\\,{}^{31}C_{32-r}+{}^{31}C_{33-r}.$$\n\n**Second application**, splitting the middle term as $2=1+1$:\n\n$$=\\left[{}^{31}C_{31-r}+{}^{31}C_{32-r}\\right]+\\left[{}^{31}C_{32-r}+{}^{31}C_{33-r}\\right]={}^{32}C_{32-r}+{}^{32}C_{33-r}.$$\n\n**Third application.**\n\n$$={}^{33}C_{33-r}.$$\n\n**Finish with the symmetry rule.**\n\n$$^{33}C_{33-r}={}^{33}C_{33-(33-r)}={}^{33}C_r,$$\n\nso $m=33$.\n\nA faster check: the sum is the coefficient extraction from $(1+x)^{30}(1+x)^3=(1+x)^{33}$, which is why the upper index rises by exactly $3$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q07",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "ratio-identity-between-consecutive-binomials",
+   "format": "single",
+   "question": "The number of elements in the set $S=\\left\\{(r,k)\\ :\\ k\\in\\mathbb Z\\ \\text{and}\\ {}^{36}C_{r+1}=\\dfrac{6\\left({}^{35}C_r\\right)}{k^{2}-3}\\right\\}$, is:",
+   "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$16$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Relate the two binomial coefficients.**\n\n$$^{36}C_{r+1}=\\frac{36!}{(r+1)!\\,(35-r)!}=\\frac{36}{r+1}\\cdot\\frac{35!}{r!\\,(35-r)!}=\\frac{36}{r+1}\\,{}^{35}C_r.$$\n\n**Substitute into the condition.**\n\n$$\\frac{36}{r+1}\\,{}^{35}C_r=\\frac{6\\,{}^{35}C_r}{k^{2}-3}.$$\n\nThe factor $^{35}C_r$ is non-zero for every admissible $r$, so it cancels:\n\n$$\\frac{36}{r+1}=\\frac{6}{k^{2}-3}\\quad\\Longrightarrow\\quad 6\\left(k^{2}-3\\right)=r+1\\quad\\Longrightarrow\\quad r=6k^{2}-19.$$\n\n**Impose the range of $r$.**\n\nFor $^{35}C_r$ to be defined we need $0\\le r\\le35$:\n\n$$0\\le6k^{2}-19\\le35\\quad\\Longrightarrow\\quad\\frac{19}{6}\\le k^{2}\\le9\\quad\\Longrightarrow\\quad3.17\\le k^{2}\\le9.$$\n\nFor integer $k$ this gives $k^{2}=4$ or $k^{2}=9$, i.e.\n\n$$k=\\pm2\\ (r=5),\\qquad k=\\pm3\\ (r=35).$$\n\n**Count the pairs.**\n\n$$(5,2),\\ (5,-2),\\ (35,3),\\ (35,-3)\\quad\\Longrightarrow\\quad 4\\ \\text{elements}.$$\n\nA quick check with $k=3$: $^{36}C_{36}=1$ and $\\dfrac{6\\cdot{}^{35}C_{35}}{9-3}=\\dfrac{6}{6}=1$. The negative values of $k$ count separately because the set lists ordered pairs $(r,k)$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q09",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "hockey-stick-sum-of-coefficients",
+   "format": "single",
+   "question": "Let the smallest value of $k\\in\\mathbb N$, for which the coefficient of $x^{3}$ in\n\n$$(1+x)^{3}+(1+x)^{4}+(1+x)^{5}+\\cdots+(1+x)^{99}+(1+kx)^{100},\\quad x\\ne0,$$\n\nis $\\left(43n+\\dfrac{101}{4}\\right)\\left({}^{100}C_3\\right)$ for some $n\\in\\mathbb N$, be $p$. Then the value of $p+n$ is:",
+   "options": [
+    "$10$",
+    "$11$",
+    "$12$",
+    "$13$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$11$"
+   },
+   "answer_source": "official",
+   "solution": "**Coefficient of $x^3$ from the chain of expansions.**\n\nFrom $(1+x)^j$ it is $^{j}C_3$, so the chain contributes\n\n$$\\sum_{j=3}^{99}{}^{j}C_3={}^{100}C_4$$\n\nby the hockey-stick identity $\\displaystyle\\sum_{j=k}^{m}\\binom{j}{k}=\\binom{m+1}{k+1}$.\n\n**Coefficient from the last term.**\n\n$$(1+kx)^{100}\\ \\Longrightarrow\\ {}^{100}C_3\\,k^{3}.$$\n\n**Put the two together, in units of $^{100}C_3$.**\n\n$$^{100}C_4=\\frac{100!}{4!\\,96!}=\\frac{97}{4}\\cdot\\frac{100!}{3!\\,97!}=\\frac{97}{4}\\,{}^{100}C_3,$$\n\nso the total coefficient is\n\n$$\\left(\\frac{97}{4}+k^{3}\\right){}^{100}C_3.$$\n\n**Match the given form.**\n\n$$\\frac{97}{4}+k^{3}=43n+\\frac{101}{4}\\quad\\Longrightarrow\\quad k^{3}=43n+\\frac{101-97}{4}=43n+1.$$\n\nSo we need $k^{3}\\equiv1\\pmod{43}$, with $n=\\dfrac{k^3-1}{43}\\in\\mathbb N$ — which rules out $k=1$, since that gives $n=0$.\n\n**Find the smallest such $k>1$.**\n\n$k^3\\equiv1$ means $k=1$ or $k^{2}+k+1\\equiv0\\pmod{43}$. Completing the square,\n\n$$(2k+1)^{2}\\equiv-3\\equiv40\\pmod{43},$$\n\nand $13^{2}=169=3\\times43+40$, so $2k+1\\equiv\\pm13$, giving $k\\equiv6$ or $k\\equiv36\\pmod{43}$.\n\nThe smallest is $k=6$:\n\n$$6^{3}=216=43\\times5+1\\quad\\Longrightarrow\\quad n=5.$$\n\n**Answer.**\n\n$$p=6,\\quad n=5\\quad\\Longrightarrow\\quad p+n=11.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "re-expanding-around-a-different-base",
+   "format": "numerical",
+   "question": "If $\\left(1-x^{3}\\right)^{10}=\\displaystyle\\sum_{r=0}^{10}a_r\\,x^{r}\\left(1-x\\right)^{30-2r}$, then $\\dfrac{9a_9}{a_{10}}$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 30,
+    "text": "30"
+   },
+   "answer_source": "official",
+   "solution": "**Factorise so that $(1-x)$ appears.**\n\n$$1-x^{3}=(1-x)\\left(1+x+x^{2}\\right)\\quad\\Longrightarrow\\quad\\left(1-x^{3}\\right)^{10}=(1-x)^{10}\\left(1+x+x^{2}\\right)^{10}.$$\n\n**Write the quadratic in terms of $(1-x)$ as well.**\n\n$$1+x+x^{2}=\\left(1-2x+x^{2}\\right)+3x=(1-x)^{2}+3x.$$\n\nThis is the key step: both bases of the required expansion are now present.\n\n**Expand by the binomial theorem.**\n\n$$\\left(1+x+x^{2}\\right)^{10}=\\sum_{r=0}^{10}{}^{10}C_r\\,(3x)^{r}\\left[(1-x)^{2}\\right]^{10-r}=\\sum_{r=0}^{10}{}^{10}C_r\\,3^{r}x^{r}(1-x)^{20-2r}.$$\n\n**Multiply back by $(1-x)^{10}$.**\n\n$$\\left(1-x^{3}\\right)^{10}=\\sum_{r=0}^{10}{}^{10}C_r\\,3^{r}\\,x^{r}\\,(1-x)^{30-2r},$$\n\nwhich matches the given form term by term, so\n\n$$a_r={}^{10}C_r\\,3^{r}.$$\n\n**Evaluate.**\n\n$$a_9={}^{10}C_9\\,3^{9}=10\\cdot3^{9},\\qquad a_{10}={}^{10}C_{10}\\,3^{10}=3^{10},$$\n\n$$\\frac{9a_9}{a_{10}}=\\frac{9\\times10\\times3^{9}}{3^{10}}=\\frac{90}{3}=30.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q08",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.identities-and-sums-of-coefficients",
+   "pattern_id": "dividing-a-binomial-coefficient-by-r-plus-one",
+   "format": "single",
+   "question": "If $26\\left(\\dfrac{2^{3}}{3}\\left({}^{12}C_2\\right)+\\dfrac{2^{5}}{5}\\left({}^{12}C_4\\right)+\\dfrac{2^{7}}{7}\\left({}^{12}C_6\\right)+\\cdots+\\dfrac{2^{13}}{13}\\left({}^{12}C_{12}\\right)\\right)=3^{13}-\\alpha$, then $\\alpha$ is equal to:",
+   "options": [
+    "$45$",
+    "$48$",
+    "$51$",
+    "$54$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$51$"
+   },
+   "answer_source": "official",
+   "solution": "**Shift the index to absorb the denominator.**\n\nThe typical term is $\\dfrac{2^{k+1}}{k+1}\\,{}^{12}C_k$ with $k=2,4,\\dots,12$. Use\n\n$$\\frac{1}{k+1}\\,{}^{12}C_k=\\frac{1}{13}\\,{}^{13}C_{k+1},$$\n\nwhich follows from $\\dfrac{1}{k+1}\\cdot\\dfrac{12!}{k!(12-k)!}=\\dfrac{1}{13}\\cdot\\dfrac{13!}{(k+1)!(12-k)!}$.\n\nSo the bracket becomes, writing $j=k+1$ (odd, from $3$ to $13$),\n\n$$S=\\frac{1}{13}\\sum_{\\substack{j\\ \\text{odd}\\\\ 3\\le j\\le13}}2^{j}\\,{}^{13}C_j.$$\n\n**Sum the odd-index terms.**\n\n$$\\sum_{\\substack{j\\ \\text{odd}\\\\ 1\\le j\\le13}}2^{j}\\,{}^{13}C_j=\\frac{(1+2)^{13}-(1-2)^{13}}{2}=\\frac{3^{13}-(-1)}{2}=\\frac{3^{13}+1}{2}.$$\n\nThe sum we need starts at $j=3$, so remove the $j=1$ term, $2\\cdot{}^{13}C_1=26$:\n\n$$S=\\frac{1}{13}\\left[\\frac{3^{13}+1}{2}-26\\right].$$\n\n**Multiply by $26$.**\n\n$$26S=\\frac{26}{13}\\left[\\frac{3^{13}+1}{2}-26\\right]=2\\left[\\frac{3^{13}+1}{2}-26\\right]=\\left(3^{13}+1\\right)-52=3^{13}-51.$$\n\nThe factor $26=2\\times13$ was put there precisely to cancel both the $13$ and the $2$.\n\n**Compare.**\n\n$$3^{13}-51=3^{13}-\\alpha\\quad\\Longrightarrow\\quad\\alpha=51.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

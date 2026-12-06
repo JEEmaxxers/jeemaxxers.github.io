@@ -260,22 +260,27 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "coefficients-of-middle-terms",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the coefficients of the middle terms in the binomial expansions of $(1+\\alpha x)^{26}$ and $(1-\\alpha x)^{28}$, $\\alpha\\ne0$, are equal, then the value of $\\alpha$ is:",
+   "options": [
+    "$1$",
+    "$\\dfrac{14}{13}$",
+    "$\\dfrac{27}{7}$",
+    "$\\dfrac{7}{27}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{7}{27}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Locate each middle term.**\n\nBoth exponents are even, so each expansion has a single middle term.\n\nFor $(1+\\alpha x)^{26}$ it is the $14$th term, $r=13$:\n\n$$^{26}C_{13}\\,\\alpha^{13}.$$\n\nFor $(1-\\alpha x)^{28}$ it is the $15$th term, $r=14$:\n\n$$^{28}C_{14}\\,(-\\alpha)^{14}={}^{28}C_{14}\\,\\alpha^{14},$$\n\nthe minus sign disappearing because the power is even.\n\n**Equate them.**\n\n$$^{26}C_{13}\\,\\alpha^{13}={}^{28}C_{14}\\,\\alpha^{14}\\quad\\Longrightarrow\\quad\\alpha=\\frac{^{26}C_{13}}{^{28}C_{14}},$$\n\nusing $\\alpha\\ne0$ to divide by $\\alpha^{13}$.\n\n**Simplify the ratio.**\n\n$$\\frac{^{28}C_{14}}{^{26}C_{13}}=\\frac{28!}{14!\\,14!}\\cdot\\frac{13!\\,13!}{26!}=\\frac{28\\times27}{14\\times14}=\\frac{756}{196}=\\frac{27}{7}.$$\n\n$$\\alpha=\\frac{7}{27}.$$\n\nOption 3 is the reciprocal — the ratio taken the wrong way round, which is the mistake the question is set up to catch.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q09",
