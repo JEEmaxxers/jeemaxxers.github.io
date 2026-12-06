@@ -1293,22 +1293,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.em-waves",
    "chapter_name": "Electromagnetic Waves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.em-waves.displacement-current-intensity-and-pressure",
+   "pattern_id": "intensity-on-a-sphere-around-a-point-source",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A point light source emits E.M. waves in free space. A detector, placed at a distance of $L$ m, measures the intensity as $I_0$. The detector is now shifted to another location on the same spherical surface, ensuring the angle between the original location and the new location is $45^\\circ$. The measured intensity at the new location will be ________.",
+   "options": [
+    "$\\dfrac{I_0}{4}$",
+    "$I_0$",
+    "$\\dfrac{I_0}{\\sqrt2}$",
+    "$\\dfrac{I_0}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$I_0$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A point source is isotropic.** It has no preferred direction, so the power $P$ it emits spreads uniformly over every sphere centred on it. At radius $r$,\n\n$$I = \\frac{P}{4\\pi r^2}$$\n\nThe intensity depends on $r$ **and nothing else** — not on the direction, not on any angle.\n\n**Apply it.** The detector is moved to a different point on the *same* spherical surface, so its distance from the source is still $L$:\n\n$$I_{\\text{new}} = \\frac{P}{4\\pi L^2} = I_0$$\n\nThe $45^\\circ$ is a decoy. It would matter only if the source were directional, or if the detector's face were being tilted with respect to the incoming beam — neither is the case here, since a detector on a sphere always faces the source squarely.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q41",

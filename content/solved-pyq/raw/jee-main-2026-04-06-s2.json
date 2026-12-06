@@ -1007,22 +1007,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.em-waves",
    "chapter_name": "Electromagnetic Waves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "vector-form-of-the-e-b-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For an electromagnetic wave propagating through vacuum, $\\vec{k}$, $\\vec{E}$ and $\\omega$ represent the propagation vector, electric field and angular frequency respectively. The magnetic field associated with this wave is represented by:",
+   "options": [
+    "$\\dfrac{\\vec{E}\\times\\vec{k}}{\\omega}$",
+    "$\\dfrac{\\vec{k}\\times\\vec{E}}{\\omega}$",
+    "$\\omega\\left(\\vec{E}\\times\\vec{k}\\right)$",
+    "$\\omega\\left(\\vec{k}\\times\\vec{E}\\right)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{\\vec{k}\\times\\vec{E}}{\\omega}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Start from the familiar form.** With $\\hat{k}$ the unit vector along the direction of travel,\n\n$$\\vec{B} = \\frac{\\hat{k}\\times\\vec{E}}{c}$$\n\nwhich is just $\\hat{E}\\times\\hat{B} = \\hat{k}$ rearranged, together with $B = E/c$.\n\n**Convert to the propagation vector.** The magnitude of $\\vec{k}$ is the wave number,\n\n$$|\\vec{k}| = \\frac{2\\pi}{\\lambda} = \\frac{\\omega}{c} \\;\\Longrightarrow\\; \\frac{\\hat{k}}{c} = \\frac{\\vec{k}}{\\omega}$$\n\nSubstituting,\n\n$$\\vec{B} = \\frac{\\vec{k}\\times\\vec{E}}{\\omega}$$\n\n**Two quick checks.**\n\n- *Order.* The cross product must be $\\vec{k}\\times\\vec{E}$, not $\\vec{E}\\times\\vec{k}$ — reversing it flips the sign, so options 1 and 3 point $\\vec{B}$ the wrong way.\n- *Dimensions.* $|\\vec{k}|E/\\omega$ has units $\\mathrm{m^{-1}}\\cdot\\mathrm{V\\,m^{-1}} / \\mathrm{s^{-1}} = \\mathrm{V\\,s\\,m^{-2}} = \\mathrm{T}$ ✓, whereas $\\omega |\\vec{k}| E$ is nothing recognisable. That alone eliminates options 3 and 4.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q32",

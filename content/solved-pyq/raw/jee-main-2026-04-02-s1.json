@@ -1416,22 +1416,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.em-waves",
    "chapter_name": "Electromagnetic Waves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An electromagnetic wave travelling in the $x$-direction is described by the field equation $E_y = 300 \\sin\\omega\\left(t - \\dfrac{x}{c}\\right)$. If an electron is restricted to move in the $y$-direction only with speed $1.5 \\times 10^6$ m/s, then the ratio of the maximum electric and magnetic forces acting on the electron is ________.",
+   "options": [
+    "200",
+    "150",
+    "400",
+    "300"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "200"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two forces.** For a charge $e$ in the wave's fields,\n\n$$F_E = eE_0, \\qquad F_B = e\\,v\\,B_0\\sin\\theta$$\n\nThe electron moves along $y$ (the direction of $\\vec{E}$) and $\\vec{B}$ lies along $z$ for a wave going along $x$, so $\\vec{v}$ and $\\vec{B}$ are perpendicular and $\\sin\\theta = 1$:\n\n$$F_B = evB_0$$\n\n**Use $E_0 = cB_0$.** In an electromagnetic wave the two amplitudes are locked together by the speed of light:\n\n$$B_0 = \\frac{E_0}{c}$$\n\n**Take the ratio.**\n\n$$\\frac{F_E}{F_B} = \\frac{eE_0}{e v (E_0/c)} = \\frac{c}{v}$$\n\nThe charge and the field amplitude both cancel — only the speeds matter.\n\n$$\\frac{F_E}{F_B} = \\frac{3\\times10^8}{1.5\\times10^6} = 200$$\n\nThe 300 V/m in the question is never needed. This also explains why the magnetic part of the Lorentz force is almost always ignored in optics: unless the charge moves at an appreciable fraction of $c$, it is smaller by the factor $v/c$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q44",

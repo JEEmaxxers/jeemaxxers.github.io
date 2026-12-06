@@ -1269,22 +1269,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.em-waves",
    "chapter_name": "Electromagnetic Waves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.em-waves.displacement-current-intensity-and-pressure",
+   "pattern_id": "assertion-reason-on-radiation-pressure",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements: one is labelled as **Assertion (A)** and the other is labelled as **Reason (R)**.\n\n**Assertion (A):** The electromagnetic wave exerts pressure on the surface on which they are allowed to fall.\n\n**Reason (R):** There is no mass associated with the electromagnetic waves.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Assertion.** An electromagnetic wave carries momentum as well as energy. For energy $U$ absorbed by a surface, the momentum delivered is\n\n$$p = \\frac{U}{c}$$\n\nA steady stream of momentum arriving at a surface is a force, and force per unit area is pressure, so the wave does press on the surface:\n\n$$P_{\\text{rad}} = \\frac{I}{c}\\ \\text{(absorbing surface)}, \\qquad \\frac{2I}{c}\\ \\text{(reflecting surface)}$$\n\nThis radiation pressure is real and measurable — it is what solar sails use. **(A) is true.**\n\n**Reason.** Electromagnetic waves have no rest mass; the photons that make them up are massless particles. **(R) is true.**\n\n**Does (R) explain (A)?** No. The pressure arises from the wave's **momentum**, and momentum does not require mass — for a massless particle the relativistic relation $E^2 = p^2c^2 + m^2c^4$ reduces to $p = E/c$, which is exactly the relation used above. If anything, masslessness makes the pressure seem *surprising* rather than explaining it. The reason is a true statement standing alongside the assertion, not a cause of it.\n\nBoth true, but (R) is not the correct explanation of (A).",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q40",

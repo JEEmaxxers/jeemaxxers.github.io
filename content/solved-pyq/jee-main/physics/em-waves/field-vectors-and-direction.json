@@ -1,0 +1,182 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.em-waves",
+ "chapterSlug": "em-waves",
+ "chapterFullSlug": "phy-em-waves",
+ "chapterName": "Electromagnetic Waves",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.em-waves.field-vectors-and-direction",
+ "subtopicSlug": "field-vectors-and-direction",
+ "subtopicName": "E, B and the direction of propagation",
+ "patterns": [
+  {
+   "id": "direction-of-e-from-b-and-propagation",
+   "name": "Finding E from B and the direction of travel",
+   "approach_note": "The rule is $\\hat{E} \\times \\hat{B} = \\hat{c}$, the direction of propagation — take it in that order and the sign looks after itself. The magnitude follows from $E_0 = cB_0$.",
+   "count": 1
+  },
+  {
+   "id": "writing-the-full-field-equation-of-the-partner-wave",
+   "name": "Writing the partner field's full wave equation",
+   "approach_note": "Copy the phase unchanged — the two fields are exactly in step — and change only the amplitude and the unit vector. For a wave written with $\\nu$ and $\\lambda$, the factor $c$ becomes $\\nu\\lambda$.",
+   "count": 1
+  },
+  {
+   "id": "vector-form-of-the-e-b-relation",
+   "name": "The $\\vec{E}$–$\\vec{B}$ relation in propagation-vector form",
+   "approach_note": "Start from $\\vec{B} = (\\hat{k}\\times\\vec{E})/c$ and replace $\\hat{k}/c$ by $\\vec{k}/\\omega$, since $|\\vec{k}| = \\omega/c$. Checking the dimensions of each option is usually faster than deriving it.",
+   "count": 1
+  },
+  {
+   "id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
+   "name": "Ratio of the electric and magnetic forces on a moving charge",
+   "approach_note": "Use $E_0 = cB_0$ and the ratio collapses to $c/v$, independent of the field strength and of the charge. A particle would need relativistic speed before the magnetic force mattered.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q37",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.em-waves",
+   "chapter_name": "Electromagnetic Waves",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "direction-of-e-from-b-and-propagation",
+   "format": "single",
+   "question": "An electromagnetic wave travels in free space along the $x$-direction. At a particular point in space and time, $\\vec{B} = 2\\times10^{-7}\\,\\hat{j}$ T is associated with this wave. The value of the corresponding electric field $\\vec{E}$ at this point is ________ V/m.",
+   "options": [
+    "$60\\,\\hat{k}$",
+    "$-60\\,\\hat{k}$",
+    "$30\\,\\hat{k}$",
+    "$-600\\,\\hat{k}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$-60\\,\\hat{k}$"
+   },
+   "answer_source": "official",
+   "solution": "**Magnitude.** The two amplitudes are tied together by $E = cB$:\n\n$$E = (3\\times10^8)(2\\times10^{-7}) = 60\\ \\mathrm{V\\,m^{-1}}$$\n\n**Direction.** For an electromagnetic wave, $\\vec{E}$, $\\vec{B}$ and the direction of travel form a right-handed set in that order:\n\n$$\\hat{E} \\times \\hat{B} = \\hat{c}$$\n\nHere $\\hat{B} = \\hat{j}$ and $\\hat{c} = \\hat{i}$, so we need the unit vector $\\hat{E}$ with\n\n$$\\hat{E} \\times \\hat{j} = \\hat{i}$$\n\nTry $\\hat{E} = +\\hat{k}$: $\\ \\hat{k}\\times\\hat{j} = -\\hat{i}$ — wrong way.\n\nTry $\\hat{E} = -\\hat{k}$: $\\ (-\\hat{k})\\times\\hat{j} = +\\hat{i}$ ✓\n\n**Result.**\n\n$$\\vec{E} = -60\\,\\hat{k}\\ \\mathrm{V\\,m^{-1}}$$\n\nThe check that catches most sign errors is to re-apply the rule to the answer: $(-\\hat{k}) \\times \\hat{j} = \\hat{i}$, which is indeed the direction of travel.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q43",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.em-waves",
+   "chapter_name": "Electromagnetic Waves",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
+   "format": "single",
+   "question": "An electromagnetic wave travelling in the $x$-direction is described by the field equation $E_y = 300 \\sin\\omega\\left(t - \\dfrac{x}{c}\\right)$. If an electron is restricted to move in the $y$-direction only with speed $1.5 \\times 10^6$ m/s, then the ratio of the maximum electric and magnetic forces acting on the electron is ________.",
+   "options": [
+    "200",
+    "150",
+    "400",
+    "300"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "200"
+   },
+   "answer_source": "official",
+   "solution": "**The two forces.** For a charge $e$ in the wave's fields,\n\n$$F_E = eE_0, \\qquad F_B = e\\,v\\,B_0\\sin\\theta$$\n\nThe electron moves along $y$ (the direction of $\\vec{E}$) and $\\vec{B}$ lies along $z$ for a wave going along $x$, so $\\vec{v}$ and $\\vec{B}$ are perpendicular and $\\sin\\theta = 1$:\n\n$$F_B = evB_0$$\n\n**Use $E_0 = cB_0$.** In an electromagnetic wave the two amplitudes are locked together by the speed of light:\n\n$$B_0 = \\frac{E_0}{c}$$\n\n**Take the ratio.**\n\n$$\\frac{F_E}{F_B} = \\frac{eE_0}{e v (E_0/c)} = \\frac{c}{v}$$\n\nThe charge and the field amplitude both cancel — only the speeds matter.\n\n$$\\frac{F_E}{F_B} = \\frac{3\\times10^8}{1.5\\times10^6} = 200$$\n\nThe 300 V/m in the question is never needed. This also explains why the magnetic part of the Lorentz force is almost always ignored in optics: unless the charge moves at an appreciable fraction of $c$, it is smaller by the factor $v/c$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q40",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.em-waves",
+   "chapter_name": "Electromagnetic Waves",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "writing-the-full-field-equation-of-the-partner-wave",
+   "format": "single",
+   "question": "A magnetic field vector in an electromagnetic wave is represented by $\\vec{B} = B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{j}$. Its associated electric field vector is ________.",
+   "options": [
+    "$\\vec{E} = -\\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{k}$",
+    "$\\vec{E} = -\\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{i}$",
+    "$\\vec{E} = \\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{k}$",
+    "$\\vec{E} = \\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{i}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\vec{E} = -\\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{k}$"
+   },
+   "answer_source": "official",
+   "solution": "**Read off the direction of travel.** The phase is $2\\pi\\nu t - 2\\pi x/\\lambda$, of the form $\\omega t - kx$, so the wave moves along $+\\hat{i}$.\n\n**Rule out the longitudinal options.** Electromagnetic waves are transverse, so $\\vec{E}$ cannot point along $\\hat{i}$, the direction of propagation. Options 2 and 4 are gone immediately.\n\n**Fix the sign.** Apply $\\hat{E}\\times\\hat{B} = \\hat{c}$ with $\\hat{B} = \\hat{j}$ and $\\hat{c} = \\hat{i}$:\n\n$$(-\\hat{k}) \\times \\hat{j} = \\hat{i} \\quad\\checkmark \\qquad (+\\hat{k}) \\times \\hat{j} = -\\hat{i} \\quad\\times$$\n\nso $\\vec{E}$ points along $-\\hat{k}$.\n\n**Amplitude.** $E_0 = cB_0$, and for any wave $c = \\nu\\lambda$, so\n\n$$E_0 = \\nu\\lambda B_0$$\n\n**Phase.** The electric and magnetic fields of an electromagnetic wave in free space are exactly **in phase** — both peak at the same place and time — so the sine factor is copied unchanged.\n\n$$\\vec{E} = -\\nu\\lambda B_0 \\sin\\!\\left(2\\pi\\nu t - \\frac{2\\pi x}{\\lambda}\\right)\\hat{k}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q31",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.em-waves",
+   "chapter_name": "Electromagnetic Waves",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "vector-form-of-the-e-b-relation",
+   "format": "single",
+   "question": "For an electromagnetic wave propagating through vacuum, $\\vec{k}$, $\\vec{E}$ and $\\omega$ represent the propagation vector, electric field and angular frequency respectively. The magnetic field associated with this wave is represented by:",
+   "options": [
+    "$\\dfrac{\\vec{E}\\times\\vec{k}}{\\omega}$",
+    "$\\dfrac{\\vec{k}\\times\\vec{E}}{\\omega}$",
+    "$\\omega\\left(\\vec{E}\\times\\vec{k}\\right)$",
+    "$\\omega\\left(\\vec{k}\\times\\vec{E}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{\\vec{k}\\times\\vec{E}}{\\omega}$"
+   },
+   "answer_source": "official",
+   "solution": "**Start from the familiar form.** With $\\hat{k}$ the unit vector along the direction of travel,\n\n$$\\vec{B} = \\frac{\\hat{k}\\times\\vec{E}}{c}$$\n\nwhich is just $\\hat{E}\\times\\hat{B} = \\hat{k}$ rearranged, together with $B = E/c$.\n\n**Convert to the propagation vector.** The magnitude of $\\vec{k}$ is the wave number,\n\n$$|\\vec{k}| = \\frac{2\\pi}{\\lambda} = \\frac{\\omega}{c} \\;\\Longrightarrow\\; \\frac{\\hat{k}}{c} = \\frac{\\vec{k}}{\\omega}$$\n\nSubstituting,\n\n$$\\vec{B} = \\frac{\\vec{k}\\times\\vec{E}}{\\omega}$$\n\n**Two quick checks.**\n\n- *Order.* The cross product must be $\\vec{k}\\times\\vec{E}$, not $\\vec{E}\\times\\vec{k}$ — reversing it flips the sign, so options 1 and 3 point $\\vec{B}$ the wrong way.\n- *Dimensions.* $|\\vec{k}|E/\\omega$ has units $\\mathrm{m^{-1}}\\cdot\\mathrm{V\\,m^{-1}} / \\mathrm{s^{-1}} = \\mathrm{V\\,s\\,m^{-2}} = \\mathrm{T}$ ✓, whereas $\\omega |\\vec{k}| E$ is nothing recognisable. That alone eliminates options 3 and 4.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

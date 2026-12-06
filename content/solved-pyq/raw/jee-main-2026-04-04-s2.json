@@ -1293,22 +1293,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.em-waves",
    "chapter_name": "Electromagnetic Waves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "writing-the-full-field-equation-of-the-partner-wave",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A magnetic field vector in an electromagnetic wave is represented by $\\vec{B} = B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{j}$. Its associated electric field vector is ________.",
+   "options": [
+    "$\\vec{E} = -\\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{k}$",
+    "$\\vec{E} = -\\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{i}$",
+    "$\\vec{E} = \\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{k}$",
+    "$\\vec{E} = \\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{i}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\vec{E} = -\\nu\\lambda B_0 \\sin\\left(2\\pi\\nu t - \\dfrac{2\\pi x}{\\lambda}\\right)\\hat{k}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read off the direction of travel.** The phase is $2\\pi\\nu t - 2\\pi x/\\lambda$, of the form $\\omega t - kx$, so the wave moves along $+\\hat{i}$.\n\n**Rule out the longitudinal options.** Electromagnetic waves are transverse, so $\\vec{E}$ cannot point along $\\hat{i}$, the direction of propagation. Options 2 and 4 are gone immediately.\n\n**Fix the sign.** Apply $\\hat{E}\\times\\hat{B} = \\hat{c}$ with $\\hat{B} = \\hat{j}$ and $\\hat{c} = \\hat{i}$:\n\n$$(-\\hat{k}) \\times \\hat{j} = \\hat{i} \\quad\\checkmark \\qquad (+\\hat{k}) \\times \\hat{j} = -\\hat{i} \\quad\\times$$\n\nso $\\vec{E}$ points along $-\\hat{k}$.\n\n**Amplitude.** $E_0 = cB_0$, and for any wave $c = \\nu\\lambda$, so\n\n$$E_0 = \\nu\\lambda B_0$$\n\n**Phase.** The electric and magnetic fields of an electromagnetic wave in free space are exactly **in phase** — both peak at the same place and time — so the sine factor is copied unchanged.\n\n$$\\vec{E} = -\\nu\\lambda B_0 \\sin\\!\\left(2\\pi\\nu t - \\frac{2\\pi x}{\\lambda}\\right)\\hat{k}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q41",

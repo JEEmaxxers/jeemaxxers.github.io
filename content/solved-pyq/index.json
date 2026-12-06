@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 593,
+   "count": 600,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 175,
+     "count": 182,
      "units": [
       {
        "name": "General & Mechanics",
@@ -873,6 +873,66 @@
             {
              "id": "field-midway-between-parallel-wires",
              "name": "Field midway between two parallel wires",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.em-waves",
+         "slug": "em-waves",
+         "fullSlug": "phy-em-waves",
+         "name": "Electromagnetic Waves",
+         "count": 7,
+         "subtopics": [
+          {
+           "id": "phy.em-waves.field-vectors-and-direction",
+           "slug": "field-vectors-and-direction",
+           "name": "E, B and the direction of propagation",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "direction-of-e-from-b-and-propagation",
+             "name": "Finding E from B and the direction of travel",
+             "count": 1
+            },
+            {
+             "id": "writing-the-full-field-equation-of-the-partner-wave",
+             "name": "Writing the partner field's full wave equation",
+             "count": 1
+            },
+            {
+             "id": "vector-form-of-the-e-b-relation",
+             "name": "The $\\vec{E}$–$\\vec{B}$ relation in propagation-vector form",
+             "count": 1
+            },
+            {
+             "id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
+             "name": "Ratio of the electric and magnetic forces on a moving charge",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.em-waves.displacement-current-intensity-and-pressure",
+           "slug": "displacement-current-intensity-and-pressure",
+           "name": "Displacement current, intensity and radiation pressure",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "displacement-current-and-rate-of-change-of-voltage",
+             "name": "Displacement current from the rate of change of plate voltage",
+             "count": 1
+            },
+            {
+             "id": "intensity-on-a-sphere-around-a-point-source",
+             "name": "Intensity at two points on the same sphere round a point source",
+             "count": 1
+            },
+            {
+             "id": "assertion-reason-on-radiation-pressure",
+             "name": "Assertion and reason about radiation pressure",
              "count": 1
             }
            ]
@@ -4377,10 +4437,10 @@
   }
  },
  "totals": {
-  "published": 593,
+  "published": 600,
   "held": 5,
-  "notTranscribed": 77,
-  "subtopics": 190,
-  "patterns": 455
+  "notTranscribed": 70,
+  "subtopics": 192,
+  "patterns": 462
  }
 }

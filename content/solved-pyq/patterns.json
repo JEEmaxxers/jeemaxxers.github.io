@@ -2079,6 +2079,45 @@
    "approach_note": "Balance weight against electric force: $qE=mg$ with $m=\\rho\\cdot\\tfrac43\\pi r^3$, then convert the field to a potential difference with $V=Ed$. Finish by deciding which plate must be at the higher potential — the field has to push the charge upward, so for a positive drop the field points up and the lower plate is the positive one."
   }
  ],
+ "phy.em-waves.displacement-current-intensity-and-pressure": [
+  {
+   "id": "displacement-current-and-rate-of-change-of-voltage",
+   "name": "Displacement current from the rate of change of plate voltage",
+   "approach_note": "The displacement current between the plates equals the conduction current in the leads, so $I = C\\,dV/dt$ applies directly. No field or area calculation is needed."
+  },
+  {
+   "id": "intensity-on-a-sphere-around-a-point-source",
+   "name": "Intensity at two points on the same sphere round a point source",
+   "approach_note": "A point source radiates isotropically, so intensity depends on the distance alone. Any angular shift at the same radius leaves the reading unchanged — the angle in the question is a decoy."
+  },
+  {
+   "id": "assertion-reason-on-radiation-pressure",
+   "name": "Assertion and reason about radiation pressure",
+   "approach_note": "Radiation pressure comes from the **momentum** an electromagnetic wave carries, $p = U/c$. A statement about mass can be true on its own and still fail to explain the pressure, which is the usual shape of the answer."
+  }
+ ],
+ "phy.em-waves.field-vectors-and-direction": [
+  {
+   "id": "direction-of-e-from-b-and-propagation",
+   "name": "Finding E from B and the direction of travel",
+   "approach_note": "The rule is $\\hat{E} \\times \\hat{B} = \\hat{c}$, the direction of propagation — take it in that order and the sign looks after itself. The magnitude follows from $E_0 = cB_0$."
+  },
+  {
+   "id": "writing-the-full-field-equation-of-the-partner-wave",
+   "name": "Writing the partner field's full wave equation",
+   "approach_note": "Copy the phase unchanged — the two fields are exactly in step — and change only the amplitude and the unit vector. For a wave written with $\\nu$ and $\\lambda$, the factor $c$ becomes $\\nu\\lambda$."
+  },
+  {
+   "id": "vector-form-of-the-e-b-relation",
+   "name": "The $\\vec{E}$–$\\vec{B}$ relation in propagation-vector form",
+   "approach_note": "Start from $\\vec{B} = (\\hat{k}\\times\\vec{E})/c$ and replace $\\hat{k}/c$ by $\\vec{k}/\\omega$, since $|\\vec{k}| = \\omega/c$. Checking the dimensions of each option is usually faster than deriving it."
+  },
+  {
+   "id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
+   "name": "Ratio of the electric and magnetic forces on a moving charge",
+   "approach_note": "Use $E_0 = cB_0$ and the ratio collapses to $c/v$, independent of the field strength and of the charge. A particle would need relativistic speed before the magnetic force mattered."
+  }
+ ],
  "phy.emi.induced-emf-and-current": [
   {
    "id": "power-dissipated-when-the-coil-is-rescaled",
