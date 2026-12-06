@@ -842,22 +842,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.matching-quantities-to-dimensions",
+   "pattern_id": "match-photoelectric-quantities",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| | List-I | | List-II |\n| --- | --- | --- | --- |\n| A. | Planck's constant | I. | $\\mathrm{M\\,L^2\\,T^{-2}}$ |\n| B. | Stopping potential | II. | $\\mathrm{T^{-1}}$ |\n| C. | Work function | III. | $\\mathrm{M\\,L^2\\,T^{-1}}$ |\n| D. | Threshold frequency | IV. | $\\mathrm{M\\,L^2\\,T^{-3}\\,A^{-1}}$ |\n\nChoose the *correct* answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-I, D-II",
+    "A-I, B-II, C-III, D-IV",
+    "A-IV, B-III, C-I, D-II",
+    "A-I, B-IV, C-III, D-II"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A-III, B-IV, C-I, D-II"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Anchor on the one entry with current.** Only IV contains $\\mathrm{A^{-1}}$, and of the four quantities only the **stopping potential** is an electrical potential:\n$$V = \\frac{\\text{work}}{\\text{charge}} = \\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{AT}} = \\mathrm{ML^2T^{-3}A^{-1}} \\;\\Rightarrow\\; \\mathbf{B\\text{–}IV}.$$\n\n**Threshold frequency** is a frequency:\n$$\\nu_0 = \\mathrm{T^{-1}} \\;\\Rightarrow\\; \\mathbf{D\\text{–}II}.$$\n\n**Work function** is an energy (the minimum energy to free an electron):\n$$\\phi = \\mathrm{ML^2T^{-2}} \\;\\Rightarrow\\; \\mathbf{C\\text{–}I}.$$\n\n**Planck's constant** is energy × time, from $E = h\\nu$:\n$$h = \\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{T^{-1}}} = \\mathrm{ML^2T^{-1}} \\;\\Rightarrow\\; \\mathbf{A\\text{–}III}.$$\n\n**Collecting:** A-III, B-IV, C-I, D-II.\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q27",

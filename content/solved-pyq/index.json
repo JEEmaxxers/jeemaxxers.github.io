@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 486,
+   "count": 495,
    "years": [
     2026
    ],
@@ -12,11 +12,89 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 110,
+     "count": 119,
      "units": [
       {
        "name": "General & Mechanics",
        "chapters": [
+        {
+         "id": "phy.units",
+         "slug": "units",
+         "fullSlug": "phy-units",
+         "name": "Units, Dimensions & Errors",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "phy.units.dimensional-formulae-and-exponents",
+           "slug": "dimensional-formulae-and-exponents",
+           "name": "Dimensional formulae and unknown exponents",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "dimensions-from-a-physical-meaning",
+             "name": "Dimensions read off from what the expression means",
+             "count": 1
+            },
+            {
+             "id": "one-constant-in-terms-of-another",
+             "name": "One constant expressed through another constant",
+             "count": 1
+            },
+            {
+             "id": "constants-inside-a-functional-form",
+             "name": "Constants hidden inside a functional form",
+             "count": 1
+            },
+            {
+             "id": "exponents-from-a-dimensional-equation",
+             "name": "Finding the exponents in a dimensional equation",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.units.matching-quantities-to-dimensions",
+           "slug": "matching-quantities-to-dimensions",
+           "name": "Matching quantities to dimensional formulae",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "match-photoelectric-quantities",
+             "name": "Matching photoelectric quantities to dimensions",
+             "count": 1
+            },
+            {
+             "id": "match-physical-constants",
+             "name": "Matching named physical constants to dimensions",
+             "count": 1
+            },
+            {
+             "id": "planck-units-from-h-G-c",
+             "name": "Planck units built from h, G and c",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.units.combinations-and-new-units",
+           "slug": "combinations-and-new-units",
+           "name": "Combinations of quantities and new units",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "which-LCR-combination-has-given-dimensions",
+             "name": "Which combination of L, C and R has the given dimensions",
+             "count": 1
+            },
+            {
+             "id": "distance-in-a-new-length-unit",
+             "name": "A distance expressed in a new unit of length",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "phy.kinematics",
          "slug": "kinematics",
@@ -3455,10 +3533,10 @@
   }
  },
  "totals": {
-  "published": 486,
+  "published": 495,
   "held": 2,
-  "notTranscribed": 187,
-  "subtopics": 155,
-  "patterns": 350
+  "notTranscribed": 178,
+  "subtopics": 158,
+  "patterns": 359
  }
 }

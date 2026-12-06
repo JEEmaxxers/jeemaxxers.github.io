@@ -871,22 +871,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-inside-a-functional-form",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The potential energy of a particle changes with distance $x$ from a fixed origin as $V = \\dfrac{A\\sqrt{x}}{x + B}$, where $A$ and $B$ are constants with appropriate dimensions. The dimensions of $AB$ are ______.",
+   "options": [
+    "$[\\mathrm{M^1\\,L^{5/2}\\,T^{-2}}]$",
+    "$[\\mathrm{M^{3/2}\\,L^{5/2}\\,T^{-2}}]$",
+    "$[\\mathrm{M^1\\,L^2\\,T^{-2}}]$",
+    "$[\\mathrm{M^1\\,L^{7/2}\\,T^{-2}}]$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$[\\mathrm{M^1\\,L^{7/2}\\,T^{-2}}]$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**$B$ first.** Only quantities with the same dimensions can be added, so in $x + B$,\n$$[B] = [x] = \\mathrm{L}.$$\n\n**Then $A$.** $V$ is a potential **energy**, so $[V] = \\mathrm{ML^2T^{-2}}$. From $V = \\dfrac{A\\sqrt x}{x+B}$,\n$$[A] = \\frac{[V]\\,[x+B]}{\\left[\\sqrt x\\right]} = \\frac{\\mathrm{ML^2T^{-2}} \\cdot \\mathrm{L}}{\\mathrm{L^{1/2}}} = \\mathrm{M\\,L^{5/2}\\,T^{-2}}.$$\n\n**Multiply.**\n$$[AB] = \\mathrm{M\\,L^{5/2}\\,T^{-2}} \\cdot \\mathrm{L} = \\mathrm{M\\,L^{7/2}\\,T^{-2}}.$$\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q28",

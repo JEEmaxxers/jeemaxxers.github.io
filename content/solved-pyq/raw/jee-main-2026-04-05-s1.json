@@ -865,22 +865,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.combinations-and-new-units",
+   "pattern_id": "which-LCR-combination-has-given-dimensions",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$L$, $C$ and $R$ represent the physical quantities inductance, capacitance and resistance respectively. The dimensional formula $\\mathrm{M\\,L^2\\,T^{-4}\\,A^{-2}}$ corresponds to ______.",
+   "options": [
+    "$\\frac{R}{\\sqrt{LC}}$",
+    "$\\frac{R}{LC}$",
+    "$\\frac{C}{\\sqrt{LR}}$",
+    "$\\frac{1}{R}\\sqrt{\\frac{L}{C}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\frac{R}{\\sqrt{LC}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recall the two building blocks.**\n$$[R] = \\mathrm{M\\,L^2\\,T^{-3}\\,A^{-2}}, \\qquad [LC] = \\mathrm{T^2} \\;\\Rightarrow\\; \\left[\\sqrt{LC}\\right] = \\mathrm{T}.$$\n*(The second is worth memorising: $\\sqrt{LC}$ is the time period scale of an LC oscillator. Explicitly, $[L] = \\mathrm{ML^2T^{-2}A^{-2}}$ and $[C] = \\mathrm{M^{-1}L^{-2}T^{4}A^{2}}$, whose product is $\\mathrm{T^2}$.)*\n\n**Compare with the target.** The required formula is\n$$\\mathrm{M\\,L^2\\,T^{-4}\\,A^{-2}} = \\frac{\\mathrm{M\\,L^2\\,T^{-3}\\,A^{-2}}}{\\mathrm{T}} = \\frac{[R]}{\\left[\\sqrt{LC}\\right]}.$$\n\nSo the combination is $\\dfrac{R}{\\sqrt{LC}}$ — a resistance divided by a time.\n\n*(The others fail quickly: $\\dfrac{R}{LC}$ is a resistance per time **squared**, and the remaining two mix $R$ inside a square root, which cannot produce an integer power of $\\mathrm{A^{-2}}$.)*\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q28",

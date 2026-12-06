@@ -1,0 +1,182 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.units",
+ "chapterSlug": "units",
+ "chapterFullSlug": "phy-units",
+ "chapterName": "Units, Dimensions & Errors",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.units.dimensional-formulae-and-exponents",
+ "subtopicSlug": "dimensional-formulae-and-exponents",
+ "subtopicName": "Dimensional formulae and unknown exponents",
+ "patterns": [
+  {
+   "id": "dimensions-from-a-physical-meaning",
+   "name": "Dimensions read off from what the expression means",
+   "approach_note": "Rather than substituting the dimensions of each symbol, recognise the expression. $\\tfrac12\\varepsilon_0E^2$ is an energy **density**, so its dimensions are energy divided by volume — three lines instead of fifteen. Only fall back on symbol-by-symbol substitution if the expression has no standard meaning.",
+   "count": 1
+  },
+  {
+   "id": "one-constant-in-terms-of-another",
+   "name": "One constant expressed through another constant",
+   "approach_note": "Write the target as $h^x L^y M^z T^w$, substitute $[h]=\\mathrm{ML^2T^{-1}}$, and match the exponents of M, L and T one at a time. Three equations, three unknowns — and the options usually fix $x$ for you, which turns it into simple bookkeeping.",
+   "count": 1
+  },
+  {
+   "id": "constants-inside-a-functional-form",
+   "name": "Constants hidden inside a functional form",
+   "approach_note": "Anything added to a quantity must share its dimensions, so in $x+B$, $B$ has the dimensions of $x$ immediately. Then make the whole expression match the dimensions of the left-hand side to get the other constant. The question usually asks for a product, so you never need either constant's units in isolation.",
+   "count": 1
+  },
+  {
+   "id": "exponents-from-a-dimensional-equation",
+   "name": "Finding the exponents in a dimensional equation",
+   "approach_note": "With four unknown exponents and only four base dimensions in play (M, L, T, A), the fastest route in a multiple-choice setting is to test the options: substitute each exponent set and check all four dimensions. Deriving from scratch takes four simultaneous equations for the same answer.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "dimensions-from-a-physical-meaning",
+   "format": "single",
+   "question": "The dimensional formula of $\\dfrac12\\varepsilon_0 E^2$ ($\\varepsilon_0$ = permittivity of vacuum and $E$ = electric field) is $\\mathrm{M^a L^b T^c}$. The value of $2a - b + c$ is ______.",
+   "options": [
+    "0",
+    "1",
+    "$-1$",
+    "2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Recognise the expression.** $\\tfrac12\\varepsilon_0E^2$ is the **energy density** of an electric field — energy stored per unit volume. So\n$$\\left[\\tfrac12\\varepsilon_0E^2\\right] = \\frac{[\\text{energy}]}{[\\text{volume}]} = \\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{L^3}} = \\mathrm{M\\,L^{-1}\\,T^{-2}}.$$\n\n**Read off the exponents.**\n$$a = 1, \\qquad b = -1, \\qquad c = -2.$$\n\n**Evaluate.**\n$$2a - b + c = 2(1) - (-1) + (-2) = 2 + 1 - 2 = 1.$$\n\n*(Check the long way: $[\\varepsilon_0] = \\mathrm{M^{-1}L^{-3}T^4A^2}$ and $[E] = \\mathrm{MLT^{-3}A^{-1}}$, so $[\\varepsilon_0E^2] = \\mathrm{M^{-1+2}L^{-3+2}T^{4-6}A^{2-2}} = \\mathrm{ML^{-1}T^{-2}}$ ✓.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "one-constant-in-terms-of-another",
+   "format": "single",
+   "question": "Dimensions of universal gravitational constant $(G)$ in terms of Planck's constant $(h)$, distance $(L)$, mass $(M)$ and time $(T)$ are ______.",
+   "options": [
+    "$[\\mathrm{h\\,T\\,L\\,M^{-2}}]$",
+    "$[\\mathrm{h\\,T^{-1}\\,L\\,M^{-2}}]$",
+    "$[\\mathrm{h\\,T\\,L^2\\,M^{-2}}]$",
+    "$[\\mathrm{h^{-1}\\,T^{-1}\\,L\\,M^{-2}}]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$[\\mathrm{h\\,T^{-1}\\,L\\,M^{-2}}]$"
+   },
+   "answer_source": "official",
+   "solution": "**Start from the two known formulae.**\n$$[G] = \\mathrm{M^{-1}L^3T^{-2}}, \\qquad [h] = \\mathrm{ML^2T^{-1}}.$$\n\n**Set up the ansatz.** Write\n$$[G] = [h]^x \\,\\mathrm{L}^y\\, \\mathrm{M}^z\\, \\mathrm{T}^w = \\mathrm{M}^{\\,x+z}\\,\\mathrm{L}^{\\,2x+y}\\,\\mathrm{T}^{\\,-x+w}.$$\n\n**Match the exponents.**\n$$\\mathrm{M}: \\; x + z = -1, \\qquad \\mathrm{L}: \\; 2x + y = 3, \\qquad \\mathrm{T}: \\; -x + w = -2.$$\n\n**Use the options.** Three of the four choices have $h$ to the first power, so take $x = 1$:\n$$z = -2, \\qquad y = 3 - 2 = 1, \\qquad w = -2 + 1 = -1.$$\n\n**Therefore**\n$$[G] = \\left[\\mathrm{h\\,T^{-1}\\,L\\,M^{-2}}\\right].$$\n\n*(Check: $\\mathrm{(ML^2T^{-1})T^{-1}L\\,M^{-2}} = \\mathrm{M^{-1}L^3T^{-2}}$ ✓.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q27",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-inside-a-functional-form",
+   "format": "single",
+   "question": "The potential energy of a particle changes with distance $x$ from a fixed origin as $V = \\dfrac{A\\sqrt{x}}{x + B}$, where $A$ and $B$ are constants with appropriate dimensions. The dimensions of $AB$ are ______.",
+   "options": [
+    "$[\\mathrm{M^1\\,L^{5/2}\\,T^{-2}}]$",
+    "$[\\mathrm{M^{3/2}\\,L^{5/2}\\,T^{-2}}]$",
+    "$[\\mathrm{M^1\\,L^2\\,T^{-2}}]$",
+    "$[\\mathrm{M^1\\,L^{7/2}\\,T^{-2}}]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$[\\mathrm{M^1\\,L^{7/2}\\,T^{-2}}]$"
+   },
+   "answer_source": "official",
+   "solution": "**$B$ first.** Only quantities with the same dimensions can be added, so in $x + B$,\n$$[B] = [x] = \\mathrm{L}.$$\n\n**Then $A$.** $V$ is a potential **energy**, so $[V] = \\mathrm{ML^2T^{-2}}$. From $V = \\dfrac{A\\sqrt x}{x+B}$,\n$$[A] = \\frac{[V]\\,[x+B]}{\\left[\\sqrt x\\right]} = \\frac{\\mathrm{ML^2T^{-2}} \\cdot \\mathrm{L}}{\\mathrm{L^{1/2}}} = \\mathrm{M\\,L^{5/2}\\,T^{-2}}.$$\n\n**Multiply.**\n$$[AB] = \\mathrm{M\\,L^{5/2}\\,T^{-2}} \\cdot \\mathrm{L} = \\mathrm{M\\,L^{7/2}\\,T^{-2}}.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q27",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "exponents-from-a-dimensional-equation",
+   "format": "single",
+   "question": "Consider the equation $H = \\dfrac{x^{p}\\,\\varepsilon^{q}\\,E^{r}}{t^{s}}$, where $H$ = magnetic field, $E$ = electric field, $\\varepsilon$ = permittivity, $x$ = distance, $t$ = time. The values of $p$, $q$, $r$ and $s$ respectively are:",
+   "options": [
+    "1, 1, 1, 1",
+    "$-1$, 1, 2, 1",
+    "1, $-1$, $-2$, 1",
+    "$-1$, $-2$, $-2$, 1"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "1, 1, 1, 1"
+   },
+   "answer_source": "official",
+   "solution": "**Collect the dimensions we need.**\n$$[H] = \\mathrm{A\\,L^{-1}} \\quad (\\text{magnetic field } H \\text{ is measured in } \\mathrm{A\\,m^{-1}}),$$\n$$[\\varepsilon] = \\mathrm{M^{-1}L^{-3}T^{4}A^{2}}, \\qquad [E] = \\mathrm{M\\,L\\,T^{-3}\\,A^{-1}}, \\qquad [x] = \\mathrm{L}, \\qquad [t] = \\mathrm{T}.$$\n\n**Test the simplest option, $p = q = r = s = 1$.**\n$$\\left[\\frac{x\\,\\varepsilon\\,E}{t}\\right] = \\frac{\\mathrm{L}\\cdot\\mathrm{M^{-1}L^{-3}T^{4}A^{2}}\\cdot\\mathrm{MLT^{-3}A^{-1}}}{\\mathrm{T}}.$$\n\nCollecting each base dimension in turn:\n\n- **M:** $-1 + 1 = 0$ ✓\n- **L:** $1 - 3 + 1 = -1$ ✓\n- **T:** $4 - 3 - 1 = 0$ ✓\n- **A:** $2 - 1 = 1$ ✓\n\nSo $\\dfrac{x\\varepsilon E}{t}$ has dimensions $\\mathrm{A\\,L^{-1}}$, exactly $[H]$.\n\n*(The quickest cross-check: $\\varepsilon E$ is the electric displacement $D$, with dimensions of charge per area, $\\mathrm{AT\\,L^{-2}}$. Multiplying by $x/t$ — a speed — gives $\\mathrm{A\\,L^{-1}}$ at once.)*\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -837,22 +837,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.combinations-and-new-units",
+   "pattern_id": "distance-in-a-new-length-unit",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A new unit $(\\alpha)$ of length is chosen such that it is equal to the speed of light in vacuum. What is the distance between Venus and Earth in terms of $\\alpha$ units if light takes 6 min 40 s to cover this distance?",
+   "options": [
+    "$200\\,\\alpha$",
+    "$400\\,\\alpha$",
+    "$300\\,\\alpha$",
+    "$500\\,\\alpha$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$400\\,\\alpha$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the new unit is.** The unit $\\alpha$ is numerically equal to the speed of light, i.e.\n$$1\\,\\alpha = c \\times (1\\ \\mathrm{s}),$$\nthe distance light travels in one second — a light-second.\n\n**Convert the travel time.**\n$$6\\ \\text{min } 40\\ \\text{s} = 6(60) + 40 = 400\\ \\mathrm{s}.$$\n\n**Read off the distance.** Light travelling for $400\\ \\mathrm{s}$ covers\n$$d = c \\times 400\\ \\mathrm{s} = 400 \\times \\left(c \\times 1\\ \\mathrm{s}\\right) = 400\\,\\alpha.$$\n\nNotice that the numerical value of $c$ never enters — that is the whole point of choosing this unit.\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q27",
@@ -866,22 +871,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "exponents-from-a-dimensional-equation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the equation $H = \\dfrac{x^{p}\\,\\varepsilon^{q}\\,E^{r}}{t^{s}}$, where $H$ = magnetic field, $E$ = electric field, $\\varepsilon$ = permittivity, $x$ = distance, $t$ = time. The values of $p$, $q$, $r$ and $s$ respectively are:",
+   "options": [
+    "1, 1, 1, 1",
+    "$-1$, 1, 2, 1",
+    "1, $-1$, $-2$, 1",
+    "$-1$, $-2$, $-2$, 1"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "1, 1, 1, 1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Collect the dimensions we need.**\n$$[H] = \\mathrm{A\\,L^{-1}} \\quad (\\text{magnetic field } H \\text{ is measured in } \\mathrm{A\\,m^{-1}}),$$\n$$[\\varepsilon] = \\mathrm{M^{-1}L^{-3}T^{4}A^{2}}, \\qquad [E] = \\mathrm{M\\,L\\,T^{-3}\\,A^{-1}}, \\qquad [x] = \\mathrm{L}, \\qquad [t] = \\mathrm{T}.$$\n\n**Test the simplest option, $p = q = r = s = 1$.**\n$$\\left[\\frac{x\\,\\varepsilon\\,E}{t}\\right] = \\frac{\\mathrm{L}\\cdot\\mathrm{M^{-1}L^{-3}T^{4}A^{2}}\\cdot\\mathrm{MLT^{-3}A^{-1}}}{\\mathrm{T}}.$$\n\nCollecting each base dimension in turn:\n\n- **M:** $-1 + 1 = 0$ ✓\n- **L:** $1 - 3 + 1 = -1$ ✓\n- **T:** $4 - 3 - 1 = 0$ ✓\n- **A:** $2 - 1 = 1$ ✓\n\nSo $\\dfrac{x\\varepsilon E}{t}$ has dimensions $\\mathrm{A\\,L^{-1}}$, exactly $[H]$.\n\n*(The quickest cross-check: $\\varepsilon E$ is the electric displacement $D$, with dimensions of charge per area, $\\mathrm{AT\\,L^{-2}}$. Multiplying by $x/t$ — a speed — gives $\\mathrm{A\\,L^{-1}}$ at once.)*\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q28",

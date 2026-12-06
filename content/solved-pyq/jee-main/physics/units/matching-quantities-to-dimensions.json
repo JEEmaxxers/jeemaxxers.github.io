@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.units",
+ "chapterSlug": "units",
+ "chapterFullSlug": "phy-units",
+ "chapterName": "Units, Dimensions & Errors",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.units.matching-quantities-to-dimensions",
+ "subtopicSlug": "matching-quantities-to-dimensions",
+ "subtopicName": "Matching quantities to dimensional formulae",
+ "patterns": [
+  {
+   "id": "match-photoelectric-quantities",
+   "name": "Matching photoelectric quantities to dimensions",
+   "approach_note": "Work from each quantity's defining equation: work function is an energy, stopping potential is a potential difference (so it carries $\\mathrm{A^{-1}}$), threshold frequency is an inverse time, and Planck's constant is energy × time. The current dimension $\\mathrm{A}$ appears in exactly one of them — use that to anchor the match.",
+   "count": 1
+  },
+  {
+   "id": "match-physical-constants",
+   "name": "Matching named physical constants to dimensions",
+   "approach_note": "Each constant comes from one equation: $E=k_BT$, $P=\\sigma AT^4$, $E=h\\nu$, $F=Gm_1m_2/r^2$. Match by the distinctive dimension first — the one with $\\mathrm{K^{-4}}$ can only be Stefan's constant, the one with $\\mathrm{M^{-1}}$ only $G$ — and the rest follows without full derivation.",
+   "count": 1
+  },
+  {
+   "id": "planck-units-from-h-G-c",
+   "name": "Planck units built from h, G and c",
+   "approach_note": "You do not need to derive all four. Check one exponent that separates the options — the powers of $c$ in the length and time combinations differ ($c^3$ versus $c^5$), and the mass unit is the only one with $G$ in the **denominator**. Two checks usually eliminate every wrong option.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.matching-quantities-to-dimensions",
+   "pattern_id": "match-photoelectric-quantities",
+   "format": "single",
+   "question": "Match the **LIST-I** with **LIST-II**\n\n| | List-I | | List-II |\n| --- | --- | --- | --- |\n| A. | Planck's constant | I. | $\\mathrm{M\\,L^2\\,T^{-2}}$ |\n| B. | Stopping potential | II. | $\\mathrm{T^{-1}}$ |\n| C. | Work function | III. | $\\mathrm{M\\,L^2\\,T^{-1}}$ |\n| D. | Threshold frequency | IV. | $\\mathrm{M\\,L^2\\,T^{-3}\\,A^{-1}}$ |\n\nChoose the *correct* answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-I, D-II",
+    "A-I, B-II, C-III, D-IV",
+    "A-IV, B-III, C-I, D-II",
+    "A-I, B-IV, C-III, D-II"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A-III, B-IV, C-I, D-II"
+   },
+   "answer_source": "official",
+   "solution": "**Anchor on the one entry with current.** Only IV contains $\\mathrm{A^{-1}}$, and of the four quantities only the **stopping potential** is an electrical potential:\n$$V = \\frac{\\text{work}}{\\text{charge}} = \\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{AT}} = \\mathrm{ML^2T^{-3}A^{-1}} \\;\\Rightarrow\\; \\mathbf{B\\text{–}IV}.$$\n\n**Threshold frequency** is a frequency:\n$$\\nu_0 = \\mathrm{T^{-1}} \\;\\Rightarrow\\; \\mathbf{D\\text{–}II}.$$\n\n**Work function** is an energy (the minimum energy to free an electron):\n$$\\phi = \\mathrm{ML^2T^{-2}} \\;\\Rightarrow\\; \\mathbf{C\\text{–}I}.$$\n\n**Planck's constant** is energy × time, from $E = h\\nu$:\n$$h = \\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{T^{-1}}} = \\mathrm{ML^2T^{-1}} \\;\\Rightarrow\\; \\mathbf{A\\text{–}III}.$$\n\n**Collecting:** A-III, B-IV, C-I, D-II.\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.matching-quantities-to-dimensions",
+   "pattern_id": "planck-units-from-h-G-c",
+   "format": "single",
+   "question": "Match **List - I** with **List - II**, where $h$ (Planck's constant), $G$ (gravitational constant) and $c$ (speed of light in vacuum) are taken as fundamental units.\n\n| | List - I | | List - II |\n| --- | --- | --- | --- |\n| A. | Meter (L) | I. | $\\sqrt{\\dfrac{hc}{G}}$ |\n| B. | Second (S) | II. | $\\sqrt{\\dfrac{Gh}{c^5}}$ |\n| C. | Kilogram (M) | III. | $\\sqrt{\\dfrac{K^2L^2c^3}{Gh}}$ |\n| D. | Kelvin (K) | IV. | $\\sqrt{\\dfrac{Gh}{c^3}}$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-II, B-IV, C-I, D-III",
+    "A-IV, B-II, C-I, D-III",
+    "A-IV, B-I, C-II, D-III",
+    "A-III, B-I, C-II, D-IV"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "A-IV, B-II, C-I, D-III"
+   },
+   "answer_source": "official",
+   "solution": "**The mass unit is the easy one.** Only one entry has $G$ in the denominator. Check it:\n$$\\left[\\sqrt{\\frac{hc}{G}}\\right] = \\sqrt{\\frac{\\mathrm{(ML^2T^{-1})(LT^{-1})}}{\\mathrm{M^{-1}L^3T^{-2}}}} = \\sqrt{\\mathrm{M^2}} = \\mathrm{M} \\;\\Rightarrow\\; \\mathbf{C\\text{–}I}.$$\n\n**Length versus time: look at the power of $c$.** Both II and IV are $\\sqrt{Gh/c^n}$, differing only in $n$. Since $Gh$ has dimensions\n$$\\mathrm{(M^{-1}L^3T^{-2})(ML^2T^{-1})} = \\mathrm{L^5T^{-3}},$$\nwe get\n$$\\left[\\sqrt{\\frac{Gh}{c^3}}\\right] = \\sqrt{\\frac{\\mathrm{L^5T^{-3}}}{\\mathrm{L^3T^{-3}}}} = \\mathrm{L} \\;\\Rightarrow\\; \\mathbf{A\\text{–}IV},$$\n$$\\left[\\sqrt{\\frac{Gh}{c^5}}\\right] = \\sqrt{\\frac{\\mathrm{L^5T^{-3}}}{\\mathrm{L^5T^{-5}}}} = \\mathrm{T} \\;\\Rightarrow\\; \\mathbf{B\\text{–}II}.$$\n\n**Temperature.** That leaves $\\mathbf{D\\text{–}III}$, the only remaining entry and the only one involving $K$.\n\n**Collecting:** A-IV, B-II, C-I, D-III.\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q27",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.matching-quantities-to-dimensions",
+   "pattern_id": "match-physical-constants",
+   "format": "single",
+   "question": "Match **List - I** with **List - II**.\n\n| | List - I | | List - II |\n| --- | --- | --- | --- |\n| A. | Boltzmann constant | I. | $[\\mathrm{M^{-1}\\,L^3\\,T^{-2}}]$ |\n| B. | Stefan's constant | II. | $[\\mathrm{M\\,L^2\\,T^{-1}}]$ |\n| C. | Planck's constant | III. | $[\\mathrm{M\\,L^2\\,T^{-2}\\,K^{-1}}]$ |\n| D. | Gravitational constant | IV. | $[\\mathrm{M\\,L^0\\,T^{-3}\\,K^{-4}}]$ |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-IV, C-II, D-I",
+    "A-II, B-I, C-IV, D-III"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A-III, B-IV, C-II, D-I"
+   },
+   "answer_source": "official",
+   "solution": "**Match on the distinctive dimension in each row.**\n\n- **IV** carries $\\mathrm{K^{-4}}$. Only Stefan's law, $P/A = \\sigma T^4$, has a fourth power of temperature:\n$$[\\sigma] = \\frac{\\mathrm{MT^{-3}}}{\\mathrm{K^4}} = \\mathrm{M\\,L^0\\,T^{-3}\\,K^{-4}} \\;\\Rightarrow\\; \\mathbf{B\\text{–}IV}.$$\n- **I** carries $\\mathrm{M^{-1}}$ — a negative power of mass points to $G$, from $F = Gm_1m_2/r^2$:\n$$[G] = \\mathrm{M^{-1}L^3T^{-2}} \\;\\Rightarrow\\; \\mathbf{D\\text{–}I}.$$\n- **III** is an energy per kelvin, which is $k_B$ from $E = k_BT$:\n$$[k_B] = \\mathrm{ML^2T^{-2}K^{-1}} \\;\\Rightarrow\\; \\mathbf{A\\text{–}III}.$$\n- **II** is energy × time, which is $h$ from $E = h\\nu$:\n$$[h] = \\mathrm{ML^2T^{-1}} \\;\\Rightarrow\\; \\mathbf{C\\text{–}II}.$$\n\n**Collecting:** A-III, B-IV, C-II, D-I.\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

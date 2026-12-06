@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.units",
+ "chapterSlug": "units",
+ "chapterFullSlug": "phy-units",
+ "chapterName": "Units, Dimensions & Errors",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.units.combinations-and-new-units",
+ "subtopicSlug": "combinations-and-new-units",
+ "subtopicName": "Combinations of quantities and new units",
+ "patterns": [
+  {
+   "id": "which-LCR-combination-has-given-dimensions",
+   "name": "Which combination of L, C and R has the given dimensions",
+   "approach_note": "Memorise the two time constants: $\\sqrt{LC}$ and $L/R$ and $RC$ all have the dimensions of **time**. Any target that is a known quantity divided by a time is then one short step away, with no need to expand $\\mathrm{M,L,T,A}$ powers at all.",
+   "count": 1
+  },
+  {
+   "id": "distance-in-a-new-length-unit",
+   "name": "A distance expressed in a new unit of length",
+   "approach_note": "If the new unit of length is numerically the speed of light, then that unit is the distance light covers in one second. A journey quoted as a light-travel time therefore converts by simply reading the time in seconds — no multiplication by $c$ at all.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q27",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.combinations-and-new-units",
+   "pattern_id": "which-LCR-combination-has-given-dimensions",
+   "format": "single",
+   "question": "$L$, $C$ and $R$ represent the physical quantities inductance, capacitance and resistance respectively. The dimensional formula $\\mathrm{M\\,L^2\\,T^{-4}\\,A^{-2}}$ corresponds to ______.",
+   "options": [
+    "$\\frac{R}{\\sqrt{LC}}$",
+    "$\\frac{R}{LC}$",
+    "$\\frac{C}{\\sqrt{LR}}$",
+    "$\\frac{1}{R}\\sqrt{\\frac{L}{C}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\frac{R}{\\sqrt{LC}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Recall the two building blocks.**\n$$[R] = \\mathrm{M\\,L^2\\,T^{-3}\\,A^{-2}}, \\qquad [LC] = \\mathrm{T^2} \\;\\Rightarrow\\; \\left[\\sqrt{LC}\\right] = \\mathrm{T}.$$\n*(The second is worth memorising: $\\sqrt{LC}$ is the time period scale of an LC oscillator. Explicitly, $[L] = \\mathrm{ML^2T^{-2}A^{-2}}$ and $[C] = \\mathrm{M^{-1}L^{-2}T^{4}A^{2}}$, whose product is $\\mathrm{T^2}$.)*\n\n**Compare with the target.** The required formula is\n$$\\mathrm{M\\,L^2\\,T^{-4}\\,A^{-2}} = \\frac{\\mathrm{M\\,L^2\\,T^{-3}\\,A^{-2}}}{\\mathrm{T}} = \\frac{[R]}{\\left[\\sqrt{LC}\\right]}.$$\n\nSo the combination is $\\dfrac{R}{\\sqrt{LC}}$ — a resistance divided by a time.\n\n*(The others fail quickly: $\\dfrac{R}{LC}$ is a resistance per time **squared**, and the remaining two mix $R$ inside a square root, which cannot produce an integer power of $\\mathrm{A^{-2}}$.)*\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q26",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.combinations-and-new-units",
+   "pattern_id": "distance-in-a-new-length-unit",
+   "format": "single",
+   "question": "A new unit $(\\alpha)$ of length is chosen such that it is equal to the speed of light in vacuum. What is the distance between Venus and Earth in terms of $\\alpha$ units if light takes 6 min 40 s to cover this distance?",
+   "options": [
+    "$200\\,\\alpha$",
+    "$400\\,\\alpha$",
+    "$300\\,\\alpha$",
+    "$500\\,\\alpha$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$400\\,\\alpha$"
+   },
+   "answer_source": "official",
+   "solution": "**What the new unit is.** The unit $\\alpha$ is numerically equal to the speed of light, i.e.\n$$1\\,\\alpha = c \\times (1\\ \\mathrm{s}),$$\nthe distance light travels in one second — a light-second.\n\n**Convert the travel time.**\n$$6\\ \\text{min } 40\\ \\text{s} = 6(60) + 40 = 400\\ \\mathrm{s}.$$\n\n**Read off the distance.** Light travelling for $400\\ \\mathrm{s}$ covers\n$$d = c \\times 400\\ \\mathrm{s} = 400 \\times \\left(c \\times 1\\ \\mathrm{s}\\right) = 400\\,\\alpha.$$\n\nNotice that the numerical value of $c$ never enters — that is the whole point of choosing this unit.\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

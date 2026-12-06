@@ -2014,6 +2014,57 @@
    "approach_note": "An LED glows when the gate driving it outputs 1, so turn the question into a condition on the gate outputs and work *backwards* through the network. When two indicators must glow at once, take the conditions together — usually one of them forces most of the inputs."
   }
  ],
+ "phy.units.combinations-and-new-units": [
+  {
+   "id": "which-LCR-combination-has-given-dimensions",
+   "name": "Which combination of L, C and R has the given dimensions",
+   "approach_note": "Memorise the two time constants: $\\sqrt{LC}$ and $L/R$ and $RC$ all have the dimensions of **time**. Any target that is a known quantity divided by a time is then one short step away, with no need to expand $\\mathrm{M,L,T,A}$ powers at all."
+  },
+  {
+   "id": "distance-in-a-new-length-unit",
+   "name": "A distance expressed in a new unit of length",
+   "approach_note": "If the new unit of length is numerically the speed of light, then that unit is the distance light covers in one second. A journey quoted as a light-travel time therefore converts by simply reading the time in seconds — no multiplication by $c$ at all."
+  }
+ ],
+ "phy.units.dimensional-formulae-and-exponents": [
+  {
+   "id": "dimensions-from-a-physical-meaning",
+   "name": "Dimensions read off from what the expression means",
+   "approach_note": "Rather than substituting the dimensions of each symbol, recognise the expression. $\\tfrac12\\varepsilon_0E^2$ is an energy **density**, so its dimensions are energy divided by volume — three lines instead of fifteen. Only fall back on symbol-by-symbol substitution if the expression has no standard meaning."
+  },
+  {
+   "id": "one-constant-in-terms-of-another",
+   "name": "One constant expressed through another constant",
+   "approach_note": "Write the target as $h^x L^y M^z T^w$, substitute $[h]=\\mathrm{ML^2T^{-1}}$, and match the exponents of M, L and T one at a time. Three equations, three unknowns — and the options usually fix $x$ for you, which turns it into simple bookkeeping."
+  },
+  {
+   "id": "constants-inside-a-functional-form",
+   "name": "Constants hidden inside a functional form",
+   "approach_note": "Anything added to a quantity must share its dimensions, so in $x+B$, $B$ has the dimensions of $x$ immediately. Then make the whole expression match the dimensions of the left-hand side to get the other constant. The question usually asks for a product, so you never need either constant's units in isolation."
+  },
+  {
+   "id": "exponents-from-a-dimensional-equation",
+   "name": "Finding the exponents in a dimensional equation",
+   "approach_note": "With four unknown exponents and only four base dimensions in play (M, L, T, A), the fastest route in a multiple-choice setting is to test the options: substitute each exponent set and check all four dimensions. Deriving from scratch takes four simultaneous equations for the same answer."
+  }
+ ],
+ "phy.units.matching-quantities-to-dimensions": [
+  {
+   "id": "match-photoelectric-quantities",
+   "name": "Matching photoelectric quantities to dimensions",
+   "approach_note": "Work from each quantity's defining equation: work function is an energy, stopping potential is a potential difference (so it carries $\\mathrm{A^{-1}}$), threshold frequency is an inverse time, and Planck's constant is energy × time. The current dimension $\\mathrm{A}$ appears in exactly one of them — use that to anchor the match."
+  },
+  {
+   "id": "match-physical-constants",
+   "name": "Matching named physical constants to dimensions",
+   "approach_note": "Each constant comes from one equation: $E=k_BT$, $P=\\sigma AT^4$, $E=h\\nu$, $F=Gm_1m_2/r^2$. Match by the distinctive dimension first — the one with $\\mathrm{K^{-4}}$ can only be Stefan's constant, the one with $\\mathrm{M^{-1}}$ only $G$ — and the rest follows without full derivation."
+  },
+  {
+   "id": "planck-units-from-h-G-c",
+   "name": "Planck units built from h, G and c",
+   "approach_note": "You do not need to derive all four. Check one exponent that separates the options — the powers of $c$ in the length and time combinations differ ($c^3$ versus $c^5$), and the mass unit is the only one with $G$ in the **denominator**. Two checks usually eliminate every wrong option."
+  }
+ ],
  "phy.wave-optics.fringe-width-and-fringe-shift": [
   {
    "id": "a-medium-changes-the-optical-path",
