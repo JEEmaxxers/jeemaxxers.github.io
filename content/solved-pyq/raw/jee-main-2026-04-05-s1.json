@@ -1049,22 +1049,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "true-false-statements-on-the-laws",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the following statements:\n\nA. Zeroth law of thermodynamics gives concept of temperature\n\nB. First law of thermodynamics gives concept of internal energy\n\nC. In isothermal expansion of ideal gas, $\\Delta Q \\ne \\Delta W$\n\nD. Product of intensive and extensive variables is extensive\n\nE. The ratio of any extensive variable to mass will be an extensive variable\n\nChoose the correct combination of statements from the options given below:",
+   "options": [
+    "C, D and E Only",
+    "A, B and C Only",
+    "A, B and D Only",
+    "B, C and D Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A, B and D Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A — correct.** The zeroth law states that two systems each in thermal equilibrium with a third are in equilibrium with each other. That common property is exactly what temperature is defined to be.\n\n**B — correct.** The first law, $\\Delta Q = \\Delta U + \\Delta W$, asserts that $U$ is a state function; that is what introduces internal energy as a physical quantity.\n\n**C — incorrect.** For an ideal gas the internal energy depends only on temperature, so an isothermal process has $\\Delta U = 0$ and therefore\n$$\\Delta Q = \\Delta W \\quad\\text{exactly.}$$\n\n**D — correct.** An intensive variable is independent of the amount of substance and an extensive one scales with it, so their product scales with the amount — for instance density $\\times$ volume $=$ mass.\n\n**E — incorrect.** Dividing an extensive variable by mass gives a **specific** quantity, which is intensive by construction (specific heat, specific volume, and so on).\n\n**So A, B and D are correct.**\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q34",

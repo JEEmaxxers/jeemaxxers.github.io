@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.thermodynamics",
+ "chapterSlug": "thermodynamics",
+ "chapterFullSlug": "phy-thermodynamics",
+ "chapterName": "Thermodynamics",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+ "subtopicSlug": "first-law-and-heat-capacities",
+ "subtopicName": "First law and molar heat capacities",
+ "patterns": [
+  {
+   "id": "ratio-of-Q-U-W-at-constant-pressure",
+   "name": "Ratio of ΔQ, ΔU and ΔW at constant pressure",
+   "approach_note": "At constant pressure all three are multiples of $nR\\Delta T$: $\\Delta Q = \\tfrac{f+2}{2}$, $\\Delta U = \\tfrac{f}{2}$, $\\Delta W = 1$. Write the ratio with these coefficients and clear the halves — $nR\\Delta T$ cancels, so no numbers are needed at all.",
+   "count": 1
+  },
+  {
+   "id": "internal-energy-change-at-constant-volume",
+   "name": "Internal energy change from Cp and R",
+   "approach_note": "Use $C_V = C_P - R$, but first put both into the **same** units. When $C_P$ is quoted in calories and $R$ in joules, convert $R$ by dividing by 4.18, which conveniently makes $R \\approx 2$ cal/mol·°C — a number worth remembering.",
+   "count": 1
+  },
+  {
+   "id": "true-false-statements-on-the-laws",
+   "name": "True-or-false statements on the laws of thermodynamics",
+   "approach_note": "Test each statement against one concrete case. For an ideal gas isothermal process $\\Delta U = 0$, so $\\Delta Q = \\Delta W$ exactly. And 'extensive divided by mass' is the definition of a **specific** quantity, which is intensive — these two are the usual planted errors.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "ratio-of-Q-U-W-at-constant-pressure",
+   "format": "single",
+   "question": "Heat is supplied to a diatomic gas at constant pressure. Then the ratio of $\\Delta Q : \\Delta U : \\Delta W$ is ______.",
+   "options": [
+    "2 : 3 : 5",
+    "5 : 3 : 2",
+    "2 : 5 : 7",
+    "7 : 5 : 2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "7 : 5 : 2"
+   },
+   "answer_source": "official",
+   "solution": "**Degrees of freedom.** A diatomic gas has $f = 5$, so\n$$C_V = \\frac{5}{2}R, \\qquad C_P = C_V + R = \\frac{7}{2}R.$$\n\n**Write all three quantities at constant pressure.**\n$$\\Delta Q = nC_P\\Delta T = \\frac72\\,nR\\Delta T,$$\n$$\\Delta U = nC_V\\Delta T = \\frac52\\,nR\\Delta T,$$\n$$\\Delta W = P\\Delta V = nR\\Delta T.$$\n\n**Take the ratio.** The common factor $nR\\Delta T$ cancels:\n$$\\Delta Q : \\Delta U : \\Delta W = \\frac72 : \\frac52 : 1 = 7 : 5 : 2.$$\n\n*(Consistency check: $7 = 5 + 2$, as the first law $\\Delta Q = \\Delta U + \\Delta W$ requires.)*\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "internal-energy-change-at-constant-volume",
+   "format": "numerical",
+   "question": "5 moles of unknown gas is heated at constant volume from 10 °C to 20 °C. The molar specific heat of this gas at constant pressure $c_p = 8$ cal/mol·°C and $R = 8.36$ J/mol·°C. The change in the internal energy of the gas is ______ calorie.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 300,
+    "text": "300"
+   },
+   "answer_source": "official",
+   "solution": "**Put $R$ into calories.** With $1\\ \\mathrm{cal} = 4.18\\ \\mathrm{J}$,\n$$R = \\frac{8.36}{4.18} = 2\\ \\mathrm{cal/mol\\cdot{}^\\circ C}.$$\n\n**Mayer's relation.**\n$$c_v = c_p - R = 8 - 2 = 6\\ \\mathrm{cal/mol\\cdot{}^\\circ C}.$$\n\n**Change in internal energy.** $\\Delta U$ depends only on the temperature change, so\n$$\\Delta U = n\\,c_v\\,\\Delta T = 5 \\times 6 \\times (20 - 10) = 300\\ \\mathrm{cal}.$$\n\n*(The process is at constant volume, so here $\\Delta U$ also equals the heat supplied — but the formula $n c_v \\Delta T$ for $\\Delta U$ would hold whatever the path.)*\n\n**Answer: 300.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q33",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "true-false-statements-on-the-laws",
+   "format": "single",
+   "question": "Consider the following statements:\n\nA. Zeroth law of thermodynamics gives concept of temperature\n\nB. First law of thermodynamics gives concept of internal energy\n\nC. In isothermal expansion of ideal gas, $\\Delta Q \\ne \\Delta W$\n\nD. Product of intensive and extensive variables is extensive\n\nE. The ratio of any extensive variable to mass will be an extensive variable\n\nChoose the correct combination of statements from the options given below:",
+   "options": [
+    "C, D and E Only",
+    "A, B and C Only",
+    "A, B and D Only",
+    "B, C and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A, B and D Only"
+   },
+   "answer_source": "official",
+   "solution": "**A — correct.** The zeroth law states that two systems each in thermal equilibrium with a third are in equilibrium with each other. That common property is exactly what temperature is defined to be.\n\n**B — correct.** The first law, $\\Delta Q = \\Delta U + \\Delta W$, asserts that $U$ is a state function; that is what introduces internal energy as a physical quantity.\n\n**C — incorrect.** For an ideal gas the internal energy depends only on temperature, so an isothermal process has $\\Delta U = 0$ and therefore\n$$\\Delta Q = \\Delta W \\quad\\text{exactly.}$$\n\n**D — correct.** An intensive variable is independent of the amount of substance and an extensive one scales with it, so their product scales with the amount — for instance density $\\times$ volume $=$ mass.\n\n**E — incorrect.** Dividing an extensive variable by mass gives a **specific** quantity, which is intensive by construction (specific heat, specific volume, and so on).\n\n**So A, B and D are correct.**\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

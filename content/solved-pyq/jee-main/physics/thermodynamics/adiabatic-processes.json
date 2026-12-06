@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.thermodynamics",
+ "chapterSlug": "thermodynamics",
+ "chapterFullSlug": "phy-thermodynamics",
+ "chapterName": "Thermodynamics",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.thermodynamics.adiabatic-processes",
+ "subtopicSlug": "adiabatic-processes",
+ "subtopicName": "Adiabatic processes",
+ "patterns": [
+  {
+   "id": "adiabatic-work-from-pressure-ratio",
+   "name": "Adiabatic work from a pressure ratio",
+   "approach_note": "Get $\\gamma = C_P/C_V$ first, then $V_2 = V_1\\left(P_1/P_2\\right)^{1/\\gamma}$, and finally $W = \\dfrac{P_1V_1 - P_2V_2}{\\gamma-1}$. Keeping everything as $PV$ products avoids ever needing $n$ or $T$ — and watch the units, since 1 bar is $10^5$ Pa.",
+   "count": 1
+  },
+  {
+   "id": "adiabatic-compression-of-one-compartment",
+   "name": "One compartment compressed adiabatically by a piston",
+   "approach_note": "Heat the left side however you like — the **right** side is still insulated and its piston is adiabatic, so $PV^\\gamma$ is conserved on that side alone. The piston also makes both pressures equal at every instant, which is the only link you need between the two compartments.",
+   "count": 1
+  },
+  {
+   "id": "internal-energy-change-in-adiabatic-expansion",
+   "name": "Internal energy change in an adiabatic expansion",
+   "approach_note": "Use $TV^{\\gamma-1} = $ constant to get the temperature ratio, then $U = \\tfrac{f}{2}nRT = \\tfrac{f}{2}PV$ at each end. Expansion means the gas does work with no heat in, so $\\Delta U$ must come out **negative** — a sign check that catches most slips.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "adiabatic-work-from-pressure-ratio",
+   "format": "numerical",
+   "question": "A vessel contains 0.15 m$^3$ of a gas at pressure 8 bar and temperature 140 °C with $c_p = 3R$ and $c_v = 2R$. It is expanded adiabatically till pressure falls to 1 bar. The work done during this process is ______ kJ. ($R$ is gas constant)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 120,
+    "text": "120"
+   },
+   "answer_source": "official",
+   "solution": "**Find $\\gamma$.**\n$$\\gamma = \\frac{c_p}{c_v} = \\frac{3R}{2R} = 1.5 = \\frac32.$$\n\n**Find the final volume** from $PV^\\gamma = $ constant:\n$$V_2 = V_1\\left(\\frac{P_1}{P_2}\\right)^{1/\\gamma} = 0.15 \\times 8^{\\,2/3} = 0.15 \\times 4 = 0.6\\ \\mathrm{m^3}.$$\n\n**Convert the pressures.** $1\\ \\mathrm{bar} = 10^5\\ \\mathrm{Pa}$, so $P_1 = 8 \\times 10^5\\ \\mathrm{Pa}$ and $P_2 = 10^5\\ \\mathrm{Pa}$, giving\n$$P_1V_1 = 8\\times10^5 \\times 0.15 = 1.2\\times10^5\\ \\mathrm{J}, \\qquad P_2V_2 = 10^5 \\times 0.6 = 0.6\\times10^5\\ \\mathrm{J}.$$\n\n**Adiabatic work.**\n$$W = \\frac{P_1V_1 - P_2V_2}{\\gamma - 1} = \\frac{\\left(1.2 - 0.6\\right)\\times10^5}{0.5} = \\frac{0.6\\times10^5}{0.5} = 1.2\\times10^5\\ \\mathrm{J}.$$\n\n$$W = 120\\ \\mathrm{kJ}.$$\n\n*(The temperature 140 °C is not needed — the $PV$ products carry all the information.)*\n\n**Answer: 120.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q30",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "adiabatic-compression-of-one-compartment",
+   "format": "single",
+   "question": "A cylinder with adiabatic walls is closed at both ends and is divided into two compartments by a frictionless adiabatic piston. Ideal gas is filled in both (left and right) the compartments at same $P$, $V$, $T$. Heating is started from left side until pressure changes to $\\dfrac{27P}{8}$. If initial volume of each compartment was 9 litres then the final volume in right-hand side compartment is ______ litres. (for this ideal gas $C_P/C_V = 1.5$)",
+   "options": [
+    "3",
+    "4",
+    "14",
+    "9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Why the right side is adiabatic.** Its outer wall is adiabatic and so is the piston, so no heat crosses into the right compartment no matter what is done on the left. It is simply compressed adiabatically.\n\n**The piston equalises the pressures.** Being frictionless and massless in effect, it can only rest where the pressures match, so the right compartment also ends at $\\dfrac{27P}{8}$.\n\n**Apply $PV^\\gamma$ = constant on the right, with $\\gamma = 1.5 = \\tfrac32$.**\n$$P\\left(9\\right)^{3/2} = \\frac{27P}{8}\\,V_R^{\\,3/2}$$\n$$V_R^{\\,3/2} = 9^{3/2} \\times \\frac{8}{27} = 27 \\times \\frac{8}{27} = 8$$\n$$V_R = 8^{2/3} = 4\\ \\text{litres}.$$\n\n*(Sanity check: the right side was compressed from 9 L to 4 L, so the left side expanded from 9 L to 14 L — the total 18 L is fixed by the closed cylinder.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "internal-energy-change-in-adiabatic-expansion",
+   "format": "single",
+   "question": "Initial pressure and volume of a monoatomic ideal gas are $P$ and $V$. The change in internal energy of this gas in adiabatic expansion to volume $V_{\\text{final}} = 27V$ is ______ J.",
+   "options": [
+    "$-2PV\\left(3\\sqrt3 - 1\\right)$",
+    "$\\frac43 PV$",
+    "$-\\frac43 PV$",
+    "$\\frac34 PV$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-\\frac43 PV$"
+   },
+   "answer_source": "official",
+   "solution": "**Temperature ratio.** For a monoatomic gas $\\gamma = \\tfrac53$, and $TV^{\\gamma-1}$ is constant:\n$$\\frac{T_2}{T_1} = \\left(\\frac{V_1}{V_2}\\right)^{\\gamma-1} = \\left(\\frac{1}{27}\\right)^{2/3} = \\frac{1}{9}.$$\n\n**Internal energies.** With $U = \\tfrac32 nRT = \\tfrac32 PV$ at the initial state,\n$$U_1 = \\frac32 PV, \\qquad U_2 = \\frac32 nRT_2 = \\frac{1}{9}\\left(\\frac32 PV\\right) = \\frac{PV}{6}.$$\n\n**Change.**\n$$\\Delta U = U_2 - U_1 = \\frac{PV}{6} - \\frac{9PV}{6} = -\\frac{8PV}{6} = -\\frac43 PV.$$\n\n*(The sign is the check: the gas expands adiabatically, so it does work with no heat supplied and its internal energy must fall.)*\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -2060,6 +2060,52 @@
    "approach_note": "An LED glows when the gate driving it outputs 1, so turn the question into a condition on the gate outputs and work *backwards* through the network. When two indicators must glow at once, take the conditions together — usually one of them forces most of the inputs."
   }
  ],
+ "phy.thermodynamics.adiabatic-processes": [
+  {
+   "id": "adiabatic-work-from-pressure-ratio",
+   "name": "Adiabatic work from a pressure ratio",
+   "approach_note": "Get $\\gamma = C_P/C_V$ first, then $V_2 = V_1\\left(P_1/P_2\\right)^{1/\\gamma}$, and finally $W = \\dfrac{P_1V_1 - P_2V_2}{\\gamma-1}$. Keeping everything as $PV$ products avoids ever needing $n$ or $T$ — and watch the units, since 1 bar is $10^5$ Pa."
+  },
+  {
+   "id": "adiabatic-compression-of-one-compartment",
+   "name": "One compartment compressed adiabatically by a piston",
+   "approach_note": "Heat the left side however you like — the **right** side is still insulated and its piston is adiabatic, so $PV^\\gamma$ is conserved on that side alone. The piston also makes both pressures equal at every instant, which is the only link you need between the two compartments."
+  },
+  {
+   "id": "internal-energy-change-in-adiabatic-expansion",
+   "name": "Internal energy change in an adiabatic expansion",
+   "approach_note": "Use $TV^{\\gamma-1} = $ constant to get the temperature ratio, then $U = \\tfrac{f}{2}nRT = \\tfrac{f}{2}PV$ at each end. Expansion means the gas does work with no heat in, so $\\Delta U$ must come out **negative** — a sign check that catches most slips."
+  }
+ ],
+ "phy.thermodynamics.first-law-and-heat-capacities": [
+  {
+   "id": "ratio-of-Q-U-W-at-constant-pressure",
+   "name": "Ratio of ΔQ, ΔU and ΔW at constant pressure",
+   "approach_note": "At constant pressure all three are multiples of $nR\\Delta T$: $\\Delta Q = \\tfrac{f+2}{2}$, $\\Delta U = \\tfrac{f}{2}$, $\\Delta W = 1$. Write the ratio with these coefficients and clear the halves — $nR\\Delta T$ cancels, so no numbers are needed at all."
+  },
+  {
+   "id": "internal-energy-change-at-constant-volume",
+   "name": "Internal energy change from Cp and R",
+   "approach_note": "Use $C_V = C_P - R$, but first put both into the **same** units. When $C_P$ is quoted in calories and $R$ in joules, convert $R$ by dividing by 4.18, which conveniently makes $R \\approx 2$ cal/mol·°C — a number worth remembering."
+  },
+  {
+   "id": "true-false-statements-on-the-laws",
+   "name": "True-or-false statements on the laws of thermodynamics",
+   "approach_note": "Test each statement against one concrete case. For an ideal gas isothermal process $\\Delta U = 0$, so $\\Delta Q = \\Delta W$ exactly. And 'extensive divided by mass' is the definition of a **specific** quantity, which is intensive — these two are the usual planted errors."
+  }
+ ],
+ "phy.thermodynamics.work-and-special-processes": [
+  {
+   "id": "work-from-the-bulk-modulus",
+   "name": "Work from the bulk modulus of a gas",
+   "approach_note": "For an isothermal ideal gas the bulk modulus equals the pressure, $B = P$. So a quoted bulk modulus hands you the pressure directly, and the work follows as $P\\,|\\Delta V|$ with the volume change read off from the compression ratio."
+  },
+  {
+   "id": "temperature-from-a-given-P-V-relation",
+   "name": "Temperature from a prescribed P–V relation",
+   "approach_note": "Substitute each sample's volume into the given $P(V)$ to get its pressure, then read the temperature from $PV = nRT$. The algebra is short; the care is all in keeping the two samples' volumes straight."
+  }
+ ],
  "phy.units.combinations-and-new-units": [
   {
    "id": "which-LCR-combination-has-given-dimensions",

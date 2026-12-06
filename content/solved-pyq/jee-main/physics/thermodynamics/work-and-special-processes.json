@@ -1,0 +1,99 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.thermodynamics",
+ "chapterSlug": "thermodynamics",
+ "chapterFullSlug": "phy-thermodynamics",
+ "chapterName": "Thermodynamics",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.thermodynamics.work-and-special-processes",
+ "subtopicSlug": "work-and-special-processes",
+ "subtopicName": "Work and other processes",
+ "patterns": [
+  {
+   "id": "work-from-the-bulk-modulus",
+   "name": "Work from the bulk modulus of a gas",
+   "approach_note": "For an isothermal ideal gas the bulk modulus equals the pressure, $B = P$. So a quoted bulk modulus hands you the pressure directly, and the work follows as $P\\,|\\Delta V|$ with the volume change read off from the compression ratio.",
+   "count": 1
+  },
+  {
+   "id": "temperature-from-a-given-P-V-relation",
+   "name": "Temperature from a prescribed P–V relation",
+   "approach_note": "Substitute each sample's volume into the given $P(V)$ to get its pressure, then read the temperature from $PV = nRT$. The algebra is short; the care is all in keeping the two samples' volumes straight.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q36",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.work-and-special-processes",
+   "pattern_id": "temperature-from-a-given-P-V-relation",
+   "format": "single",
+   "question": "An ideal gas undergoes a process maintaining relation between pressure $(P)$ and volume $(V)$ as $P = P_0\\left[1 + \\left(\\dfrac{V_0}{V}\\right)^2\\right]^{-1}$, where $P_0$ and $V_0$ are constants. If two samples $A$ and $B$ (two moles each) with initial volumes $V_0$ and $3V_0$ respectively undergo above mentioned process and attain same pressure, then the difference at the temperatures of these samples, $T_B - T_A$ is ______. ($R$ = gas constant)",
+   "options": [
+    "$\\frac{9P_0V_0}{8R}$",
+    "$\\frac{11P_0V_0}{10R}$",
+    "$\\frac{7P_0V_0}{6R}$",
+    "$\\frac{13P_0V_0}{11R}$"
+   ],
+   "answer": {
+    "kind": "bonus",
+    "text": "Bonus — marks awarded to all candidates"
+   },
+   "answer_source": "official",
+   "solution": "**Pressure of each sample at its stated volume.**\n\nSample $A$ at $V = V_0$:\n$$P_A = \\frac{P_0}{1 + 1} = \\frac{P_0}{2}.$$\n\nSample $B$ at $V = 3V_0$:\n$$P_B = \\frac{P_0}{1 + \\left(\\tfrac13\\right)^2} = \\frac{P_0}{1 + \\tfrac19} = \\frac{9P_0}{10}.$$\n\n**Temperatures from $PV = nRT$ with $n = 2$.**\n$$T_A = \\frac{P_AV_0}{2R} = \\frac{P_0V_0}{4R},$$\n$$T_B = \\frac{P_B\\left(3V_0\\right)}{2R} = \\frac{1}{2R}\\cdot\\frac{9P_0}{10}\\cdot 3V_0 = \\frac{27P_0V_0}{20R}.$$\n\n**Difference.**\n$$T_B - T_A = \\frac{27P_0V_0}{20R} - \\frac{5P_0V_0}{20R} = \\frac{22P_0V_0}{20R} = \\frac{11P_0V_0}{10R}.$$\n\nThat is option 2 — but see the note above: the question was dropped, because its \"attain same pressure\" clause cannot hold alongside the process relation it gives.",
+   "svg": null,
+   "status": "published",
+   "notes": "Marked **bonus** in the official NTA key. The relation $P = P_0\\left[1+(V_0/V)^2\\right]^{-1}$ fixes the pressure from the volume alone, so two samples at different volumes cannot \"attain same pressure\" while both obey it — the condition in the question contradicts the process it prescribes. Taking the only self-consistent reading, that each sample is simply at its own stated volume on this curve, gives $\\frac{11P_0V_0}{10R}$, which is option 2; the working below shows that route."
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q50",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.work-and-special-processes",
+   "pattern_id": "work-from-the-bulk-modulus",
+   "format": "numerical",
+   "question": "A certain gas is isothermally compressed to $\\left(\\dfrac13\\right)^{\\text{rd}}$ of its initial volume ($V_0 = 3$ litre) by applying required pressure. If the bulk modulus of the gas is $3 \\times 10^5$ N/m$^2$, the magnitude of work done on the gas is ______ J.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 600,
+    "text": "600"
+   },
+   "answer_source": "official",
+   "solution": "**Read the pressure from the bulk modulus.** For an isothermal ideal gas, $PV = $ constant gives\n$$B = -V\\frac{dP}{dV} = P,$$\nso the quoted bulk modulus **is** the pressure:\n$$P = 3 \\times 10^5\\ \\mathrm{N/m^2}.$$\n\n**Volume change.** The gas is compressed to one third of $V_0 = 3\\ \\mathrm{L} = 3\\times10^{-3}\\ \\mathrm{m^3}$:\n$$V_f = 1\\times10^{-3}\\ \\mathrm{m^3}, \\qquad |\\Delta V| = 2\\times10^{-3}\\ \\mathrm{m^3}.$$\n\n**Work done on the gas.**\n$$|W| = P\\,|\\Delta V| = 3\\times10^5 \\times 2\\times10^{-3} = 600\\ \\mathrm{J}.$$\n\n*(The paper evaluates the work with the pressure held at that single value over the whole compression — that is the reading its answer takes. Integrating $P\\,dV$ along a true isotherm instead would give $P_0V_0\\ln 3 \\approx 989$ J.)*\n\n**Answer: 600.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

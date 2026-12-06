@@ -1060,22 +1060,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "ratio-of-Q-U-W-at-constant-pressure",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Heat is supplied to a diatomic gas at constant pressure. Then the ratio of $\\Delta Q : \\Delta U : \\Delta W$ is ______.",
+   "options": [
+    "2 : 3 : 5",
+    "5 : 3 : 2",
+    "2 : 5 : 7",
+    "7 : 5 : 2"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "7 : 5 : 2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Degrees of freedom.** A diatomic gas has $f = 5$, so\n$$C_V = \\frac{5}{2}R, \\qquad C_P = C_V + R = \\frac{7}{2}R.$$\n\n**Write all three quantities at constant pressure.**\n$$\\Delta Q = nC_P\\Delta T = \\frac72\\,nR\\Delta T,$$\n$$\\Delta U = nC_V\\Delta T = \\frac52\\,nR\\Delta T,$$\n$$\\Delta W = P\\Delta V = nR\\Delta T.$$\n\n**Take the ratio.** The common factor $nR\\Delta T$ cancels:\n$$\\Delta Q : \\Delta U : \\Delta W = \\frac72 : \\frac52 : 1 = 7 : 5 : 2.$$\n\n*(Consistency check: $7 = 5 + 2$, as the first law $\\Delta Q = \\Delta U + \\Delta W$ requires.)*\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q34",
@@ -1517,11 +1522,11 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "adiabatic-work-from-pressure-ratio",
    "format": "numerical",
-   "question": "",
+   "question": "A vessel contains 0.15 m$^3$ of a gas at pressure 8 bar and temperature 140 °C with $c_p = 3R$ and $c_v = 2R$. It is expanded adiabatically till pressure falls to 1 bar. The work done during this process is ______ kJ. ($R$ is gas constant)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1529,10 +1534,10 @@
     "text": "120"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find $\\gamma$.**\n$$\\gamma = \\frac{c_p}{c_v} = \\frac{3R}{2R} = 1.5 = \\frac32.$$\n\n**Find the final volume** from $PV^\\gamma = $ constant:\n$$V_2 = V_1\\left(\\frac{P_1}{P_2}\\right)^{1/\\gamma} = 0.15 \\times 8^{\\,2/3} = 0.15 \\times 4 = 0.6\\ \\mathrm{m^3}.$$\n\n**Convert the pressures.** $1\\ \\mathrm{bar} = 10^5\\ \\mathrm{Pa}$, so $P_1 = 8 \\times 10^5\\ \\mathrm{Pa}$ and $P_2 = 10^5\\ \\mathrm{Pa}$, giving\n$$P_1V_1 = 8\\times10^5 \\times 0.15 = 1.2\\times10^5\\ \\mathrm{J}, \\qquad P_2V_2 = 10^5 \\times 0.6 = 0.6\\times10^5\\ \\mathrm{J}.$$\n\n**Adiabatic work.**\n$$W = \\frac{P_1V_1 - P_2V_2}{\\gamma - 1} = \\frac{\\left(1.2 - 0.6\\right)\\times10^5}{0.5} = \\frac{0.6\\times10^5}{0.5} = 1.2\\times10^5\\ \\mathrm{J}.$$\n\n$$W = 120\\ \\mathrm{kJ}.$$\n\n*(The temperature 140 °C is not needed — the $PV$ products carry all the information.)*\n\n**Answer: 120.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q48",

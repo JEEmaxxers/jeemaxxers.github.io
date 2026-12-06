@@ -1138,22 +1138,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "ratio-of-Q-U-W-at-constant-pressure",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "One mole of diatomic gas having rotational modes only is kept in a cylinder with a piston system. The cross-section area of the cylinder is 4 cm$^2$. The gas is heated slowly to raise the temperature by 1.2 °C during which the piston moves by 25 mm. The amount of heat supplied to the gas is ______ J. (Atmospheric pressure = 100 kPa, $R = 8.3$ J/mol·K) (Neglect mass of the piston)",
+   "options": [
+    "24.8",
+    "25",
+    "15.04",
+    "29.98"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "24.8"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Internal energy.** \"Rotational modes only\" means the molecule is rigid — translation plus rotation, $f = 5$ — so $C_V = \\tfrac52 R$ and\n$$\\Delta U = nC_V\\Delta T = 1 \\times \\frac52 (8.3)(1.2) = 24.9\\ \\mathrm{J}.$$\n\n**Work done by the gas.** The piston is massless, so the gas pushes against atmospheric pressure alone:\n$$\\Delta V = A\\,x = \\left(4\\times10^{-4}\\right)\\left(25\\times10^{-3}\\right) = 10^{-5}\\ \\mathrm{m^3},$$\n$$W = P\\,\\Delta V = 10^{5} \\times 10^{-5} = 1\\ \\mathrm{J}.$$\n\n**First law.**\n$$Q = \\Delta U + W = 24.9 + 1 = 25.9\\ \\mathrm{J}.$$",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "Held: our derivation disagrees with the official key. A rigid diatomic gas has C_v = (5/2)R, so for one mole with a 1.2 K rise, dU = 2.5 x 8.3 x 1.2 = 24.9 J; the piston sweeps 4 cm^2 x 25 mm = 10^-5 m^3 against 100 kPa, so W = 1 J and Q = 25.9 J. No option matches: option 2 is 25 and the official key selects option 1, 24.8 (which is close to our dU alone). The question may also be internally inconsistent, since a constant-pressure rise of 1.2 K in one mole requires PdV = R x 1.2 = 9.96 J, ten times the 1 J the stated piston travel gives. Not published pending a re-check."
   },
   {
    "id": "jee-main-2026-04-08-s2-q36",
@@ -1167,22 +1172,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "internal-energy-change-in-adiabatic-expansion",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Initial pressure and volume of a monoatomic ideal gas are $P$ and $V$. The change in internal energy of this gas in adiabatic expansion to volume $V_{\\text{final}} = 27V$ is ______ J.",
+   "options": [
+    "$-2PV\\left(3\\sqrt3 - 1\\right)$",
+    "$\\frac43 PV$",
+    "$-\\frac43 PV$",
+    "$\\frac34 PV$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$-\\frac43 PV$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Temperature ratio.** For a monoatomic gas $\\gamma = \\tfrac53$, and $TV^{\\gamma-1}$ is constant:\n$$\\frac{T_2}{T_1} = \\left(\\frac{V_1}{V_2}\\right)^{\\gamma-1} = \\left(\\frac{1}{27}\\right)^{2/3} = \\frac{1}{9}.$$\n\n**Internal energies.** With $U = \\tfrac32 nRT = \\tfrac32 PV$ at the initial state,\n$$U_1 = \\frac32 PV, \\qquad U_2 = \\frac32 nRT_2 = \\frac{1}{9}\\left(\\frac32 PV\\right) = \\frac{PV}{6}.$$\n\n**Change.**\n$$\\Delta U = U_2 - U_1 = \\frac{PV}{6} - \\frac{9PV}{6} = -\\frac{8PV}{6} = -\\frac43 PV.$$\n\n*(The sign is the check: the gas expands adiabatically, so it does work with no heat supplied and its internal energy must fall.)*\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q37",

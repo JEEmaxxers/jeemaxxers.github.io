@@ -1152,21 +1152,26 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.work-and-special-processes",
+   "pattern_id": "temperature-from-a-given-P-V-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An ideal gas undergoes a process maintaining relation between pressure $(P)$ and volume $(V)$ as $P = P_0\\left[1 + \\left(\\dfrac{V_0}{V}\\right)^2\\right]^{-1}$, where $P_0$ and $V_0$ are constants. If two samples $A$ and $B$ (two moles each) with initial volumes $V_0$ and $3V_0$ respectively undergo above mentioned process and attain same pressure, then the difference at the temperatures of these samples, $T_B - T_A$ is ______. ($R$ = gas constant)",
+   "options": [
+    "$\\frac{9P_0V_0}{8R}$",
+    "$\\frac{11P_0V_0}{10R}$",
+    "$\\frac{7P_0V_0}{6R}$",
+    "$\\frac{13P_0V_0}{11R}$"
+   ],
    "answer": {
     "kind": "bonus",
-    "text": "Dropped / bonus"
+    "text": "Bonus — marks awarded to all candidates"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Pressure of each sample at its stated volume.**\n\nSample $A$ at $V = V_0$:\n$$P_A = \\frac{P_0}{1 + 1} = \\frac{P_0}{2}.$$\n\nSample $B$ at $V = 3V_0$:\n$$P_B = \\frac{P_0}{1 + \\left(\\tfrac13\\right)^2} = \\frac{P_0}{1 + \\tfrac19} = \\frac{9P_0}{10}.$$\n\n**Temperatures from $PV = nRT$ with $n = 2$.**\n$$T_A = \\frac{P_AV_0}{2R} = \\frac{P_0V_0}{4R},$$\n$$T_B = \\frac{P_B\\left(3V_0\\right)}{2R} = \\frac{1}{2R}\\cdot\\frac{9P_0}{10}\\cdot 3V_0 = \\frac{27P_0V_0}{20R}.$$\n\n**Difference.**\n$$T_B - T_A = \\frac{27P_0V_0}{20R} - \\frac{5P_0V_0}{20R} = \\frac{22P_0V_0}{20R} = \\frac{11P_0V_0}{10R}.$$\n\nThat is option 2 — but see the note above: the question was dropped, because its \"attain same pressure\" clause cannot hold alongside the process relation it gives.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Marked **bonus** in the official NTA key. The relation $P = P_0\\left[1+(V_0/V)^2\\right]^{-1}$ fixes the pressure from the volume alone, so two samples at different volumes cannot \"attain same pressure\" while both obey it — the condition in the question contradicts the process it prescribes. Taking the only self-consistent reading, that each sample is simply at its own stated volume on this curve, gives $\\frac{11P_0V_0}{10R}$, which is option 2; the working below shows that route."
   },
   {
    "id": "jee-main-2026-04-04-s1-q37",

@@ -1583,11 +1583,11 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.work-and-special-processes",
+   "pattern_id": "work-from-the-bulk-modulus",
    "format": "numerical",
-   "question": "",
+   "question": "A certain gas is isothermally compressed to $\\left(\\dfrac13\\right)^{\\text{rd}}$ of its initial volume ($V_0 = 3$ litre) by applying required pressure. If the bulk modulus of the gas is $3 \\times 10^5$ N/m$^2$, the magnitude of work done on the gas is ______ J.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1595,10 +1595,10 @@
     "text": "600"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the pressure from the bulk modulus.** For an isothermal ideal gas, $PV = $ constant gives\n$$B = -V\\frac{dP}{dV} = P,$$\nso the quoted bulk modulus **is** the pressure:\n$$P = 3 \\times 10^5\\ \\mathrm{N/m^2}.$$\n\n**Volume change.** The gas is compressed to one third of $V_0 = 3\\ \\mathrm{L} = 3\\times10^{-3}\\ \\mathrm{m^3}$:\n$$V_f = 1\\times10^{-3}\\ \\mathrm{m^3}, \\qquad |\\Delta V| = 2\\times10^{-3}\\ \\mathrm{m^3}.$$\n\n**Work done on the gas.**\n$$|W| = P\\,|\\Delta V| = 3\\times10^5 \\times 2\\times10^{-3} = 600\\ \\mathrm{J}.$$\n\n*(The paper evaluates the work with the pressure held at that single value over the whole compression — that is the reading its answer takes. Integrating $P\\,dV$ along a true isotherm instead would give $P_0V_0\\ln 3 \\approx 989$ J.)*\n\n**Answer: 600.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q51",

@@ -968,22 +968,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "adiabatic-compression-of-one-compartment",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A cylinder with adiabatic walls is closed at both ends and is divided into two compartments by a frictionless adiabatic piston. Ideal gas is filled in both (left and right) the compartments at same $P$, $V$, $T$. Heating is started from left side until pressure changes to $\\dfrac{27P}{8}$. If initial volume of each compartment was 9 litres then the final volume in right-hand side compartment is ______ litres. (for this ideal gas $C_P/C_V = 1.5$)",
+   "options": [
+    "3",
+    "4",
+    "14",
+    "9"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Why the right side is adiabatic.** Its outer wall is adiabatic and so is the piston, so no heat crosses into the right compartment no matter what is done on the left. It is simply compressed adiabatically.\n\n**The piston equalises the pressures.** Being frictionless and massless in effect, it can only rest where the pressures match, so the right compartment also ends at $\\dfrac{27P}{8}$.\n\n**Apply $PV^\\gamma$ = constant on the right, with $\\gamma = 1.5 = \\tfrac32$.**\n$$P\\left(9\\right)^{3/2} = \\frac{27P}{8}\\,V_R^{\\,3/2}$$\n$$V_R^{\\,3/2} = 9^{3/2} \\times \\frac{8}{27} = 27 \\times \\frac{8}{27} = 8$$\n$$V_R = 8^{2/3} = 4\\ \\text{litres}.$$\n\n*(Sanity check: the right side was compressed from 9 L to 4 L, so the left side expanded from 9 L to 14 L — the total 18 L is fixed by the closed cylinder.)*\n\n**Answer: option 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q31",

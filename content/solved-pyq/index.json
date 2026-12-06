@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 503,
+   "count": 511,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 127,
+     "count": 135,
      "units": [
       {
        "name": "General & Mechanics",
@@ -402,6 +402,84 @@
             {
              "id": "energy-stored-in-a-stretched-wire",
              "name": "Energy stored in a stretched wire",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Thermal Physics",
+       "chapters": [
+        {
+         "id": "phy.thermodynamics",
+         "slug": "thermodynamics",
+         "fullSlug": "phy-thermodynamics",
+         "name": "Thermodynamics",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "phy.thermodynamics.adiabatic-processes",
+           "slug": "adiabatic-processes",
+           "name": "Adiabatic processes",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "adiabatic-work-from-pressure-ratio",
+             "name": "Adiabatic work from a pressure ratio",
+             "count": 1
+            },
+            {
+             "id": "adiabatic-compression-of-one-compartment",
+             "name": "One compartment compressed adiabatically by a piston",
+             "count": 1
+            },
+            {
+             "id": "internal-energy-change-in-adiabatic-expansion",
+             "name": "Internal energy change in an adiabatic expansion",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.thermodynamics.first-law-and-heat-capacities",
+           "slug": "first-law-and-heat-capacities",
+           "name": "First law and molar heat capacities",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "ratio-of-Q-U-W-at-constant-pressure",
+             "name": "Ratio of ΔQ, ΔU and ΔW at constant pressure",
+             "count": 1
+            },
+            {
+             "id": "internal-energy-change-at-constant-volume",
+             "name": "Internal energy change from Cp and R",
+             "count": 1
+            },
+            {
+             "id": "true-false-statements-on-the-laws",
+             "name": "True-or-false statements on the laws of thermodynamics",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.thermodynamics.work-and-special-processes",
+           "slug": "work-and-special-processes",
+           "name": "Work and other processes",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "work-from-the-bulk-modulus",
+             "name": "Work from the bulk modulus of a gas",
+             "count": 1
+            },
+            {
+             "id": "temperature-from-a-given-P-V-relation",
+             "name": "Temperature from a prescribed P–V relation",
              "count": 1
             }
            ]
@@ -3606,10 +3684,10 @@
   }
  },
  "totals": {
-  "published": 503,
-  "held": 3,
-  "notTranscribed": 169,
-  "subtopics": 161,
-  "patterns": 367
+  "published": 511,
+  "held": 4,
+  "notTranscribed": 160,
+  "subtopics": 164,
+  "patterns": 375
  }
 }

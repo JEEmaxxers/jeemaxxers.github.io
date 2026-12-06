@@ -1520,11 +1520,11 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.first-law-and-heat-capacities",
+   "pattern_id": "internal-energy-change-at-constant-volume",
    "format": "numerical",
-   "question": "",
+   "question": "5 moles of unknown gas is heated at constant volume from 10 °C to 20 °C. The molar specific heat of this gas at constant pressure $c_p = 8$ cal/mol·°C and $R = 8.36$ J/mol·°C. The change in the internal energy of the gas is ______ calorie.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1532,10 +1532,10 @@
     "text": "300"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Put $R$ into calories.** With $1\\ \\mathrm{cal} = 4.18\\ \\mathrm{J}$,\n$$R = \\frac{8.36}{4.18} = 2\\ \\mathrm{cal/mol\\cdot{}^\\circ C}.$$\n\n**Mayer's relation.**\n$$c_v = c_p - R = 8 - 2 = 6\\ \\mathrm{cal/mol\\cdot{}^\\circ C}.$$\n\n**Change in internal energy.** $\\Delta U$ depends only on the temperature change, so\n$$\\Delta U = n\\,c_v\\,\\Delta T = 5 \\times 6 \\times (20 - 10) = 300\\ \\mathrm{cal}.$$\n\n*(The process is at constant volume, so here $\\Delta U$ also equals the heat supplied — but the formula $n c_v \\Delta T$ for $\\Delta U$ would hold whatever the path.)*\n\n**Answer: 300.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q49",
