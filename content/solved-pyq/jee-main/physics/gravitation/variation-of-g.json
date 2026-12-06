@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.gravitation",
+ "chapterSlug": "gravitation",
+ "chapterFullSlug": "phy-gravitation",
+ "chapterName": "Gravitation",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.gravitation.variation-of-g",
+ "subtopicSlug": "variation-of-g",
+ "subtopicName": "How g varies with height and depth",
+ "patterns": [
+  {
+   "id": "height-for-a-given-fraction-of-g",
+   "name": "Height at which g falls to a given fraction",
+   "approach_note": "Above the surface $g$ follows the exact inverse-square law $g' = gR^2/(R+h)^2$ - no approximation is allowed here, because the height is comparable to $R$. Set the ratio equal to the given fraction, take the square root, and solve for $h$.",
+   "count": 1
+  },
+  {
+   "id": "combined-depth-and-height-change-in-g",
+   "name": "Change in g between a depth and a height",
+   "approach_note": "For small distances use the two linear approximations $g_{\\text{depth}} = g(1 - d/R)$ and $g_{\\text{height}} = g(1 - 2h/R)$. The factor of 2 in the second is the whole point of the question: the same distance up costs twice as much as the same distance down.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q30",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.gravitation",
+   "chapter_name": "Gravitation",
+   "subtopic": "phy.gravitation.variation-of-g",
+   "pattern_id": "height-for-a-given-fraction-of-g",
+   "format": "single",
+   "question": "The height in terms of radius of the earth $(R)$, at which the acceleration due to gravity becomes $\\dfrac{g}{9}$, where $g$ is acceleration due to gravity on earth's surface, is ________.",
+   "options": [
+    "$\\sqrt{3}R$",
+    "$2\\sqrt{2}R$",
+    "$2R$",
+    "$\\dfrac{4}{9}R$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$2R$"
+   },
+   "answer_source": "official",
+   "solution": "At a height $h$ above the surface the body is a distance $R + h$ from the centre, so the inverse-square law gives\n\n$$g' = \\frac{GM}{(R+h)^2} = g\\,\\frac{R^2}{(R+h)^2}$$\n\nSet $g' = \\dfrac{g}{9}$:\n\n$$\\frac{R^2}{(R+h)^2} = \\frac{1}{9} \\;\\Longrightarrow\\; \\frac{R}{R+h} = \\frac{1}{3} \\;\\Longrightarrow\\; R + h = 3R$$\n\n$$h = 2R$$\n\nSo the height is $2R$, the third option.\n\n*Two things to be careful about.* First, $h$ is measured from the **surface** while the inverse-square law is measured from the **centre** - the answer $3R$ is the distance from the centre, not the height. Second, the approximation $g' \\approx g(1 - 2h/R)$ is useless here: it is only valid for $h \\ll R$, and this height is twice the Earth's radius.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q28",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.gravitation",
+   "chapter_name": "Gravitation",
+   "subtopic": "phy.gravitation.variation-of-g",
+   "pattern_id": "combined-depth-and-height-change-in-g",
+   "format": "single",
+   "question": "When one moves from a point $16\\ \\mathrm{km}$ below the earth's surface to a point $16\\ \\mathrm{km}$ above the earth's surface. The change in $g$ is approximately $\\alpha\\ \\%$. The value of $\\alpha$ is ________.\n\n(Take radius of the earth = $6400\\ \\mathrm{km}$.)",
+   "options": [
+    "0.12",
+    "0.25",
+    "0.50",
+    "0.75"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "0.25"
+   },
+   "answer_source": "official",
+   "solution": "Both distances are tiny compared with $R = 6400\\ \\mathrm{km}$, so the standard small-distance approximations apply - but they are *different* above and below the surface.\n\n**Below the surface**, only the mass inside the radius $R - d$ pulls on the body, and for a uniform Earth that gives a linear fall-off:\n\n$$g_{\\text{below}} = g\\left(1 - \\frac{d}{R}\\right) = g\\left(1 - \\frac{16}{6400}\\right) = g(1 - 0.0025)$$\n\n**Above the surface**, expanding the inverse-square law for $h \\ll R$:\n\n$$g_{\\text{above}} = g\\frac{R^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) = g\\left(1 - \\frac{32}{6400}\\right) = g(1 - 0.005)$$\n\n**The change.** Moving from the lower point to the upper one,\n\n$$\\Delta g = g_{\\text{below}} - g_{\\text{above}} = g\\left(0.005 - 0.0025\\right) = 0.0025\\,g$$\n\nAs a percentage of $g$,\n\n$$\\alpha = 0.0025\\times100 = 0.25\\,\\%$$\n\nSo $\\alpha = 0.25$, the second option.\n\n*The point of the question* is the factor of $2$ that appears going up but not going down. Equal distances are **not** symmetric: $g$ drops twice as fast per kilometre upward as it does per kilometre downward, which is why the net change is $0.25\\%$ rather than $0.5\\%$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

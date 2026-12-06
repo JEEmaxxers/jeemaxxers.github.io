@@ -1002,22 +1002,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.gravitation",
    "chapter_name": "Gravitation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "speed-and-energy-on-falling-from-infinity",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If a body of mass $1\\ \\mathrm{kg}$ falls on the earth from infinity, it attains velocity $(v)$ and kinetic energy $(k)$ on reaching the surface of earth. The values of $v$ and $k$ respectively are ________.\n\n(Take radius of earth to be $6400\\ \\mathrm{km}$ and $g = 9.8\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$11.2\\ \\mathrm{km/s}$; $6.27\\times10^{7}\\ \\mathrm{J}$",
+    "$11.2\\ \\mathrm{km/s}$; $12.54\\times10^{7}\\ \\mathrm{J}$",
+    "$8.8\\ \\mathrm{km/s}$; $6.27\\times10^{7}\\ \\mathrm{J}$",
+    "$8.8\\ \\mathrm{km/s}$; $12.54\\times10^{7}\\ \\mathrm{J}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$11.2\\ \\mathrm{km/s}$; $6.27\\times10^{7}\\ \\mathrm{J}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - the arrival speed.** Take the body at rest infinitely far away, where both its kinetic energy and its potential energy are zero. Energy conservation down to the surface gives\n\n$$0 = \\frac{1}{2}mv^2 - \\frac{GMm}{R} \\;\\Longrightarrow\\; v = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$\n\n(using $GM = gR^2$). This is exactly the escape velocity, which makes sense - escape is the same journey run backwards.\n\n$$v = \\sqrt{2(9.8)(6.4\\times10^{6})} = \\sqrt{1.2544\\times10^{8}} = 1.12\\times10^{4}\\ \\mathrm{m/s} = 11.2\\ \\mathrm{km/s}$$\n\nThat already rules out the two options quoting $8.8\\ \\mathrm{km/s}$.\n\n**Step 2 - the kinetic energy.** With $m = 1\\ \\mathrm{kg}$,\n\n$$k = \\frac{1}{2}mv^2 = \\frac{1}{2}(1)\\left(1.2544\\times10^{8}\\right) = 6.272\\times10^{7}\\ \\mathrm{J}$$\n\nSo $v = 11.2\\ \\mathrm{km/s}$ and $k = 6.27\\times10^{7}\\ \\mathrm{J}$ - the first option.\n\n*Cross-check:* $k$ should also equal $mgR = (1)(9.8)(6.4\\times10^{6}) = 6.272\\times10^{7}\\ \\mathrm{J}$. ✓ The distractor $12.54\\times10^{7}\\ \\mathrm{J}$ is $mv^2$, i.e. twice the kinetic energy - the factor of $\\tfrac12$ dropped.\n\n*Note on realism:* air resistance is being ignored. A real object entering the atmosphere at $11.2\\ \\mathrm{km/s}$ loses most of this energy as heat.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q32",

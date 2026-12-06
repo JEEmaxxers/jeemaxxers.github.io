@@ -978,22 +978,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.gravitation",
    "chapter_name": "Gravitation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "keplers-third-law-with-different-central-masses",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A planet $(\\mathrm{P_1})$ is moving around the star of mass $2M$ in the orbit of radius $R$. Another planet $(\\mathrm{P_2})$ is moving around another star of mass $4M$ in a orbit of radius $2R$. Ratio of time periods of revolution of $\\mathrm{P_2}$ and $\\mathrm{P_1}$ is ________.",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "2",
+    "4",
+    "$\\dfrac{1}{4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "For a circular orbit the gravitational pull supplies the centripetal force:\n\n$$\\frac{GM_{\\text{star}}m}{r^2} = \\frac{mv^2}{r} = m r\\omega^2 = mr\\left(\\frac{2\\pi}{T}\\right)^2$$\n\nwhich rearranges to the general form of Kepler's third law:\n\n$$T^2 = \\frac{4\\pi^2 r^3}{GM_{\\text{star}}} \\;\\Longrightarrow\\; T \\propto \\sqrt{\\frac{r^3}{M_{\\text{star}}}}$$\n\nThe mass of the orbiting planet drops out; only the **central** mass matters, and here the two stars are different, so the familiar $T^2 \\propto r^3$ alone is not enough.\n\nTaking the ratio for $\\mathrm{P_2}$ (star $4M$, radius $2R$) and $\\mathrm{P_1}$ (star $2M$, radius $R$):\n\n$$\\frac{T_2}{T_1} = \\sqrt{\\frac{(2R)^3}{4M}\\cdot\\frac{2M}{R^3}} = \\sqrt{\\frac{8R^3}{4M}\\cdot\\frac{2M}{R^3}} = \\sqrt{\\frac{16}{4}} = \\sqrt{4} = 2$$\n\nSo $T_2 : T_1 = 2 : 1$, the second option.\n\n*Where the factors come from:* doubling the radius alone would multiply the period by $2^{3/2} = 2.83$, and doubling the central mass alone would divide it by $\\sqrt2 = 1.41$. The two effects combine to give exactly $2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q31",

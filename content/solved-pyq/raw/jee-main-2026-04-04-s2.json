@@ -978,22 +978,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.gravitation",
    "chapter_name": "Gravitation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.gravitation.variation-of-g",
+   "pattern_id": "height-for-a-given-fraction-of-g",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The height in terms of radius of the earth $(R)$, at which the acceleration due to gravity becomes $\\dfrac{g}{9}$, where $g$ is acceleration due to gravity on earth's surface, is ________.",
+   "options": [
+    "$\\sqrt{3}R$",
+    "$2\\sqrt{2}R$",
+    "$2R$",
+    "$\\dfrac{4}{9}R$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$2R$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "At a height $h$ above the surface the body is a distance $R + h$ from the centre, so the inverse-square law gives\n\n$$g' = \\frac{GM}{(R+h)^2} = g\\,\\frac{R^2}{(R+h)^2}$$\n\nSet $g' = \\dfrac{g}{9}$:\n\n$$\\frac{R^2}{(R+h)^2} = \\frac{1}{9} \\;\\Longrightarrow\\; \\frac{R}{R+h} = \\frac{1}{3} \\;\\Longrightarrow\\; R + h = 3R$$\n\n$$h = 2R$$\n\nSo the height is $2R$, the third option.\n\n*Two things to be careful about.* First, $h$ is measured from the **surface** while the inverse-square law is measured from the **centre** - the answer $3R$ is the distance from the centre, not the height. Second, the approximation $g' \\approx g(1 - 2h/R)$ is useless here: it is only valid for $h \\ll R$, and this height is twice the Earth's radius.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q31",

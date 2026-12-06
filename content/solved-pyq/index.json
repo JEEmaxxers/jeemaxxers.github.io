@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 633,
+   "count": 638,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 203,
+     "count": 208,
      "units": [
       {
        "name": "General & Mechanics",
@@ -235,6 +235,56 @@
             {
              "id": "redistributing-mass-into-new-shapes",
              "name": "Mass redistributed into new shapes at constant density",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.gravitation",
+         "slug": "gravitation",
+         "fullSlug": "phy-gravitation",
+         "name": "Gravitation",
+         "count": 5,
+         "subtopics": [
+          {
+           "id": "phy.gravitation.orbits-and-gravitational-energy",
+           "slug": "orbits-and-gravitational-energy",
+           "name": "Orbits, escape speed and gravitational energy",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "keplers-third-law-with-different-central-masses",
+             "name": "Kepler's third law when the central masses differ",
+             "count": 1
+            },
+            {
+             "id": "speed-and-energy-on-falling-from-infinity",
+             "name": "Speed and energy of a body falling from infinity",
+             "count": 1
+            },
+            {
+             "id": "potential-energy-change-over-a-large-height",
+             "name": "Change in potential energy over a large height",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.gravitation.variation-of-g",
+           "slug": "variation-of-g",
+           "name": "How g varies with height and depth",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "height-for-a-given-fraction-of-g",
+             "name": "Height at which g falls to a given fraction",
+             "count": 1
+            },
+            {
+             "id": "combined-depth-and-height-change-in-g",
+             "name": "Change in g between a depth and a height",
              "count": 1
             }
            ]
@@ -4730,10 +4780,10 @@
   }
  },
  "totals": {
-  "published": 633,
+  "published": 638,
   "held": 6,
-  "notTranscribed": 36,
-  "subtopics": 203,
-  "patterns": 495
+  "notTranscribed": 31,
+  "subtopics": 205,
+  "patterns": 500
  }
 }
