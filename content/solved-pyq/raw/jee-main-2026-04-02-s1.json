@@ -357,22 +357,27 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "triple-angle-product-of-sines",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $\\sin\\left(\\dfrac{\\pi}{18}\\right)\\sin\\left(\\dfrac{5\\pi}{18}\\right)\\sin\\left(\\dfrac{7\\pi}{18}\\right) = K$, then the value of $\\sin\\left(\\dfrac{10K\\pi}{3}\\right)$ is:",
+   "options": [
+    "$\\frac{\\sqrt3 + 1}{2\\sqrt2}$",
+    "$\\frac{\\sqrt3 - 1}{\\sqrt2}$",
+    "$\\frac{\\sqrt3}{2}$",
+    "$\\frac{1}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\frac{\\sqrt3 + 1}{2\\sqrt2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Convert to degrees.** $\\dfrac{\\pi}{18}=10^\\circ$, $\\dfrac{5\\pi}{18}=50^\\circ$, $\\dfrac{7\\pi}{18}=70^\\circ$, so\n$$K = \\sin 10^\\circ \\sin 50^\\circ \\sin 70^\\circ.$$\n\n**Spot the pattern.** With $\\theta = 10^\\circ$ the three angles are $\\theta$, $60^\\circ - \\theta$ and $60^\\circ + \\theta$. The standard identity is\n$$\\sin\\theta\\,\\sin(60^\\circ-\\theta)\\,\\sin(60^\\circ+\\theta) = \\tfrac14\\sin 3\\theta.$$\n\n*Why:* $\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta) = \\sin^2 60^\\circ - \\sin^2\\theta = \\tfrac34 - \\sin^2\\theta$, and multiplying by $\\sin\\theta$ gives $\\tfrac34\\sin\\theta - \\sin^3\\theta = \\tfrac14\\left(3\\sin\\theta - 4\\sin^3\\theta\\right) = \\tfrac14\\sin 3\\theta$.\n\n**Evaluate $K$.**\n$$K = \\tfrac14 \\sin 30^\\circ = \\tfrac14 \\cdot \\tfrac12 = \\tfrac18.$$\n\n**Substitute.**\n$$\\sin\\!\\left(\\frac{10K\\pi}{3}\\right) = \\sin\\!\\left(\\frac{10\\pi}{3 \\times 8}\\right) = \\sin\\!\\left(\\frac{5\\pi}{12}\\right) = \\sin 75^\\circ.$$\n\n**Finish.**\n$$\\sin 75^\\circ = \\sin(45^\\circ + 30^\\circ) = \\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2} + \\frac{\\sqrt2}{2}\\cdot\\frac12 = \\frac{\\sqrt6 + \\sqrt2}{4} = \\frac{\\sqrt3 + 1}{2\\sqrt2}.$$\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q12",
@@ -386,22 +391,27 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "counting-roots-over-each-integer-parameter",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $S = \\{x \\in [-\\pi, \\pi] : \\sin x\\,(\\sin x + \\cos x) = a,\\; a \\in \\mathbb{Z}\\}$. Then $n(S)$ is equal to:",
+   "options": [
+    "3",
+    "6",
+    "7",
+    "9"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "9"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Reduce the left side to one sine.**\n$$\\sin^2 x + \\sin x\\cos x = \\frac{1-\\cos 2x}{2} + \\frac{\\sin 2x}{2} = \\frac12 + \\frac{\\sin 2x - \\cos 2x}{2} = \\frac12 + \\frac{1}{\\sqrt2}\\sin\\!\\left(2x - \\frac{\\pi}{4}\\right).$$\n\n**Which integers are reachable?** The expression lies in $\\left[\\tfrac12 - \\tfrac{1}{\\sqrt2},\\; \\tfrac12 + \\tfrac{1}{\\sqrt2}\\right] \\approx [-0.207,\\,1.207]$, so the only integer values are $a = 0$ and $a = 1$. We count the roots of each and add.\n\n**Set $u = 2x - \\dfrac{\\pi}{4}$.** As $x$ runs over $[-\\pi,\\pi]$, $u$ runs over $\\left[-\\dfrac{9\\pi}{4},\\,\\dfrac{7\\pi}{4}\\right]$.\n\n**Case $a = 0$:** $\\sin u = -\\dfrac{1}{\\sqrt2}$, i.e. $u = -\\dfrac{\\pi}{4} + 2k\\pi$ or $u = -\\dfrac{3\\pi}{4} + 2k\\pi$. Inside the $u$-interval:\n$$u = -\\frac{9\\pi}{4},\\; -\\frac{3\\pi}{4},\\; -\\frac{\\pi}{4},\\; \\frac{5\\pi}{4},\\; \\frac{7\\pi}{4}$$\nwhich give $x = -\\pi,\\; -\\dfrac{\\pi}{4},\\; 0,\\; \\dfrac{3\\pi}{4},\\; \\pi$ — **5 roots**. (Both endpoints count: at $x = \\pm\\pi$, $\\sin x = 0$, so the product is $0$.)\n\n**Case $a = 1$:** $\\sin u = \\dfrac{1}{\\sqrt2}$, i.e. $u = \\dfrac{\\pi}{4} + 2k\\pi$ or $u = \\dfrac{3\\pi}{4} + 2k\\pi$. Inside the interval:\n$$u = -\\frac{7\\pi}{4},\\; -\\frac{5\\pi}{4},\\; \\frac{\\pi}{4},\\; \\frac{3\\pi}{4}$$\nwhich give $x = -\\dfrac{3\\pi}{4},\\; -\\dfrac{\\pi}{2},\\; \\dfrac{\\pi}{4},\\; \\dfrac{\\pi}{2}$ — **4 roots**.\n\n**Total.** The two sets are disjoint (an $x$ cannot give both $0$ and $1$), so\n$$n(S) = 5 + 4 = 9.$$\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q13",

@@ -1,0 +1,139 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.trigonometry",
+ "chapterSlug": "trigonometry",
+ "chapterFullSlug": "mat-trigonometry",
+ "chapterName": "Trigonometric Ratios, Identities & Equations",
+ "unit": "Trigonometry",
+ "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+ "subtopicSlug": "equations-counting-and-summing-roots",
+ "subtopicName": "Equations: counting and summing the roots",
+ "patterns": [
+  {
+   "id": "counting-roots-over-each-integer-parameter",
+   "name": "Counting roots once for each admissible integer parameter",
+   "approach_note": "Write the left side as $A+R\\sin(\\text{linear in }x)$ so its range is obvious, list the integers inside that range, then count the roots **separately** for each one. Substituting $u$ for the inner linear argument and tracking the $u$-interval endpoints carefully is what stops you losing roots at $x=\\pm\\pi$.",
+   "count": 1
+  },
+  {
+   "id": "equating-two-cosine-products",
+   "name": "Equating two products of cosines",
+   "approach_note": "Apply $2\\cos A\\cos B=\\cos(A+B)+\\cos(A-B)$ to both sides; a common term cancels and you are left with $\\cos\\alpha\\theta=\\cos\\beta\\theta$. Solve that with **both** families $\\beta\\theta=\\pm\\alpha\\theta+2k\\pi$, count each over the domain, and subtract the overlap — forgetting the overlap is the standard error.",
+   "count": 1
+  },
+  {
+   "id": "a-cos-plus-b-sin-sum-of-roots",
+   "name": "Summing the roots of a cos x + b sin x = c",
+   "approach_note": "Fold the left side into a single cosine, $R\\cos(\\theta+\\varphi)$, then solve $\\cos(\\theta+\\varphi)=c/R$. List every root in the open interval explicitly before adding — roots that pair up as $\\pm$ cancel, so the sum usually comes from the one or two that do not.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "counting-roots-over-each-integer-parameter",
+   "format": "single",
+   "question": "Let $S = \\{x \\in [-\\pi, \\pi] : \\sin x\\,(\\sin x + \\cos x) = a,\\; a \\in \\mathbb{Z}\\}$. Then $n(S)$ is equal to:",
+   "options": [
+    "3",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "9"
+   },
+   "answer_source": "official",
+   "solution": "**Reduce the left side to one sine.**\n$$\\sin^2 x + \\sin x\\cos x = \\frac{1-\\cos 2x}{2} + \\frac{\\sin 2x}{2} = \\frac12 + \\frac{\\sin 2x - \\cos 2x}{2} = \\frac12 + \\frac{1}{\\sqrt2}\\sin\\!\\left(2x - \\frac{\\pi}{4}\\right).$$\n\n**Which integers are reachable?** The expression lies in $\\left[\\tfrac12 - \\tfrac{1}{\\sqrt2},\\; \\tfrac12 + \\tfrac{1}{\\sqrt2}\\right] \\approx [-0.207,\\,1.207]$, so the only integer values are $a = 0$ and $a = 1$. We count the roots of each and add.\n\n**Set $u = 2x - \\dfrac{\\pi}{4}$.** As $x$ runs over $[-\\pi,\\pi]$, $u$ runs over $\\left[-\\dfrac{9\\pi}{4},\\,\\dfrac{7\\pi}{4}\\right]$.\n\n**Case $a = 0$:** $\\sin u = -\\dfrac{1}{\\sqrt2}$, i.e. $u = -\\dfrac{\\pi}{4} + 2k\\pi$ or $u = -\\dfrac{3\\pi}{4} + 2k\\pi$. Inside the $u$-interval:\n$$u = -\\frac{9\\pi}{4},\\; -\\frac{3\\pi}{4},\\; -\\frac{\\pi}{4},\\; \\frac{5\\pi}{4},\\; \\frac{7\\pi}{4}$$\nwhich give $x = -\\pi,\\; -\\dfrac{\\pi}{4},\\; 0,\\; \\dfrac{3\\pi}{4},\\; \\pi$ — **5 roots**. (Both endpoints count: at $x = \\pm\\pi$, $\\sin x = 0$, so the product is $0$.)\n\n**Case $a = 1$:** $\\sin u = \\dfrac{1}{\\sqrt2}$, i.e. $u = \\dfrac{\\pi}{4} + 2k\\pi$ or $u = \\dfrac{3\\pi}{4} + 2k\\pi$. Inside the interval:\n$$u = -\\frac{7\\pi}{4},\\; -\\frac{5\\pi}{4},\\; \\frac{\\pi}{4},\\; \\frac{3\\pi}{4}$$\nwhich give $x = -\\dfrac{3\\pi}{4},\\; -\\dfrac{\\pi}{2},\\; \\dfrac{\\pi}{4},\\; \\dfrac{\\pi}{2}$ — **4 roots**.\n\n**Total.** The two sets are disjoint (an $x$ cannot give both $0$ and $1$), so\n$$n(S) = 5 + 4 = 9.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "equating-two-cosine-products",
+   "format": "numerical",
+   "question": "If $S = \\left\\{\\theta \\in [-\\pi, \\pi] : \\cos\\theta\\,\\cos\\dfrac{5\\theta}{2} = \\cos 7\\theta\\,\\cos\\dfrac{7\\theta}{2}\\right\\}$, then $n(S)$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 19,
+    "text": "19"
+   },
+   "answer_source": "official",
+   "solution": "**Expand both products.** Using $2\\cos A\\cos B = \\cos(A+B) + \\cos(A-B)$:\n$$2\\cos\\theta\\cos\\frac{5\\theta}{2} = \\cos\\frac{7\\theta}{2} + \\cos\\frac{3\\theta}{2},$$\n$$2\\cos 7\\theta\\cos\\frac{7\\theta}{2} = \\cos\\frac{21\\theta}{2} + \\cos\\frac{7\\theta}{2}.$$\n\n**Cancel the common term.** The equation becomes simply\n$$\\cos\\frac{3\\theta}{2} = \\cos\\frac{21\\theta}{2}.$$\n\n**Both families of solutions.** $\\cos\\alpha = \\cos\\beta$ means $\\beta = \\pm\\alpha + 2k\\pi$:\n\n- $\\dfrac{21\\theta}{2} - \\dfrac{3\\theta}{2} = 2k\\pi \\;\\Rightarrow\\; 9\\theta = 2k\\pi \\;\\Rightarrow\\; \\theta = \\dfrac{2k\\pi}{9}$,\n- $\\dfrac{21\\theta}{2} + \\dfrac{3\\theta}{2} = 2k\\pi \\;\\Rightarrow\\; 12\\theta = 2k\\pi \\;\\Rightarrow\\; \\theta = \\dfrac{k\\pi}{6}$.\n\n**Count each family in $[-\\pi, \\pi]$.**\n\n- $\\theta = \\dfrac{2k\\pi}{9}$ needs $|k| \\le 4.5$, so $k = -4, \\ldots, 4$: **9 values**.\n- $\\theta = \\dfrac{k\\pi}{6}$ needs $|k| \\le 6$, so $k = -6, \\ldots, 6$: **13 values**.\n\n**Remove the overlap.** $\\dfrac{2k}{9} = \\dfrac{m}{6}$ gives $4k = 3m$, so $k$ must be a multiple of $3$: $k = -3, 0, 3$, i.e.\n$$\\theta = -\\frac{2\\pi}{3},\\; 0,\\; \\frac{2\\pi}{3} \\quad\\text{— 3 shared values.}$$\n\n**Total.**\n$$n(S) = 9 + 13 - 3 = 19.$$\n\n**Answer: 19.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q14",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "a-cos-plus-b-sin-sum-of-roots",
+   "format": "single",
+   "question": "Let $S = \\left\\{\\theta \\in (-2\\pi,\\, 2\\pi) : \\cos\\theta + 1 = \\sqrt3\\,\\sin\\theta\\right\\}$. Then $\\displaystyle\\sum_{\\theta \\in S}\\theta$ is equal to:",
+   "options": [
+    "$-\\frac{2\\pi}{3}$",
+    "$-\\frac{4\\pi}{3}$",
+    "$\\frac{2\\pi}{3}$",
+    "$\\frac{4\\pi}{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$-\\frac{4\\pi}{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Fold into a single cosine.** Rearranging,\n$$\\cos\\theta - \\sqrt3\\,\\sin\\theta = -1.$$\nThe amplitude is $\\sqrt{1 + 3} = 2$, so\n$$2\\left(\\frac12\\cos\\theta - \\frac{\\sqrt3}{2}\\sin\\theta\\right) = -1 \\quad\\Longrightarrow\\quad 2\\cos\\!\\left(\\theta + \\frac{\\pi}{3}\\right) = -1,$$\n$$\\cos\\!\\left(\\theta + \\frac{\\pi}{3}\\right) = -\\frac12.$$\n\n**Solve.** $\\theta + \\dfrac{\\pi}{3} = \\pm\\dfrac{2\\pi}{3} + 2k\\pi$, giving the two families\n$$\\theta = \\frac{\\pi}{3} + 2k\\pi \\qquad\\text{or}\\qquad \\theta = -\\pi + 2k\\pi.$$\n\n**List the roots in the open interval $(-2\\pi, 2\\pi)$.**\n\n- From the first family: $\\theta = \\dfrac{\\pi}{3}$ and $\\theta = \\dfrac{\\pi}{3} - 2\\pi = -\\dfrac{5\\pi}{3}$. (Next would be $\\tfrac{7\\pi}{3} > 2\\pi$.)\n- From the second family: $\\theta = -\\pi$ and $\\theta = \\pi$. (Next would be $-3\\pi$, outside.)\n\nThat is four roots, all strictly inside the interval.\n\n**Add them.**\n$$\\sum_{\\theta \\in S}\\theta = \\frac{\\pi}{3} - \\frac{5\\pi}{3} + (-\\pi) + \\pi = -\\frac{4\\pi}{3}.$$\nThe pair $\\pm\\pi$ cancels, and the surviving contribution is $\\tfrac{\\pi}{3} - \\tfrac{5\\pi}{3}$.\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 459,
+   "count": 468,
    "years": [
     2026
    ],
@@ -2048,7 +2048,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 180,
+     "count": 189,
      "units": [
       {
        "name": "Algebra",
@@ -2643,6 +2643,89 @@
        ]
       },
       {
+       "name": "Trigonometry",
+       "chapters": [
+        {
+         "id": "mat.trigonometry",
+         "slug": "trigonometry",
+         "fullSlug": "mat-trigonometry",
+         "name": "Trigonometric Ratios, Identities & Equations",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "mat.trigonometry.identities-and-compound-angles",
+           "slug": "identities-and-compound-angles",
+           "name": "Identities, compound angles and telescoping sums",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "triple-angle-product-of-sines",
+             "name": "Product of three sines in arithmetic steps of 60 degrees",
+             "count": 1
+            },
+            {
+             "id": "telescoping-sin-over-cos-chain",
+             "name": "Telescoping a chain of sin(x)/cos(3x)",
+             "count": 1
+            },
+            {
+             "id": "sum-of-sec-squared-over-csc-squared",
+             "name": "Ratio of a sec-squared sum to a csc-squared sum",
+             "count": 1
+            },
+            {
+             "id": "compound-angle-from-quadratic-roots",
+             "name": "Compound angle from the roots of a quadratic",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.trigonometry.equations-counting-and-summing-roots",
+           "slug": "equations-counting-and-summing-roots",
+           "name": "Equations: counting and summing the roots",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "counting-roots-over-each-integer-parameter",
+             "name": "Counting roots once for each admissible integer parameter",
+             "count": 1
+            },
+            {
+             "id": "equating-two-cosine-products",
+             "name": "Equating two products of cosines",
+             "count": 1
+            },
+            {
+             "id": "a-cos-plus-b-sin-sum-of-roots",
+             "name": "Summing the roots of a cos x + b sin x = c",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.trigonometry.range-of-expressions",
+           "slug": "range-of-expressions",
+           "name": "Range of trigonometric expressions",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "integer-values-attained-by-a-bounded-expression",
+             "name": "Which integers a bounded expression can equal",
+             "count": 1
+            },
+            {
+             "id": "quadratic-in-cosine-parameter-range",
+             "name": "Parameter range for a quadratic in cos x",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
        "name": "Coordinate Geometry",
        "chapters": [
         {
@@ -3216,10 +3299,10 @@
   }
  },
  "totals": {
-  "published": 459,
+  "published": 468,
   "held": 2,
-  "notTranscribed": 214,
-  "subtopics": 146,
-  "patterns": 323
+  "notTranscribed": 205,
+  "subtopics": 149,
+  "patterns": 332
  }
 }

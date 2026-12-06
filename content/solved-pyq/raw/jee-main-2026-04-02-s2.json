@@ -425,22 +425,27 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.range-of-expressions",
+   "pattern_id": "integer-values-attained-by-a-bounded-expression",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $P = \\{\\theta \\in [0, 4\\pi] : \\tan^2\\theta \\ne 1\\}$ and $S = \\{a \\in \\mathbb{Z} : 2(\\cos^8\\theta - \\sin^8\\theta)\\sec 2\\theta = a^2,\\; \\theta \\in P\\}$. Then $n(S)$ is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "0"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Factor the eighth powers.**\n$$\\cos^8\\theta - \\sin^8\\theta = (\\cos^4\\theta + \\sin^4\\theta)(\\cos^4\\theta - \\sin^4\\theta) = (\\cos^4\\theta + \\sin^4\\theta)(\\cos^2\\theta - \\sin^2\\theta),$$\nand $\\cos^2\\theta - \\sin^2\\theta = \\cos 2\\theta$.\n\n**The secant cancels.**\n$$2(\\cos^8\\theta - \\sin^8\\theta)\\sec 2\\theta = 2(\\cos^4\\theta + \\sin^4\\theta).$$\n\n**Simplify what is left.**\n$$\\cos^4\\theta + \\sin^4\\theta = (\\cos^2\\theta + \\sin^2\\theta)^2 - 2\\sin^2\\theta\\cos^2\\theta = 1 - \\frac{\\sin^2 2\\theta}{2},$$\nso the expression equals\n$$2 - \\sin^2 2\\theta.$$\n\n**Use the domain.** The condition $\\tan^2\\theta \\ne 1$ removes exactly the angles $\\theta = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}$, which are precisely where $\\sin^2 2\\theta = 1$ (and where $\\sec 2\\theta$ is undefined anyway). So\n$$\\sin^2 2\\theta \\in [0, 1) \\quad\\Longrightarrow\\quad 2 - \\sin^2 2\\theta \\in (1,\\, 2].$$\n\n**Which perfect squares lie in $(1, 2]$?** For an integer $a$, $a^2 \\in \\{0, 1, 4, 9, \\ldots\\}$. None of these lies in $(1,2]$: $a^2 = 1$ is excluded because the value $1$ is never attained, and $a^2 = 4$ already exceeds the maximum $2$.\n\nHence no integer $a$ works:\n$$n(S) = 0.$$\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q14",

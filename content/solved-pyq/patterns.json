@@ -1405,6 +1405,57 @@
    "approach_note": "Never average the two variances. Use $\\sigma^2=\\dfrac{n_1(\\sigma_1^2+d_1^2)+n_2(\\sigma_2^2+d_2^2)}{n_1+n_2}$, where $d_i=\\bar x_i-\\bar x$ is each group's mean measured from the combined mean. The $d_i^2$ terms are the between-group spread, and leaving them out is the standard trap."
   }
  ],
+ "mat.trigonometry.equations-counting-and-summing-roots": [
+  {
+   "id": "counting-roots-over-each-integer-parameter",
+   "name": "Counting roots once for each admissible integer parameter",
+   "approach_note": "Write the left side as $A+R\\sin(\\text{linear in }x)$ so its range is obvious, list the integers inside that range, then count the roots **separately** for each one. Substituting $u$ for the inner linear argument and tracking the $u$-interval endpoints carefully is what stops you losing roots at $x=\\pm\\pi$."
+  },
+  {
+   "id": "equating-two-cosine-products",
+   "name": "Equating two products of cosines",
+   "approach_note": "Apply $2\\cos A\\cos B=\\cos(A+B)+\\cos(A-B)$ to both sides; a common term cancels and you are left with $\\cos\\alpha\\theta=\\cos\\beta\\theta$. Solve that with **both** families $\\beta\\theta=\\pm\\alpha\\theta+2k\\pi$, count each over the domain, and subtract the overlap — forgetting the overlap is the standard error."
+  },
+  {
+   "id": "a-cos-plus-b-sin-sum-of-roots",
+   "name": "Summing the roots of a cos x + b sin x = c",
+   "approach_note": "Fold the left side into a single cosine, $R\\cos(\\theta+\\varphi)$, then solve $\\cos(\\theta+\\varphi)=c/R$. List every root in the open interval explicitly before adding — roots that pair up as $\\pm$ cancel, so the sum usually comes from the one or two that do not."
+  }
+ ],
+ "mat.trigonometry.identities-and-compound-angles": [
+  {
+   "id": "triple-angle-product-of-sines",
+   "name": "Product of three sines in arithmetic steps of 60 degrees",
+   "approach_note": "Whenever three sine factors have arguments of the form $\\theta,\\;60^\\circ-\\theta,\\;60^\\circ+\\theta$, use $\\sin\\theta\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta)=\\tfrac14\\sin 3\\theta$. The hard part is spotting the arrangement — convert every argument to degrees first and the pattern usually jumps out."
+  },
+  {
+   "id": "telescoping-sin-over-cos-chain",
+   "name": "Telescoping a chain of sin(x)/cos(3x)",
+   "approach_note": "The single identity $\\dfrac{\\sin\\theta}{\\cos 3\\theta}=\\tfrac12\\left(\\tan 3\\theta-\\tan\\theta\\right)$ turns a sum whose angles triple at each step into a telescoping one. Derive it once from $\\tan 3\\theta-\\tan\\theta=\\dfrac{\\sin 2\\theta}{\\cos 3\\theta\\cos\\theta}$ and the whole sum collapses to the two end terms."
+  },
+  {
+   "id": "sum-of-sec-squared-over-csc-squared",
+   "name": "Ratio of a sec-squared sum to a csc-squared sum",
+   "approach_note": "Square $\\cot\\theta-\\tan\\theta=2\\cot 2\\theta$ to get $\\sec^2\\theta=3+4\\cot^2 2\\theta-\\cot^2\\theta$. When the angles double at each step and the last one folds back onto the first by $\\theta\\mapsto\\pi-\\theta$, the $\\cot^2 2\\theta$ sum is the same as the $\\cot^2\\theta$ sum and everything cancels."
+  },
+  {
+   "id": "compound-angle-from-quadratic-roots",
+   "name": "Compound angle from the roots of a quadratic",
+   "approach_note": "If $\\tan A,\\tan B$ are the roots, Vieta gives $\\tan A+\\tan B$ and $\\tan A\\tan B$, which is exactly what $\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$ needs. For a half-angle target, go through $\\sin^2\\tfrac{S}{2}=\\dfrac{1-\\cos S}{2}$ — and settle the **sign** of $\\cos S$ by locating $A+B$ from the actual roots, not by guessing."
+  }
+ ],
+ "mat.trigonometry.range-of-expressions": [
+  {
+   "id": "integer-values-attained-by-a-bounded-expression",
+   "name": "Which integers a bounded expression can equal",
+   "approach_note": "Simplify the expression to a single trigonometric function first — here $2(\\cos^8\\theta-\\sin^8\\theta)\\sec 2\\theta$ collapses to $2-\\sin^2 2\\theta$. Then read off the exact range, paying attention to which endpoints the stated domain **excludes**, and only then ask which integers (or perfect squares) lie inside."
+  },
+  {
+   "id": "quadratic-in-cosine-parameter-range",
+   "name": "Parameter range for a quadratic in cos x",
+   "approach_note": "Substitute $t=\\cos x$ with $t\\in[-1,1]$ and treat the problem as the range of a quadratic on a closed interval. Check where the vertex lies: if it falls outside $[-1,1]$ the function is monotonic there and the range is just the two endpoint values."
+  }
+ ],
  "phy.atoms-nuclei.bohr-model": [
   {
    "id": "quantised-quantity-to-n",

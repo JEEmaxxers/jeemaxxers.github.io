@@ -740,11 +740,11 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "telescoping-sin-over-cos-chain",
    "format": "numerical",
-   "question": "",
+   "question": "If $A = \\dfrac{\\sin 3^\\circ}{\\cos 9^\\circ} + \\dfrac{\\sin 9^\\circ}{\\cos 27^\\circ} + \\dfrac{\\sin 27^\\circ}{\\cos 81^\\circ}$ and $B = \\tan 81^\\circ - \\tan 3^\\circ$, then $\\dfrac{B}{A}$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -752,10 +752,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the identity behind a single term.** Start from\n$$\\tan 3\\theta - \\tan\\theta = \\frac{\\sin 3\\theta\\cos\\theta - \\cos 3\\theta\\sin\\theta}{\\cos 3\\theta\\cos\\theta} = \\frac{\\sin 2\\theta}{\\cos 3\\theta\\cos\\theta}.$$\nSince $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta$, the $\\cos\\theta$ cancels:\n$$\\tan 3\\theta - \\tan\\theta = \\frac{2\\sin\\theta}{\\cos 3\\theta} \\quad\\Longrightarrow\\quad \\boxed{\\;\\frac{\\sin\\theta}{\\cos 3\\theta} = \\frac12\\left(\\tan 3\\theta - \\tan\\theta\\right).\\;}$$\n\n**Apply it to each term.** The angles triple at every step — $3^\\circ \\to 9^\\circ \\to 27^\\circ \\to 81^\\circ$ — which is exactly what the identity needs:\n$$\\frac{\\sin 3^\\circ}{\\cos 9^\\circ} = \\tfrac12(\\tan 9^\\circ - \\tan 3^\\circ),$$\n$$\\frac{\\sin 9^\\circ}{\\cos 27^\\circ} = \\tfrac12(\\tan 27^\\circ - \\tan 9^\\circ),$$\n$$\\frac{\\sin 27^\\circ}{\\cos 81^\\circ} = \\tfrac12(\\tan 81^\\circ - \\tan 27^\\circ).$$\n\n**Telescope.** Adding, every interior tangent cancels:\n$$A = \\tfrac12\\left(\\tan 81^\\circ - \\tan 3^\\circ\\right) = \\tfrac12 B.$$\n\n**Therefore**\n$$\\frac{B}{A} = 2.$$\n\n**Answer: 2.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q24",
@@ -769,11 +769,11 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "sum-of-sec-squared-over-csc-squared",
    "format": "numerical",
-   "question": "",
+   "question": "Let $\\vec{a}_k = (\\tan\\theta_k)\\,\\hat{i} + \\hat{j}$ and $\\vec{b}_k = \\hat{i} - (\\cot\\theta_k)\\,\\hat{j}$, where $\\theta_k = \\dfrac{2^{\\,k-1}\\pi}{2^{\\,n} + 1}$, for some $n \\in \\mathbb{N}$, $n > 5$. Then the value of $\\dfrac{\\displaystyle\\sum_{k=1}^{n}\\left|\\vec{a}_k\\right|^2}{\\displaystyle\\sum_{k=1}^{n}\\left|\\vec{b}_k\\right|^2}$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -781,10 +781,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the two sums in trigonometric form.**\n$$\\left|\\vec{a}_k\\right|^2 = \\tan^2\\theta_k + 1 = \\sec^2\\theta_k, \\qquad \\left|\\vec{b}_k\\right|^2 = 1 + \\cot^2\\theta_k = \\csc^2\\theta_k.$$\nSo we need $\\dfrac{\\sum \\sec^2\\theta_k}{\\sum \\csc^2\\theta_k}$.\n\n**A relation between $\\sec^2$ and cotangents.** From $\\cot\\theta - \\tan\\theta = 2\\cot 2\\theta$, squaring gives\n$$\\cot^2\\theta - 2 + \\tan^2\\theta = 4\\cot^2 2\\theta \\quad\\Longrightarrow\\quad \\tan^2\\theta = 4\\cot^2 2\\theta + 2 - \\cot^2\\theta,$$\nhence\n$$\\sec^2\\theta = 1 + \\tan^2\\theta = 3 + 4\\cot^2 2\\theta - \\cot^2\\theta.$$\n\n**Sum over $k$.** Writing $C = \\displaystyle\\sum_{k=1}^{n}\\cot^2\\theta_k$,\n$$\\sum_{k=1}^{n}\\sec^2\\theta_k = 3n + 4\\sum_{k=1}^{n}\\cot^2(2\\theta_k) - C.$$\n\n**The doubled angles reproduce the same set.** Because $\\theta_k = \\dfrac{2^{\\,k-1}\\pi}{2^{\\,n}+1}$, doubling moves along the list, $2\\theta_k = \\theta_{k+1}$ for $k < n$. For the last one,\n$$2\\theta_n = \\frac{2^{\\,n}\\pi}{2^{\\,n}+1} = \\pi - \\frac{\\pi}{2^{\\,n}+1} = \\pi - \\theta_1,$$\nand $\\cot^2(\\pi - \\theta_1) = \\cot^2\\theta_1$. So the doubled angles give back exactly the same multiset of $\\cot^2$ values:\n$$\\sum_{k=1}^{n}\\cot^2(2\\theta_k) = \\sum_{k=2}^{n}\\cot^2\\theta_k + \\cot^2\\theta_1 = C.$$\n\n**Collapse.**\n$$\\sum_{k=1}^{n}\\sec^2\\theta_k = 3n + 4C - C = 3(n + C) = 3\\sum_{k=1}^{n}\\left(1 + \\cot^2\\theta_k\\right) = 3\\sum_{k=1}^{n}\\csc^2\\theta_k.$$\n\n**Therefore the ratio is $3$, for every $n$.**\n\n**Answer: 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q25",

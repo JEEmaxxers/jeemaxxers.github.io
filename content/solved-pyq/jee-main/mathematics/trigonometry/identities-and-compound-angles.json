@@ -1,0 +1,173 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.trigonometry",
+ "chapterSlug": "trigonometry",
+ "chapterFullSlug": "mat-trigonometry",
+ "chapterName": "Trigonometric Ratios, Identities & Equations",
+ "unit": "Trigonometry",
+ "subtopic": "mat.trigonometry.identities-and-compound-angles",
+ "subtopicSlug": "identities-and-compound-angles",
+ "subtopicName": "Identities, compound angles and telescoping sums",
+ "patterns": [
+  {
+   "id": "triple-angle-product-of-sines",
+   "name": "Product of three sines in arithmetic steps of 60 degrees",
+   "approach_note": "Whenever three sine factors have arguments of the form $\\theta,\\;60^\\circ-\\theta,\\;60^\\circ+\\theta$, use $\\sin\\theta\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta)=\\tfrac14\\sin 3\\theta$. The hard part is spotting the arrangement — convert every argument to degrees first and the pattern usually jumps out.",
+   "count": 1
+  },
+  {
+   "id": "telescoping-sin-over-cos-chain",
+   "name": "Telescoping a chain of sin(x)/cos(3x)",
+   "approach_note": "The single identity $\\dfrac{\\sin\\theta}{\\cos 3\\theta}=\\tfrac12\\left(\\tan 3\\theta-\\tan\\theta\\right)$ turns a sum whose angles triple at each step into a telescoping one. Derive it once from $\\tan 3\\theta-\\tan\\theta=\\dfrac{\\sin 2\\theta}{\\cos 3\\theta\\cos\\theta}$ and the whole sum collapses to the two end terms.",
+   "count": 1
+  },
+  {
+   "id": "sum-of-sec-squared-over-csc-squared",
+   "name": "Ratio of a sec-squared sum to a csc-squared sum",
+   "approach_note": "Square $\\cot\\theta-\\tan\\theta=2\\cot 2\\theta$ to get $\\sec^2\\theta=3+4\\cot^2 2\\theta-\\cot^2\\theta$. When the angles double at each step and the last one folds back onto the first by $\\theta\\mapsto\\pi-\\theta$, the $\\cot^2 2\\theta$ sum is the same as the $\\cot^2\\theta$ sum and everything cancels.",
+   "count": 1
+  },
+  {
+   "id": "compound-angle-from-quadratic-roots",
+   "name": "Compound angle from the roots of a quadratic",
+   "approach_note": "If $\\tan A,\\tan B$ are the roots, Vieta gives $\\tan A+\\tan B$ and $\\tan A\\tan B$, which is exactly what $\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$ needs. For a half-angle target, go through $\\sin^2\\tfrac{S}{2}=\\dfrac{1-\\cos S}{2}$ — and settle the **sign** of $\\cos S$ by locating $A+B$ from the actual roots, not by guessing.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "triple-angle-product-of-sines",
+   "format": "single",
+   "question": "If $\\sin\\left(\\dfrac{\\pi}{18}\\right)\\sin\\left(\\dfrac{5\\pi}{18}\\right)\\sin\\left(\\dfrac{7\\pi}{18}\\right) = K$, then the value of $\\sin\\left(\\dfrac{10K\\pi}{3}\\right)$ is:",
+   "options": [
+    "$\\frac{\\sqrt3 + 1}{2\\sqrt2}$",
+    "$\\frac{\\sqrt3 - 1}{\\sqrt2}$",
+    "$\\frac{\\sqrt3}{2}$",
+    "$\\frac{1}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\frac{\\sqrt3 + 1}{2\\sqrt2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Convert to degrees.** $\\dfrac{\\pi}{18}=10^\\circ$, $\\dfrac{5\\pi}{18}=50^\\circ$, $\\dfrac{7\\pi}{18}=70^\\circ$, so\n$$K = \\sin 10^\\circ \\sin 50^\\circ \\sin 70^\\circ.$$\n\n**Spot the pattern.** With $\\theta = 10^\\circ$ the three angles are $\\theta$, $60^\\circ - \\theta$ and $60^\\circ + \\theta$. The standard identity is\n$$\\sin\\theta\\,\\sin(60^\\circ-\\theta)\\,\\sin(60^\\circ+\\theta) = \\tfrac14\\sin 3\\theta.$$\n\n*Why:* $\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta) = \\sin^2 60^\\circ - \\sin^2\\theta = \\tfrac34 - \\sin^2\\theta$, and multiplying by $\\sin\\theta$ gives $\\tfrac34\\sin\\theta - \\sin^3\\theta = \\tfrac14\\left(3\\sin\\theta - 4\\sin^3\\theta\\right) = \\tfrac14\\sin 3\\theta$.\n\n**Evaluate $K$.**\n$$K = \\tfrac14 \\sin 30^\\circ = \\tfrac14 \\cdot \\tfrac12 = \\tfrac18.$$\n\n**Substitute.**\n$$\\sin\\!\\left(\\frac{10K\\pi}{3}\\right) = \\sin\\!\\left(\\frac{10\\pi}{3 \\times 8}\\right) = \\sin\\!\\left(\\frac{5\\pi}{12}\\right) = \\sin 75^\\circ.$$\n\n**Finish.**\n$$\\sin 75^\\circ = \\sin(45^\\circ + 30^\\circ) = \\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2} + \\frac{\\sqrt2}{2}\\cdot\\frac12 = \\frac{\\sqrt6 + \\sqrt2}{4} = \\frac{\\sqrt3 + 1}{2\\sqrt2}.$$\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "telescoping-sin-over-cos-chain",
+   "format": "numerical",
+   "question": "If $A = \\dfrac{\\sin 3^\\circ}{\\cos 9^\\circ} + \\dfrac{\\sin 9^\\circ}{\\cos 27^\\circ} + \\dfrac{\\sin 27^\\circ}{\\cos 81^\\circ}$ and $B = \\tan 81^\\circ - \\tan 3^\\circ$, then $\\dfrac{B}{A}$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Find the identity behind a single term.** Start from\n$$\\tan 3\\theta - \\tan\\theta = \\frac{\\sin 3\\theta\\cos\\theta - \\cos 3\\theta\\sin\\theta}{\\cos 3\\theta\\cos\\theta} = \\frac{\\sin 2\\theta}{\\cos 3\\theta\\cos\\theta}.$$\nSince $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta$, the $\\cos\\theta$ cancels:\n$$\\tan 3\\theta - \\tan\\theta = \\frac{2\\sin\\theta}{\\cos 3\\theta} \\quad\\Longrightarrow\\quad \\boxed{\\;\\frac{\\sin\\theta}{\\cos 3\\theta} = \\frac12\\left(\\tan 3\\theta - \\tan\\theta\\right).\\;}$$\n\n**Apply it to each term.** The angles triple at every step — $3^\\circ \\to 9^\\circ \\to 27^\\circ \\to 81^\\circ$ — which is exactly what the identity needs:\n$$\\frac{\\sin 3^\\circ}{\\cos 9^\\circ} = \\tfrac12(\\tan 9^\\circ - \\tan 3^\\circ),$$\n$$\\frac{\\sin 9^\\circ}{\\cos 27^\\circ} = \\tfrac12(\\tan 27^\\circ - \\tan 9^\\circ),$$\n$$\\frac{\\sin 27^\\circ}{\\cos 81^\\circ} = \\tfrac12(\\tan 81^\\circ - \\tan 27^\\circ).$$\n\n**Telescope.** Adding, every interior tangent cancels:\n$$A = \\tfrac12\\left(\\tan 81^\\circ - \\tan 3^\\circ\\right) = \\tfrac12 B.$$\n\n**Therefore**\n$$\\frac{B}{A} = 2.$$\n\n**Answer: 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "sum-of-sec-squared-over-csc-squared",
+   "format": "numerical",
+   "question": "Let $\\vec{a}_k = (\\tan\\theta_k)\\,\\hat{i} + \\hat{j}$ and $\\vec{b}_k = \\hat{i} - (\\cot\\theta_k)\\,\\hat{j}$, where $\\theta_k = \\dfrac{2^{\\,k-1}\\pi}{2^{\\,n} + 1}$, for some $n \\in \\mathbb{N}$, $n > 5$. Then the value of $\\dfrac{\\displaystyle\\sum_{k=1}^{n}\\left|\\vec{a}_k\\right|^2}{\\displaystyle\\sum_{k=1}^{n}\\left|\\vec{b}_k\\right|^2}$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Write the two sums in trigonometric form.**\n$$\\left|\\vec{a}_k\\right|^2 = \\tan^2\\theta_k + 1 = \\sec^2\\theta_k, \\qquad \\left|\\vec{b}_k\\right|^2 = 1 + \\cot^2\\theta_k = \\csc^2\\theta_k.$$\nSo we need $\\dfrac{\\sum \\sec^2\\theta_k}{\\sum \\csc^2\\theta_k}$.\n\n**A relation between $\\sec^2$ and cotangents.** From $\\cot\\theta - \\tan\\theta = 2\\cot 2\\theta$, squaring gives\n$$\\cot^2\\theta - 2 + \\tan^2\\theta = 4\\cot^2 2\\theta \\quad\\Longrightarrow\\quad \\tan^2\\theta = 4\\cot^2 2\\theta + 2 - \\cot^2\\theta,$$\nhence\n$$\\sec^2\\theta = 1 + \\tan^2\\theta = 3 + 4\\cot^2 2\\theta - \\cot^2\\theta.$$\n\n**Sum over $k$.** Writing $C = \\displaystyle\\sum_{k=1}^{n}\\cot^2\\theta_k$,\n$$\\sum_{k=1}^{n}\\sec^2\\theta_k = 3n + 4\\sum_{k=1}^{n}\\cot^2(2\\theta_k) - C.$$\n\n**The doubled angles reproduce the same set.** Because $\\theta_k = \\dfrac{2^{\\,k-1}\\pi}{2^{\\,n}+1}$, doubling moves along the list, $2\\theta_k = \\theta_{k+1}$ for $k < n$. For the last one,\n$$2\\theta_n = \\frac{2^{\\,n}\\pi}{2^{\\,n}+1} = \\pi - \\frac{\\pi}{2^{\\,n}+1} = \\pi - \\theta_1,$$\nand $\\cot^2(\\pi - \\theta_1) = \\cot^2\\theta_1$. So the doubled angles give back exactly the same multiset of $\\cot^2$ values:\n$$\\sum_{k=1}^{n}\\cot^2(2\\theta_k) = \\sum_{k=2}^{n}\\cot^2\\theta_k + \\cot^2\\theta_1 = C.$$\n\n**Collapse.**\n$$\\sum_{k=1}^{n}\\sec^2\\theta_k = 3n + 4C - C = 3(n + C) = 3\\sum_{k=1}^{n}\\left(1 + \\cot^2\\theta_k\\right) = 3\\sum_{k=1}^{n}\\csc^2\\theta_k.$$\n\n**Therefore the ratio is $3$, for every $n$.**\n\n**Answer: 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q06",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "compound-angle-from-quadratic-roots",
+   "format": "single",
+   "question": "Let $\\tan A$, $\\tan B$, where $A, B \\in \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$, be the roots of the quadratic equation $x^2 - 2x - 5 = 0$. Then $20\\sin^2\\left(\\dfrac{A+B}{2}\\right)$ is equal to:",
+   "options": [
+    "— (this option did not render in the source paper)",
+    "$-2\\sqrt{10}$",
+    "$10 - 3\\sqrt{10}$",
+    "$10 - \\sqrt{10}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$10 - 3\\sqrt{10}$"
+   },
+   "answer_source": "official",
+   "solution": "**Vieta.** From $x^2 - 2x - 5 = 0$,\n$$\\tan A + \\tan B = 2, \\qquad \\tan A\\,\\tan B = -5.$$\n\n**Compound angle.** Writing $S = A + B$,\n$$\\tan S = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B} = \\frac{2}{1 - (-5)} = \\frac{2}{6} = \\frac13.$$\n\n**Fix the sign of $\\cos S$.** $\\tan S = \\tfrac13$ allows $\\cos S = \\pm\\dfrac{3}{\\sqrt{10}}$, so we must locate $S$. The roots of the quadratic are $x = 1 \\pm \\sqrt6$, i.e. $\\tan A = 1+\\sqrt6 \\approx 3.449$ and $\\tan B = 1-\\sqrt6 \\approx -1.449$. With $A, B \\in \\left(-\\tfrac{\\pi}{2}, \\tfrac{\\pi}{2}\\right)$ this gives $A \\approx 1.289$ and $B \\approx -0.967$, so $S \\approx 0.322$ — a **first-quadrant** angle. Hence\n$$\\cos S = \\frac{3}{\\sqrt{10}}.$$\n\n**Half-angle.**\n$$20\\sin^2\\frac{S}{2} = 20 \\cdot \\frac{1 - \\cos S}{2} = 10\\left(1 - \\frac{3}{\\sqrt{10}}\\right) = 10 - \\frac{30}{\\sqrt{10}} = 10 - 3\\sqrt{10}.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Option 1 is blank in the source paper's option list, so it is shown here as a placeholder. The keyed answer is option 3, which is legible and is the value derived below."
+  }
+ ]
+}

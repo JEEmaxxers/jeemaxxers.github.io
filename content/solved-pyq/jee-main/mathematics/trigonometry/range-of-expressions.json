@@ -1,0 +1,104 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.trigonometry",
+ "chapterSlug": "trigonometry",
+ "chapterFullSlug": "mat-trigonometry",
+ "chapterName": "Trigonometric Ratios, Identities & Equations",
+ "unit": "Trigonometry",
+ "subtopic": "mat.trigonometry.range-of-expressions",
+ "subtopicSlug": "range-of-expressions",
+ "subtopicName": "Range of trigonometric expressions",
+ "patterns": [
+  {
+   "id": "integer-values-attained-by-a-bounded-expression",
+   "name": "Which integers a bounded expression can equal",
+   "approach_note": "Simplify the expression to a single trigonometric function first — here $2(\\cos^8\\theta-\\sin^8\\theta)\\sec 2\\theta$ collapses to $2-\\sin^2 2\\theta$. Then read off the exact range, paying attention to which endpoints the stated domain **excludes**, and only then ask which integers (or perfect squares) lie inside.",
+   "count": 1
+  },
+  {
+   "id": "quadratic-in-cosine-parameter-range",
+   "name": "Parameter range for a quadratic in cos x",
+   "approach_note": "Substitute $t=\\cos x$ with $t\\in[-1,1]$ and treat the problem as the range of a quadratic on a closed interval. Check where the vertex lies: if it falls outside $[-1,1]$ the function is monotonic there and the range is just the two endpoint values.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.range-of-expressions",
+   "pattern_id": "integer-values-attained-by-a-bounded-expression",
+   "format": "single",
+   "question": "Let $P = \\{\\theta \\in [0, 4\\pi] : \\tan^2\\theta \\ne 1\\}$ and $S = \\{a \\in \\mathbb{Z} : 2(\\cos^8\\theta - \\sin^8\\theta)\\sec 2\\theta = a^2,\\; \\theta \\in P\\}$. Then $n(S)$ is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "0"
+   },
+   "answer_source": "official",
+   "solution": "**Factor the eighth powers.**\n$$\\cos^8\\theta - \\sin^8\\theta = (\\cos^4\\theta + \\sin^4\\theta)(\\cos^4\\theta - \\sin^4\\theta) = (\\cos^4\\theta + \\sin^4\\theta)(\\cos^2\\theta - \\sin^2\\theta),$$\nand $\\cos^2\\theta - \\sin^2\\theta = \\cos 2\\theta$.\n\n**The secant cancels.**\n$$2(\\cos^8\\theta - \\sin^8\\theta)\\sec 2\\theta = 2(\\cos^4\\theta + \\sin^4\\theta).$$\n\n**Simplify what is left.**\n$$\\cos^4\\theta + \\sin^4\\theta = (\\cos^2\\theta + \\sin^2\\theta)^2 - 2\\sin^2\\theta\\cos^2\\theta = 1 - \\frac{\\sin^2 2\\theta}{2},$$\nso the expression equals\n$$2 - \\sin^2 2\\theta.$$\n\n**Use the domain.** The condition $\\tan^2\\theta \\ne 1$ removes exactly the angles $\\theta = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}$, which are precisely where $\\sin^2 2\\theta = 1$ (and where $\\sec 2\\theta$ is undefined anyway). So\n$$\\sin^2 2\\theta \\in [0, 1) \\quad\\Longrightarrow\\quad 2 - \\sin^2 2\\theta \\in (1,\\, 2].$$\n\n**Which perfect squares lie in $(1, 2]$?** For an integer $a$, $a^2 \\in \\{0, 1, 4, 9, \\ldots\\}$. None of these lies in $(1,2]$: $a^2 = 1$ is excluded because the value $1$ is never attained, and $a^2 = 4$ already exceeds the maximum $2$.\n\nHence no integer $a$ works:\n$$n(S) = 0.$$\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.range-of-expressions",
+   "pattern_id": "quadratic-in-cosine-parameter-range",
+   "format": "single",
+   "question": "The sum of all the integral values of $p$ such that the equation $3\\sin^2 x + 12\\cos x - 3 = p$, $x \\in \\mathbb{R}$, has at least one solution, is:",
+   "options": [
+    "$-54$",
+    "$-60$",
+    "$-75$",
+    "$-84$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-75$"
+   },
+   "answer_source": "official",
+   "solution": "**Turn it into a quadratic in $\\cos x$.** Using $\\sin^2 x = 1 - \\cos^2 x$,\n$$3(1 - \\cos^2 x) + 12\\cos x - 3 = -3\\cos^2 x + 12\\cos x.$$\nSo with $t = \\cos x \\in [-1, 1]$ the equation is $p = f(t)$ where\n$$f(t) = -3t^2 + 12t = -3(t-2)^2 + 12.$$\n\n**Range of $f$ on $[-1,1]$.** The vertex sits at $t = 2$, outside the interval, so $f$ is strictly increasing on $[-1,1]$:\n$$f(-1) = -3 - 12 = -15, \\qquad f(1) = -3 + 12 = 9.$$\nHence the equation has a solution exactly when\n$$p \\in [-15,\\, 9].$$\n\n**Sum the integers in that range.** The integers $-15, -14, \\ldots, 9$ pair up: $-9$ with $9$, $-8$ with $8$, and so on down to $0$, all cancelling. What survives is $-15, -14, -13, -12, -11, -10$:\n$$\\sum = -(10 + 11 + 12 + 13 + 14 + 15) = -75.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

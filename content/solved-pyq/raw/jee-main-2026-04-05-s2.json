@@ -750,11 +750,11 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "equating-two-cosine-products",
    "format": "numerical",
-   "question": "",
+   "question": "If $S = \\left\\{\\theta \\in [-\\pi, \\pi] : \\cos\\theta\\,\\cos\\dfrac{5\\theta}{2} = \\cos 7\\theta\\,\\cos\\dfrac{7\\theta}{2}\\right\\}$, then $n(S)$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -762,10 +762,10 @@
     "text": "19"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Expand both products.** Using $2\\cos A\\cos B = \\cos(A+B) + \\cos(A-B)$:\n$$2\\cos\\theta\\cos\\frac{5\\theta}{2} = \\cos\\frac{7\\theta}{2} + \\cos\\frac{3\\theta}{2},$$\n$$2\\cos 7\\theta\\cos\\frac{7\\theta}{2} = \\cos\\frac{21\\theta}{2} + \\cos\\frac{7\\theta}{2}.$$\n\n**Cancel the common term.** The equation becomes simply\n$$\\cos\\frac{3\\theta}{2} = \\cos\\frac{21\\theta}{2}.$$\n\n**Both families of solutions.** $\\cos\\alpha = \\cos\\beta$ means $\\beta = \\pm\\alpha + 2k\\pi$:\n\n- $\\dfrac{21\\theta}{2} - \\dfrac{3\\theta}{2} = 2k\\pi \\;\\Rightarrow\\; 9\\theta = 2k\\pi \\;\\Rightarrow\\; \\theta = \\dfrac{2k\\pi}{9}$,\n- $\\dfrac{21\\theta}{2} + \\dfrac{3\\theta}{2} = 2k\\pi \\;\\Rightarrow\\; 12\\theta = 2k\\pi \\;\\Rightarrow\\; \\theta = \\dfrac{k\\pi}{6}$.\n\n**Count each family in $[-\\pi, \\pi]$.**\n\n- $\\theta = \\dfrac{2k\\pi}{9}$ needs $|k| \\le 4.5$, so $k = -4, \\ldots, 4$: **9 values**.\n- $\\theta = \\dfrac{k\\pi}{6}$ needs $|k| \\le 6$, so $k = -6, \\ldots, 6$: **13 values**.\n\n**Remove the overlap.** $\\dfrac{2k}{9} = \\dfrac{m}{6}$ gives $4k = 3m$, so $k$ must be a multiple of $3$: $k = -3, 0, 3$, i.e.\n$$\\theta = -\\frac{2\\pi}{3},\\; 0,\\; \\frac{2\\pi}{3} \\quad\\text{— 3 shared values.}$$\n\n**Total.**\n$$n(S) = 9 + 13 - 3 = 19.$$\n\n**Answer: 19.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q24",
