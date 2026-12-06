@@ -1,0 +1,134 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.straight-lines",
+ "chapterSlug": "straight-lines",
+ "chapterFullSlug": "mat-straight-lines",
+ "chapterName": "Straight Lines & Pair of Lines",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+ "subtopicSlug": "angle-bisectors-and-reflections",
+ "subtopicName": "Angle bisectors and reflections in a line",
+ "patterns": [
+  {
+   "id": "telling-the-obtuse-bisector-from-the-acute-one",
+   "name": "Telling the obtuse-angle bisector from the acute one",
+   "approach_note": "Both bisectors come from $\\dfrac{L_1}{|n_1|} = \\pm\\dfrac{L_2}{|n_2|}$; the quick way to label them is to average the two lines' direction angles for the acute bisector and take the perpendicular for the obtuse one.",
+   "count": 1
+  },
+  {
+   "id": "isosceles-configuration-about-an-angle-bisector",
+   "name": "Two equal segments on half-lines symmetric about a bisector",
+   "approach_note": "Half-lines of the form $x - m|y| = \\alpha$ are a mirror-image pair, so the configuration is isosceles about the $x$-axis and the chord is perpendicular to it. Find the vertex angle first — if it is $60^\\circ$ the triangle is equilateral and everything else follows.",
+   "count": 1
+  },
+  {
+   "id": "reflecting-a-ray-in-a-mirror-line",
+   "name": "Reflecting a ray off a mirror line",
+   "approach_note": "Reflect the **source point** in the mirror once, and every reflected ray passes through that single image point. Each reflected ray is then the line joining the image to the point where its incident ray met the mirror.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s1-q11",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.straight-lines",
+   "chapter_name": "Straight Lines & Pair of Lines",
+   "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+   "pattern_id": "telling-the-obtuse-bisector-from-the-acute-one",
+   "format": "single",
+   "question": "Let the line $L_1 : x + 3 = 0$ intersect the lines $L_2 : x - y = 0$ and $L_3 : 3x + y = 0$ at the points A and B respectively. Let the bisector of the obtuse angle between the lines $L_2$ and $L_3$ intersect the line $L_1$ at the point C. Then $BC^2 : AC^2$ is equal to:",
+   "options": [
+    "5 : 1",
+    "1 : 5",
+    "2 : 3",
+    "3 : 2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "5 : 1"
+   },
+   "answer_source": "official",
+   "solution": "**The two points on $L_1$.** $L_1$ is the vertical line $x = -3$.\n\n$$A = L_1 \\cap L_2:\\ y = x = -3 \\;\\Rightarrow\\; A = (-3, -3)$$\n$$B = L_1 \\cap L_3:\\ y = -3x = 9 \\;\\Rightarrow\\; B = (-3, 9)$$\n\n**Find the bisectors.** $L_2$ and $L_3$ both pass through the origin, so the bisectors do too:\n\n$$\\frac{x-y}{\\sqrt2} = \\pm\\frac{3x+y}{\\sqrt{10}} \\;\\Longrightarrow\\; \\sqrt5\\,(x-y) = \\pm(3x+y)$$\n\nTaking the two signs and simplifying gives the slopes $m = 2 + \\sqrt5$ and $m = 2 - \\sqrt5$.\n\n**Which one bisects the obtuse angle?** $L_2$ has direction angle $45^\\circ$ and $L_3$ has direction angle $\\arctan(-3) = 108.43^\\circ$, so the angle between them is $63.43^\\circ$ — acute. The bisector of *that* angle has direction angle\n\n$$\\frac{45^\\circ + 108.43^\\circ}{2} = 76.72^\\circ, \\qquad \\tan 76.72^\\circ = 4.236 = 2+\\sqrt5$$\n\nThe obtuse bisector is perpendicular to it, with slope $-1/(2+\\sqrt5) = 2 - \\sqrt5$. So\n\n$$\\text{obtuse bisector}: \\quad y = (2-\\sqrt5)\\,x$$\n\n**Locate C.** Putting $x = -3$,\n\n$$C = \\left(-3,\\ 3\\sqrt5 - 6\\right) \\approx (-3,\\ 0.708)$$\n\n**The two lengths.** All three points lie on the vertical line $x = -3$, so distances are just differences of $y$:\n\n$$AC = (3\\sqrt5 - 6) - (-3) = 3\\sqrt5 - 3 = 3(\\sqrt5 - 1)$$\n$$BC = 9 - (3\\sqrt5 - 6) = 15 - 3\\sqrt5 = 3(5 - \\sqrt5) = 3\\sqrt5(\\sqrt5-1)$$\n\n**Ratio.**\n\n$$\\frac{BC^2}{AC^2} = \\frac{9 \\cdot 5\\,(\\sqrt5-1)^2}{9\\,(\\sqrt5-1)^2} = 5$$\n\nSo $BC^2 : AC^2 = 5 : 1$. (Had we taken the acute bisector by mistake we would have got $1:5$, which is why option 2 is there.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q23",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.straight-lines",
+   "chapter_name": "Straight Lines & Pair of Lines",
+   "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+   "pattern_id": "isosceles-configuration-about-an-angle-bisector",
+   "format": "numerical",
+   "question": "Let A, B be points on the two half-lines $x - \\sqrt3\\,|y| = \\alpha$, $\\alpha > 0$, at a distance of $\\alpha$ from their point of intersection P. The line segment AB meets the angle bisector of the given half-lines at the point Q. If $PQ = \\dfrac{9}{2}$ and R is the radius of the circumcircle of $\\triangle PAB$, then $\\dfrac{\\alpha^2}{R}$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 9,
+    "text": "9"
+   },
+   "answer_source": "official",
+   "solution": "**Unpack the modulus.** The equation $x - \\sqrt3\\,|y| = \\alpha$ splits into\n\n$$y \\ge 0:\\quad x - \\sqrt3\\,y = \\alpha, \\qquad\\qquad y \\le 0:\\quad x + \\sqrt3\\,y = \\alpha$$\n\nThe two meet where $y = 0$, i.e. at\n\n$$P = (\\alpha, 0)$$\n\nThey are mirror images in the $x$-axis, so the **angle bisector is the $x$-axis itself**.\n\n**The vertex angle.** The upper half-line has direction $(\\sqrt3, 1)$, at $30^\\circ$ to the $x$-axis; the lower one is at $-30^\\circ$. The angle at $P$ is therefore\n\n$$\\angle APB = 60^\\circ$$\n\n**The triangle is equilateral.** $PA = PB = \\alpha$ by hypothesis, and the included angle is $60^\\circ$, so the third side is also $\\alpha$:\n\n$$AB = \\alpha$$\n\n**Use $PQ$ to find $\\alpha$.** By symmetry $AB$ is perpendicular to the bisector, and $Q$ is its midpoint. In the right triangle $PQA$,\n\n$$PQ = PA\\cos 30^\\circ = \\frac{\\alpha\\sqrt3}{2}$$\n\n$$\\frac{\\alpha\\sqrt3}{2} = \\frac92 \\;\\Longrightarrow\\; \\alpha = \\frac{9}{\\sqrt3} = 3\\sqrt3$$\n\n**Circumradius.** For an equilateral triangle of side $s$,\n\n$$R = \\frac{s}{\\sqrt3} = \\frac{\\alpha}{\\sqrt3}$$\n\n**Finish.**\n\n$$\\frac{\\alpha^2}{R} = \\frac{\\alpha^2 \\sqrt3}{\\alpha} = \\alpha\\sqrt3 = 3\\sqrt3 \\cdot \\sqrt3 = 9$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q22",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.straight-lines",
+   "chapter_name": "Straight Lines & Pair of Lines",
+   "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+   "pattern_id": "reflecting-a-ray-in-a-mirror-line",
+   "format": "numerical",
+   "question": "From the point $(-1, -1)$, two rays are sent making angles of $45^\\circ$ with the line $x + y = 0$. These rays get reflected from the mirror $x + 2y = 1$. If the equations of the reflected rays are $ax + by = 9$ and $cx + dy = 7$, with $a, b, c, d \\in \\mathbb{Z}$, then the value of $ad + bc$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 7,
+    "text": "7"
+   },
+   "answer_source": "official",
+   "solution": "**The two incident rays.** The line $x + y = 0$ has direction angle $135^\\circ$. Turning through $\\pm 45^\\circ$ gives $90^\\circ$ and $180^\\circ$, i.e. a **vertical** ray and a **horizontal** ray. Through $(-1,-1)$ these are\n\n$$x = -1 \\qquad\\text{and}\\qquad y = -1$$\n\n**Where they meet the mirror $x + 2y = 1$.**\n\n$$x = -1:\\ -1 + 2y = 1 \\Rightarrow y = 1, \\quad\\text{hit point } H_1 = (-1, 1)$$\n$$y = -1:\\ x - 2 = 1 \\Rightarrow x = 3, \\quad\\text{hit point } H_2 = (3, -1)$$\n\n**Reflect the source once.** Every ray leaving $(-1,-1)$ reflects as though it came from the mirror image of that point, so one reflection does for both rays. For $x + 2y - 1 = 0$,\n\n$$t = \\frac{(-1) + 2(-1) - 1}{1^2 + 2^2} = \\frac{-4}{5}$$\n\n$$(-1,-1)' = (-1,-1) - 2t\\,(1,2) = (-1,-1) + \\frac85(1,2) = \\left(\\frac35,\\ \\frac{11}{5}\\right)$$\n\n**Each reflected ray joins the image to its own hit point.**\n\n*Through $H_2 = (3,-1)$:* slope $= \\dfrac{\\tfrac{11}{5} + 1}{\\tfrac35 - 3} = \\dfrac{16/5}{-12/5} = -\\dfrac43$, so\n\n$$y + 1 = -\\tfrac43(x-3) \\;\\Longrightarrow\\; 4x + 3y = 9$$\n\n*Through $H_1 = (-1,1)$:* slope $= \\dfrac{\\tfrac{11}{5} - 1}{\\tfrac35 + 1} = \\dfrac{6/5}{8/5} = \\dfrac34$, so\n\n$$y - 1 = \\tfrac34(x+1) \\;\\Longrightarrow\\; 3x - 4y = -7 \\;\\Longrightarrow\\; -3x + 4y = 7$$\n\nMatching the given forms: $a = 4$, $b = 3$, $c = -3$, $d = 4$.\n\n**Finish.**\n\n$$ad + bc = 4(4) + 3(-3) = 16 - 9 = 7$$\n\n(The two reflected rays are perpendicular, as they must be — reflection preserves the angle between them, and the incident rays were at right angles.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

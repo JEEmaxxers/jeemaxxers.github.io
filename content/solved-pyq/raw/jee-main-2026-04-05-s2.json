@@ -731,11 +731,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+   "pattern_id": "reflecting-a-ray-in-a-mirror-line",
    "format": "numerical",
-   "question": "",
+   "question": "From the point $(-1, -1)$, two rays are sent making angles of $45^\\circ$ with the line $x + y = 0$. These rays get reflected from the mirror $x + 2y = 1$. If the equations of the reflected rays are $ax + by = 9$ and $cx + dy = 7$, with $a, b, c, d \\in \\mathbb{Z}$, then the value of $ad + bc$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -743,10 +743,10 @@
     "text": "7"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two incident rays.** The line $x + y = 0$ has direction angle $135^\\circ$. Turning through $\\pm 45^\\circ$ gives $90^\\circ$ and $180^\\circ$, i.e. a **vertical** ray and a **horizontal** ray. Through $(-1,-1)$ these are\n\n$$x = -1 \\qquad\\text{and}\\qquad y = -1$$\n\n**Where they meet the mirror $x + 2y = 1$.**\n\n$$x = -1:\\ -1 + 2y = 1 \\Rightarrow y = 1, \\quad\\text{hit point } H_1 = (-1, 1)$$\n$$y = -1:\\ x - 2 = 1 \\Rightarrow x = 3, \\quad\\text{hit point } H_2 = (3, -1)$$\n\n**Reflect the source once.** Every ray leaving $(-1,-1)$ reflects as though it came from the mirror image of that point, so one reflection does for both rays. For $x + 2y - 1 = 0$,\n\n$$t = \\frac{(-1) + 2(-1) - 1}{1^2 + 2^2} = \\frac{-4}{5}$$\n\n$$(-1,-1)' = (-1,-1) - 2t\\,(1,2) = (-1,-1) + \\frac85(1,2) = \\left(\\frac35,\\ \\frac{11}{5}\\right)$$\n\n**Each reflected ray joins the image to its own hit point.**\n\n*Through $H_2 = (3,-1)$:* slope $= \\dfrac{\\tfrac{11}{5} + 1}{\\tfrac35 - 3} = \\dfrac{16/5}{-12/5} = -\\dfrac43$, so\n\n$$y + 1 = -\\tfrac43(x-3) \\;\\Longrightarrow\\; 4x + 3y = 9$$\n\n*Through $H_1 = (-1,1)$:* slope $= \\dfrac{\\tfrac{11}{5} - 1}{\\tfrac35 + 1} = \\dfrac{6/5}{8/5} = \\dfrac34$, so\n\n$$y - 1 = \\tfrac34(x+1) \\;\\Longrightarrow\\; 3x - 4y = -7 \\;\\Longrightarrow\\; -3x + 4y = 7$$\n\nMatching the given forms: $a = 4$, $b = 3$, $c = -3$, $d = 4$.\n\n**Finish.**\n\n$$ad + bc = 4(4) + 3(-3) = 16 - 9 = 7$$\n\n(The two reflected rays are perpendicular, as they must be — reflection preserves the angle between them, and the incident rays were at right angles.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q23",

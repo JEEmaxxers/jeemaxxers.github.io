@@ -1651,6 +1651,45 @@
    "approach_note": "Never average the two variances. Use $\\sigma^2=\\dfrac{n_1(\\sigma_1^2+d_1^2)+n_2(\\sigma_2^2+d_2^2)}{n_1+n_2}$, where $d_i=\\bar x_i-\\bar x$ is each group's mean measured from the combined mean. The $d_i^2$ terms are the between-group spread, and leaving them out is the standard trap."
   }
  ],
+ "mat.straight-lines.angle-bisectors-and-reflections": [
+  {
+   "id": "telling-the-obtuse-bisector-from-the-acute-one",
+   "name": "Telling the obtuse-angle bisector from the acute one",
+   "approach_note": "Both bisectors come from $\\dfrac{L_1}{|n_1|} = \\pm\\dfrac{L_2}{|n_2|}$; the quick way to label them is to average the two lines' direction angles for the acute bisector and take the perpendicular for the obtuse one."
+  },
+  {
+   "id": "isosceles-configuration-about-an-angle-bisector",
+   "name": "Two equal segments on half-lines symmetric about a bisector",
+   "approach_note": "Half-lines of the form $x - m|y| = \\alpha$ are a mirror-image pair, so the configuration is isosceles about the $x$-axis and the chord is perpendicular to it. Find the vertex angle first — if it is $60^\\circ$ the triangle is equilateral and everything else follows."
+  },
+  {
+   "id": "reflecting-a-ray-in-a-mirror-line",
+   "name": "Reflecting a ray off a mirror line",
+   "approach_note": "Reflect the **source point** in the mirror once, and every reflected ray passes through that single image point. Each reflected ray is then the line joining the image to the point where its incident ray met the mirror."
+  }
+ ],
+ "mat.straight-lines.triangle-centres-and-loci": [
+  {
+   "id": "incentre-from-the-midpoints-of-the-sides",
+   "name": "Incentre when only the midpoints of the sides are given",
+   "approach_note": "Recover the vertices first: each vertex is the sum of the two nearer midpoints minus the far one. Then the incentre is the side-length-weighted average $(aA+bB+cC)/(a+b+c)$ — the weight opposite a vertex is that vertex's opposite side."
+  },
+  {
+   "id": "circumcentre-from-a-vertex-midpoint-and-centroid",
+   "name": "Circumcentre from a vertex, a midpoint and the centroid",
+   "approach_note": "The midpoint of AB gives B at once, and the centroid condition $A+B+C = 3G$ gives C. Then set two squared distances equal; the $x^2$ and $y^2$ terms cancel every time, leaving two linear equations."
+  },
+  {
+   "id": "orthocentre-of-an-equilateral-triangle-from-a-vertex-and-the-opposite-side",
+   "name": "Orthocentre of an equilateral triangle from one vertex and the opposite side",
+   "approach_note": "In an equilateral triangle the orthocentre, centroid and circumcentre coincide, so you only need the centroid. Drop the perpendicular from the vertex to the given line and move two thirds of the way along it."
+  },
+  {
+   "id": "locus-of-the-midpoint-of-an-intercept",
+   "name": "Locus of the midpoint of the intercept between the axes",
+   "approach_note": "Write the variable line in intercept form $x/p + y/q = 1$, put the midpoint at $(p/2, q/2)$, and feed the fixed point into the equation. The result is a relation between $1/p$ and $1/q$, which is why the locus carries an $xy$ term."
+  }
+ ],
  "mat.trigonometry.equations-counting-and-summing-roots": [
   {
    "id": "counting-roots-over-each-integer-parameter",

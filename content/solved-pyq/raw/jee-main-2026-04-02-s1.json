@@ -294,22 +294,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.triangle-centres-and-loci",
+   "pattern_id": "incentre-from-the-midpoints-of-the-sides",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the mid points of the sides of a triangle ABC be $\\left(\\dfrac{5}{2}, 7\\right)$, $\\left(\\dfrac{5}{2}, 3\\right)$ and $(4, 5)$. If its incentre is $(h, k)$, then $3h + k$ is equal to:",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "13"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recover the vertices.** Write the midpoints as $P = \\left(\\tfrac52, 7\\right)$, $Q = \\left(\\tfrac52, 3\\right)$, $R = (4,5)$. If $P$, $Q$, $R$ are the midpoints of $BC$, $CA$, $AB$, then each vertex is the sum of the two midpoints next to it minus the opposite one:\n\n$$A = Q + R - P = \\left(\\tfrac52 + 4 - \\tfrac52,\\ 3 + 5 - 7\\right) = (4, 1)$$\n$$B = R + P - Q = \\left(4 + \\tfrac52 - \\tfrac52,\\ 5 + 7 - 3\\right) = (4, 9)$$\n$$C = P + Q - R = \\left(\\tfrac52 + \\tfrac52 - 4,\\ 7 + 3 - 5\\right) = (1, 5)$$\n\n*Check:* the midpoint of $BC$ is $\\left(\\tfrac{4+1}{2}, \\tfrac{9+5}{2}\\right) = \\left(\\tfrac52, 7\\right) = P$. ✓ (The labelling of which midpoint belongs to which side does not matter — any other assignment gives the same three vertices in a different order, and the incentre is unchanged.)\n\n**Side lengths.**\n\n$$a = BC = \\sqrt{(4-1)^2 + (9-5)^2} = 5$$\n$$b = CA = \\sqrt{(1-4)^2 + (5-1)^2} = 5$$\n$$c = AB = \\sqrt{0 + (9-1)^2} = 8$$\n\n**Incentre.** It is the average of the vertices weighted by the *opposite* sides:\n\n$$I = \\frac{aA + bB + cC}{a+b+c} = \\frac{5(4,1) + 5(4,9) + 8(1,5)}{18}$$\n\n$$= \\frac{(20 + 20 + 8,\\ 5 + 45 + 40)}{18} = \\frac{(48, 90)}{18} = \\left(\\frac{8}{3},\\ 5\\right)$$\n\n**Finish.**\n\n$$3h + k = 3\\left(\\frac83\\right) + 5 = 8 + 5 = 13$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q10",

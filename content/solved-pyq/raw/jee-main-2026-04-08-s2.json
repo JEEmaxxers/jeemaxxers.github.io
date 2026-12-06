@@ -328,22 +328,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.triangle-centres-and-loci",
+   "pattern_id": "locus-of-the-midpoint-of-an-intercept",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If a straight line drawn through the point of intersection of the lines $4x + 3y - 1 = 0$ and $3x + 4y - 1 = 0$ meets the co-ordinate axes at the points P and Q, then the locus of the mid point of PQ is:",
+   "options": [
+    "$x + y - 7 = 0$",
+    "$x + y - 14xy = 0$",
+    "$2x + y + 14xy = 0$",
+    "$x + 2y - 14xy = 0$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$x + y - 14xy = 0$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the fixed point.** Subtracting the two equations gives $x - y = 0$, so $x = y$, and then $7x = 1$:\n\n$$\\left(\\frac17,\\ \\frac17\\right)$$\n\nEvery line in the family passes through this point.\n\n**Parametrise the variable line.** Let it cut the axes at $P = (p, 0)$ and $Q = (0, q)$, so in intercept form\n\n$$\\frac{x}{p} + \\frac{y}{q} = 1$$\n\nIts midpoint is\n\n$$(h, k) = \\left(\\frac{p}{2},\\ \\frac{q}{2}\\right) \\;\\Longrightarrow\\; p = 2h,\\quad q = 2k$$\n\n**Impose the fixed point.** Substituting $x = y = \\tfrac17$:\n\n$$\\frac{1}{7p} + \\frac{1}{7q} = 1 \\;\\Longrightarrow\\; \\frac1p + \\frac1q = 7$$\n\n**Convert to $h$ and $k$.**\n\n$$\\frac{1}{2h} + \\frac{1}{2k} = 7 \\;\\Longrightarrow\\; \\frac{k + h}{2hk} = 7 \\;\\Longrightarrow\\; h + k = 14hk$$\n\n**The locus.**\n\n$$x + y - 14xy = 0$$\n\nThe $xy$ term is unavoidable: the condition is linear in the *reciprocals* of the intercepts, so clearing denominators always produces a product term. A straight-line answer such as option 1 could never be right.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q11",

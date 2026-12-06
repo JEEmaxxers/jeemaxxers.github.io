@@ -362,22 +362,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+   "pattern_id": "telling-the-obtuse-bisector-from-the-acute-one",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the line $L_1 : x + 3 = 0$ intersect the lines $L_2 : x - y = 0$ and $L_3 : 3x + y = 0$ at the points A and B respectively. Let the bisector of the obtuse angle between the lines $L_2$ and $L_3$ intersect the line $L_1$ at the point C. Then $BC^2 : AC^2$ is equal to:",
+   "options": [
+    "5 : 1",
+    "1 : 5",
+    "2 : 3",
+    "3 : 2"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "5 : 1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two points on $L_1$.** $L_1$ is the vertical line $x = -3$.\n\n$$A = L_1 \\cap L_2:\\ y = x = -3 \\;\\Rightarrow\\; A = (-3, -3)$$\n$$B = L_1 \\cap L_3:\\ y = -3x = 9 \\;\\Rightarrow\\; B = (-3, 9)$$\n\n**Find the bisectors.** $L_2$ and $L_3$ both pass through the origin, so the bisectors do too:\n\n$$\\frac{x-y}{\\sqrt2} = \\pm\\frac{3x+y}{\\sqrt{10}} \\;\\Longrightarrow\\; \\sqrt5\\,(x-y) = \\pm(3x+y)$$\n\nTaking the two signs and simplifying gives the slopes $m = 2 + \\sqrt5$ and $m = 2 - \\sqrt5$.\n\n**Which one bisects the obtuse angle?** $L_2$ has direction angle $45^\\circ$ and $L_3$ has direction angle $\\arctan(-3) = 108.43^\\circ$, so the angle between them is $63.43^\\circ$ — acute. The bisector of *that* angle has direction angle\n\n$$\\frac{45^\\circ + 108.43^\\circ}{2} = 76.72^\\circ, \\qquad \\tan 76.72^\\circ = 4.236 = 2+\\sqrt5$$\n\nThe obtuse bisector is perpendicular to it, with slope $-1/(2+\\sqrt5) = 2 - \\sqrt5$. So\n\n$$\\text{obtuse bisector}: \\quad y = (2-\\sqrt5)\\,x$$\n\n**Locate C.** Putting $x = -3$,\n\n$$C = \\left(-3,\\ 3\\sqrt5 - 6\\right) \\approx (-3,\\ 0.708)$$\n\n**The two lengths.** All three points lie on the vertical line $x = -3$, so distances are just differences of $y$:\n\n$$AC = (3\\sqrt5 - 6) - (-3) = 3\\sqrt5 - 3 = 3(\\sqrt5 - 1)$$\n$$BC = 9 - (3\\sqrt5 - 6) = 15 - 3\\sqrt5 = 3(5 - \\sqrt5) = 3\\sqrt5(\\sqrt5-1)$$\n\n**Ratio.**\n\n$$\\frac{BC^2}{AC^2} = \\frac{9 \\cdot 5\\,(\\sqrt5-1)^2}{9\\,(\\sqrt5-1)^2} = 5$$\n\nSo $BC^2 : AC^2 = 5 : 1$. (Had we taken the acute bisector by mistake we would have got $1:5$, which is why option 2 is there.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q12",
@@ -391,22 +396,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.triangle-centres-and-loci",
+   "pattern_id": "circumcentre-from-a-vertex-midpoint-and-centroid",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the vertex A of a triangle ABC be $(1, 2)$, and the mid-point of the side AB be $(5, -1)$. If the centroid of this triangle is $(3, 4)$ and its circumcentre is $(\\alpha, \\beta)$, then $21(\\alpha + \\beta)$ is equal to:",
+   "options": [
+    "309",
+    "403",
+    "497",
+    "524"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "497"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find B from the midpoint.**\n\n$$\\frac{A + B}{2} = (5,-1) \\;\\Longrightarrow\\; B = 2(5,-1) - (1,2) = (9, -4)$$\n\n**Find C from the centroid.**\n\n$$A + B + C = 3G = (9, 12)$$\n$$C = (9,12) - (1,2) - (9,-4) = (-1, 14)$$\n\n**Circumcentre.** The point $(x, y)$ is equidistant from all three vertices.\n\nFrom $|PA|^2 = |PB|^2$:\n$$(x-1)^2 + (y-2)^2 = (x-9)^2 + (y+4)^2$$\n$$-2x - 4y + 5 = -18x + 8y + 97$$\n$$16x - 12y = 92 \\;\\Longrightarrow\\; 4x - 3y = 23 \\tag{i}$$\n\nFrom $|PA|^2 = |PC|^2$:\n$$(x-1)^2 + (y-2)^2 = (x+1)^2 + (y-14)^2$$\n$$-2x - 4y + 5 = 2x - 28y + 197$$\n$$-4x + 24y = 192 \\;\\Longrightarrow\\; x = 6y - 48 \\tag{ii}$$\n\n**Solve.** Substituting (ii) into (i):\n\n$$4(6y - 48) - 3y = 23 \\;\\Longrightarrow\\; 21y = 215 \\;\\Longrightarrow\\; y = \\frac{215}{21}$$\n$$x = 6\\left(\\frac{215}{21}\\right) - 48 = \\frac{1290 - 1008}{21} = \\frac{282}{21}$$\n\n**Finish.**\n\n$$\\alpha + \\beta = \\frac{282 + 215}{21} = \\frac{497}{21} \\;\\Longrightarrow\\; 21(\\alpha+\\beta) = 497$$\n\nThe factor 21 in the question is the giveaway that the denominators will be 21.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q13",

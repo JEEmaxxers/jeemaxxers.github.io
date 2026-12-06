@@ -755,11 +755,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.angle-bisectors-and-reflections",
+   "pattern_id": "isosceles-configuration-about-an-angle-bisector",
    "format": "numerical",
-   "question": "",
+   "question": "Let A, B be points on the two half-lines $x - \\sqrt3\\,|y| = \\alpha$, $\\alpha > 0$, at a distance of $\\alpha$ from their point of intersection P. The line segment AB meets the angle bisector of the given half-lines at the point Q. If $PQ = \\dfrac{9}{2}$ and R is the radius of the circumcircle of $\\triangle PAB$, then $\\dfrac{\\alpha^2}{R}$ is equal to ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -767,10 +767,10 @@
     "text": "9"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Unpack the modulus.** The equation $x - \\sqrt3\\,|y| = \\alpha$ splits into\n\n$$y \\ge 0:\\quad x - \\sqrt3\\,y = \\alpha, \\qquad\\qquad y \\le 0:\\quad x + \\sqrt3\\,y = \\alpha$$\n\nThe two meet where $y = 0$, i.e. at\n\n$$P = (\\alpha, 0)$$\n\nThey are mirror images in the $x$-axis, so the **angle bisector is the $x$-axis itself**.\n\n**The vertex angle.** The upper half-line has direction $(\\sqrt3, 1)$, at $30^\\circ$ to the $x$-axis; the lower one is at $-30^\\circ$. The angle at $P$ is therefore\n\n$$\\angle APB = 60^\\circ$$\n\n**The triangle is equilateral.** $PA = PB = \\alpha$ by hypothesis, and the included angle is $60^\\circ$, so the third side is also $\\alpha$:\n\n$$AB = \\alpha$$\n\n**Use $PQ$ to find $\\alpha$.** By symmetry $AB$ is perpendicular to the bisector, and $Q$ is its midpoint. In the right triangle $PQA$,\n\n$$PQ = PA\\cos 30^\\circ = \\frac{\\alpha\\sqrt3}{2}$$\n\n$$\\frac{\\alpha\\sqrt3}{2} = \\frac92 \\;\\Longrightarrow\\; \\alpha = \\frac{9}{\\sqrt3} = 3\\sqrt3$$\n\n**Circumradius.** For an equilateral triangle of side $s$,\n\n$$R = \\frac{s}{\\sqrt3} = \\frac{\\alpha}{\\sqrt3}$$\n\n**Finish.**\n\n$$\\frac{\\alpha^2}{R} = \\frac{\\alpha^2 \\sqrt3}{\\alpha} = \\alpha\\sqrt3 = 3\\sqrt3 \\cdot \\sqrt3 = 9$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q24",
