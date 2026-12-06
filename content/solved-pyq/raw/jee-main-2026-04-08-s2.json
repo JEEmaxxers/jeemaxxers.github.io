@@ -1216,22 +1216,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.spring-and-pendulum-systems",
+   "pattern_id": "effect-of-cutting-a-spring",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The frequency of oscillation of a mass $m$ suspended by a spring is $\\nu_1$. If the length of the spring is cut to half, the same mass oscillates with frequency $\\nu_2$. The value of $\\dfrac{\\nu_2}{\\nu_1}$ is ________.",
+   "options": [
+    "1",
+    "2",
+    "$\\sqrt{2}$",
+    "$\\sqrt{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\sqrt{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - how stiffness depends on length.** Stretch a spring and each turn shares the extension, so a spring of length $\\ell$ under force $F$ extends by an amount proportional to $\\ell$. Hence\n\n$$k \\propto \\frac{1}{\\ell}$$\n\nCutting the spring to half its length doubles the stiffness:\n\n$$k_2 = 2k_1$$\n\n(The same result follows from treating the original spring as two identical halves in series: $\\dfrac{1}{k_1} = \\dfrac{1}{k_2} + \\dfrac{1}{k_2}$, so $k_2 = 2k_1$.)\n\n**Step 2 - the frequency.** With the same mass hanging,\n\n$$\\nu = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}} \\;\\Longrightarrow\\; \\frac{\\nu_2}{\\nu_1} = \\sqrt{\\frac{k_2}{k_1}} = \\sqrt{2}$$\n\nSo $\\dfrac{\\nu_2}{\\nu_1} = \\sqrt 2$, the third option.\n\n*Why not 2:* the frequency goes as the **square root** of the stiffness. Doubling $k$ multiplies $\\nu$ by $\\sqrt2 \\approx 1.41$, not by $2$ - you would need four times the stiffness, i.e. a quarter of the original length, to double the frequency.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q38",

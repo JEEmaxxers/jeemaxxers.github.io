@@ -1211,22 +1211,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.shm-kinematics",
+   "pattern_id": "time-between-two-displacements-in-shm",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A particle is executing simple harmonic motion. Its amplitude is $A$ and time period is $5$ sec. The time required by it to move from $x = A$ to $x = \\dfrac{A}{\\sqrt{2}}$ is ________ sec.",
+   "options": [
+    "$1/4$",
+    "$5/4$",
+    "$5/8$",
+    "$3/8$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$5/8$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The motion starts at the extreme position $x = A$, so measure time from there and write\n\n$$x = A\\cos\\omega t, \\qquad \\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{5}\\ \\mathrm{rad/s}$$\n\nSet $x = \\dfrac{A}{\\sqrt{2}}$:\n\n$$A\\cos\\omega t = \\frac{A}{\\sqrt 2} \\;\\Longrightarrow\\; \\cos\\omega t = \\frac{1}{\\sqrt 2} \\;\\Longrightarrow\\; \\omega t = \\frac{\\pi}{4}$$\n\nTherefore\n\n$$t = \\frac{\\pi/4}{\\omega} = \\frac{\\pi/4}{2\\pi/5} = \\frac{5}{8}\\ \\mathrm{s}$$\n\nSo the time required is $\\dfrac{5}{8}\\ \\mathrm{s}$, the third option.\n\n*Phase-clock shortcut:* a phase of $\\pi/4$ is one eighth of a full cycle, so the answer is simply $T/8 = 5/8\\ \\mathrm{s}$. The useful landmarks to memorise are extreme $\\to A/\\sqrt2$ in $T/8$, extreme $\\to A/2$ in $T/6$, and extreme $\\to 0$ in $T/4$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q38",

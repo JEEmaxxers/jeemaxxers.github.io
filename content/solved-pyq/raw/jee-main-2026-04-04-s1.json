@@ -1574,11 +1574,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.shm-kinematics",
+   "pattern_id": "amplitude-and-period-from-a-v-squared-relation",
    "format": "numerical",
-   "question": "",
+   "question": "The velocity of a particle executing simple harmonic motion along $x$-axis is described as $v^2 = 50 - x^2$, where $x$ represents displacement. If the time period of motion is $\\dfrac{x}{7}$ s, the value of $x$ is ________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1586,10 +1586,10 @@
     "text": "44"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - compare with the standard SHM relation.** For simple harmonic motion of amplitude $A$ and angular frequency $\\omega$,\n\n$$v^2 = \\omega^2\\left(A^2 - x^2\\right) = \\omega^2A^2 - \\omega^2x^2$$\n\nThe given relation is $v^2 = 50 - x^2$. Matching the coefficient of $x^2$:\n\n$$\\omega^2 = 1 \\;\\Longrightarrow\\; \\omega = 1\\ \\mathrm{rad/s}$$\n\n(and matching the constant, $\\omega^2A^2 = 50$, so $A = \\sqrt{50}$ - not needed here).\n\n**Step 2 - the time period.**\n\n$$T = \\frac{2\\pi}{\\omega} = 2\\pi\\ \\mathrm{s}$$\n\n**Step 3 - match the stated form.** The question says $T = \\dfrac{x}{7}$ s, where this $x$ is a pure number, not the displacement:\n\n$$\\frac{x}{7} = 2\\pi \\;\\Longrightarrow\\; x = 14\\pi$$\n\nTaking $\\pi = \\dfrac{22}{7}$, as the $1/7$ in the question invites,\n\n$$x = 14\\times\\frac{22}{7} = 44$$\n\nSo the value is $\\mathbf{44}$.\n\n*Note on notation:* the symbol $x$ is used for two different things in this question - the displacement in $v^2 = 50 - x^2$ and the unknown number in $T = x/7$. Only the second is being asked for.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q49",

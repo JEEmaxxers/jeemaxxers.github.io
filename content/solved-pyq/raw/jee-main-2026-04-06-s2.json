@@ -1177,22 +1177,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.spring-and-pendulum-systems",
+   "pattern_id": "spring-constant-from-static-stretch",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A spring stretches by $2\\ \\mathrm{mm}$ when it is loaded with a mass of $200\\ \\mathrm{g}$. From equilibrium position the mass is further pulled down by $2\\ \\mathrm{mm}$ and released. The frequency associated with the system and maximum energy in the spring are ________ Hz and ________ J, respectively.\n\n(Take $g = 10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$\\dfrac{5\\sqrt{50}}{\\pi}$ and $8\\times10^{-3}$",
+    "$\\dfrac{5\\sqrt{50}}{\\pi}$ and $8$",
+    "$10\\sqrt{50}$ and $2\\times10^{-3}$",
+    "$\\dfrac{5\\sqrt{50}}{\\pi}$ and $16\\times10^{-3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{5\\sqrt{50}}{\\pi}$ and $8\\times10^{-3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - the spring constant.** At equilibrium the spring force balances the weight, with static stretch $x_0 = 2\\ \\mathrm{mm} = 2\\times10^{-3}\\ \\mathrm{m}$:\n\n$$kx_0 = mg \\;\\Longrightarrow\\; k = \\frac{(0.2)(10)}{2\\times10^{-3}} = 1000\\ \\mathrm{N/m}$$\n\n**Step 2 - the frequency.**\n\n$$\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{1000}{0.2}} = \\sqrt{5000} = 50\\sqrt{2}\\ \\mathrm{rad/s}$$\n\n$$\\nu = \\frac{\\omega}{2\\pi} = \\frac{50\\sqrt 2}{2\\pi} = \\frac{25\\sqrt 2}{\\pi} = \\frac{5\\sqrt{50}}{\\pi}\\ \\mathrm{Hz}$$\n\n(since $5\\sqrt{50} = 5\\cdot5\\sqrt2 = 25\\sqrt2$). That already rules out the third option.\n\n**Step 3 - maximum energy stored in the spring.** This is the step that separates the remaining options. The energy *in the spring* is $\\tfrac12 k x^2$ with $x$ measured from the spring's **natural length**, not from the equilibrium position. The mass oscillates with amplitude $A = 2\\ \\mathrm{mm}$ about an equilibrium that is already $x_0 = 2\\ \\mathrm{mm}$ below the natural length, so the greatest extension is\n\n$$x_{\\max} = x_0 + A = 2 + 2 = 4\\ \\mathrm{mm} = 4\\times10^{-3}\\ \\mathrm{m}$$\n\n$$E_{\\max} = \\tfrac12 k x_{\\max}^2 = \\tfrac12 (1000)\\left(4\\times10^{-3}\\right)^2 = \\tfrac12 (1000)\\left(1.6\\times10^{-5}\\right) = 8\\times10^{-3}\\ \\mathrm{J}$$\n\nSo the answer is $\\dfrac{5\\sqrt{50}}{\\pi}\\ \\mathrm{Hz}$ and $8\\times10^{-3}\\ \\mathrm{J}$ - the first option.\n\n*The distractor to notice:* $2\\times10^{-3}\\ \\mathrm{J}$ is $\\tfrac12 kA^2$, the total energy of the *oscillation*. That is a different quantity from the maximum energy held in the spring, which also carries the static stretch.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q37",

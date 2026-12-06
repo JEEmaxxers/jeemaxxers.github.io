@@ -1138,22 +1138,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.spring-and-pendulum-systems",
+   "pattern_id": "physical-pendulum-about-a-tangent-axis",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A uniform disc of radius $R$ and mass $M$ is free to oscillate about the axis $A$ as shown in the figure. For small oscillations the time period is ________.\n\n($g$ is acceleration due to gravity)",
+   "options": [
+    "$2\\pi\\sqrt{\\dfrac{5R}{4g}}$",
+    "$2\\pi\\sqrt{\\dfrac{2R}{3g}}$",
+    "$2\\pi\\sqrt{\\dfrac{3R}{2g}}$",
+    "$2\\pi\\sqrt{\\dfrac{3R}{g}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$2\\pi\\sqrt{\\dfrac{5R}{4g}}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "This is a physical (compound) pendulum, for which\n\n$$T = 2\\pi\\sqrt{\\frac{I}{Mgd}}$$\n\nwhere $I$ is the moment of inertia about the pivot axis and $d$ the distance from that axis to the centre of mass.\n\n**Step 1 - read the axis from the figure.** The line $A$ is drawn *in the plane of the page*, touching the disc at its topmost point, and the curved arrow shows the disc turning about that line. So the axis is a **tangent lying in the plane of the disc**, which means the relevant central axis is a diameter.\n\n**Step 2 - moment of inertia.** About a diameter a uniform disc has\n\n$$I_{\\text{cm}} = \\frac{MR^2}{4}$$\n\nThe tangent is parallel to that diameter and a distance $R$ from it, so by the parallel-axis theorem\n\n$$I = \\frac{MR^2}{4} + MR^2 = \\frac{5MR^2}{4}$$\n\n**Step 3 - distance to the centre of mass.** The centre of the disc is a distance $d = R$ below the tangent point.\n\n**Step 4 - put it together.**\n\n$$T = 2\\pi\\sqrt{\\frac{\\tfrac54 MR^2}{MgR}} = 2\\pi\\sqrt{\\frac{5R}{4g}}$$\n\nwhich is the first option.\n\n*The distinction that decides this question:* had the axis been **perpendicular** to the disc at a rim point, $I_{\\text{cm}}$ would be $MR^2/2$, giving $I = \\tfrac32 MR^2$ and $T = 2\\pi\\sqrt{3R/2g}$ - the third option, which is there precisely to catch that reading of the figure.",
+   "svg": "<svg viewBox=\"0 0 300 250\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"140\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><circle cx=\"140\" cy=\"125\" r=\"3\" fill=\"currentColor\"/><path d=\"M 240 50 L 245 62\"/><path d=\"M 245 62 L 238.98 56.92 L 245.63 54.15 Z\" fill=\"currentColor\"/><path d=\"M 20 40 L 285 40\"/><path d=\"M 140 40 A 85 85 0 1 0 140 210 A 85 85 0 1 0 140 40\"/><path d=\"M 140 125 L 225 125\"/><path d=\"M 232 20 A 11 20 0 1 1 232 60 A 11 20 0 1 1 232 20\"/><text x=\"140\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"184\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"140\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">M</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q36",

@@ -1468,22 +1468,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.shm-kinematics",
+   "pattern_id": "times-at-which-velocity-or-acceleration-vanishes",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The equation of motion of a particle is given by $x = a\\sin\\!\\left(50t + \\dfrac{\\pi}{3}\\right)$ cm. The particle will come to rest at time $t_1$ and it will have zero acceleration at time $t_2$. The $t_1$ and $t_2$ respectively are ________.",
+   "options": [
+    "$\\dfrac{\\pi}{300}\\ \\mathrm{s},\\ \\dfrac{\\pi}{75}\\ \\mathrm{s}$",
+    "$\\dfrac{\\pi}{75}\\ \\mathrm{s},\\ \\dfrac{\\pi}{300}\\ \\mathrm{s}$",
+    "$\\dfrac{\\pi}{300}\\ \\mathrm{s},\\ \\dfrac{\\pi}{25}\\ \\mathrm{s}$",
+    "$\\dfrac{\\pi}{50}\\ \\mathrm{s},\\ \\dfrac{\\pi}{100}\\ \\mathrm{s}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{\\pi}{300}\\ \\mathrm{s},\\ \\dfrac{\\pi}{75}\\ \\mathrm{s}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Write the phase as $\\phi = 50t + \\dfrac{\\pi}{3}$.\n\n**Velocity.**\n\n$$v = \\frac{dx}{dt} = 50a\\cos\\phi$$\n\nThe particle comes to rest when $\\cos\\phi = 0$, and the first such phase after $\\phi_0 = \\pi/3$ is $\\phi = \\pi/2$:\n\n$$50t_1 + \\frac{\\pi}{3} = \\frac{\\pi}{2} \\;\\Longrightarrow\\; 50t_1 = \\frac{\\pi}{2} - \\frac{\\pi}{3} = \\frac{\\pi}{6} \\;\\Longrightarrow\\; t_1 = \\frac{\\pi}{300}\\ \\mathrm{s}$$\n\n**Acceleration.**\n\n$$a_{\\text{acc}} = \\frac{d^2x}{dt^2} = -2500\\,a\\sin\\phi$$\n\nThis vanishes when $\\sin\\phi = 0$, and the first such phase after $\\pi/3$ is $\\phi = \\pi$:\n\n$$50t_2 + \\frac{\\pi}{3} = \\pi \\;\\Longrightarrow\\; 50t_2 = \\frac{2\\pi}{3} \\;\\Longrightarrow\\; t_2 = \\frac{2\\pi}{150} = \\frac{\\pi}{75}\\ \\mathrm{s}$$\n\nSo $t_1 = \\pi/300\\ \\mathrm{s}$ and $t_2 = \\pi/75\\ \\mathrm{s}$ - the first option.\n\n*Consistency check:* zero acceleration happens at the mean position and zero velocity at the extreme, and these alternate a quarter period apart. Here $T = 2\\pi/50 = \\pi/25\\ \\mathrm{s}$, and indeed $t_2 - t_1 = \\pi/75 - \\pi/300 = \\pi/100 = T/4$. ✓",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q46",

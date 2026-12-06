@@ -2474,6 +2474,45 @@
    "approach_note": "Build $\\vec m=NIA\\hat n$ first, keeping the unit normal exactly as given, then take $\\vec\\tau=\\vec m\\times\\vec B$. The direction of the answer is as much of the question as the size, so expand the cross product term by term instead of only computing magnitudes."
   }
  ],
+ "phy.oscillations.shm-kinematics": [
+  {
+   "id": "times-at-which-velocity-or-acceleration-vanishes",
+   "name": "When the velocity or the acceleration first vanishes",
+   "approach_note": "Differentiate the given $x(t)$ once for velocity and twice for acceleration, then ask what the phase angle must be for each to be zero. Velocity vanishes where the sine is at a turning point, acceleration where the displacement itself is zero - two different phase conditions, so two different times."
+  },
+  {
+   "id": "time-between-two-displacements-in-shm",
+   "name": "Time to travel between two displacements",
+   "approach_note": "Start the clock at the extreme position so that $x = A\\cos\\omega t$, then solve for the phase angle at the second displacement. The time is that phase divided by $\\omega = 2\\pi/T$, which usually comes out as a neat fraction of the period."
+  },
+  {
+   "id": "amplitude-and-period-from-a-v-squared-relation",
+   "name": "Amplitude and period from a v-squared versus x relation",
+   "approach_note": "Any SHM obeys $v^2 = \\omega^2(A^2 - x^2)$. Match the given expression term by term: the coefficient of $x^2$ gives $\\omega^2$ and the constant gives $\\omega^2A^2$. Everything else follows."
+  },
+  {
+   "id": "classify-functions-as-periodic-or-shm",
+   "name": "Classifying functions as periodic, SHM or neither",
+   "approach_note": "Expand powers of sines and cosines into sums of harmonics. A single harmonic is SHM; a sum of two different harmonics is periodic but not SHM; and two frequencies whose ratio is irrational never repeat at all."
+  }
+ ],
+ "phy.oscillations.spring-and-pendulum-systems": [
+  {
+   "id": "spring-constant-from-static-stretch",
+   "name": "Spring constant from the static stretch, then energy",
+   "approach_note": "The load at equilibrium gives $k = mg/x_0$ straight away, and the frequency follows. For the energy *stored in the spring*, measure the extension from the spring's natural length, not from the equilibrium position - the two differ by $x_0$."
+  },
+  {
+   "id": "effect-of-cutting-a-spring",
+   "name": "Effect of cutting a spring on its frequency",
+   "approach_note": "Stiffness is inversely proportional to length, so halving the spring doubles $k$. The frequency then scales as $\\sqrt{k}$ with the mass unchanged."
+  },
+  {
+   "id": "physical-pendulum-about-a-tangent-axis",
+   "name": "Physical pendulum swinging about a tangent axis",
+   "approach_note": "Use $T = 2\\pi\\sqrt{I/Mgd}$, where $d$ is the distance from the pivot to the centre of mass. Get $I$ with the parallel-axis theorem - and read the figure carefully to see whether the axis lies in the plane of the body or perpendicular to it, because the two give different $I$."
+  }
+ ],
  "phy.ray-optics.lenses": [
   {
    "id": "lens-makers-formula",

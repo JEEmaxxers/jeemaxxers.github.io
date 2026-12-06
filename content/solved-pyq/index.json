@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 621,
+   "count": 628,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 196,
+     "count": 203,
      "units": [
       {
        "name": "General & Mechanics",
@@ -530,6 +530,66 @@
             {
              "id": "work-done-by-friction-on-a-moving-support",
              "name": "Work done by friction when the whole support moves",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.oscillations",
+         "slug": "oscillations",
+         "fullSlug": "phy-oscillations",
+         "name": "Oscillations (SHM)",
+         "count": 7,
+         "subtopics": [
+          {
+           "id": "phy.oscillations.shm-kinematics",
+           "slug": "shm-kinematics",
+           "name": "Kinematics of SHM: phase, timing and amplitude",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "times-at-which-velocity-or-acceleration-vanishes",
+             "name": "When the velocity or the acceleration first vanishes",
+             "count": 1
+            },
+            {
+             "id": "time-between-two-displacements-in-shm",
+             "name": "Time to travel between two displacements",
+             "count": 1
+            },
+            {
+             "id": "amplitude-and-period-from-a-v-squared-relation",
+             "name": "Amplitude and period from a v-squared versus x relation",
+             "count": 1
+            },
+            {
+             "id": "classify-functions-as-periodic-or-shm",
+             "name": "Classifying functions as periodic, SHM or neither",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.oscillations.spring-and-pendulum-systems",
+           "slug": "spring-and-pendulum-systems",
+           "name": "Spring systems and physical pendulums",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "spring-constant-from-static-stretch",
+             "name": "Spring constant from the static stretch, then energy",
+             "count": 1
+            },
+            {
+             "id": "effect-of-cutting-a-spring",
+             "name": "Effect of cutting a spring on its frequency",
+             "count": 1
+            },
+            {
+             "id": "physical-pendulum-about-a-tangent-axis",
+             "name": "Physical pendulum swinging about a tangent axis",
              "count": 1
             }
            ]
@@ -4620,10 +4680,10 @@
   }
  },
  "totals": {
-  "published": 621,
+  "published": 628,
   "held": 5,
-  "notTranscribed": 49,
-  "subtopics": 199,
-  "patterns": 482
+  "notTranscribed": 42,
+  "subtopics": 201,
+  "patterns": 489
  }
 }
