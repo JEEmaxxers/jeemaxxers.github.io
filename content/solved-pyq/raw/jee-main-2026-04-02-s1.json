@@ -934,22 +934,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "momentum-force-angular-momentum-torque-check",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The position of an object having mass 0.1 kg as a function of time $t$ is given as $\\vec{r} = \\left(10t^2\\,\\hat{i} + 5t^3\\,\\hat{j}\\right)$ m. At $t = 1$ s, which of the following statements are **correct**?\n\nA. The linear momentum $\\vec{p} = \\left(2\\hat{i} + 1.5\\hat{j}\\right)$ kg·m/s.\n\nB. The force acting on the object $\\vec{F} = \\left(2\\hat{i} + 3\\hat{j}\\right)$ N.\n\nC. The angular momentum of the object about its origin $\\vec{L} = 15\\,\\hat{k}$ J s.\n\nD. The torque acting on the object about its origin $\\vec{\\tau} = 20\\,\\hat{k}$ N m.\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A, B and C only",
+    "B, C and D only",
+    "A, C and D only",
+    "A, B and D only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A, B and D only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Differentiate.**\n$$\\vec v = \\frac{d\\vec r}{dt} = \\left(20t\\,\\hat i + 15t^2\\,\\hat j\\right), \\qquad \\vec a = \\frac{d\\vec v}{dt} = \\left(20\\,\\hat i + 30t\\,\\hat j\\right).$$\n\n**At $t = 1$ s.**\n$$\\vec r = 10\\hat i + 5\\hat j, \\qquad \\vec v = 20\\hat i + 15\\hat j, \\qquad \\vec a = 20\\hat i + 30\\hat j.$$\n\n**Statement A.** $\\vec p = m\\vec v = 0.1\\left(20\\hat i + 15\\hat j\\right) = 2\\hat i + 1.5\\hat j$ — **correct**.\n\n**Statement B.** $\\vec F = m\\vec a = 0.1\\left(20\\hat i + 30\\hat j\\right) = 2\\hat i + 3\\hat j$ — **correct**.\n\n**Statement C.**\n$$\\vec L = \\vec r \\times \\vec p = \\left(10\\hat i + 5\\hat j\\right) \\times \\left(2\\hat i + 1.5\\hat j\\right) = \\left[(10)(1.5) - (5)(2)\\right]\\hat k = 5\\,\\hat k.$$\nThe statement claims $15\\,\\hat k$ — **incorrect**.\n\n**Statement D.**\n$$\\vec\\tau = \\vec r \\times \\vec F = \\left(10\\hat i + 5\\hat j\\right) \\times \\left(2\\hat i + 3\\hat j\\right) = \\left[(10)(3) - (5)(2)\\right]\\hat k = 20\\,\\hat k.$$\n— **correct**.\n\n**So A, B and D are correct.**\n\n**Answer: option 4.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q30",
@@ -992,22 +997,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "angular-acceleration-from-theta-of-t",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A particle is rotating in a circular path and at any instant its motion can be described as $\\theta = \\dfrac{5t^4}{40} - \\dfrac{t^3}{3}$. The angular acceleration of the particle after 10 seconds is ______ rad/s$^2$.",
+   "options": [
+    "150",
+    "120",
+    "130",
+    "170"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "130"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Simplify first.**\n$$\\theta = \\frac{5t^4}{40} - \\frac{t^3}{3} = \\frac{t^4}{8} - \\frac{t^3}{3}.$$\n\n**Angular velocity.**\n$$\\omega = \\frac{d\\theta}{dt} = \\frac{4t^3}{8} - \\frac{3t^2}{3} = \\frac{t^3}{2} - t^2.$$\n\n**Angular acceleration.**\n$$\\alpha = \\frac{d\\omega}{dt} = \\frac{3t^2}{2} - 2t.$$\n\n**At $t = 10$ s.**\n$$\\alpha = \\frac{3(100)}{2} - 2(10) = 150 - 20 = 130\\ \\mathrm{rad/s^2}.$$\n\n**Answer: option 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q32",

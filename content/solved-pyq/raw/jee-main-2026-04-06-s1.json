@@ -997,22 +997,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "angles-in-successive-equal-intervals",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A solid sphere of radius 4 cm and mass 5 kg is rotating (rotation axis is passing through the centre of the sphere) with an angular velocity of 1200 rpm. It is brought to rest in 10 s by applying a constant torque. The torque applied and the number of rotations it made before it comes to rest are ______ and ______ respectively.",
+   "options": [
+    "0.128 $\\pi$ Nm, 100",
+    "0.0128 $\\pi$ Nm, 50",
+    "0.128 $\\pi$ Nm, 50",
+    "0.0128 $\\pi$ Nm, 100"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "0.0128 $\\pi$ Nm, 100"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Moment of inertia.**\n$$I = \\frac25 mR^2 = \\frac25 (5)(0.04)^2 = 2 \\times 0.0016 = 0.0032\\ \\mathrm{kg\\,m^2}.$$\n\n**Initial angular velocity.**\n$$\\omega_0 = 1200\\ \\mathrm{rpm} = 20\\ \\mathrm{rev/s} = 40\\pi\\ \\mathrm{rad/s}.$$\n\n**Angular deceleration and torque.**\n$$\\alpha = \\frac{\\omega_0}{t} = \\frac{40\\pi}{10} = 4\\pi\\ \\mathrm{rad/s^2}, \\qquad \\tau = I\\alpha = 0.0032 \\times 4\\pi = 0.0128\\pi\\ \\mathrm{N\\,m}.$$\n\n**Number of rotations.** The deceleration is uniform, so the mean rate is half the initial one, $10\\ \\mathrm{rev/s}$, over $10\\ \\mathrm{s}$:\n$$N = 10 \\times 10 = 100\\ \\text{revolutions}.$$\nEquivalently $\\theta = \\tfrac12\\omega_0 t = \\tfrac12(40\\pi)(10) = 200\\pi$ rad, and $200\\pi / 2\\pi = 100$.",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "Held: our derivation disagrees with the official key. The deceleration is uniform from 1200 rpm (20 rev/s) to rest in 10 s, so the mean rate is 10 rev/s and the wheel turns 10 x 10 = 100 revolutions, giving option 4 (0.0128 pi N m, 100). The official key selects option 2 (0.0128 pi N m, 50). The torque agrees; only the revolution count differs. Not published pending a re-check of the key."
   },
   {
    "id": "jee-main-2026-04-06-s1-q32",

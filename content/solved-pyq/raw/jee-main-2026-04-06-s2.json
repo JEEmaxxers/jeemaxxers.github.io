@@ -905,22 +905,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "force-applied-at-the-top-of-a-rolling-body",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A solid sphere $(A)$ of mass $5m$ and a spherical shell $(B)$ of mass $m$, both having same radius, are placed on a rough surface. When a force of same magnitude is applied tangentially at the highest points of $A$ and $B$, they start rolling without slipping with an acceleration of $a_A$ and $a_B$, respectively. The ratio of $a_A$ and $a_B$ is ______.",
+   "options": [
+    "5 : 21",
+    "6 : 10",
+    "21 : 25",
+    "1 : 5"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "5 : 21"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the two equations.** Let $I = kMR^2$ and let $f$ be the friction at the contact point, taken positive in the direction of motion.\n\nTranslation:\n$$F + f = Ma. \\tag{1}$$\n\nRotation about the centre — the applied force acts at the top, a distance $R$ above the centre, and friction acts at the bottom, a distance $R$ below, so their torques oppose:\n$$FR - fR = I\\alpha = kMR^2 \\cdot \\frac{a}{R} \\;\\Longrightarrow\\; F - f = kMa. \\tag{2}$$\n\n**Add (1) and (2).**\n$$2F = Ma(1+k) \\;\\Longrightarrow\\; a = \\frac{2F}{M(1+k)}.$$\n\n**Apply to each body.**\n\n- **Solid sphere $A$:** $k = \\tfrac25$, $M = 5m$, so\n$$a_A = \\frac{2F}{5m\\left(\\tfrac75\\right)} = \\frac{2F}{7m}.$$\n- **Spherical shell $B$:** $k = \\tfrac23$, $M = m$, so\n$$a_B = \\frac{2F}{m\\left(\\tfrac53\\right)} = \\frac{6F}{5m}.$$\n\n**Ratio.**\n$$\\frac{a_A}{a_B} = \\frac{2/7}{6/5} = \\frac{2}{7} \\times \\frac{5}{6} = \\frac{10}{42} = \\frac{5}{21}.$$\n\n**Answer: option 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q29",

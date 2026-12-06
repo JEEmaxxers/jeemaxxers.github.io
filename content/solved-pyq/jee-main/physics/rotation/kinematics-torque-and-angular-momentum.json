@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.rotation",
+ "chapterSlug": "rotation",
+ "chapterFullSlug": "phy-rotation",
+ "chapterName": "Rotational Motion",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+ "subtopicSlug": "kinematics-torque-and-angular-momentum",
+ "subtopicName": "Rotational kinematics, torque and angular momentum",
+ "patterns": [
+  {
+   "id": "angular-acceleration-from-theta-of-t",
+   "name": "Angular acceleration by differentiating θ(t)",
+   "approach_note": "Differentiate twice and substitute — nothing more. The only trap is arithmetic: simplify the coefficients of $\\theta(t)$ before differentiating, so that you are not carrying a fraction like $\\tfrac{5}{40}$ through two derivatives.",
+   "count": 1
+  },
+  {
+   "id": "angles-in-successive-equal-intervals",
+   "name": "Angles swept in successive equal intervals",
+   "approach_note": "Under constant angular acceleration from rest, the angle after time $t$ goes as $t^2$. The angle in the **second** interval is the difference of two such totals, not a fresh application of the formula — forgetting that is the usual error.",
+   "count": 1
+  },
+  {
+   "id": "momentum-force-angular-momentum-torque-check",
+   "name": "Checking p, F, L and τ from a position vector",
+   "approach_note": "Differentiate $\\vec r(t)$ once for $\\vec v$ and twice for $\\vec a$, then form $\\vec p = m\\vec v$, $\\vec F = m\\vec a$, $\\vec L = \\vec r \\times \\vec p$ and $\\vec\\tau = \\vec r \\times \\vec F$. Substitute the time **after** differentiating, and evaluate each of the four statements separately — these questions usually plant the error in the cross products.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q29",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "momentum-force-angular-momentum-torque-check",
+   "format": "single",
+   "question": "The position of an object having mass 0.1 kg as a function of time $t$ is given as $\\vec{r} = \\left(10t^2\\,\\hat{i} + 5t^3\\,\\hat{j}\\right)$ m. At $t = 1$ s, which of the following statements are **correct**?\n\nA. The linear momentum $\\vec{p} = \\left(2\\hat{i} + 1.5\\hat{j}\\right)$ kg·m/s.\n\nB. The force acting on the object $\\vec{F} = \\left(2\\hat{i} + 3\\hat{j}\\right)$ N.\n\nC. The angular momentum of the object about its origin $\\vec{L} = 15\\,\\hat{k}$ J s.\n\nD. The torque acting on the object about its origin $\\vec{\\tau} = 20\\,\\hat{k}$ N m.\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A, B and C only",
+    "B, C and D only",
+    "A, C and D only",
+    "A, B and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A, B and D only"
+   },
+   "answer_source": "official",
+   "solution": "**Differentiate.**\n$$\\vec v = \\frac{d\\vec r}{dt} = \\left(20t\\,\\hat i + 15t^2\\,\\hat j\\right), \\qquad \\vec a = \\frac{d\\vec v}{dt} = \\left(20\\,\\hat i + 30t\\,\\hat j\\right).$$\n\n**At $t = 1$ s.**\n$$\\vec r = 10\\hat i + 5\\hat j, \\qquad \\vec v = 20\\hat i + 15\\hat j, \\qquad \\vec a = 20\\hat i + 30\\hat j.$$\n\n**Statement A.** $\\vec p = m\\vec v = 0.1\\left(20\\hat i + 15\\hat j\\right) = 2\\hat i + 1.5\\hat j$ — **correct**.\n\n**Statement B.** $\\vec F = m\\vec a = 0.1\\left(20\\hat i + 30\\hat j\\right) = 2\\hat i + 3\\hat j$ — **correct**.\n\n**Statement C.**\n$$\\vec L = \\vec r \\times \\vec p = \\left(10\\hat i + 5\\hat j\\right) \\times \\left(2\\hat i + 1.5\\hat j\\right) = \\left[(10)(1.5) - (5)(2)\\right]\\hat k = 5\\,\\hat k.$$\nThe statement claims $15\\,\\hat k$ — **incorrect**.\n\n**Statement D.**\n$$\\vec\\tau = \\vec r \\times \\vec F = \\left(10\\hat i + 5\\hat j\\right) \\times \\left(2\\hat i + 3\\hat j\\right) = \\left[(10)(3) - (5)(2)\\right]\\hat k = 20\\,\\hat k.$$\n— **correct**.\n\n**So A, B and D are correct.**\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s1-q31",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "angular-acceleration-from-theta-of-t",
+   "format": "single",
+   "question": "A particle is rotating in a circular path and at any instant its motion can be described as $\\theta = \\dfrac{5t^4}{40} - \\dfrac{t^3}{3}$. The angular acceleration of the particle after 10 seconds is ______ rad/s$^2$.",
+   "options": [
+    "150",
+    "120",
+    "130",
+    "170"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "130"
+   },
+   "answer_source": "official",
+   "solution": "**Simplify first.**\n$$\\theta = \\frac{5t^4}{40} - \\frac{t^3}{3} = \\frac{t^4}{8} - \\frac{t^3}{3}.$$\n\n**Angular velocity.**\n$$\\omega = \\frac{d\\theta}{dt} = \\frac{4t^3}{8} - \\frac{3t^2}{3} = \\frac{t^3}{2} - t^2.$$\n\n**Angular acceleration.**\n$$\\alpha = \\frac{d\\omega}{dt} = \\frac{3t^2}{2} - 2t.$$\n\n**At $t = 10$ s.**\n$$\\alpha = \\frac{3(100)}{2} - 2(10) = 150 - 20 = 130\\ \\mathrm{rad/s^2}.$$\n\n**Answer: option 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q30",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "angles-in-successive-equal-intervals",
+   "format": "single",
+   "question": "A wheel initially at rest is subjected to a uniform angular acceleration about its axis. In the first 2 s it rotates through an angle $\\theta_1$ and in the next 2 s it rotates through an angle $\\theta_2$. The ratio $\\dfrac{\\theta_2}{\\theta_1}$ is ______.",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "$\\frac13$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Angle from rest under constant $\\alpha$.**\n$$\\theta(t) = \\tfrac12\\alpha t^2.$$\n\n**First interval.**\n$$\\theta_1 = \\theta(2) = \\tfrac12\\alpha(4) = 2\\alpha.$$\n\n**First plus second interval.**\n$$\\theta(4) = \\tfrac12\\alpha(16) = 8\\alpha.$$\n\n**The second interval alone** is the difference — not a fresh application of the formula:\n$$\\theta_2 = \\theta(4) - \\theta(2) = 8\\alpha - 2\\alpha = 6\\alpha.$$\n\n**Ratio.**\n$$\\frac{\\theta_2}{\\theta_1} = \\frac{6\\alpha}{2\\alpha} = 3.$$\n\n*(This is the familiar $1 : 3 : 5 : \\ldots$ pattern of distances covered in successive equal intervals from rest.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

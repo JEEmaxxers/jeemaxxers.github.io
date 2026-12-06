@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.rotation",
+ "chapterSlug": "rotation",
+ "chapterFullSlug": "phy-rotation",
+ "chapterName": "Rotational Motion",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.rotation.moment-of-inertia",
+ "subtopicSlug": "moment-of-inertia",
+ "subtopicName": "Moment of inertia",
+ "patterns": [
+  {
+   "id": "equating-two-moments-of-inertia",
+   "name": "Equating the moments of inertia of two bodies",
+   "approach_note": "Compute each side against the axis the figure actually shows. The parallel-axis term is added **only** when the axis misses the body's centre of mass — a stated separation between two axes does not by itself mean a shift is needed for the body whose centre already lies on its own axis.",
+   "count": 1
+  },
+  {
+   "id": "redistributing-mass-into-new-shapes",
+   "name": "Mass redistributed into new shapes at constant density",
+   "approach_note": "The material is the same, so the density is unchanged: equate $m/V$ to find the new dimensions before touching any moment of inertia. Then apply the standard formula for each shape, taking care that a disc about its **diameter** is $\\tfrac14 ma^2$, not $\\tfrac12 ma^2$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s2-q50",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.moment-of-inertia",
+   "pattern_id": "equating-two-moments-of-inertia",
+   "format": "numerical",
+   "question": "Moment of inertia about an axis $AB$ for a rod of mass 40 kg and length 3 m is same as that of a solid sphere of mass of 10 kg and radius $R$ about an axis parallel to $AB$ axis with separation of 3 m as shown in figure below. The value of $R$ is given as $\\sqrt{\\dfrac{\\alpha}{2}}$. The value of $\\alpha$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 60,
+    "text": "60"
+   },
+   "answer_source": "official",
+   "solution": "**The rod.** The axis $AB$ is perpendicular to the rod and passes through one **end** of it, so\n$$I_{\\text{rod}} = \\frac{ML^2}{3} = \\frac{40 \\times 3^2}{3} = 120\\ \\mathrm{kg\\,m^2}.$$\n\n**The sphere — read the figure carefully.** The sphere's rotation axis (the dashed vertical line) passes **through the sphere's own centre**; the \"3 m\" only states how far that axis sits from $AB$. Since the axis already goes through the centre of mass, there is no parallel-axis term to add:\n$$I_{\\text{sphere}} = \\frac25 m R^2 = \\frac25 (10) R^2 = 4R^2.$$\n\n**Equate.**\n$$4R^2 = 120 \\;\\Longrightarrow\\; R^2 = 30 \\;\\Longrightarrow\\; R = \\sqrt{30} = \\sqrt{\\frac{60}{2}}.$$\n\n**Compare with the given form** $R = \\sqrt{\\alpha/2}$:\n$$\\alpha = 60.$$\n\n*(If the 3 m separation were instead a shift of the sphere's axis away from its centre, the answer would be different — which is exactly why the figure, not the sentence, settles this question.)*\n\n**Answer: 60.**",
+   "svg": "<svg viewBox=\"0 0 360 252\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A rod of length 3 m with the axis AB at one end, and a sphere of radius R whose own rotation axis is parallel to AB at a separation of 3 m\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A rod of length 3 m with the axis AB at one end, and a sphere of radius R whose own rotation axis is parallel to AB at a separation of 3 m</title><path d=\"M 282 240 L 282 32\"/><path d=\"M 282 32 L 285.6 39 L 278.4 39 Z\" fill=\"currentColor\"/><path d=\"M 282 32 L 282 240\"/><path d=\"M 282 240 L 278.4 233 L 285.6 233 Z\" fill=\"currentColor\"/><path d=\"M 174 118 L 100 118\"/><path d=\"M 100 118 L 107 114.4 L 107 121.6 Z\" fill=\"currentColor\"/><path d=\"M 208 118 L 282 118\"/><path d=\"M 282 118 L 275 121.6 L 275 114.4 Z\" fill=\"currentColor\"/><path d=\"M 144 225 L 152 218\"/><path d=\"M 152 218 L 149.1 225.32 L 144.36 219.9 Z\" fill=\"currentColor\"/><path d=\"M 100 84 H 282 V 100 H 100 Z\"/><path d=\"M 98 182 A 34 34 0 1 0 166 182 A 34 34 0 1 0 98 182\"/><path d=\"M 132 182 L 155 159\"/><path d=\"M 106 92 H 276\" stroke-dasharray=\"6 4\"/><path d=\"M 132 182 H 282\" stroke-dasharray=\"6 4\"/><path d=\"M 132 148 V 238\" stroke-dasharray=\"6 4\"/><path d=\"M 112 228 A 22 10 0 0 0 150 222\"/><text x=\"295\" y=\"34\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"295\" y=\"240\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"191\" y=\"118\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">3 m</text><text x=\"191\" y=\"138\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">M = 40 kg</text><text x=\"163\" y=\"160\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"195\" y=\"196\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">3 m</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s1-q30",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 1",
+   "date": "2026-04-04",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.moment-of-inertia",
+   "pattern_id": "redistributing-mass-into-new-shapes",
+   "format": "single",
+   "question": "A solid sphere of mass $M$ and radius $R$ is divided into two unequal parts. The smaller part having mass $M/8$ is converted into a sphere of radius $r$ and the larger part is converted into a circular disc of thickness $t$ and radius $2R$. If $I_1$ is the moment of inertia of a sphere having radius $r$ about an axis through its centre and $I_2$ is the moment of inertia of a disc about its diameter, the ratio of their moment of inertia $I_2/I_1 = $ ______.",
+   "options": [
+    "35",
+    "70",
+    "140",
+    "210"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "70"
+   },
+   "answer_source": "official",
+   "solution": "**Find $r$ from the density.** The material is unchanged, so density is the same. For the original sphere $M = \\rho \\cdot \\tfrac43\\pi R^3$, and for the small one\n$$\\frac{M}{8} = \\rho \\cdot \\frac43\\pi r^3 \\;\\Longrightarrow\\; r^3 = \\frac{R^3}{8} \\;\\Longrightarrow\\; r = \\frac{R}{2}.$$\n\n**Moment of inertia of the small sphere** (about an axis through its centre):\n$$I_1 = \\frac25 \\left(\\frac{M}{8}\\right) r^2 = \\frac25 \\cdot \\frac{M}{8} \\cdot \\frac{R^2}{4} = \\frac{MR^2}{80}.$$\n\n**Moment of inertia of the disc about its diameter.** Its mass is the rest, $\\dfrac{7M}{8}$, and its radius is $2R$. For a disc about a **diameter** the formula is $\\tfrac14 m a^2$:\n$$I_2 = \\frac14 \\left(\\frac{7M}{8}\\right)(2R)^2 = \\frac14 \\cdot \\frac{7M}{8} \\cdot 4R^2 = \\frac{7MR^2}{8}.$$\n\n*(The thickness $t$ never enters — it only fixes the density bookkeeping, which is already consistent.)*\n\n**Ratio.**\n$$\\frac{I_2}{I_1} = \\frac{7MR^2/8}{MR^2/80} = \\frac78 \\times 80 = 70.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

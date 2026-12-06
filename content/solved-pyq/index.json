@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 495,
+   "count": 503,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 119,
+     "count": 127,
      "units": [
       {
        "name": "General & Mechanics",
@@ -162,6 +162,79 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.rotation",
+         "slug": "rotation",
+         "fullSlug": "phy-rotation",
+         "name": "Rotational Motion",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "phy.rotation.rolling-motion",
+           "slug": "rolling-motion",
+           "name": "Rolling motion",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "identifying-the-body-from-rolling-height",
+             "name": "Identifying a rolling body from the height it reaches",
+             "count": 1
+            },
+            {
+             "id": "force-applied-at-the-top-of-a-rolling-body",
+             "name": "Force applied at the top of a rolling body",
+             "count": 1
+            },
+            {
+             "id": "time-to-start-rolling-from-slipping",
+             "name": "Time for a slipping body to start rolling",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.rotation.kinematics-torque-and-angular-momentum",
+           "slug": "kinematics-torque-and-angular-momentum",
+           "name": "Rotational kinematics, torque and angular momentum",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "angular-acceleration-from-theta-of-t",
+             "name": "Angular acceleration by differentiating θ(t)",
+             "count": 1
+            },
+            {
+             "id": "angles-in-successive-equal-intervals",
+             "name": "Angles swept in successive equal intervals",
+             "count": 1
+            },
+            {
+             "id": "momentum-force-angular-momentum-torque-check",
+             "name": "Checking p, F, L and τ from a position vector",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.rotation.moment-of-inertia",
+           "slug": "moment-of-inertia",
+           "name": "Moment of inertia",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "equating-two-moments-of-inertia",
+             "name": "Equating the moments of inertia of two bodies",
+             "count": 1
+            },
+            {
+             "id": "redistributing-mass-into-new-shapes",
+             "name": "Mass redistributed into new shapes at constant density",
              "count": 1
             }
            ]
@@ -3533,10 +3606,10 @@
   }
  },
  "totals": {
-  "published": 495,
-  "held": 2,
-  "notTranscribed": 178,
-  "subtopics": 158,
-  "patterns": 359
+  "published": 503,
+  "held": 3,
+  "notTranscribed": 169,
+  "subtopics": 161,
+  "patterns": 367
  }
 }
