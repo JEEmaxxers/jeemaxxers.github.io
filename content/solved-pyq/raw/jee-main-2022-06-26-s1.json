@@ -1414,22 +1414,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "radius-of-the-circular-path-for-different-particles",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A proton and an alpha particle of the same velocity enter in a uniform magnetic field which is acting perpendicular to their direction of motion. The ratio of the radii of the circular paths described by the alpha particle and proton is:",
+   "options": [
+    "1 : 4",
+    "4 : 1",
+    "2 : 1",
+    "1 : 2"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "2 : 1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Get the radius from the circular-motion condition.** The magnetic force supplies the centripetal force:\n\n$$qvB=\\frac{mv^{2}}{r}\\ \\Longrightarrow\\ r=\\frac{mv}{qB}.$$\n\n**Identify what is held fixed.** The two particles have the **same velocity** and move in the **same field**, so $v$ and $B$ cancel in the ratio and\n\n$$r\\propto\\frac{m}{q}.$$\n\nThis is the step that decides the question — a different phrase in the stem would give a different power of $m$ (see below).\n\n**Put in the two particles.** An alpha particle is a helium nucleus: two protons and two neutrons.\n\n| | mass | charge | $m/q$ |\n| --- | :-: | :-: | :-: |\n| proton | $m$ | $+e$ | $1$ |\n| alpha | $4m$ | $+2e$ | $2$ |\n\n$$\\frac{r_\\alpha}{r_p}=\\frac{(m/q)_\\alpha}{(m/q)_p}=\\frac{2}{1}$$\n\n**Answer: 2 : 1, option (3).**\n\n**Why the alpha particle's path is wider.** It is four times as heavy but carries only twice the charge, so at the same speed it has twice the momentum per unit charge and is twice as hard to bend. The mass wins against the charge by exactly a factor of two.\n\n**Where the other options come from.** They are the answers to questions that were *not* asked:\n\n- **4 : 1** uses the mass ratio alone and forgets that the alpha is doubly charged.\n- **1 : 2** is the ratio the other way round — the question asks for alpha **to** proton, in that order.\n- **1 : 4** combines both slips.\n\n**The variants worth keeping straight.** If instead the two particles had the same **kinetic energy**, then $p=\\sqrt{2mK}$ and $r=\\dfrac{\\sqrt{2mK}}{qB}\\propto\\dfrac{\\sqrt m}{q}$, giving $r_\\alpha/r_p=\\dfrac{2}{2}=1$ — equal radii. If they had been accelerated through the same **potential difference**, $K=qV$ and $r\\propto\\dfrac{\\sqrt{m}}{\\sqrt q}$, giving $\\sqrt{4}/\\sqrt{2}=\\sqrt2$. Three different answers from the same formula, decided entirely by which quantity the question says is shared.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q45",

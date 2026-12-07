@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.magnetic-effects",
+ "chapterSlug": "magnetic-effects",
+ "chapterFullSlug": "phy-magnetic-effects",
+ "chapterName": "Magnetic Effects of Current",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.magnetic-effects.force-on-a-current-carrying-wire",
+ "subtopicSlug": "force-on-a-current-carrying-wire",
+ "subtopicName": "Force on a current-carrying wire",
+ "patterns": [
+  {
+   "id": "net-force-from-the-effective-length-vector",
+   "name": "Net force on a shaped wire from its effective length vector",
+   "approach_note": "In a **uniform** field the net force on any wire depends only on the straight vector joining its two ends: $\\vec F=i\\,\\vec L_{\\text{eff}}\\times\\vec B$. Bends, arcs and loops in between make no difference. For a partly immersed wire, the two ends that matter are where the wire **crosses the field boundary**, not its physical ends.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q42",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-a-current-carrying-wire",
+   "pattern_id": "net-force-from-the-effective-length-vector",
+   "format": "single",
+   "question": "A rigid wire consists of a semicircular portion of radius $R$ and two straight sections. The wire is partially immersed in a perpendicular magnetic field $\\vec B=B_0\\hat\\jmath$ as shown in figure. The magnetic force on the wire if it has a current $i$ is:",
+   "options": [
+    "$2iBR\\,\\hat\\jmath$",
+    "$-2iBR\\,\\hat\\jmath$",
+    "$iBR\\,\\hat\\jmath$",
+    "$-iBR\\,\\hat\\jmath$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$-2iBR\\,\\hat\\jmath$"
+   },
+   "answer_source": "official",
+   "solution": "**First, read the field off the figure.** The dots mark a field pointing **out of the page**, that is along $+\\hat k$ with the axes drawn. The symbol $\\hat\\jmath$ in the printed stem is a misprint for $\\hat k$ — and the options confirm it, since a force along $\\hat\\jmath$ can only arise from a field along $\\hat k$ acting on a current along $\\hat\\imath$. Take\n\n$$\\vec B=B_0\\hat k.$$\n\n**The key simplification.** For a wire of any shape in a **uniform** field, the net force is\n\n$$\\vec F=i\\left(\\int d\\vec\\ell\\right)\\times\\vec B=i\\,\\vec L_{\\text{eff}}\\times\\vec B,$$\n\nbecause $\\vec B$ comes out of the integral. $\\vec L_{\\text{eff}}$ is simply the straight vector from where the current enters to where it leaves. **The semicircle contributes nothing beyond its endpoints** — no integration around the arc is needed.\n\n**Find the endpoints that matter.** The wire is only *partially* immersed: the straight sections run out of the dotted region at the bottom. Force acts only on the part inside the field, so the relevant endpoints are the two places where the wire **crosses the field boundary** — one on each straight section, at the same height, separated by the width of the wire, which is $2R$.\n\nThe current enters on the left section (arrow upward), goes round the semicircle, and leaves down the right one. So the effective length vector points from the left crossing to the right crossing:\n\n$$\\vec L_{\\text{eff}}=2R\\,\\hat\\imath.$$\n\n**Take the cross product.**\n\n$$\\vec F=i\\left(2R\\,\\hat\\imath\\right)\\times\\left(B_0\\hat k\\right)=2iRB_0\\left(\\hat\\imath\\times\\hat k\\right)=-2iRB_0\\,\\hat\\jmath$$\n\nusing $\\hat\\imath\\times\\hat k=-\\hat\\jmath$.\n\n**Answer: $-2iBR\\,\\hat\\jmath$, option (2).**\n\n**The sign is the whole question.** The magnitude $2iBR$ follows from the width alone; what the four options really test is $\\hat\\imath\\times\\hat k$. The cyclic order is $\\hat\\imath\\times\\hat\\jmath=\\hat k$, $\\hat\\jmath\\times\\hat k=\\hat\\imath$, $\\hat k\\times\\hat\\imath=\\hat\\jmath$ — so $\\hat\\imath\\times\\hat k$ is the **anti**-cyclic one and carries a minus sign. The force pulls the immersed part of the wire downwards, further into the field.\n\n**Why the vertical sections cancel.** Taken separately, the left section carries current up and the right one down; being antiparallel and equally long inside the field, their forces are equal and opposite along $\\hat\\imath$ and cancel exactly. What survives is the semicircle's own effective length, $2R\\,\\hat\\imath$ from one end to the other — which is the same $2R\\,\\hat\\imath$ obtained above by looking only at the boundary crossings. Both routes agree, as they must.\n\n**The general lesson.** Whenever a question draws an elaborate shape in a uniform field, look for the two endpoints before doing anything else. A closed loop in a uniform field has $\\vec L_{\\text{eff}}=0$ and therefore no net force at all — only a torque.",
+   "svg": "<svg viewBox=\"0 0 320 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A wire of two straight sections joined by a semicircle of radius R, partly immersed in a magnetic field directed out of the page\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A rigid wire of two straight sections joined by a semicircle of radius R, partly immersed in a field out of the page</title><circle cx=\"30\" cy=\"25\" r=\"5\"/><circle cx=\"30\" cy=\"25\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"55\" r=\"5\"/><circle cx=\"30\" cy=\"55\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"85\" r=\"5\"/><circle cx=\"30\" cy=\"85\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"115\" r=\"5\"/><circle cx=\"30\" cy=\"115\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"145\" r=\"5\"/><circle cx=\"30\" cy=\"145\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"175\" r=\"5\"/><circle cx=\"30\" cy=\"175\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"205\" r=\"5\"/><circle cx=\"30\" cy=\"205\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"25\" r=\"5\"/><circle cx=\"70\" cy=\"25\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"55\" r=\"5\"/><circle cx=\"70\" cy=\"55\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"85\" r=\"5\"/><circle cx=\"70\" cy=\"85\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"115\" r=\"5\"/><circle cx=\"70\" cy=\"115\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"145\" r=\"5\"/><circle cx=\"70\" cy=\"145\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"175\" r=\"5\"/><circle cx=\"70\" cy=\"175\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"205\" r=\"5\"/><circle cx=\"70\" cy=\"205\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"25\" r=\"5\"/><circle cx=\"110\" cy=\"25\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"55\" r=\"5\"/><circle cx=\"110\" cy=\"55\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"85\" r=\"5\"/><circle cx=\"110\" cy=\"85\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"115\" r=\"5\"/><circle cx=\"110\" cy=\"115\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"145\" r=\"5\"/><circle cx=\"110\" cy=\"145\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"175\" r=\"5\"/><circle cx=\"110\" cy=\"175\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"205\" r=\"5\"/><circle cx=\"110\" cy=\"205\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"25\" r=\"5\"/><circle cx=\"150\" cy=\"25\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"55\" r=\"5\"/><circle cx=\"150\" cy=\"55\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"85\" r=\"5\"/><circle cx=\"150\" cy=\"85\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"115\" r=\"5\"/><circle cx=\"150\" cy=\"115\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"145\" r=\"5\"/><circle cx=\"150\" cy=\"145\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"175\" r=\"5\"/><circle cx=\"150\" cy=\"175\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"205\" r=\"5\"/><circle cx=\"150\" cy=\"205\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"25\" r=\"5\"/><circle cx=\"190\" cy=\"25\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"55\" r=\"5\"/><circle cx=\"190\" cy=\"55\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"85\" r=\"5\"/><circle cx=\"190\" cy=\"85\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"115\" r=\"5\"/><circle cx=\"190\" cy=\"115\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"145\" r=\"5\"/><circle cx=\"190\" cy=\"145\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"175\" r=\"5\"/><circle cx=\"190\" cy=\"175\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"205\" r=\"5\"/><circle cx=\"190\" cy=\"205\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 90 70 A 20 20 0 0 1 130 70\" stroke-width=\"2\"/><line x1=\"90\" y1=\"70\" x2=\"90\" y2=\"215\" stroke-width=\"2\"/><line x1=\"130\" y1=\"70\" x2=\"130\" y2=\"215\" stroke-width=\"2\"/><line x1=\"90\" y1=\"215\" x2=\"90\" y2=\"243\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"130\" y1=\"215\" x2=\"130\" y2=\"243\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><path d=\"M 90 150 L 86.5 158 L 93.5 158 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 130 160 L 126.5 152 L 133.5 152 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"110\" y1=\"70\" x2=\"130\" y2=\"70\" stroke-dasharray=\"3 3\"/><text x=\"120\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><line x1=\"245\" y1=\"185\" x2=\"245\" y2=\"130\"/><path d=\"M 245 124 L 241.5 132 L 248.5 132 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"253\" y=\"130\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">y</text><line x1=\"245\" y1=\"185\" x2=\"296\" y2=\"185\"/><path d=\"M 302 185 L 294 181.5 L 294 188.5 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"292\" y=\"202\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">x</text><circle cx=\"245\" cy=\"185\" r=\"5\"/><circle cx=\"245\" cy=\"185\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"228\" y=\"202\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">z</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

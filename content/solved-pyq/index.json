@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 947,
+   "count": 950,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 310,
+     "count": 313,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1521,13 +1521,13 @@
          "slug": "magnetic-effects",
          "fullSlug": "phy-magnetic-effects",
          "name": "Magnetic Effects of Current",
-         "count": 10,
+         "count": 13,
          "subtopics": [
           {
            "id": "phy.magnetic-effects.force-on-moving-charges",
            "slug": "force-on-moving-charges",
            "name": "Magnetic force on moving charges",
-           "count": 5,
+           "count": 7,
            "patterns": [
             {
              "id": "magnitude-of-the-magnetic-force",
@@ -1552,6 +1552,16 @@
             {
              "id": "helical-path-and-pitch",
              "name": "Pitch of a helical path",
+             "count": 1
+            },
+            {
+             "id": "radius-of-the-circular-path-for-different-particles",
+             "name": "Radius of the circular path for different particles",
+             "count": 1
+            },
+            {
+             "id": "solving-the-cross-product-for-an-unknown-field",
+             "name": "Solving the Lorentz cross product for an unknown",
              "count": 1
             }
            ]
@@ -1593,6 +1603,19 @@
             {
              "id": "field-midway-between-parallel-wires",
              "name": "Field midway between two parallel wires",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.magnetic-effects.force-on-a-current-carrying-wire",
+           "slug": "force-on-a-current-carrying-wire",
+           "name": "Force on a current-carrying wire",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "net-force-from-the-effective-length-vector",
+             "name": "Net force on a shaped wire from its effective length vector",
              "count": 1
             }
            ]
@@ -6406,10 +6429,10 @@
   }
  },
  "totals": {
-  "published": 947,
-  "held": 23,
-  "notTranscribed": 50,
-  "subtopics": 253,
-  "patterns": 738
+  "published": 950,
+  "held": 24,
+  "notTranscribed": 46,
+  "subtopics": 254,
+  "patterns": 742
  }
 }

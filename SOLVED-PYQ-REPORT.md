@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **278** |
-| Held (not published) | 17 |
-| Not yet transcribed | 50 |
+| **Published so far** | **281** |
+| Held (not published) | 18 |
+| Not yet transcribed | 46 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 88 | 86 | 104 | 278 |
-| Subtopics used | 55 | 53 | 55 | 163 |
-| Patterns used | 83 | 80 | 94 | 257 |
+| Published questions | 91 | 86 | 104 | 281 |
+| Subtopics used | 57 | 53 | 55 | 165 |
+| Patterns used | 86 | 80 | 94 | 260 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-947 published, 23 held, 50 still to transcribe, of 1020 questions in the two
-batches. Built site: 652 pages. `node scripts/audit.mjs --dist` passes.
+950 published, 24 held, 46 still to transcribe, of 1020 questions in the two
+batches. Built site: 653 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -207,6 +207,7 @@ batches. Built site: 652 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Permutations & Combinations | 3 | 2 | 3 |
 | Mathematics | Inverse Trigonometric Functions | 4 | 2 | 4 |
 | Physics | Electromagnetic Induction | 4 | 2 | 4 |
+| Physics | Magnetic Effects of Current | 3 | 2 | 3 |
 
 ---
 
@@ -234,8 +235,8 @@ confirms.
 
 ### Batch 2
 
-Seventeen more are held. Three are disagreements with the official key; the other
-fourteen are questions the source itself does not state usably — the paper itself does not print something we would
+Eighteen more are held. Three are disagreements with the official key; the other
+fifteen are questions the source itself does not state usably — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
@@ -247,6 +248,7 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2022-06-26-s1-q77` | `che.goc.electronic-effects` | Four stereochemically drawn enamines that we could neither redraw faithfully nor derive with confidence. |
 | `jee-main-2024-01-31-s1-q07` | `mat.quadratic.roots-and-coefficients` | Option (1) is printed as ": 1 : 4", its first number missing. Our ratio 1 : 1 : 4 agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q07` | `mat.pnc.selections` | Option (3) is a broken image in the source paper. Our count, C(12,3) − C(5,3) = 220 − 10 = 210, agrees with the key, which selects option (1). |
+| `jee-main-2025-04-08-s2-q39` | `phy.magnetic-effects.field-produced-by-currents` | Option (1) is a broken image in the source paper, and unusually it is the one our derivation points to: the branches carry 2I/3 and I/3 in opposite senses about the centre, giving √2 μ₀I/(3πa), which none of the three legible options matches. |
 | `jee-main-2025-04-08-s2-q28` | `phy.rotation.moment-of-inertia` | Option (1) is a broken image. Our λL³/8π² agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q30` | `phy.kinematics.projectile-motion` | Option (4) is a broken image. Our ratio 2√2 : 1 agrees with the key, which selects option (3). |
 | `jee-main-2025-04-08-s2-q36` | `phy.electrostatics.gauss-law-and-conductors` | Option (3) is a broken image in the source paper. Our derivation agrees with the key. |
@@ -272,7 +274,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 49 |
+| Original SVG figures drawn and published (batch 2 so far) | 50 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

@@ -3604,6 +3604,18 @@
    "id": "field-midway-between-parallel-wires",
    "name": "Field midway between two parallel wires",
    "approach_note": "Each wire gives $B=\\dfrac{\\mu_0I}{2\\pi d}$ at the midpoint. The only decision is whether they add or cancel: **antiparallel** currents give fields in the same direction at the midpoint and add, **parallel** currents give opposite directions and cancel to zero."
+  },
+  {
+   "id": "field-at-the-centre-of-a-square-loop-with-split-currents",
+   "name": "Field at the centre of a square loop with the current split between two paths",
+   "approach_note": "Two steps, each simple on its own. First divide the current by the **inverse** ratio of the branch resistances. Then use the finite-wire result for one side of a square — distance $a/2$ and $45^\\circ$ at each end give $B_{\\text{side}}=\\dfrac{\\sqrt2\\,\\mu_0 i}{2\\pi a}$ — and note that the two branches circulate in **opposite** senses around the centre, so their contributions subtract."
+  }
+ ],
+ "phy.magnetic-effects.force-on-a-current-carrying-wire": [
+  {
+   "id": "net-force-from-the-effective-length-vector",
+   "name": "Net force on a shaped wire from its effective length vector",
+   "approach_note": "In a **uniform** field the net force on any wire depends only on the straight vector joining its two ends: $\\vec F=i\\,\\vec L_{\\text{eff}}\\times\\vec B$. Bends, arcs and loops in between make no difference. For a partly immersed wire, the two ends that matter are where the wire **crosses the field boundary**, not its physical ends."
   }
  ],
  "phy.magnetic-effects.force-on-moving-charges": [
@@ -3631,6 +3643,16 @@
    "id": "helical-path-and-pitch",
    "name": "Pitch of a helical path",
    "approach_note": "Split the velocity into a part along $\\vec B$, which is untouched, and a part across it, which goes in a circle of period $T=\\dfrac{2\\pi m}{qB}$. The advance per turn (the pitch) is $v_\\parallel T$, so after $n$ turns the distance along the field is $n\\,v_\\parallel T$."
+  },
+  {
+   "id": "radius-of-the-circular-path-for-different-particles",
+   "name": "Radius of the circular path for different particles",
+   "approach_note": "From $qvB=\\dfrac{mv^{2}}{r}$, the radius is $r=\\dfrac{mv}{qB}$. Decide first which quantity the question holds fixed: **same speed** makes $r\\propto m/q$, while **same kinetic energy** makes $r\\propto\\sqrt{m}/q$ and **same accelerating potential** likewise. For an alpha particle $m/q=4/2=2$ against a proton's $1/1=1$ — the ratio is 2, not 4 and not 1/2."
+  },
+  {
+   "id": "solving-the-cross-product-for-an-unknown-field",
+   "name": "Solving the Lorentz cross product for an unknown",
+   "approach_note": "Expand $\\vec v\\times\\vec B$ component by component rather than reaching for a determinant: with both vectors in the $xy$-plane the only surviving term is along $\\hat k$, and $\\hat\\imath\\times\\hat\\jmath=+\\hat k$ while $\\hat\\jmath\\times\\hat\\imath=-\\hat k$. Compare the result with the given force and read off the unknown. Where an electron is involved, work with the magnitude of the charge and treat the sign as a statement about direction."
   }
  ],
  "phy.magnetic-effects.moment-and-torque-on-a-loop": [

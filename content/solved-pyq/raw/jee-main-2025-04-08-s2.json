@@ -1279,22 +1279,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetic-effects",
    "chapter_name": "Magnetic Effects of Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetic-effects.field-produced-by-currents",
+   "pattern_id": "field-at-the-centre-of-a-square-loop-with-split-currents",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Figure shows a current carrying square loop ABCD of edge length is '$a$' lying in a plane. A current $I$ enters the loop at A and leaves at C, dividing into $i_1$ through the path ABC and $i_2$ through the path ADC. If the resistance of the ABC part is $r$ and that of ADC part is $2r$, then the magnitude of the resultant magnetic field at centre of the square loop is",
+   "options": [
+    "(option not legible in the source)",
+    "$\\dfrac{3\\pi\\mu_0 I}{\\sqrt2\\,a}$",
+    "$\\dfrac{\\mu_0 I}{2\\pi a}$",
+    "$\\dfrac{2\\mu_0 I}{3\\pi a}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "(option not legible in the source)"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (1) did not print in the source paper; the slot shows a broken-image placeholder, so the option list cannot be transcribed faithfully. Our derivation: the branches are in parallel, so the current divides inversely with resistance, i1 = 2I/3 through ABC and i2 = I/3 through ADC. One side of a square contributes B = sqrt(2) mu0 i / (2 pi a) at the centre (perpendicular distance a/2, 45 degrees at each end), so each two-side path gives sqrt(2) mu0 i / (pi a). ABC circulates clockwise about the centre and ADC anticlockwise, so the two subtract, leaving B = sqrt(2) mu0 (i1 - i2) / (pi a) = sqrt(2) mu0 I / (3 pi a). None of the three legible options equals that value, so the answer must be the missing option (1) - which is also why this one cannot be published even as a held-with-agreement case until the option is readable."
   },
   {
    "id": "jee-main-2025-04-08-s2-q40",

@@ -42,16 +42,30 @@
    "name": "Pitch of a helical path",
    "approach_note": "Split the velocity into a part along $\\vec B$, which is untouched, and a part across it, which goes in a circle of period $T=\\dfrac{2\\pi m}{qB}$. The advance per turn (the pitch) is $v_\\parallel T$, so after $n$ turns the distance along the field is $n\\,v_\\parallel T$.",
    "count": 1
+  },
+  {
+   "id": "radius-of-the-circular-path-for-different-particles",
+   "name": "Radius of the circular path for different particles",
+   "approach_note": "From $qvB=\\dfrac{mv^{2}}{r}$, the radius is $r=\\dfrac{mv}{qB}$. Decide first which quantity the question holds fixed: **same speed** makes $r\\propto m/q$, while **same kinetic energy** makes $r\\propto\\sqrt{m}/q$ and **same accelerating potential** likewise. For an alpha particle $m/q=4/2=2$ against a proton's $1/1=1$ — the ratio is 2, not 4 and not 1/2.",
+   "count": 1
+  },
+  {
+   "id": "solving-the-cross-product-for-an-unknown-field",
+   "name": "Solving the Lorentz cross product for an unknown",
+   "approach_note": "Expand $\\vec v\\times\\vec B$ component by component rather than reaching for a determinant: with both vectors in the $xy$-plane the only surviving term is along $\\hat k$, and $\\hat\\imath\\times\\hat\\jmath=+\\hat k$ while $\\hat\\jmath\\times\\hat\\imath=-\\hat k$. Compare the result with the given force and read off the unknown. Where an electron is involved, work with the magnitude of the charge and treat the sign as a statement about direction.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q29",
@@ -199,6 +213,67 @@
    },
    "answer_source": "official",
    "solution": "**Split the velocity about the field direction.**\n\n$\\vec B$ is along $\\hat k$, so\n\n$$v_\\parallel=2\\times10^{-2}\\ \\mathrm{m/s}\\ (\\text{along }\\hat k),\\qquad v_\\perp=3\\times10^{-2}\\ \\mathrm{m/s}.$$\n\nThe perpendicular part is bent into a circle; the parallel part feels no force at all and stays constant. The result is a helix, and the advance along $\\hat k$ depends only on $v_\\parallel$.\n\n**Period of one revolution.**\n\n$$T=\\frac{2\\pi m}{qB}=\\frac{2\\pi\\times5\\times10^{-6}}{\\left(5\\pi\\times10^{-6}\\right)\\times0.1}=\\frac{10\\pi\\times10^{-6}}{5\\pi\\times10^{-7}}=20\\ \\mathrm s.$$\n\nNote $T$ does not depend on the speed — that is why only the number of revolutions is given.\n\n**Distance along the field in 5 revolutions.**\n\n$$\\alpha=5\\,v_\\parallel T=5\\times\\left(2\\times10^{-2}\\right)\\times20=2\\ \\mathrm m.$$\n\nThe $3\\times10^{-2}$ component never enters the answer; it only sets the radius of the helix.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q57",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 57,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "solving-the-cross-product-for-an-unknown-field",
+   "format": "numerical",
+   "question": "An electron moves through a uniform magnetic field $\\vec B=B_0\\hat\\imath+2B_0\\hat\\jmath$ T. At a particular instant of time, the velocity of electron is $\\vec u=3\\hat\\imath+5\\hat\\jmath$ m/s. If the magnetic force acting on electron is $\\vec F=5e\\,\\hat k$ N, where $e$ is the charge of electron, then the value of $B_0$ is ______ T.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Write down the Lorentz force.**\n\n$$\\vec F=q\\left(\\vec u\\times\\vec B\\right)$$\n\n**Expand the cross product term by term.** Both vectors lie in the $xy$-plane, so only $\\hat k$ components can survive:\n\n$$\\vec u\\times\\vec B=\\left(3\\hat\\imath+5\\hat\\jmath\\right)\\times\\left(B_0\\hat\\imath+2B_0\\hat\\jmath\\right)$$\n\nThe four products are\n\n$$3B_0\\left(\\hat\\imath\\times\\hat\\imath\\right)=0,\\qquad 6B_0\\left(\\hat\\imath\\times\\hat\\jmath\\right)=6B_0\\hat k,$$\n$$5B_0\\left(\\hat\\jmath\\times\\hat\\imath\\right)=-5B_0\\hat k,\\qquad 10B_0\\left(\\hat\\jmath\\times\\hat\\jmath\\right)=0.$$\n\nAdding,\n\n$$\\vec u\\times\\vec B=\\left(6B_0-5B_0\\right)\\hat k=B_0\\,\\hat k.$$\n\nThe near-cancellation here is the point of the question: the two surviving terms are $6B_0$ and $5B_0$ with **opposite** signs, because $\\hat\\jmath\\times\\hat\\imath=-\\hat k$. Treating both as positive would give $11B_0$ and an answer of $5/11$.\n\n**Match the magnitudes.** The force is quoted as $5e$ newtons with $e$ the electronic charge, so comparing magnitudes:\n\n$$e\\,B_0=5e\\ \\Longrightarrow\\ B_0=5\\ \\text{T}.$$\n\n**Answer: 5**\n\n**On the sign.** An electron carries charge $-e$, so strictly $\\vec F=-eB_0\\hat k$ and the force points along $-\\hat k$ while the question writes $+5e\\,\\hat k$. The question is using $e$ as the signed charge of the electron rather than its magnitude; either way the magnitude $B_0=5$ T is what is being asked for, and no option of sign changes it.\n\n**A check on the geometry.** With $B_0=5$: $\\vec B=5\\hat\\imath+10\\hat\\jmath$ and $\\vec u=3\\hat\\imath+5\\hat\\jmath$. These are nearly parallel — the angle between them is small — which is why the force comes out as only $5e$ rather than $|\\vec u||\\vec B|e\\approx65e$. The cross product is measuring exactly that near-parallelism:\n\n$$\\left|\\vec u\\times\\vec B\\right|=\\left|u_xB_y-u_yB_x\\right|=\\left|30-25\\right|=5.$$\n\nFor two planar vectors that determinant is the quickest route of all, and it reproduces the $6B_0-5B_0$ above.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q44",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 44,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.magnetic-effects",
+   "chapter_name": "Magnetic Effects of Current",
+   "subtopic": "phy.magnetic-effects.force-on-moving-charges",
+   "pattern_id": "radius-of-the-circular-path-for-different-particles",
+   "format": "single",
+   "question": "A proton and an alpha particle of the same velocity enter in a uniform magnetic field which is acting perpendicular to their direction of motion. The ratio of the radii of the circular paths described by the alpha particle and proton is:",
+   "options": [
+    "1 : 4",
+    "4 : 1",
+    "2 : 1",
+    "1 : 2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "2 : 1"
+   },
+   "answer_source": "official",
+   "solution": "**Get the radius from the circular-motion condition.** The magnetic force supplies the centripetal force:\n\n$$qvB=\\frac{mv^{2}}{r}\\ \\Longrightarrow\\ r=\\frac{mv}{qB}.$$\n\n**Identify what is held fixed.** The two particles have the **same velocity** and move in the **same field**, so $v$ and $B$ cancel in the ratio and\n\n$$r\\propto\\frac{m}{q}.$$\n\nThis is the step that decides the question — a different phrase in the stem would give a different power of $m$ (see below).\n\n**Put in the two particles.** An alpha particle is a helium nucleus: two protons and two neutrons.\n\n| | mass | charge | $m/q$ |\n| --- | :-: | :-: | :-: |\n| proton | $m$ | $+e$ | $1$ |\n| alpha | $4m$ | $+2e$ | $2$ |\n\n$$\\frac{r_\\alpha}{r_p}=\\frac{(m/q)_\\alpha}{(m/q)_p}=\\frac{2}{1}$$\n\n**Answer: 2 : 1, option (3).**\n\n**Why the alpha particle's path is wider.** It is four times as heavy but carries only twice the charge, so at the same speed it has twice the momentum per unit charge and is twice as hard to bend. The mass wins against the charge by exactly a factor of two.\n\n**Where the other options come from.** They are the answers to questions that were *not* asked:\n\n- **4 : 1** uses the mass ratio alone and forgets that the alpha is doubly charged.\n- **1 : 2** is the ratio the other way round — the question asks for alpha **to** proton, in that order.\n- **1 : 4** combines both slips.\n\n**The variants worth keeping straight.** If instead the two particles had the same **kinetic energy**, then $p=\\sqrt{2mK}$ and $r=\\dfrac{\\sqrt{2mK}}{qB}\\propto\\dfrac{\\sqrt m}{q}$, giving $r_\\alpha/r_p=\\dfrac{2}{2}=1$ — equal radii. If they had been accelerated through the same **potential difference**, $K=qV$ and $r\\propto\\dfrac{\\sqrt{m}}{\\sqrt q}$, giving $\\sqrt{4}/\\sqrt{2}=\\sqrt2$. Three different answers from the same formula, decided entirely by which quantity the question says is shared.",
    "svg": null,
    "status": "published",
    "notes": ""
