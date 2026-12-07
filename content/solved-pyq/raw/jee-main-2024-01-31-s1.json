@@ -1585,11 +1585,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "bulk-modulus-volume-change",
    "format": "numerical",
-   "question": "",
+   "question": "The depth below the surface of sea to which a rubber ball be taken so as to decrease its volume by 0.02% is __________ m.\n\n(Take density of sea water $= 10^3\\ \\mathrm{kg\\,m^{-3}}$, Bulk modulus of rubber $= 9 \\times 10^8\\ \\mathrm{N\\,m^{-2}}$, and $g = 10\\ \\mathrm{ms^{-2}}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1597,10 +1597,10 @@
     "text": "18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Turn the percentage into a fraction.**\n\n$$\\frac{\\Delta V}{V} = 0.02\\% = \\frac{0.02}{100} = 2\\times10^{-4}.$$\n\n**Find the pressure that produces it.**\n\n$$K = \\frac{P}{\\Delta V/V} \\quad\\Longrightarrow\\quad P = K\\,\\frac{\\Delta V}{V} = 9\\times10^{8} \\times 2\\times10^{-4} = 1.8\\times10^{5}\\ \\mathrm{Pa}.$$\n\n**Convert that pressure into a depth.**\n\nThe extra pressure at depth $h$ below the surface is the weight of the water column above unit area:\n\n$$P = \\rho g h \\quad\\Longrightarrow\\quad h = \\frac{P}{\\rho g} = \\frac{1.8\\times10^{5}}{10^{3}\\times 10} = \\frac{1.8\\times10^{5}}{10^{4}}.$$\n\n$$h = \\boxed{18}\\ \\mathrm{m}.$$\n\n*Why atmospheric pressure does not appear:* the ball is already compressed by the $\\approx 10^5\\ \\mathrm{Pa}$ of the atmosphere while it sits at the surface, and the question asks for the **further** decrease of 0.02% caused by going down. Only the gauge pressure $\\rho g h$ does that work. Adding $P_0$ would give $h \\approx 8\\ \\mathrm{m}$ instead.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q54",

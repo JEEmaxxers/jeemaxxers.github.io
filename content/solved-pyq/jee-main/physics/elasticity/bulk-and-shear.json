@@ -17,23 +17,32 @@
    "id": "bulk-modulus-volume-change",
    "name": "Volume change from the bulk modulus",
    "approach_note": "$B = -\\dfrac{\\Delta P}{\\Delta V/V}$, so the fractional volume change is simply $\\Delta P / B$. Multiply by 100 for a percentage, and keep the minus sign in mind only as a reminder that pressure compresses.",
-   "count": 1
+   "count": 3
   },
   {
    "id": "shear-displacement",
    "name": "Displacement of a face from the modulus of rigidity",
    "approach_note": "A tangential force on the top face gives shear stress $F/A$ over the face it acts on, and shear strain $= \\dfrac{\\text{stress}}{\\eta}$. The strain is the *angle* $\\theta \\approx x/L$, so the sideways displacement is $x = \\theta L$ with $L$ the height of the block.",
    "count": 1
+  },
+  {
+   "id": "density-change-from-bulk-modulus",
+   "name": "Change in density under uniform pressure",
+   "approach_note": "Mass is fixed, so $\\rho = m/V$ gives $\\dfrac{\\Delta\\rho}{\\rho} = -\\dfrac{\\Delta V}{V}$: a volume that shrinks by a fraction makes the density grow by the **same** fraction. Combine with $K = -\\dfrac{P}{\\Delta V/V}$ to get $\\Delta\\rho = \\dfrac{\\rho P}{K}$. Checking units settles the answer on its own, since only $\\rho P/K$ has the units of density.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 2,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q27",
@@ -92,6 +101,95 @@
    },
    "answer_source": "official",
    "solution": "**Shear stress.** The force acts along the top face, whose area is\n\n$$ A = (5\\times10^{-2})^{2} = 2.5\\times10^{-3}\\ \\text{m}^{2} $$\n\n$$ \\text{shear stress} = \\frac{F}{A} = \\frac{10}{2.5\\times10^{-3}} = 4000\\ \\text{N/m}^{2} $$\n\n**Shear strain.** The modulus of rigidity relates the two:\n\n$$ \\eta = \\frac{\\text{shear stress}}{\\text{shear strain}} \\quad\\Longrightarrow\\quad \\theta = \\frac{4000}{10^{5}} = 0.04 $$\n\n**Turn the strain into a displacement.** Shear strain is the angle the vertical faces tilt through, and for a small angle that is the sideways shift of the top face divided by the height of the cube:\n\n$$ \\theta = \\frac{x}{L} \\quad\\Longrightarrow\\quad x = \\theta L = 0.04 \\times 5\\times10^{-2} = 2\\times10^{-3}\\ \\text{m} $$\n\n$$ x = 2\\ \\text{mm} $$\n\n**Note which length is which:** the area in the stress is that of the *face the force acts on*, while the length in the strain is the *height* across which the shear is spread. For a cube both are built from the same 5 cm, which is why the arithmetic is so short here.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q48",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "bulk-modulus-volume-change",
+   "format": "numerical",
+   "question": "A sample of a liquid is kept at 1 atm. It is compressed to 5 atm which leads to change of volume of $0.8\\ \\mathrm{cm^3}$. If the bulk modulus of the liquid is 2 GPa, the initial volume of the liquid was __________ litre.\n\n(Take 1 atm $= 10^5$ Pa)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**The pressure change, not the final pressure.**\n\n$$\\Delta P = 5\\ \\mathrm{atm} - 1\\ \\mathrm{atm} = 4\\ \\mathrm{atm} = 4\\times10^{5}\\ \\mathrm{Pa}.$$\n\n**Rearrange the definition of bulk modulus.**\n\n$$K = \\frac{\\Delta P}{\\Delta V / V} \\quad\\Longrightarrow\\quad V = \\frac{K\\,\\Delta V}{\\Delta P}.$$\n\n**Put everything in SI units.**\n\n$$K = 2\\ \\mathrm{GPa} = 2\\times10^{9}\\ \\mathrm{Pa}, \\qquad \\Delta V = 0.8\\ \\mathrm{cm^3} = 0.8\\times10^{-6}\\ \\mathrm{m^3}.$$\n\n$$V = \\frac{2\\times10^{9} \\times 0.8\\times10^{-6}}{4\\times10^{5}} = \\frac{1.6\\times10^{3}}{4\\times10^{5}} = 4\\times10^{-3}\\ \\mathrm{m^3}.$$\n\n**Convert to litres.**\n\n$$1\\ \\mathrm{m^3} = 10^{3}\\ \\mathrm{litre} \\quad\\Longrightarrow\\quad V = \\boxed{4}\\ \\text{litre}.$$\n\n*Two places to lose it.* Using $5$ atm instead of the **change** of $4$ atm gives $3.2$ litre. And $1\\ \\mathrm{cm^3} = 10^{-6}\\ \\mathrm{m^3}$, not $10^{-3}$ — the cube of the centimetre, not the centimetre. Note also that no sign convention is needed: the question asks only for magnitudes.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q53",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 53,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "bulk-modulus-volume-change",
+   "format": "numerical",
+   "question": "The depth below the surface of sea to which a rubber ball be taken so as to decrease its volume by 0.02% is __________ m.\n\n(Take density of sea water $= 10^3\\ \\mathrm{kg\\,m^{-3}}$, Bulk modulus of rubber $= 9 \\times 10^8\\ \\mathrm{N\\,m^{-2}}$, and $g = 10\\ \\mathrm{ms^{-2}}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Turn the percentage into a fraction.**\n\n$$\\frac{\\Delta V}{V} = 0.02\\% = \\frac{0.02}{100} = 2\\times10^{-4}.$$\n\n**Find the pressure that produces it.**\n\n$$K = \\frac{P}{\\Delta V/V} \\quad\\Longrightarrow\\quad P = K\\,\\frac{\\Delta V}{V} = 9\\times10^{8} \\times 2\\times10^{-4} = 1.8\\times10^{5}\\ \\mathrm{Pa}.$$\n\n**Convert that pressure into a depth.**\n\nThe extra pressure at depth $h$ below the surface is the weight of the water column above unit area:\n\n$$P = \\rho g h \\quad\\Longrightarrow\\quad h = \\frac{P}{\\rho g} = \\frac{1.8\\times10^{5}}{10^{3}\\times 10} = \\frac{1.8\\times10^{5}}{10^{4}}.$$\n\n$$h = \\boxed{18}\\ \\mathrm{m}.$$\n\n*Why atmospheric pressure does not appear:* the ball is already compressed by the $\\approx 10^5\\ \\mathrm{Pa}$ of the atmosphere while it sits at the surface, and the question asks for the **further** decrease of 0.02% caused by going down. Only the gauge pressure $\\rho g h$ does that work. Adding $P_0$ would give $h \\approx 8\\ \\mathrm{m}$ instead.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q07",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 7,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "density-change-from-bulk-modulus",
+   "format": "single",
+   "question": "The normal density of a material is $\\rho$ and its bulk modulus of elasticity is $K$. The magnitude of increase in density of material, when a pressure $P$ is applied uniformly on all sides, will be :",
+   "options": [
+    "$\\dfrac{\\rho P}{K}$",
+    "$\\dfrac{K}{\\rho P}$",
+    "$\\dfrac{\\rho K}{P}$",
+    "$\\dfrac{PK}{\\rho}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{\\rho P}{K}$"
+   },
+   "answer_source": "official",
+   "solution": "**Link density to volume.**\n\nThe mass of the sample does not change when it is squeezed, so with $\\rho = \\dfrac{m}{V}$,\n\n$$\\ln\\rho = \\ln m - \\ln V \\quad\\Longrightarrow\\quad \\frac{\\Delta\\rho}{\\rho} = -\\frac{\\Delta V}{V}.$$\n\nThe volume falls by some fraction and the density rises by exactly that fraction.\n\n**Bring in the bulk modulus.**\n\n$$K = -\\frac{P}{\\Delta V / V} \\quad\\Longrightarrow\\quad \\frac{\\Delta V}{V} = -\\frac{P}{K}.$$\n\nThe minus sign simply records that a positive applied pressure shrinks the volume.\n\n**Combine.**\n\n$$\\frac{\\Delta\\rho}{\\rho} = -\\left(-\\frac{P}{K}\\right) = \\frac{P}{K} \\quad\\Longrightarrow\\quad \\Delta\\rho = \\frac{\\rho P}{K}.$$\n\nSo the answer is option (1).\n\n**Units as a check.** $P$ and $K$ are both pressures, so $P/K$ is a pure number and $\\rho P/K$ has the units of density. None of the other three options does: $\\rho K/P$ is a density only by accident of the same cancellation reversed, $K/\\rho P$ is an inverse density, and $PK/\\rho$ is nothing recognisable. A quick dimensional glance answers this question without any physics at all.\n\n*A note on the approximation:* $\\dfrac{\\Delta\\rho}{\\rho} = -\\dfrac{\\Delta V}{V}$ holds to first order, which is all that is wanted here. Exactly, $\\rho' = \\dfrac{\\rho}{1 - P/K}$, and expanding that for small $P/K$ gives $\\Delta\\rho \\approx \\rho P/K$ again.",
    "svg": null,
    "status": "published",
    "notes": ""

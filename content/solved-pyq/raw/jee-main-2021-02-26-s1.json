@@ -196,22 +196,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "density-change-from-bulk-modulus",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The normal density of a material is $\\rho$ and its bulk modulus of elasticity is $K$. The magnitude of increase in density of material, when a pressure $P$ is applied uniformly on all sides, will be :",
+   "options": [
+    "$\\dfrac{\\rho P}{K}$",
+    "$\\dfrac{K}{\\rho P}$",
+    "$\\dfrac{\\rho K}{P}$",
+    "$\\dfrac{PK}{\\rho}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{\\rho P}{K}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Link density to volume.**\n\nThe mass of the sample does not change when it is squeezed, so with $\\rho = \\dfrac{m}{V}$,\n\n$$\\ln\\rho = \\ln m - \\ln V \\quad\\Longrightarrow\\quad \\frac{\\Delta\\rho}{\\rho} = -\\frac{\\Delta V}{V}.$$\n\nThe volume falls by some fraction and the density rises by exactly that fraction.\n\n**Bring in the bulk modulus.**\n\n$$K = -\\frac{P}{\\Delta V / V} \\quad\\Longrightarrow\\quad \\frac{\\Delta V}{V} = -\\frac{P}{K}.$$\n\nThe minus sign simply records that a positive applied pressure shrinks the volume.\n\n**Combine.**\n\n$$\\frac{\\Delta\\rho}{\\rho} = -\\left(-\\frac{P}{K}\\right) = \\frac{P}{K} \\quad\\Longrightarrow\\quad \\Delta\\rho = \\frac{\\rho P}{K}.$$\n\nSo the answer is option (1).\n\n**Units as a check.** $P$ and $K$ are both pressures, so $P/K$ is a pure number and $\\rho P/K$ has the units of density. None of the other three options does: $\\rho K/P$ is a density only by accident of the same cancellation reversed, $K/\\rho P$ is an inverse density, and $PK/\\rho$ is nothing recognisable. A quick dimensional glance answers this question without any physics at all.\n\n*A note on the approximation:* $\\dfrac{\\Delta\\rho}{\\rho} = -\\dfrac{\\Delta V}{V}$ holds to first order, which is all that is wanted here. Exactly, $\\rho' = \\dfrac{\\rho}{1 - P/K}$, and expanding that for small $P/K$ gives $\\Delta\\rho \\approx \\rho P/K$ again.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q08",

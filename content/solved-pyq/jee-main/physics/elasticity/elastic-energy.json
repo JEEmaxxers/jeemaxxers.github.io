@@ -17,16 +17,17 @@
    "id": "energy-stored-in-a-stretched-wire",
    "name": "Energy stored in a stretched wire",
    "approach_note": "Use $U = \\tfrac{1}{2}\\times\\text{stress}\\times\\text{strain}\\times\\text{volume}$, which is the same as $\\tfrac{1}{2}F\\Delta L$ but needs no force. When the question gives the volume instead of the area, this is the form to reach for; the factor $\\tfrac12$ is because the force builds up from zero as the wire stretches.",
-   "count": 1
+   "count": 2
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "numerical"
  ],
- "count": 1,
+ "count": 2,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s2-q46",
@@ -53,6 +54,34 @@
    "answer_source": "official",
    "solution": "**Strain.**\n\n$$ \\text{strain} = \\frac{\\Delta L}{L} = \\frac{3\\times10^{-3}}{3} = 1\\times10^{-3} $$\n\n**Stress**, from Young's modulus:\n\n$$ \\text{stress} = Y \\times \\text{strain} = 1.1\\times10^{11} \\times 10^{-3} = 1.1\\times10^{8}\\ \\text{N/m}^{2} $$\n\n**Energy stored.** The energy per unit volume in a stretched wire is $\\tfrac{1}{2}\\times\\text{stress}\\times\\text{strain}$ — the factor of a half appears because the force grows from zero to its final value as the wire stretches. Multiplying by the volume:\n\n$$ U = \\frac{1}{2}\\times\\text{stress}\\times\\text{strain}\\times V $$\n\n$$ U = \\frac{1}{2} \\times 1.1\\times10^{8} \\times 10^{-3} \\times 600\\times10^{-6} $$\n\n$$ U = \\frac{1}{2} \\times 1.1\\times10^{5} \\times 6\\times10^{-4} = \\frac{1}{2}\\times 66 = 33\\ \\text{J} $$\n\n**Why the volume form is the convenient one here.** The question never gives the cross-sectional area, so $U = \\tfrac12 F\\Delta L$ would need an extra step to find $F$. Writing the energy per unit volume sidesteps that entirely.\n\n$U = 33$ J.",
    "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q53",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 53,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.elastic-energy",
+   "pattern_id": "energy-stored-in-a-stretched-wire",
+   "format": "numerical",
+   "question": "The elastic behaviour of material for linear stress and linear strain, is shown in the figure. The energy density for a linear strain of $5 \\times 10^{-4}$ is __________ $\\mathrm{kJ/m^3}$. Assume that material is elastic upto the linear strain of $5 \\times 10^{-4}$.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 25,
+    "text": "25"
+   },
+   "answer_source": "official",
+   "solution": "**Read the slope of the graph.**\n\nThe plot is **strain against stress**, not the usual way round. Taking the marked point at stress $20\\ \\mathrm{N\\,m^{-2}}$, strain $1\\times10^{-10}$:\n\n$$\\text{slope} = \\frac{\\text{strain}}{\\text{stress}} = \\frac{1\\times10^{-10}}{20} = 5\\times10^{-12}\\ \\mathrm{m^2\\,N^{-1}}.$$\n\nEvery other marked point gives the same value, which is what \"linear\" means here.\n\n**That slope is $1/Y$.**\n\n$$Y = \\frac{\\text{stress}}{\\text{strain}} = \\frac{1}{5\\times10^{-12}} = 2\\times10^{11}\\ \\mathrm{N\\,m^{-2}}.$$\n\n**Energy density.**\n\nFor a linear material the work done per unit volume up to a strain $\\varepsilon$ is the triangle under the stress-strain line:\n\n$$u = \\frac12\\,(\\text{stress})(\\text{strain}) = \\frac12\\,Y\\varepsilon^{2}.$$\n\nWith $\\varepsilon = 5\\times10^{-4}$:\n\n$$u = \\frac12 \\times 2\\times10^{11} \\times \\left(5\\times10^{-4}\\right)^{2} = \\frac12 \\times 2\\times10^{11} \\times 25\\times10^{-8}.$$\n\n$$u = \\frac12 \\times 5\\times10^{4} = 2.5\\times10^{4}\\ \\mathrm{J\\,m^{-3}}.$$\n\n**Convert to the unit asked for.**\n\n$$u = 2.5\\times10^{4}\\ \\mathrm{J\\,m^{-3}} = \\boxed{25}\\ \\mathrm{kJ\\,m^{-3}}.$$\n\n*Two things the question is testing:* that the axes are the reverse of the usual stress-strain plot, so the slope is $1/Y$ and not $Y$; and the final conversion to kilojoules, which turns $2.5\\times10^4$ into the clean integer 25. The sentence \"assume the material is elastic up to $5\\times10^{-4}$\" is there to license extrapolating the line far beyond the plotted points.",
+   "svg": "<svg viewBox=\"0 0 380 270\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 110 215 L 310 63\"/><path d=\"M 160 215 L 160 221\"/><path d=\"M 210 215 L 210 221\"/><path d=\"M 260 215 L 260 221\"/><path d=\"M 310 215 L 310 221\"/><path d=\"M 104 177 L 110 177\"/><path d=\"M 104 139 L 110 139\"/><path d=\"M 104 101 L 110 101\"/><path d=\"M 104 63 L 110 63\"/><circle cx=\"160\" cy=\"177\" r=\"3\" fill=\"currentColor\"/><circle cx=\"210\" cy=\"139\" r=\"3\" fill=\"currentColor\"/><circle cx=\"260\" cy=\"101\" r=\"3\" fill=\"currentColor\"/><circle cx=\"310\" cy=\"63\" r=\"3\" fill=\"currentColor\"/><path d=\"M 110 215 L 360 215\"/><path d=\"M 360 215 L 353 218.6 L 353 211.4 Z\" fill=\"currentColor\"/><path d=\"M 110 215 L 110 45\"/><path d=\"M 110 45 L 113.6 52 L 106.4 52 Z\" fill=\"currentColor\"/><text x=\"160\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"210\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">40</text><text x=\"260\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">60</text><text x=\"310\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">80</text><text x=\"100\" y=\"177\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"100\" y=\"139\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"100\" y=\"101\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"100\" y=\"63\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"101\" y=\"226\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"110\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Strain</text><text x=\"240\" y=\"252\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Stress [N/m<tspan font-size=\"9\" dy=\"-4.8\">2</tspan><tspan dy=\"4.8\"> </tspan>]</text></svg>",
    "status": "published",
    "notes": ""
   }

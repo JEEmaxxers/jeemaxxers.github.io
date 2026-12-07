@@ -2430,6 +2430,11 @@
    "id": "shear-displacement",
    "name": "Displacement of a face from the modulus of rigidity",
    "approach_note": "A tangential force on the top face gives shear stress $F/A$ over the face it acts on, and shear strain $= \\dfrac{\\text{stress}}{\\eta}$. The strain is the *angle* $\\theta \\approx x/L$, so the sideways displacement is $x = \\theta L$ with $L$ the height of the block."
+  },
+  {
+   "id": "density-change-from-bulk-modulus",
+   "name": "Change in density under uniform pressure",
+   "approach_note": "Mass is fixed, so $\\rho = m/V$ gives $\\dfrac{\\Delta\\rho}{\\rho} = -\\dfrac{\\Delta V}{V}$: a volume that shrinks by a fraction makes the density grow by the **same** fraction. Combine with $K = -\\dfrac{P}{\\Delta V/V}$ to get $\\Delta\\rho = \\dfrac{\\rho P}{K}$. Checking units settles the answer on its own, since only $\\rho P/K$ has the units of density."
   }
  ],
  "phy.elasticity.elastic-energy": [

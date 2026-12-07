@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 753,
+   "count": 759,
    "years": [
     2026,
     2025,
@@ -16,11 +16,102 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 230,
+     "count": 236,
      "units": [
       {
        "name": "General & Mechanics",
        "chapters": [
+        {
+         "id": "phy.elasticity",
+         "slug": "elasticity",
+         "fullSlug": "phy-elasticity",
+         "name": "Mechanical Properties of Solids (Elasticity)",
+         "count": 17,
+         "subtopics": [
+          {
+           "id": "phy.elasticity.youngs-modulus-and-extension",
+           "slug": "youngs-modulus-and-extension",
+           "name": "Young's modulus and the extension of a wire",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "extension-from-y",
+             "name": "Extension of a wire from Y, L, A and the load",
+             "count": 2
+            },
+            {
+             "id": "comparing-two-wires",
+             "name": "Comparing two wires with ΔL = FL/AY",
+             "count": 3
+            },
+            {
+             "id": "y-as-a-material-constant",
+             "name": "Young's modulus as a property of the material",
+             "count": 1
+            },
+            {
+             "id": "y-from-a-graph",
+             "name": "Young's modulus from a load–extension graph",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.elasticity.bulk-and-shear",
+           "slug": "bulk-and-shear",
+           "name": "Bulk modulus and modulus of rigidity",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "bulk-modulus-volume-change",
+             "name": "Volume change from the bulk modulus",
+             "count": 3
+            },
+            {
+             "id": "shear-displacement",
+             "name": "Displacement of a face from the modulus of rigidity",
+             "count": 1
+            },
+            {
+             "id": "density-change-from-bulk-modulus",
+             "name": "Change in density under uniform pressure",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.elasticity.stress-in-loaded-wires",
+           "slug": "stress-in-loaded-wires",
+           "name": "Stress, breaking stress and safe loads",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "stress-in-a-heavy-wire",
+             "name": "Stress at a point in a wire that has weight",
+             "count": 1
+            },
+            {
+             "id": "breaking-stress-safe-load",
+             "name": "Largest safe load from the breaking stress",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.elasticity.elastic-energy",
+           "slug": "elastic-energy",
+           "name": "Elastic potential energy",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "energy-stored-in-a-stretched-wire",
+             "name": "Energy stored in a stretched wire",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "phy.laws-of-motion",
          "slug": "laws-of-motion",
@@ -524,92 +615,6 @@
             {
              "id": "extra-load-on-a-floating-body",
              "name": "Extra load on a floating body",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.elasticity",
-         "slug": "elasticity",
-         "fullSlug": "phy-elasticity",
-         "name": "Mechanical Properties of Solids (Elasticity)",
-         "count": 11,
-         "subtopics": [
-          {
-           "id": "phy.elasticity.youngs-modulus-and-extension",
-           "slug": "youngs-modulus-and-extension",
-           "name": "Young's modulus and the extension of a wire",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "extension-from-y",
-             "name": "Extension of a wire from Y, L, A and the load",
-             "count": 1
-            },
-            {
-             "id": "comparing-two-wires",
-             "name": "Comparing two wires with ΔL = FL/AY",
-             "count": 2
-            },
-            {
-             "id": "y-as-a-material-constant",
-             "name": "Young's modulus as a property of the material",
-             "count": 1
-            },
-            {
-             "id": "y-from-a-graph",
-             "name": "Young's modulus from a load–extension graph",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.elasticity.stress-in-loaded-wires",
-           "slug": "stress-in-loaded-wires",
-           "name": "Stress, breaking stress and safe loads",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "stress-in-a-heavy-wire",
-             "name": "Stress at a point in a wire that has weight",
-             "count": 1
-            },
-            {
-             "id": "breaking-stress-safe-load",
-             "name": "Largest safe load from the breaking stress",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "phy.elasticity.bulk-and-shear",
-           "slug": "bulk-and-shear",
-           "name": "Bulk modulus and modulus of rigidity",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "bulk-modulus-volume-change",
-             "name": "Volume change from the bulk modulus",
-             "count": 1
-            },
-            {
-             "id": "shear-displacement",
-             "name": "Displacement of a face from the modulus of rigidity",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.elasticity.elastic-energy",
-           "slug": "elastic-energy",
-           "name": "Elastic potential energy",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "energy-stored-in-a-stretched-wire",
-             "name": "Energy stored in a stretched wire",
              "count": 1
             }
            ]
@@ -5456,10 +5461,10 @@
   }
  },
  "totals": {
-  "published": 753,
+  "published": 759,
   "held": 10,
-  "notTranscribed": 257,
+  "notTranscribed": 251,
   "subtopics": 227,
-  "patterns": 582
+  "patterns": 583
  }
 }

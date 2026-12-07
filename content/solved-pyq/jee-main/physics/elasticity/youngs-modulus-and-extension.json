@@ -17,13 +17,13 @@
    "id": "extension-from-y",
    "name": "Extension of a wire from Y, L, A and the load",
    "approach_note": "Everything comes from $\\Delta L = \\dfrac{FL}{AY}$. Two habits make it quick: write $A = \\pi r^2$ and keep $\\pi$ symbolic for as long as possible (these questions are usually built so it cancels), and when wires are joined end to end the tension is the same in both, so add their extensions.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "comparing-two-wires",
    "name": "Comparing two wires with ΔL = FL/AY",
    "approach_note": "Write $\\Delta L = \\dfrac{FL}{AY}$ for each wire and divide, so every shared factor disappears and you are left with a product of ratios. The only step that needs care is the **tension**: a wire higher up carries all the blocks hanging below it, not just the nearest one.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "y-as-a-material-constant",
@@ -39,12 +39,15 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 5,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q31",
@@ -207,6 +210,67 @@
    },
    "answer_source": "official",
    "solution": "**The two wires share the same tension.** They are joined end to end, so the same force $F$ is transmitted through both, and their cross-sections are equal.\n\n**Set the elongations equal.**\n\n$$ \\Delta L = \\frac{FL}{AY} \\quad\\Longrightarrow\\quad \\frac{F L_A}{A Y_A} = \\frac{F L_B}{A Y_B} $$\n\nEverything except $L$ and $Y$ cancels, leaving\n\n$$ \\frac{L_A}{Y_A} = \\frac{L_B}{Y_B} \\quad\\Longrightarrow\\quad L_B = L_A \\cdot \\frac{Y_B}{Y_A} $$\n\n**Put the numbers in.** $\\dfrac{Y_A}{Y_B} = \\dfrac{20}{11}$, so $\\dfrac{Y_B}{Y_A} = \\dfrac{11}{20}$:\n\n$$ L_B = 2.2 \\times \\frac{11}{20} = \\frac{24.2}{20} = 1.21\\ \\text{m} $$\n\n**Does the direction make sense?** Wire $B$ has the *smaller* Young's modulus, so it stretches more easily; to give the same extension it must be the *shorter* wire. And $1.21 < 2.2$. \n\n$L_B = 1.21$ m.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q31",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "extension-from-y",
+   "format": "single",
+   "question": "A 3 m long wire of radius 3 mm shows an extension of 0.1 mm when loaded vertically by a mass of 50 kg in an experiment to determine Young's modulus. The value of Young's modulus of the wire as per this experiment is $P \\times 10^{11}\\ \\mathrm{Nm^{-2}}$, where the value of $P$ is: (Take $g = 3\\pi\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$5$",
+    "$10$",
+    "$2.5$",
+    "$25$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$5$"
+   },
+   "answer_source": "official",
+   "solution": "**Write $Y$ in terms of what is measured.**\n\n$$Y = \\frac{\\text{stress}}{\\text{strain}} = \\frac{F/A}{\\Delta l/L} = \\frac{FL}{A\\,\\Delta l}.$$\n\n**Collect the quantities in SI units.**\n\n| Quantity | Value |\n| --- | --- |\n| $L$ | $3\\ \\mathrm{m}$ |\n| $r$ | $3\\ \\mathrm{mm} = 3\\times10^{-3}\\ \\mathrm{m}$ |\n| $\\Delta l$ | $0.1\\ \\mathrm{mm} = 10^{-4}\\ \\mathrm{m}$ |\n| $F = mg$ | $50 \\times 3\\pi = 150\\pi\\ \\mathrm{N}$ |\n| $A = \\pi r^2$ | $\\pi\\left(3\\times10^{-3}\\right)^2 = 9\\pi\\times10^{-6}\\ \\mathrm{m^2}$ |\n\n**Substitute.**\n\n$$Y = \\frac{150\\pi \\times 3}{9\\pi\\times10^{-6}\\times 10^{-4}} = \\frac{450\\pi}{9\\pi\\times10^{-10}}.$$\n\nThe $\\pi$ cancels — which is exactly why the question hands you $g = 3\\pi$:\n\n$$Y = \\frac{450}{9}\\times10^{10} = 50\\times10^{10} = 5\\times10^{11}\\ \\mathrm{N\\,m^{-2}}.$$\n\n**Read off $P$.**\n\n$$P = 5,$$\n\noption (1).\n\n*The two unit conversions that decide the answer:* the radius is in **millimetres**, so $A$ carries $10^{-6}$, and the extension is $0.1$ mm $= 10^{-4}$ m, not $10^{-3}$. Getting either wrong moves the answer by a clean factor of 10 or 100 — and options (2) and (4) are sitting there waiting for exactly that.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q54",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 54,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.elasticity",
+   "chapter_name": "Mechanical Properties of Solids (Elasticity)",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "comparing-two-wires",
+   "format": "numerical",
+   "question": "The elongation of a wire on the surface of the earth is $10^{-4}$ m. The same wire of same dimensions is elongated by $6 \\times 10^{-5}$ m on another planet. The acceleration due to gravity on the planet will be __________ $\\mathrm{ms^{-2}}$. (Take acceleration due to gravity on the surface of earth $= 10\\ \\mathrm{ms^{-2}}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 6,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Write the extension formula.**\n\n$$\\Delta l = \\frac{FL}{AY}.$$\n\nThe load is the same hanging mass in both places, so $F = mg$ and\n\n$$\\Delta l = \\frac{mgL}{AY}.$$\n\n**Identify what changes.**\n\n\"The same wire of same dimensions\" fixes $L$, $A$ and $Y$ — the material and geometry are identical — and the same mass is used. So everything except $g$ cancels:\n\n$$\\Delta l \\propto g.$$\n\n**Take the ratio.**\n\n$$\\frac{\\Delta l_{\\text{planet}}}{\\Delta l_{\\text{earth}}} = \\frac{g_{\\text{planet}}}{g_{\\text{earth}}} \\quad\\Longrightarrow\\quad \\frac{6\\times10^{-5}}{10^{-4}} = \\frac{g_{\\text{planet}}}{10}.$$\n\n$$0.6 = \\frac{g_{\\text{planet}}}{10} \\quad\\Longrightarrow\\quad g_{\\text{planet}} = \\boxed{6}\\ \\mathrm{m\\,s^{-2}}.$$\n\n*Why no numbers for the wire are needed:* $L$, $A$, $Y$ and $m$ are never given, and they do not have to be — the question is a pure proportionality. Any attempt to find $Y$ first will stall for want of data, which is the signal that a ratio is wanted.",
    "svg": null,
    "status": "published",
    "notes": ""

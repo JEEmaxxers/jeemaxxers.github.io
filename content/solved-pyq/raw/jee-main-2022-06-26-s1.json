@@ -1574,11 +1574,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.elastic-energy",
+   "pattern_id": "energy-stored-in-a-stretched-wire",
    "format": "numerical",
-   "question": "",
+   "question": "The elastic behaviour of material for linear stress and linear strain, is shown in the figure. The energy density for a linear strain of $5 \\times 10^{-4}$ is __________ $\\mathrm{kJ/m^3}$. Assume that material is elastic upto the linear strain of $5 \\times 10^{-4}$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1586,10 +1586,10 @@
     "text": "25"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Read the slope of the graph.**\n\nThe plot is **strain against stress**, not the usual way round. Taking the marked point at stress $20\\ \\mathrm{N\\,m^{-2}}$, strain $1\\times10^{-10}$:\n\n$$\\text{slope} = \\frac{\\text{strain}}{\\text{stress}} = \\frac{1\\times10^{-10}}{20} = 5\\times10^{-12}\\ \\mathrm{m^2\\,N^{-1}}.$$\n\nEvery other marked point gives the same value, which is what \"linear\" means here.\n\n**That slope is $1/Y$.**\n\n$$Y = \\frac{\\text{stress}}{\\text{strain}} = \\frac{1}{5\\times10^{-12}} = 2\\times10^{11}\\ \\mathrm{N\\,m^{-2}}.$$\n\n**Energy density.**\n\nFor a linear material the work done per unit volume up to a strain $\\varepsilon$ is the triangle under the stress-strain line:\n\n$$u = \\frac12\\,(\\text{stress})(\\text{strain}) = \\frac12\\,Y\\varepsilon^{2}.$$\n\nWith $\\varepsilon = 5\\times10^{-4}$:\n\n$$u = \\frac12 \\times 2\\times10^{11} \\times \\left(5\\times10^{-4}\\right)^{2} = \\frac12 \\times 2\\times10^{11} \\times 25\\times10^{-8}.$$\n\n$$u = \\frac12 \\times 5\\times10^{4} = 2.5\\times10^{4}\\ \\mathrm{J\\,m^{-3}}.$$\n\n**Convert to the unit asked for.**\n\n$$u = 2.5\\times10^{4}\\ \\mathrm{J\\,m^{-3}} = \\boxed{25}\\ \\mathrm{kJ\\,m^{-3}}.$$\n\n*Two things the question is testing:* that the axes are the reverse of the usual stress-strain plot, so the slope is $1/Y$ and not $Y$; and the final conversion to kilojoules, which turns $2.5\\times10^4$ into the clean integer 25. The sentence \"assume the material is elastic up to $5\\times10^{-4}$\" is there to license extrapolating the line far beyond the plotted points.",
+   "svg": "<svg viewBox=\"0 0 380 270\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 110 215 L 310 63\"/><path d=\"M 160 215 L 160 221\"/><path d=\"M 210 215 L 210 221\"/><path d=\"M 260 215 L 260 221\"/><path d=\"M 310 215 L 310 221\"/><path d=\"M 104 177 L 110 177\"/><path d=\"M 104 139 L 110 139\"/><path d=\"M 104 101 L 110 101\"/><path d=\"M 104 63 L 110 63\"/><circle cx=\"160\" cy=\"177\" r=\"3\" fill=\"currentColor\"/><circle cx=\"210\" cy=\"139\" r=\"3\" fill=\"currentColor\"/><circle cx=\"260\" cy=\"101\" r=\"3\" fill=\"currentColor\"/><circle cx=\"310\" cy=\"63\" r=\"3\" fill=\"currentColor\"/><path d=\"M 110 215 L 360 215\"/><path d=\"M 360 215 L 353 218.6 L 353 211.4 Z\" fill=\"currentColor\"/><path d=\"M 110 215 L 110 45\"/><path d=\"M 110 45 L 113.6 52 L 106.4 52 Z\" fill=\"currentColor\"/><text x=\"160\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"210\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">40</text><text x=\"260\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">60</text><text x=\"310\" y=\"233\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">80</text><text x=\"100\" y=\"177\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"100\" y=\"139\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"100\" y=\"101\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"100\" y=\"63\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4×10<tspan font-size=\"8\" dy=\"-4.4\">-10</tspan><tspan dy=\"4.4\"> </tspan></text><text x=\"101\" y=\"226\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"110\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Strain</text><text x=\"240\" y=\"252\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Stress [N/m<tspan font-size=\"9\" dy=\"-4.8\">2</tspan><tspan dy=\"4.8\"> </tspan>]</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q54",
@@ -1603,11 +1603,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "comparing-two-wires",
    "format": "numerical",
-   "question": "",
+   "question": "The elongation of a wire on the surface of the earth is $10^{-4}$ m. The same wire of same dimensions is elongated by $6 \\times 10^{-5}$ m on another planet. The acceleration due to gravity on the planet will be __________ $\\mathrm{ms^{-2}}$. (Take acceleration due to gravity on the surface of earth $= 10\\ \\mathrm{ms^{-2}}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1615,10 +1615,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the extension formula.**\n\n$$\\Delta l = \\frac{FL}{AY}.$$\n\nThe load is the same hanging mass in both places, so $F = mg$ and\n\n$$\\Delta l = \\frac{mgL}{AY}.$$\n\n**Identify what changes.**\n\n\"The same wire of same dimensions\" fixes $L$, $A$ and $Y$ — the material and geometry are identical — and the same mass is used. So everything except $g$ cancels:\n\n$$\\Delta l \\propto g.$$\n\n**Take the ratio.**\n\n$$\\frac{\\Delta l_{\\text{planet}}}{\\Delta l_{\\text{earth}}} = \\frac{g_{\\text{planet}}}{g_{\\text{earth}}} \\quad\\Longrightarrow\\quad \\frac{6\\times10^{-5}}{10^{-4}} = \\frac{g_{\\text{planet}}}{10}.$$\n\n$$0.6 = \\frac{g_{\\text{planet}}}{10} \\quad\\Longrightarrow\\quad g_{\\text{planet}} = \\boxed{6}\\ \\mathrm{m\\,s^{-2}}.$$\n\n*Why no numbers for the wire are needed:* $L$, $A$, $Y$ and $m$ are never given, and they do not have to be — the question is a pure proportionality. Any attempt to find $Y$ first will stall for want of data, which is the signal that a ratio is wanted.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q55",

@@ -932,22 +932,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.youngs-modulus-and-extension",
+   "pattern_id": "extension-from-y",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A 3 m long wire of radius 3 mm shows an extension of 0.1 mm when loaded vertically by a mass of 50 kg in an experiment to determine Young's modulus. The value of Young's modulus of the wire as per this experiment is $P \\times 10^{11}\\ \\mathrm{Nm^{-2}}$, where the value of $P$ is: (Take $g = 3\\pi\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "$5$",
+    "$10$",
+    "$2.5$",
+    "$25$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$5$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write $Y$ in terms of what is measured.**\n\n$$Y = \\frac{\\text{stress}}{\\text{strain}} = \\frac{F/A}{\\Delta l/L} = \\frac{FL}{A\\,\\Delta l}.$$\n\n**Collect the quantities in SI units.**\n\n| Quantity | Value |\n| --- | --- |\n| $L$ | $3\\ \\mathrm{m}$ |\n| $r$ | $3\\ \\mathrm{mm} = 3\\times10^{-3}\\ \\mathrm{m}$ |\n| $\\Delta l$ | $0.1\\ \\mathrm{mm} = 10^{-4}\\ \\mathrm{m}$ |\n| $F = mg$ | $50 \\times 3\\pi = 150\\pi\\ \\mathrm{N}$ |\n| $A = \\pi r^2$ | $\\pi\\left(3\\times10^{-3}\\right)^2 = 9\\pi\\times10^{-6}\\ \\mathrm{m^2}$ |\n\n**Substitute.**\n\n$$Y = \\frac{150\\pi \\times 3}{9\\pi\\times10^{-6}\\times 10^{-4}} = \\frac{450\\pi}{9\\pi\\times10^{-10}}.$$\n\nThe $\\pi$ cancels — which is exactly why the question hands you $g = 3\\pi$:\n\n$$Y = \\frac{450}{9}\\times10^{10} = 50\\times10^{10} = 5\\times10^{11}\\ \\mathrm{N\\,m^{-2}}.$$\n\n**Read off $P$.**\n\n$$P = 5,$$\n\noption (1).\n\n*The two unit conversions that decide the answer:* the radius is in **millimetres**, so $A$ carries $10^{-6}$, and the extension is $0.1$ mm $= 10^{-4}$ m, not $10^{-3}$. Getting either wrong moves the answer by a clean factor of 10 or 100 — and options (2) and (4) are sitting there waiting for exactly that.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q32",
@@ -1425,11 +1430,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.elasticity",
    "chapter_name": "Mechanical Properties of Solids (Elasticity)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.elasticity.bulk-and-shear",
+   "pattern_id": "bulk-modulus-volume-change",
    "format": "numerical",
-   "question": "",
+   "question": "A sample of a liquid is kept at 1 atm. It is compressed to 5 atm which leads to change of volume of $0.8\\ \\mathrm{cm^3}$. If the bulk modulus of the liquid is 2 GPa, the initial volume of the liquid was __________ litre.\n\n(Take 1 atm $= 10^5$ Pa)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1437,10 +1442,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The pressure change, not the final pressure.**\n\n$$\\Delta P = 5\\ \\mathrm{atm} - 1\\ \\mathrm{atm} = 4\\ \\mathrm{atm} = 4\\times10^{5}\\ \\mathrm{Pa}.$$\n\n**Rearrange the definition of bulk modulus.**\n\n$$K = \\frac{\\Delta P}{\\Delta V / V} \\quad\\Longrightarrow\\quad V = \\frac{K\\,\\Delta V}{\\Delta P}.$$\n\n**Put everything in SI units.**\n\n$$K = 2\\ \\mathrm{GPa} = 2\\times10^{9}\\ \\mathrm{Pa}, \\qquad \\Delta V = 0.8\\ \\mathrm{cm^3} = 0.8\\times10^{-6}\\ \\mathrm{m^3}.$$\n\n$$V = \\frac{2\\times10^{9} \\times 0.8\\times10^{-6}}{4\\times10^{5}} = \\frac{1.6\\times10^{3}}{4\\times10^{5}} = 4\\times10^{-3}\\ \\mathrm{m^3}.$$\n\n**Convert to litres.**\n\n$$1\\ \\mathrm{m^3} = 10^{3}\\ \\mathrm{litre} \\quad\\Longrightarrow\\quad V = \\boxed{4}\\ \\text{litre}.$$\n\n*Two places to lose it.* Using $5$ atm instead of the **change** of $4$ atm gives $3.2$ litre. And $1\\ \\mathrm{cm^3} = 10^{-6}\\ \\mathrm{m^3}$, not $10^{-3}$ — the cube of the centimetre, not the centimetre. Note also that no sign convention is needed: the question asks only for magnitudes.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q49",
