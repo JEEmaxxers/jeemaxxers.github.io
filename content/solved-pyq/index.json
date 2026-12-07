@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 953,
+   "count": 956,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 316,
+     "count": 319,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1401,6 +1401,81 @@
          ]
         },
         {
+         "id": "phy.em-waves",
+         "slug": "em-waves",
+         "fullSlug": "phy-em-waves",
+         "name": "Electromagnetic Waves",
+         "count": 10,
+         "subtopics": [
+          {
+           "id": "phy.em-waves.displacement-current-intensity-and-pressure",
+           "slug": "displacement-current-intensity-and-pressure",
+           "name": "Displacement current, intensity and radiation pressure",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "displacement-current-and-rate-of-change-of-voltage",
+             "name": "Displacement current from the rate of change of plate voltage",
+             "count": 1
+            },
+            {
+             "id": "intensity-on-a-sphere-around-a-point-source",
+             "name": "Intensity at two points on the same sphere round a point source",
+             "count": 1
+            },
+            {
+             "id": "assertion-reason-on-radiation-pressure",
+             "name": "Assertion and reason about radiation pressure",
+             "count": 1
+            },
+            {
+             "id": "peak-field-from-the-power-of-a-source",
+             "name": "Peak field at a distance from the power of a source",
+             "count": 1
+            },
+            {
+             "id": "average-energy-density-from-the-field-amplitude",
+             "name": "Average energy density from the field amplitude",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.em-waves.field-vectors-and-direction",
+           "slug": "field-vectors-and-direction",
+           "name": "E, B and the direction of propagation",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "direction-of-e-from-b-and-propagation",
+             "name": "Finding E from B and the direction of travel",
+             "count": 1
+            },
+            {
+             "id": "writing-the-full-field-equation-of-the-partner-wave",
+             "name": "Writing the partner field's full wave equation",
+             "count": 1
+            },
+            {
+             "id": "vector-form-of-the-e-b-relation",
+             "name": "The $\\vec{E}$–$\\vec{B}$ relation in propagation-vector form",
+             "count": 1
+            },
+            {
+             "id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
+             "name": "Ratio of the electric and magnetic forces on a moving charge",
+             "count": 1
+            },
+            {
+             "id": "magnetic-intensity-h-from-a-two-component-e",
+             "name": "Magnetic intensity H from an E with two components",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.capacitance",
          "slug": "capacitance",
          "fullSlug": "phy-capacitance",
@@ -1689,66 +1764,6 @@
             {
              "id": "net-force-from-the-effective-length-vector",
              "name": "Net force on a shaped wire from its effective length vector",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.em-waves",
-         "slug": "em-waves",
-         "fullSlug": "phy-em-waves",
-         "name": "Electromagnetic Waves",
-         "count": 7,
-         "subtopics": [
-          {
-           "id": "phy.em-waves.field-vectors-and-direction",
-           "slug": "field-vectors-and-direction",
-           "name": "E, B and the direction of propagation",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "direction-of-e-from-b-and-propagation",
-             "name": "Finding E from B and the direction of travel",
-             "count": 1
-            },
-            {
-             "id": "writing-the-full-field-equation-of-the-partner-wave",
-             "name": "Writing the partner field's full wave equation",
-             "count": 1
-            },
-            {
-             "id": "vector-form-of-the-e-b-relation",
-             "name": "The $\\vec{E}$–$\\vec{B}$ relation in propagation-vector form",
-             "count": 1
-            },
-            {
-             "id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
-             "name": "Ratio of the electric and magnetic forces on a moving charge",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.em-waves.displacement-current-intensity-and-pressure",
-           "slug": "displacement-current-intensity-and-pressure",
-           "name": "Displacement current, intensity and radiation pressure",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "displacement-current-and-rate-of-change-of-voltage",
-             "name": "Displacement current from the rate of change of plate voltage",
-             "count": 1
-            },
-            {
-             "id": "intensity-on-a-sphere-around-a-point-source",
-             "name": "Intensity at two points on the same sphere round a point source",
-             "count": 1
-            },
-            {
-             "id": "assertion-reason-on-radiation-pressure",
-             "name": "Assertion and reason about radiation pressure",
              "count": 1
             }
            ]
@@ -6452,10 +6467,10 @@
   }
  },
  "totals": {
-  "published": 953,
+  "published": 956,
   "held": 24,
-  "notTranscribed": 43,
+  "notTranscribed": 40,
   "subtopics": 255,
-  "patterns": 745
+  "patterns": 748
  }
 }

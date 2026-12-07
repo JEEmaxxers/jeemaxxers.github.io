@@ -1430,22 +1430,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.em-waves",
    "chapter_name": "Electromagnetic Waves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.em-waves.displacement-current-intensity-and-pressure",
+   "pattern_id": "average-energy-density-from-the-field-amplitude",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In a plane EM wave, the electric field oscillates sinusoidally at a frequency of $5 \\times 10^{10}$ Hz and an amplitude of 50 V m$^{-1}$. The total average energy density of the electromagnetic field of the wave is: [Use $\\varepsilon_0 = 8.85 \\times 10^{-12}$ C$^2$/N m$^2$]",
+   "options": [
+    "$1.106 \\times 10^{-8}$ J m$^{-3}$",
+    "$2.212 \\times 10^{-10}$ J m$^{-3}$",
+    "$2.212 \\times 10^{-8}$ J m$^{-3}$",
+    "$4.425 \\times 10^{-8}$ J m$^{-3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$1.106 \\times 10^{-8}$ J m$^{-3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two halves of the energy.** At every instant the wave stores energy in both fields,\n\n$$u_E = \\tfrac{1}{2}\\varepsilon_0 E^2, \\qquad u_B = \\frac{B^2}{2\\mu_0}.$$\n\nSince $B = E/c$ and $c^2 = 1/(\\mu_0\\varepsilon_0)$, these two are equal instant by instant — the wave shares its energy evenly between the electric and the magnetic field.\n\n**Averaging.** With $E = E_0\\sin(\\cdot)$ the average of $E^2$ is $E_0^2/2$, so\n\n$$\\langle u_E\\rangle = \\tfrac{1}{4}\\varepsilon_0 E_0^2, \\qquad \\langle u\\rangle = \\langle u_E\\rangle + \\langle u_B\\rangle = 2\\langle u_E\\rangle = \\tfrac{1}{2}\\varepsilon_0 E_0^2.$$\n\n**Numbers.**\n\n$$\\langle u\\rangle = \\tfrac{1}{2}(8.85\\times10^{-12})(50)^2 = \\tfrac{1}{2}(8.85\\times10^{-12})(2500)$$\n\n$$= \\tfrac{1}{2}(2.2125\\times10^{-8}) = 1.106\\times10^{-8}\\ \\text{J m}^{-3}.$$\n\n**The answer is $1.106 \\times 10^{-8}$ J m$^{-3}$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The frequency is a decoy — energy density depends only on the amplitude. Each of the three wrong options is a predictable slip: $2.212\\times10^{-8}$ is $\\varepsilon_0 E_0^2$ (forgetting the time average), $4.425\\times10^{-8}$ is twice that again, and $2.212\\times10^{-10}$ is a stray factor of 100."
   },
   {
    "id": "jee-main-2024-01-31-s1-q45",

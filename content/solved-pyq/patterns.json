@@ -3163,6 +3163,16 @@
    "id": "assertion-reason-on-radiation-pressure",
    "name": "Assertion and reason about radiation pressure",
    "approach_note": "Radiation pressure comes from the **momentum** an electromagnetic wave carries, $p = U/c$. A statement about mass can be true on its own and still fail to explain the pressure, which is the usual shape of the answer."
+  },
+  {
+   "id": "peak-field-from-the-power-of-a-source",
+   "name": "Peak field at a distance from the power of a source",
+   "approach_note": "Cut the rated power down to the part actually radiated, spread it over the sphere of radius $r$ to get the intensity, then open $I = \\tfrac{1}{2}\\varepsilon_0 c E_0^2$ for $E_0$. The magnetic amplitude, if it is wanted, is $B_0 = E_0/c$."
+  },
+  {
+   "id": "average-energy-density-from-the-field-amplitude",
+   "name": "Average energy density from the field amplitude",
+   "approach_note": "The electric and magnetic halves of the wave carry equal average energy, so the total average density is $u = \\tfrac{1}{2}\\varepsilon_0 E_0^2$ — twice the electric part alone, $\\tfrac{1}{4}\\varepsilon_0 E_0^2$. The frequency never enters."
   }
  ],
  "phy.em-waves.field-vectors-and-direction": [
@@ -3185,6 +3195,11 @@
    "id": "ratio-of-electric-and-magnetic-forces-on-a-charge",
    "name": "Ratio of the electric and magnetic forces on a moving charge",
    "approach_note": "Use $E_0 = cB_0$ and the ratio collapses to $c/v$, independent of the field strength and of the charge. A particle would need relativistic speed before the magnetic force mattered."
+  },
+  {
+   "id": "magnetic-intensity-h-from-a-two-component-e",
+   "name": "Magnetic intensity H from an E with two components",
+   "approach_note": "Work with the intrinsic impedance $\\eta_0 = \\mu_0 c = 120\\pi \\approx 377\\ \\Omega$, so that $\\vec{H} = (\\hat{k}\\times\\vec{E})/\\eta_0$. Take the cross product component by component and the signs come out on their own; dividing by $377$ also kills the $10^{-6}$ options at a glance."
   }
  ],
  "phy.emi.induced-emf-and-current": [

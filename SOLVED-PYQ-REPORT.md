@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **284** |
+| **Published so far** | **287** |
 | Held (not published) | 18 |
-| Not yet transcribed | 43 |
+| Not yet transcribed | 40 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 94 | 86 | 104 | 284 |
-| Subtopics used | 58 | 53 | 55 | 166 |
-| Patterns used | 89 | 80 | 94 | 263 |
+| Published questions | 97 | 86 | 104 | 287 |
+| Subtopics used | 61 | 53 | 55 | 169 |
+| Patterns used | 92 | 80 | 94 | 266 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-953 published, 24 held, 43 still to transcribe, of 1020 questions in the two
+956 published, 24 held, 40 still to transcribe, of 1020 questions in the two
 batches. Built site: 654 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -209,6 +209,7 @@ batches. Built site: 654 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Electromagnetic Induction | 4 | 2 | 4 |
 | Physics | Magnetic Effects of Current | 3 | 2 | 3 |
 | Physics | Alternating Current | 3 | 2 | 3 |
+| Physics | Electromagnetic Waves | 3 | 2 | 3 |
 
 ---
 

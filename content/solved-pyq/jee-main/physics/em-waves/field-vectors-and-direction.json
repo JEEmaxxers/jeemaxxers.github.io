@@ -36,15 +36,22 @@
    "name": "Ratio of the electric and magnetic forces on a moving charge",
    "approach_note": "Use $E_0 = cB_0$ and the ratio collapses to $c/v$, independent of the field strength and of the charge. A particle would need relativistic speed before the magnetic force mattered.",
    "count": 1
+  },
+  {
+   "id": "magnetic-intensity-h-from-a-two-component-e",
+   "name": "Magnetic intensity H from an E with two components",
+   "approach_note": "Work with the intrinsic impedance $\\eta_0 = \\mu_0 c = 120\\pi \\approx 377\\ \\Omega$, so that $\\vec{H} = (\\hat{k}\\times\\vec{E})/\\eta_0$. Take the cross product component by component and the signs come out on their own; dividing by $377$ also kills the $10^{-6}$ options at a glance.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q37",
@@ -177,6 +184,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q45",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 45,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.em-waves",
+   "chapter_name": "Electromagnetic Waves",
+   "subtopic": "phy.em-waves.field-vectors-and-direction",
+   "pattern_id": "magnetic-intensity-h-from-a-two-component-e",
+   "format": "single",
+   "question": "If electric field intensity of a uniform plane electromagnetic wave is given as\n\n$$\\vec{E} = -301.6\\,\\sin(kz-\\omega t)\\,\\hat{a}_x + 452.4\\,\\sin(kz-\\omega t)\\,\\hat{a}_y \\ \\ \\frac{\\text{V}}{\\text{m}},$$\n\nthen magnetic intensity '$H$' of this wave in A m$^{-1}$ will be:\n\n[Given: speed of light in vacuum $c = 3\\times10^{8}$ m s$^{-1}$, permeability of vacuum $\\mu_0 = 4\\pi\\times10^{-7}$ N A$^{-2}$]",
+   "options": [
+    "$+0.8\\,\\sin(kz-\\omega t)\\,\\hat{a}_y + 0.8\\,\\sin(kz-\\omega t)\\,\\hat{a}_x$",
+    "$+1.0\\times10^{-6}\\,\\sin(kz-\\omega t)\\,\\hat{a}_y + 1.5\\times10^{-6}\\,\\sin(kz-\\omega t)\\,\\hat{a}_x$",
+    "$-0.8\\,\\sin(kz-\\omega t)\\,\\hat{a}_y - 1.2\\,\\sin(kz-\\omega t)\\,\\hat{a}_x$",
+    "$-1.0\\times10^{-6}\\,\\sin(kz-\\omega t)\\,\\hat{a}_y - 1.5\\times10^{-6}\\,\\sin(kz-\\omega t)\\,\\hat{a}_x$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-0.8\\,\\sin(kz-\\omega t)\\,\\hat{a}_y - 1.2\\,\\sin(kz-\\omega t)\\,\\hat{a}_x$"
+   },
+   "answer_source": "official",
+   "solution": "**The quantity asked for.** $H$ is the magnetic field *intensity*, $H = B/\\mu_0$, measured in A m$^{-1}$ — not $B$ in tesla. For a plane wave in vacuum\n\n$$\\vec{H} = \\frac{\\hat{k}\\times\\vec{E}}{\\mu_0 c}, \\qquad \\eta_0 = \\mu_0 c = (4\\pi\\times10^{-7})(3\\times10^{8}) = 120\\pi = 376.99\\ \\Omega.$$\n\n$\\eta_0$ is the intrinsic impedance of free space; dividing a field of a few hundred V/m by it must give something of order 1 A/m, which already rules out both $10^{-6}$ options.\n\n**Direction of travel.** The phase is $(kz - \\omega t)$, so the wave moves along $+z$: $\\hat{k} = \\hat{a}_z$.\n\n**The cross product.** With $\\hat{a}_z \\times \\hat{a}_x = \\hat{a}_y$ and $\\hat{a}_z \\times \\hat{a}_y = -\\hat{a}_x$,\n\n$$\\hat{k}\\times\\vec{E} = -301.6\\sin(kz-\\omega t)\\,\\hat{a}_y + 452.4\\sin(kz-\\omega t)\\,(-\\hat{a}_x)$$\n\n$$= \\big[-301.6\\,\\hat{a}_y - 452.4\\,\\hat{a}_x\\big]\\sin(kz-\\omega t).$$\n\n**Dividing by the impedance.**\n\n$$\\frac{301.6}{376.99} = 0.800, \\qquad \\frac{452.4}{376.99} = 1.200,$$\n\nso\n\n$$\\vec{H} = -0.8\\,\\sin(kz-\\omega t)\\,\\hat{a}_y - 1.2\\,\\sin(kz-\\omega t)\\,\\hat{a}_x \\ \\ \\text{A m}^{-1}.$$\n\n**The answer is $-0.8\\,\\sin(kz-\\omega t)\\,\\hat{a}_y - 1.2\\,\\sin(kz-\\omega t)\\,\\hat{a}_x$.**\n\nA check: $\\vec{E}\\times\\vec{H}$ should point along $+z$, and with $\\vec{E} = (-301.6, 452.4, 0)$ and $\\vec{H} = (-1.2, -0.8, 0)$ the $z$-component is $(-301.6)(-0.8) - (452.4)(-1.2) > 0$. It does.",
+   "svg": null,
+   "status": "published",
+   "notes": "The numbers are built from the impedance: $301.6 = 0.8\\times120\\pi$ and $452.4 = 1.2\\times120\\pi$. Options with $10^{-6}$ would be $B$ in tesla ($E/c \\sim 10^{-6}$ T), the classic confusion between $B$ and $H$."
   }
  ]
 }
