@@ -1478,6 +1478,16 @@
    "id": "equate-parts",
    "name": "Rationalise, then equate real and imaginary parts",
    "approach_note": "Spot it by the unknown reals sitting on top of complex denominators. Multiply each fraction by the conjugate of its denominator, split the result into real and imaginary parts, and match the two sides separately — one complex equation is two real ones."
+  },
+  {
+   "id": "spotting-a-factor-of-i-to-collapse-a-quotient",
+   "name": "Spotting a factor of i to collapse a quotient",
+   "approach_note": "Before rationalising a quotient like $\\frac{1-\\sqrt\\pi\\,i}{\\sqrt\\pi+i}$, test whether the numerator is simply $-i$ (or $i$) times the denominator — swapping a real part and an imaginary part and flipping one sign is exactly what multiplying by $-i$ does. When it is, the whole quotient is that constant, and an intimidating expression evaporates."
+  },
+  {
+   "id": "real-part-condition-giving-a-trigonometric-equation",
+   "name": "A real-part condition turned into a trigonometric equation",
+   "approach_note": "Multiply by the conjugate of the denominator and keep $c=\\cos\\theta$, $s=\\sin\\theta$ as symbols; the real part is then a ratio of quadratics in $c$ and $s$. Clearing the denominator usually produces something as clean as $c^{2}=s^{2}$. Finish by listing **every** solution in the stated interval — the endpoints of $[0,2\\pi]$ and all four quadrants — since the question sums over the whole set."
   }
  ],
  "mat.complex.loci-in-the-argand-plane": [
@@ -1490,6 +1500,11 @@
    "id": "two-loci",
    "name": "Extremes and intersections of two loci",
    "approach_note": "Two curves are given and the question asks for a largest or smallest distance, or how many points they share. Find each centre and radius, then read it off the line joining the centres — extremes lie along it, and the number of common points follows from comparing that distance with the radii."
+  },
+  {
+   "id": "intersecting-a-half-plane-with-an-argument-arc",
+   "name": "Intersecting a half-plane with an argument arc",
+   "approach_note": "Read $\\left|\\frac{z+1}{z-1}\\right|<1$ as \"closer to $-1$ than to $1$\", i.e. a half-plane, rather than squaring it out. For the argument condition, set $w=\\frac{z-1}{z+1}=te^{i\\theta}$ with $t>0$ and invert to $z=\\frac{1+w}{1-w}$: the real and imaginary parts of $z$ then come out as explicit functions of $t$, which settle both the quadrant and the circle at once."
   }
  ],
  "mat.complex.polar-form-and-powers": [
@@ -1497,6 +1512,16 @@
    "id": "demoivre",
    "name": "Modulus-argument form, then De Moivre",
    "approach_note": "A high power of a root is asked for. Write each root as r(cos T + i sin T), apply De Moivre, and expect the angle to collapse to a whole number of turns — that is why the exponent is usually 6, 8 or 12."
+  },
+  {
+   "id": "high-powers-of-roots-of-unity-from-a-cubic",
+   "name": "High powers of roots that turn out to be roots of unity",
+   "approach_note": "A huge exponent like $162$ is a signal, not a threat: the roots must be roots of unity. Factor the polynomial, recognise $x^{2}-x+1=0$ as the primitive **sixth** roots $e^{\\pm i\\pi/3}$ (not cube roots — that is $x^{2}+x+1$), then reduce the exponent modulo the order. Everything collapses to $1$ or to a short cycle."
+  },
+  {
+   "id": "cube-roots-of-unity-reducing-powers",
+   "name": "Reducing powers with a cube root of unity",
+   "approach_note": "From $\\alpha^{2}+\\alpha+1=0$ come the only two facts you need: $\\alpha^{3}=1$ and $\\alpha^{2}=-1-\\alpha$. Reduce every exponent mod 3, remembering $\\alpha^{-1}=\\alpha^{2}$, until the expression is $p+q\\alpha$ with real $p,q$. Then, because $\\alpha$ is non-real, matching a real target forces $q=0$ and $p$ equal to it — one complex equation becomes two real ones."
   }
  ],
  "mat.complex.quadratics-and-roots": [

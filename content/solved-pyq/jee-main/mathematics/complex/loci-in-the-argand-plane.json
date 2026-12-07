@@ -24,15 +24,22 @@
    "name": "Extremes and intersections of two loci",
    "approach_note": "Two curves are given and the question asks for a largest or smallest distance, or how many points they share. Find each centre and radius, then read it off the line joining the centres — extremes lie along it, and the number of common points follows from comparing that distance with the radii.",
    "count": 2
+  },
+  {
+   "id": "intersecting-a-half-plane-with-an-argument-arc",
+   "name": "Intersecting a half-plane with an argument arc",
+   "approach_note": "Read $\\left|\\frac{z+1}{z-1}\\right|<1$ as \"closer to $-1$ than to $1$\", i.e. a half-plane, rather than squaring it out. For the argument condition, set $w=\\frac{z-1}{z+1}=te^{i\\theta}$ with $t>0$ and invert to $z=\\frac{1+w}{1-w}$: the real and imaginary parts of $z$ then come out as explicit functions of $t$, which settle both the quadrant and the circle at once.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q02",
@@ -162,6 +169,39 @@
    },
    "answer_source": "official",
    "solution": "**Name the two curves.** The first is a circle centred at $(4,8)$ with radius $\\sqrt{10}$. The second is the set of points whose distances to $(3,5)$ and $(5,11)$ add to a constant — an ellipse with those two points as foci.\n\n**Measure the ellipse.** The distance between the foci is\n\n$$2c=\\sqrt{(5-3)^2+(11-5)^2}=\\sqrt{4+36}=2\\sqrt{10},$$\n\nso $c=\\sqrt{10}$. The constant sum gives $2a=4\\sqrt5$, so $a=2\\sqrt5$ and\n\n$$b^2=a^2-c^2=20-10=10,\\qquad b=\\sqrt{10}.$$\n\n**Compare the two curves.** The midpoint of the foci is $(4,8)$ — exactly the centre of the circle. So the circle is concentric with the ellipse and its radius $\\sqrt{10}$ equals the ellipse's semi-minor axis $b$.\n\n**Count the intersections.** A circle of radius $b$ centred at an ellipse's centre touches the ellipse only at the two ends of the minor axis, and lies strictly inside it everywhere else. That gives $2$ common points.\n\n**Answer.** $2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q02",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.complex",
+   "chapter_name": "Complex Numbers",
+   "subtopic": "mat.complex.loci-in-the-argand-plane",
+   "pattern_id": "intersecting-a-half-plane-with-an-argument-arc",
+   "format": "single",
+   "question": "Let $A=\\left\\{z\\in\\mathbb{C}:\\left|\\dfrac{z+1}{z-1}\\right|<1\\right\\}$ and $B=\\left\\{z\\in\\mathbb{C}:\\arg\\left(\\dfrac{z-1}{z+1}\\right)=\\dfrac{2\\pi}{3}\\right\\}$. Then $A\\cap B$ is:",
+   "options": [
+    "a portion of a circle centred at $\\left(0,-\\dfrac{1}{\\sqrt3}\\right)$ that lies in the second and third quadrants only",
+    "a portion of a circle centred at $\\left(0,-\\dfrac{1}{\\sqrt3}\\right)$ that lies in the second quadrant only",
+    "an empty set",
+    "a portion of a circle of radius $\\dfrac{2}{\\sqrt3}$ that lies in the third quadrant only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "a portion of a circle centred at $\\left(0,-\\dfrac{1}{\\sqrt3}\\right)$ that lies in the second quadrant only"
+   },
+   "answer_source": "official",
+   "solution": "**Read $A$ geometrically.** The condition $\\left|\\frac{z+1}{z-1}\\right|<1$ says $|z+1|<|z-1|$: the point $z$ is **closer to $-1$ than to $1$**. The set of points equidistant from $\\pm1$ is the perpendicular bisector of the segment joining them, i.e. the imaginary axis, so\n\n$$A=\\{z:\\operatorname{Re}(z)<0\\},$$\n\nthe open left half-plane.\n\n**Parametrise $B$.** Put $w=\\dfrac{z-1}{z+1}$. The condition is $\\arg w=\\tfrac{2\\pi}{3}$, so\n\n$$w=t\\left(-\\tfrac12+i\\tfrac{\\sqrt3}{2}\\right),\\qquad t>0.$$\n\nInverting, $z-1=w(z+1)$ gives $z=\\dfrac{1+w}{1-w}$. Substituting and multiplying by the conjugate of the denominator (whose modulus squared is $\\left(1+\\tfrac t2\\right)^{2}+\\tfrac{3t^{2}}{4}=1+t+t^{2}$):\n\n$$z=\\frac{\\left(1-t^{2}\\right)+i\\,t\\sqrt3}{1+t+t^{2}}.$$\n\nThis single formula settles everything.\n\n**Where does $B$ live?** The denominator $1+t+t^{2}$ is positive for all $t>0$, so\n\n$$\\operatorname{Im}(z)=\\frac{t\\sqrt3}{1+t+t^{2}}>0\\quad\\text{always}.$$\n\nSo $B$ lies entirely in the **upper** half-plane — the third quadrant is impossible, which already kills options A and D.\n\n**Now impose $A$.** We need $\\operatorname{Re}(z)<0$, i.e. $1-t^{2}<0$, i.e. $t>1$. The set is non-empty, so option C is out too. For $t>1$ we have $\\operatorname{Re}(z)<0$ and $\\operatorname{Im}(z)>0$: the **second quadrant only**.\n\n**Confirm the circle.** The locus $\\arg\\frac{z-1}{z+1}=\\text{const}$ is an arc through $1$ and $-1$, so its centre lies on the imaginary axis at some $(0,k)$ with radius $\\sqrt{1+k^{2}}$. Test the point at $t=1$, namely $z=\\dfrac{i\\sqrt3}{3}=\\dfrac{i}{\\sqrt3}$:\n\n$$\\left|\\frac{i}{\\sqrt3}-ik\\right|^{2}=1+k^{2}\\ \\Longrightarrow\\ \\frac13-\\frac{2k}{\\sqrt3}+k^{2}=1+k^{2}\\ \\Longrightarrow\\ k=-\\frac{1}{\\sqrt3}.$$\n\nSo the circle is centred at $\\left(0,-\\tfrac{1}{\\sqrt3}\\right)$ with radius $\\sqrt{1+\\tfrac13}=\\tfrac{2}{\\sqrt3}$.\n\n**Answer: a portion of a circle centred at $\\left(0,-\\dfrac{1}{\\sqrt3}\\right)$ that lies in the second quadrant only — option B.**\n\n**What the arc actually looks like.** As $t$ runs from $1$ to $\\infty$, $z$ travels from $\\tfrac{i}{\\sqrt3}$ (on the positive imaginary axis, excluded since $A$ is open) towards $-1$ (approached but never reached). That is exactly the quarter-ish arc sitting in the second quadrant.\n\n**Note the deliberate inversion.** $A$ is stated with $\\frac{z+1}{z-1}$ and $B$ with $\\frac{z-1}{z+1}$ — reciprocals of one another. Mixing them up flips the half-plane to $\\operatorname{Re}(z)>0$ and sends you to the wrong arc. Option D even quotes the correct radius $\\tfrac{2}{\\sqrt3}$ while naming the wrong quadrant, so checking the sign of $\\operatorname{Im}(z)$ is what decides the question.",
    "svg": null,
    "status": "published",
    "notes": ""

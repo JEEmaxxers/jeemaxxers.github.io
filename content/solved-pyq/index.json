@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 878,
+   "count": 883,
    "years": [
     2026,
     2025,
@@ -4063,7 +4063,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 317,
+     "count": 322,
      "units": [
       {
        "name": "Algebra",
@@ -4519,6 +4519,102 @@
          ]
         },
         {
+         "id": "mat.complex",
+         "slug": "complex",
+         "fullSlug": "mat-complex",
+         "name": "Complex Numbers",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "mat.complex.loci-in-the-argand-plane",
+           "slug": "loci-in-the-argand-plane",
+           "name": "Loci in the Argand plane",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "condition-to-curve",
+             "name": "Turn a modulus or argument condition into a line or circle",
+             "count": 2
+            },
+            {
+             "id": "two-loci",
+             "name": "Extremes and intersections of two loci",
+             "count": 2
+            },
+            {
+             "id": "intersecting-a-half-plane-with-an-argument-arc",
+             "name": "Intersecting a half-plane with an argument arc",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.complex.algebra-and-conjugates",
+           "slug": "algebra-and-conjugates",
+           "name": "Algebra, conjugates and equating parts",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "equate-parts",
+             "name": "Rationalise, then equate real and imaginary parts",
+             "count": 1
+            },
+            {
+             "id": "spotting-a-factor-of-i-to-collapse-a-quotient",
+             "name": "Spotting a factor of i to collapse a quotient",
+             "count": 1
+            },
+            {
+             "id": "real-part-condition-giving-a-trigonometric-equation",
+             "name": "A real-part condition turned into a trigonometric equation",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.complex.polar-form-and-powers",
+           "slug": "polar-form-and-powers",
+           "name": "Polar form, De Moivre and powers",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "demoivre",
+             "name": "Modulus-argument form, then De Moivre",
+             "count": 1
+            },
+            {
+             "id": "high-powers-of-roots-of-unity-from-a-cubic",
+             "name": "High powers of roots that turn out to be roots of unity",
+             "count": 1
+            },
+            {
+             "id": "cube-roots-of-unity-reducing-powers",
+             "name": "Reducing powers with a cube root of unity",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.complex.quadratics-and-roots",
+           "slug": "quadratics-and-roots",
+           "name": "Quadratic equations with complex roots",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "solve-then-evaluate",
+             "name": "Solve for the roots, then evaluate",
+             "count": 2
+            },
+            {
+             "id": "symmetric-functions",
+             "name": "Use sum and product of roots instead of solving",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.quadratic",
          "slug": "quadratic",
          "fullSlug": "mat-quadratic",
@@ -4613,77 +4709,6 @@
             {
              "id": "vertex-and-extremum",
              "name": "Vertex of a parabola with an extremum condition",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.complex",
-         "slug": "complex",
-         "fullSlug": "mat-complex",
-         "name": "Complex Numbers",
-         "count": 9,
-         "subtopics": [
-          {
-           "id": "mat.complex.loci-in-the-argand-plane",
-           "slug": "loci-in-the-argand-plane",
-           "name": "Loci in the Argand plane",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "condition-to-curve",
-             "name": "Turn a modulus or argument condition into a line or circle",
-             "count": 2
-            },
-            {
-             "id": "two-loci",
-             "name": "Extremes and intersections of two loci",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "mat.complex.quadratics-and-roots",
-           "slug": "quadratics-and-roots",
-           "name": "Quadratic equations with complex roots",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "solve-then-evaluate",
-             "name": "Solve for the roots, then evaluate",
-             "count": 2
-            },
-            {
-             "id": "symmetric-functions",
-             "name": "Use sum and product of roots instead of solving",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.complex.algebra-and-conjugates",
-           "slug": "algebra-and-conjugates",
-           "name": "Algebra, conjugates and equating parts",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "equate-parts",
-             "name": "Rationalise, then equate real and imaginary parts",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.complex.polar-form-and-powers",
-           "slug": "polar-form-and-powers",
-           "name": "Polar form, De Moivre and powers",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "demoivre",
-             "name": "Modulus-argument form, then De Moivre",
              "count": 1
             }
            ]
@@ -6069,10 +6094,10 @@
   }
  },
  "totals": {
-  "published": 878,
+  "published": 883,
   "held": 19,
-  "notTranscribed": 123,
+  "notTranscribed": 118,
   "subtopics": 243,
-  "patterns": 681
+  "patterns": 686
  }
 }
