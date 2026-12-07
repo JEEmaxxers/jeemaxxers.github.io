@@ -73,6 +73,7 @@ for (const file of files) {
     const answer =
       q.answer?.bonus ? { kind: "bonus", text: "Dropped / bonus" }
       : q.answer?.value !== undefined ? { kind: "value", value: q.answer.value, text: String(q.answer.value) }
+      : q.answer?.indices?.length > 1 ? { kind: "options", indices: [...q.answer.indices].sort((a, b) => a - b), text: "" }
       : q.answer?.indices?.length ? { kind: "option", index: q.answer.indices[0], text: "" }
       : { kind: "unknown", text: "" };
 

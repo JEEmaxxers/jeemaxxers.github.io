@@ -239,6 +239,71 @@ if (existsSync(SOLVED_ROOT)) {
   }
 }
 
+/* ---------- 6. Solved PYQs: no answer before an attempt --------------------------------------- */
+/* The cards are meant to be answerable, so the built HTML must not give the answer away on load.
+ * Everything below is checked against the real output, not the source, because a stray utility class
+ * or an accidentally-open <details> would only show up there. */
+const answerPages = distFiles.filter((p) => rel(p).includes("/solved-pyq/") && p.endsWith(".html"));
+let cardsChecked = 0;
+for (const p of answerPages) {
+  const r = rel(p);
+  const body = readFileSync(p, "utf8");
+  // Split the page into cards. A card runs from its opening <li class="q-card ...> to the next one.
+  const parts = body.split(/<li class="q-card/).slice(1);
+  cardsChecked += parts.length;
+  for (const part of parts) {
+    const id = /\bid="([^"]+)"/.exec(part)?.[1] || "(unknown)";
+    const mode = /data-mode="([^"]*)"/.exec(part)?.[1] ?? null;
+
+    if (mode === null) { fail(r, "question card has no mode", `${id} cannot be attempted`); continue; }
+
+    // The answer and the solution live in one collapsed <details>; anything else is a leak.
+    const disclose = /<details class="q-disclose([^"]*)"([^>]*)>/.exec(part);
+    if (!disclose) fail(r, "answer not behind a disclosure", `${id} has no collapsed q-disclose block`);
+    else if (/\bopen\b/.test(disclose[2])) fail(r, "answer shown on load", `${id} has an open q-disclose`);
+
+    const reveal = /<div class="q-reveal([^"]*)"([^>]*)>/.exec(part);
+    if (!reveal) fail(r, "no reveal target", `${id} has no q-reveal block`);
+    else if (!/\bhidden\b/.test(reveal[2])) fail(r, "answer shown on load", `${id} renders q-reveal unhidden`);
+
+    // data-mark is what the script writes after a check. It must never be in the served HTML.
+    if (/\bdata-mark=/.test(part)) fail(r, "answer shown on load", `${id} ships a pre-marked option`);
+
+    // No option may be visually distinguished before an attempt: the whole <ol class="q-opts"> must
+    // carry identical styling for every option.
+    const optClasses = [...part.matchAll(/class="opt"([^>]*)>/g)].map((m) => m[1]);
+    const optTagged = [...part.matchAll(/class="opt ([^"]*)"/g)].map((m) => m[1]);
+    if (new Set(optTagged).size > 1)
+      fail(r, "answer shown on load", `${id} styles one option differently from the rest`);
+    if (optClasses.some((a) => /emerald|rose|green|red|correct/i.test(a)))
+      fail(r, "answer shown on load", `${id} marks an option with a verdict colour`);
+
+    // An answer the script cannot check is an answer the reader can never earn.
+    const correct = /data-correct="([^"]*)"/.exec(part)?.[1] ?? "";
+    if (["single", "multi", "value"].includes(mode) && !correct.trim())
+      fail(r, "unanswerable card", `${id} is mode ${mode} with no data-correct`);
+    if (mode === "single" && !/^\d+$/.test(correct))
+      fail(r, "unanswerable card", `${id} is single-correct but data-correct is "${correct}"`);
+    if (mode === "multi" && !/^\d+(,\d+)*$/.test(correct))
+      fail(r, "unanswerable card", `${id} is multi-correct but data-correct is "${correct}"`);
+    if (mode === "value" && !Number.isFinite(Number(correct)))
+      fail(r, "unanswerable card", `${id} is numerical but data-correct is "${correct}"`);
+
+    // Options must each carry their own index, or the checker cannot tell them apart.
+    const idxs = [...part.matchAll(/class="opt" data-i="(\d+)"/g)].map((m) => Number(m[1]));
+    if (["single", "multi"].includes(mode)) {
+      const n = (part.match(/class="opt"/g) || []).length;
+      if (idxs.length !== n) fail(r, "unanswerable card", `${id} has ${n} options but ${idxs.length} indices`);
+      if (new Set(idxs).size !== idxs.length) fail(r, "unanswerable card", `${id} repeats an option index`);
+    }
+
+    // A tooltip would hand the answer over without an attempt.
+    if (/class="opt"[^>]*\stitle="/.test(part))
+      fail(r, "answer shown on load", `${id} puts a tooltip on an option`);
+  }
+}
+if (answerPages.length) console.log(`solved-pyq pages: ${cardsChecked} question card(s) checked for answer leakage`);
+
 /* ---------- report --------------------------------------------------------------------------- */
 console.log(`audit: ${allFiles.length} files (${repoFiles.length} repo, ${distFiles.length} dist)`);
 if (failures.length) {

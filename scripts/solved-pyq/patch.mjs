@@ -11,7 +11,8 @@
  * Patch shape — an object keyed by question id:
  *   { "jee-main-2026-04-05-s1-q01": {
  *       question, options[], solution, subtopic, pattern_id,
- *       chapter?, status?, notes?, svg?, answer_value?    } }
+ *       chapter?, status?, notes?, svg?,
+ *       answer_value?, answer_tolerance?, answer_indices?, answer_text?         } }
  *
  * A record is published only when it has a question, a solution, a subtopic, a pattern and an answer.
  * Anything short of that stays held, which is the safe direction.
@@ -94,7 +95,17 @@ for (const [id, p] of Object.entries(patch)) {
   // option only becomes known once the options are transcribed.
   if (q.answer?.kind === "option" && q.options.length > q.answer.index)
     q.answer.text = q.options[q.answer.index];
+  if (p.answer_indices !== undefined) {
+    const ix = [...p.answer_indices].sort((a, b) => a - b);
+    q.answer = ix.length === 1 ? { kind: "option", index: ix[0], text: "" } : { kind: "options", indices: ix, text: "" };
+  }
+  // A multi-correct answer reads as the option labels, so a locked card can name them without
+  // repeating four option bodies.
+  if (q.answer?.kind === "options" && q.answer.indices.every((i) => q.options.length > i))
+    q.answer.text = q.answer.indices.map((i) => `(${i + 1})`).join(", ");
   if (p.answer_value !== undefined) { q.answer = { kind: "value", value: p.answer_value, text: String(p.answer_value) }; }
+  // Numerical keys that accept a range: the checker treats |x - value| <= tolerance as correct.
+  if (p.answer_tolerance !== undefined && q.answer?.kind === "value") q.answer.tolerance = p.answer_tolerance;
   if (p.answer_text !== undefined) q.answer.text = p.answer_text;
 
   const complete = q.question && q.solution && q.subtopic && q.pattern_id &&
