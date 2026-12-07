@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 835,
+   "count": 840,
    "years": [
     2026,
     2025,
@@ -2184,11 +2184,104 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 258,
+     "count": 263,
      "units": [
       {
        "name": "Physical Chemistry",
        "chapters": [
+        {
+         "id": "che.atomic-structure",
+         "slug": "atomic-structure",
+         "fullSlug": "che-atomic-structure",
+         "name": "Atomic Structure",
+         "count": 17,
+         "subtopics": [
+          {
+           "id": "che.atomic-structure.quantum-numbers-and-orbitals",
+           "slug": "quantum-numbers-and-orbitals",
+           "name": "Quantum numbers, orbitals and nodes",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "quantum-numbers-of-a-named-electron",
+             "name": "Quantum numbers of a particular electron",
+             "count": 1
+            },
+            {
+             "id": "orbital-energy-order",
+             "name": "Ordering orbitals by energy with the (n + l) rule",
+             "count": 1
+            },
+            {
+             "id": "nodes-of-an-orbital",
+             "name": "Radial nodes and nodal planes of an orbital",
+             "count": 1
+            },
+            {
+             "id": "atomic-structure-statements",
+             "name": "Which statements about atoms and orbitals are correct",
+             "count": 3
+            },
+            {
+             "id": "name-the-orbital-from-its-nodes",
+             "name": "Naming an orbital from its node counts",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.atomic-structure.bohr-model-and-spectra",
+           "slug": "bohr-model-and-spectra",
+           "name": "The Bohr model and atomic spectra",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "hydrogen-like-energy-and-ionisation",
+             "name": "Energy and ionisation energy of a hydrogen-like ion",
+             "count": 2
+            },
+            {
+             "id": "hydrogen-like-radius",
+             "name": "Radius of a hydrogen-like orbit",
+             "count": 2
+            },
+            {
+             "id": "spectral-line-wavelengths",
+             "name": "Wavelength or wave number of a spectral line",
+             "count": 2
+            },
+            {
+             "id": "scaling-between-two-orbits-of-the-same-atom",
+             "name": "Scaling between two orbits of the same atom",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.atomic-structure.photoelectric-and-dual-nature",
+           "slug": "photoelectric-and-dual-nature",
+           "name": "The photoelectric effect and dual nature",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "photoelectric-wavelength",
+             "name": "Wavelength from the photoelectric equation",
+             "count": 1
+            },
+            {
+             "id": "energy-ratio-of-two-wavelengths",
+             "name": "Energy ratio of two wavelengths",
+             "count": 1
+            },
+            {
+             "id": "ionisation-energy-per-mole-from-a-threshold-wavelength",
+             "name": "Ionisation energy per mole from a threshold wavelength",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "che.mole-concept",
          "slug": "mole-concept",
@@ -2253,84 +2346,6 @@
             {
              "id": "matching-masses-to-atom-counts",
              "name": "Matching masses to numbers of atoms",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.atomic-structure",
-         "slug": "atomic-structure",
-         "fullSlug": "che-atomic-structure",
-         "name": "Atomic Structure",
-         "count": 12,
-         "subtopics": [
-          {
-           "id": "che.atomic-structure.quantum-numbers-and-orbitals",
-           "slug": "quantum-numbers-and-orbitals",
-           "name": "Quantum numbers, orbitals and nodes",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "quantum-numbers-of-a-named-electron",
-             "name": "Quantum numbers of a particular electron",
-             "count": 1
-            },
-            {
-             "id": "orbital-energy-order",
-             "name": "Ordering orbitals by energy with the (n + l) rule",
-             "count": 1
-            },
-            {
-             "id": "nodes-of-an-orbital",
-             "name": "Radial nodes and nodal planes of an orbital",
-             "count": 1
-            },
-            {
-             "id": "atomic-structure-statements",
-             "name": "Which statements about atoms and orbitals are correct",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.atomic-structure.bohr-model-and-spectra",
-           "slug": "bohr-model-and-spectra",
-           "name": "The Bohr model and atomic spectra",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "hydrogen-like-energy-and-ionisation",
-             "name": "Energy and ionisation energy of a hydrogen-like ion",
-             "count": 1
-            },
-            {
-             "id": "hydrogen-like-radius",
-             "name": "Radius of a hydrogen-like orbit",
-             "count": 2
-            },
-            {
-             "id": "spectral-line-wavelengths",
-             "name": "Wavelength or wave number of a spectral line",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.atomic-structure.photoelectric-and-dual-nature",
-           "slug": "photoelectric-and-dual-nature",
-           "name": "The photoelectric effect and dual nature",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "photoelectric-wavelength",
-             "name": "Wavelength from the photoelectric equation",
-             "count": 1
-            },
-            {
-             "id": "energy-ratio-of-two-wavelengths",
-             "name": "Energy ratio of two wavelengths",
              "count": 1
             }
            ]
@@ -5812,10 +5827,10 @@
   }
  },
  "totals": {
-  "published": 835,
+  "published": 840,
   "held": 17,
-  "notTranscribed": 168,
+  "notTranscribed": 163,
   "subtopics": 234,
-  "patterns": 642
+  "patterns": 645
  }
 }

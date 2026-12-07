@@ -116,6 +116,11 @@
    "id": "spectral-line-wavelengths",
    "name": "Wavelength or wave number of a spectral line",
    "approach_note": "$\\bar{\\nu} = \\dfrac{1}{\\lambda} = RZ^{2}\\left(\\dfrac{1}{n_1^{2}} - \\dfrac{1}{n_2^{2}}\\right)$. Translate the words first: the series name fixes $n_1$ (Lyman 1, Balmer 2, Paschen 3, Brackett 4), the *first* or *longest-wavelength* line is $n_2 = n_1 + 1$, and the *shortest* wavelength (series limit) is $n_2 = \\infty$."
+  },
+  {
+   "id": "scaling-between-two-orbits-of-the-same-atom",
+   "name": "Scaling between two orbits of the same atom",
+   "approach_note": "For a hydrogen-like species the three orbit quantities scale as\n\n$$r \\propto \\frac{n^2}{Z}, \\qquad v \\propto \\frac{Z}{n}, \\qquad E \\propto -\\frac{Z^2}{n^2}.$$\n\nWithin one atom $Z$ is fixed, so a ratio between two orbits needs only the powers of $n$ — no constants, no $a_0$, no $13.6$. Write the required quantity as a ratio from the start rather than computing both values and dividing, and keep track of whether $n$ is in the numerator or the denominator: radius grows with $n$ while speed and binding energy fall."
   }
  ],
  "che.atomic-structure.photoelectric-and-dual-nature": [
@@ -128,6 +133,11 @@
    "id": "energy-ratio-of-two-wavelengths",
    "name": "Energy ratio of two wavelengths",
    "approach_note": "$E=\\dfrac{hc}{\\lambda}$, so energies are in the **inverse** ratio of the wavelengths: $\\dfrac{E_1}{E_2}=\\dfrac{\\lambda_2}{\\lambda_1}$. The constants cancel, so no numerical values of $h$ or $c$ are ever needed, and the units of the two wavelengths need not even be converted as long as they match."
+  },
+  {
+   "id": "ionisation-energy-per-mole-from-a-threshold-wavelength",
+   "name": "Ionisation energy per mole from a threshold wavelength",
+   "approach_note": "Radiation that is *just sufficient* to ionise carries exactly the ionisation energy, so there is no kinetic-energy term to carry:\n\n$$E_{\\text{atom}} = \\frac{hc}{\\lambda}.$$\n\nThe work is then all in the units. Put $\\lambda$ in metres, multiply by Avogadro's number to go from one atom to a mole, and divide by $10^3$ for kilojoules:\n\n$$E_{\\text{mol}} = \\frac{hcN_A}{\\lambda}\\times10^{-3}\\ \\text{kJ mol}^{-1}.$$\n\nA useful check on the arithmetic is the shortcut $E(\\text{kJ mol}^{-1}) \\approx \\dfrac{1.196\\times10^{5}}{\\lambda/\\text{nm}}$, which follows from the same constants."
   }
  ],
  "che.atomic-structure.quantum-numbers-and-orbitals": [
@@ -150,6 +160,11 @@
    "id": "atomic-structure-statements",
    "name": "Which statements about atoms and orbitals are correct",
    "approach_note": "Check each statement on its own against one specific fact, and look out for the recurring false ones: orbital energies in multi-electron atoms *fall* as $Z$ rises (they do not increase), and the energy of a given subshell is the same across elements only in one-electron species. A single counter-example is enough to kill a statement."
+  },
+  {
+   "id": "name-the-orbital-from-its-nodes",
+   "name": "Naming an orbital from its node counts",
+   "approach_note": "Two counts fix an orbital completely:\n\n$$\\text{angular nodes} = l, \\qquad \\text{radial nodes} = n - l - 1, \\qquad \\text{total} = n-1.$$\n\nSo read the **angular** count first — it gives $l$ and therefore the letter (0 = s, 1 = p, 2 = d, 3 = f) — and only then add the radial count to get $n = (\\text{radial}) + l + 1$. Doing it the other way round means guessing. Note that angular nodes are planes or cones through the nucleus while radial nodes are spherical shells; they are counted separately and never mixed."
   }
  ],
  "che.biomolecules.amino-acids": [

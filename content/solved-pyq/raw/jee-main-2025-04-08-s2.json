@@ -1592,22 +1592,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.quantum-numbers-and-orbitals",
+   "pattern_id": "atomic-structure-statements",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Correct statements for an element with atomic number 9 are\n\nA. There can be 5 electrons for which $m_s = +\\dfrac{1}{2}$ and 4 electrons for which $m_s = -\\dfrac{1}{2}$.\n\nB. There is only one electron in p$_z$ orbital.\n\nC. The last electron goes to orbital with $n = 2$ and $l = 1$.\n\nD. The sum of angular nodes of all the atomic orbitals is 1.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "C and D Only",
+    "A and C Only",
+    "A, C and D Only"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "A and C Only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The element with $Z = 9$ is **fluorine**:\n\n$$1s^2\\,2s^2\\,2p^5.$$\n\n**Statement A — correct.** Count the spins. The $1s$ and $2s$ orbitals are full, contributing one electron of each spin apiece. The $2p$ subshell holds 5 electrons: by Hund's rule each of the three $2p$ orbitals first takes one electron of the same spin, and the remaining two then pair up. That leaves two $2p$ orbitals filled (one of each spin each) and one singly occupied. Taking the unpaired electron as $+\\tfrac12$:\n\n$$m_s = +\\tfrac12:\\ 1 + 1 + 2 + 1 = 5, \\qquad m_s = -\\tfrac12:\\ 1 + 1 + 2 = 4.$$\n\nThe wording \"there **can** be\" is what makes this right — the split is 5 and 4 whichever way round one labels the odd electron.\n\n**Statement B — not correct.** The three $2p$ orbitals $p_x$, $p_y$ and $p_z$ are **degenerate**: nothing in an isolated atom distinguishes them. Writing the configuration as $2p_x^2\\,2p_y^2\\,2p_z^1$ is only a convention; the singly occupied orbital could equally be labelled $p_x$ or $p_y$. Singling out $p_z$ asserts more than the atom determines.\n\n**Statement C — correct.** The last electron enters the $2p$ subshell, for which $n = 2$ and $l = 1$.\n\n**Statement D — not correct.** The number of angular nodes of an orbital equals $l$. Fluorine's occupied orbitals are $1s$, $2s$, $2p_x$, $2p_y$ and $2p_z$, so\n\n$$0 + 0 + 1 + 1 + 1 = 3, \\quad\\text{not } 1.$$\n\nThe value 1 would be obtained only by counting the $2p$ set once instead of as the three orbitals it is.\n\n**So A and C are the correct statements.**\n\n**Answer: A and C Only**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q52",
@@ -2254,11 +2259,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.bohr-model-and-spectra",
+   "pattern_id": "hydrogen-like-energy-and-ionisation",
    "format": "numerical",
-   "question": "",
+   "question": "The energy of an electron in first Bohr orbit of H-atom is −13.6 eV. The magnitude of energy value of electron in the first excited state of Be$^{3+}$ is ______ eV (nearest integer value)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2266,10 +2271,10 @@
     "text": "54"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the species.** Beryllium has $Z = 4$, so Be$^{3+}$ has lost three electrons and retains just one. It is therefore **hydrogen-like**, and the Bohr formula applies with $Z = 4$:\n\n$$E_n = -13.6\\,\\frac{Z^2}{n^2}\\ \\text{eV}.$$\n\n**Identify the state.** The ground state is $n = 1$, so the **first excited state** is $n = 2$. (Reading \"first excited\" as $n = 1$ is the one real trap here.)\n\n**Substitute.**\n\n$$E_2 = -13.6\\times\\frac{4^2}{2^2} = -13.6\\times\\frac{16}{4} = -13.6\\times 4 = -54.4\\ \\text{eV}.$$\n\n**Take the magnitude and round.**\n\n$$|E_2| = 54.4 \\approx 54\\ \\text{eV}.$$\n\n**A sense check.** The $Z^2$ makes Be$^{3+}$ sixteen times more tightly bound than hydrogen at the same $n$, while moving to $n=2$ loosens it by a factor of 4 — a net factor of 4, giving $4\\times13.6 = 54.4$ eV. That the first excited state of Be$^{3+}$ is bound more strongly than the *ground* state of hydrogen is a real feature of highly charged ions, not an arithmetic slip.\n\n**Answer: 54**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q73",

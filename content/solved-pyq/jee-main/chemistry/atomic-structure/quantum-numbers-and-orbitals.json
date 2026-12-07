@@ -35,16 +35,24 @@
    "id": "atomic-structure-statements",
    "name": "Which statements about atoms and orbitals are correct",
    "approach_note": "Check each statement on its own against one specific fact, and look out for the recurring false ones: orbital energies in multi-electron atoms *fall* as $Z$ rises (they do not increase), and the energy of a given subshell is the same across elements only in one-electron species. A single counter-example is enough to kill a statement.",
-   "count": 2
+   "count": 3
+  },
+  {
+   "id": "name-the-orbital-from-its-nodes",
+   "name": "Naming an orbital from its node counts",
+   "approach_note": "Two counts fix an orbital completely:\n\n$$\\text{angular nodes} = l, \\qquad \\text{radial nodes} = n - l - 1, \\qquad \\text{total} = n-1.$$\n\nSo read the **angular** count first — it gives $l$ and therefore the letter (0 = s, 1 = p, 2 = d, 3 = f) — and only then add the radial count to get $n = (\\text{radial}) + l + 1$. Doing it the other way round means guessing. Note that angular nodes are planes or cones through the nucleus while radial nodes are spherical shells; they are counted separately and never mixed.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 5,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q53",
@@ -207,6 +215,72 @@
    },
    "answer_source": "official",
    "solution": "**Two counting rules.** For an orbital with quantum numbers $n$ and $l$:\n\n$$ \\text{radial nodes} = n - l - 1, \\qquad \\text{nodal planes (angular nodes)} = l $$\n\n**Apply them to each orbital.**\n\n| orbital | $n$ | $l$ | radial nodes | nodal planes | matches |\n| --- | --- | --- | --- | --- | --- |\n| A. 2s | 2 | 0 | $2-0-1 = 1$ | 0 | **IV** |\n| B. 3s | 3 | 0 | $3-0-1 = 2$ | 0 | **III** |\n| C. 3p | 3 | 1 | $3-1-1 = 1$ | 1 | **II** |\n| D. 4d | 4 | 2 | $4-2-1 = 1$ | 2 | **I** |\n\n**A – IV, B – III, C – II, D – I.**\n\n*A quick way to check each row:* the two counts must add up to $n - 1$ — 1 for 2s, 2 for 3s, 2 for 3p, 3 for 4d. All four rows pass.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q51",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.quantum-numbers-and-orbitals",
+   "pattern_id": "atomic-structure-statements",
+   "format": "single",
+   "question": "Correct statements for an element with atomic number 9 are\n\nA. There can be 5 electrons for which $m_s = +\\dfrac{1}{2}$ and 4 electrons for which $m_s = -\\dfrac{1}{2}$.\n\nB. There is only one electron in p$_z$ orbital.\n\nC. The last electron goes to orbital with $n = 2$ and $l = 1$.\n\nD. The sum of angular nodes of all the atomic orbitals is 1.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B Only",
+    "C and D Only",
+    "A and C Only",
+    "A, C and D Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A and C Only"
+   },
+   "answer_source": "official",
+   "solution": "The element with $Z = 9$ is **fluorine**:\n\n$$1s^2\\,2s^2\\,2p^5.$$\n\n**Statement A — correct.** Count the spins. The $1s$ and $2s$ orbitals are full, contributing one electron of each spin apiece. The $2p$ subshell holds 5 electrons: by Hund's rule each of the three $2p$ orbitals first takes one electron of the same spin, and the remaining two then pair up. That leaves two $2p$ orbitals filled (one of each spin each) and one singly occupied. Taking the unpaired electron as $+\\tfrac12$:\n\n$$m_s = +\\tfrac12:\\ 1 + 1 + 2 + 1 = 5, \\qquad m_s = -\\tfrac12:\\ 1 + 1 + 2 = 4.$$\n\nThe wording \"there **can** be\" is what makes this right — the split is 5 and 4 whichever way round one labels the odd electron.\n\n**Statement B — not correct.** The three $2p$ orbitals $p_x$, $p_y$ and $p_z$ are **degenerate**: nothing in an isolated atom distinguishes them. Writing the configuration as $2p_x^2\\,2p_y^2\\,2p_z^1$ is only a convention; the singly occupied orbital could equally be labelled $p_x$ or $p_y$. Singling out $p_z$ asserts more than the atom determines.\n\n**Statement C — correct.** The last electron enters the $2p$ subshell, for which $n = 2$ and $l = 1$.\n\n**Statement D — not correct.** The number of angular nodes of an orbital equals $l$. Fluorine's occupied orbitals are $1s$, $2s$, $2p_x$, $2p_y$ and $2p_z$, so\n\n$$0 + 0 + 1 + 1 + 1 = 3, \\quad\\text{not } 1.$$\n\nThe value 1 would be obtained only by counting the $2p$ set once instead of as the three orbitals it is.\n\n**So A and C are the correct statements.**\n\n**Answer: A and C Only**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q31",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 31,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.quantum-numbers-and-orbitals",
+   "pattern_id": "name-the-orbital-from-its-nodes",
+   "format": "single",
+   "question": "The orbital having two radial as well as two angular nodes is :",
+   "options": [
+    "3p",
+    "4d",
+    "4f",
+    "5d"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "5d"
+   },
+   "answer_source": "official",
+   "solution": "**Use the angular count first — it names the letter.**\n\n$$\\text{angular nodes} = l = 2 \\quad\\Longrightarrow\\quad \\text{a } d \\text{ orbital}.$$\n\nThat already eliminates 3p ($l=1$) and 4f ($l=3$).\n\n**Then the radial count gives $n$.**\n\n$$\\text{radial nodes} = n - l - 1 = 2 \\quad\\Longrightarrow\\quad n = 2 + l + 1 = 2 + 2 + 1 = 5.$$\n\nSo the orbital is **5d**.\n\n**Check the rejected candidate.** For 4d, $n - l - 1 = 4 - 2 - 1 = 1$ — one radial node, not two. Only 5d has both counts equal to 2.\n\n| Orbital | $l$ (angular) | $n-l-1$ (radial) |\n| --- | ---: | ---: |\n| 3p | 1 | 1 |\n| 4d | 2 | 1 |\n| 4f | 3 | 0 |\n| **5d** | **2** | **2** |\n\nAs a final consistency check, the total node count must be $n - 1$: for 5d that is $2 + 2 = 4 = 5-1$. ✓\n\n**Answer: 5d**",
    "svg": null,
    "status": "published",
    "notes": ""

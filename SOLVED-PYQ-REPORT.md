@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **166** |
+| **Published so far** | **171** |
 | Held (not published) | 11 |
-| Not yet transcribed | 168 |
+| Not yet transcribed | 163 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 62 | 36 | 68 | 166 |
-| Subtopics used | 38 | 22 | 33 | 93 |
-| Patterns used | 57 | 33 | 58 | 148 |
+| Published questions | 62 | 41 | 68 | 171 |
+| Subtopics used | 38 | 25 | 33 | 96 |
+| Patterns used | 57 | 38 | 58 | 153 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-835 published, 17 held, 168 still to transcribe, of 1020 questions in the two
+840 published, 17 held, 163 still to transcribe, of 1020 questions in the two
 batches. Built site: 634 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 17 held questions confirmed absent from
 `dist/`.
@@ -171,6 +171,7 @@ batches. Built site: 634 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Coordination Compounds | 5 | 4 | 5 |
 | Chemistry | d- and f-Block Elements | 5 | 4 | 5 |
 | Chemistry | Alcohols, Phenols & Ethers | 6 | 2 | 6 |
+| Chemistry | Atomic Structure | 5 | 3 | 5 |
 | Mathematics | Definite Integration & Area Under Curves | 13 | 4 | 8 |
 | Mathematics | Binomial Theorem | 6 | 3 | 6 |
 | Mathematics | Quadratic Equations & Theory of Equations | 5 | 3 | 5 |

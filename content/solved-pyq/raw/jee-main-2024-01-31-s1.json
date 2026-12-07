@@ -2541,11 +2541,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.atomic-structure",
    "chapter_name": "Atomic Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.atomic-structure.photoelectric-and-dual-nature",
+   "pattern_id": "ionisation-energy-per-mole-from-a-threshold-wavelength",
    "format": "numerical",
-   "question": "",
+   "question": "The ionization energy of sodium in kJ mol$^{-1}$, if electromagnetic radiation of wavelength 242 nm is just sufficient to ionize sodium atom is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2553,10 +2553,10 @@
     "text": "494"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**\"Just sufficient\" is the key phrase.** The photon has exactly enough energy to remove the electron and none left over as kinetic energy, so the photon energy *is* the ionisation energy:\n\n$$E_{\\text{atom}} = \\frac{hc}{\\lambda}.$$\n\n**Energy of one photon.** With $\\lambda = 242\\ \\text{nm} = 242\\times10^{-9}$ m, $h = 6.626\\times10^{-34}$ J s and $c = 2.998\\times10^{8}$ m s$^{-1}$,\n\n$$E = \\frac{(6.626\\times10^{-34})(2.998\\times10^{8})}{242\\times10^{-9}} = \\frac{1.9864\\times10^{-25}}{2.42\\times10^{-7}} = 8.209\\times10^{-19}\\ \\text{J}.$$\n\nThat is about 5.1 eV, a thoroughly believable ionisation energy for an alkali metal.\n\n**Scale to one mole.** Multiply by Avogadro's number:\n\n$$E_{\\text{mol}} = (8.209\\times10^{-19})(6.022\\times10^{23}) = 4.943\\times10^{5}\\ \\text{J mol}^{-1}.$$\n\n**Convert to kJ mol$^{-1}$.**\n\n$$E_{\\text{mol}} = 494.3\\ \\text{kJ mol}^{-1} \\approx 494\\ \\text{kJ mol}^{-1}.$$\n\n**A word on the rounding.** This answer sits right on a boundary, so it is worth being deliberate. Using the exact $c = 2.998\\times10^{8}$ gives $494.3$; using the rounded $c = 3\\times10^{8}$ gives $494.7$ instead. Either way the value lies between 494 and 495, and the official answer is **494**. Nothing in the physics is in doubt — only how far the constants are rounded.\n\n**A check worth carrying.** The combination $hcN_A$ gives the shortcut\n\n$$E\\ (\\text{kJ mol}^{-1}) \\approx \\frac{1.196\\times10^{5}}{\\lambda\\ (\\text{nm})} = \\frac{1.196\\times10^{5}}{242} \\approx 494,$$\n\nwhich agrees. The accepted value for sodium's first ionisation energy is 496 kJ mol$^{-1}$, so the figure is right for the real element too.\n\n**Answer: 494**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The arithmetic lands between 494 and 495 depending on how far the speed of light is rounded (494.3 with c = 2.998e8, 494.7 with c = 3e8). The official key records 494, and the solution follows it."
   },
   {
    "id": "jee-main-2024-01-31-s1-q83",

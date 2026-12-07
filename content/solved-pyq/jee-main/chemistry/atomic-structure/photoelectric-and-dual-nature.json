@@ -24,15 +24,22 @@
    "name": "Energy ratio of two wavelengths",
    "approach_note": "$E=\\dfrac{hc}{\\lambda}$, so energies are in the **inverse** ratio of the wavelengths: $\\dfrac{E_1}{E_2}=\\dfrac{\\lambda_2}{\\lambda_1}$. The constants cancel, so no numerical values of $h$ or $c$ are ever needed, and the units of the two wavelengths need not even be converted as long as they match.",
    "count": 1
+  },
+  {
+   "id": "ionisation-energy-per-mole-from-a-threshold-wavelength",
+   "name": "Ionisation energy per mole from a threshold wavelength",
+   "approach_note": "Radiation that is *just sufficient* to ionise carries exactly the ionisation energy, so there is no kinetic-energy term to carry:\n\n$$E_{\\text{atom}} = \\frac{hc}{\\lambda}.$$\n\nThe work is then all in the units. Put $\\lambda$ in metres, multiply by Avogadro's number to go from one atom to a mole, and divide by $10^3$ for kilojoules:\n\n$$E_{\\text{mol}} = \\frac{hcN_A}{\\lambda}\\times10^{-3}\\ \\text{kJ mol}^{-1}.$$\n\nA useful check on the arithmetic is the shortcut $E(\\text{kJ mol}^{-1}) \\approx \\dfrac{1.196\\times10^{5}}{\\lambda/\\text{nm}}$, which follows from the same constants.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q71",
@@ -89,6 +96,34 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q82",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 82,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.atomic-structure",
+   "chapter_name": "Atomic Structure",
+   "subtopic": "che.atomic-structure.photoelectric-and-dual-nature",
+   "pattern_id": "ionisation-energy-per-mole-from-a-threshold-wavelength",
+   "format": "numerical",
+   "question": "The ionization energy of sodium in kJ mol$^{-1}$, if electromagnetic radiation of wavelength 242 nm is just sufficient to ionize sodium atom is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 494,
+    "text": "494"
+   },
+   "answer_source": "official",
+   "solution": "**\"Just sufficient\" is the key phrase.** The photon has exactly enough energy to remove the electron and none left over as kinetic energy, so the photon energy *is* the ionisation energy:\n\n$$E_{\\text{atom}} = \\frac{hc}{\\lambda}.$$\n\n**Energy of one photon.** With $\\lambda = 242\\ \\text{nm} = 242\\times10^{-9}$ m, $h = 6.626\\times10^{-34}$ J s and $c = 2.998\\times10^{8}$ m s$^{-1}$,\n\n$$E = \\frac{(6.626\\times10^{-34})(2.998\\times10^{8})}{242\\times10^{-9}} = \\frac{1.9864\\times10^{-25}}{2.42\\times10^{-7}} = 8.209\\times10^{-19}\\ \\text{J}.$$\n\nThat is about 5.1 eV, a thoroughly believable ionisation energy for an alkali metal.\n\n**Scale to one mole.** Multiply by Avogadro's number:\n\n$$E_{\\text{mol}} = (8.209\\times10^{-19})(6.022\\times10^{23}) = 4.943\\times10^{5}\\ \\text{J mol}^{-1}.$$\n\n**Convert to kJ mol$^{-1}$.**\n\n$$E_{\\text{mol}} = 494.3\\ \\text{kJ mol}^{-1} \\approx 494\\ \\text{kJ mol}^{-1}.$$\n\n**A word on the rounding.** This answer sits right on a boundary, so it is worth being deliberate. Using the exact $c = 2.998\\times10^{8}$ gives $494.3$; using the rounded $c = 3\\times10^{8}$ gives $494.7$ instead. Either way the value lies between 494 and 495, and the official answer is **494**. Nothing in the physics is in doubt — only how far the constants are rounded.\n\n**A check worth carrying.** The combination $hcN_A$ gives the shortcut\n\n$$E\\ (\\text{kJ mol}^{-1}) \\approx \\frac{1.196\\times10^{5}}{\\lambda\\ (\\text{nm})} = \\frac{1.196\\times10^{5}}{242} \\approx 494,$$\n\nwhich agrees. The accepted value for sodium's first ionisation energy is 496 kJ mol$^{-1}$, so the figure is right for the real element too.\n\n**Answer: 494**",
+   "svg": null,
+   "status": "published",
+   "notes": "The arithmetic lands between 494 and 495 depending on how far the speed of light is rounded (494.3 with c = 2.998e8, 494.7 with c = 3e8). The official key records 494, and the solution follows it."
   }
  ]
 }
