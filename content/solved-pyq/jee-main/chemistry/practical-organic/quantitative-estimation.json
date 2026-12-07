@@ -17,23 +17,32 @@
    "id": "combustion-analysis-for-carbon-and-hydrogen",
    "name": "Carbon and hydrogen from combustion products",
    "approach_note": "All the carbon ends up as $\\mathrm{CO_2}$ and all the hydrogen as $\\mathrm{H_2O}$, so $m_\\mathrm{C} = \\frac{12}{44}m_{\\mathrm{CO_2}}$ and $m_\\mathrm{H} = \\frac{2}{18}m_{\\mathrm{H_2O}}$. Divide by the sample mass for the percentages — or, when a percentage is given and the sample mass is not, run the same relation backwards.",
-   "count": 1
+   "count": 3
   },
   {
    "id": "element-percentage-from-a-carius-precipitate",
    "name": "Element percentage from a Carius precipitate",
    "approach_note": "Carius estimation always reduces to one line: the whole of the element sits in the weighed precipitate, so take its mass fraction in the precipitate ($\\mathrm{S}$ in $\\mathrm{BaSO_4}$, $\\mathrm{Br}$ in $\\mathrm{AgBr}$), multiply by the precipitate mass, and divide by the mass of organic compound taken. If an empirical formula is wanted, convert every percentage to moles and scale to the smallest.",
    "count": 2
+  },
+  {
+   "id": "which-method-for-which-element",
+   "name": "Which estimation method goes with which element",
+   "approach_note": "Learn the pairing, not the apparatus: Carius covers halogens, sulphur and phosphorus; nitrogen goes to Duma or Kjeldahl; carbon and hydrogen to combustion. Most of these questions are one swapped pair.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q62",
@@ -123,6 +132,100 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q62",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "combustion-analysis-for-carbon-and-hydrogen",
+   "format": "single",
+   "question": "On combustion $0.210$ g of an organic compound containing C, H and O gave $0.127$ g $\\mathrm{H_2O}$ and $0.307$ g $\\mathrm{CO_2}$. The percentages of hydrogen and oxygen in the given organic compound respectively are:",
+   "options": [
+    "$7.55,\\;43.85$",
+    "$53.41,\\;39.6$",
+    "$6.72,\\;39.87$",
+    "$6.72,\\;53.41$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$6.72,\\;53.41$"
+   },
+   "answer_source": "official",
+   "solution": "**Hydrogen, from the water.** Of the $18$ g of $\\mathrm{H_2O}$, $2$ g is hydrogen:\n\n$$\\%\\,\\mathrm{H}=\\frac{2}{18}\\times\\frac{0.127}{0.210}\\times 100=\\frac{25.4}{3.78}=6.72 .$$\n\n**Carbon, from the carbon dioxide.** Of the $44$ g of $\\mathrm{CO_2}$, $12$ g is carbon:\n\n$$\\%\\,\\mathrm{C}=\\frac{12}{44}\\times\\frac{0.307}{0.210}\\times 100=\\frac{368.4}{9.24}=39.87 .$$\n\n**Oxygen, by difference.** There is no direct combustion measurement for oxygen — the compound contains only C, H and O, so\n\n$$\\%\\,\\mathrm{O}=100-6.72-39.87=53.41 .$$\n\n**Answer.** $6.72$ and $53.41$.\n\nOption (3) pairs the right hydrogen figure with the **carbon** percentage instead of the oxygen one — the trap for anyone who stops before the subtraction.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q88",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 88,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "combustion-analysis-for-carbon-and-hydrogen",
+   "format": "numerical",
+   "question": "On complete combustion $0.30$ g of an organic compound gave $0.20$ g of carbon dioxide and $0.10$ g of water. The percentage of carbon in the given organic compound is ________. (Nearest Integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Every carbon atom ends up in the $\\mathrm{CO_2}$.** Of the $44$ g of $\\mathrm{CO_2}$, $12$ g is carbon, so\n\n$$\\%\\,\\mathrm{C}=\\frac{12}{44}\\times\\frac{\\text{mass of }\\mathrm{CO_2}}{\\text{mass of compound}}\\times 100 .$$\n\n**Substitute.**\n\n$$\\%\\,\\mathrm{C}=\\frac{12}{44}\\times\\frac{0.20}{0.30}\\times 100=\\frac{12\\times 0.20\\times 100}{44\\times 0.30}=\\frac{240}{13.2}=18.18 .$$\n\n**Round.** To the nearest integer,\n\n$$\\%\\,\\mathrm{C}=18 .$$\n\nThe $0.10$ g of water is a distractor for this part — it would be needed only for the hydrogen percentage.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q41",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 41,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "which-method-for-which-element",
+   "format": "single",
+   "question": "Which of the following is a FALSE statement?",
+   "options": [
+    "Carius tube is used in the estimation of sulphur in an organic compound.",
+    "Carius method is used for the estimation of nitrogen in an organic compound.",
+    "Kjeldahl's method is used for the estimation of nitrogen in an organic compound.",
+    "Phosphoric acid produced on oxidation of phosphorus present in an organic compound is precipitated as $\\mathrm{Mg_2P_2O_7}$ by adding magnesia mixture."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Carius method is used for the estimation of nitrogen in an organic compound."
+   },
+   "answer_source": "official",
+   "solution": "**Go through the methods one at a time.**\n\n| Element | Method |\n| --- | --- |\n| Carbon, hydrogen | Combustion (Liebig) |\n| Nitrogen | Duma's method or Kjeldahl's method |\n| Halogens, sulphur, phosphorus | Carius method |\n| Oxygen | By difference, or the Aluise method |\n\n**Option 1.** Sulphur in a Carius tube is oxidised by fuming $\\mathrm{HNO_3}$ to sulphuric acid and precipitated as $\\mathrm{BaSO_4}$. **True.**\n\n**Option 2.** The Carius method does not estimate nitrogen at all — nitrogen is done by Duma's method (measuring the $\\mathrm{N_2}$ evolved) or Kjeldahl's (titrating the ammonia). **False — this is the answer.**\n\n**Option 3.** Kjeldahl's method is the standard nitrogen estimation: the compound is digested with concentrated $\\mathrm{H_2SO_4}$, the nitrogen ends up as $(\\mathrm{NH_4})_2\\mathrm{SO_4}$, and the ammonia released by alkali is titrated. **True.**\n\n**Option 4.** Phosphorus is oxidised in a Carius tube to phosphoric acid; magnesia mixture then precipitates it, and the precipitate is ignited and weighed as $\\mathrm{Mg_2P_2O_7}$. Strictly the precipitate formed is $\\mathrm{MgNH_4PO_4}$ and $\\mathrm{Mg_2P_2O_7}$ is the ignited weighing form, so the wording is loose — but it is not the clear falsehood that option 2 is.\n\n**Answer.** Option 2.",
+   "svg": null,
+   "status": "published",
+   "notes": "Option 4 is loosely worded in the paper: the magnesia mixture precipitates MgNH4PO4, which is then ignited to Mg2P2O7 and weighed as such. The clearly false statement, and the keyed answer, is option 2."
   }
  ]
 }

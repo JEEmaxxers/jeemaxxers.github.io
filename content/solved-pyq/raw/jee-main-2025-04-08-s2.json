@@ -1785,22 +1785,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "matching-tests-to-compounds",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the LIST-I with LIST-II\n\n| LIST-I (Reagent) | LIST-II (Functional Group detected) |\n| --- | --- |\n| A. Sodium bicarbonate solution | I. double bond / unsaturation |\n| B. Neutral ferric chloride | II. carboxylic acid |\n| C. Ceric ammonium nitrate | III. phenolic $-\\mathrm{OH}$ |\n| D. Alkaline $\\mathrm{KMnO_4}$ | IV. alcoholic $-\\mathrm{OH}$ |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-IV, D-I",
+    "A-II, B-IV, C-III, D-I",
+    "A-III, B-II, C-IV, D-I",
+    "A-II, B-III, C-I, D-IV"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "A-II, B-III, C-IV, D-I"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A. Sodium bicarbonate.** Only an acid strong enough to beat carbonic acid liberates $\\mathrm{CO_2}$ from $\\mathrm{NaHCO_3}$ — brisk effervescence. Phenols are too weak to do it, which is exactly how this test tells a carboxylic acid from a phenol. → **II**\n\n**B. Neutral ferric chloride.** Phenols give a violet, blue or green coloured complex with $\\mathrm{Fe^{3+}}$; alcohols give nothing. → **III**\n\n**C. Ceric ammonium nitrate.** The yellow reagent turns red on forming a complex with an alcohol. → **IV**\n\n**D. Alkaline $\\mathrm{KMnO_4}$ (Baeyer's reagent).** The purple colour is discharged as the double bond is oxidised to a diol. → **I**\n\n**Answer.** A-II, B-III, C-IV, D-I.\n\nThe pair worth keeping straight is B and C: ferric chloride is the *phenol* test, ceric ammonium nitrate the *alcohol* one, and option (2) is built on swapping exactly those two.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q62",
@@ -1814,22 +1819,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "combustion-analysis-for-carbon-and-hydrogen",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "On combustion $0.210$ g of an organic compound containing C, H and O gave $0.127$ g $\\mathrm{H_2O}$ and $0.307$ g $\\mathrm{CO_2}$. The percentages of hydrogen and oxygen in the given organic compound respectively are:",
+   "options": [
+    "$7.55,\\;43.85$",
+    "$53.41,\\;39.6$",
+    "$6.72,\\;39.87$",
+    "$6.72,\\;53.41$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$6.72,\\;53.41$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Hydrogen, from the water.** Of the $18$ g of $\\mathrm{H_2O}$, $2$ g is hydrogen:\n\n$$\\%\\,\\mathrm{H}=\\frac{2}{18}\\times\\frac{0.127}{0.210}\\times 100=\\frac{25.4}{3.78}=6.72 .$$\n\n**Carbon, from the carbon dioxide.** Of the $44$ g of $\\mathrm{CO_2}$, $12$ g is carbon:\n\n$$\\%\\,\\mathrm{C}=\\frac{12}{44}\\times\\frac{0.307}{0.210}\\times 100=\\frac{368.4}{9.24}=39.87 .$$\n\n**Oxygen, by difference.** There is no direct combustion measurement for oxygen — the compound contains only C, H and O, so\n\n$$\\%\\,\\mathrm{O}=100-6.72-39.87=53.41 .$$\n\n**Answer.** $6.72$ and $53.41$.\n\nOption (3) pairs the right hydrogen figure with the **carbon** percentage instead of the oxygen one — the trap for anyone who stops before the subtraction.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q63",

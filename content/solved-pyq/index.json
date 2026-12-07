@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 699,
+   "count": 707,
    "years": [
     2026,
     2025,
@@ -1946,7 +1946,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 222,
+     "count": 230,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2972,23 +2972,23 @@
          "slug": "practical-organic",
          "fullSlug": "che-practical-organic",
          "name": "Purification, Estimation & Tests of Organic Compounds",
-         "count": 12,
+         "count": 20,
          "subtopics": [
           {
            "id": "che.practical-organic.purification-and-separation",
            "slug": "purification-and-separation",
            "name": "Purification and separation of organic compounds",
-           "count": 4,
+           "count": 6,
            "patterns": [
             {
              "id": "choosing-the-right-separation-method",
              "name": "Choosing the right separation method",
-             "count": 3
+             "count": 4
             },
             {
              "id": "how-distillation-actually-works",
              "name": "How distillation actually works",
-             "count": 1
+             "count": 2
             }
            ]
           },
@@ -2996,17 +2996,58 @@
            "id": "che.practical-organic.quantitative-estimation",
            "slug": "quantitative-estimation",
            "name": "Quantitative estimation of elements",
-           "count": 3,
+           "count": 6,
            "patterns": [
             {
              "id": "combustion-analysis-for-carbon-and-hydrogen",
              "name": "Carbon and hydrogen from combustion products",
-             "count": 1
+             "count": 3
             },
             {
              "id": "element-percentage-from-a-carius-precipitate",
              "name": "Element percentage from a Carius precipitate",
              "count": 2
+            },
+            {
+             "id": "which-method-for-which-element",
+             "name": "Which estimation method goes with which element",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.practical-organic.qualitative-tests",
+           "slug": "qualitative-tests",
+           "name": "Tests that distinguish functional groups",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "matching-tests-to-compounds",
+             "name": "Matching a test to the compound it identifies",
+             "count": 3
+            },
+            {
+             "id": "lassaigne-extract-chemistry",
+             "name": "What the sodium fusion extract actually contains",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.practical-organic.chromatography",
+           "slug": "chromatography",
+           "name": "Chromatography and R_f values",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "rf-after-a-change-in-polarity",
+             "name": "R_f after a change in polarity",
+             "count": 1
+            },
+            {
+             "id": "principle-behind-chromatography",
+             "name": "Which principle a purification method rests on",
+             "count": 1
             }
            ]
           },
@@ -3020,32 +3061,6 @@
              "id": "indicators-and-primary-standards",
              "name": "Indicators and primary standards",
              "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.practical-organic.qualitative-tests",
-           "slug": "qualitative-tests",
-           "name": "Tests that distinguish functional groups",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "matching-tests-to-compounds",
-             "name": "Matching a test to the compound it identifies",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.practical-organic.chromatography",
-           "slug": "chromatography",
-           "name": "Chromatography and R_f values",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "rf-after-a-change-in-polarity",
-             "name": "R_f after a change in polarity",
-             "count": 1
             }
            ]
           }
@@ -5251,10 +5266,10 @@
   }
  },
  "totals": {
-  "published": 699,
+  "published": 707,
   "held": 6,
-  "notTranscribed": 315,
+  "notTranscribed": 307,
   "subtopics": 222,
-  "patterns": 549
+  "patterns": 552
  }
 }

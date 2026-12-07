@@ -17,22 +17,24 @@
    "id": "choosing-the-right-separation-method",
    "name": "Choosing the right separation method",
    "approach_note": "Match the method to the single property that makes the separation possible. Simple distillation needs a large boiling-point gap; fractional distillation handles close boiling points; steam distillation needs a steam-volatile compound that is immiscible with water; distillation under reduced pressure is for a liquid that decomposes before it boils; and crystallisation or solvent extraction turns on differential solubility.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "how-distillation-actually-works",
    "name": "How distillation actually works",
    "approach_note": "Keep one picture in mind: as vapour climbs a fractionating column it is repeatedly condensed and re-vaporised, so the **less** volatile (higher boiling) component drops out first and the vapour reaching the top is steadily **richer in the more volatile** component. Any statement that reverses that enrichment is false, however plausible it sounds.",
-   "count": 1
+   "count": 2
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q63",
@@ -162,6 +164,72 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — picture what happens inside the column.** A fractionating column is packed with beads or shaped into bubble plates so that rising vapour meets descending liquid over and over. There is a **temperature gradient**: hottest at the bottom, coolest at the top.\n\n**Step 2 — Statement I.** As the mixed vapour climbs and cools, the component with the **higher** boiling point is the first to reach its condensation temperature, so it condenses first and trickles back down into the flask. **Statement I is true.**\n\n**Step 3 — Statement II.** Because the high-boiling component keeps dropping out on the way up, what continues to rise is steadily **depleted** in it. The vapour reaching the top is therefore richer in the **low** boiling (more volatile) component — which is why that component is the one collected first. The statement asserts the opposite. **Statement II is false.**\n\n**Step 4 — choose.** Statement I true, Statement II false — option **(3)**.\n\n**They are two halves of the same fact.** Each condensation–vaporisation cycle is effectively one extra simple distillation; the more plates the column has, the purer the more volatile component that emerges at the top. Statements I and II describe the same process from opposite ends, and only one of them is phrased correctly.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q72",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.purification-and-separation",
+   "pattern_id": "choosing-the-right-separation-method",
+   "format": "single",
+   "question": "Match List I with List II\n\n| LIST I (Technique) | LIST II (Application) |\n| --- | --- |\n| A. Distillation | I. Separation of glycerol from spent-lye |\n| B. Fractional distillation | II. Aniline - Water mixture |\n| C. Steam distillation | III. Separation of crude oil fractions |\n| D. Distillation under reduced pressure | IV. Chloroform - Aniline |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-II, C-IV, D-III",
+    "A-II, B-III, C-I, D-IV",
+    "A-IV, B-I, C-II, D-III",
+    "A-IV, B-III, C-II, D-I"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A-IV, B-III, C-II, D-I"
+   },
+   "answer_source": "official",
+   "solution": "**Take each technique and ask what it is for.**\n\n**A. Simple distillation** needs a wide gap in boiling points. Chloroform ($61\\ ^{\\circ}$C) and aniline ($184\\ ^{\\circ}$C) are the textbook pair. → **IV**\n\n**B. Fractional distillation** is for liquids whose boiling points are close, using a column to give many successive vaporisations. Refining crude oil into its fractions is the standard industrial example. → **III**\n\n**C. Steam distillation** is for a compound that is immiscible with water and volatile in steam, so it comes over below its own boiling point. Aniline–water is the standard example. → **II**\n\n**D. Distillation under reduced pressure** is for a liquid that would decompose at its normal boiling point; lowering the pressure lowers that temperature. Recovering glycerol from spent-lye in soap manufacture is the standard example. → **I**\n\n**Answer.** A-IV, B-III, C-II, D-I.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q40",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 40,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.purification-and-separation",
+   "pattern_id": "how-distillation-actually-works",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** A mixture of chloroform and aniline can be separated by simple distillation.\n\n**Statement II:** When separating aniline from a mixture of aniline and water by steam distillation aniline boils below its boiling point.\n\nIn the light of the above statements, choose the **most appropriate** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** Simple distillation works when the two liquids boil far enough apart — roughly $30\\ ^{\\circ}$C or more — and neither decomposes. Chloroform boils at about $61\\ ^{\\circ}$C and aniline at about $184\\ ^{\\circ}$C, a gap of more than $120\\ ^{\\circ}$C, so the chloroform comes over first and the aniline stays behind. **True.**\n\n**Statement II.** In steam distillation the mixture boils when the *sum* of the two vapour pressures reaches atmospheric:\n\n$$p_{\\text{aniline}}+p_{\\text{water}}=p_{\\text{atm}} .$$\n\nBecause the water is carrying part of the load, aniline only has to contribute a fraction of an atmosphere, and the mixture distils at about $98\\ ^{\\circ}$C — well below aniline's own boiling point of $184\\ ^{\\circ}$C. That is the whole point of the technique: it lets a high-boiling, heat-sensitive compound be distilled without decomposing it. **True.**\n\n**Answer.** Both statements are true.",
    "svg": null,
    "status": "published",
    "notes": ""

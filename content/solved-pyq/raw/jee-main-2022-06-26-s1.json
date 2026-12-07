@@ -2129,22 +2129,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "lassaigne-extract-chemistry",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** In 'Lassaigne's Test', when both nitrogen and sulphur are present in an organic compound, sodium thiocyanate is formed.\n\n**Statement II:** If both nitrogen and sulphur are present in an organic compound, then the excess of sodium used in sodium fusion will decompose the sodium thiocyanate formed to give $\\mathrm{NaCN}$ and $\\mathrm{Na_2S}$.\n\nIn the light of the above statements, choose the **most appropriate** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are correct.",
+    "Both Statement I and Statement II are incorrect.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct."
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are correct."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** In the sodium fusion, nitrogen and sulphur present in the *same* molecule are carried over together:\n\n$$\\mathrm{Na}+\\mathrm{C}+\\mathrm{N}+\\mathrm{S}\\;\\longrightarrow\\;\\mathrm{NaSCN}.$$\n\nThe extract then gives the blood-red colour with $\\mathrm{Fe^{3+}}$, not Prussian blue. **Correct.**\n\n**Statement II.** If sodium is used in excess, it tears the thiocyanate apart:\n\n$$\\mathrm{NaSCN}+2\\mathrm{Na}\\;\\longrightarrow\\;\\mathrm{NaCN}+\\mathrm{Na_2S}.$$\n\nNow the extract contains the cyanide and the sulphide separately, so the Prussian-blue test for nitrogen and the lead-acetate test for sulphur both work and the red thiocyanate colour disappears. **Correct.**\n\n**Why both can be true at once.** They describe the two ends of the same fusion: a limited amount of sodium leaves $\\mathrm{NaSCN}$, an excess destroys it. That is exactly why the amount of sodium used changes which test responds.\n\n**Answer.** Both statements are correct.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q74",
@@ -2564,11 +2569,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.practical-organic",
    "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.practical-organic.quantitative-estimation",
+   "pattern_id": "combustion-analysis-for-carbon-and-hydrogen",
    "format": "numerical",
-   "question": "",
+   "question": "On complete combustion $0.30$ g of an organic compound gave $0.20$ g of carbon dioxide and $0.10$ g of water. The percentage of carbon in the given organic compound is ________. (Nearest Integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2576,10 +2581,10 @@
     "text": "18"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Every carbon atom ends up in the $\\mathrm{CO_2}$.** Of the $44$ g of $\\mathrm{CO_2}$, $12$ g is carbon, so\n\n$$\\%\\,\\mathrm{C}=\\frac{12}{44}\\times\\frac{\\text{mass of }\\mathrm{CO_2}}{\\text{mass of compound}}\\times 100 .$$\n\n**Substitute.**\n\n$$\\%\\,\\mathrm{C}=\\frac{12}{44}\\times\\frac{0.20}{0.30}\\times 100=\\frac{12\\times 0.20\\times 100}{44\\times 0.30}=\\frac{240}{13.2}=18.18 .$$\n\n**Round.** To the nearest integer,\n\n$$\\%\\,\\mathrm{C}=18 .$$\n\nThe $0.10$ g of water is a distractor for this part — it would be needed only for the hydrogen percentage.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q89",

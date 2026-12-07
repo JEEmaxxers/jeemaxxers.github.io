@@ -17,16 +17,24 @@
    "id": "matching-tests-to-compounds",
    "name": "Matching a test to the compound it identifies",
    "approach_note": "Work from the reagent, not the compound: neutral $\\mathrm{FeCl_3}$ means phenol (violet), Tollens' reagent means an aldehyde (silver mirror), the carbylamine test ($\\mathrm{CHCl_3} + \\mathrm{KOH}$) means a primary amine, Hinsberg's reagent sorts primary from secondary from tertiary amines, Lucas reagent sorts alcohols, bromine water means an alkene or a phenol, and the phthalein dye test means phenol. One reagent usually pins down exactly one entry, and the rest follow.",
-   "count": 2
+   "count": 3
+  },
+  {
+   "id": "lassaigne-extract-chemistry",
+   "name": "What the sodium fusion extract actually contains",
+   "approach_note": "Follow the species, not the colour. Sodium fusion turns N into NaCN and S into Na2S, but with both present the first product is NaSCN — unless sodium is in excess, which breaks it back down to NaCN and Na2S. Which of the two happened decides whether the blood-red thiocyanate test or the Prussian-blue test is the one that works.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q67",
@@ -90,6 +98,72 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — name each structure by the group it carries.** A is an **alcohol** (a saturated ring with $\\mathrm{-OH}$), B an **amine**, C an **aldehyde**, D a **phenol** (the $\\mathrm{-OH}$ sits on an aromatic ring).\n\n**Step 2 — pair each with its own test.**\n\n**A — Lucas test (III).** Lucas reagent ($\\mathrm{conc.\\ HCl} + \\mathrm{ZnCl_2}$) is the classifier for **alcohols**: tertiary alcohols cloud at once, secondary in minutes, primary only on heating. Cyclohexanol is a secondary alcohol.\n\n**B — Hinsberg's reagent test (I).** Benzenesulphonyl chloride sorts **amines** into primary (product soluble in alkali), secondary (product insoluble in alkali) and tertiary (no reaction).\n\n**C — Tollens' test (IV).** Ammoniacal $\\mathrm{AgNO_3}$ is reduced to a silver mirror by an **aldehyde**.\n\n**D — Phthalein dye test (II).** Heating with phthalic anhydride and conc. $\\mathrm{H_2SO_4}$ and then making the solution alkaline gives a pink colour — the classic test for a **phenol**. (It is the phenolphthalein synthesis, run as a test.)\n\n**Answer: A-III, B-I, C-IV, D-II — option (1).**\n\n**Why the alcohol and the phenol must not be swapped.** Lucas reagent works through a carbocation, which an aryl carbon cannot form, so phenol gives no Lucas reaction at all; and the phthalein dye test needs an aromatic ring to build the dye, which cyclohexanol does not have. Each test belongs to exactly one of the two $\\mathrm{-OH}$ compounds.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q61",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "matching-tests-to-compounds",
+   "format": "single",
+   "question": "Match the LIST-I with LIST-II\n\n| LIST-I (Reagent) | LIST-II (Functional Group detected) |\n| --- | --- |\n| A. Sodium bicarbonate solution | I. double bond / unsaturation |\n| B. Neutral ferric chloride | II. carboxylic acid |\n| C. Ceric ammonium nitrate | III. phenolic $-\\mathrm{OH}$ |\n| D. Alkaline $\\mathrm{KMnO_4}$ | IV. alcoholic $-\\mathrm{OH}$ |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-IV, D-I",
+    "A-II, B-IV, C-III, D-I",
+    "A-III, B-II, C-IV, D-I",
+    "A-II, B-III, C-I, D-IV"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "A-II, B-III, C-IV, D-I"
+   },
+   "answer_source": "official",
+   "solution": "**A. Sodium bicarbonate.** Only an acid strong enough to beat carbonic acid liberates $\\mathrm{CO_2}$ from $\\mathrm{NaHCO_3}$ — brisk effervescence. Phenols are too weak to do it, which is exactly how this test tells a carboxylic acid from a phenol. → **II**\n\n**B. Neutral ferric chloride.** Phenols give a violet, blue or green coloured complex with $\\mathrm{Fe^{3+}}$; alcohols give nothing. → **III**\n\n**C. Ceric ammonium nitrate.** The yellow reagent turns red on forming a complex with an alcohol. → **IV**\n\n**D. Alkaline $\\mathrm{KMnO_4}$ (Baeyer's reagent).** The purple colour is discharged as the double bond is oxidised to a diol. → **I**\n\n**Answer.** A-II, B-III, C-IV, D-I.\n\nThe pair worth keeping straight is B and C: ferric chloride is the *phenol* test, ceric ammonium nitrate the *alcohol* one, and option (2) is built on swapping exactly those two.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q73",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.practical-organic",
+   "chapter_name": "Purification, Estimation & Tests of Organic Compounds",
+   "subtopic": "che.practical-organic.qualitative-tests",
+   "pattern_id": "lassaigne-extract-chemistry",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I:** In 'Lassaigne's Test', when both nitrogen and sulphur are present in an organic compound, sodium thiocyanate is formed.\n\n**Statement II:** If both nitrogen and sulphur are present in an organic compound, then the excess of sodium used in sodium fusion will decompose the sodium thiocyanate formed to give $\\mathrm{NaCN}$ and $\\mathrm{Na_2S}$.\n\nIn the light of the above statements, choose the **most appropriate** answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are correct.",
+    "Both Statement I and Statement II are incorrect.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are correct."
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.** In the sodium fusion, nitrogen and sulphur present in the *same* molecule are carried over together:\n\n$$\\mathrm{Na}+\\mathrm{C}+\\mathrm{N}+\\mathrm{S}\\;\\longrightarrow\\;\\mathrm{NaSCN}.$$\n\nThe extract then gives the blood-red colour with $\\mathrm{Fe^{3+}}$, not Prussian blue. **Correct.**\n\n**Statement II.** If sodium is used in excess, it tears the thiocyanate apart:\n\n$$\\mathrm{NaSCN}+2\\mathrm{Na}\\;\\longrightarrow\\;\\mathrm{NaCN}+\\mathrm{Na_2S}.$$\n\nNow the extract contains the cyanide and the sulphide separately, so the Prussian-blue test for nitrogen and the lead-acetate test for sulphur both work and the red thiocyanate colour disappears. **Correct.**\n\n**Why both can be true at once.** They describe the two ends of the same fusion: a limited amount of sodium leaves $\\mathrm{NaSCN}$, an excess destroys it. That is exactly why the amount of sodium used changes which test responds.\n\n**Answer.** Both statements are correct.",
    "svg": null,
    "status": "published",
    "notes": ""
