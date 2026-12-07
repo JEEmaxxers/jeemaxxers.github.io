@@ -24,16 +24,32 @@
    "name": "Pair an integral with the integral of its inverse",
    "approach_note": "Two integrals appear whose integrands are inverse functions of each other, with limits that match up. Use the rectangle identity: the two areas together fill the rectangle, so their sum is b.f(b) - a.f(a) and neither integral need be evaluated.",
    "count": 1
+  },
+  {
+   "id": "symmetric-range-with-ax",
+   "name": "Symmetric limits with a to the x in the denominator",
+   "approach_note": "Limits that are $-a$ to $a$ and a lone $k^{x}$ sitting in the denominator are the giveaway. Add the integral to its own reflection $x \\to -x$: the two denominators combine to $1$, the $k^{x}$ disappears completely, and what is left is $\\int_{0}^{a}$ of the numerator alone.",
+   "count": 1
+  },
+  {
+   "id": "king-property-constant-sum",
+   "name": "Add the integral to its reflection so the rest cancels",
+   "approach_note": "Use $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ when the limits are symmetric about some $c$ and part of the integrand is unchanged by $x\\to a+b-x$. Adding the two forms makes the changing part collapse to a constant, so the hard factor never has to be integrated at all.",
+   "count": 3
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024,
+  2022,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 9,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q17",
@@ -191,6 +207,128 @@
    },
    "answer_source": "official",
    "solution": "**Recognise the denominator.** $x^{2}+2|x|+1=|x|^{2}+2|x|+1=\\left(|x|+1\\right)^{2}$, which is **even**.\n\n**Split the numerator by parity.**\n\n$$\\frac{x^{3}+|x|+1}{\\left(|x|+1\\right)^{2}}=\\underbrace{\\frac{x^{3}}{\\left(|x|+1\\right)^{2}}}_{\\text{odd}}+\\underbrace{\\frac{|x|+1}{\\left(|x|+1\\right)^{2}}}_{\\text{even}}.$$\n\n**Kill the odd part.** An odd function integrated over the symmetric interval $[-1,1]$ gives $0$.\n\n**Double the even part.** The second term simplifies to $\\dfrac{1}{|x|+1}$, so\n\n$$I=2\\int_0^1\\frac{dx}{x+1}=2\\Big[\\ln(x+1)\\Big]_0^1=2\\log_e 2.$$\n\nThe whole question is an exercise in noticing that $|x|$ makes the denominator a perfect square — after that, parity does the work.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q18",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "king-property-constant-sum",
+   "format": "single",
+   "question": "Let $f(x)$ be a positive function and let\n\n$$I_{1}=\\int_{-1/2}^{1}2x\\,f\\big(2x(1-2x)\\big)\\,dx,\\qquad I_{2}=\\int_{-1}^{2}f\\big(x(1-x)\\big)\\,dx .$$\n\nThen the value of $\\dfrac{I_{2}}{I_{1}}$ is equal to",
+   "options": [
+    "$12$",
+    "$9$",
+    "$6$",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Make the two integrals talk about the same thing.** In $I_{1}$ put $u=2x$, so $x=\\tfrac u2$, $dx=\\tfrac{du}{2}$, and the limits $x=-\\tfrac12,1$ become $u=-1,2$ — the same range as $I_{2}$. Since $2x=u$,\n\n$$I_{1}=\\int_{-1}^{2}u\\,f\\big(u(1-u)\\big)\\,\\frac{du}{2}=\\frac12\\,J,\\qquad J=\\int_{-1}^{2}u\\,f\\big(u(1-u)\\big)\\,du .$$\n\n**Reflect $J$.** The limits $-1$ and $2$ add to $1$, and the argument $u(1-u)$ is unchanged by $u\\to 1-u$. So\n\n$$J=\\int_{-1}^{2}(1-u)\\,f\\big(u(1-u)\\big)\\,du .$$\n\nAdding the two forms, $u+(1-u)=1$:\n\n$$2J=\\int_{-1}^{2}f\\big(u(1-u)\\big)\\,du=I_{2}.$$\n\n**Finish.** $J=\\tfrac12 I_{2}$ and $I_{1}=\\tfrac12 J=\\tfrac14 I_{2}$, so\n\n$$\\frac{I_{2}}{I_{1}}=4 .$$\n\n($f>0$ guarantees $I_2\\neq 0$, so the ratio is defined.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q26",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 26,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "king-property-constant-sum",
+   "format": "numerical",
+   "question": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be defined by $f(x)=\\dfrac{4^{x}}{4^{x}+2}$ and let\n\n$$M=\\int_{f(a)}^{f(1-a)}x\\sin^{4}\\!\\big(x(1-x)\\big)\\,dx,\\qquad N=\\int_{f(a)}^{f(1-a)}\\sin^{4}\\!\\big(x(1-x)\\big)\\,dx,\\qquad a\\ne\\tfrac12 .$$\n\nIf $\\alpha M=\\beta N$ with $\\alpha,\\beta\\in\\mathbb{N}$, then the least value of $\\alpha^{2}+\\beta^{2}$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**The limits are symmetric about $\\tfrac12$.** Check the standard identity for this $f$:\n\n$$f(1-x)=\\frac{4^{1-x}}{4^{1-x}+2}=\\frac{4}{4+2\\cdot 4^{x}}=\\frac{2}{2+4^{x}},\\qquad\\text{so}\\qquad f(x)+f(1-x)=\\frac{4^{x}+2}{4^{x}+2}=1 .$$\n\nSo if $p=f(a)$ then the upper limit is $f(1-a)=1-p$: the range of integration is $[p,\\,1-p]$, whose endpoints add to $1$. The actual value of $a$ never matters.\n\n**The integrand's hard part is symmetric too.** Under $x\\to 1-x$ the argument $x(1-x)$ is unchanged, so $\\sin^{4}\\big(x(1-x)\\big)$ is unchanged, and the limits $p$ and $1-p$ swap into each other.\n\n**Reflect $M$.**\n\n$$M=\\int_{p}^{1-p}x\\,\\sin^{4}\\!\\big(x(1-x)\\big)\\,dx=\\int_{p}^{1-p}(1-x)\\,\\sin^{4}\\!\\big(x(1-x)\\big)\\,dx .$$\n\nAdding the two forms, the $x$ and $1-x$ combine to $1$:\n\n$$2M=\\int_{p}^{1-p}\\sin^{4}\\!\\big(x(1-x)\\big)\\,dx=N .$$\n\n**Finish.** $\\alpha M=\\beta N=\\beta\\,(2M)$, and $M\\neq 0$ because the integrand is positive on the range, so $\\alpha=2\\beta$. The smallest natural numbers are $\\beta=1,\\ \\alpha=2$, giving\n\n$$\\alpha^{2}+\\beta^{2}=4+1=5 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q28",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 28,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "king-property-constant-sum",
+   "format": "numerical",
+   "question": "The value of the integral $\\displaystyle\\frac{48}{\\pi^{4}}\\int_{0}^{\\pi}\\left(\\frac{3\\pi x^{2}}{2}-x^{3}\\right)\\frac{\\sin x}{1+\\cos^{2}x}\\,dx$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 6,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Separate the two factors.** Write $g(x)=\\dfrac{3\\pi x^{2}}{2}-x^{3}$ and $w(x)=\\dfrac{\\sin x}{1+\\cos^{2}x}$, and let\n\n$$J=\\int_{0}^{\\pi}g(x)\\,w(x)\\,dx .$$\n\n**The weight is symmetric.** Under $x\\to\\pi-x$, $\\sin(\\pi-x)=\\sin x$ and $\\cos^{2}(\\pi-x)=\\cos^{2}x$, so $w(\\pi-x)=w(x)$. The messy factor is unchanged — only $g$ moves.\n\n**Add the integral to its reflection.**\n\n$$2J=\\int_{0}^{\\pi}\\big[g(x)+g(\\pi-x)\\big]w(x)\\,dx .$$\n\nNow expand the bracket:\n\n$$x^{2}+(\\pi-x)^{2}=2x^{2}-2\\pi x+\\pi^{2},\\qquad x^{3}+(\\pi-x)^{3}=\\pi\\left(3x^{2}-3\\pi x+\\pi^{2}\\right),$$\n\nso\n\n$$g(x)+g(\\pi-x)=\\frac{3\\pi}{2}\\left(2x^{2}-2\\pi x+\\pi^{2}\\right)-\\pi\\left(3x^{2}-3\\pi x+\\pi^{2}\\right)=\\frac{3\\pi^{3}}{2}-\\pi^{3}=\\frac{\\pi^{3}}{2}.$$\n\nEvery power of $x$ cancels: the sum is a constant.\n\n**What is left is easy.**\n\n$$2J=\\frac{\\pi^{3}}{2}\\int_{0}^{\\pi}\\frac{\\sin x}{1+\\cos^{2}x}\\,dx .$$\n\nPut $t=\\cos x$, $dt=-\\sin x\\,dx$:\n\n$$\\int_{0}^{\\pi}\\frac{\\sin x}{1+\\cos^{2}x}\\,dx=\\int_{-1}^{1}\\frac{dt}{1+t^{2}}=\\big[\\tan^{-1}t\\big]_{-1}^{1}=\\frac{\\pi}{2}.$$\n\nSo $2J=\\dfrac{\\pi^{3}}{2}\\cdot\\dfrac{\\pi}{2}=\\dfrac{\\pi^{4}}{4}$, giving $J=\\dfrac{\\pi^{4}}{8}$.\n\n**Finish.**\n\n$$\\frac{48}{\\pi^{4}}\\cdot\\frac{\\pi^{4}}{8}=6 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q69",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 69,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "symmetric-range-with-ax",
+   "format": "single",
+   "question": "The value of $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{\\cos^{2}x}{1+3^{x}}\\,dx$ is:",
+   "options": [
+    "$\\dfrac{\\pi}{2}$",
+    "$2\\pi$",
+    "$\\dfrac{\\pi}{4}$",
+    "$4\\pi$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{\\pi}{4}$"
+   },
+   "answer_source": "official",
+   "solution": "**Spot the shape.** The limits are symmetric about $0$ and the only awkward thing is the $3^{x}$ in the denominator. The numerator $\\cos^{2}x$ is even. That is exactly the setting for the reflection trick.\n\n**Add the integral to its reflection.** Write\n\n$$I=\\int_{-\\pi/2}^{\\pi/2}\\frac{\\cos^{2}x}{1+3^{x}}\\,dx .$$\n\nReplacing $x$ by $-x$ leaves the limits alone and gives\n\n$$I=\\int_{-\\pi/2}^{\\pi/2}\\frac{\\cos^{2}x}{1+3^{-x}}\\,dx=\\int_{-\\pi/2}^{\\pi/2}\\frac{3^{x}\\cos^{2}x}{1+3^{x}}\\,dx .$$\n\n**Add the two.** The denominators are now the same:\n\n$$2I=\\int_{-\\pi/2}^{\\pi/2}\\cos^{2}x\\cdot\\frac{1+3^{x}}{1+3^{x}}\\,dx=\\int_{-\\pi/2}^{\\pi/2}\\cos^{2}x\\,dx .$$\n\nThe $3^{x}$ is gone.\n\n**Finish.** $\\cos^{2}x$ is even, so\n\n$$2I=2\\int_{0}^{\\pi/2}\\cos^{2}x\\,dx=2\\cdot\\frac{\\pi}{4}=\\frac{\\pi}{2},$$\n\nusing $\\int_0^{\\pi/2}\\cos^2 x\\,dx=\\tfrac{\\pi}{4}$. Hence\n\n$$I=\\frac{\\pi}{4}.$$",
    "svg": null,
    "status": "published",
    "notes": ""

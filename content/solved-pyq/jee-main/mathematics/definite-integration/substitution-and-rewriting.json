@@ -17,7 +17,7 @@
    "id": "smart-substitution",
    "name": "One substitution collapses the integral",
    "approach_note": "The integrand resists direct attack but has an obvious inner function. Substitute it, and watch the limits travel with it. Scaling substitutions on an infinite range, and t = tan x on a trigonometric quotient, are the two that come up most.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "rewrite-then-parts",
@@ -33,13 +33,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 6,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q20",
@@ -230,6 +231,34 @@
    },
    "answer_source": "official",
    "solution": "**Name the two angles.** Let $A=x+\\dfrac{\\pi}{3}$ and $B=x-\\dfrac{\\pi}{3}$, so that $A-B=\\dfrac{2\\pi}{3}$ is **constant** — that is the signal to use the cotangent subtraction formula:\n\n$$\\cot(A-B)=\\frac{\\cot A\\cot B+1}{\\cot B-\\cot A}.$$\n\n**Rearrange into what the integrand needs.** With $\\cot\\dfrac{2\\pi}{3}=-\\dfrac{1}{\\sqrt3}$,\n\n$$\\cot A\\cot B+1=-\\frac{1}{\\sqrt3}\\left[\\cot\\left(x-\\frac{\\pi}{3}\\right)-\\cot\\left(x+\\frac{\\pi}{3}\\right)\\right].$$\n\nThe product has become a difference, and each term integrates to a logarithm.\n\n**Integrate.** Using $\\displaystyle\\int\\cot u\\,du=\\ln|\\sin u|$,\n\n$$I=-\\frac{1}{\\sqrt3}\\left[\\ln\\left|\\frac{\\sin\\left(x-\\frac{\\pi}{3}\\right)}{\\sin\\left(x+\\frac{\\pi}{3}\\right)}\\right|\\right]_{\\pi/6}^{\\pi/4}.$$\n\n**Put in the limits.** At $x=\\dfrac{\\pi}{4}$ the ratio is $\\left|\\dfrac{\\sin\\left(-\\pi/12\\right)}{\\sin\\left(7\\pi/12\\right)}\\right|=\\tan\\dfrac{\\pi}{12}=2-\\sqrt3$; at $x=\\dfrac{\\pi}{6}$ it is $\\left|\\dfrac{\\sin(-\\pi/6)}{\\sin(\\pi/2)}\\right|=\\dfrac12$. So\n\n$$I=-\\frac{1}{\\sqrt3}\\left[\\ln\\left(2-\\sqrt3\\right)-\\ln\\frac12\\right]=-\\frac{1}{\\sqrt3}\\ln\\left(4-2\\sqrt3\\right).$$\n\n**Spot the perfect square.** $4-2\\sqrt3=\\left(\\sqrt3-1\\right)^{2}$, so\n\n$$I=-\\frac{2}{\\sqrt3}\\ln\\left(\\sqrt3-1\\right)\\ \\Longrightarrow\\ \\alpha=-\\frac{2}{\\sqrt3}.$$\n\n**Finish.** $9\\alpha^{2}=9\\cdot\\dfrac43=12$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q27",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 27,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
+   "format": "numerical",
+   "question": "If the integral $\\displaystyle 525\\int_{0}^{\\pi/2}\\sin 2x\\,\\cos^{11/2}x\\left(1+\\cos^{5/2}x\\right)^{1/2}dx$ is equal to $\\left(n\\sqrt{2}-64\\right)$, then $n$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 176,
+    "text": "176"
+   },
+   "answer_source": "official",
+   "solution": "**Open $\\sin 2x$ so a substitution appears.** With $\\sin 2x=2\\sin x\\cos x$,\n\n$$I=525\\int_{0}^{\\pi/2}2\\sin x\\,\\cos^{13/2}x\\left(1+\\cos^{5/2}x\\right)^{1/2}dx .$$\n\nThe lone $\\sin x\\,dx$ is the signal to put $t=\\cos x$, $dt=-\\sin x\\,dx$, with $t:1\\to 0$:\n\n$$I=1050\\int_{0}^{1}t^{13/2}\\left(1+t^{5/2}\\right)^{1/2}dt .$$\n\n**Substitute again for the bracket.** Let $u=1+t^{5/2}$, so $du=\\tfrac52 t^{3/2}\\,dt$, i.e. $t^{3/2}dt=\\tfrac25\\,du$, and $t^{5/2}=u-1$ gives $t^{5}=(u-1)^{2}$. Splitting $t^{13/2}=t^{5}\\cdot t^{3/2}$,\n\n$$I=1050\\cdot\\frac{2}{5}\\int_{1}^{2}(u-1)^{2}\\,u^{1/2}\\,du=420\\int_{1}^{2}\\left(u^{5/2}-2u^{3/2}+u^{1/2}\\right)du .$$\n\n**Integrate.**\n\n$$420\\left[\\frac{2}{7}u^{7/2}-\\frac{4}{5}u^{5/2}+\\frac{2}{3}u^{3/2}\\right]_{1}^{2}.$$\n\nAt $u=2$, using $2^{3/2}=2\\sqrt2,\\ 2^{5/2}=4\\sqrt2,\\ 2^{7/2}=8\\sqrt2$:\n\n$$\\frac{16\\sqrt2}{7}-\\frac{16\\sqrt2}{5}+\\frac{4\\sqrt2}{3}=\\sqrt2\\cdot\\frac{240-336+140}{105}=\\frac{44\\sqrt2}{105}.$$\n\nAt $u=1$: $\\dfrac27-\\dfrac45+\\dfrac23=\\dfrac{30-84+70}{105}=\\dfrac{16}{105}$.\n\n**Finish.**\n\n$$I=420\\cdot\\frac{44\\sqrt2-16}{105}=4\\left(44\\sqrt2-16\\right)=176\\sqrt2-64 .$$\n\nComparing with $n\\sqrt2-64$ gives $n=176$.",
    "svg": null,
    "status": "published",
    "notes": ""

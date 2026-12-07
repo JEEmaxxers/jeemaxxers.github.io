@@ -17,16 +17,32 @@
    "id": "split-at-the-jumps",
    "name": "Split the range where the integrand jumps",
    "approach_note": "A greatest-integer or modulus sign inside the integral means the integrand is constant-by-pieces. Find where it changes value, integrate each piece separately, and add. The work is in locating the breakpoints, not in the integration.",
-   "count": 3
+   "count": 4
+  },
+  {
+   "id": "absolute-value-integrand",
+   "name": "Absolute value inside the integral",
+   "approach_note": "Modulus signs cannot be integrated through. Find every point in the range where the inside changes sign, split there, and drop the bars with the right sign on each piece. If the integrand is periodic, one period plus a count is faster than four separate pieces.",
+   "count": 2
+  },
+  {
+   "id": "max-or-min-of-a-family",
+   "name": "Integrand given as the max or min of several functions",
+   "approach_note": "Do not test all of them. For a family like $|x+k|$ the value is convex in $k$, so the maximum is always one of the two end members; find where those two swap and you have split the range in one step.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 3,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q19",
@@ -123,6 +139,128 @@
    },
    "answer_source": "official",
    "solution": "**Make the limit match the value.** Put $x=\\dfrac{\\pi}{2}+h$ with $h\\to0$. Then $\\sin x=\\cos h$ and $\\pi-2x=-2h$, so\n\n$$\\frac{b(1-\\sin x)}{(\\pi-2x)^{2}}=\\frac{b(1-\\cos h)}{4h^{2}}\\longrightarrow\\frac{b}{4}\\cdot\\frac12=\\frac{b}{8},$$\n\nusing $1-\\cos h\\approx\\dfrac{h^{2}}{2}$. Continuity forces $\\dfrac b8=\\dfrac13$, so $b=\\dfrac83$ and the upper limit is\n\n$$3b-6=8-6=2.$$\n\n**Find where the modulus turns over.** $x^{2}+2x-3=(x+3)(x-1)$, which is negative on $[0,1)$ and positive on $(1,2]$. So the integral splits at $x=1$.\n\n**Integrate each piece.**\n\n$$\\int_0^1\\left(3-2x-x^{2}\\right)dx=\\left[3x-x^{2}-\\frac{x^{3}}{3}\\right]_0^1=3-1-\\frac13=\\frac53,$$\n\n$$\\int_1^2\\left(x^{2}+2x-3\\right)dx=\\left[\\frac{x^{3}}{3}+x^{2}-3x\\right]_1^2=\\left(\\frac83-2\\right)-\\left(\\frac13-2\\right)=\\frac73.$$\n\n**Add.** $\\dfrac53+\\dfrac73=4$.\n\nForgetting to split and integrating $x^2+2x-3$ straight through gives $\\dfrac23$ — which is not even an option, a useful warning that the modulus matters.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q19",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 19,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "absolute-value-integrand",
+   "format": "single",
+   "question": "The integral $\\displaystyle\\int_{-1}^{3/2}\\Big|\\pi^{2}x\\sin(\\pi x)\\Big|\\,dx$ is equal to:",
+   "options": [
+    "$1+3\\pi$",
+    "$2+3\\pi$",
+    "$3+2\\pi$",
+    "$4+\\pi$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$1+3\\pi$"
+   },
+   "answer_source": "official",
+   "solution": "**Find the sign changes.** Pull the constant out: the integral is $\\pi^{2}\\int_{-1}^{3/2}|x\\sin\\pi x|\\,dx$. The product $x\\sin\\pi x$ changes sign only where $x=0$ or $\\sin\\pi x=0$, i.e. at $x=0,\\pm1$. Checking each stretch:\n\n- $-1\\le x\\le 0$: $x\\le 0$ and $\\sin\\pi x\\le 0$, so the product is $\\ge 0$;\n- $0\\le x\\le 1$: both $\\ge 0$, product $\\ge 0$;\n- $1\\le x\\le \\tfrac32$: $x>0$ but $\\sin\\pi x\\le 0$, so the product is $\\le 0$.\n\nOnly the last piece needs a sign flip. Note $x=0$ is not a sign change at all, so the first two pieces join.\n\n**The antiderivative.** By parts,\n\n$$\\int x\\sin\\pi x\\,dx=-\\frac{x\\cos\\pi x}{\\pi}+\\frac{\\sin\\pi x}{\\pi^{2}} .$$\n\n**Evaluate each piece.**\n\n$$\\int_{-1}^{0}x\\sin\\pi x\\,dx=0-\\left(\\frac{1\\cdot(-1)}{\\pi}\\right)=\\frac{1}{\\pi},\\qquad \\int_{0}^{1}x\\sin\\pi x\\,dx=\\frac{1}{\\pi},$$\n\n$$\\int_{1}^{3/2}x\\sin\\pi x\\,dx=\\left(-\\frac{3}{2}\\cdot\\frac{\\cos\\tfrac{3\\pi}{2}}{\\pi}+\\frac{\\sin\\tfrac{3\\pi}{2}}{\\pi^{2}}\\right)-\\frac{1}{\\pi}=-\\frac{1}{\\pi^{2}}-\\frac{1}{\\pi},$$\n\nso that last piece contributes $\\dfrac{1}{\\pi^{2}}+\\dfrac{1}{\\pi}$ in absolute value.\n\n**Add and restore the constant.**\n\n$$\\int_{-1}^{3/2}|x\\sin\\pi x|\\,dx=\\frac{1}{\\pi}+\\frac{1}{\\pi}+\\frac{1}{\\pi}+\\frac{1}{\\pi^{2}}=\\frac{3}{\\pi}+\\frac{1}{\\pi^{2}},$$\n\n$$\\pi^{2}\\left(\\frac{3}{\\pi}+\\frac{1}{\\pi^{2}}\\right)=3\\pi+1 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q24",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "max-or-min-of-a-family",
+   "format": "numerical",
+   "question": "Let $f(x)=\\max\\{|x+1|,\\,|x+2|,\\,\\ldots,\\,|x+5|\\}$. Then $\\displaystyle\\int_{-6}^{0}f(x)\\,dx$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 21,
+    "text": "21"
+   },
+   "answer_source": "official",
+   "solution": "**Only the two end members matter.** For a fixed $x$, think of $|x+k|$ as a function of $k$. It is a V in $k$, so on $k\\in\\{1,2,3,4,5\\}$ its largest value is at one of the two ends:\n\n$$f(x)=\\max\\{|x+1|,\\,|x+5|\\}.$$\n\nThe three middle ones can never win.\n\n**Find where the two swap.** $|x+5|\\ge|x+1|$ exactly when $x+5$ is at least as far from $0$ as $x+1$, that is when $x\\ge-3$. So\n\n$$f(x)=\\begin{cases}|x+1|=-x-1, & -6\\le x\\le-3,\\\\[2pt] |x+5|=x+5, & -3\\le x\\le 0.\\end{cases}$$\n\n(On $[-6,-3]$ we have $x+1<0$; on $[-3,0]$ we have $x+5>0$.)\n\n**Integrate each piece.**\n\n$$\\int_{-6}^{-3}(-x-1)\\,dx=\\left[-\\frac{x^{2}}{2}-x\\right]_{-6}^{-3}=\\left(-\\tfrac92+3\\right)-\\left(-18+6\\right)=-\\tfrac32+12=\\tfrac{21}{2},$$\n\n$$\\int_{-3}^{0}(x+5)\\,dx=\\left[\\frac{x^{2}}{2}+5x\\right]_{-3}^{0}=0-\\left(\\tfrac92-15\\right)=\\tfrac{21}{2}.$$\n\n**Add.**\n\n$$\\int_{-6}^{0}f(x)\\,dx=\\tfrac{21}{2}+\\tfrac{21}{2}=21 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q80",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 80,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "split-at-the-jumps",
+   "format": "single",
+   "question": "The value of $\\displaystyle\\sum_{n=1}^{100}\\int_{n-1}^{n}e^{\\,x-[x]}\\,dx$, where $[x]$ is the greatest integer $\\le x$, is:",
+   "options": [
+    "$100(1-e)$",
+    "$100(1+e)$",
+    "$100e$",
+    "$100(e-1)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$100(e-1)$"
+   },
+   "answer_source": "official",
+   "solution": "**The integrand is the same on every strip.** On $[n-1,\\,n)$ the greatest integer is $[x]=n-1$, so\n\n$$e^{\\,x-[x]}=e^{\\,x-(n-1)} .$$\n\nIn other words $x-[x]$ is just the fractional part of $x$, which runs from $0$ to $1$ on every one of these intervals.\n\n**Do one strip.** Put $t=x-(n-1)$, so $dt=dx$ and $t$ goes from $0$ to $1$:\n\n$$\\int_{n-1}^{n}e^{\\,x-(n-1)}\\,dx=\\int_{0}^{1}e^{t}\\,dt=e-1 .$$\n\nThis does not depend on $n$ at all.\n\n**Add up.** There are $100$ identical strips, so\n\n$$\\sum_{n=1}^{100}\\int_{n-1}^{n}e^{\\,x-[x]}\\,dx=100(e-1).$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q88",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 88,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.greatest-integer-and-piecewise",
+   "pattern_id": "absolute-value-integrand",
+   "format": "numerical",
+   "question": "The value of the integral $\\displaystyle\\int_{0}^{\\pi}|\\sin 2x|\\,dx$ is ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Use the period, not four separate pieces.** $\\sin 2x$ changes sign whenever $2x$ passes a multiple of $\\pi$, so $|\\sin 2x|$ has period $\\tfrac{\\pi}{2}$. The range $[0,\\pi]$ is exactly two of those periods.\n\n**One period.** On $0\\le x\\le \\tfrac{\\pi}{2}$ the angle $2x$ runs from $0$ to $\\pi$, where the sine is never negative, so the bars come off directly:\n\n$$\\int_{0}^{\\pi/2}|\\sin 2x|\\,dx=\\int_{0}^{\\pi/2}\\sin 2x\\,dx=\\left[-\\frac{\\cos 2x}{2}\\right]_{0}^{\\pi/2}=\\frac{1}{2}+\\frac{1}{2}=1 .$$\n\n**Two periods.**\n\n$$\\int_{0}^{\\pi}|\\sin 2x|\\,dx=2\\times 1=2 .$$\n\nDropping the modulus without thinking would have given $\\int_0^{\\pi}\\sin 2x\\,dx=0$, which is the trap.",
    "svg": null,
    "status": "published",
    "notes": ""

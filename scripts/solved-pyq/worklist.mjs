@@ -33,7 +33,7 @@ const chapters = [...byChapter.entries()].sort((a, b) => b[1].length - a[1].leng
 if (only) {
   const qs = byChapter.get(only) || [];
   console.log(`${only}: ${qs.length} to transcribe`);
-  for (const q of qs) console.log(`${q.id}\t${q.format}\t${map[q.id] || "NO CROP"}`);
+  for (const q of qs) console.log(`${q.id}\t${q.format}\t${(map[q.id] && typeof map[q.id] === "object" ? map[q.id].img : map[q.id]) || "NO CROP"}`);
 } else {
   let total = 0;
   for (const [ch, qs] of chapters) { total += qs.length; console.log(`${String(qs.length).padStart(3)}  ${ch}`); }

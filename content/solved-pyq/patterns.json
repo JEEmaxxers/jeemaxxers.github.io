@@ -1286,6 +1286,11 @@
    "id": "region-from-inequalities",
    "name": "Region described by inequalities",
    "approach_note": "The region is given as a set of inequalities rather than a picture. Sketch each boundary, use any symmetry to work with half the region, and find where the governing curve changes from one boundary to the other — that point splits the integral."
+  },
+  {
+   "id": "absolute-value-graph-area",
+   "name": "Area bounded by an absolute-value graph",
+   "approach_note": "Unfold the modulus into straight pieces or parabola arcs first and sketch it — a nested modulus like $||x-1|-2|$ is a W, not a V. Then read the limits off the sketch instead of solving blindly, and say in words which closed region you are measuring, because these questions are often ambiguous about that."
   }
  ],
  "mat.definite-integration.evaluation-and-properties": [
@@ -1298,6 +1303,16 @@
    "id": "inverse-function-identity",
    "name": "Pair an integral with the integral of its inverse",
    "approach_note": "Two integrals appear whose integrands are inverse functions of each other, with limits that match up. Use the rectangle identity: the two areas together fill the rectangle, so their sum is b.f(b) - a.f(a) and neither integral need be evaluated."
+  },
+  {
+   "id": "symmetric-range-with-ax",
+   "name": "Symmetric limits with a to the x in the denominator",
+   "approach_note": "Limits that are $-a$ to $a$ and a lone $k^{x}$ sitting in the denominator are the giveaway. Add the integral to its own reflection $x \\to -x$: the two denominators combine to $1$, the $k^{x}$ disappears completely, and what is left is $\\int_{0}^{a}$ of the numerator alone."
+  },
+  {
+   "id": "king-property-constant-sum",
+   "name": "Add the integral to its reflection so the rest cancels",
+   "approach_note": "Use $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ when the limits are symmetric about some $c$ and part of the integrand is unchanged by $x\\to a+b-x$. Adding the two forms makes the changing part collapse to a constant, so the hard factor never has to be integrated at all."
   }
  ],
  "mat.definite-integration.functions-defined-by-an-integral": [
@@ -1317,6 +1332,16 @@
    "id": "split-at-the-jumps",
    "name": "Split the range where the integrand jumps",
    "approach_note": "A greatest-integer or modulus sign inside the integral means the integrand is constant-by-pieces. Find where it changes value, integrate each piece separately, and add. The work is in locating the breakpoints, not in the integration."
+  },
+  {
+   "id": "absolute-value-integrand",
+   "name": "Absolute value inside the integral",
+   "approach_note": "Modulus signs cannot be integrated through. Find every point in the range where the inside changes sign, split there, and drop the bars with the right sign on each piece. If the integrand is periodic, one period plus a count is faster than four separate pieces."
+  },
+  {
+   "id": "max-or-min-of-a-family",
+   "name": "Integrand given as the max or min of several functions",
+   "approach_note": "Do not test all of them. For a family like $|x+k|$ the value is convex in $k$, so the maximum is always one of the two end members; find where those two swap and you have split the range in one step."
   }
  ],
  "mat.definite-integration.substitution-and-rewriting": [

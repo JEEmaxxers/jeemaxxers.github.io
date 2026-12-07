@@ -3,9 +3,13 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 669,
+   "count": 682,
    "years": [
-    2026
+    2026,
+    2025,
+    2024,
+    2022,
+    2021
    ],
    "subjects": [
     {
@@ -3540,7 +3544,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 225,
+     "count": 238,
      "units": [
       {
        "name": "Algebra",
@@ -4646,6 +4650,130 @@
        "name": "Calculus",
        "chapters": [
         {
+         "id": "mat.definite-integration",
+         "slug": "definite-integration",
+         "fullSlug": "mat-definite-integration",
+         "name": "Definite Integration & Area Under Curves",
+         "count": 38,
+         "subtopics": [
+          {
+           "id": "mat.definite-integration.area-under-curves",
+           "slug": "area-under-curves",
+           "name": "Area bounded by curves",
+           "count": 13,
+           "patterns": [
+            {
+             "id": "between-two-curves",
+             "name": "Area between two curves, after finding where they cross",
+             "count": 5
+            },
+            {
+             "id": "region-from-inequalities",
+             "name": "Region described by inequalities",
+             "count": 6
+            },
+            {
+             "id": "absolute-value-graph-area",
+             "name": "Area bounded by an absolute-value graph",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.evaluation-and-properties",
+           "slug": "evaluation-and-properties",
+           "name": "Evaluating integrals with properties",
+           "count": 9,
+           "patterns": [
+            {
+             "id": "periodicity-and-symmetry",
+             "name": "Kill the integral with periodicity or symmetry",
+             "count": 4
+            },
+            {
+             "id": "inverse-function-identity",
+             "name": "Pair an integral with the integral of its inverse",
+             "count": 1
+            },
+            {
+             "id": "symmetric-range-with-ax",
+             "name": "Symmetric limits with a to the x in the denominator",
+             "count": 1
+            },
+            {
+             "id": "king-property-constant-sum",
+             "name": "Add the integral to its reflection so the rest cancels",
+             "count": 3
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.greatest-integer-and-piecewise",
+           "slug": "greatest-integer-and-piecewise",
+           "name": "Greatest-integer and piecewise integrands",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "split-at-the-jumps",
+             "name": "Split the range where the integrand jumps",
+             "count": 4
+            },
+            {
+             "id": "absolute-value-integrand",
+             "name": "Absolute value inside the integral",
+             "count": 2
+            },
+            {
+             "id": "max-or-min-of-a-family",
+             "name": "Integrand given as the max or min of several functions",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.substitution-and-rewriting",
+           "slug": "substitution-and-rewriting",
+           "name": "Substitutions and rewriting the integrand",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "smart-substitution",
+             "name": "One substitution collapses the integral",
+             "count": 5
+            },
+            {
+             "id": "rewrite-then-parts",
+             "name": "Rewrite an inverse-trig integrand as a difference, then integrate by parts",
+             "count": 1
+            },
+            {
+             "id": "identity-to-telescope",
+             "name": "Use an addition formula to turn a product into a difference",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.functions-defined-by-an-integral",
+           "slug": "functions-defined-by-an-integral",
+           "name": "Functions defined by an integral",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "differentiate-with-leibniz",
+             "name": "Differentiate the integral equation",
+             "count": 1
+            },
+            {
+             "id": "monotonic-from-the-integrand",
+             "name": "Read the shape of f from its integrand",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.limits-continuity",
          "slug": "limits-continuity",
          "fullSlug": "mat-limits-continuity",
@@ -4802,105 +4930,6 @@
             {
              "id": "maximum-of-a-trigonometric-product",
              "name": "Maximum of a product of sine and cosine powers",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.definite-integration",
-         "slug": "definite-integration",
-         "fullSlug": "mat-definite-integration",
-         "name": "Definite Integration & Area Under Curves",
-         "count": 25,
-         "subtopics": [
-          {
-           "id": "mat.definite-integration.area-under-curves",
-           "slug": "area-under-curves",
-           "name": "Area bounded by curves",
-           "count": 9,
-           "patterns": [
-            {
-             "id": "between-two-curves",
-             "name": "Area between two curves, after finding where they cross",
-             "count": 5
-            },
-            {
-             "id": "region-from-inequalities",
-             "name": "Region described by inequalities",
-             "count": 4
-            }
-           ]
-          },
-          {
-           "id": "mat.definite-integration.substitution-and-rewriting",
-           "slug": "substitution-and-rewriting",
-           "name": "Substitutions and rewriting the integrand",
-           "count": 6,
-           "patterns": [
-            {
-             "id": "smart-substitution",
-             "name": "One substitution collapses the integral",
-             "count": 4
-            },
-            {
-             "id": "rewrite-then-parts",
-             "name": "Rewrite an inverse-trig integrand as a difference, then integrate by parts",
-             "count": 1
-            },
-            {
-             "id": "identity-to-telescope",
-             "name": "Use an addition formula to turn a product into a difference",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.definite-integration.evaluation-and-properties",
-           "slug": "evaluation-and-properties",
-           "name": "Evaluating integrals with properties",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "periodicity-and-symmetry",
-             "name": "Kill the integral with periodicity or symmetry",
-             "count": 4
-            },
-            {
-             "id": "inverse-function-identity",
-             "name": "Pair an integral with the integral of its inverse",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.definite-integration.greatest-integer-and-piecewise",
-           "slug": "greatest-integer-and-piecewise",
-           "name": "Greatest-integer and piecewise integrands",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "split-at-the-jumps",
-             "name": "Split the range where the integrand jumps",
-             "count": 3
-            }
-           ]
-          },
-          {
-           "id": "mat.definite-integration.functions-defined-by-an-integral",
-           "slug": "functions-defined-by-an-integral",
-           "name": "Functions defined by an integral",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "differentiate-with-leibniz",
-             "name": "Differentiate the integral equation",
-             "count": 1
-            },
-            {
-             "id": "monotonic-from-the-integrand",
-             "name": "Read the shape of f from its integrand",
              "count": 1
             }
            ]
@@ -5130,10 +5159,10 @@
   }
  },
  "totals": {
-  "published": 669,
+  "published": 682,
   "held": 6,
-  "notTranscribed": 0,
+  "notTranscribed": 332,
   "subtopics": 218,
-  "patterns": 532
+  "patterns": 537
  }
 }
