@@ -467,22 +467,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I :** $\\displaystyle\\lim_{x\\to 0}\\left(\\frac{\\tan^{-1}x + \\log_e\\sqrt{\\dfrac{1+x}{1-x}} - 2x}{x^5}\\right) = \\frac{2}{5}$\n\n**Statement II :** $\\displaystyle\\lim_{x\\to 1}\\left(x^{\\frac{2}{1-x}}\\right) = \\frac{1}{e^2}$\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I — expand both functions to order $x^5$.**\n\n$$\\tan^{-1}x = x - \\frac{x^3}{3} + \\frac{x^5}{5} - \\cdots$$\n\nFor the logarithm, use $\\log_e\\sqrt{\\dfrac{1+x}{1-x}} = \\dfrac12\\big[\\ln(1+x) - \\ln(1-x)\\big]$. The even powers cancel in that difference, leaving\n\n$$\\frac12 \\cdot 2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right) = x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots$$\n\nAdding the two and subtracting $2x$:\n\n$$\\left(x - \\frac{x^3}{3} + \\frac{x^5}{5}\\right) + \\left(x + \\frac{x^3}{3} + \\frac{x^5}{5}\\right) - 2x = \\frac{2x^5}{5} + O(x^7).$$\n\nThe $x$ terms cancel against $-2x$ and the $x^3$ terms cancel against each other — the series are built to leave the fifth power first. Dividing by $x^5$:\n\n$$\\lim_{x\\to 0} = \\frac{2}{5}. \\qquad \\textbf{Statement I is true.}$$\n\n**Statement II — a genuine $1^{\\infty}$ form.**\n\nHere the base $x \\to 1$ and the exponent $\\dfrac{2}{1-x} \\to \\pm\\infty$, so the form really is indeterminate. Put $x = 1 + h$ with $h \\to 0$:\n\n$$\\ln\\left(x^{\\frac{2}{1-x}}\\right) = \\frac{2}{-h}\\,\\ln(1+h) = \\frac{-2}{h}\\left(h - \\frac{h^2}{2} + \\cdots\\right) = -2 + h - \\cdots \\;\\longrightarrow\\; -2.$$\n\nHence the limit is $e^{-2} = \\dfrac{1}{e^{2}}$. $\\;$**Statement II is true.**\n\n**Both statements are true — option (1).**\n\n*A note on the two forms:* Statement II is the $1^{\\infty}$ case, where taking logarithms is the correct method. Statement I is not indeterminate in that sense at all — it is a cancellation question, and the $x^5$ in the denominator tells you in advance how many terms of each series are needed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q17",

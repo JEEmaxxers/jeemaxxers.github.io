@@ -177,22 +177,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$\\displaystyle\\lim_{x\\to 0}\\;\\frac{e^{2|\\sin x|} - 2|\\sin x| - 1}{x^2}$",
+   "options": [
+    "is equal to 2",
+    "is equal to 1",
+    "is equal to $-1$",
+    "does not exist"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "is equal to 2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the inner quantity.**\n\nLet $t = 2|\\sin x|$. As $x \\to 0$ from either side, $t \\to 0^{+}$. The numerator is then\n\n$$e^{t} - t - 1.$$\n\n**Use the exponential series.**\n\n$$e^{t} = 1 + t + \\frac{t^2}{2} + \\frac{t^3}{6} + \\cdots \\quad\\Longrightarrow\\quad e^{t} - t - 1 = \\frac{t^2}{2} + O(t^3).$$\n\nThe first two terms of the series are exactly what the question subtracts off, which is why the numerator starts at order $t^2$.\n\n**Put $t = 2|\\sin x|$ back.**\n\n$$e^{2|\\sin x|} - 2|\\sin x| - 1 = \\frac{(2|\\sin x|)^2}{2} + O\\!\\left(|\\sin x|^3\\right) = 2\\sin^2 x + O\\!\\left(|x|^3\\right),$$\n\nusing $|\\sin x|^2 = \\sin^2 x$ — the modulus disappears on squaring, which is the key point.\n\n**Divide and take the limit.**\n\n$$\\frac{2\\sin^2 x + O(|x|^3)}{x^2} = 2\\left(\\frac{\\sin x}{x}\\right)^{2} + O(|x|) \\;\\longrightarrow\\; 2.$$\n\nThe limit **is equal to 2**, option (1).\n\n*Why \"does not exist\" is the intended trap:* the modulus makes $2|\\sin x|$ non-differentiable at $0$, so a first glance suggests the one-sided limits might differ. They do not — the leading behaviour is quadratic in $|\\sin x|$, and squaring is blind to the sign. Checking $x \\to 0^{+}$ and $x \\to 0^{-}$ separately gives $2$ both times.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q07",
@@ -264,22 +269,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "check-the-base-before-calling-it-one-to-the-infinity",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $g(x)$ be a linear function and $f(x) = \\begin{cases} g(x) & , x \\le 0 \\\\ \\left(\\dfrac{1+x}{2+x}\\right)^{\\frac{1}{x}} & , x > 0 \\end{cases}$, is continuous at $x = 0$. If $f'(1) = f(-1)$, then the value $g(3)$ is",
+   "options": [
+    "$\\dfrac{1}{3}\\log_e\\left(\\dfrac{4}{9e^{1/3}}\\right)$",
+    "$\\log_e\\left(\\dfrac{4}{9e^{1/3}}\\right)$",
+    "$\\dfrac{1}{3}\\log_e\\left(\\dfrac{4}{9}\\right) + 1$",
+    "$\\log_e\\left(\\dfrac{4}{9}\\right) - 1$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\log_e\\left(\\dfrac{4}{9e^{1/3}}\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the right-hand limit at $0$ is not a $1^{\\infty}$ form.**\n\nAs $x \\to 0^{+}$ the base $\\dfrac{1+x}{2+x} \\to \\dfrac12$, a number strictly less than 1, while the exponent $\\dfrac1x \\to +\\infty$. So\n\n$$\\lim_{x\\to 0^{+}} \\left(\\frac{1+x}{2+x}\\right)^{1/x} = \\left(\\tfrac12\\right)^{\\infty} = 0.$$\n\nNo logarithm, no expansion — the form is determinate.\n\n**Step 2 — continuity fixes the constant term of $g$.**\n\nWrite $g(x) = ax + b$. Continuity at $0$ needs $g(0) = 0$, so $b = 0$ and\n\n$$g(x) = ax.$$\n\n**Step 3 — compute $f'(1)$.**\n\nAt $x = 1 > 0$ we are on the second branch. Let $h(x) = \\left(\\frac{1+x}{2+x}\\right)^{1/x}$, so\n\n$$\\ln h = \\frac{1}{x}\\Big[\\ln(1+x) - \\ln(2+x)\\Big].$$\n\nDifferentiating,\n\n$$\\frac{h'}{h} = -\\frac{1}{x^{2}}\\Big[\\ln(1+x)-\\ln(2+x)\\Big] + \\frac{1}{x}\\left[\\frac{1}{1+x}-\\frac{1}{2+x}\\right].$$\n\nAt $x = 1$, with $h(1) = \\frac23$:\n\n$$\\frac{h'(1)}{h(1)} = -\\big[\\ln 2 - \\ln 3\\big] + \\left[\\tfrac12 - \\tfrac13\\right] = \\ln\\frac32 + \\frac16,$$\n\n$$f'(1) = h'(1) = \\frac{2}{3}\\left(\\ln\\frac32 + \\frac16\\right).$$\n\n**Step 4 — use $f'(1) = f(-1)$.**\n\nSince $-1 \\le 0$, $f(-1) = g(-1) = -a$. So\n\n$$-a = \\frac23\\ln\\frac32 + \\frac19 \\quad\\Longrightarrow\\quad a = -\\frac23\\ln\\frac32 - \\frac19.$$\n\n**Step 5 — evaluate $g(3)$.**\n\n$$g(3) = 3a = -2\\ln\\frac32 - \\frac13 = 2\\ln\\frac23 - \\frac13 = \\ln\\frac49 - \\frac13.$$\n\nWriting $-\\frac13 = \\ln e^{-1/3}$ merges the two terms:\n\n$$g(3) = \\log_e\\!\\left(\\frac{4}{9\\,e^{1/3}}\\right),$$\n\noption (2).\n\n*The trap in step 1:* a bracket raised to $\\frac1x$ as $x\\to0$ looks like the familiar $1^{\\infty}$ shape, and writing $\\lim = e^{\\lim \\frac1x\\left(\\frac{1+x}{2+x}-1\\right)}$ would give $e^{-\\infty}$ — accidentally the right answer here, but by an invalid route. Evaluate the base first and the step is one line.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "In the source crop the text of option (1) is printed flush with the left margin instead of beside its label; it is the expression shown here."
   },
   {
    "id": "jee-main-2024-01-31-s1-q10",

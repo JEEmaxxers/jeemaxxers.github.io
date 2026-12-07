@@ -23,22 +23,44 @@
    "id": "standard-expansions-at-zero",
    "name": "Limits at zero by standard expansions",
    "approach_note": "Replace every factor by its leading term: $\\sin t \\approx t$, $\\tan t \\approx t$, $1-\\cos t \\approx t^2/2$, $t - \\sin t \\approx t^3/6$. Keep enough terms that the leading terms of the numerator and denominator do not both cancel, then take the ratio of the surviving powers.",
-   "count": 2
+   "count": 4
   },
   {
    "id": "limit-defines-a-function-then-solve",
    "name": "A limit that defines a function",
    "approach_note": "The limit is taken in a *different* variable from the one the answer is about, so treat the other letter as a constant. Evaluate the limit to get a clean formula for $f$, then do whatever the question actually asks — solve, count roots, differentiate.",
    "count": 1
+  },
+  {
+   "id": "collapse-a-trig-numerator-first",
+   "name": "Expand the compound angle before touching the limit",
+   "approach_note": "A numerator like $\\sqrt3\\sin\\!\\left(\\frac\\pi6+h\\right)-\\cos\\!\\left(\\frac\\pi6+h\\right)$ is not really a $0/0$ problem — expand both compound angles and almost everything cancels, usually leaving a bare $\\sin h$ or $1-\\cos h$. Do that first: it is faster than L'Hopital and it shows what the limit is really measuring.",
+   "count": 1
+  },
+  {
+   "id": "substitute-the-inverse-trig-angle",
+   "name": "Name the inverse-trig angle and rewrite everything in it",
+   "approach_note": "With $\\cos^{-1}x$ or $\\sin^{-1}x$ inside the expression, set $\\theta$ equal to it so that $x=\\cos\\theta$ and $\\sin(\\cos^{-1}x)=\\sqrt{1-x^2}$, $\\tan(\\cos^{-1}x)=\\dfrac{\\sqrt{1-x^2}}{x}$. Rewritten in $x$ alone, the numerator and denominator usually differ by an overall factor, and the $0/0$ form disappears without any differentiation.",
+   "count": 1
+  },
+  {
+   "id": "check-the-base-before-calling-it-one-to-the-infinity",
+   "name": "Check the base before treating a limit as 1 to the infinity",
+   "approach_note": "$\\left(\\text{base}\\right)^{\\text{large}}$ is only an indeterminate form when the base tends to **1**. If the base tends to a number less than 1 the limit is simply $0$, and if it is greater than 1 the limit is $\\infty$ — no logarithm needed. Evaluate the base first; $\\left(\\frac{1+x}{2+x}\\right)^{1/x} \\to \\left(\\frac12\\right)^{\\infty} = 0$ is the standard trap.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024,
+  2022,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 5,
+ "count": 10,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q16",
@@ -201,6 +223,171 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — the numerator.**\n\n$$x^{2}\\sin^{2}x \\approx x^{2}\\cdot x^{2} = x^{4}$$\n\n**Step 2 — the denominator, factored.**\n\nDo **not** expand $\\sin^{2}x$ directly — the leading $x^{2}$ cancels and you are left hunting for the next term. Factor as a difference of squares instead:\n\n$$x^{2}-\\sin^{2}x = (x-\\sin x)(x+\\sin x)$$\n\nNow each factor has a clean leading term:\n\n$$x - \\sin x \\approx \\frac{x^{3}}{6}, \\qquad x + \\sin x \\approx 2x$$\n\nso\n\n$$x^{2}-\\sin^{2}x \\approx \\frac{x^{3}}{6}\\cdot 2x = \\frac{x^{4}}{3}$$\n\n**Step 3 — divide.**\n\n$$\\lim_{x\\to 0}\\frac{x^{4}}{\\dfrac{x^{4}}{3}} = 3$$\n\n**Answer: option 2 — 3.**\n\n**Why $x-\\sin x \\approx \\tfrac{x^{3}}{6}$ matters.** $\\sin x = x - \\tfrac{x^{3}}{6} + \\tfrac{x^{5}}{120} - \\cdots$, so the $x$ terms cancel and the cubic term leads. This is the single most useful \"second-order\" expansion in limit problems; the matching ones are $\\tan x - x \\approx \\tfrac{x^{3}}{3}$ and $x - \\log_e(1+x) \\approx \\tfrac{x^{2}}{2}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q16",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I :** $\\displaystyle\\lim_{x\\to 0}\\left(\\frac{\\tan^{-1}x + \\log_e\\sqrt{\\dfrac{1+x}{1-x}} - 2x}{x^5}\\right) = \\frac{2}{5}$\n\n**Statement II :** $\\displaystyle\\lim_{x\\to 1}\\left(x^{\\frac{2}{1-x}}\\right) = \\frac{1}{e^2}$\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I — expand both functions to order $x^5$.**\n\n$$\\tan^{-1}x = x - \\frac{x^3}{3} + \\frac{x^5}{5} - \\cdots$$\n\nFor the logarithm, use $\\log_e\\sqrt{\\dfrac{1+x}{1-x}} = \\dfrac12\\big[\\ln(1+x) - \\ln(1-x)\\big]$. The even powers cancel in that difference, leaving\n\n$$\\frac12 \\cdot 2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right) = x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots$$\n\nAdding the two and subtracting $2x$:\n\n$$\\left(x - \\frac{x^3}{3} + \\frac{x^5}{5}\\right) + \\left(x + \\frac{x^3}{3} + \\frac{x^5}{5}\\right) - 2x = \\frac{2x^5}{5} + O(x^7).$$\n\nThe $x$ terms cancel against $-2x$ and the $x^3$ terms cancel against each other — the series are built to leave the fifth power first. Dividing by $x^5$:\n\n$$\\lim_{x\\to 0} = \\frac{2}{5}. \\qquad \\textbf{Statement I is true.}$$\n\n**Statement II — a genuine $1^{\\infty}$ form.**\n\nHere the base $x \\to 1$ and the exponent $\\dfrac{2}{1-x} \\to \\pm\\infty$, so the form really is indeterminate. Put $x = 1 + h$ with $h \\to 0$:\n\n$$\\ln\\left(x^{\\frac{2}{1-x}}\\right) = \\frac{2}{-h}\\,\\ln(1+h) = \\frac{-2}{h}\\left(h - \\frac{h^2}{2} + \\cdots\\right) = -2 + h - \\cdots \\;\\longrightarrow\\; -2.$$\n\nHence the limit is $e^{-2} = \\dfrac{1}{e^{2}}$. $\\;$**Statement II is true.**\n\n**Both statements are true — option (1).**\n\n*A note on the two forms:* Statement II is the $1^{\\infty}$ case, where taking logarithms is the correct method. Statement I is not indeterminate in that sense at all — it is a cancellation question, and the $x^5$ in the denominator tells you in advance how many terms of each series are needed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q06",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
+   "format": "single",
+   "question": "$\\displaystyle\\lim_{x\\to 0}\\;\\frac{e^{2|\\sin x|} - 2|\\sin x| - 1}{x^2}$",
+   "options": [
+    "is equal to 2",
+    "is equal to 1",
+    "is equal to $-1$",
+    "does not exist"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "is equal to 2"
+   },
+   "answer_source": "official",
+   "solution": "**Name the inner quantity.**\n\nLet $t = 2|\\sin x|$. As $x \\to 0$ from either side, $t \\to 0^{+}$. The numerator is then\n\n$$e^{t} - t - 1.$$\n\n**Use the exponential series.**\n\n$$e^{t} = 1 + t + \\frac{t^2}{2} + \\frac{t^3}{6} + \\cdots \\quad\\Longrightarrow\\quad e^{t} - t - 1 = \\frac{t^2}{2} + O(t^3).$$\n\nThe first two terms of the series are exactly what the question subtracts off, which is why the numerator starts at order $t^2$.\n\n**Put $t = 2|\\sin x|$ back.**\n\n$$e^{2|\\sin x|} - 2|\\sin x| - 1 = \\frac{(2|\\sin x|)^2}{2} + O\\!\\left(|\\sin x|^3\\right) = 2\\sin^2 x + O\\!\\left(|x|^3\\right),$$\n\nusing $|\\sin x|^2 = \\sin^2 x$ — the modulus disappears on squaring, which is the key point.\n\n**Divide and take the limit.**\n\n$$\\frac{2\\sin^2 x + O(|x|^3)}{x^2} = 2\\left(\\frac{\\sin x}{x}\\right)^{2} + O(|x|) \\;\\longrightarrow\\; 2.$$\n\nThe limit **is equal to 2**, option (1).\n\n*Why \"does not exist\" is the intended trap:* the modulus makes $2|\\sin x|$ non-differentiable at $0$, so a first glance suggests the one-sided limits might differ. They do not — the leading behaviour is quadratic in $|\\sin x|$, and squaring is blind to the sign. Checking $x \\to 0^{+}$ and $x \\to 0^{-}$ separately gives $2$ both times.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q09",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "check-the-base-before-calling-it-one-to-the-infinity",
+   "format": "single",
+   "question": "Let $g(x)$ be a linear function and $f(x) = \\begin{cases} g(x) & , x \\le 0 \\\\ \\left(\\dfrac{1+x}{2+x}\\right)^{\\frac{1}{x}} & , x > 0 \\end{cases}$, is continuous at $x = 0$. If $f'(1) = f(-1)$, then the value $g(3)$ is",
+   "options": [
+    "$\\dfrac{1}{3}\\log_e\\left(\\dfrac{4}{9e^{1/3}}\\right)$",
+    "$\\log_e\\left(\\dfrac{4}{9e^{1/3}}\\right)$",
+    "$\\dfrac{1}{3}\\log_e\\left(\\dfrac{4}{9}\\right) + 1$",
+    "$\\log_e\\left(\\dfrac{4}{9}\\right) - 1$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\log_e\\left(\\dfrac{4}{9e^{1/3}}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the right-hand limit at $0$ is not a $1^{\\infty}$ form.**\n\nAs $x \\to 0^{+}$ the base $\\dfrac{1+x}{2+x} \\to \\dfrac12$, a number strictly less than 1, while the exponent $\\dfrac1x \\to +\\infty$. So\n\n$$\\lim_{x\\to 0^{+}} \\left(\\frac{1+x}{2+x}\\right)^{1/x} = \\left(\\tfrac12\\right)^{\\infty} = 0.$$\n\nNo logarithm, no expansion — the form is determinate.\n\n**Step 2 — continuity fixes the constant term of $g$.**\n\nWrite $g(x) = ax + b$. Continuity at $0$ needs $g(0) = 0$, so $b = 0$ and\n\n$$g(x) = ax.$$\n\n**Step 3 — compute $f'(1)$.**\n\nAt $x = 1 > 0$ we are on the second branch. Let $h(x) = \\left(\\frac{1+x}{2+x}\\right)^{1/x}$, so\n\n$$\\ln h = \\frac{1}{x}\\Big[\\ln(1+x) - \\ln(2+x)\\Big].$$\n\nDifferentiating,\n\n$$\\frac{h'}{h} = -\\frac{1}{x^{2}}\\Big[\\ln(1+x)-\\ln(2+x)\\Big] + \\frac{1}{x}\\left[\\frac{1}{1+x}-\\frac{1}{2+x}\\right].$$\n\nAt $x = 1$, with $h(1) = \\frac23$:\n\n$$\\frac{h'(1)}{h(1)} = -\\big[\\ln 2 - \\ln 3\\big] + \\left[\\tfrac12 - \\tfrac13\\right] = \\ln\\frac32 + \\frac16,$$\n\n$$f'(1) = h'(1) = \\frac{2}{3}\\left(\\ln\\frac32 + \\frac16\\right).$$\n\n**Step 4 — use $f'(1) = f(-1)$.**\n\nSince $-1 \\le 0$, $f(-1) = g(-1) = -a$. So\n\n$$-a = \\frac23\\ln\\frac32 + \\frac19 \\quad\\Longrightarrow\\quad a = -\\frac23\\ln\\frac32 - \\frac19.$$\n\n**Step 5 — evaluate $g(3)$.**\n\n$$g(3) = 3a = -2\\ln\\frac32 - \\frac13 = 2\\ln\\frac23 - \\frac13 = \\ln\\frac49 - \\frac13.$$\n\nWriting $-\\frac13 = \\ln e^{-1/3}$ merges the two terms:\n\n$$g(3) = \\log_e\\!\\left(\\frac{4}{9\\,e^{1/3}}\\right),$$\n\noption (2).\n\n*The trap in step 1:* a bracket raised to $\\frac1x$ as $x\\to0$ looks like the familiar $1^{\\infty}$ shape, and writing $\\lim = e^{\\lim \\frac1x\\left(\\frac{1+x}{2+x}-1\\right)}$ would give $e^{-\\infty}$ — accidentally the right answer here, but by an invalid route. Evaluate the base first and the step is one line.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop the text of option (1) is printed flush with the left margin instead of beside its label; it is the expression shown here."
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q06",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "substitute-the-inverse-trig-angle",
+   "format": "single",
+   "question": "$\\displaystyle\\lim_{x\\to\\frac{1}{\\sqrt{2}}}\\;\\frac{\\sin(\\cos^{-1}x) - x}{1 - \\tan(\\cos^{-1}x)}$ is equal to :",
+   "options": [
+    "$\\sqrt{2}$",
+    "$-\\sqrt{2}$",
+    "$\\dfrac{1}{\\sqrt{2}}$",
+    "$-\\dfrac{1}{\\sqrt{2}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$-\\dfrac{1}{\\sqrt{2}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Rewrite both inverse-trig expressions in $x$.**\n\nPut $\\theta = \\cos^{-1}x$, so $\\cos\\theta = x$ with $\\theta \\in [0,\\pi]$, where $\\sin\\theta \\ge 0$. Then\n\n$$\\sin(\\cos^{-1}x) = \\sqrt{1-x^2}, \\qquad \\tan(\\cos^{-1}x) = \\frac{\\sqrt{1-x^2}}{x}.$$\n\n**Substitute.**\n\n$$\\frac{\\sqrt{1-x^2} - x}{\\,1 - \\dfrac{\\sqrt{1-x^2}}{x}\\,} = \\frac{\\sqrt{1-x^2} - x}{\\dfrac{x - \\sqrt{1-x^2}}{x}} = x\\cdot\\frac{\\sqrt{1-x^2} - x}{x - \\sqrt{1-x^2}}.$$\n\nThe two brackets are negatives of each other, so the whole fraction is $-1$ and the expression equals\n\n$$-x \\qquad \\text{for every } x \\neq \\tfrac{1}{\\sqrt2} \\text{ near the point.}$$\n\n**Take the limit.**\n\n$$\\lim_{x\\to\\frac{1}{\\sqrt2}} (-x) = -\\frac{1}{\\sqrt2},$$\n\noption (D).\n\n*What makes this a limit question at all:* at $x = \\frac{1}{\\sqrt2}$ exactly, $\\sqrt{1-x^2} = x$ and the expression is $\\frac00$ — undefined. Everywhere else it is identically $-x$, a perfectly continuous function, so the limit is just that function's value. No L'Hopital, no expansion.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q67",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 67,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "collapse-a-trig-numerator-first",
+   "format": "single",
+   "question": "The value of $\\displaystyle\\lim_{h\\to 0}\\,2\\left\\{\\frac{\\sqrt{3}\\sin\\left(\\frac{\\pi}{6}+h\\right) - \\cos\\left(\\frac{\\pi}{6}+h\\right)}{\\sqrt{3}\\,h\\left(\\sqrt{3}\\cos h - \\sin h\\right)}\\right\\}$ is :",
+   "options": [
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{4}{3}$",
+    "$\\dfrac{2}{\\sqrt{3}}$",
+    "$\\dfrac{3}{4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{4}{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Expand the numerator.**\n\nUsing $\\sin\\frac\\pi6 = \\frac12$ and $\\cos\\frac\\pi6 = \\frac{\\sqrt3}{2}$:\n\n$$\\sqrt3\\sin\\!\\left(\\tfrac\\pi6+h\\right) = \\sqrt3\\left[\\tfrac12\\cos h + \\tfrac{\\sqrt3}{2}\\sin h\\right] = \\frac{\\sqrt3}{2}\\cos h + \\frac{3}{2}\\sin h,$$\n\n$$\\cos\\!\\left(\\tfrac\\pi6+h\\right) = \\frac{\\sqrt3}{2}\\cos h - \\frac{1}{2}\\sin h.$$\n\nSubtracting, the two $\\cos h$ terms cancel exactly:\n\n$$\\sqrt3\\sin\\!\\left(\\tfrac\\pi6+h\\right) - \\cos\\!\\left(\\tfrac\\pi6+h\\right) = \\frac32\\sin h + \\frac12\\sin h = 2\\sin h.$$\n\n**Put it back.**\n\n$$2\\cdot\\frac{2\\sin h}{\\sqrt3\\,h\\left(\\sqrt3\\cos h - \\sin h\\right)} = \\frac{4}{\\sqrt3}\\cdot\\frac{\\sin h}{h}\\cdot\\frac{1}{\\sqrt3\\cos h - \\sin h}.$$\n\n**Take the limit.**\n\nAs $h \\to 0$: $\\dfrac{\\sin h}{h} \\to 1$ and $\\sqrt3\\cos h - \\sin h \\to \\sqrt3$. So\n\n$$\\text{limit} = \\frac{4}{\\sqrt3}\\cdot 1\\cdot\\frac{1}{\\sqrt3} = \\frac{4}{3},$$\n\noption (2).\n\n*Why expanding first is the right move:* the expression is $0/0$, so L'Hopital's rule applies, but differentiating that quotient is unpleasant. The numerator is secretly just $2\\sin h$ — the whole $\\frac\\pi6$ dressing cancels — and once that is seen the limit is two standard facts and nothing else.",
    "svg": null,
    "status": "published",
    "notes": ""

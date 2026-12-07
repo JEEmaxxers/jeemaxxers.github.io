@@ -177,22 +177,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "substitute-the-inverse-trig-angle",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$\\displaystyle\\lim_{x\\to\\frac{1}{\\sqrt{2}}}\\;\\frac{\\sin(\\cos^{-1}x) - x}{1 - \\tan(\\cos^{-1}x)}$ is equal to :",
+   "options": [
+    "$\\sqrt{2}$",
+    "$-\\sqrt{2}$",
+    "$\\dfrac{1}{\\sqrt{2}}$",
+    "$-\\dfrac{1}{\\sqrt{2}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$-\\dfrac{1}{\\sqrt{2}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Rewrite both inverse-trig expressions in $x$.**\n\nPut $\\theta = \\cos^{-1}x$, so $\\cos\\theta = x$ with $\\theta \\in [0,\\pi]$, where $\\sin\\theta \\ge 0$. Then\n\n$$\\sin(\\cos^{-1}x) = \\sqrt{1-x^2}, \\qquad \\tan(\\cos^{-1}x) = \\frac{\\sqrt{1-x^2}}{x}.$$\n\n**Substitute.**\n\n$$\\frac{\\sqrt{1-x^2} - x}{\\,1 - \\dfrac{\\sqrt{1-x^2}}{x}\\,} = \\frac{\\sqrt{1-x^2} - x}{\\dfrac{x - \\sqrt{1-x^2}}{x}} = x\\cdot\\frac{\\sqrt{1-x^2} - x}{x - \\sqrt{1-x^2}}.$$\n\nThe two brackets are negatives of each other, so the whole fraction is $-1$ and the expression equals\n\n$$-x \\qquad \\text{for every } x \\neq \\tfrac{1}{\\sqrt2} \\text{ near the point.}$$\n\n**Take the limit.**\n\n$$\\lim_{x\\to\\frac{1}{\\sqrt2}} (-x) = -\\frac{1}{\\sqrt2},$$\n\noption (D).\n\n*What makes this a limit question at all:* at $x = \\frac{1}{\\sqrt2}$ exactly, $\\sqrt{1-x^2} = x$ and the expression is $\\frac00$ — undefined. Everywhere else it is identically $-x$, a perfectly continuous function, so the limit is just that function's value. No L'Hopital, no expansion.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q07",
@@ -206,22 +211,27 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "match-pieces-of-a-composite-at-the-join",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f, g : \\mathbb{R} \\to \\mathbb{R}$ be two real valued functions defined as $f(x) = \\begin{cases} -|x+3| & , x < 0 \\\\ e^{x} & , x \\ge 0\\end{cases}$ and $g(x) = \\begin{cases} x^2 + k_1 x & , x < 0 \\\\ 4x + k_2 & , x \\ge 0\\end{cases}$, where $k_1$ and $k_2$ are real constants. If $(g\\circ f)$ is differentiable at $x = 0$, then $(g\\circ f)(-4) + (g\\circ f)(4)$ is equal to :",
+   "options": [
+    "$4(e^4+1)$",
+    "$2(2e^4+1)$",
+    "$4e^4$",
+    "$2(2e^4-1)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$2(2e^4-1)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — which branch of $g$ does each side use?**\n\nThat depends on the **sign of $f(x)$**, not on the sign of $x$.\n\n- For $x$ slightly negative, $x + 3 > 0$, so $f(x) = -(x+3) < 0$. The inner value is negative, so $g$ uses its $x<0$ branch.\n- For $x \\ge 0$, $f(x) = e^x \\ge 1 > 0$, so $g$ uses its $x \\ge 0$ branch.\n\n**Step 2 — write $(g\\circ f)$ near $0$.**\n\nFor $x$ slightly negative, with $u = f(x) = -(x+3)$:\n\n$$(g\\circ f)(x) = u^2 + k_1 u = (x+3)^2 - k_1(x+3).$$\n\nFor $x \\ge 0$, with $u = e^x$:\n\n$$(g\\circ f)(x) = 4e^x + k_2.$$\n\n**Step 3 — impose differentiability at $0$.**\n\nDerivatives must agree:\n\n$$\\text{left: } 2(x+3) - k_1 \\Big|_{x=0} = 6 - k_1, \\qquad \\text{right: } 4e^x\\Big|_{x=0} = 4,$$\n\nso $6 - k_1 = 4$ and $\\;k_1 = 2$.\n\nValues must agree too (differentiability includes continuity):\n\n$$9 - 3k_1 = 4 + k_2 \\;\\Longrightarrow\\; 9 - 6 = 4 + k_2 \\;\\Longrightarrow\\; k_2 = -1.$$\n\n**Step 4 — evaluate the two points.**\n\n$x = -4$: $f(-4) = -|-4+3| = -1 < 0$, so\n\n$$(g\\circ f)(-4) = (-1)^2 + k_1(-1) = 1 - 2 = -1.$$\n\n$x = 4$: $f(4) = e^4 > 0$, so\n\n$$(g\\circ f)(4) = 4e^4 + k_2 = 4e^4 - 1.$$\n\n**Add.**\n\n$$-1 + 4e^4 - 1 = 4e^4 - 2 = 2\\left(2e^4 - 1\\right),$$\n\noption (D).\n\n*The step that decides the question:* at $x = -4$ the inner value is $-1$, which is negative, so $g$ takes its **$x<0$** branch even though you are evaluating a composite at a point where you might reach for the formula by habit. Always compute $f$ first and look at its sign.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q08",

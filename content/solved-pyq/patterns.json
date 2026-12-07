@@ -1576,6 +1576,16 @@
    "id": "differentiability-and-monotonicity-statements",
    "name": "True-or-false statements about a function",
    "approach_note": "Each statement needs its own short calculation. For differentiability at a corner candidate, compare the one-sided derivatives; for monotonicity on an interval, work out the sign of $f'$ there rather than sketching."
+  },
+  {
+   "id": "squeeze-the-difference-quotient-to-zero",
+   "name": "A quadratic bound on |f(x)-f(y)| forces f to be constant",
+   "approach_note": "From $|f(x)-f(y)| \\le |x-y|^2$, divide by $|x-y|$ to get $\\left|\\dfrac{f(x)-f(y)}{x-y}\\right| \\le |x-y|$. Letting $y \\to x$ squeezes the difference quotient to zero, so $f'\\equiv 0$ and $f$ is constant. Any exponent **greater than 1** on the right does the same; exponent 1 only makes $f$ Lipschitz, which is much weaker."
+  },
+  {
+   "id": "match-pieces-of-a-composite-at-the-join",
+   "name": "Differentiating a composite of two piecewise functions",
+   "approach_note": "Work out which branch of the **outer** function the inner value lands in, separately on each side of the join — that is what decides the formula, not the sign of $x$. Then impose continuity (values agree) and differentiability (one-sided derivatives agree) at the join; two conditions fix two constants. Evaluate the required points last, again checking which branch each one uses."
   }
  ],
  "mat.limits-continuity.evaluating-limits": [
@@ -1593,6 +1603,21 @@
    "id": "limit-defines-a-function-then-solve",
    "name": "A limit that defines a function",
    "approach_note": "The limit is taken in a *different* variable from the one the answer is about, so treat the other letter as a constant. Evaluate the limit to get a clean formula for $f$, then do whatever the question actually asks — solve, count roots, differentiate."
+  },
+  {
+   "id": "collapse-a-trig-numerator-first",
+   "name": "Expand the compound angle before touching the limit",
+   "approach_note": "A numerator like $\\sqrt3\\sin\\!\\left(\\frac\\pi6+h\\right)-\\cos\\!\\left(\\frac\\pi6+h\\right)$ is not really a $0/0$ problem — expand both compound angles and almost everything cancels, usually leaving a bare $\\sin h$ or $1-\\cos h$. Do that first: it is faster than L'Hopital and it shows what the limit is really measuring."
+  },
+  {
+   "id": "substitute-the-inverse-trig-angle",
+   "name": "Name the inverse-trig angle and rewrite everything in it",
+   "approach_note": "With $\\cos^{-1}x$ or $\\sin^{-1}x$ inside the expression, set $\\theta$ equal to it so that $x=\\cos\\theta$ and $\\sin(\\cos^{-1}x)=\\sqrt{1-x^2}$, $\\tan(\\cos^{-1}x)=\\dfrac{\\sqrt{1-x^2}}{x}$. Rewritten in $x$ alone, the numerator and denominator usually differ by an overall factor, and the $0/0$ form disappears without any differentiation."
+  },
+  {
+   "id": "check-the-base-before-calling-it-one-to-the-infinity",
+   "name": "Check the base before treating a limit as 1 to the infinity",
+   "approach_note": "$\\left(\\text{base}\\right)^{\\text{large}}$ is only an indeterminate form when the base tends to **1**. If the base tends to a number less than 1 the limit is simply $0$, and if it is greater than 1 the limit is $\\infty$ — no logarithm needed. Evaluate the base first; $\\left(\\frac{1+x}{2+x}\\right)^{1/x} \\to \\left(\\frac12\\right)^{\\infty} = 0$ is the standard trap."
   }
  ],
  "mat.matrices.adjugate-and-inverse": [
