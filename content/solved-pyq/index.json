@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 924,
+   "count": 928,
    "years": [
     2026,
     2025,
@@ -2300,7 +2300,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 296,
+     "count": 300,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2500,6 +2500,84 @@
          ]
         },
         {
+         "id": "che.thermodynamics",
+         "slug": "thermodynamics",
+         "fullSlug": "che-thermodynamics",
+         "name": "Chemical Thermodynamics",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "che.thermodynamics.gibbs-energy-and-spontaneity",
+           "slug": "gibbs-energy-and-spontaneity",
+           "name": "Gibbs energy, equilibrium and spontaneity",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "gibbs-energy-from-enthalpy-and-entropy",
+             "name": "Gibbs energy from enthalpy and entropy",
+             "count": 4
+            },
+            {
+             "id": "vant-hoff-plot-slope",
+             "name": "Enthalpy from the slope of a van't Hoff plot",
+             "count": 1
+            },
+            {
+             "id": "standard-gibbs-energy-from-an-equilibrium-constant",
+             "name": "Standard Gibbs energy from an equilibrium constant",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.thermodynamics.first-law-and-work",
+           "slug": "first-law-and-work",
+           "name": "First law, work and heat capacities",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "first-law-around-a-cycle",
+             "name": "First law applied around a cycle",
+             "count": 1
+            },
+            {
+             "id": "comparing-work-along-different-paths",
+             "name": "Comparing work along reversible and irreversible paths",
+             "count": 2
+            },
+            {
+             "id": "heat-capacities-cp-and-cv",
+             "name": "Heat capacities at constant pressure and volume",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.thermodynamics.thermochemistry",
+           "slug": "thermochemistry",
+           "name": "Thermochemistry and Hess's law",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "combining-thermochemical-equations",
+             "name": "Combining thermochemical equations",
+             "count": 2
+            },
+            {
+             "id": "bomb-calorimeter-internal-energy-to-enthalpy",
+             "name": "From bomb calorimeter heat to enthalpy",
+             "count": 2
+            },
+            {
+             "id": "resonance-energy-from-bond-enthalpies",
+             "name": "Resonance energy from bond enthalpies",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.solutions",
          "slug": "solutions",
          "fullSlug": "che-solutions",
@@ -2692,74 +2770,6 @@
             {
              "id": "two-stage-redox-titration",
              "name": "Two-stage redox titration",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.thermodynamics",
-         "slug": "thermodynamics",
-         "fullSlug": "che-thermodynamics",
-         "name": "Chemical Thermodynamics",
-         "count": 12,
-         "subtopics": [
-          {
-           "id": "che.thermodynamics.first-law-and-work",
-           "slug": "first-law-and-work",
-           "name": "First law, work and heat capacities",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "first-law-around-a-cycle",
-             "name": "First law applied around a cycle",
-             "count": 1
-            },
-            {
-             "id": "comparing-work-along-different-paths",
-             "name": "Comparing work along reversible and irreversible paths",
-             "count": 2
-            },
-            {
-             "id": "heat-capacities-cp-and-cv",
-             "name": "Heat capacities at constant pressure and volume",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.thermodynamics.gibbs-energy-and-spontaneity",
-           "slug": "gibbs-energy-and-spontaneity",
-           "name": "Gibbs energy, equilibrium and spontaneity",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "gibbs-energy-from-enthalpy-and-entropy",
-             "name": "Gibbs energy from enthalpy and entropy",
-             "count": 3
-            },
-            {
-             "id": "vant-hoff-plot-slope",
-             "name": "Enthalpy from the slope of a van't Hoff plot",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.thermodynamics.thermochemistry",
-           "slug": "thermochemistry",
-           "name": "Thermochemistry and Hess's law",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "combining-thermochemical-equations",
-             "name": "Combining thermochemical equations",
-             "count": 2
-            },
-            {
-             "id": "bomb-calorimeter-internal-energy-to-enthalpy",
-             "name": "From bomb calorimeter heat to enthalpy",
              "count": 1
             }
            ]
@@ -6323,10 +6333,10 @@
   }
  },
  "totals": {
-  "published": 924,
+  "published": 928,
   "held": 22,
-  "notTranscribed": 74,
+  "notTranscribed": 70,
   "subtopics": 252,
-  "patterns": 722
+  "patterns": 724
  }
 }

@@ -17,23 +17,31 @@
    "id": "gibbs-energy-from-enthalpy-and-entropy",
    "name": "Gibbs energy from enthalpy and entropy",
    "approach_note": "$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$, and $\\Delta G^\\circ = -RT\\ln K$ links it to equilibrium. Two warnings that catch most slips: $\\Delta H$ is usually quoted in $\\mathrm{kJ}$ while $\\Delta S$ is in $\\mathrm{J}$, and at a transition or equilibrium temperature $\\Delta G^\\circ = 0$, which turns the relation into $T = \\Delta H^\\circ/\\Delta S^\\circ$.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "vant-hoff-plot-slope",
    "name": "Enthalpy from the slope of a van't Hoff plot",
    "approach_note": "The van't Hoff equation in base-10 form is $\\log K = -\\dfrac{\\Delta H^\\circ}{2.303\\,R}\\cdot\\dfrac1T + \\text{constant}$. So a plot of $\\log K$ against $1/T$ is a straight line whose slope is $-\\Delta H^\\circ/(2.303R)$: read the slope off any two rows of the table and multiply by $-2.303$ to get $\\Delta H^\\circ/R$.",
    "count": 1
+  },
+  {
+   "id": "standard-gibbs-energy-from-an-equilibrium-constant",
+   "name": "Standard Gibbs energy from an equilibrium constant",
+   "approach_note": "$\\Delta_r G^\\circ=-RT\\ln K=-2.303\\,RT\\log K$. Read the **sign** off $K$ before touching a calculator: $K<1$ makes $\\log K$ negative and $\\Delta G^\\circ$ **positive**, $K>1$ the other way round. Then keep the units straight — $R$ in $\\mathrm{J\\,K^{-1}mol^{-1}}$ gives joules, and the answer is almost always wanted in kilojoules.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q75",
@@ -148,6 +156,62 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — get $\\Delta G^\\circ$ from the equilibrium constant.**\n\n$$\\Delta G^\\circ = -RT\\ln K$$\n\n**Step 2 — evaluate $\\ln K$ with the logarithms supplied.**\n\n$$\\log(1.8 \\times 10^{-7}) = \\log 1.8 - 7$$\n\n$$\\log 1.8 = \\log\\frac{18}{10} = \\log 2 + 2\\log 3 - 1 = 0.30 + 0.96 - 1 = 0.26$$\n\n$$\\log K = 0.26 - 7 = -6.74, \\qquad \\ln K = 2.3 \\times (-6.74) = -15.50$$\n\n**Step 3 — compute $\\Delta G^\\circ$.**\n\n$$\\Delta G^\\circ = -(8.3)(300)(-15.50) = 2490 \\times 15.50 = 38\\,600\\ \\mathrm{J\\ mol^{-1}} = 38.60\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n(Positive, as it must be: $K \\ll 1$ means the reaction is non-spontaneous as written.)\n\n**Step 4 — extract $\\Delta S^\\circ$ from the Gibbs relation.** Work in joules throughout:\n\n$$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$$\n\n$$38\\,600 = 28\\,400 - 300\\,\\Delta S^\\circ$$\n\n$$300\\,\\Delta S^\\circ = 28\\,400 - 38\\,600 = -10\\,200$$\n\n$$\\Delta S^\\circ = -34\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$$\n\n**Step 5 — the question asks for the magnitude.**\n\n$$\\left|\\Delta S^\\circ\\right| = \\boxed{34}$$\n\n**Why the entropy comes out negative.** $\\Delta H^\\circ$ is positive (endothermic) *and* $K$ is tiny, so $\\Delta G^\\circ$ is even more positive than $\\Delta H^\\circ$ — which can only happen if $-T\\Delta S^\\circ$ adds to it, i.e. if $\\Delta S^\\circ < 0$. The reaction is unfavourable on both counts, which is why $K$ is of order $10^{-7}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q84",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 84,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "standard-gibbs-energy-from-an-equilibrium-constant",
+   "format": "numerical",
+   "question": "Consider the following reaction at 298 K. $\\tfrac{3}{2}\\mathrm{O_{2(g)}}\\rightleftharpoons\\mathrm{O_{3(g)}}$, $K_P=2.47\\times10^{-29}$.\n\n$\\Delta_r G^{\\ominus}$ for the reaction is ______ kJ. (Given R = 8.314 J K$^{-1}$ mol$^{-1}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 163,
+    "text": "163"
+   },
+   "answer_source": "official",
+   "solution": "**Predict the sign before calculating.** $K_P=2.47\\times10^{-29}$ is enormously smaller than 1, so at equilibrium there is essentially no ozone. A reaction that barely proceeds must have a large **positive** standard Gibbs energy. Any negative answer can be discarded on sight.\n\n**The relation.**\n\n$$\\Delta_r G^{\\ominus}=-RT\\ln K_P=-2.303\\,RT\\log K_P$$\n\n**Take the logarithm.**\n\n$$\\log\\left(2.47\\times10^{-29}\\right)=\\log 2.47-29=0.3927-29=-28.6073$$\n\n**Substitute.**\n\n$$\\Delta_r G^{\\ominus}=-(2.303)(8.314)(298)(-28.6073)\\ \\text{J mol}^{-1}$$\n\nTaking it in pieces: $2.303\\times8.314=19.147$, and $19.147\\times298=5705.8$. Then\n\n$$\\Delta_r G^{\\ominus}=5705.8\\times28.6073=1.632\\times10^{5}\\ \\text{J mol}^{-1}=163.2\\ \\text{kJ mol}^{-1}.$$\n\n**Answer: 163 kJ**\n\n**What the number means.** $+163$ kJ is a very large positive value — about the strength of a chemical bond. Ozone simply does not form from oxygen under ordinary conditions, which is why it is made by **ultraviolet light or an electric discharge**: those supply the energy that thermodynamics will not. The same fact is what makes the ozone layer a product of solar UV rather than of ground-level chemistry.\n\n**A check without a calculator.** At 298 K the convenient combination is $2.303\\,RT\\approx5.71$ kJ mol$^{-1}$ per decade of $K$. Since $\\log K_P\\approx-28.6$, we expect $\\Delta G^{\\ominus}\\approx5.71\\times28.6\\approx163$ kJ mol$^{-1}$. Remembering that \"one factor of ten in $K$ is about 5.7 kJ at room temperature\" turns this whole family of questions into a one-line estimate.\n\n**On the units.** The question asks for kJ, so the joules from $R$ must be divided by 1000 at the end. Forgetting that gives $1.63\\times10^{5}$, which is the right number in the wrong unit.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q53",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 53,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
+   "format": "numerical",
+   "question": "For a chemical reaction $\\mathrm{A}+\\mathrm{B}\\rightleftharpoons\\mathrm{C}+\\mathrm{D}$ ($\\Delta_r H^{\\ominus}=80$ kJ mol$^{-1}$) the entropy change $\\Delta_r S^{\\ominus}$ depends on the temperature $T$ (in K) as $\\Delta_r S^{\\ominus}=2T$ (J K$^{-1}$ mol$^{-1}$).\n\nMinimum temperature at which it will become spontaneous is ______ K. (Integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 200,
+    "text": "200"
+   },
+   "answer_source": "official",
+   "solution": "**The spontaneity criterion.** At constant temperature and pressure a reaction is spontaneous when\n\n$$\\Delta G^{\\ominus}=\\Delta H^{\\ominus}-T\\,\\Delta S^{\\ominus}<0.$$\n\n**Put both quantities in the same units.** This is the step the question is really checking. $\\Delta H$ is given in kilojoules and $\\Delta S$ in joules:\n\n$$\\Delta H^{\\ominus}=80\\ \\text{kJ mol}^{-1}=80\\,000\\ \\text{J mol}^{-1},\\qquad \\Delta S^{\\ominus}=2T\\ \\text{J K}^{-1}\\text{mol}^{-1}.$$\n\n**Substitute — and notice what the $T$-dependence does.** Because $\\Delta S$ is itself proportional to $T$, the entropy term is **quadratic**, not linear:\n\n$$\\Delta G^{\\ominus}=80\\,000-T(2T)=80\\,000-2T^{2}.$$\n\n**Solve the inequality.**\n\n$$80\\,000-2T^{2}<0\\ \\Longrightarrow\\ T^{2}>40\\,000\\ \\Longrightarrow\\ T>200\\ \\text{K}.$$\n\nThe negative root $T<-200$ is discarded: absolute temperature cannot be negative.\n\n**Answer: 200 K**\n\n**What happens exactly at 200 K.** There $\\Delta G^{\\ominus}=80\\,000-2(200)^{2}=0$, so the system is at equilibrium — the boundary between non-spontaneous and spontaneous. \"Minimum temperature at which it becomes spontaneous\" is the standard way of naming that crossover point, and the question's request for an integer confirms that the clean value 200 is what is wanted.\n\n**Why this reaction needs heating at all.** $\\Delta H>0$, so the reaction is endothermic and the enthalpy term always opposes it. Only the entropy term can make $\\Delta G$ negative, and it grows as $T^2$ here while the enthalpy term is fixed. Above 200 K the entropy term wins; below it, it does not.\n\n**The slip that gives 40 K.** Forgetting the kJ-to-J conversion leaves $80-2T^{2}<0$, hence $T>\\sqrt{40}\\approx6.3$ K; forgetting instead that $\\Delta S$ carries a factor $T$ gives $T>\\Delta H/\\Delta S=80\\,000/2=40\\,000$ K. Both errors are visible as soon as you check that the answer is a plausible laboratory temperature.",
    "svg": null,
    "status": "published",
    "notes": ""

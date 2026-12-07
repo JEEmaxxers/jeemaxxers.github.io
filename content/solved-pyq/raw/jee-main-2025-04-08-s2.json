@@ -2379,11 +2379,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "resonance-energy-from-bond-enthalpies",
    "format": "numerical",
-   "question": "",
+   "question": "Resonance in $\\mathrm{X_2Y}$ can be represented as\n\n$$\\mathrm{\\overset{\\ominus}{X}}{=}\\mathrm{\\overset{\\oplus}{X}}{=}\\mathrm{Y}\\ \\longleftrightarrow\\ \\mathrm{X}{\\equiv}\\mathrm{\\overset{\\oplus}{X}}{-}\\mathrm{\\overset{\\ominus}{Y}}$$\n\nThe enthalpy of formation of $\\mathrm{X_2Y}$ $\\left(\\mathrm{X}\\equiv\\mathrm{X(g)}+\\tfrac{1}{2}\\,\\mathrm{Y}{=}\\mathrm{Y(g)}\\rightarrow\\mathrm{X_2Y(g)}\\right)$ is 80 kJ mol$^{-1}$. The magnitude of resonance energy of $\\mathrm{X_2Y}$ is ______ kJ mol$^{-1}$ (nearest integer value).\n\nGiven : Bond energies of $\\mathrm{X}\\equiv\\mathrm{X}$, $\\mathrm{X}{=}\\mathrm{X}$, $\\mathrm{Y}{=}\\mathrm{Y}$ and $\\mathrm{X}{=}\\mathrm{Y}$ are 940, 410, 500 and 602 kJ mol$^{-1}$ respectively.\n\nValence X: 3, Y: 2",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2391,10 +2391,10 @@
     "text": "98"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What resonance energy is.** A molecule that is a resonance hybrid is more stable than any single canonical structure drawn for it. Resonance energy measures that extra stability:\n\n$$\\text{Resonance energy}=\\Delta H_{\\text{experimental}}-\\Delta H_{\\text{calculated from one structure}}$$\n\nSo the work is to compute what the formation enthalpy *would* be if the molecule were simply $\\mathrm{X}{=}\\mathrm{X}{=}\\mathrm{Y}$, then compare with the 80 kJ mol$^{-1}$ actually measured.\n\n**Which canonical structure the data is for.** Bond energies are supplied for $\\mathrm{X}{=}\\mathrm{X}$ and $\\mathrm{X}{=}\\mathrm{Y}$ — exactly the two bonds of the **first** structure. No $\\mathrm{X}{-}\\mathrm{Y}$ value is given, so the second structure cannot be costed and is not the one intended.\n\n**Bonds broken (reactants).**\n\n$$\\mathrm{X}\\equiv\\mathrm{X}:\\ 940\\qquad \\tfrac{1}{2}\\left(\\mathrm{Y}{=}\\mathrm{Y}\\right):\\ \\tfrac{1}{2}(500)=250$$\n$$\\text{total}=940+250=1190\\ \\text{kJ mol}^{-1}$$\n\n**Bonds formed (product $\\mathrm{X}{=}\\mathrm{X}{=}\\mathrm{Y}$).**\n\n$$\\mathrm{X}{=}\\mathrm{X}:\\ 410\\qquad \\mathrm{X}{=}\\mathrm{Y}:\\ 602$$\n$$\\text{total}=410+602=1012\\ \\text{kJ mol}^{-1}$$\n\n**Calculated enthalpy of formation.**\n\n$$\\Delta H_{\\text{calc}}=\\sum(\\text{bonds broken})-\\sum(\\text{bonds formed})=1190-1012=+178\\ \\text{kJ mol}^{-1}$$\n\n**Compare with experiment.**\n\n$$\\text{RE}=\\Delta H_{\\text{exp}}-\\Delta H_{\\text{calc}}=80-178=-98\\ \\text{kJ mol}^{-1}$$\n\nThe question asks for the magnitude.\n\n**Answer: 98**\n\n**Why the sign comes out negative, and why that is right.** The real molecule forms more easily than the single structure predicts — $80$ instead of $178$ — because delocalisation has stabilised it by 98 kJ mol$^{-1}$. A positive resonance energy on this convention would mean the hybrid was *less* stable than a canonical form, which cannot happen. If your arithmetic gives $+98$, you have subtracted the wrong way round; the magnitude is the same, which is why the question asks only for that.\n\n**What the molecule is.** With valence 3 for X and 2 for Y, and the bond energies quoted (940 is the $\\mathrm{N}\\equiv\\mathrm{N}$ triple bond, 500 the $\\mathrm{O}{=}\\mathrm{O}$ double bond), $\\mathrm{X_2Y}$ is **nitrous oxide, $\\mathrm{N_2O}$**, whose two canonical forms $^-\\mathrm{N}{=}\\mathrm{N}^+{=}\\mathrm{O}$ and $\\mathrm{N}\\equiv\\mathrm{N}^+{-}\\mathrm{O}^-$ are exactly those drawn. Recognising the molecule is not needed to answer, but it is a good check that the numbers belong together.\n\n**The useful habit.** $\\Delta H=\\text{bonds broken}-\\text{bonds formed}$ only works when **every** species is gaseous and the bond enthalpies are averages for that state. Both conditions hold here, which is why the question specifies (g) throughout.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q74",

@@ -2690,11 +2690,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "standard-gibbs-energy-from-an-equilibrium-constant",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following reaction at 298 K. $\\tfrac{3}{2}\\mathrm{O_{2(g)}}\\rightleftharpoons\\mathrm{O_{3(g)}}$, $K_P=2.47\\times10^{-29}$.\n\n$\\Delta_r G^{\\ominus}$ for the reaction is ______ kJ. (Given R = 8.314 J K$^{-1}$ mol$^{-1}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2702,10 +2702,10 @@
     "text": "163"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Predict the sign before calculating.** $K_P=2.47\\times10^{-29}$ is enormously smaller than 1, so at equilibrium there is essentially no ozone. A reaction that barely proceeds must have a large **positive** standard Gibbs energy. Any negative answer can be discarded on sight.\n\n**The relation.**\n\n$$\\Delta_r G^{\\ominus}=-RT\\ln K_P=-2.303\\,RT\\log K_P$$\n\n**Take the logarithm.**\n\n$$\\log\\left(2.47\\times10^{-29}\\right)=\\log 2.47-29=0.3927-29=-28.6073$$\n\n**Substitute.**\n\n$$\\Delta_r G^{\\ominus}=-(2.303)(8.314)(298)(-28.6073)\\ \\text{J mol}^{-1}$$\n\nTaking it in pieces: $2.303\\times8.314=19.147$, and $19.147\\times298=5705.8$. Then\n\n$$\\Delta_r G^{\\ominus}=5705.8\\times28.6073=1.632\\times10^{5}\\ \\text{J mol}^{-1}=163.2\\ \\text{kJ mol}^{-1}.$$\n\n**Answer: 163 kJ**\n\n**What the number means.** $+163$ kJ is a very large positive value — about the strength of a chemical bond. Ozone simply does not form from oxygen under ordinary conditions, which is why it is made by **ultraviolet light or an electric discharge**: those supply the energy that thermodynamics will not. The same fact is what makes the ozone layer a product of solar UV rather than of ground-level chemistry.\n\n**A check without a calculator.** At 298 K the convenient combination is $2.303\\,RT\\approx5.71$ kJ mol$^{-1}$ per decade of $K$. Since $\\log K_P\\approx-28.6$, we expect $\\Delta G^{\\ominus}\\approx5.71\\times28.6\\approx163$ kJ mol$^{-1}$. Remembering that \"one factor of ten in $K$ is about 5.7 kJ at room temperature\" turns this whole family of questions into a one-line estimate.\n\n**On the units.** The question asks for kJ, so the joules from $R$ must be divided by 1000 at the end. Forgetting that gives $1.63\\times10^{5}$, which is the right number in the wrong unit.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q85",

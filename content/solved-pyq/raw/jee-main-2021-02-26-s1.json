@@ -1686,11 +1686,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.gibbs-energy-and-spontaneity",
+   "pattern_id": "gibbs-energy-from-enthalpy-and-entropy",
    "format": "numerical",
-   "question": "",
+   "question": "For a chemical reaction $\\mathrm{A}+\\mathrm{B}\\rightleftharpoons\\mathrm{C}+\\mathrm{D}$ ($\\Delta_r H^{\\ominus}=80$ kJ mol$^{-1}$) the entropy change $\\Delta_r S^{\\ominus}$ depends on the temperature $T$ (in K) as $\\Delta_r S^{\\ominus}=2T$ (J K$^{-1}$ mol$^{-1}$).\n\nMinimum temperature at which it will become spontaneous is ______ K. (Integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1698,10 +1698,10 @@
     "text": "200"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The spontaneity criterion.** At constant temperature and pressure a reaction is spontaneous when\n\n$$\\Delta G^{\\ominus}=\\Delta H^{\\ominus}-T\\,\\Delta S^{\\ominus}<0.$$\n\n**Put both quantities in the same units.** This is the step the question is really checking. $\\Delta H$ is given in kilojoules and $\\Delta S$ in joules:\n\n$$\\Delta H^{\\ominus}=80\\ \\text{kJ mol}^{-1}=80\\,000\\ \\text{J mol}^{-1},\\qquad \\Delta S^{\\ominus}=2T\\ \\text{J K}^{-1}\\text{mol}^{-1}.$$\n\n**Substitute — and notice what the $T$-dependence does.** Because $\\Delta S$ is itself proportional to $T$, the entropy term is **quadratic**, not linear:\n\n$$\\Delta G^{\\ominus}=80\\,000-T(2T)=80\\,000-2T^{2}.$$\n\n**Solve the inequality.**\n\n$$80\\,000-2T^{2}<0\\ \\Longrightarrow\\ T^{2}>40\\,000\\ \\Longrightarrow\\ T>200\\ \\text{K}.$$\n\nThe negative root $T<-200$ is discarded: absolute temperature cannot be negative.\n\n**Answer: 200 K**\n\n**What happens exactly at 200 K.** There $\\Delta G^{\\ominus}=80\\,000-2(200)^{2}=0$, so the system is at equilibrium — the boundary between non-spontaneous and spontaneous. \"Minimum temperature at which it becomes spontaneous\" is the standard way of naming that crossover point, and the question's request for an integer confirms that the clean value 200 is what is wanted.\n\n**Why this reaction needs heating at all.** $\\Delta H>0$, so the reaction is endothermic and the enthalpy term always opposes it. Only the entropy term can make $\\Delta G$ negative, and it grows as $T^2$ here while the enthalpy term is fixed. Above 200 K the entropy term wins; below it, it does not.\n\n**The slip that gives 40 K.** Forgetting the kJ-to-J conversion leaves $80-2T^{2}<0$, hence $T>\\sqrt{40}\\approx6.3$ K; forgetting instead that $\\Delta S$ carries a factor $T$ gives $T>\\Delta H/\\Delta S=80\\,000/2=40\\,000$ K. Both errors are visible as soon as you check that the answer is a plausible laboratory temperature.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q54",

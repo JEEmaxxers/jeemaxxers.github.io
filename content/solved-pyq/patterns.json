@@ -1291,6 +1291,11 @@
    "id": "vant-hoff-plot-slope",
    "name": "Enthalpy from the slope of a van't Hoff plot",
    "approach_note": "The van't Hoff equation in base-10 form is $\\log K = -\\dfrac{\\Delta H^\\circ}{2.303\\,R}\\cdot\\dfrac1T + \\text{constant}$. So a plot of $\\log K$ against $1/T$ is a straight line whose slope is $-\\Delta H^\\circ/(2.303R)$: read the slope off any two rows of the table and multiply by $-2.303$ to get $\\Delta H^\\circ/R$."
+  },
+  {
+   "id": "standard-gibbs-energy-from-an-equilibrium-constant",
+   "name": "Standard Gibbs energy from an equilibrium constant",
+   "approach_note": "$\\Delta_r G^\\circ=-RT\\ln K=-2.303\\,RT\\log K$. Read the **sign** off $K$ before touching a calculator: $K<1$ makes $\\log K$ negative and $\\Delta G^\\circ$ **positive**, $K>1$ the other way round. Then keep the units straight — $R$ in $\\mathrm{J\\,K^{-1}mol^{-1}}$ gives joules, and the answer is almost always wanted in kilojoules."
   }
  ],
  "che.thermodynamics.thermochemistry": [
@@ -1303,6 +1308,11 @@
    "id": "bomb-calorimeter-internal-energy-to-enthalpy",
    "name": "From bomb calorimeter heat to enthalpy",
    "approach_note": "A bomb calorimeter is a rigid vessel, so the heat it measures is $q_V = \\Delta U$, not $\\Delta H$. Convert with $\\Delta H = \\Delta U + \\Delta n_g RT$, counting $\\Delta n_g$ over **gaseous** species only, and keep $R$ in $\\mathrm{kJ}$ if the rest of the data is in $\\mathrm{kJ}$."
+  },
+  {
+   "id": "resonance-energy-from-bond-enthalpies",
+   "name": "Resonance energy from bond enthalpies",
+   "approach_note": "Resonance energy is the gap between what the molecule **actually** is and what a **single** Lewis structure predicts. Build the predicted value from bond enthalpies — bonds broken minus bonds formed, with the structure whose bonds the data actually covers — then subtract: $\\text{RE}=\\Delta H_{\\text{experimental}}-\\Delta H_{\\text{calculated}}$. A real molecule is more stable than any one canonical form, so the result comes out negative and the question usually asks only for its magnitude."
   }
  ],
  "mat.3d.distance-point-to-line": [

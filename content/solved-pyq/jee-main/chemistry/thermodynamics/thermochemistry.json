@@ -23,17 +23,25 @@
    "id": "bomb-calorimeter-internal-energy-to-enthalpy",
    "name": "From bomb calorimeter heat to enthalpy",
    "approach_note": "A bomb calorimeter is a rigid vessel, so the heat it measures is $q_V = \\Delta U$, not $\\Delta H$. Convert with $\\Delta H = \\Delta U + \\Delta n_g RT$, counting $\\Delta n_g$ over **gaseous** species only, and keep $R$ in $\\mathrm{kJ}$ if the rest of the data is in $\\mathrm{kJ}$.",
+   "count": 2
+  },
+  {
+   "id": "resonance-energy-from-bond-enthalpies",
+   "name": "Resonance energy from bond enthalpies",
+   "approach_note": "Resonance energy is the gap between what the molecule **actually** is and what a **single** Lewis structure predicts. Build the predicted value from bond enthalpies — bonds broken minus bonds formed, with the structure whose bonds the data actually covers — then subtract: $\\text{RE}=\\Delta H_{\\text{experimental}}-\\Delta H_{\\text{calculated}}$. A real molecule is more stable than any one canonical form, so the result comes out negative and the question usually asks only for its magnitude.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q54",
@@ -120,6 +128,62 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — write the standard relation.**\n\n$$\\Delta_r H^\\circ = \\sum n\\,\\Delta_f H^\\circ(\\text{products}) - \\sum n\\,\\Delta_f H^\\circ(\\text{reactants})$$\n\n**Step 2 — products.**\n\n$$2\\Delta_f H^\\circ(\\mathrm{H_2O}) + 2\\Delta_f H^\\circ(\\mathrm{SO_2}) = 2(-286.0) + 2(-297.0) = -572.0 - 594.0 = -1166.0$$\n\n**Step 3 — reactants.** Oxygen is an element in its standard state, so $\\Delta_f H^\\circ(\\mathrm{O_2}) = 0$ and the three moles of it contribute nothing:\n\n$$2\\Delta_f H^\\circ(\\mathrm{H_2S}) + 3(0) = 2(-20.1) = -40.2$$\n\n**Step 4 — subtract.**\n\n$$\\Delta_r H^\\circ = -1166.0 - (-40.2) = -1125.8\\ \\mathrm{kJ\\ mol^{-1}}$$\n\n**Step 5 — the question asks for the magnitude.**\n\n$$\\left|\\Delta_r H^\\circ\\right| = 1125.8 \\approx \\boxed{1126}$$\n\n**Three things to keep right.** Multiply each formation enthalpy by its stoichiometric coefficient (the 2s matter); set $\\Delta_f H^\\circ = 0$ for $\\mathrm{O_2}$ rather than looking for a value that is not given; and watch the double negative in Step 4 — subtracting $-40.2$ *raises* the result.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q73",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 73,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "resonance-energy-from-bond-enthalpies",
+   "format": "numerical",
+   "question": "Resonance in $\\mathrm{X_2Y}$ can be represented as\n\n$$\\mathrm{\\overset{\\ominus}{X}}{=}\\mathrm{\\overset{\\oplus}{X}}{=}\\mathrm{Y}\\ \\longleftrightarrow\\ \\mathrm{X}{\\equiv}\\mathrm{\\overset{\\oplus}{X}}{-}\\mathrm{\\overset{\\ominus}{Y}}$$\n\nThe enthalpy of formation of $\\mathrm{X_2Y}$ $\\left(\\mathrm{X}\\equiv\\mathrm{X(g)}+\\tfrac{1}{2}\\,\\mathrm{Y}{=}\\mathrm{Y(g)}\\rightarrow\\mathrm{X_2Y(g)}\\right)$ is 80 kJ mol$^{-1}$. The magnitude of resonance energy of $\\mathrm{X_2Y}$ is ______ kJ mol$^{-1}$ (nearest integer value).\n\nGiven : Bond energies of $\\mathrm{X}\\equiv\\mathrm{X}$, $\\mathrm{X}{=}\\mathrm{X}$, $\\mathrm{Y}{=}\\mathrm{Y}$ and $\\mathrm{X}{=}\\mathrm{Y}$ are 940, 410, 500 and 602 kJ mol$^{-1}$ respectively.\n\nValence X: 3, Y: 2",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 98,
+    "text": "98"
+   },
+   "answer_source": "official",
+   "solution": "**What resonance energy is.** A molecule that is a resonance hybrid is more stable than any single canonical structure drawn for it. Resonance energy measures that extra stability:\n\n$$\\text{Resonance energy}=\\Delta H_{\\text{experimental}}-\\Delta H_{\\text{calculated from one structure}}$$\n\nSo the work is to compute what the formation enthalpy *would* be if the molecule were simply $\\mathrm{X}{=}\\mathrm{X}{=}\\mathrm{Y}$, then compare with the 80 kJ mol$^{-1}$ actually measured.\n\n**Which canonical structure the data is for.** Bond energies are supplied for $\\mathrm{X}{=}\\mathrm{X}$ and $\\mathrm{X}{=}\\mathrm{Y}$ — exactly the two bonds of the **first** structure. No $\\mathrm{X}{-}\\mathrm{Y}$ value is given, so the second structure cannot be costed and is not the one intended.\n\n**Bonds broken (reactants).**\n\n$$\\mathrm{X}\\equiv\\mathrm{X}:\\ 940\\qquad \\tfrac{1}{2}\\left(\\mathrm{Y}{=}\\mathrm{Y}\\right):\\ \\tfrac{1}{2}(500)=250$$\n$$\\text{total}=940+250=1190\\ \\text{kJ mol}^{-1}$$\n\n**Bonds formed (product $\\mathrm{X}{=}\\mathrm{X}{=}\\mathrm{Y}$).**\n\n$$\\mathrm{X}{=}\\mathrm{X}:\\ 410\\qquad \\mathrm{X}{=}\\mathrm{Y}:\\ 602$$\n$$\\text{total}=410+602=1012\\ \\text{kJ mol}^{-1}$$\n\n**Calculated enthalpy of formation.**\n\n$$\\Delta H_{\\text{calc}}=\\sum(\\text{bonds broken})-\\sum(\\text{bonds formed})=1190-1012=+178\\ \\text{kJ mol}^{-1}$$\n\n**Compare with experiment.**\n\n$$\\text{RE}=\\Delta H_{\\text{exp}}-\\Delta H_{\\text{calc}}=80-178=-98\\ \\text{kJ mol}^{-1}$$\n\nThe question asks for the magnitude.\n\n**Answer: 98**\n\n**Why the sign comes out negative, and why that is right.** The real molecule forms more easily than the single structure predicts — $80$ instead of $178$ — because delocalisation has stabilised it by 98 kJ mol$^{-1}$. A positive resonance energy on this convention would mean the hybrid was *less* stable than a canonical form, which cannot happen. If your arithmetic gives $+98$, you have subtracted the wrong way round; the magnitude is the same, which is why the question asks only for that.\n\n**What the molecule is.** With valence 3 for X and 2 for Y, and the bond energies quoted (940 is the $\\mathrm{N}\\equiv\\mathrm{N}$ triple bond, 500 the $\\mathrm{O}{=}\\mathrm{O}$ double bond), $\\mathrm{X_2Y}$ is **nitrous oxide, $\\mathrm{N_2O}$**, whose two canonical forms $^-\\mathrm{N}{=}\\mathrm{N}^+{=}\\mathrm{O}$ and $\\mathrm{N}\\equiv\\mathrm{N}^+{-}\\mathrm{O}^-$ are exactly those drawn. Recognising the molecule is not needed to answer, but it is a good check that the numbers belong together.\n\n**The useful habit.** $\\Delta H=\\text{bonds broken}-\\text{bonds formed}$ only works when **every** species is gaseous and the bond enthalpies are averages for that state. Both conditions hold here, which is why the question specifies (g) throughout.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q81",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 81,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.thermodynamics",
+   "chapter_name": "Chemical Thermodynamics",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "bomb-calorimeter-internal-energy-to-enthalpy",
+   "format": "numerical",
+   "question": "For complete combustion of methanol\n\n$$\\mathrm{CH_3OH(l)}+\\tfrac{3}{2}\\mathrm{O_2(g)}\\ \\longrightarrow\\ \\mathrm{CO_2(g)}+2\\,\\mathrm{H_2O(l)}$$\n\nthe amount of heat produced as measured by bomb calorimeter is 726 kJ mol$^{-1}$ at 27 °C. The enthalpy of combustion for the reaction is $-x$ kJ mol$^{-1}$, where $x$ is ______. (Nearest integer)\n\n(Given : R = 8.3 J K$^{-1}$ mol$^{-1}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 727,
+    "text": "727"
+   },
+   "answer_source": "official",
+   "solution": "**What a bomb calorimeter measures.** The bomb is a **rigid, sealed** steel vessel, so the volume cannot change and no pressure–volume work is done. The heat it records is therefore the change in **internal energy**, not enthalpy:\n\n$$q_V=\\Delta U=-726\\ \\text{kJ mol}^{-1},$$\n\nnegative because heat is *produced*.\n\n**Convert $\\Delta U$ to $\\Delta H$.**\n\n$$\\Delta H=\\Delta U+\\Delta n_g RT$$\n\n**Count $\\Delta n_g$ over gases only.** Methanol is a liquid and the water produced is a liquid, so neither appears in the count:\n\n$$\\Delta n_g=\\underbrace{1}_{\\mathrm{CO_2(g)}}-\\underbrace{\\tfrac{3}{2}}_{\\mathrm{O_2(g)}}=-\\tfrac{1}{2}.$$\n\nThis is the step the question is built on — including the liquid water would give $\\Delta n_g=+\\tfrac{3}{2}$ and the wrong sign of correction entirely.\n\n**Substitute**, with $T=27\\,^\\circ\\mathrm{C}=300$ K and $R$ converted to kJ:\n\n$$\\Delta n_g RT=\\left(-\\tfrac{1}{2}\\right)(8.3\\times10^{-3}\\ \\text{kJ K}^{-1}\\text{mol}^{-1})(300\\ \\text{K})=-1.245\\ \\text{kJ mol}^{-1}.$$\n\n$$\\Delta H=-726-1.245=-727.245\\ \\text{kJ mol}^{-1}.$$\n\n**Read off $x$.** The answer is quoted as $-x$, so $x=727.245$, and to the nearest integer:\n\n**Answer: 727**\n\n**Which way the correction goes, and why.** With $\\Delta n_g<0$ the system contracts, so the surroundings do work *on* it. More energy therefore leaves as heat at constant pressure than the rigid bomb recorded, and $|\\Delta H|>|\\Delta U|$. Getting the sign of $\\Delta n_g$ right is worth more than the arithmetic: the correction here is only about 0.17 % of the total, so an error in its sign still lands you two units away from the right integer, at 725.\n\n**A note on how small the correction is.** $\\Delta n_g RT$ is of order a kilojoule while combustion enthalpies run to hundreds. That is why $\\Delta H$ and $\\Delta U$ are often quoted interchangeably in rough work — and why a question that asks for the nearest integer is specifically testing whether the correction was applied at all.",
    "svg": null,
    "status": "published",
    "notes": ""

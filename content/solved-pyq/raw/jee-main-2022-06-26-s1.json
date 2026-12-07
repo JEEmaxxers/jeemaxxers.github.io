@@ -2574,11 +2574,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.thermodynamics",
    "chapter_name": "Chemical Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.thermodynamics.thermochemistry",
+   "pattern_id": "bomb-calorimeter-internal-energy-to-enthalpy",
    "format": "numerical",
-   "question": "",
+   "question": "For complete combustion of methanol\n\n$$\\mathrm{CH_3OH(l)}+\\tfrac{3}{2}\\mathrm{O_2(g)}\\ \\longrightarrow\\ \\mathrm{CO_2(g)}+2\\,\\mathrm{H_2O(l)}$$\n\nthe amount of heat produced as measured by bomb calorimeter is 726 kJ mol$^{-1}$ at 27 °C. The enthalpy of combustion for the reaction is $-x$ kJ mol$^{-1}$, where $x$ is ______. (Nearest integer)\n\n(Given : R = 8.3 J K$^{-1}$ mol$^{-1}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2586,10 +2586,10 @@
     "text": "727"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What a bomb calorimeter measures.** The bomb is a **rigid, sealed** steel vessel, so the volume cannot change and no pressure–volume work is done. The heat it records is therefore the change in **internal energy**, not enthalpy:\n\n$$q_V=\\Delta U=-726\\ \\text{kJ mol}^{-1},$$\n\nnegative because heat is *produced*.\n\n**Convert $\\Delta U$ to $\\Delta H$.**\n\n$$\\Delta H=\\Delta U+\\Delta n_g RT$$\n\n**Count $\\Delta n_g$ over gases only.** Methanol is a liquid and the water produced is a liquid, so neither appears in the count:\n\n$$\\Delta n_g=\\underbrace{1}_{\\mathrm{CO_2(g)}}-\\underbrace{\\tfrac{3}{2}}_{\\mathrm{O_2(g)}}=-\\tfrac{1}{2}.$$\n\nThis is the step the question is built on — including the liquid water would give $\\Delta n_g=+\\tfrac{3}{2}$ and the wrong sign of correction entirely.\n\n**Substitute**, with $T=27\\,^\\circ\\mathrm{C}=300$ K and $R$ converted to kJ:\n\n$$\\Delta n_g RT=\\left(-\\tfrac{1}{2}\\right)(8.3\\times10^{-3}\\ \\text{kJ K}^{-1}\\text{mol}^{-1})(300\\ \\text{K})=-1.245\\ \\text{kJ mol}^{-1}.$$\n\n$$\\Delta H=-726-1.245=-727.245\\ \\text{kJ mol}^{-1}.$$\n\n**Read off $x$.** The answer is quoted as $-x$, so $x=727.245$, and to the nearest integer:\n\n**Answer: 727**\n\n**Which way the correction goes, and why.** With $\\Delta n_g<0$ the system contracts, so the surroundings do work *on* it. More energy therefore leaves as heat at constant pressure than the rigid bomb recorded, and $|\\Delta H|>|\\Delta U|$. Getting the sign of $\\Delta n_g$ right is worth more than the arithmetic: the correction here is only about 0.17 % of the total, so an error in its sign still lands you two units away from the right integer, at 725.\n\n**A note on how small the correction is.** $\\Delta n_g RT$ is of order a kilojoule while combustion enthalpies run to hundreds. That is why $\\Delta H$ and $\\Delta U$ are often quoted interchangeably in rough work — and why a question that asks for the nearest integer is specifically testing whether the correction was applied at all.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q82",
