@@ -24,15 +24,22 @@
    "name": "Points on xy = c squared, handled through sum and product",
    "approach_note": "Write the two points as (p, c squared / p) and (q, c squared / q). A midpoint condition gives p + q and p q directly, and areas and chord lengths are symmetric in p and q — so use (p - q) squared = (p + q) squared - 4pq and never solve for p and q separately.",
    "count": 1
+  },
+  {
+   "id": "focal-distances-on-a-hyperbola",
+   "name": "Focal distances of a point on a hyperbola",
+   "approach_note": "The focal distances are $|e\\,c - a|$ and $e\\,c + a$, with $c$ the coordinate along the transverse axis; their **difference is $2a$**, which is the check to run at the end. Identify the orientation first: a hyperbola sharing an ellipse's foci has its transverse axis along the ellipse's major axis, so a vertical ellipse forces the $y^2/a^2 - x^2/b^2$ form. Then $ae$ is the known focal distance from the centre, $e$ is given, and $b^2 = a^2(e^2-1)$ follows.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q11",
@@ -165,6 +172,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q16",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "focal-distances-on-a-hyperbola",
+   "format": "single",
+   "question": "If the foci of a hyperbola are same as that of the ellipse $\\dfrac{x^2}{9} + \\dfrac{y^2}{25} = 1$ and the eccentricity of the hyperbola is $\\dfrac{15}{8}$ times the eccentricity of the ellipse, then the smaller focal distance of the point $\\left(\\sqrt{2},\\ \\dfrac{14}{3}\\sqrt{\\dfrac{2}{5}}\\right)$ on the hyperbola, is equal to",
+   "options": [
+    "$7\\sqrt{\\dfrac{2}{5}} + \\dfrac{8}{3}$",
+    "$14\\sqrt{\\dfrac{2}{5}} - \\dfrac{4}{3}$",
+    "$7\\sqrt{\\dfrac{2}{5}} - \\dfrac{8}{3}$",
+    "$14\\sqrt{\\dfrac{2}{5}} - \\dfrac{16}{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$7\\sqrt{\\dfrac{2}{5}} - \\dfrac{8}{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**The ellipse first.** In $\\dfrac{x^2}{9} + \\dfrac{y^2}{25} = 1$ the larger denominator sits under $y^2$, so the major axis is **vertical**:\n\n$$a_E^2 = 25,\\quad b_E^2 = 9, \\qquad e_E^2 = 1 - \\frac{9}{25} = \\frac{16}{25}, \\qquad e_E = \\frac45.$$\n\nIts foci are at $(0, \\pm a_E e_E) = (0, \\pm 4)$.\n\n**Set up the hyperbola.** Sharing those foci means its transverse axis is vertical too, so it has the form\n\n$$\\frac{y^2}{A^2} - \\frac{x^2}{B^2} = 1, \\qquad A\\,e_H = 4.$$\n\nIts eccentricity is\n\n$$e_H = \\frac{15}{8}\\cdot\\frac{4}{5} = \\frac{3}{2} \\quad\\Longrightarrow\\quad A = \\frac{4}{3/2} = \\frac83, \\qquad A^2 = \\frac{64}{9}.$$\n\nThen $B^2 = A^2\\left(e_H^2 - 1\\right) = \\dfrac{64}{9}\\cdot\\dfrac54 = \\dfrac{80}{9}$, giving\n\n$$\\frac{9y^2}{64} - \\frac{9x^2}{80} = 1.$$\n\n*(Check the given point: $\\tfrac{9}{64}\\cdot\\tfrac{392}{45} - \\tfrac{9}{80}\\cdot 2 = 1.225 - 0.225 = 1$. ✓)*\n\n**Focal distances.** For a vertical hyperbola the distances from a point with ordinate $y$ to the two foci are $\\left|e_H y - A\\right|$ and $e_H y + A$. Here\n\n$$e_H\\,y = \\frac32 \\cdot \\frac{14}{3}\\sqrt{\\frac25} = 7\\sqrt{\\frac25} \\approx 4.427,$$\n\nso the two distances are\n\n$$7\\sqrt{\\frac25} - \\frac83 \\approx 1.76 \\qquad\\text{and}\\qquad 7\\sqrt{\\frac25} + \\frac83 \\approx 7.09.$$\n\n**Check and choose.** Their difference is $\\tfrac{16}{3} = 2A$, exactly as a hyperbola demands. The smaller one is the first.\n\n**Answer: $7\\sqrt{\\dfrac{2}{5}} - \\dfrac{8}{3}$**",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop the text of option (4) is printed flush with the left margin, well below its label, instead of beside it; it is the expression shown here."
   }
  ]
 }

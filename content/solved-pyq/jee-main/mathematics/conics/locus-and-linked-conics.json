@@ -29,17 +29,25 @@
    "id": "match-two-conics",
    "name": "One conic's data defines the other",
    "approach_note": "Two conics appear and a feature of one — its latus rectum, eccentricity or axis — is declared equal to a feature of the other. Write both features in their own letters, set them equal, and solve. Expect a quadratic in the eccentricity, and remember e < 1 for an ellipse and e > 1 for a hyperbola when choosing the root.",
-   "count": 2
+   "count": 3
+  },
+  {
+   "id": "common-tangent-to-two-curves",
+   "name": "Common tangent to two curves",
+   "approach_note": "Write the tangent in the slope form of the *harder* curve and impose the easier curve's condition on it. For $y^2 = 4ax$ that is $y = mx + a/m$; for a circle of radius $R$ about the origin the condition is simply that the distance from the centre equals $R$, which gives a quadratic in $m^2$. Keep only $m^2 > 0$, take both signs of $m$, and intersect the resulting pair — by symmetry the meeting point lies on the axis, so one coordinate is zero.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 6,
+ "count": 8,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q23",
@@ -220,6 +228,62 @@
    },
    "answer_source": "official",
    "solution": "**Parametrise.** With $a=1$, write $P=(t_1^2,2t_1)$ and $Q=(t_2^2,2t_2)$; the vertex $O$ is the origin.\n\n**Turn the right angle into a product.** The slope of $OP$ is $\\dfrac{2t_1}{t_1^2}=\\dfrac{2}{t_1}$, and similarly for $OQ$, so\n\n$$\\frac{2}{t_1}\\cdot\\frac{2}{t_2}=-1\\ \\Longrightarrow\\ t_1t_2=-4.$$\n\n**Write the midpoint.** With $s=t_1+t_2$ and $p=t_1t_2=-4$:\n\n$$h=\\frac{t_1^2+t_2^2}{2}=\\frac{s^2-2p}{2}=\\frac{s^2+8}{2},\\qquad k=t_1+t_2=s.$$\n\n**Eliminate $s$.** It is already equal to $k$, so substituting straight in:\n\n$$2h=k^2+8\\ \\Longrightarrow\\ k^2=2(h-4).$$\n\n**Finish.** The locus is $y^2=2(x-4)$, a parabola with $4a=2$, so its latus rectum is $2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q28",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 28,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
+   "format": "numerical",
+   "question": "Let the foci and length of the latus rectum of an ellipse $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$, $a > b$ be $(\\pm 5, 0)$ and $\\sqrt{50}$, respectively. Then, the square of the eccentricity of the hyperbola $\\dfrac{x^2}{b^2} - \\dfrac{y^2}{a^2b^2} = 1$ equals ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 51,
+    "text": "51"
+   },
+   "answer_source": "official",
+   "solution": "**Translate the ellipse's two facts into equations.** Foci at $(\\pm5, 0)$ give $ae = 5$, and since $a^2e^2 = a^2 - b^2$,\n\n$$a^2 - b^2 = 25.$$\n\nThe latus rectum gives\n\n$$\\frac{2b^2}{a} = \\sqrt{50} = 5\\sqrt2 \\quad\\Longrightarrow\\quad b^2 = \\frac{5\\sqrt2}{2}\\,a.$$\n\n**Solve for $a$.** Substituting into the first equation,\n\n$$a^2 - \\frac{5\\sqrt2}{2}a - 25 = 0 \\quad\\Longrightarrow\\quad 2a^2 - 5\\sqrt2\\,a - 50 = 0,$$\n\n$$a = \\frac{5\\sqrt2 \\pm \\sqrt{50 + 400}}{4} = \\frac{5\\sqrt2 \\pm 15\\sqrt2}{4}.$$\n\nA semi-axis is positive, so $a = \\dfrac{20\\sqrt2}{4} = 5\\sqrt2$ and\n\n$$a^2 = 50, \\qquad b^2 = 50 - 25 = 25.$$\n\n*(Check: $\\tfrac{2 \\times 25}{5\\sqrt2} = \\tfrac{10}{\\sqrt2} = 5\\sqrt2 = \\sqrt{50}$. ✓ And $a > b$ holds.)*\n\n**Now the hyperbola.** Substituting these values,\n\n$$\\frac{x^2}{b^2} - \\frac{y^2}{a^2b^2} = 1 \\quad\\Longrightarrow\\quad \\frac{x^2}{25} - \\frac{y^2}{1250} = 1.$$\n\nFor a hyperbola $\\dfrac{x^2}{A^2} - \\dfrac{y^2}{B^2} = 1$, the eccentricity satisfies $E^2 = 1 + \\dfrac{B^2}{A^2}$, so\n\n$$E^2 = 1 + \\frac{1250}{25} = 1 + 50 = 51.$$\n\n**Answer: 51**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q23",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "common-tangent-to-two-curves",
+   "format": "numerical",
+   "question": "Let the common tangents to the curves $4(x^2+y^2) = 9$ and $y^2 = 4x$ intersect at the point $Q$. Let an ellipse, centered at the origin $O$, has lengths of semi-minor and semi-major axes equal to $OQ$ and 6, respectively. If $e$ and $l$ respectively denote the eccentricity and the length of the latus rectum of this ellipse, then $\\dfrac{l}{e^2}$ is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 4,
+    "text": "4"
+   },
+   "answer_source": "official",
+   "solution": "**Name the two curves.** $4(x^2+y^2) = 9$ is the circle $x^2 + y^2 = \\tfrac94$, centred at the origin with radius $\\tfrac32$. And $y^2 = 4x$ is a parabola with $a = 1$.\n\n**Write the tangent in the parabola's slope form.** Every non-vertical tangent to $y^2 = 4x$ is\n\n$$y = mx + \\frac{1}{m}, \\qquad \\text{i.e.} \\qquad mx - y + \\frac{1}{m} = 0.$$\n\n**Impose the circle's condition.** It is a tangent to the circle when its distance from the origin equals $\\tfrac32$:\n\n$$\\frac{\\left|\\tfrac1m\\right|}{\\sqrt{m^2+1}} = \\frac{3}{2} \\quad\\Longrightarrow\\quad \\frac{1}{m^2} = \\frac{9}{4}\\left(m^2+1\\right) \\quad\\Longrightarrow\\quad 9m^4 + 9m^2 - 4 = 0.$$\n\nSolving the quadratic in $m^2$,\n\n$$m^2 = \\frac{-9 \\pm \\sqrt{81 + 144}}{18} = \\frac{-9 \\pm 15}{18},$$\n\nand only the positive root is admissible: $m^2 = \\tfrac13$, so $m = \\pm\\tfrac{1}{\\sqrt3}$.\n\n**Find $Q$.** The two tangents are\n\n$$y = \\frac{x}{\\sqrt3} + \\sqrt3 \\qquad\\text{and}\\qquad y = -\\frac{x}{\\sqrt3} - \\sqrt3.$$\n\nEquating them gives $\\tfrac{2x}{\\sqrt3} = -2\\sqrt3$, so $x = -3$ and then $y = -\\sqrt3 + \\sqrt3 = 0$. Thus\n\n$$Q = (-3, 0), \\qquad OQ = 3.$$\n\n**Build the ellipse.** Semi-minor $b = OQ = 3$ and semi-major $a = 6$, so\n\n$$e^2 = 1 - \\frac{b^2}{a^2} = 1 - \\frac{9}{36} = \\frac{3}{4}, \\qquad l = \\frac{2b^2}{a} = \\frac{2 \\times 9}{6} = 3.$$\n\n**Divide.**\n\n$$\\frac{l}{e^2} = \\frac{3}{3/4} = 4.$$\n\n**Answer: 4**",
    "svg": null,
    "status": "published",
    "notes": ""

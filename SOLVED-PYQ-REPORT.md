@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **122** |
+| **Published so far** | **128** |
 | Held (not published) | 8 |
-| Not yet transcribed | 215 |
+| Not yet transcribed | 209 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 24 | 36 | 62 | 122 |
-| Subtopics used | 14 | 22 | 29 | 65 |
-| Patterns used | 22 | 33 | 52 | 107 |
+| Published questions | 24 | 36 | 68 | 128 |
+| Subtopics used | 14 | 22 | 33 | 69 |
+| Patterns used | 22 | 33 | 58 | 113 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-791 published, 14 held, 215 still to transcribe, of 1020 questions in the two
+797 published, 14 held, 209 still to transcribe, of 1020 questions in the two
 batches. Built site: 628 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 14 held questions confirmed absent from
 `dist/`.
@@ -166,6 +166,7 @@ batches. Built site: 628 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Definite Integration & Area Under Curves | 13 | 4 | 8 |
 | Mathematics | Binomial Theorem | 6 | 3 | 6 |
 | Mathematics | Quadratic Equations & Theory of Equations | 5 | 3 | 5 |
+| Mathematics | Conic Sections (Parabola, Ellipse, Hyperbola) | 6 | 4 | 6 |
 | Mathematics | Three-Dimensional Geometry (Lines & Planes) | 9 | 5 | 9 |
 | Mathematics | Differential Equations | 8 | 4 | 7 |
 | Mathematics | Limits, Continuity & Differentiability | 7 | 2 | 6 |
@@ -323,7 +324,7 @@ the card so a student is not left wondering.
 | `jee-main-2022-06-26-s1-q74` | Options drawn as structures in the source; transcribed here in condensed form. |
 | `jee-main-2022-06-26-s1-q76` | Options given only as skeletal structures with no names; redrawn here and named. |
 | `jee-main-2024-01-31-s1-q01` | A stray number is printed in front of the text of option (4). |
-| `jee-main-2024-01-31-s1-q09`, `-q12`, `-q40` | One option is printed flush with the left margin instead of beside its label. |
+| `jee-main-2024-01-31-s1-q09`, `-q12`, `-q16`, `-q40` | One option is printed flush with the left margin instead of beside its label. |
 | `jee-main-2021-02-26-s1-q45` | Options given only as structures; redrawn here as original SVG and named. |
 | `jee-main-2025-04-08-s2-q67` | Two options draw cyclohexyl and phenyl as rings; written out in condensed form. |
 | `jee-main-2021-02-26-s1-q28`, `jee-main-2022-06-26-s1-q49`, `-q58`, `jee-main-2024-01-31-s1-q48` | Figure redrawn here as original SVG; the private source image is not reproduced. |

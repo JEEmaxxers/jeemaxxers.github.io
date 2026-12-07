@@ -517,22 +517,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "focal-distances-on-a-hyperbola",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the foci of a hyperbola are same as that of the ellipse $\\dfrac{x^2}{9} + \\dfrac{y^2}{25} = 1$ and the eccentricity of the hyperbola is $\\dfrac{15}{8}$ times the eccentricity of the ellipse, then the smaller focal distance of the point $\\left(\\sqrt{2},\\ \\dfrac{14}{3}\\sqrt{\\dfrac{2}{5}}\\right)$ on the hyperbola, is equal to",
+   "options": [
+    "$7\\sqrt{\\dfrac{2}{5}} + \\dfrac{8}{3}$",
+    "$14\\sqrt{\\dfrac{2}{5}} - \\dfrac{4}{3}$",
+    "$7\\sqrt{\\dfrac{2}{5}} - \\dfrac{8}{3}$",
+    "$14\\sqrt{\\dfrac{2}{5}} - \\dfrac{16}{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$7\\sqrt{\\dfrac{2}{5}} - \\dfrac{8}{3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The ellipse first.** In $\\dfrac{x^2}{9} + \\dfrac{y^2}{25} = 1$ the larger denominator sits under $y^2$, so the major axis is **vertical**:\n\n$$a_E^2 = 25,\\quad b_E^2 = 9, \\qquad e_E^2 = 1 - \\frac{9}{25} = \\frac{16}{25}, \\qquad e_E = \\frac45.$$\n\nIts foci are at $(0, \\pm a_E e_E) = (0, \\pm 4)$.\n\n**Set up the hyperbola.** Sharing those foci means its transverse axis is vertical too, so it has the form\n\n$$\\frac{y^2}{A^2} - \\frac{x^2}{B^2} = 1, \\qquad A\\,e_H = 4.$$\n\nIts eccentricity is\n\n$$e_H = \\frac{15}{8}\\cdot\\frac{4}{5} = \\frac{3}{2} \\quad\\Longrightarrow\\quad A = \\frac{4}{3/2} = \\frac83, \\qquad A^2 = \\frac{64}{9}.$$\n\nThen $B^2 = A^2\\left(e_H^2 - 1\\right) = \\dfrac{64}{9}\\cdot\\dfrac54 = \\dfrac{80}{9}$, giving\n\n$$\\frac{9y^2}{64} - \\frac{9x^2}{80} = 1.$$\n\n*(Check the given point: $\\tfrac{9}{64}\\cdot\\tfrac{392}{45} - \\tfrac{9}{80}\\cdot 2 = 1.225 - 0.225 = 1$. ✓)*\n\n**Focal distances.** For a vertical hyperbola the distances from a point with ordinate $y$ to the two foci are $\\left|e_H y - A\\right|$ and $e_H y + A$. Here\n\n$$e_H\\,y = \\frac32 \\cdot \\frac{14}{3}\\sqrt{\\frac25} = 7\\sqrt{\\frac25} \\approx 4.427,$$\n\nso the two distances are\n\n$$7\\sqrt{\\frac25} - \\frac83 \\approx 1.76 \\qquad\\text{and}\\qquad 7\\sqrt{\\frac25} + \\frac83 \\approx 7.09.$$\n\n**Check and choose.** Their difference is $\\tfrac{16}{3} = 2A$, exactly as a hyperbola demands. The smaller one is the first.\n\n**Answer: $7\\sqrt{\\dfrac{2}{5}} - \\dfrac{8}{3}$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "In the source crop the text of option (4) is printed flush with the left margin, well below its label, instead of beside it; it is the expression shown here."
   },
   {
    "id": "jee-main-2024-01-31-s1-q17",
@@ -865,11 +870,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
    "format": "numerical",
-   "question": "",
+   "question": "Let the foci and length of the latus rectum of an ellipse $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$, $a > b$ be $(\\pm 5, 0)$ and $\\sqrt{50}$, respectively. Then, the square of the eccentricity of the hyperbola $\\dfrac{x^2}{b^2} - \\dfrac{y^2}{a^2b^2} = 1$ equals ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -877,10 +882,10 @@
     "text": "51"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Translate the ellipse's two facts into equations.** Foci at $(\\pm5, 0)$ give $ae = 5$, and since $a^2e^2 = a^2 - b^2$,\n\n$$a^2 - b^2 = 25.$$\n\nThe latus rectum gives\n\n$$\\frac{2b^2}{a} = \\sqrt{50} = 5\\sqrt2 \\quad\\Longrightarrow\\quad b^2 = \\frac{5\\sqrt2}{2}\\,a.$$\n\n**Solve for $a$.** Substituting into the first equation,\n\n$$a^2 - \\frac{5\\sqrt2}{2}a - 25 = 0 \\quad\\Longrightarrow\\quad 2a^2 - 5\\sqrt2\\,a - 50 = 0,$$\n\n$$a = \\frac{5\\sqrt2 \\pm \\sqrt{50 + 400}}{4} = \\frac{5\\sqrt2 \\pm 15\\sqrt2}{4}.$$\n\nA semi-axis is positive, so $a = \\dfrac{20\\sqrt2}{4} = 5\\sqrt2$ and\n\n$$a^2 = 50, \\qquad b^2 = 50 - 25 = 25.$$\n\n*(Check: $\\tfrac{2 \\times 25}{5\\sqrt2} = \\tfrac{10}{\\sqrt2} = 5\\sqrt2 = \\sqrt{50}$. ✓ And $a > b$ holds.)*\n\n**Now the hyperbola.** Substituting these values,\n\n$$\\frac{x^2}{b^2} - \\frac{y^2}{a^2b^2} = 1 \\quad\\Longrightarrow\\quad \\frac{x^2}{25} - \\frac{y^2}{1250} = 1.$$\n\nFor a hyperbola $\\dfrac{x^2}{A^2} - \\dfrac{y^2}{B^2} = 1$, the eccentricity satisfies $E^2 = 1 + \\dfrac{B^2}{A^2}$, so\n\n$$E^2 = 1 + \\frac{1250}{25} = 1 + 50 = 51.$$\n\n**Answer: 51**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q29",

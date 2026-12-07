@@ -404,22 +404,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "normal-through-a-given-point",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let the normal at the point $P$ on the parabola $y^2 = 6x$ pass through the point $(5, -8)$. If the tangent at $P$ to the parabola intersects its directrix at the point $Q$, then the ordinate of the point $Q$ is:",
+   "options": [
+    "$-3$",
+    "$-\\dfrac{9}{4}$",
+    "$-\\dfrac{5}{2}$",
+    "$-2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$-\\dfrac{9}{4}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the parameter.** Comparing $y^2 = 6x$ with $y^2 = 4ax$ gives $4a = 6$, so $a = \\tfrac32$. A general point is\n\n$$P = \\left(at^2,\\ 2at\\right) = \\left(\\tfrac{3}{2}t^2,\\ 3t\\right),$$\n\nand the normal there is\n\n$$y = -tx + 2at + at^3 = -tx + 3t + \\tfrac{3}{2}t^3.$$\n\n**Make it pass through $(5,-8)$.**\n\n$$-8 = -5t + 3t + \\tfrac{3}{2}t^3 \\quad\\Longrightarrow\\quad \\tfrac{3}{2}t^3 - 2t + 8 = 0 \\quad\\Longrightarrow\\quad 3t^3 - 4t + 16 = 0.$$\n\nTry the small integers: $t = -2$ gives $-24 + 8 + 16 = 0$. So $t = -2$ is a root, and\n\n$$3t^3 - 4t + 16 = (t+2)\\left(3t^2 - 6t + 8\\right).$$\n\nThe quadratic factor has discriminant $36 - 96 = -60 < 0$, so **$t = -2$ is the only real value** and $P$ is determined:\n\n$$P = \\left(\\tfrac{3}{2}\\cdot 4,\\ 3(-2)\\right) = (6, -6).$$\n\n**Tangent at $P$.** For $y^2 = 4ax$ the tangent at $(at^2, 2at)$ is $ty = x + at^2$, so with $t = -2$, $a = \\tfrac32$:\n\n$$-2y = x + \\tfrac{3}{2}(4) = x + 6.$$\n\n**Meet the directrix.** The directrix of $y^2 = 4ax$ is $x = -a$, here $x = -\\tfrac32$. Substituting,\n\n$$-2y = -\\tfrac{3}{2} + 6 = \\tfrac{9}{2} \\quad\\Longrightarrow\\quad y = -\\tfrac{9}{4}.$$\n\n**Answer: $-\\dfrac{9}{4}$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q14",
@@ -704,11 +709,11 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "common-tangent-to-two-curves",
    "format": "numerical",
-   "question": "",
+   "question": "Let the common tangents to the curves $4(x^2+y^2) = 9$ and $y^2 = 4x$ intersect at the point $Q$. Let an ellipse, centered at the origin $O$, has lengths of semi-minor and semi-major axes equal to $OQ$ and 6, respectively. If $e$ and $l$ respectively denote the eccentricity and the length of the latus rectum of this ellipse, then $\\dfrac{l}{e^2}$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -716,10 +721,10 @@
     "text": "4"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the two curves.** $4(x^2+y^2) = 9$ is the circle $x^2 + y^2 = \\tfrac94$, centred at the origin with radius $\\tfrac32$. And $y^2 = 4x$ is a parabola with $a = 1$.\n\n**Write the tangent in the parabola's slope form.** Every non-vertical tangent to $y^2 = 4x$ is\n\n$$y = mx + \\frac{1}{m}, \\qquad \\text{i.e.} \\qquad mx - y + \\frac{1}{m} = 0.$$\n\n**Impose the circle's condition.** It is a tangent to the circle when its distance from the origin equals $\\tfrac32$:\n\n$$\\frac{\\left|\\tfrac1m\\right|}{\\sqrt{m^2+1}} = \\frac{3}{2} \\quad\\Longrightarrow\\quad \\frac{1}{m^2} = \\frac{9}{4}\\left(m^2+1\\right) \\quad\\Longrightarrow\\quad 9m^4 + 9m^2 - 4 = 0.$$\n\nSolving the quadratic in $m^2$,\n\n$$m^2 = \\frac{-9 \\pm \\sqrt{81 + 144}}{18} = \\frac{-9 \\pm 15}{18},$$\n\nand only the positive root is admissible: $m^2 = \\tfrac13$, so $m = \\pm\\tfrac{1}{\\sqrt3}$.\n\n**Find $Q$.** The two tangents are\n\n$$y = \\frac{x}{\\sqrt3} + \\sqrt3 \\qquad\\text{and}\\qquad y = -\\frac{x}{\\sqrt3} - \\sqrt3.$$\n\nEquating them gives $\\tfrac{2x}{\\sqrt3} = -2\\sqrt3$, so $x = -3$ and then $y = -\\sqrt3 + \\sqrt3 = 0$. Thus\n\n$$Q = (-3, 0), \\qquad OQ = 3.$$\n\n**Build the ellipse.** Semi-minor $b = OQ = 3$ and semi-major $a = 6$, so\n\n$$e^2 = 1 - \\frac{b^2}{a^2} = 1 - \\frac{9}{36} = \\frac{3}{4}, \\qquad l = \\frac{2b^2}{a} = \\frac{2 \\times 9}{6} = 3.$$\n\n**Divide.**\n\n$$\\frac{l}{e^2} = \\frac{3}{3/4} = 4.$$\n\n**Answer: 4**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q24",

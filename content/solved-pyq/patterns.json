@@ -1413,6 +1413,11 @@
    "id": "which-axis-is-major",
    "name": "Decide which denominator is the larger one",
    "approach_note": "An ellipse written with letters in both denominators is really a question about an inequality. *Major axis along y* means the y denominator is the bigger one; write that inequality, use any monotonicity you are given to strip off the function, and solve the quadratic that results."
+  },
+  {
+   "id": "focal-distances-on-an-ellipse",
+   "name": "Focal distances of a point on an ellipse",
+   "approach_note": "Never compute the two distances separately. For a point on an ellipse they are $a \\pm e\\,(\\text{coordinate along the major axis})$, so their **sum is $2a$** and their **product is $a^2 - e^2 c^2$** where $c$ is that coordinate — and a question asking for $f_1 f_2$ wants the product, not the individual lengths. Settle which axis is major first by comparing the denominators, because the formula uses the coordinate along *that* axis."
   }
  ],
  "mat.conics.hyperbola": [
@@ -1425,6 +1430,11 @@
    "id": "rectangular-hyperbola-parametric",
    "name": "Points on xy = c squared, handled through sum and product",
    "approach_note": "Write the two points as (p, c squared / p) and (q, c squared / q). A midpoint condition gives p + q and p q directly, and areas and chord lengths are symmetric in p and q — so use (p - q) squared = (p + q) squared - 4pq and never solve for p and q separately."
+  },
+  {
+   "id": "focal-distances-on-a-hyperbola",
+   "name": "Focal distances of a point on a hyperbola",
+   "approach_note": "The focal distances are $|e\\,c - a|$ and $e\\,c + a$, with $c$ the coordinate along the transverse axis; their **difference is $2a$**, which is the check to run at the end. Identify the orientation first: a hyperbola sharing an ellipse's foci has its transverse axis along the ellipse's major axis, so a vertical ellipse forces the $y^2/a^2 - x^2/b^2$ form. Then $ae$ is the known focal distance from the centre, $e$ is given, and $b^2 = a^2(e^2-1)$ follows."
   }
  ],
  "mat.conics.locus-and-linked-conics": [
@@ -1442,6 +1452,11 @@
    "id": "match-two-conics",
    "name": "One conic's data defines the other",
    "approach_note": "Two conics appear and a feature of one — its latus rectum, eccentricity or axis — is declared equal to a feature of the other. Write both features in their own letters, set them equal, and solve. Expect a quadratic in the eccentricity, and remember e < 1 for an ellipse and e > 1 for a hyperbola when choosing the root."
+  },
+  {
+   "id": "common-tangent-to-two-curves",
+   "name": "Common tangent to two curves",
+   "approach_note": "Write the tangent in the slope form of the *harder* curve and impose the easier curve's condition on it. For $y^2 = 4ax$ that is $y = mx + a/m$; for a circle of radius $R$ about the origin the condition is simply that the distance from the centre equals $R$, which gives a quadratic in $m^2$. Keep only $m^2 > 0$, take both signs of $m$, and intersect the resulting pair — by symmetry the meeting point lies on the axis, so one coordinate is zero."
   }
  ],
  "mat.conics.parabola": [
@@ -1449,6 +1464,16 @@
    "id": "parametric-points-and-focal-chords",
    "name": "Use the parametric point, and t1 t2 = -1 for a focal chord",
    "approach_note": "Write every point on y squared = 4ax as (at squared, 2at). Slopes, chord lengths and areas all become polynomials in the parameters, and the one fact worth memorising is that a chord through the focus has t1 t2 = -1 — which hands you the second endpoint for free once you have the first."
+  },
+  {
+   "id": "normal-through-a-given-point",
+   "name": "Normal through a given point",
+   "approach_note": "Work in the parameter. For $y^2 = 4ax$ the point is $(at^2, 2at)$ and the normal there is $y = -tx + 2at + at^3$; substituting the given point turns the geometry into a cubic in $t$. Test the small integers first — these cubics are built to have one obvious root, and the quadratic left behind usually has a negative discriminant, so the real $t$ is unique. Once $t$ is known, the tangent $ty = x + at^2$ and the directrix $x = -a$ are both one line each."
+  },
+  {
+   "id": "circle-touching-a-parabola",
+   "name": "Circle touching a parabola",
+   "approach_note": "\"Touches\" is two conditions: the circle passes through the point, and the two curves share a tangent there. The second is handled most cheaply by putting the **centre on the normal** to the parabola at that point, which also makes the radius the distance from the centre to the point. A circle that touches the $x$-axis at $(a,0)$ has its centre at $(a, k)$ with $|k| = r$, so one unknown is already eliminated; equate the two expressions for $r$, solve, and use the sign condition given for $a$ to pick between the two circles that always come out."
   }
  ],
  "mat.definite-integration.area-under-curves": [
