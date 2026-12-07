@@ -1893,22 +1893,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.nomenclature-and-priority",
+   "pattern_id": "number-a-ring-from-the-principal-group",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "What is the correct IUPAC name of",
+   "options": [
+    "1-Ethyl-3-hydroxycyclopent-2-ene",
+    "4-Ethyl-1-hydroxycyclopent-2-ene",
+    "4-Ethylcyclopent-2-en-1-ol",
+    "1-Ethylcyclopent-2-en-3-ol"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "4-Ethylcyclopent-2-en-1-ol"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Set the parent and the principal group.**\n\nThe ring has five carbons and one $\\mathrm{C=C}$, so the parent is cyclopentene. The only characteristic group is the hydroxyl, so it is the principal group: it takes the suffix **-ol**, and it must sit on **C1**.\n\n**Number round the ring.**\n\nFrom the carbon bearing $\\mathrm{OH}$ there are two directions. Going towards the double bond first:\n\n- C1 — carries $\\mathrm{OH}$\n- C2 and C3 — the two carbons of the double bond, so the unsaturation is **cyclopent-2-ene**\n- C4 — carries the ethyl group\n- C5 — the remaining $\\mathrm{CH_2}$\n\nThe other direction would put the double bond at C3-C4 and the ethyl at C3, a higher set of locants. So the first numbering wins.\n\n**Assemble the name.**\n\nSubstituent prefix, then parent with the unsaturation, then the suffix with its locant:\n\n$$\\textbf{4-Ethylcyclopent-2-en-1-ol},$$\n\noption (3).\n\n**Why the others are wrong.**\n\n- (1) and (2) write the alcohol as a **hydroxy prefix** on a parent whose name then has no suffix at all. When $\\mathrm{OH}$ is the only characteristic group it must be the suffix.\n- (4) numbers so that the ethyl carbon is C1, which is only allowed when no characteristic group needs C1.\n\n*The fixed rule here:* the principal characteristic group gets C1 outright on a ring; lowest locants for the double bond and the substituents are decided afterwards, and only between the two directions that remain.",
+   "svg": "<svg viewBox=\"0 0 215 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"4-ethylcyclopent-2-en-1-ol\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>4-ethylcyclopent-2-en-1-ol</title><line x1=\"80\" y1=\"48\" x2=\"120\" y2=\"25\"/><line x1=\"120\" y1=\"25\" x2=\"150\" y2=\"55\"/><line x1=\"150\" y1=\"55\" x2=\"138\" y2=\"98\"/><line x1=\"138\" y1=\"96.4\" x2=\"92\" y2=\"96.4\"/><line x1=\"92\" y1=\"99.6\" x2=\"138\" y2=\"99.6\"/><line x1=\"92\" y1=\"98\" x2=\"80\" y2=\"48\"/><line x1=\"80\" y1=\"48\" x2=\"48\" y2=\"30\"/><line x1=\"48\" y1=\"30\" x2=\"18\" y2=\"50\"/><line x1=\"150\" y1=\"55\" x2=\"174\" y2=\"55\"/><text x=\"180\" y=\"55\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q64",
@@ -1922,22 +1927,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.reactive-intermediates",
+   "pattern_id": "identify-the-intermediate-from-its-electron-count",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the LIST-I with LIST-II\n\n| | LIST-I | | LIST-II |\n| --- | --- | --- | --- |\n| A. | Carbocation | I. | Species that can supply a pair of electrons. |\n| B. | C-Free radical | II. | Species that can receive a pair of electrons. |\n| C. | Nucleophile | III. | $sp^2$ hybridized carbon with empty p-orbital. |\n| D. | Electrophile | IV. | $sp^2/sp^3$ hybridized carbon with one unpaired electron. |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-II, B-III, C-I, D-IV",
+    "A-IV, B-II, C-III, D-I",
+    "A-III, B-IV, C-I, D-II"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "A-III, B-IV, C-I, D-II"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Sort the two lists by what kind of description they are.**\n\nLIST-II mixes two different things: I and II describe **what a species does with a pair of electrons**, while III and IV describe **structure at carbon**. LIST-I mixes them the same way — carbocation and free radical are structures, nucleophile and electrophile are roles — so each kind must match its own kind.\n\n**A. Carbocation $\\to$ III.**\n\nSix electrons at carbon, three $\\sigma$ bonds, trigonal planar: $sp^2$ with an **empty $p$ orbital**. That empty orbital is the whole of its chemistry.\n\n**B. Carbon free radical $\\to$ IV.**\n\nSeven electrons, one of them unpaired. Most carbon radicals are $sp^2$ and nearly planar, but some (bridgehead or heavily substituted ones) are pyramidal and closer to $sp^3$ — which is why LIST-II writes \"$sp^2/sp^3$\".\n\n**C. Nucleophile $\\to$ I.**\n\nA nucleophile *supplies* the electron pair that forms the new bond. It is electron-rich: a lone pair, a $\\pi$ bond, or a negative charge.\n\n**D. Electrophile $\\to$ II.**\n\nAn electrophile *receives* that pair. It is electron-poor — a carbocation is one, which is the link between the two halves of the table.\n\n**So A-III, B-IV, C-I, D-II — option (4).**\n\n*Where the marks go:* option (1) is identical except that C and D are swapped, which is the single mistake the question is built around. Fix the wording in your head once — nucleophile **gives**, electrophile **takes** — and the match is immediate.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q65",

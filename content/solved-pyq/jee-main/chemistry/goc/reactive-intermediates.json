@@ -1,0 +1,99 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.goc",
+ "chapterSlug": "goc",
+ "chapterFullSlug": "che-goc",
+ "chapterName": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.goc.reactive-intermediates",
+ "subtopicSlug": "reactive-intermediates",
+ "subtopicName": "Reactive intermediates and reagent types",
+ "patterns": [
+  {
+   "id": "identify-the-intermediate-from-its-electron-count",
+   "name": "Name the intermediate from its electron count and hybridisation",
+   "approach_note": "Count the electrons at carbon. Six (a sextet) with an empty $p$ orbital and $sp^2$ geometry is a **carbocation**, and it must be an electrophile. Seven, one of them unpaired, is a **free radical**. Eight with a lone pair is a **carbanion**, a nucleophile. Keep the two pairs of words apart: nucleophile/electrophile describe what a species *does with a pair of electrons*, carbanion/carbocation describe what it *is*.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2025,
+  2024
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q64",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.reactive-intermediates",
+   "pattern_id": "identify-the-intermediate-from-its-electron-count",
+   "format": "single",
+   "question": "Match the LIST-I with LIST-II\n\n| | LIST-I | | LIST-II |\n| --- | --- | --- | --- |\n| A. | Carbocation | I. | Species that can supply a pair of electrons. |\n| B. | C-Free radical | II. | Species that can receive a pair of electrons. |\n| C. | Nucleophile | III. | $sp^2$ hybridized carbon with empty p-orbital. |\n| D. | Electrophile | IV. | $sp^2/sp^3$ hybridized carbon with one unpaired electron. |\n\nChoose the **correct** answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-II, B-III, C-I, D-IV",
+    "A-IV, B-II, C-III, D-I",
+    "A-III, B-IV, C-I, D-II"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A-III, B-IV, C-I, D-II"
+   },
+   "answer_source": "official",
+   "solution": "**Sort the two lists by what kind of description they are.**\n\nLIST-II mixes two different things: I and II describe **what a species does with a pair of electrons**, while III and IV describe **structure at carbon**. LIST-I mixes them the same way — carbocation and free radical are structures, nucleophile and electrophile are roles — so each kind must match its own kind.\n\n**A. Carbocation $\\to$ III.**\n\nSix electrons at carbon, three $\\sigma$ bonds, trigonal planar: $sp^2$ with an **empty $p$ orbital**. That empty orbital is the whole of its chemistry.\n\n**B. Carbon free radical $\\to$ IV.**\n\nSeven electrons, one of them unpaired. Most carbon radicals are $sp^2$ and nearly planar, but some (bridgehead or heavily substituted ones) are pyramidal and closer to $sp^3$ — which is why LIST-II writes \"$sp^2/sp^3$\".\n\n**C. Nucleophile $\\to$ I.**\n\nA nucleophile *supplies* the electron pair that forms the new bond. It is electron-rich: a lone pair, a $\\pi$ bond, or a negative charge.\n\n**D. Electrophile $\\to$ II.**\n\nAn electrophile *receives* that pair. It is electron-poor — a carbocation is one, which is the link between the two halves of the table.\n\n**So A-III, B-IV, C-I, D-II — option (4).**\n\n*Where the marks go:* option (1) is identical except that C and D are swapped, which is the single mistake the question is built around. Fix the wording in your head once — nucleophile **gives**, electrophile **takes** — and the match is immediate.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q74",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.reactive-intermediates",
+   "pattern_id": "identify-the-intermediate-from-its-electron-count",
+   "format": "single",
+   "question": "A species having carbon with sextet of electrons and can act as electrophile is called",
+   "options": [
+    "pentavalent carbon",
+    "carbon free radical",
+    "carbanion",
+    "carbocation"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "carbocation"
+   },
+   "answer_source": "official",
+   "solution": "**Read the two clues.**\n\n*\"Sextet of electrons\"* — the carbon has only six electrons in its valence shell instead of eight. It is therefore three-coordinate, $sp^2$ hybridised and trigonal planar, with an **empty $p$ orbital** perpendicular to that plane.\n\n*\"Can act as electrophile\"* — it is electron-deficient and accepts a pair of electrons.\n\n**Match against each option.**\n\n| Species | Electrons at carbon | Behaviour |\n| --- | ---: | --- |\n| Carbanion | 8 (one lone pair) | **nucleophile** - supplies a pair |\n| Carbon free radical | 7 (one unpaired) | neither; it reacts with other radicals |\n| Carbocation | **6** | **electrophile** - accepts a pair |\n| Pentavalent carbon | not a real species | carbon cannot exceed four bonds |\n\nOnly the carbocation has six electrons at carbon and the electrophilic character that goes with the vacancy, so the answer is option (4), the **carbocation**.\n\n*The arithmetic behind the sextet:* in $\\mathrm{CH_3^{+}}$ the carbon shares three bonding pairs and keeps nothing else, so $3\\times 2 = 6$ electrons. One more electron gives the radical, two more the carbanion with its complete octet — and the reactivity flips from electrophilic to nucleophilic across those two steps.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

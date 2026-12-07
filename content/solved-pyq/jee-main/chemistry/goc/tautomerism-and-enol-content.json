@@ -1,0 +1,71 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.goc",
+ "chapterSlug": "goc",
+ "chapterFullSlug": "che-goc",
+ "chapterName": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.goc.tautomerism-and-enol-content",
+ "subtopicSlug": "tautomerism-and-enol-content",
+ "subtopicName": "Tautomerism and enol content",
+ "patterns": [
+  {
+   "id": "enol-content-from-conjugation-and-aromaticity",
+   "name": "Enol content: conjugation, hydrogen bonding, aromaticity",
+   "approach_note": "Enol content rises when the enol form gains something the keto form lacks. In order of strength: an **aromatic** enol (the biggest effect by far), conjugation of the $\\mathrm{C=C}$ with a second carbonyl, and an intramolecular hydrogen bond closing a six-membered ring. A 1,3-dicarbonyl scores on the last two; a 1,3,5-tricarbonyl ring enolises all the way to a benzene ring and wins outright.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q76",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 76,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.tautomerism-and-enol-content",
+   "pattern_id": "enol-content-from-conjugation-and-aromaticity",
+   "format": "single",
+   "question": "Which will have the highest enol content ?",
+   "options": [
+    "cyclohexane-1,2-dione",
+    "cyclohexane-1,3-dione",
+    "cyclohexane-1,3,5-trione",
+    "cyclohexane-1,4-dione"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "cyclohexane-1,3,5-trione"
+   },
+   "answer_source": "official",
+   "solution": "The four choices are cyclohexane-1,2-dione, cyclohexane-1,3-dione, cyclohexane-1,3,5-trione and cyclohexane-1,4-dione. Enol content is decided by how much the **enol** form gains, so look at what each enol would be.\n\n**(D) cyclohexane-1,4-dione.** The two carbonyls are as far apart as the ring allows. Its enol is an ordinary isolated $\\mathrm{C=C\\!-\\!OH}$ with no conjugation to the other carbonyl and no hydrogen bond available. Lowest enol content of the four.\n\n**(A) cyclohexane-1,2-dione.** Adjacent carbonyls. The enol does conjugate with the neighbouring $\\mathrm{C=O}$, but the hydroxyl and that carbonyl are forced into a strained five-membered hydrogen-bonded arrangement, so the gain is modest.\n\n**(B) cyclohexane-1,3-dione.** The classic $\\beta$-diketone. Enolising the carbon between the two carbonyls gives a conjugated $\\mathrm{O{=}C\\!-\\!C{=}C\\!-\\!OH}$ system **and** an intramolecular hydrogen bond closing a stable six-membered ring. High enol content.\n\n**(C) cyclohexane-1,3,5-trione.** Enolising all three carbonyls turns the ring into\n\n$$\\text{1,3,5-trihydroxybenzene (phloroglucinol)} - \\text{an \\textbf{aromatic} ring.}$$\n\nThe enol gains the full aromatic stabilisation of a benzene ring, which dwarfs conjugation and hydrogen bonding together. In practice this compound exists almost entirely as phloroglucinol.\n\n**So the order is $\\mathrm{D} < \\mathrm{A} < \\mathrm{B} < \\mathrm{C}$, and the answer is option (C).**\n\n*The rule to carry away:* whenever enolisation would produce an aromatic ring, that tautomer wins, however many keto groups have to move. The same reasoning is why cyclohexa-2,4-dien-1-one exists as phenol.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source paper the four options are given only as skeletal structures, with no names. The structures have been redrawn here from the ring and carbonyl positions, and each is also named so that the option can be read without the figure.",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,2-dione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,2-dione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"92.24\" y1=\"46.39\" x2=\"103.51\" y2=\"39.89\"/><line x1=\"101.91\" y1=\"37.11\" x2=\"90.64\" y2=\"43.61\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"110.5\" y=\"34\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,3-dione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,3-dione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"90.64\" y1=\"80.39\" x2=\"101.91\" y2=\"86.89\"/><line x1=\"103.51\" y1=\"84.11\" x2=\"92.24\" y2=\"77.61\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"110.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,3,5-trione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,3,5-trione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"90.64\" y1=\"80.39\" x2=\"101.91\" y2=\"86.89\"/><line x1=\"103.51\" y1=\"84.11\" x2=\"92.24\" y2=\"77.61\"/><line x1=\"31.76\" y1=\"77.61\" x2=\"20.49\" y2=\"84.11\"/><line x1=\"22.09\" y1=\"86.89\" x2=\"33.36\" y2=\"80.39\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"110.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"13.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,4-dione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,4-dione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"60.4\" y1=\"96\" x2=\"60.4\" y2=\"109\"/><line x1=\"63.6\" y1=\"109\" x2=\"63.6\" y2=\"96\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"62\" y=\"118\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>"
+   ]
+  }
+ ]
+}

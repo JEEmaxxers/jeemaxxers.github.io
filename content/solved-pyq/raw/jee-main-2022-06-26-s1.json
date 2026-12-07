@@ -2203,22 +2203,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.reaction-types-and-mechanisms",
+   "pattern_id": "homolysis-of-a-peroxide-gives-radicals",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$$(\\mathrm{C_7H_5O_2})_2 \\;\\xrightarrow{\\;h\\nu\\;}\\; [\\mathrm{X}] \\;\\longrightarrow\\; 2\\,\\mathrm{\\dot{C}_6H_5} + 2\\,\\mathrm{CO_2}$$\n\nConsider the above reaction and identify the intermidiate 'X'",
+   "options": [
+    "$\\mathrm{C_6H_5-\\overset{+}{C}=O}$",
+    "$\\mathrm{C_6H_5-C(=O)-O^{-}}$",
+    "$\\mathrm{C_6H_5-C(=O)-\\ddot{O}\\,{:}}$",
+    "$\\mathrm{C_6H_5-C(=O)-\\ddot{O}\\,{\\cdot}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\mathrm{C_6H_5-C(=O)-\\ddot{O}\\,{\\cdot}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the starting material.**\n\n$\\mathrm{C_7H_5O_2}$ is the benzoyloxy group $\\mathrm{C_6H_5COO}$, so $(\\mathrm{C_7H_5O_2})_2$ is **benzoyl peroxide**, $\\mathrm{C_6H_5\\text{-}CO\\text{-}O\\text{-}O\\text{-}CO\\text{-}C_6H_5}$.\n\n**What light does to a peroxide.**\n\nThe $\\mathrm{O\\!-\\!O}$ single bond is the weakest in the molecule (about $150\\ \\mathrm{kJ\\,mol^{-1}}$), and $h\\nu$ breaks it **homolytically** — one electron to each oxygen. No ions are formed:\n\n$$\\mathrm{(C_6H_5COO)_2} \\;\\xrightarrow{\\;h\\nu\\;}\\; 2\\,\\mathrm{C_6H_5\\text{-}C(\\!=\\!O)\\text{-}\\dot{O}}.$$\n\nThat benzoyloxy radical is $[\\mathrm{X}]$.\n\n**Confirm it from the products.**\n\nThe next step is decarboxylation: the $\\mathrm{C\\!-\\!C}$ bond breaks, releasing a very stable molecule and leaving a phenyl radical,\n\n$$\\mathrm{C_6H_5\\text{-}COO\\cdot} \\;\\longrightarrow\\; \\mathrm{\\dot{C}_6H_5} + \\mathrm{CO_2},$$\n\nwhich is exactly the $2\\,\\mathrm{\\dot{C}_6H_5} + 2\\,\\mathrm{CO_2}$ the question writes. Only a species containing both the phenyl group **and** the two oxygens that become $\\mathrm{CO_2}$ can do this.\n\n**So $[\\mathrm{X}]$ is the benzoyloxy radical — option (D).**\n\n**Why the others fail.**\n\n- (A) $\\mathrm{C_6H_5\\overset{+}{C}{=}O}$, the benzoyl cation, has lost an oxygen; it cannot give $\\mathrm{CO_2}$, and homolysis does not make ions.\n- (B) the benzoate **anion** and (C) the same closed-shell species have no unpaired electron, so they cannot come from homolysis and cannot give a phenyl radical.\n\n*The one word that settles it:* the product is written $\\mathrm{\\dot{C}_6H_5}$, with a dot. Radicals come from radicals, so the intermediate must carry an unpaired electron too.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The four options are drawn as structures in the source paper and are transcribed here in condensed form. Options (C) and (D) differ only in the electrons shown on the terminal oxygen: (C) carries a complete set of lone pairs, (D) carries two lone pairs and one unpaired electron - that single dot is what makes (D) the radical."
   },
   {
    "id": "jee-main-2022-06-26-s1-q75",
@@ -2261,22 +2266,33 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.tautomerism-and-enol-content",
+   "pattern_id": "enol-content-from-conjugation-and-aromaticity",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which will have the highest enol content ?",
+   "options": [
+    "cyclohexane-1,2-dione",
+    "cyclohexane-1,3-dione",
+    "cyclohexane-1,3,5-trione",
+    "cyclohexane-1,4-dione"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "cyclohexane-1,3,5-trione"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The four choices are cyclohexane-1,2-dione, cyclohexane-1,3-dione, cyclohexane-1,3,5-trione and cyclohexane-1,4-dione. Enol content is decided by how much the **enol** form gains, so look at what each enol would be.\n\n**(D) cyclohexane-1,4-dione.** The two carbonyls are as far apart as the ring allows. Its enol is an ordinary isolated $\\mathrm{C=C\\!-\\!OH}$ with no conjugation to the other carbonyl and no hydrogen bond available. Lowest enol content of the four.\n\n**(A) cyclohexane-1,2-dione.** Adjacent carbonyls. The enol does conjugate with the neighbouring $\\mathrm{C=O}$, but the hydroxyl and that carbonyl are forced into a strained five-membered hydrogen-bonded arrangement, so the gain is modest.\n\n**(B) cyclohexane-1,3-dione.** The classic $\\beta$-diketone. Enolising the carbon between the two carbonyls gives a conjugated $\\mathrm{O{=}C\\!-\\!C{=}C\\!-\\!OH}$ system **and** an intramolecular hydrogen bond closing a stable six-membered ring. High enol content.\n\n**(C) cyclohexane-1,3,5-trione.** Enolising all three carbonyls turns the ring into\n\n$$\\text{1,3,5-trihydroxybenzene (phloroglucinol)} - \\text{an \\textbf{aromatic} ring.}$$\n\nThe enol gains the full aromatic stabilisation of a benzene ring, which dwarfs conjugation and hydrogen bonding together. In practice this compound exists almost entirely as phloroglucinol.\n\n**So the order is $\\mathrm{D} < \\mathrm{A} < \\mathrm{B} < \\mathrm{C}$, and the answer is option (C).**\n\n*The rule to carry away:* whenever enolisation would produce an aromatic ring, that tautomer wins, however many keto groups have to move. The same reasoning is why cyclohexa-2,4-dien-1-one exists as phenol.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "In the source paper the four options are given only as skeletal structures, with no names. The structures have been redrawn here from the ring and carbonyl positions, and each is also named so that the option can be read without the figure.",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,2-dione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,2-dione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"92.24\" y1=\"46.39\" x2=\"103.51\" y2=\"39.89\"/><line x1=\"101.91\" y1=\"37.11\" x2=\"90.64\" y2=\"43.61\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"110.5\" y=\"34\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,3-dione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,3-dione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"90.64\" y1=\"80.39\" x2=\"101.91\" y2=\"86.89\"/><line x1=\"103.51\" y1=\"84.11\" x2=\"92.24\" y2=\"77.61\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"110.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,3,5-trione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,3,5-trione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"90.64\" y1=\"80.39\" x2=\"101.91\" y2=\"86.89\"/><line x1=\"103.51\" y1=\"84.11\" x2=\"92.24\" y2=\"77.61\"/><line x1=\"31.76\" y1=\"77.61\" x2=\"20.49\" y2=\"84.11\"/><line x1=\"22.09\" y1=\"86.89\" x2=\"33.36\" y2=\"80.39\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"110.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"13.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 124 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclohexane-1,4-dione\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclohexane-1,4-dione</title><line x1=\"62\" y1=\"28\" x2=\"91.44\" y2=\"45\"/><line x1=\"91.44\" y1=\"45\" x2=\"91.44\" y2=\"79\"/><line x1=\"91.44\" y1=\"79\" x2=\"62\" y2=\"96\"/><line x1=\"62\" y1=\"96\" x2=\"32.56\" y2=\"79\"/><line x1=\"32.56\" y1=\"79\" x2=\"32.56\" y2=\"45\"/><line x1=\"32.56\" y1=\"45\" x2=\"62\" y2=\"28\"/><line x1=\"63.6\" y1=\"28\" x2=\"63.6\" y2=\"15\"/><line x1=\"60.4\" y1=\"15\" x2=\"60.4\" y2=\"28\"/><line x1=\"60.4\" y1=\"96\" x2=\"60.4\" y2=\"109\"/><line x1=\"63.6\" y1=\"109\" x2=\"63.6\" y2=\"96\"/><text x=\"62\" y=\"6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"62\" y=\"118\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>"
+   ]
   },
   {
    "id": "jee-main-2022-06-26-s1-q77",
@@ -2290,22 +2306,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.electronic-effects",
+   "pattern_id": "stabilising-a-charge-by-r-effect",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Among the following structures, which will show the most stable enamine formation? (Where Me is -CH3)",
+   "options": [
+    "enamine A",
+    "enamine B",
+    "enamine C",
+    "enamine D"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "enamine C"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - the four options are stereochemically drawn enamines of a piperidine-2-carboxylic acid, differing only in where the methyl and methoxy groups sit on the C=C and in the geometry about that double bond. We could not redraw them faithfully enough for the distinction to survive, and we could not derive the answer from the chemistry with confidence. Published only once a source clear enough to redraw from is available."
   },
   {
    "id": "jee-main-2022-06-26-s1-q78",

@@ -508,6 +508,11 @@
    "id": "structure-from-formula-and-carbon-count",
    "name": "Naming an isomer from molar mass and carbon types",
    "approach_note": "Turn the molar mass into a molecular formula first, which usually removes one or two options outright. Then count primary, secondary and tertiary carbons in each surviving isomer and pick the one that matches."
+  },
+  {
+   "id": "number-a-ring-from-the-principal-group",
+   "name": "Numbering a ring: principal group first, then lowest locants",
+   "approach_note": "The carbon bearing the principal characteristic group is **C1**, always — it is not a tie to be broken later. Then choose the direction round the ring that gives the lowest locants to the remaining features, unsaturation before substituents. Name the compound with the group as a **suffix**; writing it as a \"hydroxy\" prefix on a parent that has no other suffix is wrong."
   }
  ],
  "che.goc.reaction-types-and-mechanisms": [
@@ -520,6 +525,25 @@
    "id": "spotting-a-rearrangement",
    "name": "Spotting a rearrangement in the product",
    "approach_note": "Draw the first carbocation the reagents can give, then compare its skeleton with the product's. If the product's carbon framework or the position of the charge has moved, a hydride or alkyl shift happened; if the first cation is already tertiary and the skeleton is unchanged, it did not."
+  },
+  {
+   "id": "homolysis-of-a-peroxide-gives-radicals",
+   "name": "Photolysis of a peroxide: homolysis then decarboxylation",
+   "approach_note": "Light or heat breaks the weak $\\mathrm{O\\!-\\!O}$ bond of a peroxide **homolytically**, so each fragment keeps one electron and the first intermediates are radicals, never ions. An acyloxy radical $\\mathrm{RCOO\\cdot}$ then loses $\\mathrm{CO_2}$ to give $\\mathrm{R\\cdot}$. Read the products: if $\\mathrm{CO_2}$ and a carbon radical come out, the step before them was the acyloxy radical."
+  }
+ ],
+ "che.goc.reactive-intermediates": [
+  {
+   "id": "identify-the-intermediate-from-its-electron-count",
+   "name": "Name the intermediate from its electron count and hybridisation",
+   "approach_note": "Count the electrons at carbon. Six (a sextet) with an empty $p$ orbital and $sp^2$ geometry is a **carbocation**, and it must be an electrophile. Seven, one of them unpaired, is a **free radical**. Eight with a lone pair is a **carbanion**, a nucleophile. Keep the two pairs of words apart: nucleophile/electrophile describe what a species *does with a pair of electrons*, carbanion/carbocation describe what it *is*."
+  }
+ ],
+ "che.goc.tautomerism-and-enol-content": [
+  {
+   "id": "enol-content-from-conjugation-and-aromaticity",
+   "name": "Enol content: conjugation, hydrogen bonding, aromaticity",
+   "approach_note": "Enol content rises when the enol form gains something the keto form lacks. In order of strength: an **aromatic** enol (the biggest effect by far), conjugation of the $\\mathrm{C=C}$ with a second carbonyl, and an intramolecular hydrogen bond closing a six-membered ring. A 1,3-dicarbonyl scores on the last two; a 1,3,5-tricarbonyl ring enolises all the way to a benzene ring and wins outright."
   }
  ],
  "che.haloalkanes.physical-properties": [

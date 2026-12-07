@@ -24,15 +24,22 @@
    "name": "Spotting a rearrangement in the product",
    "approach_note": "Draw the first carbocation the reagents can give, then compare its skeleton with the product's. If the product's carbon framework or the position of the charge has moved, a hydride or alkyl shift happened; if the first cation is already tertiary and the skeleton is unchanged, it did not.",
    "count": 1
+  },
+  {
+   "id": "homolysis-of-a-peroxide-gives-radicals",
+   "name": "Photolysis of a peroxide: homolysis then decarboxylation",
+   "approach_note": "Light or heat breaks the weak $\\mathrm{O\\!-\\!O}$ bond of a peroxide **homolytically**, so each fragment keeps one electron and the first intermediates are radicals, never ions. An acyloxy radical $\\mathrm{RCOO\\cdot}$ then loses $\\mathrm{CO_2}$ to give $\\mathrm{R\\cdot}$. Read the products: if $\\mathrm{CO_2}$ and a carbon radical come out, the step before them was the acyloxy radical.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q56",
@@ -99,6 +106,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q74",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.goc",
+   "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
+   "subtopic": "che.goc.reaction-types-and-mechanisms",
+   "pattern_id": "homolysis-of-a-peroxide-gives-radicals",
+   "format": "single",
+   "question": "$$(\\mathrm{C_7H_5O_2})_2 \\;\\xrightarrow{\\;h\\nu\\;}\\; [\\mathrm{X}] \\;\\longrightarrow\\; 2\\,\\mathrm{\\dot{C}_6H_5} + 2\\,\\mathrm{CO_2}$$\n\nConsider the above reaction and identify the intermidiate 'X'",
+   "options": [
+    "$\\mathrm{C_6H_5-\\overset{+}{C}=O}$",
+    "$\\mathrm{C_6H_5-C(=O)-O^{-}}$",
+    "$\\mathrm{C_6H_5-C(=O)-\\ddot{O}\\,{:}}$",
+    "$\\mathrm{C_6H_5-C(=O)-\\ddot{O}\\,{\\cdot}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\mathrm{C_6H_5-C(=O)-\\ddot{O}\\,{\\cdot}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the starting material.**\n\n$\\mathrm{C_7H_5O_2}$ is the benzoyloxy group $\\mathrm{C_6H_5COO}$, so $(\\mathrm{C_7H_5O_2})_2$ is **benzoyl peroxide**, $\\mathrm{C_6H_5\\text{-}CO\\text{-}O\\text{-}O\\text{-}CO\\text{-}C_6H_5}$.\n\n**What light does to a peroxide.**\n\nThe $\\mathrm{O\\!-\\!O}$ single bond is the weakest in the molecule (about $150\\ \\mathrm{kJ\\,mol^{-1}}$), and $h\\nu$ breaks it **homolytically** — one electron to each oxygen. No ions are formed:\n\n$$\\mathrm{(C_6H_5COO)_2} \\;\\xrightarrow{\\;h\\nu\\;}\\; 2\\,\\mathrm{C_6H_5\\text{-}C(\\!=\\!O)\\text{-}\\dot{O}}.$$\n\nThat benzoyloxy radical is $[\\mathrm{X}]$.\n\n**Confirm it from the products.**\n\nThe next step is decarboxylation: the $\\mathrm{C\\!-\\!C}$ bond breaks, releasing a very stable molecule and leaving a phenyl radical,\n\n$$\\mathrm{C_6H_5\\text{-}COO\\cdot} \\;\\longrightarrow\\; \\mathrm{\\dot{C}_6H_5} + \\mathrm{CO_2},$$\n\nwhich is exactly the $2\\,\\mathrm{\\dot{C}_6H_5} + 2\\,\\mathrm{CO_2}$ the question writes. Only a species containing both the phenyl group **and** the two oxygens that become $\\mathrm{CO_2}$ can do this.\n\n**So $[\\mathrm{X}]$ is the benzoyloxy radical — option (D).**\n\n**Why the others fail.**\n\n- (A) $\\mathrm{C_6H_5\\overset{+}{C}{=}O}$, the benzoyl cation, has lost an oxygen; it cannot give $\\mathrm{CO_2}$, and homolysis does not make ions.\n- (B) the benzoate **anion** and (C) the same closed-shell species have no unpaired electron, so they cannot come from homolysis and cannot give a phenyl radical.\n\n*The one word that settles it:* the product is written $\\mathrm{\\dot{C}_6H_5}$, with a dot. Radicals come from radicals, so the intermediate must carry an unpaired electron too.",
+   "svg": null,
+   "status": "published",
+   "notes": "The four options are drawn as structures in the source paper and are transcribed here in condensed form. Options (C) and (D) differ only in the electrons shown on the terminal oxygen: (C) carries a complete set of lone pairs, (D) carries two lone pairs and one unpaired electron - that single dot is what makes (D) the radical."
   }
  ]
 }

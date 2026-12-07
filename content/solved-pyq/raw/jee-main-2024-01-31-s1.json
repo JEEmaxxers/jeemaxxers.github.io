@@ -2219,22 +2219,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.reactive-intermediates",
+   "pattern_id": "identify-the-intermediate-from-its-electron-count",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A species having carbon with sextet of electrons and can act as electrophile is called",
+   "options": [
+    "pentavalent carbon",
+    "carbon free radical",
+    "carbanion",
+    "carbocation"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "carbocation"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the two clues.**\n\n*\"Sextet of electrons\"* — the carbon has only six electrons in its valence shell instead of eight. It is therefore three-coordinate, $sp^2$ hybridised and trigonal planar, with an **empty $p$ orbital** perpendicular to that plane.\n\n*\"Can act as electrophile\"* — it is electron-deficient and accepts a pair of electrons.\n\n**Match against each option.**\n\n| Species | Electrons at carbon | Behaviour |\n| --- | ---: | --- |\n| Carbanion | 8 (one lone pair) | **nucleophile** - supplies a pair |\n| Carbon free radical | 7 (one unpaired) | neither; it reacts with other radicals |\n| Carbocation | **6** | **electrophile** - accepts a pair |\n| Pentavalent carbon | not a real species | carbon cannot exceed four bonds |\n\nOnly the carbocation has six electrons at carbon and the electrophilic character that goes with the vacancy, so the answer is option (4), the **carbocation**.\n\n*The arithmetic behind the sextet:* in $\\mathrm{CH_3^{+}}$ the carbon shares three bonding pairs and keeps nothing else, so $3\\times 2 = 6$ electrons. One more electron gives the radical, two more the carbanion with its complete octet — and the reactivity flips from electrophilic to nucleophilic across those two steps.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q75",
@@ -2248,22 +2253,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.goc.nomenclature-and-priority",
+   "pattern_id": "functional-group-seniority-order",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** IUPAC name of $\\mathrm{HO-CH_2-(CH_2)_3-CH_2-COCH_3}$ is 7-hydroxyheptan-2-one.\n\n**Statement II:** 2-oxoheptan-7-ol is the correct IUPAC name for above compound.\n\nIn the light of the above statements, choose the **most appropriate answer** from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are correct.",
+    "Both Statement I and Statement II are incorrect.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct."
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is correct but Statement II is incorrect."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the chain.**\n\n$$\\mathrm{HO-CH_2-(CH_2)_3-CH_2-CO-CH_3}$$\n\nThat is $1 + 3 + 1$ methylene carbons, then the carbonyl carbon, then a methyl: **seven carbons**, so the parent is heptane.\n\n**Decide which group is senior.**\n\nThe IUPAC seniority order runs\n\n$$\\text{carboxylic acid} > \\text{ester} > \\text{amide} > \\text{aldehyde} > \\textbf{ketone} > \\textbf{alcohol} > \\text{amine},$$\n\nso the **ketone** is the principal characteristic group. It takes the suffix $-one$; the hydroxyl is demoted to the prefix $hydroxy$-.\n\n**Number from the end that gives the ketone the lower locant.**\n\nNumbering from the methyl end puts the carbonyl at C2 and the $\\mathrm{OH}$ at C7; numbering the other way would put the carbonyl at C6. So C2 it is:\n\n$$\\textbf{7-hydroxyheptan-2-one}.$$\n\n**Judge the statements.**\n\n- **Statement I** gives exactly that name. **Correct.**\n- **Statement II** says \"2-oxoheptan-7-ol\". This makes the *alcohol* the suffix and the ketone a mere $oxo$- prefix, inverting the seniority order. **Incorrect.** (A name of that shape is only used when something senior to both — an acid, say — already holds the suffix.)\n\n**So Statement I is correct but Statement II is incorrect — option (3).**\n\n*The trap the question sets:* \"2-oxoheptan-7-ol\" uses legitimate-looking IUPAC pieces and even gets the locants right for its own numbering. What is wrong is not the arithmetic but the choice of which group gets the suffix.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q76",
