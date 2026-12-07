@@ -957,22 +957,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-from-terms-added-together",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A force is represented by $F = ax^2 + bt^{1/2}$ where $x$ = distance and $t$ = time. The dimensions of $\\dfrac{b^2}{a}$ are:",
+   "options": [
+    "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$",
+    "$[\\text{M}\\,\\text{L}^{-1}\\,\\text{T}^{-1}]$",
+    "$[\\text{M}\\,\\text{L}^{2}\\,\\text{T}^{-3}]$",
+    "$[\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}]$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$[\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}]$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Only like quantities may be added.** Both $ax^2$ and $bt^{1/2}$ must therefore have the dimensions of force, $[F] = [\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$, and each constant can be found on its own.\n\n**The constant $a$.**\n\n$$[a] = \\frac{[F]}{[x^2]} = \\frac{\\text{M}\\,\\text{L}\\,\\text{T}^{-2}}{\\text{L}^2} = [\\text{M}\\,\\text{L}^{-1}\\,\\text{T}^{-2}].$$\n\n**The constant $b$.**\n\n$$[b] = \\frac{[F]}{[t^{1/2}]} = \\frac{\\text{M}\\,\\text{L}\\,\\text{T}^{-2}}{\\text{T}^{1/2}} = [\\text{M}\\,\\text{L}\\,\\text{T}^{-5/2}].$$\n\nThe half-power of time is not a problem — it is carried along and disappears when $b$ is squared.\n\n**Assemble the combination asked for.**\n\n$$[b^2] = [\\text{M}^2\\,\\text{L}^2\\,\\text{T}^{-5}],$$\n\n$$\\frac{[b^2]}{[a]} = \\frac{\\text{M}^2\\,\\text{L}^2\\,\\text{T}^{-5}}{\\text{M}\\,\\text{L}^{-1}\\,\\text{T}^{-2}} = [\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}].$$\n\n**Answer: $[\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}]$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q32",
@@ -1533,22 +1538,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.error-propagation",
+   "pattern_id": "fractional-error-from-the-exponents",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the percentage errors in measuring the length and the diameter of a wire are 0.1% each. The percentage error in measuring its resistance will be:",
+   "options": [
+    "0.1%",
+    "0.2%",
+    "0.3%",
+    "0.144%"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "0.3%"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the resistance in terms of what is measured.** For a wire of length $L$ and diameter $d$,\n\n$$R = \\frac{\\rho L}{A} = \\frac{\\rho L}{\\pi d^2/4} = \\frac{4\\rho L}{\\pi d^{2}}.$$\n\nThe resistivity and the numerical factors carry no error, so only $L$ and $d$ matter — and note that $d$ enters **squared**, which is the whole point of the question.\n\n**Apply the rule for products of powers.** Exponents enter by their magnitude, and the contributions add:\n\n$$\\frac{\\Delta R}{R}\\times 100 = 1 \\times \\left(\\frac{\\Delta L}{L}\\times 100\\right) + 2 \\times \\left(\\frac{\\Delta d}{d}\\times 100\\right).$$\n\n**Substitute.**\n\n$$= 0.1 + 2(0.1) = 0.3\\%.$$\n\nThe negative exponent on $d$ makes no difference: a worst-case error estimate adds the contributions, it never lets them cancel. Answering 0.2% comes from forgetting the square on the diameter.\n\n**Answer: 0.3%**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q51",

@@ -941,22 +941,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-inside-a-functional-form",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An expression for a dimensionless quantity $P$ is given by $P = \\dfrac{\\alpha}{\\beta}\\log_e\\!\\left(\\dfrac{kt}{\\beta x}\\right)$; where $\\alpha$ and $\\beta$ are constants, $x$ is distance; $k$ is Boltzmann constant and $t$ is the temperature. Then the dimensions of $\\alpha$ will be:",
+   "options": [
+    "$[\\text{M}^0\\,\\text{L}^{-1}\\,\\text{T}^0]$",
+    "$[\\text{M}\\,\\text{L}^0\\,\\text{T}^{-2}]$",
+    "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$",
+    "$[\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}]$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "There are two dimensionless conditions here, and they must be used in the right order.\n\n**Step 1 — the argument of the logarithm.** A logarithm can only take a dimensionless argument, so\n\n$$\\left[\\frac{kt}{\\beta x}\\right] = [\\text{M}^0\\text{L}^0\\text{T}^0].$$\n\nHere $t$ is the *temperature* (not time), so $kt$ is an energy, $[\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}]$. Therefore\n\n$$[\\beta] = \\frac{[kt]}{[x]} = \\frac{\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}}{\\text{L}} = [\\text{M}\\,\\text{L}\\,\\text{T}^{-2}].$$\n\n**Step 2 — the prefactor.** Since the logarithm is itself a pure number and $P$ is dimensionless, the ratio $\\alpha/\\beta$ must be dimensionless too:\n\n$$[\\alpha] = [\\beta] = [\\text{M}\\,\\text{L}\\,\\text{T}^{-2}].$$\n\nThat is the dimensional formula of force, though nothing in the problem requires $\\alpha$ to *be* a force — only to share its dimensions.\n\n**Answer: $[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q32",

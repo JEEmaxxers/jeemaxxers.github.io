@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 802,
+   "count": 807,
    "years": [
     2026,
     2025,
@@ -16,11 +16,107 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 251,
+     "count": 256,
      "units": [
       {
        "name": "General & Mechanics",
        "chapters": [
+        {
+         "id": "phy.units",
+         "slug": "units",
+         "fullSlug": "phy-units",
+         "name": "Units, Dimensions & Errors",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "phy.units.dimensional-formulae-and-exponents",
+           "slug": "dimensional-formulae-and-exponents",
+           "name": "Dimensional formulae and unknown exponents",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "dimensions-from-a-physical-meaning",
+             "name": "Dimensions read off from what the expression means",
+             "count": 1
+            },
+            {
+             "id": "one-constant-in-terms-of-another",
+             "name": "One constant expressed through another constant",
+             "count": 1
+            },
+            {
+             "id": "constants-inside-a-functional-form",
+             "name": "Constants hidden inside a functional form",
+             "count": 3
+            },
+            {
+             "id": "exponents-from-a-dimensional-equation",
+             "name": "Finding the exponents in a dimensional equation",
+             "count": 1
+            },
+            {
+             "id": "constants-from-terms-added-together",
+             "name": "Constants read off from terms added together",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.units.matching-quantities-to-dimensions",
+           "slug": "matching-quantities-to-dimensions",
+           "name": "Matching quantities to dimensional formulae",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "match-photoelectric-quantities",
+             "name": "Matching photoelectric quantities to dimensions",
+             "count": 1
+            },
+            {
+             "id": "match-physical-constants",
+             "name": "Matching named physical constants to dimensions",
+             "count": 1
+            },
+            {
+             "id": "planck-units-from-h-G-c",
+             "name": "Planck units built from h, G and c",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.units.combinations-and-new-units",
+           "slug": "combinations-and-new-units",
+           "name": "Combinations of quantities and new units",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "which-LCR-combination-has-given-dimensions",
+             "name": "Which combination of L, C and R has the given dimensions",
+             "count": 1
+            },
+            {
+             "id": "distance-in-a-new-length-unit",
+             "name": "A distance expressed in a new unit of length",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.units.error-propagation",
+           "slug": "error-propagation",
+           "name": "Propagation of errors through a formula",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "fractional-error-from-the-exponents",
+             "name": "Fractional error from the exponents",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "phy.elasticity",
          "slug": "elasticity",
@@ -326,84 +422,6 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.units",
-         "slug": "units",
-         "fullSlug": "phy-units",
-         "name": "Units, Dimensions & Errors",
-         "count": 9,
-         "subtopics": [
-          {
-           "id": "phy.units.dimensional-formulae-and-exponents",
-           "slug": "dimensional-formulae-and-exponents",
-           "name": "Dimensional formulae and unknown exponents",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "dimensions-from-a-physical-meaning",
-             "name": "Dimensions read off from what the expression means",
-             "count": 1
-            },
-            {
-             "id": "one-constant-in-terms-of-another",
-             "name": "One constant expressed through another constant",
-             "count": 1
-            },
-            {
-             "id": "constants-inside-a-functional-form",
-             "name": "Constants hidden inside a functional form",
-             "count": 1
-            },
-            {
-             "id": "exponents-from-a-dimensional-equation",
-             "name": "Finding the exponents in a dimensional equation",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.units.matching-quantities-to-dimensions",
-           "slug": "matching-quantities-to-dimensions",
-           "name": "Matching quantities to dimensional formulae",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "match-photoelectric-quantities",
-             "name": "Matching photoelectric quantities to dimensions",
-             "count": 1
-            },
-            {
-             "id": "match-physical-constants",
-             "name": "Matching named physical constants to dimensions",
-             "count": 1
-            },
-            {
-             "id": "planck-units-from-h-G-c",
-             "name": "Planck units built from h, G and c",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.units.combinations-and-new-units",
-           "slug": "combinations-and-new-units",
-           "name": "Combinations of quantities and new units",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "which-LCR-combination-has-given-dimensions",
-             "name": "Which combination of L, C and R has the given dimensions",
-             "count": 1
-            },
-            {
-             "id": "distance-in-a-new-length-unit",
-             "name": "A distance expressed in a new unit of length",
              "count": 1
             }
            ]
@@ -5624,10 +5642,10 @@
   }
  },
  "totals": {
-  "published": 802,
+  "published": 807,
   "held": 15,
-  "notTranscribed": 203,
-  "subtopics": 228,
-  "patterns": 614
+  "notTranscribed": 198,
+  "subtopics": 229,
+  "patterns": 616
  }
 }

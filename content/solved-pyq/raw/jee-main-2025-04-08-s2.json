@@ -797,22 +797,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.units",
    "chapter_name": "Units, Dimensions & Errors",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.units.error-propagation",
+   "pattern_id": "fractional-error-from-the-exponents",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A quantity $Q$ is formulated as $X^{-2}Y^{+3/2}Z^{-2/5}$. $X$, $Y$ and $Z$ are independent parameters which have fractional errors of 0.1, 0.2 and 0.5, respectively in measurement. The maximum fractional error of $Q$ is",
+   "options": [
+    "0.8",
+    "0.1",
+    "0.7",
+    "0.6"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "0.7"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The rule.** For $Q = X^{p}Y^{q}Z^{r}$ the maximum fractional error is\n\n$$\\frac{\\Delta Q}{Q} = |p|\\frac{\\Delta X}{X} + |q|\\frac{\\Delta Y}{Y} + |r|\\frac{\\Delta Z}{Z}.$$\n\nThe exponents enter through their **magnitudes**: a maximum error is the worst case, in which every individual error pushes the result the same way, so the negative powers add just like the positive ones.\n\n**Substitute** $p = -2$, $q = \\tfrac32$, $r = -\\tfrac25$ with the given fractional errors $0.1$, $0.2$, $0.5$:\n\n$$\\frac{\\Delta Q}{Q} = 2(0.1) + \\frac{3}{2}(0.2) + \\frac{2}{5}(0.5)$$\n\n$$= 0.2 + 0.3 + 0.2 = 0.7.$$\n\nWorth noticing: $Z$ is by far the worst-measured parameter, at 0.5, yet its small exponent $\\tfrac25$ reduces its contribution to the same 0.2 as the well-measured $X$. A large exponent matters as much as a sloppy measurement.\n\n**Answer: 0.7**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q27",

@@ -1,0 +1,99 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.units",
+ "chapterSlug": "units",
+ "chapterFullSlug": "phy-units",
+ "chapterName": "Units, Dimensions & Errors",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.units.error-propagation",
+ "subtopicSlug": "error-propagation",
+ "subtopicName": "Propagation of errors through a formula",
+ "patterns": [
+  {
+   "id": "fractional-error-from-the-exponents",
+   "name": "Fractional error from the exponents",
+   "approach_note": "For a quantity built as a product of powers, $Q = X^{p}Y^{q}Z^{r}$, the maximum fractional error is the sum of the fractional errors weighted by the **magnitudes** of the exponents:\n\n$$\\frac{\\Delta Q}{Q} = |p|\\frac{\\Delta X}{X} + |q|\\frac{\\Delta Y}{Y} + |r|\\frac{\\Delta Z}{Z}.$$\n\nTwo things go wrong most often. A negative exponent still *adds* — errors never cancel in a worst-case estimate — and a quantity measured indirectly must first be written in terms of what was actually measured, so a resistance found from a wire's diameter picks up a factor 2 from $d^2$ before anything else happens.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2025,
+  2024
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q26",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.error-propagation",
+   "pattern_id": "fractional-error-from-the-exponents",
+   "format": "single",
+   "question": "A quantity $Q$ is formulated as $X^{-2}Y^{+3/2}Z^{-2/5}$. $X$, $Y$ and $Z$ are independent parameters which have fractional errors of 0.1, 0.2 and 0.5, respectively in measurement. The maximum fractional error of $Q$ is",
+   "options": [
+    "0.8",
+    "0.1",
+    "0.7",
+    "0.6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "0.7"
+   },
+   "answer_source": "official",
+   "solution": "**The rule.** For $Q = X^{p}Y^{q}Z^{r}$ the maximum fractional error is\n\n$$\\frac{\\Delta Q}{Q} = |p|\\frac{\\Delta X}{X} + |q|\\frac{\\Delta Y}{Y} + |r|\\frac{\\Delta Z}{Z}.$$\n\nThe exponents enter through their **magnitudes**: a maximum error is the worst case, in which every individual error pushes the result the same way, so the negative powers add just like the positive ones.\n\n**Substitute** $p = -2$, $q = \\tfrac32$, $r = -\\tfrac25$ with the given fractional errors $0.1$, $0.2$, $0.5$:\n\n$$\\frac{\\Delta Q}{Q} = 2(0.1) + \\frac{3}{2}(0.2) + \\frac{2}{5}(0.5)$$\n\n$$= 0.2 + 0.3 + 0.2 = 0.7.$$\n\nWorth noticing: $Z$ is by far the worst-measured parameter, at 0.5, yet its small exponent $\\tfrac25$ reduces its contribution to the same 0.2 as the well-measured $X$. A large exponent matters as much as a sloppy measurement.\n\n**Answer: 0.7**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q50",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.error-propagation",
+   "pattern_id": "fractional-error-from-the-exponents",
+   "format": "single",
+   "question": "If the percentage errors in measuring the length and the diameter of a wire are 0.1% each. The percentage error in measuring its resistance will be:",
+   "options": [
+    "0.1%",
+    "0.2%",
+    "0.3%",
+    "0.144%"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "0.3%"
+   },
+   "answer_source": "official",
+   "solution": "**Write the resistance in terms of what is measured.** For a wire of length $L$ and diameter $d$,\n\n$$R = \\frac{\\rho L}{A} = \\frac{\\rho L}{\\pi d^2/4} = \\frac{4\\rho L}{\\pi d^{2}}.$$\n\nThe resistivity and the numerical factors carry no error, so only $L$ and $d$ matter — and note that $d$ enters **squared**, which is the whole point of the question.\n\n**Apply the rule for products of powers.** Exponents enter by their magnitude, and the contributions add:\n\n$$\\frac{\\Delta R}{R}\\times 100 = 1 \\times \\left(\\frac{\\Delta L}{L}\\times 100\\right) + 2 \\times \\left(\\frac{\\Delta d}{d}\\times 100\\right).$$\n\n**Substitute.**\n\n$$= 0.1 + 2(0.1) = 0.3\\%.$$\n\nThe negative exponent on $d$ makes no difference: a worst-case error estimate adds the contributions, it never lets them cancel. Answering 0.2% comes from forgetting the square on the diameter.\n\n**Answer: 0.3%**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

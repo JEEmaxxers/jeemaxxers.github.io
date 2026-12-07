@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **133** |
+| **Published so far** | **138** |
 | Held (not published) | 9 |
-| Not yet transcribed | 203 |
+| Not yet transcribed | 198 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 29 | 36 | 68 | 133 |
-| Subtopics used | 16 | 22 | 33 | 71 |
-| Patterns used | 27 | 33 | 58 | 118 |
+| Published questions | 34 | 36 | 68 | 138 |
+| Subtopics used | 18 | 22 | 33 | 73 |
+| Patterns used | 30 | 33 | 58 | 121 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-802 published, 15 held, 203 still to transcribe, of 1020 questions in the two
-batches. Built site: 628 pages. `node scripts/audit.mjs --dist` passes.
+807 published, 15 held, 198 still to transcribe, of 1020 questions in the two
+batches. Built site: 629 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 15 held questions confirmed absent from
 `dist/`.
 
@@ -158,6 +158,7 @@ batches. Built site: 628 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Electrostatics: Charges, Field, Gauss's Law, Potential | 5 | 2 | 5 |
 | Physics | Semiconductor Electronics | 5 | 3 | 4 |
 | Physics | Kinematics (1D, 2D, Projectile, Relative Motion) | 5 | 2 | 5 |
+| Physics | Units, Dimensions & Errors | 5 | 2 | 3 |
 | Chemistry | Purification, Estimation & Tests of Organic Compounds | 8 | 4 | 7 |
 | Chemistry | General Organic Chemistry | 6 | 4 | 5 |
 | Chemistry | p-Block Elements (Groups 13–18) | 6 | 4 | 6 |

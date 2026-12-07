@@ -29,22 +29,31 @@
    "id": "constants-inside-a-functional-form",
    "name": "Constants hidden inside a functional form",
    "approach_note": "Anything added to a quantity must share its dimensions, so in $x+B$, $B$ has the dimensions of $x$ immediately. Then make the whole expression match the dimensions of the left-hand side to get the other constant. The question usually asks for a product, so you never need either constant's units in isolation.",
-   "count": 1
+   "count": 3
   },
   {
    "id": "exponents-from-a-dimensional-equation",
    "name": "Finding the exponents in a dimensional equation",
    "approach_note": "With four unknown exponents and only four base dimensions in play (M, L, T, A), the fastest route in a multiple-choice setting is to test the options: substitute each exponent set and check all four dimensions. Deriving from scratch takes four simultaneous equations for the same answer.",
    "count": 1
+  },
+  {
+   "id": "constants-from-terms-added-together",
+   "name": "Constants read off from terms added together",
+   "approach_note": "Only quantities of the same dimensions may be added, so in $F = ax^2 + bt^{1/2}$ *each* term separately has the dimensions of force. That gives one equation per constant with no simultaneous solving: $[a] = [F]/[x^2]$ and $[b] = [F]/[t^{1/2}]$. Fractional powers of time are fine — carry them through as they are and only combine at the end, when the question's own combination ($b^2/a$, say) is assembled.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q26",
@@ -174,6 +183,105 @@
    },
    "answer_source": "official",
    "solution": "**Collect the dimensions we need.**\n$$[H] = \\mathrm{A\\,L^{-1}} \\quad (\\text{magnetic field } H \\text{ is measured in } \\mathrm{A\\,m^{-1}}),$$\n$$[\\varepsilon] = \\mathrm{M^{-1}L^{-3}T^{4}A^{2}}, \\qquad [E] = \\mathrm{M\\,L\\,T^{-3}\\,A^{-1}}, \\qquad [x] = \\mathrm{L}, \\qquad [t] = \\mathrm{T}.$$\n\n**Test the simplest option, $p = q = r = s = 1$.**\n$$\\left[\\frac{x\\,\\varepsilon\\,E}{t}\\right] = \\frac{\\mathrm{L}\\cdot\\mathrm{M^{-1}L^{-3}T^{4}A^{2}}\\cdot\\mathrm{MLT^{-3}A^{-1}}}{\\mathrm{T}}.$$\n\nCollecting each base dimension in turn:\n\n- **M:** $-1 + 1 = 0$ ✓\n- **L:** $1 - 3 + 1 = -1$ ✓\n- **T:** $4 - 3 - 1 = 0$ ✓\n- **A:** $2 - 1 = 1$ ✓\n\nSo $\\dfrac{x\\varepsilon E}{t}$ has dimensions $\\mathrm{A\\,L^{-1}}$, exactly $[H]$.\n\n*(The quickest cross-check: $\\varepsilon E$ is the electric displacement $D$, with dimensions of charge per area, $\\mathrm{AT\\,L^{-2}}$. Multiplying by $x/t$ — a speed — gives $\\mathrm{A\\,L^{-1}}$ at once.)*\n\n**Answer: option 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q31",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-from-terms-added-together",
+   "format": "single",
+   "question": "A force is represented by $F = ax^2 + bt^{1/2}$ where $x$ = distance and $t$ = time. The dimensions of $\\dfrac{b^2}{a}$ are:",
+   "options": [
+    "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$",
+    "$[\\text{M}\\,\\text{L}^{-1}\\,\\text{T}^{-1}]$",
+    "$[\\text{M}\\,\\text{L}^{2}\\,\\text{T}^{-3}]$",
+    "$[\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$[\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}]$"
+   },
+   "answer_source": "official",
+   "solution": "**Only like quantities may be added.** Both $ax^2$ and $bt^{1/2}$ must therefore have the dimensions of force, $[F] = [\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$, and each constant can be found on its own.\n\n**The constant $a$.**\n\n$$[a] = \\frac{[F]}{[x^2]} = \\frac{\\text{M}\\,\\text{L}\\,\\text{T}^{-2}}{\\text{L}^2} = [\\text{M}\\,\\text{L}^{-1}\\,\\text{T}^{-2}].$$\n\n**The constant $b$.**\n\n$$[b] = \\frac{[F]}{[t^{1/2}]} = \\frac{\\text{M}\\,\\text{L}\\,\\text{T}^{-2}}{\\text{T}^{1/2}} = [\\text{M}\\,\\text{L}\\,\\text{T}^{-5/2}].$$\n\nThe half-power of time is not a problem — it is carried along and disappears when $b$ is squared.\n\n**Assemble the combination asked for.**\n\n$$[b^2] = [\\text{M}^2\\,\\text{L}^2\\,\\text{T}^{-5}],$$\n\n$$\\frac{[b^2]}{[a]} = \\frac{\\text{M}^2\\,\\text{L}^2\\,\\text{T}^{-5}}{\\text{M}\\,\\text{L}^{-1}\\,\\text{T}^{-2}} = [\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}].$$\n\n**Answer: $[\\text{M}\\,\\text{L}^{3}\\,\\text{T}^{-3}]$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q31",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-inside-a-functional-form",
+   "format": "single",
+   "question": "An expression for a dimensionless quantity $P$ is given by $P = \\dfrac{\\alpha}{\\beta}\\log_e\\!\\left(\\dfrac{kt}{\\beta x}\\right)$; where $\\alpha$ and $\\beta$ are constants, $x$ is distance; $k$ is Boltzmann constant and $t$ is the temperature. Then the dimensions of $\\alpha$ will be:",
+   "options": [
+    "$[\\text{M}^0\\,\\text{L}^{-1}\\,\\text{T}^0]$",
+    "$[\\text{M}\\,\\text{L}^0\\,\\text{T}^{-2}]$",
+    "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$",
+    "$[\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$"
+   },
+   "answer_source": "official",
+   "solution": "There are two dimensionless conditions here, and they must be used in the right order.\n\n**Step 1 — the argument of the logarithm.** A logarithm can only take a dimensionless argument, so\n\n$$\\left[\\frac{kt}{\\beta x}\\right] = [\\text{M}^0\\text{L}^0\\text{T}^0].$$\n\nHere $t$ is the *temperature* (not time), so $kt$ is an energy, $[\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}]$. Therefore\n\n$$[\\beta] = \\frac{[kt]}{[x]} = \\frac{\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}}{\\text{L}} = [\\text{M}\\,\\text{L}\\,\\text{T}^{-2}].$$\n\n**Step 2 — the prefactor.** Since the logarithm is itself a pure number and $P$ is dimensionless, the ratio $\\alpha/\\beta$ must be dimensionless too:\n\n$$[\\alpha] = [\\beta] = [\\text{M}\\,\\text{L}\\,\\text{T}^{-2}].$$\n\nThat is the dimensional formula of force, though nothing in the problem requires $\\alpha$ to *be* a force — only to share its dimensions.\n\n**Answer: $[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q01",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 1,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.units",
+   "chapter_name": "Units, Dimensions & Errors",
+   "subtopic": "phy.units.dimensional-formulae-and-exponents",
+   "pattern_id": "constants-inside-a-functional-form",
+   "format": "single",
+   "question": "In a typical combustion engine the work done by a gas molecule is given by $W = \\alpha^2\\beta\\, e^{-\\frac{\\beta x^2}{kT}}$, where $x$ is the displacement, $k$ is the Boltzmann constant and $T$ is the temperature. If $\\alpha$ and $\\beta$ are constants, dimensions of $\\alpha$ will be:",
+   "options": [
+    "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-2}]$",
+    "$[\\text{M}^0\\,\\text{L}\\,\\text{T}^0]$",
+    "$[\\text{M}\\,\\text{L}\\,\\text{T}^{-1}]$",
+    "$[\\text{M}^2\\,\\text{L}\\,\\text{T}^{-2}]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$[\\text{M}^0\\,\\text{L}\\,\\text{T}^0]$"
+   },
+   "answer_source": "official",
+   "solution": "**Start with the exponent.** Anything sitting in an exponential must be dimensionless, so\n\n$$\\left[\\frac{\\beta x^2}{kT}\\right] = [\\text{M}^0\\text{L}^0\\text{T}^0].$$\n\nThe product $kT$ — Boltzmann's constant times temperature — is an **energy**, $[\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}]$. Hence\n\n$$[\\beta] = \\frac{[kT]}{[x^2]} = \\frac{\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}}{\\text{L}^2} = [\\text{M}\\,\\text{T}^{-2}].$$\n\n**Now use the prefactor.** The exponential itself contributes nothing dimensionally, so the dimensions of the right-hand side are those of $\\alpha^2\\beta$, and these must match work:\n\n$$[\\alpha^2][\\beta] = [W] = [\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}].$$\n\n**Divide.**\n\n$$[\\alpha^2] = \\frac{\\text{M}\\,\\text{L}^2\\,\\text{T}^{-2}}{\\text{M}\\,\\text{T}^{-2}} = [\\text{L}^2] \\quad\\Longrightarrow\\quad [\\alpha] = [\\text{L}] = [\\text{M}^0\\,\\text{L}\\,\\text{T}^0].$$\n\nSo $\\alpha$ is simply a length. Note the order of work: the exponent had to be dealt with first, because it is the only place $\\beta$ can be pinned down independently.\n\n**Answer: $[\\text{M}^0\\,\\text{L}\\,\\text{T}^0]$**",
    "svg": null,
    "status": "published",
    "notes": ""
