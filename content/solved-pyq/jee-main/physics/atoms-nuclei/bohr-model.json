@@ -30,16 +30,24 @@
    "name": "Wavelength or momentum of an emitted photon",
    "approach_note": "Find the two quantum numbers, then use the Rydberg formula $1/\\lambda = R\\left(1/n_f^2 - 1/n_i^2\\right)$. If the question asks for the photon's momentum or energy rather than its wavelength, remember $p = h/\\lambda$ and $E = hc/\\lambda$, both proportional to $1/\\lambda$ — so a ratio of momenta is just the ratio of the bracketed terms.",
    "count": 2
+  },
+  {
+   "id": "ratio-of-two-spectral-lines",
+   "name": "Ratio of two spectral-line wavelengths",
+   "approach_note": "Everything comes from one formula,\n\n$$\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right),$$\n\nso identify $n_f$ from the **series** (Lyman $n_f = 1$, Balmer 2, Paschen 3, Brackett 4) and $n_i$ from the **member** (the first member is $n_i = n_f+1$, the second $n_f+2$, and so on — counting starts at the nearest level, not at infinity). Compute each $1/\\lambda$ as a plain fraction times $R$; the Rydberg constant cancels in any ratio, so there is never a number to look up. Then remember to **invert**: the ratio of wavelengths is the reciprocal of the ratio of the bracketed fractions, which is where most of the sign-free slips happen.",
+   "count": 2
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q44",
@@ -164,6 +172,72 @@
    },
    "answer_source": "official",
    "solution": "**Identify the two lines.** The Balmer series ends at $n_f = 2$. Its first line is $3 \\to 2$ and its second line is $4 \\to 2$.\n\n**Momentum is proportional to $1/\\lambda$.** A photon carries $p = h/\\lambda$, so the ratio of momenta is just the ratio of the Rydberg brackets.\n\nFirst line ($3 \\to 2$):\n\n$$ \\frac{1}{\\lambda_1} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = R \\cdot \\frac{9 - 4}{36} = \\frac{5R}{36} $$\n\nSecond line ($4 \\to 2$):\n\n$$ \\frac{1}{\\lambda_2} = R\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = R \\cdot \\frac{4 - 1}{16} = \\frac{3R}{16} $$\n\n**Take the ratio.**\n\n$$ \\frac{p_1}{p_2} = \\frac{1/\\lambda_1}{1/\\lambda_2} = \\frac{5R/36}{3R/16} = \\frac{5}{36}\\times\\frac{16}{3} = \\frac{80}{108} = \\frac{20}{27} $$\n\nSo $\\alpha = 20$ and $\\beta = 27$.\n\n**A check on the direction.** The second line is the more energetic transition, so its photon should carry the larger momentum — and indeed $20/27 < 1$. The option $27$ and $20$ is the same ratio upside down.\n\n$\\alpha = 20$, $\\beta = 27$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q47",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "ratio-of-two-spectral-lines",
+   "format": "single",
+   "question": "If the wavelength of the first member of Lyman series of hydrogen is $\\lambda$. The wavelength of the second member will be",
+   "options": [
+    "$\\dfrac{27}{32}\\lambda$",
+    "$\\dfrac{32}{27}\\lambda$",
+    "$\\dfrac{27}{5}\\lambda$",
+    "$\\dfrac{5}{27}\\lambda$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{27}{32}\\lambda$"
+   },
+   "answer_source": "official",
+   "solution": "**The two members.** The Lyman series ends at $n_f = 1$, so its first member is $2\\to1$ and its second is $3\\to1$.\n\n**First member.**\n\n$$\\frac{1}{\\lambda} = R\\left(1 - \\frac{1}{4}\\right) = \\frac{3R}{4} \\quad\\Longrightarrow\\quad \\lambda = \\frac{4}{3R}.$$\n\n**Second member.**\n\n$$\\frac{1}{\\lambda'} = R\\left(1 - \\frac{1}{9}\\right) = \\frac{8R}{9} \\quad\\Longrightarrow\\quad \\lambda' = \\frac{9}{8R}.$$\n\n**Take the ratio.**\n\n$$\\frac{\\lambda'}{\\lambda} = \\frac{9/8}{4/3} = \\frac{9 \\times 3}{8 \\times 4} = \\frac{27}{32} \\quad\\Longrightarrow\\quad \\lambda' = \\frac{27}{32}\\lambda.$$\n\n**Check the direction.** The $3\\to1$ jump is the larger drop in energy, so its photon must have the **shorter** wavelength — and $27/32 < 1$ confirms it. Option (2), the same fraction inverted, is the trap for anyone who forgets that $\\lambda$ and energy run opposite ways.\n\n**Answer: $\\dfrac{27}{32}\\lambda$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q19",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 19,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "ratio-of-two-spectral-lines",
+   "format": "single",
+   "question": "If $\\lambda_1$ and $\\lambda_2$ are the wavelengths of the third member of Lyman and first member of the Paschen series respectively, then the value of $\\lambda_1 : \\lambda_2$ is :",
+   "options": [
+    "7 : 108",
+    "7 : 135",
+    "1 : 3",
+    "1 : 9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "7 : 135"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the two transitions.**\n\n- **Lyman** series ends at $n_f = 1$. Its members are $2\\to1$, $3\\to1$, $4\\to1$, … so the **third** member is $n_i = 4$.\n- **Paschen** series ends at $n_f = 3$. Its **first** member is $4\\to3$.\n\n**Apply the Rydberg formula.**\n\n$$\\frac{1}{\\lambda_1} = R\\left(\\frac{1}{1^2}-\\frac{1}{4^2}\\right) = R\\left(1 - \\frac{1}{16}\\right) = \\frac{15R}{16} \\quad\\Longrightarrow\\quad \\lambda_1 = \\frac{16}{15R}.$$\n\n$$\\frac{1}{\\lambda_2} = R\\left(\\frac{1}{3^2}-\\frac{1}{4^2}\\right) = R\\left(\\frac{1}{9}-\\frac{1}{16}\\right) = R\\cdot\\frac{16-9}{144} = \\frac{7R}{144} \\quad\\Longrightarrow\\quad \\lambda_2 = \\frac{144}{7R}.$$\n\n**Take the ratio.** The Rydberg constant cancels:\n\n$$\\frac{\\lambda_1}{\\lambda_2} = \\frac{16/15}{144/7} = \\frac{16 \\times 7}{15 \\times 144} = \\frac{112}{2160} = \\frac{7}{135}.$$\n\n**Does the size make sense?** Yes. Both transitions start from $n=4$, but the Lyman line drops all the way to $n=1$ and so releases far more energy — about 19 times as much — giving a far shorter wavelength. An ultraviolet line against an infrared one is exactly the kind of gap $7:135$ describes.\n\n**Answer: 7 : 135**",
    "svg": null,
    "status": "published",
    "notes": ""

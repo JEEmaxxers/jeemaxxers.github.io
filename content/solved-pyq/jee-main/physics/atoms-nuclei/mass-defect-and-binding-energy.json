@@ -18,15 +18,23 @@
    "name": "Mass defect and binding energy from constituent masses",
    "approach_note": "Count the protons ($Z$) and neutrons ($A - Z$), add up what they would weigh apart, and subtract the actual nuclear or atomic mass: $\\Delta m = Z m_p + (A-Z) m_n - M$. Multiply by the given $1\\ \\text{u} = 931$ (or $931.5$) MeV to get the binding energy, and divide by $A$ if the question wants it per nucleon.",
    "count": 2
+  },
+  {
+   "id": "energy-from-a-mass-defect-in-practical-units",
+   "name": "Energy from a mass defect, in practical units",
+   "approach_note": "Convert to SI *before* using $E = \\Delta m\\,c^2$ — grams to kilograms is the step most often skipped. To express the result in kilowatt-hours, use\n\n$$1\\ \\text{kWh} = 1000\\ \\text{W}\\times 3600\\ \\text{s} = 3.6\\times10^6\\ \\text{J},$$\n\nwhich is worth deriving on the spot rather than recalling, since it takes one line. Questions in this family are usually arranged so that the $3.6$ in the answer cancels the $3.6$ in the conversion, leaving a round power of ten — a useful signal that the arithmetic has gone right.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q44",
@@ -90,6 +98,34 @@
    },
    "answer_source": "official",
    "solution": "**Count the nucleons.** $^{12}_{\\ 6}\\mathrm{C}$ has $Z = 6$ protons and $12 - 6 = 6$ neutrons.\n\n**Weigh them apart.**\n\n$$ 6 \\times 1.00727 = 6.04362\\ \\text{u} $$\n$$ 6 \\times 1.00866 = 6.05196\\ \\text{u} $$\n$$ \\text{total} = 12.09558\\ \\text{u} $$\n\n**Subtract the actual mass.**\n\n$$ \\Delta m = 12.09558 - 12 = 0.09558\\ \\text{u} $$\n\n**Convert to the units asked for.** The question wants the mass defect in MeV/c$^2$, so just apply the conversion factor — no extra factor of $c^2$ is needed, because MeV/c$^2$ is already a unit of mass:\n\n$$ \\Delta m = 0.09558 \\times 931.5 = 89.03\\ \\text{MeV/c}^{2} $$\n\n**A useful cross-check.** The binding energy of carbon-12 is numerically the same figure in MeV, 89.0 MeV, giving $89.0/12 = 7.4$ MeV per nucleon — a sensible value for a light-to-middle nucleus.\n\n$\\Delta m = 89.03$ MeV/c$^2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q60",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 60,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.mass-defect-and-binding-energy",
+   "pattern_id": "energy-from-a-mass-defect-in-practical-units",
+   "format": "numerical",
+   "question": "The mass defect in a particular reaction is 0.4 g. The amount of energy liberated is $n \\times 10^7$ kWh, where $n =$ ______.\n\n(speed of light $= 3 \\times 10^8$ m/s)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Convert the mass to kilograms** before anything else:\n\n$$\\Delta m = 0.4\\ \\text{g} = 0.4\\times10^{-3}\\ \\text{kg} = 4\\times10^{-4}\\ \\text{kg}.$$\n\n**Mass–energy equivalence.**\n\n$$E = \\Delta m\\,c^2 = (4\\times10^{-4})(3\\times10^8)^2 = (4\\times10^{-4})(9\\times10^{16}) = 3.6\\times10^{13}\\ \\text{J}.$$\n\n**Convert joules to kilowatt-hours.** A kilowatt-hour is a kilowatt sustained for an hour:\n\n$$1\\ \\text{kWh} = (10^3\\ \\text{W})(3600\\ \\text{s}) = 3.6\\times10^6\\ \\text{J}.$$\n\n$$E = \\frac{3.6\\times10^{13}}{3.6\\times10^{6}} = 1\\times10^{7}\\ \\text{kWh}.$$\n\nThe two factors of $3.6$ cancel exactly, which is a good sign the conversion was applied the right way round.\n\n**Read off $n$.** Comparing with $n\\times10^7$ kWh gives $n = 1$.\n\n**Worth a moment.** Four tenths of a gram vanishing yields $10^7$ kWh — roughly the annual electricity consumption of a thousand homes. That enormous ratio is simply $c^2$ at work.\n\n**Answer: 1**",
    "svg": null,
    "status": "published",
    "notes": ""

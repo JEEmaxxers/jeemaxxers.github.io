@@ -1456,22 +1456,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "ratio-of-two-spectral-lines",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the wavelength of the first member of Lyman series of hydrogen is $\\lambda$. The wavelength of the second member will be",
+   "options": [
+    "$\\dfrac{27}{32}\\lambda$",
+    "$\\dfrac{32}{27}\\lambda$",
+    "$\\dfrac{27}{5}\\lambda$",
+    "$\\dfrac{5}{27}\\lambda$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{27}{32}\\lambda$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two members.** The Lyman series ends at $n_f = 1$, so its first member is $2\\to1$ and its second is $3\\to1$.\n\n**First member.**\n\n$$\\frac{1}{\\lambda} = R\\left(1 - \\frac{1}{4}\\right) = \\frac{3R}{4} \\quad\\Longrightarrow\\quad \\lambda = \\frac{4}{3R}.$$\n\n**Second member.**\n\n$$\\frac{1}{\\lambda'} = R\\left(1 - \\frac{1}{9}\\right) = \\frac{8R}{9} \\quad\\Longrightarrow\\quad \\lambda' = \\frac{9}{8R}.$$\n\n**Take the ratio.**\n\n$$\\frac{\\lambda'}{\\lambda} = \\frac{9/8}{4/3} = \\frac{9 \\times 3}{8 \\times 4} = \\frac{27}{32} \\quad\\Longrightarrow\\quad \\lambda' = \\frac{27}{32}\\lambda.$$\n\n**Check the direction.** The $3\\to1$ jump is the larger drop in energy, so its photon must have the **shorter** wavelength — and $27/32 < 1$ confirms it. Option (2), the same fraction inverted, is the trap for anyone who forgets that $\\lambda$ and energy run opposite ways.\n\n**Answer: $\\dfrac{27}{32}\\lambda$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q48",
@@ -1843,11 +1848,11 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.mass-defect-and-binding-energy",
+   "pattern_id": "energy-from-a-mass-defect-in-practical-units",
    "format": "numerical",
-   "question": "",
+   "question": "The mass defect in a particular reaction is 0.4 g. The amount of energy liberated is $n \\times 10^7$ kWh, where $n =$ ______.\n\n(speed of light $= 3 \\times 10^8$ m/s)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1855,10 +1860,10 @@
     "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Convert the mass to kilograms** before anything else:\n\n$$\\Delta m = 0.4\\ \\text{g} = 0.4\\times10^{-3}\\ \\text{kg} = 4\\times10^{-4}\\ \\text{kg}.$$\n\n**Mass–energy equivalence.**\n\n$$E = \\Delta m\\,c^2 = (4\\times10^{-4})(3\\times10^8)^2 = (4\\times10^{-4})(9\\times10^{16}) = 3.6\\times10^{13}\\ \\text{J}.$$\n\n**Convert joules to kilowatt-hours.** A kilowatt-hour is a kilowatt sustained for an hour:\n\n$$1\\ \\text{kWh} = (10^3\\ \\text{W})(3600\\ \\text{s}) = 3.6\\times10^6\\ \\text{J}.$$\n\n$$E = \\frac{3.6\\times10^{13}}{3.6\\times10^{6}} = 1\\times10^{7}\\ \\text{kWh}.$$\n\nThe two factors of $3.6$ cancel exactly, which is a good sign the conversion was applied the right way round.\n\n**Read off $n$.** Comparing with $n\\times10^7$ kWh gives $n = 1$.\n\n**Worth a moment.** Four tenths of a gram vanishing yields $10^7$ kWh — roughly the annual electricity consumption of a thousand homes. That enormous ratio is simply $c^2$ at work.\n\n**Answer: 1**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q61",

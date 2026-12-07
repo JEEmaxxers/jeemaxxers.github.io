@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 830,
+   "count": 835,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 279,
+     "count": 284,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1857,6 +1857,115 @@
        "name": "Modern Physics",
        "chapters": [
         {
+         "id": "phy.atoms-nuclei",
+         "slug": "atoms-nuclei",
+         "fullSlug": "phy-atoms-nuclei",
+         "name": "Atoms & Nuclei",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "phy.atoms-nuclei.bohr-model",
+           "slug": "bohr-model",
+           "name": "The Bohr model of the hydrogen atom",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "quantised-quantity-to-n",
+             "name": "From a quantised quantity back to the quantum number",
+             "count": 1
+            },
+            {
+             "id": "n-scaling-of-orbit-quantities",
+             "name": "Scaling of an orbit quantity with n",
+             "count": 1
+            },
+            {
+             "id": "transition-wavelength-or-momentum",
+             "name": "Wavelength or momentum of an emitted photon",
+             "count": 2
+            },
+            {
+             "id": "ratio-of-two-spectral-lines",
+             "name": "Ratio of two spectral-line wavelengths",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.nuclear-reactions-and-decay",
+           "slug": "nuclear-reactions-and-decay",
+           "name": "Nuclear reactions, fusion and decay",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "energy-from-binding-energy-per-nucleon",
+             "name": "Reaction energy from binding energies per nucleon",
+             "count": 2
+            },
+            {
+             "id": "energy-from-a-given-mass-of-fuel",
+             "name": "Total energy from a given mass of fuel",
+             "count": 1
+            },
+            {
+             "id": "decay-energy-sharing",
+             "name": "How decay energy is shared between the fragments",
+             "count": 1
+            },
+            {
+             "id": "counting-alpha-and-beta-in-a-decay-chain",
+             "name": "Counting alpha and beta emissions in a decay chain",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.mass-defect-and-binding-energy",
+           "slug": "mass-defect-and-binding-energy",
+           "name": "Mass defect and binding energy",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "mass-defect-from-constituent-masses",
+             "name": "Mass defect and binding energy from constituent masses",
+             "count": 2
+            },
+            {
+             "id": "energy-from-a-mass-defect-in-practical-units",
+             "name": "Energy from a mass defect, in practical units",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.nuclear-size-and-density",
+           "slug": "nuclear-size-and-density",
+           "name": "Nuclear size and nuclear density",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "nuclear-density-is-constant",
+             "name": "Nuclear density is the same for every nucleus",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.atoms-nuclei.rutherford-scattering",
+           "slug": "rutherford-scattering",
+           "name": "Rutherford's alpha-particle scattering",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "scattering-statements",
+             "name": "Which statements about the scattering experiment are correct",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.semiconductors",
          "slug": "semiconductors",
          "fullSlug": "phy-semiconductors",
@@ -2061,87 +2170,6 @@
             {
              "id": "photon-energy-from-source-power-and-rate",
              "name": "Photon energy from source power and emission rate",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.atoms-nuclei",
-         "slug": "atoms-nuclei",
-         "fullSlug": "phy-atoms-nuclei",
-         "name": "Atoms & Nuclei",
-         "count": 11,
-         "subtopics": [
-          {
-           "id": "phy.atoms-nuclei.nuclear-reactions-and-decay",
-           "slug": "nuclear-reactions-and-decay",
-           "name": "Nuclear reactions, fusion and decay",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "energy-from-binding-energy-per-nucleon",
-             "name": "Reaction energy from binding energies per nucleon",
-             "count": 2
-            },
-            {
-             "id": "energy-from-a-given-mass-of-fuel",
-             "name": "Total energy from a given mass of fuel",
-             "count": 1
-            },
-            {
-             "id": "decay-energy-sharing",
-             "name": "How decay energy is shared between the fragments",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.atoms-nuclei.bohr-model",
-           "slug": "bohr-model",
-           "name": "The Bohr model of the hydrogen atom",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "quantised-quantity-to-n",
-             "name": "From a quantised quantity back to the quantum number",
-             "count": 1
-            },
-            {
-             "id": "n-scaling-of-orbit-quantities",
-             "name": "Scaling of an orbit quantity with n",
-             "count": 1
-            },
-            {
-             "id": "transition-wavelength-or-momentum",
-             "name": "Wavelength or momentum of an emitted photon",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "phy.atoms-nuclei.mass-defect-and-binding-energy",
-           "slug": "mass-defect-and-binding-energy",
-           "name": "Mass defect and binding energy",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "mass-defect-from-constituent-masses",
-             "name": "Mass defect and binding energy from constituent masses",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "phy.atoms-nuclei.rutherford-scattering",
-           "slug": "rutherford-scattering",
-           "name": "Rutherford's alpha-particle scattering",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "scattering-statements",
-             "name": "Which statements about the scattering experiment are correct",
              "count": 1
             }
            ]
@@ -5784,10 +5812,10 @@
   }
  },
  "totals": {
-  "published": 830,
+  "published": 835,
   "held": 17,
-  "notTranscribed": 173,
-  "subtopics": 233,
-  "patterns": 638
+  "notTranscribed": 168,
+  "subtopics": 234,
+  "patterns": 642
  }
 }

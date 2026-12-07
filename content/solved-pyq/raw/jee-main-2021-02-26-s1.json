@@ -593,22 +593,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.atoms-nuclei",
    "chapter_name": "Atoms & Nuclei",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.atoms-nuclei.bohr-model",
+   "pattern_id": "ratio-of-two-spectral-lines",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $\\lambda_1$ and $\\lambda_2$ are the wavelengths of the third member of Lyman and first member of the Paschen series respectively, then the value of $\\lambda_1 : \\lambda_2$ is :",
+   "options": [
+    "7 : 108",
+    "7 : 135",
+    "1 : 3",
+    "1 : 9"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "7 : 135"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the two transitions.**\n\n- **Lyman** series ends at $n_f = 1$. Its members are $2\\to1$, $3\\to1$, $4\\to1$, … so the **third** member is $n_i = 4$.\n- **Paschen** series ends at $n_f = 3$. Its **first** member is $4\\to3$.\n\n**Apply the Rydberg formula.**\n\n$$\\frac{1}{\\lambda_1} = R\\left(\\frac{1}{1^2}-\\frac{1}{4^2}\\right) = R\\left(1 - \\frac{1}{16}\\right) = \\frac{15R}{16} \\quad\\Longrightarrow\\quad \\lambda_1 = \\frac{16}{15R}.$$\n\n$$\\frac{1}{\\lambda_2} = R\\left(\\frac{1}{3^2}-\\frac{1}{4^2}\\right) = R\\left(\\frac{1}{9}-\\frac{1}{16}\\right) = R\\cdot\\frac{16-9}{144} = \\frac{7R}{144} \\quad\\Longrightarrow\\quad \\lambda_2 = \\frac{144}{7R}.$$\n\n**Take the ratio.** The Rydberg constant cancels:\n\n$$\\frac{\\lambda_1}{\\lambda_2} = \\frac{16/15}{144/7} = \\frac{16 \\times 7}{15 \\times 144} = \\frac{112}{2160} = \\frac{7}{135}.$$\n\n**Does the size make sense?** Yes. Both transitions start from $n=4$, but the Lyman line drops all the way to $n=1$ and so releases far more energy — about 19 times as much — giving a far shorter wavelength. An ultraviolet line against an infrared one is exactly the kind of gap $7:135$ describes.\n\n**Answer: 7 : 135**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q20",

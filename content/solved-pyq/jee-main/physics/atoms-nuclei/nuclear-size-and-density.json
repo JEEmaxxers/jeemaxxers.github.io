@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.atoms-nuclei",
+ "chapterSlug": "atoms-nuclei",
+ "chapterFullSlug": "phy-atoms-nuclei",
+ "chapterName": "Atoms & Nuclei",
+ "unit": "Modern Physics",
+ "subtopic": "phy.atoms-nuclei.nuclear-size-and-density",
+ "subtopicSlug": "nuclear-size-and-density",
+ "subtopicName": "Nuclear size and nuclear density",
+ "patterns": [
+  {
+   "id": "nuclear-density-is-constant",
+   "name": "Nuclear density is the same for every nucleus",
+   "approach_note": "The empirical radius law is $R = R_0A^{1/3}$ with $R_0 \\approx 1.2$ fm, so the volume $\\tfrac43\\pi R^3 \\propto A$ grows in exact proportion to the mass. Mass over volume therefore has no $A$ in it at all:\n\n$$\\rho = \\frac{mA}{\\tfrac43\\pi R_0^3A} = \\frac{3m}{4\\pi R_0^3} \\approx 2.3\\times10^{17}\\ \\text{kg m}^{-3}.$$\n\nThe physical reading is that nuclear matter is incompressible and nucleons are packed at a fixed spacing: a bigger nucleus is simply a bigger drop of the same fluid. The cube root in the radius law exists *because* the density is constant, so the two statements are really one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q44",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 44,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.atoms-nuclei",
+   "chapter_name": "Atoms & Nuclei",
+   "subtopic": "phy.atoms-nuclei.nuclear-size-and-density",
+   "pattern_id": "nuclear-density-is-constant",
+   "format": "single",
+   "question": "For a nucleus of mass number A and radius R, the mass density of nucleus can be represented as",
+   "options": [
+    "$A^3$",
+    "$A^{\\frac{2}{3}}$",
+    "$A^{\\frac{1}{3}}$",
+    "Independent of A"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Independent of A"
+   },
+   "answer_source": "official",
+   "solution": "**The mass.** A nucleus of mass number $A$ contains $A$ nucleons, each of mass close to $m \\approx 1.67\\times10^{-27}$ kg, so\n\n$$M \\approx mA \\quad\\Longrightarrow\\quad M \\propto A.$$\n\n**The volume.** The empirical radius law is\n\n$$R = R_0A^{1/3}, \\qquad R_0 \\approx 1.2\\ \\text{fm},$$\n\nso\n\n$$V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi R_0^3 A \\quad\\Longrightarrow\\quad V \\propto A.$$\n\n**Divide.** Mass and volume are both proportional to $A$, so it cancels completely:\n\n$$\\rho = \\frac{M}{V} = \\frac{mA}{\\tfrac43\\pi R_0^3 A} = \\frac{3m}{4\\pi R_0^3},$$\n\nwhich contains no $A$ whatever. Numerically this is about $2.3\\times10^{17}\\ \\text{kg m}^{-3}$ — some $10^{14}$ times the density of water — and it is the same for hydrogen as for uranium.\n\n**What it means.** Nuclear matter behaves like an incompressible fluid: nucleons sit at a fixed spacing and a heavier nucleus is simply a larger drop of the same stuff. The cube root in $R = R_0A^{1/3}$ is not an independent fact — it is precisely the statement that the density does not change with $A$.\n\n**Answer: Independent of A**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

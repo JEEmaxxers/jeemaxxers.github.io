@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **161** |
+| **Published so far** | **166** |
 | Held (not published) | 11 |
-| Not yet transcribed | 173 |
+| Not yet transcribed | 168 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 57 | 36 | 68 | 161 |
-| Subtopics used | 34 | 22 | 33 | 89 |
-| Patterns used | 53 | 33 | 58 | 144 |
+| Published questions | 62 | 36 | 68 | 166 |
+| Subtopics used | 38 | 22 | 33 | 93 |
+| Patterns used | 57 | 33 | 58 | 148 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-830 published, 17 held, 173 still to transcribe, of 1020 questions in the two
-batches. Built site: 633 pages. `node scripts/audit.mjs --dist` passes.
+835 published, 17 held, 168 still to transcribe, of 1020 questions in the two
+batches. Built site: 634 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 17 held questions confirmed absent from
 `dist/`.
 
@@ -164,6 +164,7 @@ batches. Built site: 633 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Capacitance & Capacitors | 4 | 3 | 4 |
 | Physics | Current Electricity | 5 | 3 | 5 |
 | Physics | Ray Optics | 5 | 4 | 5 |
+| Physics | Atoms & Nuclei | 5 | 4 | 4 |
 | Chemistry | Purification, Estimation & Tests of Organic Compounds | 8 | 4 | 7 |
 | Chemistry | General Organic Chemistry | 6 | 4 | 5 |
 | Chemistry | p-Block Elements (Groups 13–18) | 6 | 4 | 6 |
