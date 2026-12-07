@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.waves",
+ "chapterSlug": "waves",
+ "chapterFullSlug": "phy-waves",
+ "chapterName": "Waves & Sound",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.waves.waves-on-a-string",
+ "subtopicSlug": "waves-on-a-string",
+ "subtopicName": "Waves on a stretched string",
+ "patterns": [
+  {
+   "id": "tension-from-a-wave-equation-and-linear-density",
+   "name": "Tension from a wave equation and the linear density",
+   "approach_note": "Read $\\omega$ and $k$ straight off the argument of the sine — the amplitude and its sign are irrelevant to the speed — then $v=\\omega/k$ and $T=\\mu v^{2}$. Convert $\\mu$ to kg m$^{-1}$ first: g cm$^{-1}$ multiplies by $10^{-1}$, not $10^{-3}$ or $10^{-5}$, because the gram and the centimetre both have to be converted.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q24",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 24,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.waves",
+   "chapter_name": "Waves & Sound",
+   "subtopic": "phy.waves.waves-on-a-string",
+   "pattern_id": "tension-from-a-wave-equation-and-linear-density",
+   "format": "numerical",
+   "question": "The mass per unit length of a uniform wire is $0.135$ g/cm. A transverse wave of the form $y=-0.21\\sin(x+30t)$ is produced in it, where $x$ is in meter and $t$ is in second. Then, the expected value of tension in the wire is $x\\times10^{-2}$ N. Value of $x$ is ______. (Round-off to the nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1215,
+    "text": "1215"
+   },
+   "answer_source": "official",
+   "solution": "**Read the wave speed off the equation.** For a wave written as $\\sin(kx+\\omega t)$,\n\n$$k=1\\ \\text{m}^{-1},\\qquad \\omega=30\\ \\text{rad s}^{-1},\\qquad v=\\frac{\\omega}{k}=\\frac{30}{1}=30\\ \\text{m s}^{-1}.$$\n\nThe amplitude $-0.21$ plays no part — neither its size nor its sign affects the speed. (The $+$ sign between $kx$ and $\\omega t$ means the wave travels in the $-x$ direction, which again does not change the magnitude of $v$.)\n\n**Convert the linear density carefully.** This is where the question is really decided:\n\n$$\\mu=0.135\\ \\frac{\\text{g}}{\\text{cm}}=0.135\\times\\frac{10^{-3}\\ \\text{kg}}{10^{-2}\\ \\text{m}}=0.135\\times10^{-1}\\ \\frac{\\text{kg}}{\\text{m}}=0.0135\\ \\text{kg m}^{-1}.$$\n\nBoth units change, so the net factor is $10^{-3}/10^{-2}=10^{-1}$ — a single power of ten, not three and not five. As a sanity check: 0.135 g per centimetre means 13.5 g per metre, which is indeed $0.0135$ kg m$^{-1}$.\n\n**Use the string-wave speed formula.** $v=\\sqrt{T/\\mu}$, so\n\n$$T=\\mu v^{2}=(0.0135)(30)^{2}=0.0135\\times900=12.15\\ \\text{N}.$$\n\n**Express in the requested form.**\n\n$$T=12.15\\ \\text{N}=1215\\times10^{-2}\\ \\text{N}\\ \\Longrightarrow\\ x=1215.$$\n\n**Answer: 1215**\n\n**Why the answer is already an integer.** $0.0135\\times900=12.15$ exactly, so the instruction to round off is a courtesy rather than a necessity — a useful signal that the unit conversion has been done right. If your $\\mu$ were out by a power of ten you would get $121.5$ or $12150$, neither of which sits as neatly in the $\\times10^{-2}$ form the question asks for.\n\n**A physical check.** A tension of about 12 N on a wire of 13.5 g per metre is entirely ordinary — comparable to a guitar string. And $v=\\sqrt{12.15/0.0135}=\\sqrt{900}=30$ m s$^{-1}$ recovers the speed we started from.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

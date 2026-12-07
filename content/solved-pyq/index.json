@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 899,
+   "count": 901,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 300,
+     "count": 302,
      "units": [
       {
        "name": "General & Mechanics",
@@ -693,6 +693,59 @@
          ]
         },
         {
+         "id": "phy.waves",
+         "slug": "waves",
+         "fullSlug": "phy-waves",
+         "name": "Waves & Sound",
+         "count": 4,
+         "subtopics": [
+          {
+           "id": "phy.waves.reading-a-wave-equation",
+           "slug": "reading-a-wave-equation",
+           "name": "Reading velocity and wavelength off a wave equation",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "velocity-from-a-wave-equation",
+             "name": "Wave velocity from the equation",
+             "count": 1
+            },
+            {
+             "id": "wavelength-from-a-wave-equation",
+             "name": "Wavelength from the equation",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.waves.organ-pipes-and-resonance",
+           "slug": "organ-pipes-and-resonance",
+           "name": "Organ pipes and resonance",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "matching-harmonics-of-closed-and-open-pipes",
+             "name": "Matching harmonics of a closed and an open pipe",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.waves.waves-on-a-string",
+           "slug": "waves-on-a-string",
+           "name": "Waves on a stretched string",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "tension-from-a-wave-equation-and-linear-density",
+             "name": "Tension from a wave equation and the linear density",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.kinematics",
          "slug": "kinematics",
          "fullSlug": "phy-kinematics",
@@ -779,33 +832,6 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.waves",
-         "slug": "waves",
-         "fullSlug": "phy-waves",
-         "name": "Waves & Sound",
-         "count": 2,
-         "subtopics": [
-          {
-           "id": "phy.waves.reading-a-wave-equation",
-           "slug": "reading-a-wave-equation",
-           "name": "Reading velocity and wavelength off a wave equation",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "velocity-from-a-wave-equation",
-             "name": "Wave velocity from the equation",
-             "count": 1
-            },
-            {
-             "id": "wavelength-from-a-wave-equation",
-             "name": "Wavelength from the equation",
              "count": 1
             }
            ]
@@ -6164,10 +6190,10 @@
   }
  },
  "totals": {
-  "published": 899,
-  "held": 19,
-  "notTranscribed": 102,
-  "subtopics": 243,
-  "patterns": 700
+  "published": 901,
+  "held": 21,
+  "notTranscribed": 98,
+  "subtopics": 246,
+  "patterns": 704
  }
 }

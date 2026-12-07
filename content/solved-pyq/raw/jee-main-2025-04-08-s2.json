@@ -1099,22 +1099,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.waves",
    "chapter_name": "Waves & Sound",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.waves.waves-on-a-string",
+   "pattern_id": "wave-speed-and-the-radius-of-the-string",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two strings with circular cross section and made of same material, are stretched to have same amount of tension. A transverse wave is then made to pass through both the strings. The velocity of the wave in the first string having the radius of cross section $R$ is $v_{1}$, and that in the other string having radius of cross section $R/2$ is $v_{2}$. Then $\\dfrac{v_{2}}{v_{1}}=$",
+   "options": [
+    "$4$",
+    "$2$",
+    "(option not legible in the source)",
+    "$\\sqrt2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$2$"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (3) did not print in the source paper; the slot shows a broken-image placeholder, so the option list cannot be transcribed faithfully. Our derivation gives 2, which is option (2), and the official key agrees. Since the strings share a material and a tension, mu = rho pi r^2 gives v = sqrt(T/mu) proportional to 1/r, so halving the radius doubles the speed. Held only because one option is missing, not because of any disagreement over the answer."
   },
   {
    "id": "jee-main-2025-04-08-s2-q35",
@@ -1293,22 +1298,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.waves",
    "chapter_name": "Waves & Sound",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.waves.superposition-of-harmonic-waves",
+   "pattern_id": "resultant-amplitude-and-phase-from-two-waves",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The amplitude and phase of a wave that is formed by the superposition of two harmonic travelling waves, $y_{1}(x,t)=4\\sin(kx-\\omega t)$ and $y_{2}(x,t)=2\\sin\\left(kx-\\omega t+\\dfrac{2\\pi}{3}\\right)$, are: (Take the angular frequency of initial waves same as $\\omega$)",
+   "options": [
+    "$\\left[2\\sqrt3,\\ \\pi/6\\right]$",
+    "(option not legible in the source)",
+    "$\\left[\\sqrt3,\\ \\pi/6\\right]$",
+    "$\\left[6,\\ 2\\pi/3\\right]$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\left[2\\sqrt3,\\ \\pi/6\\right]$"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (2) did not print in the source paper; the slot shows a broken-image placeholder, so the option list cannot be transcribed faithfully. Our derivation gives [2 sqrt(3), pi/6], which is option (1), and the official key agrees: with delta = 2 pi / 3, A = sqrt(16 + 4 - 8) = 2 sqrt(3) and tan(phi) = (2 sin 120)/(4 + 2 cos 120) = 1/sqrt(3). Held only because one option is missing, not because of any disagreement over the answer."
   },
   {
    "id": "jee-main-2025-04-08-s2-q41",

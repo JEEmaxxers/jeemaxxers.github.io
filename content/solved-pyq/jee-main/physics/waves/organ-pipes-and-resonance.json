@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.waves",
+ "chapterSlug": "waves",
+ "chapterFullSlug": "phy-waves",
+ "chapterName": "Waves & Sound",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.waves.organ-pipes-and-resonance",
+ "subtopicSlug": "organ-pipes-and-resonance",
+ "subtopicName": "Organ pipes and resonance",
+ "patterns": [
+  {
+   "id": "matching-harmonics-of-closed-and-open-pipes",
+   "name": "Matching harmonics of a closed and an open pipe",
+   "approach_note": "Write both frequencies from scratch rather than recalling a ratio. A closed pipe supports only odd harmonics, $f_{n}=(2n-1)v/4L$; an open pipe supports all of them, $f_{n}=nv/2L$. The phrase \"first overtone\" means the **second** mode — the first one above the fundamental — which for an open pipe is $2\\cdot v/2L=v/L$ and for a closed pipe is $3v/4L$. Then set the two equal; $v$ always cancels.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q49",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.waves",
+   "chapter_name": "Waves & Sound",
+   "subtopic": "phy.waves.organ-pipes-and-resonance",
+   "pattern_id": "matching-harmonics-of-closed-and-open-pipes",
+   "format": "single",
+   "question": "The fundamental frequency of a closed organ pipe is equal to the first overtone frequency of an open organ pipe. If length of the open pipe is 60 cm, the length of the closed pipe will be:",
+   "options": [
+    "60 cm",
+    "45 cm",
+    "30 cm",
+    "15 cm"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "15 cm"
+   },
+   "answer_source": "official",
+   "solution": "**Write both frequencies from first principles.**\n\n*Closed pipe* (one end closed): a node at the closed end and an antinode at the open end. The fundamental fits a quarter wavelength in the pipe, so $\\lambda=4L_{c}$ and\n\n$$f_{c}=\\frac{v}{4L_{c}}.$$\n\n*Open pipe* (both ends open): antinodes at both ends, fundamental $\\lambda=2L_{o}$, giving $f_{1}=\\dfrac{v}{2L_{o}}$. An open pipe supports **all** harmonics, so its modes are $nv/2L_{o}$.\n\n**Pin down \"first overtone\".** The overtones are the modes above the fundamental, numbered from one. So the first overtone of the open pipe is its **second** harmonic:\n\n$$f_{\\text{overtone}}=2\\times\\frac{v}{2L_{o}}=\\frac{v}{L_{o}}.$$\n\nThis is the single step that decides the question — \"first overtone\" is not the first harmonic.\n\n**Set them equal.**\n\n$$\\frac{v}{4L_{c}}=\\frac{v}{L_{o}}\\ \\Longrightarrow\\ L_{o}=4L_{c}\\ \\Longrightarrow\\ L_{c}=\\frac{L_{o}}{4}=\\frac{60}{4}=15\\ \\text{cm}.$$\n\nThe speed of sound $v$ cancels, as it must — both pipes are in the same air.\n\n**Answer: 15 cm, option (4).**\n\n**Check the numbers.** With $v=340$ m s$^{-1}$: the open pipe's first overtone is $340/0.60\\approx567$ Hz, and the closed pipe's fundamental is $340/(4\\times0.15)=340/0.60\\approx567$ Hz. They match.\n\n**Where the distractors come from.** Reading \"first overtone\" as the fundamental gives $v/4L_{c}=v/2L_{o}$ and $L_{c}=30$ cm, option (3). Using the closed pipe's *first overtone* ($3v/4L_{c}$) by mistake gives $45$ cm, option (2). Both are single misreadings of which mode is meant, so it is worth writing the harmonic number explicitly before equating anything.\n\n**The two harmonic series, worth memorising.** Closed pipe: $f,3f,5f,\\dots$ — odd multiples only, because a node at one end and an antinode at the other forces an odd number of quarter-wavelengths. Open pipe: $f,2f,3f,\\dots$ — all multiples.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

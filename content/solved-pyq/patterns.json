@@ -3934,6 +3934,13 @@
    "approach_note": "Compare the obstacle size $a$ with $\\lambda$. For $a\\gg\\lambda$, rays travel straight and you get geometrical optics — reflection and refraction. For $a\\sim\\lambda$, diffraction dominates. For $a\\ll\\lambda$ the object cannot cast a shadow at all and simply re-radiates: that is scattering. Compute $\\lambda$ from the frequency first, so the comparison is with a real number."
   }
  ],
+ "phy.waves.organ-pipes-and-resonance": [
+  {
+   "id": "matching-harmonics-of-closed-and-open-pipes",
+   "name": "Matching harmonics of a closed and an open pipe",
+   "approach_note": "Write both frequencies from scratch rather than recalling a ratio. A closed pipe supports only odd harmonics, $f_{n}=(2n-1)v/4L$; an open pipe supports all of them, $f_{n}=nv/2L$. The phrase \"first overtone\" means the **second** mode — the first one above the fundamental — which for an open pipe is $2\\cdot v/2L=v/L$ and for a closed pipe is $3v/4L$. Then set the two equal; $v$ always cancels."
+  }
+ ],
  "phy.waves.reading-a-wave-equation": [
   {
    "id": "velocity-from-a-wave-equation",
@@ -3944,6 +3951,25 @@
    "id": "wavelength-from-a-wave-equation",
    "name": "Wavelength from the equation",
    "approach_note": "The distance between successive crests is one wavelength, $\\lambda = 2\\pi/k$, where $k$ is the coefficient of $x$. The phase constant and the amplitude play no part."
+  }
+ ],
+ "phy.waves.superposition-of-harmonic-waves": [
+  {
+   "id": "resultant-amplitude-and-phase-from-two-waves",
+   "name": "Resultant amplitude and phase from two harmonic waves",
+   "approach_note": "Treat the two waves as phasors of lengths $A_{1},A_{2}$ separated by the phase difference $\\delta$. Then $A=\\sqrt{A_{1}^{2}+A_{2}^{2}+2A_{1}A_{2}\\cos\\delta}$ and $\\tan\\phi=\\dfrac{A_{2}\\sin\\delta}{A_{1}+A_{2}\\cos\\delta}$, the phase being measured from the **first** wave. Check the answer against the bounds $|A_{1}-A_{2}|\\le A\\le A_{1}+A_{2}$ before choosing."
+  }
+ ],
+ "phy.waves.waves-on-a-string": [
+  {
+   "id": "tension-from-a-wave-equation-and-linear-density",
+   "name": "Tension from a wave equation and the linear density",
+   "approach_note": "Read $\\omega$ and $k$ straight off the argument of the sine — the amplitude and its sign are irrelevant to the speed — then $v=\\omega/k$ and $T=\\mu v^{2}$. Convert $\\mu$ to kg m$^{-1}$ first: g cm$^{-1}$ multiplies by $10^{-1}$, not $10^{-3}$ or $10^{-5}$, because the gram and the centimetre both have to be converted."
+  },
+  {
+   "id": "wave-speed-and-the-radius-of-the-string",
+   "name": "Wave speed and the radius of the string",
+   "approach_note": "For a wire of circular cross-section, $\\mu=\\rho\\pi r^{2}$, so at fixed tension and material $v=\\sqrt{T/\\mu}\\propto1/r$ — **inversely as the radius, not as its square**. Halving the radius quarters the linear density and therefore doubles the speed. Writing $\\mu$ in terms of $\\rho$ and $r$ before taking the ratio keeps the power straight."
   }
  ],
  "phy.work-energy.work-and-power-from-forces": [

@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **230** |
-| Held (not published) | 13 |
-| Not yet transcribed | 102 |
+| **Published so far** | **232** |
+| Held (not published) | 15 |
+| Not yet transcribed | 98 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 78 | 55 | 97 | 230 |
-| Subtopics used | 38 | 33 | 45 | 116 |
-| Patterns used | 73 | 51 | 87 | 211 |
+| Published questions | 80 | 55 | 97 | 232 |
+| Subtopics used | 40 | 33 | 45 | 118 |
+| Patterns used | 75 | 51 | 87 | 213 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,9 +51,9 @@ adds.
 
 ### Combined
 
-899 published, 19 held, 102 still to transcribe, of 1020 questions in the two
-batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
+901 published, 21 held, 98 still to transcribe, of 1020 questions in the two
+batches. Built site: 645 pages. `node scripts/audit.mjs --dist` passes.
+0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -194,6 +194,7 @@ batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Mechanical Properties of Fluids | 4 | 4 | 4 |
 | Physics | Wave Optics | 4 | 3 | 4 |
 | Physics | Dual Nature of Matter & Radiation | 4 | 2 | 4 |
+| Physics | Waves | 2 | 2 | 2 |
 
 ---
 
@@ -221,8 +222,8 @@ confirms.
 
 ### Batch 2
 
-Thirteen more are held. Two are disagreements with the official key; the other
-eleven are questions the source itself does not state usably — the paper itself does not print something we would
+Fifteen more are held. Two are disagreements with the official key; the other
+thirteen are questions the source itself does not state usably — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
@@ -240,8 +241,10 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2025-04-08-s2-q58` | `che.d-f-block.colour-and-magnetic-behaviour` | Option (4) is a broken image. Our ordering (Cr²⁺ > Cr³⁺ > Cu²⁺ > Cu⁺) agrees with the key. |
 | `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3) is a broken image. Our chemistry agrees with the key. |
 | `jee-main-2025-04-08-s2-q10` | `mat.straight-lines.distances-angles-and-triangles` | Option (3) is a broken image. Our value (4) agrees with the key, which selects option (4). |
+| `jee-main-2025-04-08-s2-q34` | `phy.waves.waves-on-a-string` | Option (3) is a broken image. Our ratio 2 agrees with the key, which selects option (2). |
+| `jee-main-2025-04-08-s2-q40` | `phy.waves.superposition-of-harmonic-waves` | Option (2) is a broken image. Our pair [2 sqrt(3), pi/6] agrees with the key, which selects option (1). |
 
-Eight of these eleven come from the same paper, `jee-main-2025-04-08-s2`, whose
+Ten of these thirteen come from the same paper, `jee-main-2025-04-08-s2`, whose
 source crops carry a recurring rendering failure in one option. **Open
 decision:** we have held them for faithfulness. The alternative is to publish
 with a "(option text missing in the source)" placeholder — the answer is never
