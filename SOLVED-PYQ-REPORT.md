@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **251** |
+| **Published so far** | **255** |
 | Held (not published) | 16 |
-| Not yet transcribed | 78 |
+| Not yet transcribed | 74 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 70 | 97 | 251 |
-| Subtopics used | 53 | 42 | 51 | 146 |
-| Patterns used | 79 | 65 | 87 | 231 |
+| Published questions | 84 | 74 | 97 | 255 |
+| Subtopics used | 53 | 45 | 51 | 149 |
+| Patterns used | 79 | 69 | 87 | 235 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-920 published, 22 held, 78 still to transcribe, of 1020 questions in the two
-batches. Built site: 649 pages. `node scripts/audit.mjs --dist` passes.
+924 published, 22 held, 74 still to transcribe, of 1020 questions in the two
+batches. Built site: 651 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -200,6 +200,7 @@ batches. Built site: 649 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Haloalkanes & Haloarenes | 4 | 3 | 4 |
 | Chemistry | Biomolecules | 3 | 3 | 3 |
 | Chemistry | Qualitative & Quantitative Analysis | 4 | 1 | 4 |
+| Chemistry | Some Basic Concepts of Chemistry (Mole Concept) | 4 | 3 | 4 |
 
 ---
 

@@ -17,7 +17,7 @@
    "id": "mass-from-a-balanced-equation",
    "name": "Mass of a reactant from the balanced equation",
    "approach_note": "Balance first, convert the given mass to moles, then use the coefficient ratio. When one reactant is stated to be in excess, the other one sets the scale and no limiting-reagent comparison is needed.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "combustion-product-from-an-empirical-ratio",
@@ -45,12 +45,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 5,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q51",
@@ -213,6 +215,34 @@
    },
    "answer_source": "official",
    "solution": "**Take 100 g of the oxide.**\n$$m_{\\mathrm{Fe}} = 69.9\\ \\mathrm{g}, \\qquad m_{\\mathrm{O}} = 30.1\\ \\mathrm{g}.$$\n\n**Convert to moles.**\n$$n_{\\mathrm{Fe}} = \\frac{69.9}{56} = 1.248, \\qquad n_{\\mathrm{O}} = \\frac{30.1}{16} = 1.881.$$\n\n**Simplest ratio.**\n$$\\mathrm{Fe} : \\mathrm{O} = 1 : \\frac{1.881}{1.248} = 1 : 1.507 \\approx 2 : 3.$$\n\nSo the empirical formula is $\\mathrm{Fe_2O_3}$.\n\n**Cross-check the candidates' own iron percentages.**\n\n| Formula | % Fe |\n| --- | --- |\n| FeO | $56/72 = 77.8\\%$ |\n| Fe$_2$O$_3$ | $112/160 = 70.0\\%$ |\n| Fe$_3$O$_4$ | $168/232 = 72.4\\%$ |\n\nOnly Fe$_2$O$_3$ is close to 69.9%.\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q81",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 81,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "mass-from-a-balanced-equation",
+   "format": "numerical",
+   "question": "Number of moles of methane required to produce 22 g $\\mathrm{CO_{2(g)}}$ after combustion is $x\\times10^{-2}$ moles. The value of $x$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 50,
+    "text": "50"
+   },
+   "answer_source": "official",
+   "solution": "**Balance the combustion first.**\n\n$$\\mathrm{CH_4}+2\\,\\mathrm{O_2}\\ \\longrightarrow\\ \\mathrm{CO_2}+2\\,\\mathrm{H_2O}$$\n\nThe mole ratio that matters is $\\mathrm{CH_4}:\\mathrm{CO_2}=1:1$, which is obvious once you notice that methane has exactly one carbon and every carbon ends up in one $\\mathrm{CO_2}$. The oxygen coefficient plays no part in this question.\n\n**Convert the mass of $\\mathrm{CO_2}$ to moles.**\n\n$$M_{\\mathrm{CO_2}}=12+2(16)=44\\ \\text{g mol}^{-1},\\qquad n_{\\mathrm{CO_2}}=\\frac{22}{44}=0.5\\ \\text{mol}.$$\n\n**Apply the ratio.**\n\n$$n_{\\mathrm{CH_4}}=n_{\\mathrm{CO_2}}=0.5\\ \\text{mol}.$$\n\n**Match the requested form.** The answer is to be reported as $x\\times10^{-2}$:\n\n$$0.5=50\\times10^{-2}\\ \\Longrightarrow\\ x=50.$$\n\n**Answer: 50**\n\n**The step that is easy to fumble.** Nothing in the chemistry is hard; the mistake, when it happens, is in the last line. Reading the answer straight off as $0.5$ and writing $x=0.5$ ignores the $10^{-2}$ the question asked for, and writing $x=5$ is an error of one power of ten. Converting deliberately — $0.5=0.5\\times10^{0}=50\\times10^{-2}$ — costs nothing and settles it.\n\n**Why oxygen is not the limiting reagent here.** The question asks what is *required* to produce the stated $\\mathrm{CO_2}$, so complete combustion with enough oxygen is assumed. Had the oxygen been fixed instead, you would compare $n_{\\mathrm{O_2}}/2$ with $n_{\\mathrm{CH_4}}/1$ and work from the smaller — but that is a different question from this one.",
    "svg": null,
    "status": "published",
    "notes": ""

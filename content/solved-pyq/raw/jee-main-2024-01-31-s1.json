@@ -2603,11 +2603,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.mole-concept",
    "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.mole-concept.stoichiometry-and-composition",
+   "pattern_id": "mass-from-a-balanced-equation",
    "format": "numerical",
-   "question": "",
+   "question": "Number of moles of methane required to produce 22 g $\\mathrm{CO_{2(g)}}$ after combustion is $x\\times10^{-2}$ moles. The value of $x$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2615,10 +2615,10 @@
     "text": "50"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Balance the combustion first.**\n\n$$\\mathrm{CH_4}+2\\,\\mathrm{O_2}\\ \\longrightarrow\\ \\mathrm{CO_2}+2\\,\\mathrm{H_2O}$$\n\nThe mole ratio that matters is $\\mathrm{CH_4}:\\mathrm{CO_2}=1:1$, which is obvious once you notice that methane has exactly one carbon and every carbon ends up in one $\\mathrm{CO_2}$. The oxygen coefficient plays no part in this question.\n\n**Convert the mass of $\\mathrm{CO_2}$ to moles.**\n\n$$M_{\\mathrm{CO_2}}=12+2(16)=44\\ \\text{g mol}^{-1},\\qquad n_{\\mathrm{CO_2}}=\\frac{22}{44}=0.5\\ \\text{mol}.$$\n\n**Apply the ratio.**\n\n$$n_{\\mathrm{CH_4}}=n_{\\mathrm{CO_2}}=0.5\\ \\text{mol}.$$\n\n**Match the requested form.** The answer is to be reported as $x\\times10^{-2}$:\n\n$$0.5=50\\times10^{-2}\\ \\Longrightarrow\\ x=50.$$\n\n**Answer: 50**\n\n**The step that is easy to fumble.** Nothing in the chemistry is hard; the mistake, when it happens, is in the last line. Reading the answer straight off as $0.5$ and writing $x=0.5$ ignores the $10^{-2}$ the question asked for, and writing $x=5$ is an error of one power of ten. Converting deliberately — $0.5=0.5\\times10^{0}=50\\times10^{-2}$ — costs nothing and settles it.\n\n**Why oxygen is not the limiting reagent here.** The question asks what is *required* to produce the stated $\\mathrm{CO_2}$, so complete combustion with enough oxygen is assumed. Had the oxygen been fixed instead, you would compare $n_{\\mathrm{O_2}}/2$ with $n_{\\mathrm{CH_4}}/1$ and work from the smaller — but that is a different question from this one.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q82",

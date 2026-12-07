@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.mole-concept",
+ "chapterSlug": "mole-concept",
+ "chapterFullSlug": "che-mole-concept",
+ "chapterName": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.mole-concept.significant-figures",
+ "subtopicSlug": "significant-figures",
+ "subtopicName": "Significant figures and precision",
+ "patterns": [
+  {
+   "id": "counting-significant-figures",
+   "name": "Counting the significant figures in a number",
+   "approach_note": "Work left to right from the **first non-zero digit** and count everything after it, deciding each zero by where it sits: zeros *between* significant digits always count, trailing zeros count **only when a decimal point is written**, and leading zeros never count. The power of ten is bookkeeping about the size of the number, not about how well it is known, so it never changes the count.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q51",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 51,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.significant-figures",
+   "pattern_id": "counting-significant-figures",
+   "format": "numerical",
+   "question": "The number of significant figures in $50000.020\\times10^{-3}$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 8,
+    "text": "8"
+   },
+   "answer_source": "official",
+   "solution": "**Ignore the power of ten first.** $\\times10^{-3}$ only moves the decimal point. It tells you how large the number is, not how precisely it was measured, so it never adds or removes a significant figure. The whole question is about the digits in $50000.020$.\n\n**Apply the three rules in order.**\n\n1. **Every non-zero digit counts.** Here that is the leading $5$ and the $2$.\n2. **Zeros between significant digits count.** The four zeros in $50\\,000$ sit between the $5$ and the digits after the decimal point, so all four are counted.\n3. **Trailing zeros count when a decimal point is written.** There is one: the final $0$ in $.020$. It would be meaningless to write it unless the measurement were good to that place, which is exactly why the rule exists. The $0$ immediately after the decimal point is likewise enclosed, between the four zeros before it and the $2$ after it.\n\n**Count the digits.**\n\n| Digit | $5$ | $0$ | $0$ | $0$ | $0$ | $0$ | $2$ | $0$ |\n| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| Why it counts | non-zero | enclosed | enclosed | enclosed | enclosed | enclosed | non-zero | trailing, after a decimal point |\n\nEvery digit written is significant, and there are **8** of them.\n\n**Answer: 8**\n\n**Why the decimal point does all the work.** Written as $50000$ with no decimal point, the trailing zeros would be ambiguous and the number would be read as having only one significant figure. The moment $.020$ is attached, every zero in front of it becomes enclosed and the number is being claimed to all eight digits. That is the single contrast this question is built on:\n\n$$50000\\ \\to\\ 1\\ \\text{s.f.},\\qquad 50000.\\ \\to\\ 5\\ \\text{s.f.},\\qquad 50000.020\\ \\to\\ 8\\ \\text{s.f.}$$\n\n**A check in scientific notation.** Writing the value out as $5.0000020\\times10^{1}\\times10^{-3}=5.0000020\\times10^{-2}$ makes the count immediate: the mantissa $5.0000020$ has eight digits, and the exponent is not one of them.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

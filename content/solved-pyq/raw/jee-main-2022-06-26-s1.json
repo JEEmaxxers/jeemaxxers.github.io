@@ -1917,22 +1917,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.mole-concept",
    "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.mole-concept.concentration-terms",
+   "pattern_id": "molarity-from-mass-percent-and-density",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A commercially sold conc. HCl is 35% HCl by mass. If the density of this commercial acid is 1.46 g/mL, the molarity of this solution is:\n\n(Atomic mass : Cl = 35.5 amu, H = 1 amu)",
+   "options": [
+    "10.2 M",
+    "12.5 M",
+    "14.0 M",
+    "18.2 M"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "14.0 M"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Choose a basis.** \"35% HCl by mass\" is a ratio, so any amount will do; taking **100 g of solution** is the choice that makes the percentage read directly:\n\n$$\\text{mass of HCl}=35\\ \\text{g},\\qquad\\text{mass of solution}=100\\ \\text{g}.$$\n\n**Moles of solute.**\n\n$$M_{\\mathrm{HCl}}=1+35.5=36.5\\ \\text{g mol}^{-1},\\qquad n=\\frac{35}{36.5}=0.9589\\ \\text{mol}.$$\n\n**Volume of solution.** This is where the density enters, and it must be applied to the **whole solution**, not to the HCl:\n\n$$V=\\frac{m}{d}=\\frac{100\\ \\text{g}}{1.46\\ \\text{g mL}^{-1}}=68.49\\ \\text{mL}=0.06849\\ \\text{L}.$$\n\n**Molarity.**\n\n$$M=\\frac{n}{V}=\\frac{0.9589}{0.06849}=14.0\\ \\text{mol L}^{-1}.$$\n\n**Answer: 14.0 M, option (3).**\n\n**The shortcut, and where it comes from.** Collapsing the three steps above gives the standard formula\n\n$$M=\\frac{10\\times\\%\\text{w/w}\\times d}{M_{\\text{solute}}}=\\frac{10\\times35\\times1.46}{36.5}=\\frac{511}{36.5}=14.0\\ \\text{M},$$\n\nwhere the $10$ is nothing more than $1000\\,\\text{mL L}^{-1}$ divided by the $100$ g basis. Deriving it once, as above, is worth more than memorising it, because the same reasoning with the mass of **solvent** (here $100-35=65$ g) gives molality instead:\n\n$$m=\\frac{0.9589}{0.065}=14.75\\ \\text{mol kg}^{-1}.$$\n\n**A sanity check on the size.** Concentrated hydrochloric acid off the shelf is about 12 M at 37% and density 1.18. The 14 M here is higher because the question's density, 1.46 g mL$^{-1}$, is well above the real value for aqueous HCl — the numbers are invented, but the method is the same. Either way the answer must be a *large* number, which immediately rules out any option near 1 M, and the ordering of the four choices tells you the examiner is testing whether the density was applied to the solution or to the solvent.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q62",

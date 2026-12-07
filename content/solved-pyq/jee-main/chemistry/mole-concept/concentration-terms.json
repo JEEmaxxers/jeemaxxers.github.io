@@ -1,0 +1,101 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.mole-concept",
+ "chapterSlug": "mole-concept",
+ "chapterFullSlug": "che-mole-concept",
+ "chapterName": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.mole-concept.concentration-terms",
+ "subtopicSlug": "concentration-terms",
+ "subtopicName": "Concentration terms: molarity, molality and mole fraction",
+ "patterns": [
+  {
+   "id": "molarity-from-mass-percent-and-density",
+   "name": "Molarity from mass percent and density",
+   "approach_note": "Take **100 g of solution** as the basis; then the mass percent *is* the mass of solute in grams, and the density converts that same 100 g into a volume. Molarity is then moles of solute over litres of **solution**, which collapses to $M=\\dfrac{10\\,\\times\\,\\%\\text{w/w}\\,\\times\\,d}{M_{\\text{solute}}}$ with $d$ in g mL$^{-1}$. Using the mass of *solvent* instead of solution is the usual slip — that would be molality.",
+   "count": 1
+  },
+  {
+   "id": "molarity-from-a-gravimetric-precipitate",
+   "name": "Molarity from the mass of a precipitate",
+   "approach_note": "A gravimetric determination is a mole-ratio problem with a weighing at the end. Convert the precipitate's mass to moles, carry those moles back through the balanced equation to the ion being determined — the ratio is 1 : 1 whenever the precipitate contains one of that ion — and divide by the volume of the **original solution** in litres, not by any volume of reagent added.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2022
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q71",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 71,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.concentration-terms",
+   "pattern_id": "molarity-from-a-gravimetric-precipitate",
+   "format": "numerical",
+   "question": "20 mL of sodium iodide solution gave 4.74 g silver iodide when treated with excess of silver nitrate solution. The molarity of the sodium iodide solution is ______ M. (Nearest Integer value)\n\n(Given : Na = 23, I = 127, Ag = 108, N = 14, O = 16 g mol$^{-1}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Write the reaction.** Silver nitrate precipitates iodide quantitatively:\n\n$$\\mathrm{NaI}+\\mathrm{AgNO_3}\\ \\longrightarrow\\ \\mathrm{AgI}\\!\\downarrow+\\mathrm{NaNO_3}$$\n\nThe silver nitrate is in **excess**, so every iodide in the sample is captured and the mole ratio $\\mathrm{NaI}:\\mathrm{AgI}$ is $1:1$. Weighing the precipitate therefore counts the iodide exactly — which is the whole idea of a gravimetric determination.\n\n**Moles of precipitate.**\n\n$$M_{\\mathrm{AgI}}=108+127=235\\ \\text{g mol}^{-1},\\qquad n_{\\mathrm{AgI}}=\\frac{4.74}{235}=0.02017\\ \\text{mol}.$$\n\n**Moles of sodium iodide, and the molarity.** The $1:1$ ratio carries the count straight across, and the volume is that of the **original NaI solution**, 20 mL:\n\n$$n_{\\mathrm{NaI}}=0.02017\\ \\text{mol},\\qquad M=\\frac{0.02017\\ \\text{mol}}{0.020\\ \\text{L}}=1.0085\\ \\text{mol L}^{-1}.$$\n\n$$\\text{Nearest integer}=1.$$\n\n**Answer: 1**\n\n**Two numbers that are given only to be ignored.** The molar masses of sodium, nitrogen and oxygen appear in the data, but neither $\\mathrm{NaI}$ nor $\\mathrm{AgNO_3}$ is ever weighed — only the $\\mathrm{AgI}$ is. Supplying unused data is a standard way of checking that you have identified *which* species the weighing actually counts.\n\n**A check on the arithmetic without a calculator.** $0.02\\times235=4.70$, so $4.74$ g is just over $0.02$ mol. Divided by $0.020$ L that is just over $1$ M, and the question's \"nearest integer\" instruction tells you it was meant to land near a whole number. The small excess, $1.0085$ rather than exactly $1$, is the rounding in the mass, not a mistake.\n\n**The slip to avoid.** Dividing by a volume of silver nitrate, or by the combined volume after mixing, would give some smaller number. Molarity here is a property of the solution that was *sampled*, so the 20 mL is the only volume in the calculation.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q61",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.mole-concept",
+   "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
+   "subtopic": "che.mole-concept.concentration-terms",
+   "pattern_id": "molarity-from-mass-percent-and-density",
+   "format": "single",
+   "question": "A commercially sold conc. HCl is 35% HCl by mass. If the density of this commercial acid is 1.46 g/mL, the molarity of this solution is:\n\n(Atomic mass : Cl = 35.5 amu, H = 1 amu)",
+   "options": [
+    "10.2 M",
+    "12.5 M",
+    "14.0 M",
+    "18.2 M"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "14.0 M"
+   },
+   "answer_source": "official",
+   "solution": "**Choose a basis.** \"35% HCl by mass\" is a ratio, so any amount will do; taking **100 g of solution** is the choice that makes the percentage read directly:\n\n$$\\text{mass of HCl}=35\\ \\text{g},\\qquad\\text{mass of solution}=100\\ \\text{g}.$$\n\n**Moles of solute.**\n\n$$M_{\\mathrm{HCl}}=1+35.5=36.5\\ \\text{g mol}^{-1},\\qquad n=\\frac{35}{36.5}=0.9589\\ \\text{mol}.$$\n\n**Volume of solution.** This is where the density enters, and it must be applied to the **whole solution**, not to the HCl:\n\n$$V=\\frac{m}{d}=\\frac{100\\ \\text{g}}{1.46\\ \\text{g mL}^{-1}}=68.49\\ \\text{mL}=0.06849\\ \\text{L}.$$\n\n**Molarity.**\n\n$$M=\\frac{n}{V}=\\frac{0.9589}{0.06849}=14.0\\ \\text{mol L}^{-1}.$$\n\n**Answer: 14.0 M, option (3).**\n\n**The shortcut, and where it comes from.** Collapsing the three steps above gives the standard formula\n\n$$M=\\frac{10\\times\\%\\text{w/w}\\times d}{M_{\\text{solute}}}=\\frac{10\\times35\\times1.46}{36.5}=\\frac{511}{36.5}=14.0\\ \\text{M},$$\n\nwhere the $10$ is nothing more than $1000\\,\\text{mL L}^{-1}$ divided by the $100$ g basis. Deriving it once, as above, is worth more than memorising it, because the same reasoning with the mass of **solvent** (here $100-35=65$ g) gives molality instead:\n\n$$m=\\frac{0.9589}{0.065}=14.75\\ \\text{mol kg}^{-1}.$$\n\n**A sanity check on the size.** Concentrated hydrochloric acid off the shelf is about 12 M at 37% and density 1.18. The 14 M here is higher because the question's density, 1.46 g mL$^{-1}$, is well above the real value for aqueous HCl — the numbers are invented, but the method is the same. Either way the answer must be a *large* number, which immediately rules out any option near 1 M, and the ordering of the four choices tells you the examiner is testing whether the density was applied to the solution or to the solvent.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

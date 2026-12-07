@@ -838,6 +838,18 @@
    "approach_note": "A zero-order plot of $[R]$ against $t$ is a straight line; any curve that bends is of higher order. With the same starting concentration, the curve that falls fastest belongs to the largest $k$ — but only if the two curves have the same order, since otherwise $k$ carries different units and cannot be compared at all."
   }
  ],
+ "che.mole-concept.concentration-terms": [
+  {
+   "id": "molarity-from-mass-percent-and-density",
+   "name": "Molarity from mass percent and density",
+   "approach_note": "Take **100 g of solution** as the basis; then the mass percent *is* the mass of solute in grams, and the density converts that same 100 g into a volume. Molarity is then moles of solute over litres of **solution**, which collapses to $M=\\dfrac{10\\,\\times\\,\\%\\text{w/w}\\,\\times\\,d}{M_{\\text{solute}}}$ with $d$ in g mL$^{-1}$. Using the mass of *solvent* instead of solution is the usual slip — that would be molality."
+  },
+  {
+   "id": "molarity-from-a-gravimetric-precipitate",
+   "name": "Molarity from the mass of a precipitate",
+   "approach_note": "A gravimetric determination is a mole-ratio problem with a weighing at the end. Convert the precipitate's mass to moles, carry those moles back through the balanced equation to the ion being determined — the ratio is 1 : 1 whenever the precipitate contains one of that ion — and divide by the volume of the **original solution** in litres, not by any volume of reagent added."
+  }
+ ],
  "che.mole-concept.moles-volumes-and-atom-counts": [
   {
    "id": "moles-and-molecules-from-a-gas-volume",
@@ -858,6 +870,13 @@
    "id": "matching-masses-to-atom-counts",
    "name": "Matching masses to numbers of atoms",
    "approach_note": "Each mass here is chosen to give a round number of moles, so divide by the molar mass first and the arithmetic collapses. Then multiply by the atoms per formula unit — 3 for water, 7 for sulphuric acid, 2 for NaCl, 1 for carbon."
+  }
+ ],
+ "che.mole-concept.significant-figures": [
+  {
+   "id": "counting-significant-figures",
+   "name": "Counting the significant figures in a number",
+   "approach_note": "Work left to right from the **first non-zero digit** and count everything after it, deciding each zero by where it sits: zeros *between* significant digits always count, trailing zeros count **only when a decimal point is written**, and leading zeros never count. The power of ten is bookkeeping about the size of the number, not about how well it is known, so it never changes the count."
   }
  ],
  "che.mole-concept.stoichiometry-and-composition": [

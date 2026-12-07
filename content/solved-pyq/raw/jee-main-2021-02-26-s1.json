@@ -1628,11 +1628,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.mole-concept",
    "chapter_name": "Some Basic Concepts (Mole Concept, Stoichiometry)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.mole-concept.significant-figures",
+   "pattern_id": "counting-significant-figures",
    "format": "numerical",
-   "question": "",
+   "question": "The number of significant figures in $50000.020\\times10^{-3}$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1640,10 +1640,10 @@
     "text": "8"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Ignore the power of ten first.** $\\times10^{-3}$ only moves the decimal point. It tells you how large the number is, not how precisely it was measured, so it never adds or removes a significant figure. The whole question is about the digits in $50000.020$.\n\n**Apply the three rules in order.**\n\n1. **Every non-zero digit counts.** Here that is the leading $5$ and the $2$.\n2. **Zeros between significant digits count.** The four zeros in $50\\,000$ sit between the $5$ and the digits after the decimal point, so all four are counted.\n3. **Trailing zeros count when a decimal point is written.** There is one: the final $0$ in $.020$. It would be meaningless to write it unless the measurement were good to that place, which is exactly why the rule exists. The $0$ immediately after the decimal point is likewise enclosed, between the four zeros before it and the $2$ after it.\n\n**Count the digits.**\n\n| Digit | $5$ | $0$ | $0$ | $0$ | $0$ | $0$ | $2$ | $0$ |\n| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| Why it counts | non-zero | enclosed | enclosed | enclosed | enclosed | enclosed | non-zero | trailing, after a decimal point |\n\nEvery digit written is significant, and there are **8** of them.\n\n**Answer: 8**\n\n**Why the decimal point does all the work.** Written as $50000$ with no decimal point, the trailing zeros would be ambiguous and the number would be read as having only one significant figure. The moment $.020$ is attached, every zero in front of it becomes enclosed and the number is being claimed to all eight digits. That is the single contrast this question is built on:\n\n$$50000\\ \\to\\ 1\\ \\text{s.f.},\\qquad 50000.\\ \\to\\ 5\\ \\text{s.f.},\\qquad 50000.020\\ \\to\\ 8\\ \\text{s.f.}$$\n\n**A check in scientific notation.** Writing the value out as $5.0000020\\times10^{1}\\times10^{-3}=5.0000020\\times10^{-2}$ makes the count immediate: the mantissa $5.0000020$ has eight digits, and the exponent is not one of them.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q52",
