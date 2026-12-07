@@ -663,22 +663,27 @@
    "unit": "Trigonometry",
    "chapter": "mat.inverse-trig",
    "chapter_name": "Inverse Trigonometric Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "inverse-sines-summing-to-pi-as-a-triangle",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For $\\alpha,\\beta,\\gamma\\neq0$, if $\\sin^{-1}\\alpha+\\sin^{-1}\\beta+\\sin^{-1}\\gamma=\\pi$ and $(\\alpha+\\beta+\\gamma)(\\alpha-\\gamma+\\beta)=3\\alpha\\beta$, then $\\gamma$ equals",
+   "options": [
+    "$\\dfrac{\\sqrt3}{2}$",
+    "$\\dfrac{1}{\\sqrt2}$",
+    "$\\sqrt3$",
+    "$\\dfrac{\\sqrt3-1}{2\\sqrt2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{\\sqrt3}{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the first condition as a triangle.** Put\n\n$$A=\\sin^{-1}\\alpha,\\qquad B=\\sin^{-1}\\beta,\\qquad C=\\sin^{-1}\\gamma,$$\n\nso that $A+B+C=\\pi$ — the three are the angles of a triangle, and\n\n$$\\alpha=\\sin A,\\qquad \\beta=\\sin B,\\qquad \\gamma=\\sin C.$$\n\nBy the sine rule the sides $a,b,c$ of that triangle satisfy $a:b:c=\\sin A:\\sin B:\\sin C=\\alpha:\\beta:\\gamma$.\n\n**Simplify the second condition.** It is homogeneous of degree two on both sides, so the constant of proportionality cancels and it may be read directly as a relation among the sides:\n\n$$(\\alpha+\\beta+\\gamma)(\\alpha+\\beta-\\gamma)=3\\alpha\\beta$$\n\nThe left side is a difference of squares:\n\n$$(\\alpha+\\beta)^{2}-\\gamma^{2}=3\\alpha\\beta$$\n$$\\alpha^{2}+2\\alpha\\beta+\\beta^{2}-\\gamma^{2}=3\\alpha\\beta$$\n$$\\alpha^{2}+\\beta^{2}-\\gamma^{2}=\\alpha\\beta$$\n\n**Apply the cosine rule.** Exactly that combination is what the cosine rule evaluates:\n\n$$\\cos C=\\frac{\\alpha^{2}+\\beta^{2}-\\gamma^{2}}{2\\alpha\\beta}=\\frac{\\alpha\\beta}{2\\alpha\\beta}=\\frac12\\ \\Longrightarrow\\ C=\\frac{\\pi}{3}.$$\n\n**Read off $\\gamma$.**\n\n$$\\gamma=\\sin C=\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$$\n\n**Answer: $\\dfrac{\\sqrt3}{2}$, option (1).**\n\n**A check that rules out one option instantly.** $\\gamma=\\sin^{-1}$'s argument, so $|\\gamma|\\le1$ is forced before any algebra. Option (3), $\\sqrt3\\approx1.73$, is outside the domain of $\\sin^{-1}$ and cannot be an answer to this question at all.\n\n**Why the triangle reading is worth the effort.** Without it, the two conditions look unrelated: one is transcendental, the other algebraic. Recognising that $A+B+C=\\pi$ makes them two statements about the same triangle, and the cosine rule is then the bridge. The manipulation to reach $\\alpha^2+\\beta^2-\\gamma^2$ is the only step that needs doing — expanding the product and cancelling $2\\alpha\\beta$ against $3\\alpha\\beta$.\n\n**Verifying with an actual triangle.** Take $C=\\pi/3$ and $A=B=\\pi/3$: then $\\alpha=\\beta=\\gamma=\\sqrt3/2$, and the condition reads $\\left(\\tfrac{3\\sqrt3}{2}\\right)\\left(\\tfrac{\\sqrt3}{2}\\right)=\\tfrac94$ against $3\\left(\\tfrac34\\right)=\\tfrac94$. ✓ Equilateral is one solution; the derivation shows $C=\\pi/3$ is forced in every case, equilateral or not.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q21",

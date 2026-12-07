@@ -36,16 +36,30 @@
    "name": "Sign of a trig value from a multiple of an inverse function",
    "approach_note": "Exact values are not needed - only the quadrant. Bracket each inverse function between two standard angles, multiply the bracket through, and read the sign of the cosine from the interval you land in.",
    "count": 1
+  },
+  {
+   "id": "complementary-identity-to-eliminate-a-parameter",
+   "name": "Using sin⁻¹ + cos⁻¹ = π/2 to eliminate a parameter",
+   "approach_note": "When $\\sin^{-1}x$ and $\\cos^{-1}x$ appear with the *same* $x$, set the common ratio equal to a single constant $k$ and add: the two inverse functions collapse to $\\pi/2$ at once, giving $k$ in terms of the parameters without ever finding $x$. Whatever remains then usually reduces to a double-angle form such as $\\cos(2\\tan^{-1}y)=\\dfrac{1-y^2}{1+y^2}$.",
+   "count": 1
+  },
+  {
+   "id": "inverse-sines-summing-to-pi-as-a-triangle",
+   "name": "Inverse sines summing to π read as a triangle",
+   "approach_note": "$\\sin^{-1}\\alpha+\\sin^{-1}\\beta+\\sin^{-1}\\gamma=\\pi$ says that $\\alpha,\\beta,\\gamma$ are the **sines of the three angles of a triangle**, so by the sine rule they are proportional to its sides. Any homogeneous relation among them can then be read with the cosine rule: expand it until $\\alpha^2+\\beta^2-\\gamma^2$ appears, and that fixes the angle opposite $\\gamma$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s1-q24",
@@ -170,6 +184,72 @@
    },
    "answer_source": "official",
    "solution": "Exact values are not needed - only the quadrant each angle lands in. Bracket the two inverse functions between standard angles.\n\n**Bracketing $\\alpha$.** Since $\\sin^{-1}$ is increasing and\n\n$$\\frac{1}{2} = 0.500 < \\frac{6}{11} = 0.5454 < \\frac{1}{\\sqrt2} = 0.7071$$\n\nwe get $\\dfrac{\\pi}{6} < \\sin^{-1}\\!\\dfrac{6}{11} < \\dfrac{\\pi}{4}$, and tripling,\n\n$$\\frac{\\pi}{2} < \\alpha < \\frac{3\\pi}{4}$$\n\n**Statement II.** $\\alpha$ lies strictly in the second quadrant, where the cosine is negative. So $\\cos\\alpha < 0$ - **true**. (Numerically $\\alpha \\approx 1.730\\ \\mathrm{rad}$ and $\\cos\\alpha \\approx -0.159$.)\n\n**Bracketing $\\beta$.** $\\cos^{-1}$ is *decreasing*, and\n\n$$\\cos\\frac{2\\pi}{5} = 0.309 < \\frac{4}{9} = 0.4444 < \\frac{1}{2} = \\cos\\frac{\\pi}{3}$$\n\nso $\\dfrac{\\pi}{3} < \\cos^{-1}\\!\\dfrac{4}{9} < \\dfrac{2\\pi}{5}$, and tripling,\n\n$$\\pi < \\beta < \\frac{6\\pi}{5}$$\n\n**Statement I.** Adding the two brackets,\n\n$$\\frac{\\pi}{2} + \\pi < \\alpha+\\beta < \\frac{3\\pi}{4} + \\frac{6\\pi}{5}$$\n\n$$\\frac{3\\pi}{2} < \\alpha+\\beta < \\frac{39\\pi}{20} < 2\\pi$$\n\nSo $\\alpha+\\beta$ lies strictly in the **fourth** quadrant, where the cosine is positive. Hence $\\cos(\\alpha+\\beta) > 0$ - **true**. (Numerically $\\alpha+\\beta \\approx 5.061\\ \\mathrm{rad}$ and $\\cos(\\alpha+\\beta) \\approx 0.339$.)\n\nBoth statements are true, so the answer is the first option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q20",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.inverse-trig",
+   "chapter_name": "Inverse Trigonometric Functions",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "inverse-sines-summing-to-pi-as-a-triangle",
+   "format": "single",
+   "question": "For $\\alpha,\\beta,\\gamma\\neq0$, if $\\sin^{-1}\\alpha+\\sin^{-1}\\beta+\\sin^{-1}\\gamma=\\pi$ and $(\\alpha+\\beta+\\gamma)(\\alpha-\\gamma+\\beta)=3\\alpha\\beta$, then $\\gamma$ equals",
+   "options": [
+    "$\\dfrac{\\sqrt3}{2}$",
+    "$\\dfrac{1}{\\sqrt2}$",
+    "$\\sqrt3$",
+    "$\\dfrac{\\sqrt3-1}{2\\sqrt2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{\\sqrt3}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Read the first condition as a triangle.** Put\n\n$$A=\\sin^{-1}\\alpha,\\qquad B=\\sin^{-1}\\beta,\\qquad C=\\sin^{-1}\\gamma,$$\n\nso that $A+B+C=\\pi$ — the three are the angles of a triangle, and\n\n$$\\alpha=\\sin A,\\qquad \\beta=\\sin B,\\qquad \\gamma=\\sin C.$$\n\nBy the sine rule the sides $a,b,c$ of that triangle satisfy $a:b:c=\\sin A:\\sin B:\\sin C=\\alpha:\\beta:\\gamma$.\n\n**Simplify the second condition.** It is homogeneous of degree two on both sides, so the constant of proportionality cancels and it may be read directly as a relation among the sides:\n\n$$(\\alpha+\\beta+\\gamma)(\\alpha+\\beta-\\gamma)=3\\alpha\\beta$$\n\nThe left side is a difference of squares:\n\n$$(\\alpha+\\beta)^{2}-\\gamma^{2}=3\\alpha\\beta$$\n$$\\alpha^{2}+2\\alpha\\beta+\\beta^{2}-\\gamma^{2}=3\\alpha\\beta$$\n$$\\alpha^{2}+\\beta^{2}-\\gamma^{2}=\\alpha\\beta$$\n\n**Apply the cosine rule.** Exactly that combination is what the cosine rule evaluates:\n\n$$\\cos C=\\frac{\\alpha^{2}+\\beta^{2}-\\gamma^{2}}{2\\alpha\\beta}=\\frac{\\alpha\\beta}{2\\alpha\\beta}=\\frac12\\ \\Longrightarrow\\ C=\\frac{\\pi}{3}.$$\n\n**Read off $\\gamma$.**\n\n$$\\gamma=\\sin C=\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$$\n\n**Answer: $\\dfrac{\\sqrt3}{2}$, option (1).**\n\n**A check that rules out one option instantly.** $\\gamma=\\sin^{-1}$'s argument, so $|\\gamma|\\le1$ is forced before any algebra. Option (3), $\\sqrt3\\approx1.73$, is outside the domain of $\\sin^{-1}$ and cannot be an answer to this question at all.\n\n**Why the triangle reading is worth the effort.** Without it, the two conditions look unrelated: one is transcendental, the other algebraic. Recognising that $A+B+C=\\pi$ makes them two statements about the same triangle, and the cosine rule is then the bridge. The manipulation to reach $\\alpha^2+\\beta^2-\\gamma^2$ is the only step that needs doing — expanding the product and cancelling $2\\alpha\\beta$ against $3\\alpha\\beta$.\n\n**Verifying with an actual triangle.** Take $C=\\pi/3$ and $A=B=\\pi/3$: then $\\alpha=\\beta=\\gamma=\\sqrt3/2$, and the condition reads $\\left(\\tfrac{3\\sqrt3}{2}\\right)\\left(\\tfrac{\\sqrt3}{2}\\right)=\\tfrac94$ against $3\\left(\\tfrac34\\right)=\\tfrac94$. ✓ Equilateral is one solution; the derivation shows $C=\\pi/3$ is forced in every case, equilateral or not.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q76",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 76,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.inverse-trig",
+   "chapter_name": "Inverse Trigonometric Functions",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "complementary-identity-to-eliminate-a-parameter",
+   "format": "single",
+   "question": "If $\\dfrac{\\sin^{-1}x}{a}=\\dfrac{\\cos^{-1}x}{b}=\\dfrac{\\tan^{-1}y}{c}$; $0<x<1$, then the value of $\\cos\\left(\\dfrac{\\pi c}{a+b}\\right)$ is:",
+   "options": [
+    "$1-y^{2}$",
+    "$\\dfrac{1-y^{2}}{y\\sqrt{y}}$",
+    "$\\dfrac{1-y^{2}}{1+y^{2}}$",
+    "$\\dfrac{1-y^{2}}{2y}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{1-y^{2}}{1+y^{2}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Name the common ratio.** Let\n\n$$\\frac{\\sin^{-1}x}{a}=\\frac{\\cos^{-1}x}{b}=\\frac{\\tan^{-1}y}{c}=k,$$\n\nso that\n\n$$\\sin^{-1}x=ak,\\qquad \\cos^{-1}x=bk,\\qquad \\tan^{-1}y=ck.$$\n\n**Add the first two.** This is the whole idea — the same $x$ appears in both, so the complementary identity applies:\n\n$$\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}\\ \\Longrightarrow\\ ak+bk=\\frac{\\pi}{2}\\ \\Longrightarrow\\ k=\\frac{\\pi}{2(a+b)}.$$\n\nNotice that $x$ itself has disappeared. It is never needed, which is why the question can quote the answer purely in terms of $y$.\n\n**Build the argument asked for.** From the third equation, $\\tan^{-1}y=ck$, so\n\n$$\\frac{\\pi c}{a+b}=2ck=2\\tan^{-1}y.$$\n\n**Evaluate the cosine.** Writing $\\theta=\\tan^{-1}y$, so that $\\tan\\theta=y$, the double-angle formula in terms of the tangent gives\n\n$$\\cos\\left(\\frac{\\pi c}{a+b}\\right)=\\cos 2\\theta=\\frac{1-\\tan^{2}\\theta}{1+\\tan^{2}\\theta}=\\frac{1-y^{2}}{1+y^{2}}.$$\n\n**Answer: $\\dfrac{1-y^{2}}{1+y^{2}}$, option (3).**\n\n**Where the distractors come from.** They are the other members of the double-angle family, each correct for a different function:\n\n$$\\sin 2\\theta=\\frac{2y}{1+y^{2}},\\qquad \\tan 2\\theta=\\frac{2y}{1-y^{2}},\\qquad \\cos 2\\theta=\\frac{1-y^{2}}{1+y^{2}}.$$\n\nOption (4), $\\dfrac{1-y^2}{2y}$, is $\\cot 2\\theta$; option (1) drops the denominator altogether. Only one of the four has the $1+y^2$ that the cosine needs.\n\n**A numerical check.** Take $y=1$, so $\\tan^{-1}y=\\pi/4$ and the argument is $\\pi/2$. The answer should be $\\cos(\\pi/2)=0$, and $\\dfrac{1-1}{1+1}=0$. ✓ Taking $y=\\tan(\\pi/8)\\approx0.4142$ gives the argument $\\pi/4$ and predicts $\\dfrac{1-0.1716}{1+0.1716}=0.7071=\\cos(\\pi/4)$. ✓\n\n**On the condition $0<x<1$.** It guarantees that both $\\sin^{-1}x$ and $\\cos^{-1}x$ are strictly positive, so $a$, $b$ and $k$ are non-zero and the division that defines $k$ is legitimate. It plays no further part in the algebra.",
    "svg": null,
    "status": "published",
    "notes": ""

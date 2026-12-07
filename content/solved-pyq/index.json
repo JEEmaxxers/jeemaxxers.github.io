@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 939,
+   "count": 943,
    "years": [
     2026,
     2025,
@@ -4317,7 +4317,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 325,
+     "count": 329,
      "units": [
       {
        "name": "Algebra",
@@ -5081,6 +5081,71 @@
        "name": "Trigonometry",
        "chapters": [
         {
+         "id": "mat.inverse-trig",
+         "slug": "inverse-trig",
+         "fullSlug": "mat-inverse-trig",
+         "name": "Inverse Trigonometric Functions",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "mat.inverse-trig.identities-and-equations",
+           "slug": "identities-and-equations",
+           "name": "Identities, telescoping sums and equations",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "telescoping-sum-of-arctangents",
+             "name": "Telescoping a sum of arctangents",
+             "count": 1
+            },
+            {
+             "id": "solving-an-arctangent-equation",
+             "name": "Solving an equation in two arctangents",
+             "count": 1
+            },
+            {
+             "id": "equation-mixing-inverse-trig-functions",
+             "name": "An equation mixing different inverse trig functions",
+             "count": 1
+            },
+            {
+             "id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
+             "name": "Sign of a trig value from a multiple of an inverse function",
+             "count": 1
+            },
+            {
+             "id": "complementary-identity-to-eliminate-a-parameter",
+             "name": "Using sin⁻¹ + cos⁻¹ = π/2 to eliminate a parameter",
+             "count": 1
+            },
+            {
+             "id": "inverse-sines-summing-to-pi-as-a-triangle",
+             "name": "Inverse sines summing to π read as a triangle",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.inverse-trig.range-and-principal-values",
+           "slug": "range-and-principal-values",
+           "name": "Ranges and principal values",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "range-of-a-function-built-from-inverse-trig",
+             "name": "Range of a function built from inverse trigonometric terms",
+             "count": 1
+            },
+            {
+             "id": "half-angle-identity-with-the-principal-branch",
+             "name": "Half-angle identities with the principal branch watched",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.trigonometry",
          "slug": "trigonometry",
          "fullSlug": "mat-trigonometry",
@@ -5152,43 +5217,6 @@
             {
              "id": "quadratic-in-cosine-parameter-range",
              "name": "Parameter range for a quadratic in cos x",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.inverse-trig",
-         "slug": "inverse-trig",
-         "fullSlug": "mat-inverse-trig",
-         "name": "Inverse Trigonometric Functions",
-         "count": 4,
-         "subtopics": [
-          {
-           "id": "mat.inverse-trig.identities-and-equations",
-           "slug": "identities-and-equations",
-           "name": "Identities, telescoping sums and equations",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "telescoping-sum-of-arctangents",
-             "name": "Telescoping a sum of arctangents",
-             "count": 1
-            },
-            {
-             "id": "solving-an-arctangent-equation",
-             "name": "Solving an equation in two arctangents",
-             "count": 1
-            },
-            {
-             "id": "equation-mixing-inverse-trig-functions",
-             "name": "An equation mixing different inverse trig functions",
-             "count": 1
-            },
-            {
-             "id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
-             "name": "Sign of a trig value from a multiple of an inverse function",
              "count": 1
             }
            ]
@@ -6363,10 +6391,10 @@
   }
  },
  "totals": {
-  "published": 939,
+  "published": 943,
   "held": 23,
-  "notTranscribed": 58,
-  "subtopics": 252,
-  "patterns": 731
+  "notTranscribed": 54,
+  "subtopics": 253,
+  "patterns": 735
  }
 }

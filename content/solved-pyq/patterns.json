@@ -1910,6 +1910,28 @@
    "id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
    "name": "Sign of a trig value from a multiple of an inverse function",
    "approach_note": "Exact values are not needed - only the quadrant. Bracket each inverse function between two standard angles, multiply the bracket through, and read the sign of the cosine from the interval you land in."
+  },
+  {
+   "id": "complementary-identity-to-eliminate-a-parameter",
+   "name": "Using sin⁻¹ + cos⁻¹ = π/2 to eliminate a parameter",
+   "approach_note": "When $\\sin^{-1}x$ and $\\cos^{-1}x$ appear with the *same* $x$, set the common ratio equal to a single constant $k$ and add: the two inverse functions collapse to $\\pi/2$ at once, giving $k$ in terms of the parameters without ever finding $x$. Whatever remains then usually reduces to a double-angle form such as $\\cos(2\\tan^{-1}y)=\\dfrac{1-y^2}{1+y^2}$."
+  },
+  {
+   "id": "inverse-sines-summing-to-pi-as-a-triangle",
+   "name": "Inverse sines summing to π read as a triangle",
+   "approach_note": "$\\sin^{-1}\\alpha+\\sin^{-1}\\beta+\\sin^{-1}\\gamma=\\pi$ says that $\\alpha,\\beta,\\gamma$ are the **sines of the three angles of a triangle**, so by the sine rule they are proportional to its sides. Any homogeneous relation among them can then be read with the cosine rule: expand it until $\\alpha^2+\\beta^2-\\gamma^2$ appears, and that fixes the angle opposite $\\gamma$."
+  }
+ ],
+ "mat.inverse-trig.range-and-principal-values": [
+  {
+   "id": "range-of-a-function-built-from-inverse-trig",
+   "name": "Range of a function built from inverse trigonometric terms",
+   "approach_note": "Show the function is **monotonic** on the closed interval first — differentiate and check the sign — because then the range is just the two endpoint values, with no turning points to hunt for. Evaluate at both ends using principal values, remembering that $\\cos^{-1}(-1)=\\pi$ and $\\cot^{-1}(-1)=3\\pi/4$, not $-\\pi/4$."
+  },
+  {
+   "id": "half-angle-identity-with-the-principal-branch",
+   "name": "Half-angle identities with the principal branch watched",
+   "approach_note": "$\\dfrac{\\sqrt{1+\\tan^2\\theta}-1}{\\tan\\theta}$ and $\\dfrac{\\sqrt{1+\\tan^2\\theta}+1}{\\tan\\theta}$ simplify to $\\tan(\\theta/2)$ and $\\cot(\\theta/2)$ **only in the first quadrant**, because the square root is $|\\sec\\theta|$, not $\\sec\\theta$. For $\\theta$ in the second quadrant the sign flips and $\\cot^{-1}(-\\cot t)=\\pi-t$. Check which quadrant the given angle in **radians** lies in before using any identity."
   }
  ],
  "mat.limits-continuity.continuity-and-differentiability": [

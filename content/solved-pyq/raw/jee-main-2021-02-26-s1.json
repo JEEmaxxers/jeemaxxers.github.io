@@ -2423,22 +2423,27 @@
    "unit": "Trigonometry",
    "chapter": "mat.inverse-trig",
    "chapter_name": "Inverse Trigonometric Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "complementary-identity-to-eliminate-a-parameter",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $\\dfrac{\\sin^{-1}x}{a}=\\dfrac{\\cos^{-1}x}{b}=\\dfrac{\\tan^{-1}y}{c}$; $0<x<1$, then the value of $\\cos\\left(\\dfrac{\\pi c}{a+b}\\right)$ is:",
+   "options": [
+    "$1-y^{2}$",
+    "$\\dfrac{1-y^{2}}{y\\sqrt{y}}$",
+    "$\\dfrac{1-y^{2}}{1+y^{2}}$",
+    "$\\dfrac{1-y^{2}}{2y}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{1-y^{2}}{1+y^{2}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the common ratio.** Let\n\n$$\\frac{\\sin^{-1}x}{a}=\\frac{\\cos^{-1}x}{b}=\\frac{\\tan^{-1}y}{c}=k,$$\n\nso that\n\n$$\\sin^{-1}x=ak,\\qquad \\cos^{-1}x=bk,\\qquad \\tan^{-1}y=ck.$$\n\n**Add the first two.** This is the whole idea — the same $x$ appears in both, so the complementary identity applies:\n\n$$\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}\\ \\Longrightarrow\\ ak+bk=\\frac{\\pi}{2}\\ \\Longrightarrow\\ k=\\frac{\\pi}{2(a+b)}.$$\n\nNotice that $x$ itself has disappeared. It is never needed, which is why the question can quote the answer purely in terms of $y$.\n\n**Build the argument asked for.** From the third equation, $\\tan^{-1}y=ck$, so\n\n$$\\frac{\\pi c}{a+b}=2ck=2\\tan^{-1}y.$$\n\n**Evaluate the cosine.** Writing $\\theta=\\tan^{-1}y$, so that $\\tan\\theta=y$, the double-angle formula in terms of the tangent gives\n\n$$\\cos\\left(\\frac{\\pi c}{a+b}\\right)=\\cos 2\\theta=\\frac{1-\\tan^{2}\\theta}{1+\\tan^{2}\\theta}=\\frac{1-y^{2}}{1+y^{2}}.$$\n\n**Answer: $\\dfrac{1-y^{2}}{1+y^{2}}$, option (3).**\n\n**Where the distractors come from.** They are the other members of the double-angle family, each correct for a different function:\n\n$$\\sin 2\\theta=\\frac{2y}{1+y^{2}},\\qquad \\tan 2\\theta=\\frac{2y}{1-y^{2}},\\qquad \\cos 2\\theta=\\frac{1-y^{2}}{1+y^{2}}.$$\n\nOption (4), $\\dfrac{1-y^2}{2y}$, is $\\cot 2\\theta$; option (1) drops the denominator altogether. Only one of the four has the $1+y^2$ that the cosine needs.\n\n**A numerical check.** Take $y=1$, so $\\tan^{-1}y=\\pi/4$ and the argument is $\\pi/2$. The answer should be $\\cos(\\pi/2)=0$, and $\\dfrac{1-1}{1+1}=0$. ✓ Taking $y=\\tan(\\pi/8)\\approx0.4142$ gives the argument $\\pi/4$ and predicts $\\dfrac{1-0.1716}{1+0.1716}=0.7071=\\cos(\\pi/4)$. ✓\n\n**On the condition $0<x<1$.** It guarantees that both $\\sin^{-1}x$ and $\\cos^{-1}x$ are strictly positive, so $a$, $b$ and $k$ are non-zero and the division that defines $k$ is legitimate. It plays no further part in the algebra.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q77",

@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **270** |
+| **Published so far** | **274** |
 | Held (not published) | 17 |
-| Not yet transcribed | 58 |
+| Not yet transcribed | 54 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 86 | 100 | 270 |
-| Subtopics used | 53 | 53 | 53 | 159 |
-| Patterns used | 79 | 80 | 90 | 249 |
+| Published questions | 84 | 86 | 104 | 274 |
+| Subtopics used | 53 | 53 | 55 | 161 |
+| Patterns used | 79 | 80 | 94 | 253 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-939 published, 23 held, 58 still to transcribe, of 1020 questions in the two
-batches. Built site: 651 pages. `node scripts/audit.mjs --dist` passes.
+943 published, 23 held, 54 still to transcribe, of 1020 questions in the two
+batches. Built site: 652 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -205,6 +205,7 @@ batches. Built site: 651 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Equilibrium | 4 | 2 | 3 |
 | Chemistry | Chemical Kinetics | 4 | 4 | 4 |
 | Mathematics | Permutations & Combinations | 3 | 2 | 3 |
+| Mathematics | Inverse Trigonometric Functions | 4 | 2 | 4 |
 
 ---
 
