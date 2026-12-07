@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 913,
+   "count": 916,
    "years": [
     2026,
     2025,
@@ -2300,7 +2300,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 285,
+     "count": 288,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3954,6 +3954,115 @@
          ]
         },
         {
+         "id": "che.biomolecules",
+         "slug": "biomolecules",
+         "fullSlug": "che-biomolecules",
+         "name": "Biomolecules",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "che.biomolecules.carbohydrates",
+           "slug": "carbohydrates",
+           "name": "Carbohydrates: structure and reactions",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "anomers-and-mutarotation",
+             "name": "Anomers, mutarotation and the cyclic form",
+             "count": 2
+            },
+            {
+             "id": "reducing-or-non-reducing-sugar",
+             "name": "Reducing or non-reducing sugar",
+             "count": 2
+            },
+            {
+             "id": "configuration-from-an-oxidation-product",
+             "name": "Configuration from the symmetry of an oxidation product",
+             "count": 1
+            },
+            {
+             "id": "glucose-reaction-sequence",
+             "name": "Following a glucose reaction sequence",
+             "count": 1
+            },
+            {
+             "id": "matching-glucose-reagents-to-their-products",
+             "name": "Matching glucose's reagents to their products",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.biomolecules.amino-acids",
+           "slug": "amino-acids",
+           "name": "Amino acids and their side chains",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "one-letter-codes-and-essential-amino-acids",
+             "name": "One-letter codes and essential amino acids",
+             "count": 1
+            },
+            {
+             "id": "side-chain-functional-group-tests",
+             "name": "Tests for the side-chain functional group",
+             "count": 2
+            },
+            {
+             "id": "amino-acid-derived-hormones",
+             "name": "Hormones derived from an amino acid",
+             "count": 1
+            },
+            {
+             "id": "amino-acid-species-at-a-given-ph",
+             "name": "Which species an amino acid exists as at a given pH",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.biomolecules.vitamins",
+           "slug": "vitamins",
+           "name": "Vitamins and deficiency diseases",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "vitamin-names-and-deficiency-diseases",
+             "name": "Vitamin names and deficiency diseases",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.biomolecules.nucleic-acids",
+           "slug": "nucleic-acids",
+           "name": "Nucleic acids: nucleosides and nucleotides",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "counting-atoms-in-a-nucleoside-or-nucleotide",
+             "name": "Counting atoms in a nucleoside or a nucleotide",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.biomolecules.proteins",
+           "slug": "proteins",
+           "name": "Protein structure",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "levels-of-protein-structure",
+             "name": "The four levels of protein structure",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.amines",
          "slug": "amines",
          "fullSlug": "che-amines",
@@ -4028,92 +4137,6 @@
             {
              "id": "h-bonding-and-boiling-point-order",
              "name": "Boiling point from hydrogen bonding",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.biomolecules",
-         "slug": "biomolecules",
-         "fullSlug": "che-biomolecules",
-         "name": "Biomolecules",
-         "count": 13,
-         "subtopics": [
-          {
-           "id": "che.biomolecules.carbohydrates",
-           "slug": "carbohydrates",
-           "name": "Carbohydrates: structure and reactions",
-           "count": 6,
-           "patterns": [
-            {
-             "id": "anomers-and-mutarotation",
-             "name": "Anomers, mutarotation and the cyclic form",
-             "count": 2
-            },
-            {
-             "id": "reducing-or-non-reducing-sugar",
-             "name": "Reducing or non-reducing sugar",
-             "count": 2
-            },
-            {
-             "id": "configuration-from-an-oxidation-product",
-             "name": "Configuration from the symmetry of an oxidation product",
-             "count": 1
-            },
-            {
-             "id": "glucose-reaction-sequence",
-             "name": "Following a glucose reaction sequence",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.biomolecules.amino-acids",
-           "slug": "amino-acids",
-           "name": "Amino acids and their side chains",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "one-letter-codes-and-essential-amino-acids",
-             "name": "One-letter codes and essential amino acids",
-             "count": 1
-            },
-            {
-             "id": "side-chain-functional-group-tests",
-             "name": "Tests for the side-chain functional group",
-             "count": 2
-            },
-            {
-             "id": "amino-acid-derived-hormones",
-             "name": "Hormones derived from an amino acid",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.biomolecules.vitamins",
-           "slug": "vitamins",
-           "name": "Vitamins and deficiency diseases",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "vitamin-names-and-deficiency-diseases",
-             "name": "Vitamin names and deficiency diseases",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.biomolecules.proteins",
-           "slug": "proteins",
-           "name": "Protein structure",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "levels-of-protein-structure",
-             "name": "The four levels of protein structure",
              "count": 1
             }
            ]
@@ -6259,10 +6282,10 @@
   }
  },
  "totals": {
-  "published": 913,
-  "held": 21,
-  "notTranscribed": 86,
-  "subtopics": 249,
-  "patterns": 713
+  "published": 916,
+  "held": 22,
+  "notTranscribed": 82,
+  "subtopics": 250,
+  "patterns": 717
  }
 }

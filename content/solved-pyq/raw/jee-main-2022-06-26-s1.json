@@ -2825,11 +2825,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.biomolecules",
    "chapter_name": "Biomolecules",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.biomolecules.nucleic-acids",
+   "pattern_id": "counting-atoms-in-a-nucleoside-or-nucleotide",
    "format": "numerical",
-   "question": "",
+   "question": "The number of oxygens present in a nucleotide formed from a base, that is present only in RNA is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2837,10 +2837,10 @@
     "text": "9"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the base.** Four bases are shared by DNA and RNA — adenine, guanine and cytosine, plus one each that is exclusive. Thymine occurs **only in DNA**; **uracil occurs only in RNA**. So the base here is uracil.\n\n**Identify the rest of the nucleotide.** Because the base belongs to RNA, the sugar is **ribose**, not deoxyribose. And a nucleo**tide** is base + sugar + **phosphate** — a nucleo**side** would be base + sugar only. The species is therefore uridine 5′-monophosphate, $\\mathrm{C_9H_{13}N_2O_9P}$.\n\n**Count the oxygens piece by piece.**\n\n| Piece | Oxygens | Where they are |\n| --- | ---: | --- |\n| Uracil | 2 | the two ring carbonyls, at C-2 and C-4 |\n| Ribose | 3 | the ring oxygen, the 2′-OH and the 3′-OH |\n| Phosphate | 4 | the three on phosphorus plus the bridging 5′-oxygen |\n| | **9** | |\n\n**Two places where an oxygen is easily double-counted or lost.**\n\n- Free ribose has **five** oxygens. One of them, the 1′-OH, is lost as water when the N-glycosidic bond to uracil forms, which is why only four remain in the nucleoside.\n- Of those four, the 5′-oxygen is the one esterified by phosphoric acid. It is already included in the $\\mathrm{-O{-}PO(OH)_2}$ group, so counting it with the sugar as well would give 10.\n\n**Answer: 9**\n\n**A check from the formula.** Uracil is $\\mathrm{C_4H_4N_2O_2}$ and ribose is $\\mathrm{C_5H_{10}O_5}$; condensing them loses $\\mathrm{H_2O}$ to give uridine, $\\mathrm{C_9H_{12}N_2O_6}$ — six oxygens. Adding $\\mathrm{H_3PO_4}$ and losing another $\\mathrm{H_2O}$ gives $\\mathrm{C_9H_{13}N_2O_9P}$: $6+4-1=9$. The two routes agree.\n\n**What the near-miss answers would be.** Reading the base as thymine (DNA) brings in deoxyribose, which has one less oxygen, and gives **8**. Reading \"nucleotide\" as nucleoside drops the phosphate and gives **6**. Both are the right count to the wrong question, so it is worth settling the two words — *only in RNA*, and *nucleotide* — before counting anything.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

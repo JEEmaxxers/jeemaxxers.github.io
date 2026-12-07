@@ -36,15 +36,22 @@
    "name": "Following a glucose reaction sequence",
    "approach_note": "Glucose's reagent reactions are a short fixed list. $\\mathrm{HI}$ with heat strips every oxygen and gives **n-hexane**; aromatisation of n-hexane gives benzene; after that it is ordinary arene chemistry. Identify the final molecule first, then count whatever the question asks for.",
    "count": 1
+  },
+  {
+   "id": "matching-glucose-reagents-to-their-products",
+   "name": "Matching glucose's reagents to their products",
+   "approach_note": "Sort glucose's reagents by **how hard they oxidise**. Bromine water is mild and touches only the $\\mathrm{-CHO}$, giving gluconic acid; nitric acid is strong and oxidises the $\\mathrm{-CHO}$ *and* the terminal $\\mathrm{-CH_2OH}$, giving saccharic acid; $\\mathrm{HI}$ with heat does the reverse and strips every oxygen, giving n-hexane; and $\\mathrm{NaHCO_3}$ does nothing at all, because glucose has no $\\mathrm{-COOH}$. That last \"no reaction\" is itself a classical structural proof, not a trick.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 6,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q68",
@@ -246,6 +253,39 @@
    },
    "answer_source": "official",
    "solution": "**(1) All monosaccharides are reducing sugars — correct.** A monosaccharide has nothing blocking its anomeric carbon, so it can always open to a free carbonyl. Even the ketoses are included: under the alkaline conditions of Tollens' and Fehling's tests, fructose tautomerises to glucose and mannose and is oxidised.\n\n**(2) The units from hydrolysis of an oligosaccharide are always the same — INCORRECT.** Sucrose is the standing counter-example:\n\n$$\\mathrm{C_{12}H_{22}O_{11} + H_2O \\longrightarrow \\underbrace{C_6H_{12}O_6}_{\\text{glucose}} + \\underbrace{C_6H_{12}O_6}_{\\text{fructose}}}$$\n\nTwo *different* monosaccharides. Lactose likewise gives galactose and glucose. Only maltose happens to give two identical units.\n\n**(3) Starch and cellulose — correct.** Both are polysaccharides, the standard definition being more than ten monosaccharide units linked by glycosidic bonds; starch is $\\alpha$-1,4 (with $\\alpha$-1,6 branching) and cellulose $\\beta$-1,4.\n\n**(4) Open chain and cyclic forms co-exist — correct.** This equilibrium is what explains mutarotation, and also why glucose fails a few aldehyde tests (it gives no $\\mathrm{NaHSO_3}$ addition product and no Schiff's test) — at any moment the free aldehyde is only a tiny fraction of the total.\n\n**Answer: option (2).**\n\n**The word that gives it away.** \"Always\" in a chemistry statement is nearly always worth testing against a counter-example; here sucrose supplies one immediately.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q79",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 79,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.carbohydrates",
+   "pattern_id": "matching-glucose-reagents-to-their-products",
+   "format": "single",
+   "question": "Match List I with List II.\n\n| | LIST I | | LIST II |\n| --- | --- | --- | --- |\n| A. | Glucose/$\\mathrm{NaHCO_3}$/$\\Delta$ | I. | Gluconic acid |\n| B. | Glucose/$\\mathrm{HNO_3}$ | II. | No reaction |\n| C. | Glucose/HI/$\\Delta$ | III. | n-hexane |\n| D. | Glucose/Bromine water | IV. | Saccharic acid |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-IV, C-III, D-II",
+    "A-IV, B-I, C-III, D-II",
+    "A-III, B-II, C-I, D-IV",
+    "A-II, B-IV, C-III, D-I"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A-II, B-IV, C-III, D-I"
+   },
+   "answer_source": "official",
+   "solution": "**These four reactions are the classical structural evidence for glucose**, so each one is worth taking on its own terms rather than guessing by elimination.\n\n**A — Glucose + $\\mathrm{NaHCO_3}$: no reaction.** Sodium bicarbonate liberates $\\mathrm{CO_2}$ only with acids stronger than carbonic acid, which in organic chemistry means $\\mathrm{-COOH}$. Glucose has an aldehyde and five hydroxyls, and neither is acidic enough. No effervescence is seen, and this negative result is precisely how it was shown that **glucose contains no carboxylic acid group**. → **II**\n\n**B — Glucose + $\\mathrm{HNO_3}$: saccharic acid.** Nitric acid is a strong oxidant and attacks **both ends** of the chain, turning the C-1 aldehyde *and* the C-6 primary alcohol into $\\mathrm{-COOH}$:\n\n$$\\mathrm{CHO{-}(CHOH)_4{-}CH_2OH}\\ \\xrightarrow{\\ \\mathrm{HNO_3}\\ }\\ \\mathrm{COOH{-}(CHOH)_4{-}COOH}$$\n\nThe dicarboxylic acid is saccharic (glucaric) acid, and its formation is the evidence for a **primary** $\\mathrm{-OH}$ at the far end. → **IV**\n\n**C — Glucose + HI, heated: n-hexane.** Prolonged heating with hydroiodic acid reduces away every oxygen-containing group. The hydrocarbon left is $\\mathrm{CH_3(CH_2)_4CH_3}$, a **straight** chain, which is how the six carbons were shown to be unbranched. → **III**\n\n**D — Glucose + bromine water: gluconic acid.** Bromine water is a **mild** oxidant: it oxidises the aldehyde to $\\mathrm{-COOH}$ and leaves the primary alcohol alone, giving the mono-acid gluconic acid. Its reaction with glucose is also the standard demonstration that the carbonyl is an **aldehyde** and not a ketone — fructose does not decolourise bromine water. → **I**\n\n**The matching.**\n\n| List I | Product | List II |\n| --- | --- | :---: |\n| A. Glucose/$\\mathrm{NaHCO_3}$/$\\Delta$ | — | II |\n| B. Glucose/$\\mathrm{HNO_3}$ | saccharic acid | IV |\n| C. Glucose/HI/$\\Delta$ | n-hexane | III |\n| D. Glucose/bromine water | gluconic acid | I |\n\n**Answer: A-II, B-IV, C-III, D-I — option (4).**\n\n**The contrast that decides the question.** B and D both oxidise, and the options differ mainly in which gets gluconic and which gets saccharic. Keep the strength in mind: *bromine water is mild → one $\\mathrm{-COOH}$ → gluconic*; *nitric acid is strong → two $\\mathrm{-COOH}$ → saccharic*. Options (1) and (2) swap these two, and option (3) misreads A as the HI reaction.",
    "svg": null,
    "status": "published",
    "notes": ""

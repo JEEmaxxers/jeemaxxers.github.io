@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **244** |
-| Held (not published) | 15 |
-| Not yet transcribed | 86 |
+| **Published so far** | **247** |
+| Held (not published) | 16 |
+| Not yet transcribed | 82 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 63 | 97 | 244 |
-| Subtopics used | 40 | 37 | 45 | 122 |
-| Patterns used | 79 | 58 | 87 | 224 |
+| Published questions | 84 | 66 | 97 | 247 |
+| Subtopics used | 53 | 41 | 51 | 145 |
+| Patterns used | 79 | 61 | 87 | 227 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-913 published, 21 held, 86 still to transcribe, of 1020 questions in the two
-batches. Built site: 648 pages. `node scripts/audit.mjs --dist` passes.
+916 published, 22 held, 82 still to transcribe, of 1020 questions in the two
+batches. Built site: 649 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -198,6 +198,7 @@ batches. Built site: 648 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Kinetic Theory of Gases | 4 | 2 | 4 |
 | Chemistry | Chemical Bonding & Molecular Structure | 4 | 3 | 4 |
 | Chemistry | Haloalkanes & Haloarenes | 4 | 3 | 4 |
+| Chemistry | Biomolecules | 3 | 3 | 3 |
 
 ---
 
@@ -225,13 +226,14 @@ confirms.
 
 ### Batch 2
 
-Fifteen more are held. Two are disagreements with the official key; the other
+Sixteen more are held. Three are disagreements with the official key; the other
 thirteen are questions the source itself does not state usably — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
 | --- | --- | --- |
 | `jee-main-2024-01-31-s1-q89` | `che.carbonyls.nucleophilic-addition-and-derivatives` | **Key mismatch.** 4-Hydroxybenzaldehyde with 1 equivalent of PhMgBr: the acidic phenolic O–H consumes the Grignard by proton transfer, so the aldehyde is never attacked, and aq. NH₄Cl returns the phenol. We derive 1 hydroxyl group in P; the key records 0. |
+| `jee-main-2021-02-26-s1-q49` | `che.biomolecules.vitamins` | **Key mismatch.** The key records Vitamin K. Vitamin K is the cofactor for carboxylating prothrombin and factors VII, IX and X, so it is required *for* clotting and shortens clotting time; it is a vitamin K *deficiency* that delays clotting. The vitamin that actually delays clotting is Vitamin E, which antagonises that carboxylation and inhibits platelet aggregation. The key is defensible only if "helpful in delaying the blood clotting" is read as "helpful in correcting delayed clotting", which is not what the question says. |
 | `jee-main-2021-02-26-s1-q13` | `phy.capacitance.networks-and-steady-state` | The printed condition has no real solution: parallel capacitance is always at least 4 times series capacitance (AM–GM), and the question asks for the case 15/4 = 3.75. The official key independently drops the question as a bonus. |
 | `jee-main-2022-06-26-s1-q71` | `che.p-block.groups-15-and-16` | The key gives red P₄ for "A + alkali → an oxoacid with no P–H bond", and no option reproduces that chemistry: white P₄ gives H₃PO₂ (two P–H), P₂O₃/H₃PO₃ gives H₃PO₃ (one P–H), and red phosphorus is not attacked by alkali at all. |
 | `jee-main-2022-06-26-s1-q77` | `che.goc.electronic-effects` | Four stereochemically drawn enamines that we could neither redraw faithfully nor derive with confidence. |

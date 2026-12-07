@@ -30,15 +30,22 @@
    "name": "Hormones derived from an amino acid",
    "approach_note": "Only a few hormones are single modified amino acids. Thyroxine ($\\mathrm{T_4}$) is iodinated **tyrosine**; adrenaline and dopamine also come from tyrosine; serotonin and melatonin from tryptophan. Insulin, by contrast, is a two-chain polypeptide and is not a derivative of any one residue.",
    "count": 1
+  },
+  {
+   "id": "amino-acid-species-at-a-given-ph",
+   "name": "Which species an amino acid exists as at a given pH",
+   "approach_note": "Compare the pH with the two $\\mathrm{p}K_\\mathrm{a}$ values, roughly 2 for $\\mathrm{-COOH}$ and roughly 9.5 for $\\mathrm{-NH_3^+}$. **Strongly acidic** solution keeps the acid protonated and the amine protonated, so the species is a **cation**; **strongly basic** solution deprotonates both, so it is an **anion**; the zwitterion belongs to the middle, near the isoelectric point. Any option offering the zwitterion for pH 2 or pH 10 can be struck out at once.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q69",
@@ -168,6 +175,39 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — recall what the test detects.** Neutral $\\mathrm{FeCl_3}$ gives an intense violet colour **only with a phenol**. The phenoxide ion coordinates to $\\mathrm{Fe^{3+}}$ and the resulting complex absorbs in the visible region:\n\n$$6\\,\\mathrm{C_6H_5OH + Fe^{3+} \\longrightarrow [Fe(OC_6H_5)_6]^{3-} + 6H^+}$$\n\nAn ordinary alcohol gives nothing — it is far too weak an acid to form the phenoxide-type ligand.\n\n**Step 2 — look at each side chain.**\n\n| amino acid | side chain | group |\n|---|---|---|\n| Threonine | $\\mathrm{-CH(OH)CH_3}$ | secondary alcohol |\n| Serine | $\\mathrm{-CH_2OH}$ | primary alcohol |\n| **Tyrosine** | $\\mathrm{-CH_2{-}C_6H_4{-}OH}$ | **phenol** |\n| Cysteine | $\\mathrm{-CH_2SH}$ | thiol |\n\n**Step 3 — only one carries an $\\mathrm{-OH}$ on a benzene ring.** That is **tyrosine**, option **(3)**.\n\n**Why the others are there.** Threonine and serine both have $\\mathrm{-OH}$ groups, and the question counts on candidates stopping at the hydroxyl without asking what it is attached to. Cysteine's $\\mathrm{-SH}$ answers to the lead acetate test instead, giving a black precipitate of $\\mathrm{PbS}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q70",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.biomolecules",
+   "chapter_name": "Biomolecules",
+   "subtopic": "che.biomolecules.amino-acids",
+   "pattern_id": "amino-acid-species-at-a-given-ph",
+   "format": "single",
+   "question": "The amino acid valine, $\\mathrm{H_2N{-}CH(CH(CH_3)_2){-}COOH}$, is placed in two solutions: the species present at $\\mathrm{pH}=2$ is A, and the species present at $\\mathrm{pH}=10$ is B. Choose the correct option for structures of A and B, respectively.",
+   "options": [
+    "$\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COO^-}$ and $\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COOH}$",
+    "$\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COOH}$ and $\\mathrm{H_2N{-}CH(CH(CH_3)_2){-}COO^-}$",
+    "$\\mathrm{H_2N{-}CH(CH(CH_3)_2){-}COO^-}$ and $\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COOH}$",
+    "$\\mathrm{H_2N{-}CH(CH(CH_3)_2){-}COO^-}$ and $\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COO^-}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COOH}$ and $\\mathrm{H_2N{-}CH(CH(CH_3)_2){-}COO^-}$"
+   },
+   "answer_source": "official",
+   "solution": "**Two ionisable groups, two $\\mathrm{p}K_\\mathrm{a}$ values.** Valine's side chain, the isopropyl group, is neutral and never ionises, so only the backbone matters:\n\n$$\\mathrm{-COOH}:\\ \\mathrm{p}K_{\\mathrm{a}1}\\approx2.3,\\qquad \\mathrm{-NH_3^+}:\\ \\mathrm{p}K_{\\mathrm{a}2}\\approx9.6.$$\n\nA group is protonated when the pH is **below** its $\\mathrm{p}K_\\mathrm{a}$ and deprotonated when the pH is **above** it. That one rule settles both parts.\n\n**At pH = 2 — species A.** The pH is below both values, so both groups keep their protons: the carboxyl stays $\\mathrm{-COOH}$ and the amino group stays $\\mathrm{-NH_3^+}$. Net charge $+1$, so A is the **cation**:\n\n$$A=\\mathrm{H_3\\overset{+}{N}{-}CH(CH(CH_3)_2){-}COOH}.$$\n\n**At pH = 10 — species B.** Now the pH is above both values, so both groups have lost their protons: the carboxyl is $\\mathrm{-COO^-}$ and the amino group is the free $\\mathrm{-NH_2}$. Net charge $-1$, so B is the **anion**:\n\n$$B=\\mathrm{H_2N{-}CH(CH(CH_3)_2){-}COO^-}.$$\n\n**Answer: option (2).**\n\n**Where the zwitterion belongs.** The zwitterion $\\mathrm{H_3\\overset{+}{N}{-}CHR{-}COO^-}$ is the form between the two $\\mathrm{p}K_\\mathrm{a}$ values, and it is the dominant species at the **isoelectric point**, $\\mathrm{pI}=\\tfrac{1}{2}(2.3+9.6)\\approx6.0$ for valine. Neither pH 2 nor pH 10 is anywhere near that, so **any option containing a zwitterion is wrong before you read the rest of it**. That strikes out (1) and (4) immediately, and leaves only the question of which way round A and B go.\n\n**Then the order.** Acid suppresses the ionisation of the acid group, so the acidic solution gives the species with the **positive** charge, and the basic solution gives the **negative** one. Option (3) has them the wrong way round, which leaves (2).\n\n**Why this is also an electrophoresis question.** In a field, A at pH 2 migrates to the cathode, B at pH 10 migrates to the anode, and at pH 6 the zwitterion barely moves at all. Separating amino acids by choosing a buffer pH relative to each one's pI is exactly this piece of reasoning put to work.",
    "svg": null,
    "status": "published",
    "notes": ""

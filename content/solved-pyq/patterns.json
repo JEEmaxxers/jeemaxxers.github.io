@@ -182,6 +182,11 @@
    "id": "amino-acid-derived-hormones",
    "name": "Hormones derived from an amino acid",
    "approach_note": "Only a few hormones are single modified amino acids. Thyroxine ($\\mathrm{T_4}$) is iodinated **tyrosine**; adrenaline and dopamine also come from tyrosine; serotonin and melatonin from tryptophan. Insulin, by contrast, is a two-chain polypeptide and is not a derivative of any one residue."
+  },
+  {
+   "id": "amino-acid-species-at-a-given-ph",
+   "name": "Which species an amino acid exists as at a given pH",
+   "approach_note": "Compare the pH with the two $\\mathrm{p}K_\\mathrm{a}$ values, roughly 2 for $\\mathrm{-COOH}$ and roughly 9.5 for $\\mathrm{-NH_3^+}$. **Strongly acidic** solution keeps the acid protonated and the amine protonated, so the species is a **cation**; **strongly basic** solution deprotonates both, so it is an **anion**; the zwitterion belongs to the middle, near the isoelectric point. Any option offering the zwitterion for pH 2 or pH 10 can be struck out at once."
   }
  ],
  "che.biomolecules.carbohydrates": [
@@ -204,6 +209,18 @@
    "id": "glucose-reaction-sequence",
    "name": "Following a glucose reaction sequence",
    "approach_note": "Glucose's reagent reactions are a short fixed list. $\\mathrm{HI}$ with heat strips every oxygen and gives **n-hexane**; aromatisation of n-hexane gives benzene; after that it is ordinary arene chemistry. Identify the final molecule first, then count whatever the question asks for."
+  },
+  {
+   "id": "matching-glucose-reagents-to-their-products",
+   "name": "Matching glucose's reagents to their products",
+   "approach_note": "Sort glucose's reagents by **how hard they oxidise**. Bromine water is mild and touches only the $\\mathrm{-CHO}$, giving gluconic acid; nitric acid is strong and oxidises the $\\mathrm{-CHO}$ *and* the terminal $\\mathrm{-CH_2OH}$, giving saccharic acid; $\\mathrm{HI}$ with heat does the reverse and strips every oxygen, giving n-hexane; and $\\mathrm{NaHCO_3}$ does nothing at all, because glucose has no $\\mathrm{-COOH}$. That last \"no reaction\" is itself a classical structural proof, not a trick."
+  }
+ ],
+ "che.biomolecules.nucleic-acids": [
+  {
+   "id": "counting-atoms-in-a-nucleoside-or-nucleotide",
+   "name": "Counting atoms in a nucleoside or a nucleotide",
+   "approach_note": "Build the species in three pieces and add: **base + sugar + phosphate**. Decide each piece from the wording — \"only in RNA\" means uracil (only in DNA means thymine), RNA means **ribose** and DNA **deoxyribose**, and a nucleo**tide** carries the phosphate while a nucleo**side** does not. Remember that the glycosidic bond costs the sugar its 1′-OH oxygen and that the 5′-oxygen is shared with the phosphate, so it must not be counted twice."
   }
  ],
  "che.biomolecules.proteins": [
@@ -218,6 +235,11 @@
    "id": "vitamin-names-and-deficiency-diseases",
    "name": "Vitamin names and deficiency diseases",
    "approach_note": "Keep two parallel lists. Chemical names: $\\mathrm{B_1}$ thiamine, $\\mathrm{B_2}$ riboflavin, $\\mathrm{B_6}$ pyridoxine, $\\mathrm{B_{12}}$ cyanocobalamin, C ascorbic acid. Deficiencies: A → xerophthalmia and night blindness, $\\mathrm{B_1}$ → beri-beri, $\\mathrm{B_2}$ → cheilosis, $\\mathrm{B_6}$ → convulsions, $\\mathrm{B_{12}}$ → pernicious anaemia, C → scurvy, D → rickets, E → sterility, K → poor blood clotting."
+  },
+  {
+   "id": "physiological-role-of-a-vitamin",
+   "name": "The physiological role a vitamin plays",
+   "approach_note": "Read the verb, not just the noun. A question asking which vitamin **delays** clotting is not asking which one is needed **for** clotting — those are opposite answers. Vitamin K is the clotting vitamin, so it is the one ruled out, and vitamin E, which antagonises vitamin K and inhibits platelet aggregation, is the one that slows clotting down."
   }
  ],
  "che.bonding.intermolecular-forces-and-hydrogen-bonding": [
