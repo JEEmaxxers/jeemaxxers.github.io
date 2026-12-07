@@ -550,22 +550,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.fringe-width-and-fringe-shift",
+   "pattern_id": "fringe-width-from-the-basic-formula",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In a Young's double slit experiment two slits are separated by 2 mm and the screen is placed one meter away. When a light of wavelength 500 nm is used, the fringe separation will be:",
+   "options": [
+    "1 mm",
+    "0.75 mm",
+    "0.50 mm",
+    "0.25 mm"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "0.25 mm"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The formula.** The separation between adjacent bright (or adjacent dark) fringes is\n\n$$\\beta=\\frac{\\lambda D}{d},$$\n\nwhere $d$ is the slit separation and $D$ the slit-to-screen distance.\n\n**Convert to SI before substituting.** This is where the question is won or lost:\n\n$$\\lambda=500\\ \\text{nm}=500\\times10^{-9}\\ \\text{m}=5\\times10^{-7}\\ \\text{m},$$\n$$d=2\\ \\text{mm}=2\\times10^{-3}\\ \\text{m},\\qquad D=1\\ \\text{m}.$$\n\n**Substitute.**\n\n$$\\beta=\\frac{\\left(5\\times10^{-7}\\right)(1)}{2\\times10^{-3}}=2.5\\times10^{-4}\\ \\text{m}.$$\n\n**Convert back.** $2.5\\times10^{-4}\\ \\text{m}=0.25\\times10^{-3}\\ \\text{m}=0.25$ mm.\n\n**Answer: 0.25 mm, option (4).**\n\n**An order-of-magnitude check.** The ratio $\\lambda/d=5\\times10^{-7}/2\\times10^{-3}=2.5\\times10^{-4}$ is the angular fringe spacing in radians — about $0.014^{\\circ}$, which is why the slits must be close together and the screen far away for the fringes to be visible at all. Multiplying by $D=1$ m converts that angle to a distance on the screen.\n\n**How the distractors arise.** $0.50$ mm comes from using $d=1$ mm (or dropping a factor of 2); $1$ mm from $d=0.5$ mm. Each is a single mis-conversion, which is exactly why writing the powers of ten out explicitly is worth the extra line.\n\n**Worth remembering.** $\\beta$ is directly proportional to $\\lambda$ and $D$, and inversely proportional to $d$. Moving the screen twice as far doubles the fringe width; doubling the slit separation halves it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q18",

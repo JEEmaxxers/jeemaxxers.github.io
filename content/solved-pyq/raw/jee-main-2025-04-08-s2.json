@@ -1356,22 +1356,27 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "conditions-required-for-interference",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In a Young's double slit experiment, the source is white light. One of the slits is covered by red filter and another by a green filter. In this case",
+   "options": [
+    "there shall be alternate interference fringes of red and green.",
+    "there shall be an interference pattern for red distinct from that for green.",
+    "there shall be no interference fringes.",
+    "there shall be an interference pattern, where each fringe's pattern center is green and outer edges is red."
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "there shall be no interference fringes."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What sustained interference requires.** Visible fringes need the phase difference at each point on the screen to stay **constant in time**. That in turn requires the two beams to have the same frequency: if the frequencies differ by $\\Delta\\nu$, the phase difference runs through a full cycle $\\Delta\\nu$ times a second, so each point cycles between bright and dark.\n\n**Apply it here.** The red filter passes only red light from one slit; the green filter passes only green from the other. Their frequencies differ by roughly\n\n$$\\Delta\\nu\\sim\\frac{c}{\\lambda_{g}}-\\frac{c}{\\lambda_{r}}\\sim\\frac{3\\times10^{8}}{5\\times10^{-7}}-\\frac{3\\times10^{8}}{6.5\\times10^{-7}}\\approx1.4\\times10^{14}\\ \\text{Hz}.$$\n\nThe intensity at every point therefore flickers about $10^{14}$ times a second — unimaginably faster than the eye, or any detector, can follow. What is actually observed is the time average, which is uniform illumination with **no fringes at all**.\n\n**Answer: there shall be no interference fringes — option (3).**\n\n**Why each other option is wrong.**\n\n- **(1) and (4)** both imagine the red and green patterns coexisting in some arrangement. But each colour is present at only *one* slit, and a single slit cannot interfere with itself — there is nothing for the red to interfere with.\n- **(2)** describes what you would see if **both** slits passed red *and* green: two independent fringe systems of different widths, superposed. That is the standard white-light-with-filters experiment, and it is precisely what this arrangement is not.\n\n**The underlying point about coherence.** Light from two independent atoms — or from the same source after being filtered to different colours — has no fixed phase relation. This is why a double-slit experiment splits **one** beam into two rather than using two separate sources: the splitting is what guarantees the constant phase difference. Covering the slits with different filters undoes exactly that.\n\n**A footnote on what remains.** The screen is not dark. Each slit still sends light through, so there is uniform illumination — the sum of the red and green intensities — with no modulation. Interference has not been destroyed so much as never established.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q43",

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 891,
+   "count": 895,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 292,
+     "count": 296,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1812,13 +1812,13 @@
          "slug": "wave-optics",
          "fullSlug": "phy-wave-optics",
          "name": "Wave Optics",
-         "count": 13,
+         "count": 17,
          "subtopics": [
           {
            "id": "phy.wave-optics.intensity-and-path-difference",
            "slug": "intensity-and-path-difference",
            "name": "Intensity and path difference",
-           "count": 4,
+           "count": 6,
            "patterns": [
             {
              "id": "intensity-from-the-phase-difference",
@@ -1828,6 +1828,34 @@
             {
              "id": "path-difference-from-the-geometry",
              "name": "Getting the path difference from the geometry",
+             "count": 1
+            },
+            {
+             "id": "coherent-versus-incoherent-superposition",
+             "name": "Coherent versus incoherent superposition",
+             "count": 1
+            },
+            {
+             "id": "conditions-required-for-interference",
+             "name": "The conditions a pair of sources must meet to interfere",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.wave-optics.fringe-width-and-fringe-shift",
+           "slug": "fringe-width-and-fringe-shift",
+           "name": "Fringe width and fringe shift",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "a-medium-changes-the-optical-path",
+             "name": "When a medium changes the optical path",
+             "count": 2
+            },
+            {
+             "id": "fringe-width-from-the-basic-formula",
+             "name": "Fringe width straight from βλD/d",
              "count": 1
             }
            ]
@@ -1851,15 +1879,20 @@
            ]
           },
           {
-           "id": "phy.wave-optics.fringe-width-and-fringe-shift",
-           "slug": "fringe-width-and-fringe-shift",
-           "name": "Fringe width and fringe shift",
-           "count": 2,
+           "id": "phy.wave-optics.single-slit-diffraction",
+           "slug": "single-slit-diffraction",
+           "name": "Single-slit diffraction",
+           "count": 3,
            "patterns": [
             {
-             "id": "a-medium-changes-the-optical-path",
-             "name": "When a medium changes the optical path",
+             "id": "single-slit-minima-and-widths",
+             "name": "Minima, and the width of the central maximum",
              "count": 2
+            },
+            {
+             "id": "obstacle-size-compared-with-the-wavelength",
+             "name": "Choosing the phenomenon from obstacle size against wavelength",
+             "count": 1
             }
            ]
           },
@@ -1872,19 +1905,6 @@
             {
              "id": "rayleigh-criterion",
              "name": "Rayleigh's criterion for a telescope",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "phy.wave-optics.single-slit-diffraction",
-           "slug": "single-slit-diffraction",
-           "name": "Single-slit diffraction",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "single-slit-minima-and-widths",
-             "name": "Minima, and the width of the central maximum",
              "count": 2
             }
            ]
@@ -6134,10 +6154,10 @@
   }
  },
  "totals": {
-  "published": 891,
+  "published": 895,
   "held": 19,
-  "notTranscribed": 110,
+  "notTranscribed": 106,
   "subtopics": 243,
-  "patterns": 694
+  "patterns": 698
  }
 }

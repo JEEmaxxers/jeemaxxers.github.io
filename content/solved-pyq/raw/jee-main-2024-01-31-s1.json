@@ -1860,11 +1860,11 @@
    "unit": "Optics",
    "chapter": "phy.wave-optics",
    "chapter_name": "Wave Optics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "coherent-versus-incoherent-superposition",
    "format": "numerical",
-   "question": "",
+   "question": "Two waves of intensity ratio $1:9$ cross each other at a point. The resultant intensities at that point, when (a) Waves are incoherent is $I_{1}$ (b) Waves are coherent is $I_{2}$ and differ in phase by $60^{\\circ}$. If $\\dfrac{I_{1}}{I_{2}}=\\dfrac{10}{x}$ then $x=$ ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1872,10 +1872,10 @@
     "text": "13"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up convenient units.** Let the two intensities be\n\n$$I_{A}=I,\\qquad I_{B}=9I,$$\n\nso the amplitude ratio is $\\sqrt{1}:\\sqrt{9}=1:3$. Working in units of $I$ keeps every number an integer.\n\n**(a) Incoherent waves.** With no fixed phase relation, the phase difference varies randomly and the interference term $2\\sqrt{I_{A}I_{B}}\\cos\\phi$ averages to zero over any observation time. The intensities simply add:\n\n$$I_{1}=I_{A}+I_{B}=I+9I=10I.$$\n\n**(b) Coherent waves with $\\phi=60^{\\circ}$.** Now the interference term survives:\n\n$$I_{2}=I_{A}+I_{B}+2\\sqrt{I_{A}I_{B}}\\cos\\phi.$$\n\nThe cross term is $2\\sqrt{I\\cdot9I}=2\\cdot3I=6I$, and $\\cos60^{\\circ}=\\tfrac12$, so\n\n$$I_{2}=10I+6I\\cdot\\frac12=10I+3I=13I.$$\n\n**Take the ratio.**\n\n$$\\frac{I_{1}}{I_{2}}=\\frac{10I}{13I}=\\frac{10}{13}=\\frac{10}{x}\\ \\Longrightarrow\\ x=13.$$\n\n**Answer: 13**\n\n**A check on the range.** For coherent waves the resultant must lie between\n\n$$I_{\\min}=\\left(\\sqrt{9I}-\\sqrt{I}\\right)^{2}=4I\\quad\\text{and}\\quad I_{\\max}=\\left(\\sqrt{9I}+\\sqrt{I}\\right)^{2}=16I,$$\n\nand $13I$ sits comfortably inside that band — nearer the maximum, as a phase difference of only $60^{\\circ}$ should give. The incoherent value $10I$ is exactly the midpoint of the band, which is always true: averaging $\\cos\\phi$ to zero leaves the mean of $I_{\\min}$ and $I_{\\max}$.\n\n**The trap in the ratio.** The question writes $I_{1}/I_{2}=10/x$ with $I_{1}$ — the *incoherent* value — on top. Computing $I_{2}/I_{1}=13/10$ and answering $10$ reverses it. Note too that $I_{1}=10I$ makes the numerator $10$ match directly, confirming the orientation.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q60",

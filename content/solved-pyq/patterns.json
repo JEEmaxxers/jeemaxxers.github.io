@@ -3864,6 +3864,11 @@
    "id": "a-medium-changes-the-optical-path",
    "name": "When a medium changes the optical path",
    "approach_note": "Two standard consequences. Immersing the whole apparatus divides the wavelength, and therefore the fringe width, by $\\mu$: $\\beta'=\\beta/\\mu$. Covering **one** slit with a slab of thickness $t$ adds an extra optical path $(\\mu-1)t$ to that arm, shifting the whole pattern by $(\\mu-1)t/\\lambda$ fringes without changing the fringe width."
+  },
+  {
+   "id": "fringe-width-from-the-basic-formula",
+   "name": "Fringe width straight from βλD/d",
+   "approach_note": "Convert everything to metres **before** substituting — nm, mm and m in the same line is where these go wrong. Then $\\beta=\\lambda D/d$, and convert the answer back. A quick order-of-magnitude check helps: with $\\lambda\\sim10^{-7}$ m, $D\\sim1$ m and $d\\sim10^{-3}$ m, $\\beta$ lands near $10^{-4}$ m, i.e. a few tenths of a millimetre."
   }
  ],
  "phy.wave-optics.intensity-and-path-difference": [
@@ -3876,6 +3881,16 @@
    "id": "path-difference-from-the-geometry",
    "name": "Getting the path difference from the geometry",
    "approach_note": "When the question describes a *position* rather than a fringe number, find $y$ from the geometry first and then use $\\Delta=\\dfrac{yd}{D}$. \"Opposite one slit\" means $y=d/2$; a point on the axis means $y=0$."
+  },
+  {
+   "id": "coherent-versus-incoherent-superposition",
+   "name": "Coherent versus incoherent superposition",
+   "approach_note": "Incoherent light has no fixed phase relation, so the interference term averages to zero and intensities simply add: $I=I_{1}+I_{2}$. Coherent light keeps the term: $I=I_{1}+I_{2}+2\\sqrt{I_{1}I_{2}}\\cos\\phi$. Work in units of the smaller intensity so an amplitude ratio like $1:3$ turns the whole calculation into small integers."
+  },
+  {
+   "id": "conditions-required-for-interference",
+   "name": "The conditions a pair of sources must meet to interfere",
+   "approach_note": "Sustained fringes need a **constant** phase difference, which in turn needs the same frequency — two different colours beat in and out far faster than any detector or eye can follow, so the pattern washes out to uniform illumination. Check frequency first, then constancy of phase, then comparable amplitudes; the first failure settles the question."
   }
  ],
  "phy.wave-optics.polarisation": [
@@ -3902,6 +3917,11 @@
    "id": "single-slit-minima-and-widths",
    "name": "Minima, and the width of the central maximum",
    "approach_note": "Minima sit at $a\\sin\\theta=n\\lambda$, so on a screen at distance $D$ the $n$-th minimum is at $y_n=\\dfrac{nD\\lambda}{a}$ and consecutive minima are evenly spaced. The central maximum runs between the two first minima, so it is **twice** as wide as the others: angular width $2\\lambda/a$, linear width $2D\\lambda/a$."
+  },
+  {
+   "id": "obstacle-size-compared-with-the-wavelength",
+   "name": "Choosing the phenomenon from obstacle size against wavelength",
+   "approach_note": "Compare the obstacle size $a$ with $\\lambda$. For $a\\gg\\lambda$, rays travel straight and you get geometrical optics — reflection and refraction. For $a\\sim\\lambda$, diffraction dominates. For $a\\ll\\lambda$ the object cannot cast a shadow at all and simply re-radiates: that is scattering. Compute $\\lambda$ from the frequency first, so the comparison is with a real number."
   }
  ],
  "phy.waves.reading-a-wave-equation": [

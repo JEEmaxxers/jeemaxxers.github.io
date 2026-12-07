@@ -24,16 +24,30 @@
    "name": "Getting the path difference from the geometry",
    "approach_note": "When the question describes a *position* rather than a fringe number, find $y$ from the geometry first and then use $\\Delta=\\dfrac{yd}{D}$. \"Opposite one slit\" means $y=d/2$; a point on the axis means $y=0$.",
    "count": 1
+  },
+  {
+   "id": "coherent-versus-incoherent-superposition",
+   "name": "Coherent versus incoherent superposition",
+   "approach_note": "Incoherent light has no fixed phase relation, so the interference term averages to zero and intensities simply add: $I=I_{1}+I_{2}$. Coherent light keeps the term: $I=I_{1}+I_{2}+2\\sqrt{I_{1}I_{2}}\\cos\\phi$. Work in units of the smaller intensity so an amplitude ratio like $1:3$ turns the whole calculation into small integers.",
+   "count": 1
+  },
+  {
+   "id": "conditions-required-for-interference",
+   "name": "The conditions a pair of sources must meet to interfere",
+   "approach_note": "Sustained fringes need a **constant** phase difference, which in turn needs the same frequency — two different colours beat in and out far faster than any detector or eye can follow, so the pattern washes out to uniform illumination. Check frequency first, then constancy of phase, then comparable amplitudes; the first failure settles the question.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q46",
@@ -161,6 +175,67 @@
    "svg": "<svg viewBox=\"0 0 400 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Young's double slit layout: source S on the left, slits S1 and S2 in a screen plane, and a distant screen carrying the axial point O-prime and the off-axis point P\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Young's double slit layout: source S on the left, slits S1 and S2 in a screen plane, and a distant screen carrying the axial point O-prime and the off-axis point P</title><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"68\"/><line x1=\"150\" y1=\"78\" x2=\"150\" y2=\"120\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"162\"/><line x1=\"338\" y1=\"28\" x2=\"338\" y2=\"198\"/><circle cx=\"46\" cy=\"100\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"50\" y1=\"98\" x2=\"147\" y2=\"74\"/><line x1=\"50\" y1=\"102\" x2=\"147\" y2=\"124\"/><line x1=\"153\" y1=\"74\" x2=\"336\" y2=\"174\"/><line x1=\"153\" y1=\"124\" x2=\"336\" y2=\"174\"/><line x1=\"50\" y1=\"100\" x2=\"334\" y2=\"100\" stroke-dasharray=\"6 4\"/><line x1=\"156\" y1=\"56\" x2=\"332\" y2=\"56\" stroke-dasharray=\"5 3\"/><path d=\"M 150 56 L 158 52.6 L 158 59.4 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 338 56 L 330 52.6 L 330 59.4 Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"338\" cy=\"174\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"86\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"8\" y=\"124\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">λ = 6000 Å</text><text x=\"134\" y=\"66\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S₁</text><text x=\"134\" y=\"134\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">S₂</text><text x=\"244\" y=\"48\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">50 cm</text><text x=\"348\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">O′</text><text x=\"348\" y=\"178\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text></svg>",
    "status": "published",
    "notes": "The official NTA key marks two options correct for this question, 4000 Å and 2000 Å, because the intensity condition has two solutions in one period. Our solution derives both."
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q42",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "conditions-required-for-interference",
+   "format": "single",
+   "question": "In a Young's double slit experiment, the source is white light. One of the slits is covered by red filter and another by a green filter. In this case",
+   "options": [
+    "there shall be alternate interference fringes of red and green.",
+    "there shall be an interference pattern for red distinct from that for green.",
+    "there shall be no interference fringes.",
+    "there shall be an interference pattern, where each fringe's pattern center is green and outer edges is red."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "there shall be no interference fringes."
+   },
+   "answer_source": "official",
+   "solution": "**What sustained interference requires.** Visible fringes need the phase difference at each point on the screen to stay **constant in time**. That in turn requires the two beams to have the same frequency: if the frequencies differ by $\\Delta\\nu$, the phase difference runs through a full cycle $\\Delta\\nu$ times a second, so each point cycles between bright and dark.\n\n**Apply it here.** The red filter passes only red light from one slit; the green filter passes only green from the other. Their frequencies differ by roughly\n\n$$\\Delta\\nu\\sim\\frac{c}{\\lambda_{g}}-\\frac{c}{\\lambda_{r}}\\sim\\frac{3\\times10^{8}}{5\\times10^{-7}}-\\frac{3\\times10^{8}}{6.5\\times10^{-7}}\\approx1.4\\times10^{14}\\ \\text{Hz}.$$\n\nThe intensity at every point therefore flickers about $10^{14}$ times a second — unimaginably faster than the eye, or any detector, can follow. What is actually observed is the time average, which is uniform illumination with **no fringes at all**.\n\n**Answer: there shall be no interference fringes — option (3).**\n\n**Why each other option is wrong.**\n\n- **(1) and (4)** both imagine the red and green patterns coexisting in some arrangement. But each colour is present at only *one* slit, and a single slit cannot interfere with itself — there is nothing for the red to interfere with.\n- **(2)** describes what you would see if **both** slits passed red *and* green: two independent fringe systems of different widths, superposed. That is the standard white-light-with-filters experiment, and it is precisely what this arrangement is not.\n\n**The underlying point about coherence.** Light from two independent atoms — or from the same source after being filtered to different colours — has no fixed phase relation. This is why a double-slit experiment splits **one** beam into two rather than using two separate sources: the splitting is what guarantees the constant phase difference. Covering the slits with different filters undoes exactly that.\n\n**A footnote on what remains.** The screen is not dark. Each slit still sends light through, so there is uniform illumination — the sum of the red and green intensities — with no modulation. Interference has not been destroyed so much as never established.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q59",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 59,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.intensity-and-path-difference",
+   "pattern_id": "coherent-versus-incoherent-superposition",
+   "format": "numerical",
+   "question": "Two waves of intensity ratio $1:9$ cross each other at a point. The resultant intensities at that point, when (a) Waves are incoherent is $I_{1}$ (b) Waves are coherent is $I_{2}$ and differ in phase by $60^{\\circ}$. If $\\dfrac{I_{1}}{I_{2}}=\\dfrac{10}{x}$ then $x=$ ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 13,
+    "text": "13"
+   },
+   "answer_source": "official",
+   "solution": "**Set up convenient units.** Let the two intensities be\n\n$$I_{A}=I,\\qquad I_{B}=9I,$$\n\nso the amplitude ratio is $\\sqrt{1}:\\sqrt{9}=1:3$. Working in units of $I$ keeps every number an integer.\n\n**(a) Incoherent waves.** With no fixed phase relation, the phase difference varies randomly and the interference term $2\\sqrt{I_{A}I_{B}}\\cos\\phi$ averages to zero over any observation time. The intensities simply add:\n\n$$I_{1}=I_{A}+I_{B}=I+9I=10I.$$\n\n**(b) Coherent waves with $\\phi=60^{\\circ}$.** Now the interference term survives:\n\n$$I_{2}=I_{A}+I_{B}+2\\sqrt{I_{A}I_{B}}\\cos\\phi.$$\n\nThe cross term is $2\\sqrt{I\\cdot9I}=2\\cdot3I=6I$, and $\\cos60^{\\circ}=\\tfrac12$, so\n\n$$I_{2}=10I+6I\\cdot\\frac12=10I+3I=13I.$$\n\n**Take the ratio.**\n\n$$\\frac{I_{1}}{I_{2}}=\\frac{10I}{13I}=\\frac{10}{13}=\\frac{10}{x}\\ \\Longrightarrow\\ x=13.$$\n\n**Answer: 13**\n\n**A check on the range.** For coherent waves the resultant must lie between\n\n$$I_{\\min}=\\left(\\sqrt{9I}-\\sqrt{I}\\right)^{2}=4I\\quad\\text{and}\\quad I_{\\max}=\\left(\\sqrt{9I}+\\sqrt{I}\\right)^{2}=16I,$$\n\nand $13I$ sits comfortably inside that band — nearer the maximum, as a phase difference of only $60^{\\circ}$ should give. The incoherent value $10I$ is exactly the midpoint of the band, which is always true: averaging $\\cos\\phi$ to zero leaves the mean of $I_{\\min}$ and $I_{\\max}$.\n\n**The trap in the ratio.** The question writes $I_{1}/I_{2}=10/x$ with $I_{1}$ — the *incoherent* value — on top. Computing $I_{2}/I_{1}=13/10$ and answering $10$ reverses it. Note too that $I_{1}=10I$ makes the numerator $10$ match directly, confirming the orientation.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
   }
  ]
 }

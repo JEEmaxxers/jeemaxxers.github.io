@@ -18,16 +18,23 @@
    "name": "Minima, and the width of the central maximum",
    "approach_note": "Minima sit at $a\\sin\\theta=n\\lambda$, so on a screen at distance $D$ the $n$-th minimum is at $y_n=\\dfrac{nD\\lambda}{a}$ and consecutive minima are evenly spaced. The central maximum runs between the two first minima, so it is **twice** as wide as the others: angular width $2\\lambda/a$, linear width $2D\\lambda/a$.",
    "count": 2
+  },
+  {
+   "id": "obstacle-size-compared-with-the-wavelength",
+   "name": "Choosing the phenomenon from obstacle size against wavelength",
+   "approach_note": "Compare the obstacle size $a$ with $\\lambda$. For $a\\gg\\lambda$, rays travel straight and you get geometrical optics — reflection and refraction. For $a\\sim\\lambda$, diffraction dominates. For $a\\ll\\lambda$ the object cannot cast a shadow at all and simply re-radiates: that is scattering. Compute $\\lambda$ from the frequency first, so the comparison is with a real number.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q46",
@@ -86,6 +93,39 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — Locate the minima.** For a single slit the $n$-th minimum satisfies $a\\sin\\theta_n=n\\lambda$. On a distant screen $\\sin\\theta\\approx\\tan\\theta=y/D$, so\n\n$$y_n=\\frac{nD\\lambda}{a}$$\n\n**Step 2 — Subtract.** The minima are equally spaced, and we want the third minus the first:\n\n$$y_3-y_1=\\frac{3D\\lambda}{a}-\\frac{1D\\lambda}{a}=\\frac{2D\\lambda}{a}$$\n\n**Option 3.**\n\nThe trap is option 4, which comes from reading \"$3^{\\mathrm{rd}}$ minimum\" as the separation itself. Note also that this $2D\\lambda/a$ happens to equal the width of the central maximum — the central peak spans exactly two of these minimum-to-minimum gaps, because it runs from the $-1$st to the $+1$st minimum.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q46",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.wave-optics",
+   "chapter_name": "Wave Optics",
+   "subtopic": "phy.wave-optics.single-slit-diffraction",
+   "pattern_id": "obstacle-size-compared-with-the-wavelength",
+   "format": "single",
+   "question": "In free space, an electromagnetic wave of 3 GHz frequency strikes over the edge of an object of size $\\dfrac{\\lambda}{100}$, where $\\lambda$ is the wavelength of the wave in free space. The phenomenon, which happens there will be:",
+   "options": [
+    "Reflection",
+    "Refraction",
+    "Diffraction",
+    "Scattering"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Scattering"
+   },
+   "answer_source": "official",
+   "solution": "**First get the wavelength, so the comparison is concrete.** In free space,\n\n$$\\lambda=\\frac{c}{\\nu}=\\frac{3\\times10^{8}}{3\\times10^{9}}=0.1\\ \\text{m}=10\\ \\text{cm}.$$\n\nThe obstacle is $\\lambda/100=1$ mm across — a hundred times smaller than the wave.\n\n**Now use the size comparison, which is what decides every such question.**\n\n| regime | what happens |\n| --- | --- |\n| $a\\gg\\lambda$ | geometrical optics: sharp shadows, reflection and refraction |\n| $a\\sim\\lambda$ | diffraction: the wave bends appreciably round the edge |\n| $a\\ll\\lambda$ | scattering: the object re-radiates in all directions |\n\nHere $a=\\lambda/100$, firmly in the **third** row.\n\n**Why it must be scattering, physically.** An object far smaller than a wavelength cannot cast a shadow — the wave's field is essentially uniform across it at any instant. What it does instead is respond to that field: its charges oscillate and re-radiate as a tiny dipole, sending energy out in all directions. That re-radiation *is* scattering.\n\n**Answer: Scattering, option D.**\n\n**Why the others fail.**\n\n- **Reflection and refraction** need a surface large compared with $\\lambda$ for the usual ray laws to apply. A millimetre speck is nothing like that for a 10 cm wave.\n- **Diffraction** is the near-miss, and the word \"edge\" in the question is there to tempt you towards it. But appreciable diffraction requires the aperture or obstacle to be comparable with $\\lambda$ — that is why a single slit shows spreading when $a\\sim\\lambda$ and almost none when $a\\gg\\lambda$. At $a=\\lambda/100$ the obstacle is simply too small to diffract the beam in any meaningful sense.\n\n**The same rule in everyday life.** Air molecules are vastly smaller than visible wavelengths, so they scatter sunlight rather than diffract it — and because the Rayleigh scattering cross-section goes as $1/\\lambda^{4}$, blue scatters far more than red. That is the sky.",
    "svg": null,
    "status": "published",
    "notes": ""

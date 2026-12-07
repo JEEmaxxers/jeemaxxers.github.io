@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **222** |
+| **Published so far** | **226** |
 | Held (not published) | 13 |
-| Not yet transcribed | 110 |
+| Not yet transcribed | 106 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 70 | 55 | 97 | 222 |
+| Published questions | 74 | 55 | 97 | 226 |
 | Subtopics used | 38 | 33 | 45 | 116 |
-| Patterns used | 65 | 51 | 87 | 203 |
+| Patterns used | 69 | 51 | 87 | 207 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-891 published, 19 held, 110 still to transcribe, of 1020 questions in the two
+895 published, 19 held, 106 still to transcribe, of 1020 questions in the two
 batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
 `dist/`.
@@ -192,6 +192,7 @@ batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Complex Numbers | 5 | 3 | 5 |
 | Physics | Gravitation | 4 | 2 | 4 |
 | Physics | Mechanical Properties of Fluids | 4 | 4 | 4 |
+| Physics | Wave Optics | 4 | 3 | 4 |
 
 ---
 
