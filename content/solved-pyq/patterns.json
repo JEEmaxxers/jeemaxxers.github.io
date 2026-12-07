@@ -587,6 +587,18 @@
    "approach_note": "Three things always go wrong with Friedel–Crafts alkylation: the carbocation rearranges, the product is more reactive than the substrate so polyalkylation follows, and strongly deactivated rings refuse to react at all. Test each statement against that list."
   }
  ],
+ "che.isomerism.telling-isomers-apart": [
+  {
+   "id": "identical-or-enantiomers-from-wedge-dash",
+   "name": "Identical, enantiomers or neither, from a wedge-dash pair",
+   "approach_note": "Before comparing the three-dimensional arrangements, check that the carbon is a stereocentre at all - four *different* groups are needed. A pair of substituents written two different ways, such as CH$_3$ and Me, is the usual disguise for the same group."
+  },
+  {
+   "id": "metamerism-and-tautomerism-statements",
+   "name": "Statement pair on metamerism and tautomerism",
+   "approach_note": "Metamers share a molecular formula and a functional group but distribute the carbons differently around it. For keto-enol tautomerism, count the $\\alpha$-hydrogens: a carbonyl whose $\\alpha$-carbons are fully substituted has no enol form."
+  }
+ ],
  "che.kinetics.arrhenius-and-activation-energy": [
   {
    "id": "arrhenius-between-two-temperatures",
@@ -834,6 +846,28 @@
    "id": "element-percentage-from-a-carius-precipitate",
    "name": "Element percentage from a Carius precipitate",
    "approach_note": "Carius estimation always reduces to one line: the whole of the element sits in the weighed precipitate, so take its mass fraction in the precipitate ($\\mathrm{S}$ in $\\mathrm{BaSO_4}$, $\\mathrm{Br}$ in $\\mathrm{AgBr}$), multiply by the precipitate mass, and divide by the mass of organic compound taken. If an empirical formula is wanted, convert every percentage to moles and scale to the smallest."
+  }
+ ],
+ "che.qualitative.cation-and-anion-tests": [
+  {
+   "id": "salt-identified-from-a-chain-of-tests",
+   "name": "Identifying a salt from a chain of tests",
+   "approach_note": "Split the description into the cation tests and the anion tests and settle each separately. A flame colour plus a coloured group precipitate usually fixes the cation on its own, which often leaves only one option standing before the anion test is even read."
+  },
+  {
+   "id": "group-reagent-decides-the-cation",
+   "name": "Which cation the group reagent precipitates",
+   "approach_note": "The analytical group is fixed by the medium, not just the reagent: $\\mathrm{H_2S}$ in dilute acid precipitates group II, the same gas in the presence of $\\mathrm{NH_4OH}$ precipitates group IV. Place each ion in its group first, then answer whatever is asked about that metal."
+  },
+  {
+   "id": "colour-change-identifies-the-reagent",
+   "name": "Identifying a reagent from the colour it turns",
+   "approach_note": "Read the colour as the signature of an oxidation state. A reagent turning green in acid on meeting a reducing gas has almost certainly been reduced to $\\mathrm{Cr^{3+}}$; purple fading to colourless would point to permanganate instead."
+  },
+  {
+   "id": "brown-ring-test",
+   "name": "The brown ring test",
+   "approach_note": "The brown ring is the nitrosyl complex of iron(II). Work backwards from it: the gas absorbed must be nitric oxide, and the ring is $[\\mathrm{Fe(H_2O)_5NO}]^{2+}$, usually written in options with one NO ligand and a sulphate counter-ion."
   }
  ],
  "che.redox-electrochem.cell-potential-and-nernst": [

@@ -2318,22 +2318,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.qualitative",
    "chapter_name": "Qualitative Analysis & Salt Identification",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "colour-change-identifies-the-reagent",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A paper dipped in a dil. $\\mathrm{H_2SO_4}$ solution of 'X' upon treatment with $\\mathrm{SO_2}$ gas turns into green. The compound 'X' is:",
+   "options": [
+    "KI-starch",
+    "$\\mathrm{KMnO_4}$",
+    "$\\mathrm{Pb(CH_3COO)_2}$",
+    "$\\mathrm{K_2Cr_2O_7}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\mathrm{K_2Cr_2O_7}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "$\\mathrm{SO_2}$ is a **reducing** gas - it is itself oxidised to sulphate - so the question is which reagent goes **green** when reduced in acid.\n\nThe colour is the giveaway. Green in acidic solution is the signature of **chromium(III)**, so the reagent must have been an orange dichromate:\n\n$$\\mathrm{Cr_2O_7^{2-}} + 3\\mathrm{SO_2} + 2\\mathrm{H^+} \\longrightarrow 2\\mathrm{Cr^{3+}} + 3\\mathrm{SO_4^{2-}} + \\mathrm{H_2O}$$\n\n$$\\text{orange} \\longrightarrow \\text{green}$$\n\nThis is exactly the acidified dichromate paper used as the standard test for sulphur dioxide. So $\\mathrm{X} = \\mathbf{K_2Cr_2O_7}$, the fourth option.\n\n**Why the others do not fit:**\n\n| Reagent | What $\\mathrm{SO_2}$ does | Colour seen |\n| --- | --- | --- |\n| KI-starch | $\\mathrm{SO_2}$ reduces, so no iodine is liberated | stays colourless, not green (it is *chlorine* that turns this paper blue) |\n| $\\mathrm{KMnO_4}$ | reduced to $\\mathrm{Mn^{2+}}$ | purple fades to colourless |\n| $\\mathrm{Pb(CH_3COO)_2}$ | reacts with $\\mathrm{H_2S}$, not $\\mathrm{SO_2}$ | would turn black, and only with $\\mathrm{H_2S}$ |",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q71",

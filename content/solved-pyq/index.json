@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 643,
+   "count": 649,
    "years": [
     2026
    ],
@@ -1770,7 +1770,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 216,
+     "count": 222,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2748,6 +2748,43 @@
            ]
           }
          ]
+        },
+        {
+         "id": "che.qualitative",
+         "slug": "qualitative",
+         "fullSlug": "che-qualitative",
+         "name": "Qualitative Analysis & Salt Identification",
+         "count": 4,
+         "subtopics": [
+          {
+           "id": "che.qualitative.cation-and-anion-tests",
+           "slug": "cation-and-anion-tests",
+           "name": "Identifying cations and anions by their tests",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "salt-identified-from-a-chain-of-tests",
+             "name": "Identifying a salt from a chain of tests",
+             "count": 1
+            },
+            {
+             "id": "group-reagent-decides-the-cation",
+             "name": "Which cation the group reagent precipitates",
+             "count": 1
+            },
+            {
+             "id": "colour-change-identifies-the-reagent",
+             "name": "Identifying a reagent from the colour it turns",
+             "count": 1
+            },
+            {
+             "id": "brown-ring-test",
+             "name": "The brown ring test",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       },
@@ -3349,6 +3386,33 @@
             {
              "id": "ether-cleavage-by-hi",
              "name": "Which bond of an ether does HI break",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.isomerism",
+         "slug": "isomerism",
+         "fullSlug": "che-isomerism",
+         "name": "Isomerism & Stereochemistry",
+         "count": 2,
+         "subtopics": [
+          {
+           "id": "che.isomerism.telling-isomers-apart",
+           "slug": "telling-isomers-apart",
+           "name": "Telling isomers apart: stereochemistry and isomer types",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "identical-or-enantiomers-from-wedge-dash",
+             "name": "Identical, enantiomers or neither, from a wedge-dash pair",
+             "count": 1
+            },
+            {
+             "id": "metamerism-and-tautomerism-statements",
+             "name": "Statement pair on metamerism and tautomerism",
              "count": 1
             }
            ]
@@ -4830,10 +4894,10 @@
   }
  },
  "totals": {
-  "published": 643,
+  "published": 649,
   "held": 6,
-  "notTranscribed": 26,
-  "subtopics": 207,
-  "patterns": 505
+  "notTranscribed": 20,
+  "subtopics": 209,
+  "patterns": 511
  }
 }

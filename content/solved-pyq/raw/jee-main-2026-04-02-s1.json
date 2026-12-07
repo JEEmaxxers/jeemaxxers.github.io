@@ -2314,22 +2314,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.qualitative",
    "chapter_name": "Qualitative Analysis & Salt Identification",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "salt-identified-from-a-chain-of-tests",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A salt with few drops of conc. HCl gives apple green colour in flame test. The group precipitate of the salt is dissolved in acetic acid and treated with $\\mathrm{K_2CrO_4}$ to give yellow precipitate. When the sodium carbonate extract of the salt solution is heated with conc. $\\mathrm{HNO_3}$ and ammonium molybdate, it resulted a canary yellow precipitate. The cation and anion present in the salt are respectively,",
+   "options": [
+    "$\\mathrm{Ca^{2+}}$ and $\\mathrm{SO_4^{2-}}$",
+    "$\\mathrm{Ba^{2+}}$ and $\\mathrm{PO_4^{3-}}$",
+    "$\\mathrm{Mn^{2+}}$ and $\\mathrm{PO_4^{3-}}$",
+    "$\\mathrm{Ba^{2+}}$ and $\\mathrm{SO_4^{2-}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\mathrm{Ba^{2+}}$ and $\\mathrm{PO_4^{3-}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The cation - two independent tests, both pointing the same way.**\n\n*Flame test.* Conc. HCl converts the salt to the volatile chloride, which is what actually colours the flame. The characteristic colours are:\n\n| Ion | Flame colour |\n| --- | --- |\n| $\\mathrm{Ca^{2+}}$ | brick red |\n| $\\mathrm{Sr^{2+}}$ | crimson |\n| $\\mathrm{Ba^{2+}}$ | **apple green** |\n\nSo the cation is $\\mathrm{Ba^{2+}}$, which rules out options 1 and 3 at once.\n\n*Chromate test.* $\\mathrm{Ba^{2+}}$ belongs to analytical group V, precipitated as the carbonate. Dissolving $\\mathrm{BaCO_3}$ in acetic acid and adding $\\mathrm{K_2CrO_4}$ gives the yellow barium chromate:\n\n$$\\mathrm{Ba^{2+}} + \\mathrm{CrO_4^{2-}} \\longrightarrow \\mathrm{BaCrO_4}\\downarrow \\ \\text{(yellow)}$$\n\nThe acetic acid matters: it keeps the solution weakly acidic, in which $\\mathrm{BaCrO_4}$ still precipitates but $\\mathrm{CaCrO_4}$ and $\\mathrm{SrCrO_4}$ do not - that is how the test distinguishes barium from its neighbours. **Cation = $\\mathrm{Ba^{2+}}$.**\n\n**The anion - the molybdate test.** Warming the sodium carbonate extract with conc. $\\mathrm{HNO_3}$ and ammonium molybdate gives a **canary yellow** precipitate of ammonium phosphomolybdate:\n\n$$\\mathrm{PO_4^{3-}} + 3\\mathrm{NH_4^+} + 12\\mathrm{MoO_4^{2-}} + 24\\mathrm{H^+} \\longrightarrow (\\mathrm{NH_4})_3[\\mathrm{PMo_{12}O_{40}}]\\downarrow + 12\\mathrm{H_2O}$$\n\nThis is the standard confirmatory test for **phosphate**. A sulphate would instead have given a white precipitate with barium chloride and nothing at all with molybdate.\n\nSo the salt contains $\\mathrm{Ba^{2+}}$ and $\\mathrm{PO_4^{3-}}$ - the second option.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q71",

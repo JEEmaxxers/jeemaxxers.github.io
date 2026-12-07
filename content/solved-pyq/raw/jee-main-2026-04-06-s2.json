@@ -2314,22 +2314,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.qualitative",
    "chapter_name": "Qualitative Analysis & Salt Identification",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "brown-ring-test",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Treatment of a gas 'X' with a freshly prepared ferrous sulphate solution gives a compound 'Y' as a brown ring. The compounds X and Y are.",
+   "options": [
+    "NO and $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$",
+    "$\\mathrm{NO_2}$ and $[\\mathrm{Fe(NO_2)}]\\mathrm{SO_4}$",
+    "$\\mathrm{N_2O}$ and $[\\mathrm{Fe(N_2O)}]\\mathrm{SO_4}$",
+    "$\\mathrm{N_2O_4}$ and $[\\mathrm{Fe(N_2O_4)}]\\mathrm{SO_4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "NO and $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "This is the **brown ring test**, the confirmatory test for the nitrate ion.\n\n**How the gas arises.** Freshly prepared $\\mathrm{FeSO_4}$ is added to the nitrate solution and conc. $\\mathrm{H_2SO_4}$ is poured carefully down the side of the tube. At the junction of the two layers the $\\mathrm{Fe^{2+}}$ reduces nitrate to **nitric oxide**:\n\n$$\\mathrm{NO_3^-} + 3\\mathrm{Fe^{2+}} + 4\\mathrm{H^+} \\longrightarrow \\mathrm{NO} + 3\\mathrm{Fe^{3+}} + 2\\mathrm{H_2O}$$\n\nSo $\\mathrm{X} = \\mathbf{NO}$.\n\n**How the ring forms.** The nitric oxide is immediately taken up by the excess ferrous sulphate, displacing one water molecule from the hydrated ion:\n\n$$\\left[\\mathrm{Fe(H_2O)_6}\\right]^{2+} + \\mathrm{NO} \\longrightarrow \\left[\\mathrm{Fe(H_2O)_5(NO)}\\right]^{2+} + \\mathrm{H_2O}$$\n\nThis nitrosyl complex is intensely brown and, because it forms only where the two layers meet, it appears as a ring. Written with its sulphate counter-ion and without the aqua ligands, it is $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$.\n\nSo X is NO and Y is $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$ - the first option.\n\n*Worth knowing:* in the complex the ligand is best described as $\\mathrm{NO^+}$ and the iron as $\\mathrm{Fe(I)}$, $3d^7$, which is why the species is brown and paramagnetic with three unpaired electrons. The ring disappears on warming, since the complex is only stable in the cold.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q71",

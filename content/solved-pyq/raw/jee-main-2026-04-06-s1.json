@@ -2104,22 +2104,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.isomerism",
    "chapter_name": "Isomerism & Stereochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.isomerism.telling-isomers-apart",
+   "pattern_id": "metamerism-and-tautomerism-statements",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** 2,6-diethylcyclohexanone and 6-methyl-2-*n*-propylcyclohexanone are metamers.\n\n**Statement II:** 2,2,6,6-tetramethylcyclohexanone exhibits keto-enol tautomerism.\n\nIn the light of the above statements, choose the correct answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.** Metamers share a molecular formula and a functional group, but the carbon atoms are distributed differently about that group.\n\nCheck the formulae. Cyclohexanone is $\\mathrm{C_6H_{10}O}$; each substituent replaces one ring hydrogen.\n\n- **2,6-diethylcyclohexanone:** $\\mathrm{C_6H_8O} + 2\\,(\\mathrm{C_2H_5}) = \\mathrm{C_{10}H_{18}O}$\n- **6-methyl-2-*n*-propylcyclohexanone:** $\\mathrm{C_6H_8O} + \\mathrm{CH_3} + \\mathrm{C_3H_7} = \\mathrm{C_{10}H_{18}O}$\n\nSame formula, same ketone group, same two substituted positions - but one carries two $\\mathrm{C_2}$ chains and the other a $\\mathrm{C_1}$ and a $\\mathrm{C_3}$ chain, flanking the same carbonyl. That is precisely the metamer relationship. **True.**\n\n**Statement II.** Keto-enol tautomerism requires a hydrogen on a carbon **adjacent to the carbonyl** - an $\\alpha$-hydrogen - which migrates to the carbonyl oxygen as the $\\mathrm{C{=}O}$ becomes $\\mathrm{C{=}C}$.\n\nIn 2,2,6,6-tetramethylcyclohexanone the two $\\alpha$-carbons are C-2 and C-6, and **each carries two methyl groups**. Counting the bonds at C-2: one to the carbonyl carbon, one to C-3, and two to methyl groups - all four are used, so there is **no** $\\alpha$-hydrogen. The same holds at C-6.\n\nWith no $\\alpha$-hydrogen to move, no enol can form. **False.**\n\nStatement I true, Statement II false - the third option.\n\n*The same reasoning in another guise:* a carbonyl compound with no $\\alpha$-hydrogen cannot enolise, and therefore also gives no aldol condensation and no haloform reaction, but will undergo the Cannizzaro reaction if it is an aldehyde.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q65",

@@ -1,0 +1,182 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.qualitative",
+ "chapterSlug": "qualitative",
+ "chapterFullSlug": "che-qualitative",
+ "chapterName": "Qualitative Analysis & Salt Identification",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.qualitative.cation-and-anion-tests",
+ "subtopicSlug": "cation-and-anion-tests",
+ "subtopicName": "Identifying cations and anions by their tests",
+ "patterns": [
+  {
+   "id": "salt-identified-from-a-chain-of-tests",
+   "name": "Identifying a salt from a chain of tests",
+   "approach_note": "Split the description into the cation tests and the anion tests and settle each separately. A flame colour plus a coloured group precipitate usually fixes the cation on its own, which often leaves only one option standing before the anion test is even read.",
+   "count": 1
+  },
+  {
+   "id": "group-reagent-decides-the-cation",
+   "name": "Which cation the group reagent precipitates",
+   "approach_note": "The analytical group is fixed by the medium, not just the reagent: $\\mathrm{H_2S}$ in dilute acid precipitates group II, the same gas in the presence of $\\mathrm{NH_4OH}$ precipitates group IV. Place each ion in its group first, then answer whatever is asked about that metal.",
+   "count": 1
+  },
+  {
+   "id": "colour-change-identifies-the-reagent",
+   "name": "Identifying a reagent from the colour it turns",
+   "approach_note": "Read the colour as the signature of an oxidation state. A reagent turning green in acid on meeting a reducing gas has almost certainly been reduced to $\\mathrm{Cr^{3+}}$; purple fading to colourless would point to permanganate instead.",
+   "count": 1
+  },
+  {
+   "id": "brown-ring-test",
+   "name": "The brown ring test",
+   "approach_note": "The brown ring is the nitrosyl complex of iron(II). Work backwards from it: the gas absorbed must be nitric oxide, and the ring is $[\\mathrm{Fe(H_2O)_5NO}]^{2+}$, usually written in options with one NO ligand and a sulphate counter-ion.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "salt-identified-from-a-chain-of-tests",
+   "format": "single",
+   "question": "A salt with few drops of conc. HCl gives apple green colour in flame test. The group precipitate of the salt is dissolved in acetic acid and treated with $\\mathrm{K_2CrO_4}$ to give yellow precipitate. When the sodium carbonate extract of the salt solution is heated with conc. $\\mathrm{HNO_3}$ and ammonium molybdate, it resulted a canary yellow precipitate. The cation and anion present in the salt are respectively,",
+   "options": [
+    "$\\mathrm{Ca^{2+}}$ and $\\mathrm{SO_4^{2-}}$",
+    "$\\mathrm{Ba^{2+}}$ and $\\mathrm{PO_4^{3-}}$",
+    "$\\mathrm{Mn^{2+}}$ and $\\mathrm{PO_4^{3-}}$",
+    "$\\mathrm{Ba^{2+}}$ and $\\mathrm{SO_4^{2-}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\mathrm{Ba^{2+}}$ and $\\mathrm{PO_4^{3-}}$"
+   },
+   "answer_source": "official",
+   "solution": "**The cation - two independent tests, both pointing the same way.**\n\n*Flame test.* Conc. HCl converts the salt to the volatile chloride, which is what actually colours the flame. The characteristic colours are:\n\n| Ion | Flame colour |\n| --- | --- |\n| $\\mathrm{Ca^{2+}}$ | brick red |\n| $\\mathrm{Sr^{2+}}$ | crimson |\n| $\\mathrm{Ba^{2+}}$ | **apple green** |\n\nSo the cation is $\\mathrm{Ba^{2+}}$, which rules out options 1 and 3 at once.\n\n*Chromate test.* $\\mathrm{Ba^{2+}}$ belongs to analytical group V, precipitated as the carbonate. Dissolving $\\mathrm{BaCO_3}$ in acetic acid and adding $\\mathrm{K_2CrO_4}$ gives the yellow barium chromate:\n\n$$\\mathrm{Ba^{2+}} + \\mathrm{CrO_4^{2-}} \\longrightarrow \\mathrm{BaCrO_4}\\downarrow \\ \\text{(yellow)}$$\n\nThe acetic acid matters: it keeps the solution weakly acidic, in which $\\mathrm{BaCrO_4}$ still precipitates but $\\mathrm{CaCrO_4}$ and $\\mathrm{SrCrO_4}$ do not - that is how the test distinguishes barium from its neighbours. **Cation = $\\mathrm{Ba^{2+}}$.**\n\n**The anion - the molybdate test.** Warming the sodium carbonate extract with conc. $\\mathrm{HNO_3}$ and ammonium molybdate gives a **canary yellow** precipitate of ammonium phosphomolybdate:\n\n$$\\mathrm{PO_4^{3-}} + 3\\mathrm{NH_4^+} + 12\\mathrm{MoO_4^{2-}} + 24\\mathrm{H^+} \\longrightarrow (\\mathrm{NH_4})_3[\\mathrm{PMo_{12}O_{40}}]\\downarrow + 12\\mathrm{H_2O}$$\n\nThis is the standard confirmatory test for **phosphate**. A sulphate would instead have given a white precipitate with barium chloride and nothing at all with molybdate.\n\nSo the salt contains $\\mathrm{Ba^{2+}}$ and $\\mathrm{PO_4^{3-}}$ - the second option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q69",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "group-reagent-decides-the-cation",
+   "format": "single",
+   "question": "Among $\\mathrm{Fe^{3+}}$, $\\mathrm{Pb^{2+}}$, $\\mathrm{Cu^{2+}}$ and $\\mathrm{Mn^{2+}}$, identify the one that gets precipitated out while passing $\\mathrm{H_2S}$ in presence of $\\mathrm{NH_4OH}$ as group reagent. The highest possible oxidation state of the corresponding metal is",
+   "options": [
+    "+3",
+    "+4",
+    "+2",
+    "+7"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "+7"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - what does \"$\\mathrm{H_2S}$ in presence of $\\mathrm{NH_4OH}$\" mean?** It is the **group IV** reagent. The medium is the whole point:\n\n| Group | Reagent | Why |\n| --- | --- | --- |\n| II | $\\mathrm{H_2S}$ in dilute HCl | the acid suppresses the ionisation of $\\mathrm{H_2S}$, so $[\\mathrm{S^{2-}}]$ is tiny and only the least soluble sulphides come down |\n| III | $\\mathrm{NH_4OH}$ with $\\mathrm{NH_4Cl}$ | precipitates the trivalent hydroxides |\n| IV | $\\mathrm{H_2S}$ in presence of $\\mathrm{NH_4OH}$ | the alkali raises $[\\mathrm{S^{2-}}]$, so the more soluble sulphides precipitate too |\n\n**Step 2 - place the four ions.**\n\n- $\\mathrm{Pb^{2+}}$ and $\\mathrm{Cu^{2+}}$ → **group II** (black $\\mathrm{PbS}$ and $\\mathrm{CuS}$, in acidic medium).\n- $\\mathrm{Fe^{3+}}$ → **group III** (brown $\\mathrm{Fe(OH)_3}$).\n- $\\mathrm{Mn^{2+}}$ → **group IV**, precipitating as buff-coloured $\\mathrm{MnS}$:\n\n$$\\mathrm{Mn^{2+}} + \\mathrm{H_2S} \\xrightarrow{\\ \\mathrm{NH_4OH}\\ } \\mathrm{MnS}\\downarrow + 2\\mathrm{H^+}$$\n\nSo the metal is **manganese**.\n\n**Step 3 - its highest oxidation state.** Manganese is $[\\mathrm{Ar}]\\,3d^5\\,4s^2$, with seven electrons available for bonding. All seven can be used, as in permanganate $\\mathrm{MnO_4^-}$ and $\\mathrm{Mn_2O_7}$:\n\n$$\\text{highest oxidation state} = \\mathbf{+7}$$\n\nwhich is the fourth option. (Manganese is in fact the 3d element with the widest range of oxidation states, from $+2$ to $+7$.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "colour-change-identifies-the-reagent",
+   "format": "single",
+   "question": "A paper dipped in a dil. $\\mathrm{H_2SO_4}$ solution of 'X' upon treatment with $\\mathrm{SO_2}$ gas turns into green. The compound 'X' is:",
+   "options": [
+    "KI-starch",
+    "$\\mathrm{KMnO_4}$",
+    "$\\mathrm{Pb(CH_3COO)_2}$",
+    "$\\mathrm{K_2Cr_2O_7}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\mathrm{K_2Cr_2O_7}$"
+   },
+   "answer_source": "official",
+   "solution": "$\\mathrm{SO_2}$ is a **reducing** gas - it is itself oxidised to sulphate - so the question is which reagent goes **green** when reduced in acid.\n\nThe colour is the giveaway. Green in acidic solution is the signature of **chromium(III)**, so the reagent must have been an orange dichromate:\n\n$$\\mathrm{Cr_2O_7^{2-}} + 3\\mathrm{SO_2} + 2\\mathrm{H^+} \\longrightarrow 2\\mathrm{Cr^{3+}} + 3\\mathrm{SO_4^{2-}} + \\mathrm{H_2O}$$\n\n$$\\text{orange} \\longrightarrow \\text{green}$$\n\nThis is exactly the acidified dichromate paper used as the standard test for sulphur dioxide. So $\\mathrm{X} = \\mathbf{K_2Cr_2O_7}$, the fourth option.\n\n**Why the others do not fit:**\n\n| Reagent | What $\\mathrm{SO_2}$ does | Colour seen |\n| --- | --- | --- |\n| KI-starch | $\\mathrm{SO_2}$ reduces, so no iodine is liberated | stays colourless, not green (it is *chlorine* that turns this paper blue) |\n| $\\mathrm{KMnO_4}$ | reduced to $\\mathrm{Mn^{2+}}$ | purple fades to colourless |\n| $\\mathrm{Pb(CH_3COO)_2}$ | reacts with $\\mathrm{H_2S}$, not $\\mathrm{SO_2}$ | would turn black, and only with $\\mathrm{H_2S}$ |",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q70",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "brown-ring-test",
+   "format": "single",
+   "question": "Treatment of a gas 'X' with a freshly prepared ferrous sulphate solution gives a compound 'Y' as a brown ring. The compounds X and Y are.",
+   "options": [
+    "NO and $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$",
+    "$\\mathrm{NO_2}$ and $[\\mathrm{Fe(NO_2)}]\\mathrm{SO_4}$",
+    "$\\mathrm{N_2O}$ and $[\\mathrm{Fe(N_2O)}]\\mathrm{SO_4}$",
+    "$\\mathrm{N_2O_4}$ and $[\\mathrm{Fe(N_2O_4)}]\\mathrm{SO_4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "NO and $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$"
+   },
+   "answer_source": "official",
+   "solution": "This is the **brown ring test**, the confirmatory test for the nitrate ion.\n\n**How the gas arises.** Freshly prepared $\\mathrm{FeSO_4}$ is added to the nitrate solution and conc. $\\mathrm{H_2SO_4}$ is poured carefully down the side of the tube. At the junction of the two layers the $\\mathrm{Fe^{2+}}$ reduces nitrate to **nitric oxide**:\n\n$$\\mathrm{NO_3^-} + 3\\mathrm{Fe^{2+}} + 4\\mathrm{H^+} \\longrightarrow \\mathrm{NO} + 3\\mathrm{Fe^{3+}} + 2\\mathrm{H_2O}$$\n\nSo $\\mathrm{X} = \\mathbf{NO}$.\n\n**How the ring forms.** The nitric oxide is immediately taken up by the excess ferrous sulphate, displacing one water molecule from the hydrated ion:\n\n$$\\left[\\mathrm{Fe(H_2O)_6}\\right]^{2+} + \\mathrm{NO} \\longrightarrow \\left[\\mathrm{Fe(H_2O)_5(NO)}\\right]^{2+} + \\mathrm{H_2O}$$\n\nThis nitrosyl complex is intensely brown and, because it forms only where the two layers meet, it appears as a ring. Written with its sulphate counter-ion and without the aqua ligands, it is $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$.\n\nSo X is NO and Y is $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$ - the first option.\n\n*Worth knowing:* in the complex the ligand is best described as $\\mathrm{NO^+}$ and the iron as $\\mathrm{Fe(I)}$, $3d^7$, which is why the species is brown and paramagnetic with three unpaired electrons. The ring disappears on warming, since the complex is only stable in the cold.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
