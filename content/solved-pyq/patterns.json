@@ -2397,6 +2397,16 @@
    "id": "permittivity-from-capacitance-and-resistance",
    "name": "Relative permittivity from capacitance and leakage resistance",
    "approach_note": "The same slab gives $C = \\varepsilon_0\\varepsilon_r A/d$ and $R = \\rho d/A$. Use the resistance to extract the unknown area first, then feed it into the capacitance — the product $RC = \\rho\\varepsilon_0\\varepsilon_r$ is the shortcut if you spot it."
+  },
+  {
+   "id": "dielectric-constant-from-the-extra-charge-drawn",
+   "name": "Dielectric constant from the extra charge drawn",
+   "approach_note": "A slab of thickness $t$ and constant $K$ inside a gap $d$ gives\n\n$$C = \\frac{\\varepsilon_0 A}{\\,d - t + \\dfrac{t}{K}\\,},$$\n\nthe slab replacing $t$ of vacuum by an effective $t/K$. With the **battery still connected** $V$ is fixed, so $Q \\propto C$ and \"draws 25% more charge\" means $C = 1.25\\,C_0$ — a ratio in which $\\varepsilon_0$ and $A$ cancel, leaving one equation in $K$. Had the battery been removed instead, $Q$ would be fixed and the *voltage* would fall by the same factor."
+  },
+  {
+   "id": "two-dielectric-layers-stacked-in-series",
+   "name": "Two dielectric layers stacked across the gap",
+   "approach_note": "Layers stacked **parallel to the plates** are in *series*: the same charge crosses each, the voltages add. Two equal layers of thickness $d/2$ give\n\n$$C = \\frac{2\\varepsilon_0 A}{d}\\cdot\\frac{k_1k_2}{k_1+k_2}.$$\n\n(Layers placed side by side, perpendicular to the plates, would be in *parallel* instead, with $C \\propto k_1 + k_2$ — read the figure before reaching for a formula.) Compute the bare $\\varepsilon_0 A/d$ once, in SI, and keep an eye on the magnitude: a few cm² across a millimetre comes out at a few picofarads."
   }
  ],
  "phy.capacitance.energy-stored-in-capacitors": [
@@ -2409,6 +2419,11 @@
    "id": "energy-lost-when-two-conductors-share-charge",
    "name": "Energy change when two conductors share charge",
    "approach_note": "Charge is conserved, energy is not. Compute $U_i = \\tfrac12 CV^2$ before and $U_f = Q^2/2C_{\\text{total}}$ after; with two identical bodies the stored energy always halves."
+  },
+  {
+   "id": "charge-shared-with-an-uncharged-capacitor",
+   "name": "Charge shared with an uncharged capacitor",
+   "approach_note": "Once the battery is removed the **charge** is fixed, not the voltage. Closing the switch puts the two capacitors in parallel, so they settle at a common potential\n\n$$V' = \\frac{Q_{\\text{total}}}{C_1 + C_2},$$\n\nand each then carries $q_i = C_iV'$. Work with the total charge first and the individual charges second — trying to track each capacitor's charge from the start invites sign errors. The stored energy always *falls* in this process, the lost part going into the connecting wires, however small their resistance."
   }
  ],
  "phy.capacitance.networks-and-steady-state": [
@@ -2426,6 +2441,13 @@
    "id": "charge-on-a-capacitor-in-a-resistor-ladder",
    "name": "Charge on a capacitor hanging off a resistor ladder",
    "approach_note": "Drop the capacitor branch and every resistor made idle by it, then do node-voltage analysis on what is left. The capacitor's charge is $C$ times the potential difference between the two nodes it is tied to."
+  }
+ ],
+ "phy.capacitance.polarisation-and-dielectric-behaviour": [
+  {
+   "id": "polar-versus-non-polar-dielectrics",
+   "name": "Polar versus non-polar dielectrics",
+   "approach_note": "In a **non-polar** molecule the centres of positive and negative charge coincide *when no field is applied*, which is exactly why there is no permanent dipole moment. Switch a field on and the two centres are pulled apart, giving an **induced** dipole that disappears again when the field goes. A **polar** molecule has the two centres already separated, so it has a permanent moment and the field merely aligns it. Assertion–reason items in this family usually turn on that one phrase, *in the absence of a field*: a statement that puts the coincidence inside the field has the physics exactly backwards."
   }
  ],
  "phy.com-collisions.centre-of-mass": [

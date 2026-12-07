@@ -1519,11 +1519,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.dielectrics-and-plate-geometry",
+   "pattern_id": "two-dielectric-layers-stacked-in-series",
    "format": "numerical",
-   "question": "",
+   "question": "Space between the plates of a parallel plate capacitor of plate area 4 cm$^2$ and separation of ($d$) 1.77 mm, is filled with uniform dielectric materials with dielectric constants (3 and 5) as shown in figure. Another capacitor of capacitance 7.5 pF is connected in parallel with it. The effective capacitance of this combination is ______ pF.\n\n(Given $\\varepsilon_0 = 8.85 \\times 10^{-12}$ F/m)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1531,10 +1531,10 @@
     "text": "15"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Read the geometry.** The two layers lie *parallel to the plates*, one above the other, each of thickness $d/2$. The same charge crosses both, so they are in **series**.\n\n**Each layer on its own.** A layer of thickness $d/2$ and constant $k$ has\n\n$$C_k = \\frac{k\\varepsilon_0 A}{d/2} = \\frac{2k\\varepsilon_0 A}{d}.$$\n\n**Combine in series.** With $C_0 \\equiv \\dfrac{\\varepsilon_0 A}{d}$,\n\n$$\\frac{1}{C} = \\frac{d}{2\\varepsilon_0 A}\\left(\\frac{1}{5} + \\frac{1}{3}\\right) \\quad\\Longrightarrow\\quad C = 2C_0\\cdot\\frac{k_1k_2}{k_1+k_2} = 2C_0\\cdot\\frac{15}{8}.$$\n\n**Evaluate $C_0$.** With $A = 4\\ \\text{cm}^2 = 4\\times10^{-4}\\ \\text{m}^2$ and $d = 1.77\\ \\text{mm} = 1.77\\times10^{-3}\\ \\text{m}$,\n\n$$C_0 = \\frac{(8.85\\times10^{-12})(4\\times10^{-4})}{1.77\\times10^{-3}} = \\frac{3.54\\times10^{-15}}{1.77\\times10^{-3}} = 2.0\\times10^{-12}\\ \\text{F} = 2\\ \\text{pF}.$$\n\nThe oddly specific 1.77 mm is chosen precisely so that this comes out exact.\n\n**So the layered capacitor is**\n\n$$C = 2(2)\\cdot\\frac{15}{8} = \\frac{60}{8} = 7.5\\ \\text{pF}.$$\n\n**Add the parallel capacitor.** Capacitors in parallel simply add:\n\n$$C_{\\text{eff}} = 7.5 + 7.5 = 15\\ \\text{pF}.$$\n\n**Answer: 15**",
+   "svg": "<svg viewBox=\"0 0 345 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 150 25 L 150 60\"/><path d=\"M 150 160 L 150 195\"/><circle cx=\"150\" cy=\"25\" r=\"3\" fill=\"currentColor\"/><circle cx=\"150\" cy=\"195\" r=\"3\" fill=\"currentColor\"/><path d=\"M 30.0 76.0 L 46.0 60.0 M 30.0 92.0 L 62.0 60.0 M 30.0 108.0 L 78.0 60.0 M 44.0 110.0 L 94.0 60.0 M 60.0 110.0 L 110.0 60.0 M 76.0 110.0 L 126.0 60.0 M 92.0 110.0 L 119.8 82.3 M 125.3 76.8 L 142.0 60.0 M 108.0 110.0 L 120.8 97.3 M 141.3 76.8 L 158.0 60.0 M 124.0 110.0 L 136.8 97.3 M 157.3 76.8 L 174.0 60.0 M 140.0 110.0 L 152.8 97.3 M 173.3 76.8 L 190.0 60.0 M 156.0 110.0 L 168.8 97.3 M 180.3 85.8 L 206.0 60.0 M 172.0 110.0 L 222.0 60.0 M 188.0 110.0 L 238.0 60.0 M 204.0 110.0 L 254.0 60.0 M 220.0 110.0 L 270.0 60.0 M 236.0 110.0 L 270.0 76.0 M 252.0 110.0 L 270.0 92.0 M 268.0 110.0 L 270.0 108.0\" stroke-width=\"1\" opacity=\"0.55\"/><path d=\"M 30.0 144.0 L 46.0 160.0 M 30.0 128.0 L 62.0 160.0 M 30.0 112.0 L 78.0 160.0 M 44.0 110.0 L 94.0 160.0 M 60.0 110.0 L 110.0 160.0 M 76.0 110.0 L 126.0 160.0 M 92.0 110.0 L 119.8 137.8 M 129.3 147.3 L 142.0 160.0 M 108.0 110.0 L 124.8 126.8 M 145.3 147.3 L 158.0 160.0 M 124.0 110.0 L 140.8 126.8 M 161.3 147.3 L 174.0 160.0 M 140.0 110.0 L 156.8 126.8 M 177.3 147.3 L 190.0 160.0 M 156.0 110.0 L 172.8 126.8 M 180.3 134.3 L 206.0 160.0 M 172.0 110.0 L 222.0 160.0 M 188.0 110.0 L 238.0 160.0 M 204.0 110.0 L 254.0 160.0 M 220.0 110.0 L 270.0 160.0 M 236.0 110.0 L 270.0 144.0 M 252.0 110.0 L 270.0 128.0 M 268.0 110.0 L 270.0 112.0\" stroke-width=\"1\" opacity=\"0.55\"/><path d=\"M 30 60 L 270 60 L 270 160 L 30 160 Z\" stroke-width=\"1.6\"/><path d=\"M 30 110 L 270 110\" stroke-width=\"1.2\"/><path d=\"M 288 62 L 288 108 M 284 68 L 288 62 L 292 68 M 284 102 L 288 108 L 292 102\"/><path d=\"M 288 112 L 288 158 M 284 118 L 288 112 L 292 118 M 284 152 L 288 158 L 292 152\"/><text x=\"150\" y=\"91\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">k = 5</text><text x=\"150\" y=\"141\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">k = 3</text><text x=\"298\" y=\"89\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">d/2</text><text x=\"298\" y=\"139\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">d/2</text></svg>",
+   "status": "published",
+   "notes": "The figure is redrawn here as original SVG. The two dielectric layers are distinguished by the direction of their hatching rather than by the hatch-and-dot shading of the source; the geometry, labels and dimension markings are as printed."
   },
   {
    "id": "jee-main-2025-04-08-s2-q50",

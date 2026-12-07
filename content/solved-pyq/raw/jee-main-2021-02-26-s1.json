@@ -405,12 +405,17 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.networks-and-steady-state",
+   "pattern_id": "redrawing-a-capacitor-network-with-shorting-wires",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the combination of 2 capacitors C1 and C2, with C2 > C1, when connected in parallel, the equivalent capacitance is 15/4 times the equivalent capacitance of the same connected in series. Calculate the ratio of capacitors, C2/C1.",
+   "options": [
+    "29/15",
+    "15/11",
+    "15/4",
+    "111/80"
+   ],
    "answer": {
     "kind": "bonus",
     "text": "Dropped / bonus"
@@ -419,7 +424,7 @@
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - the question as printed has no solution. Writing r = C2/C1, the stated condition is (C1 + C2) = (15/4) C1C2/(C1 + C2), i.e. (1 + r)^2 = (15/4) r, i.e. 4r^2 - 7r + 4 = 0, whose discriminant is 49 - 64 = -15. There is no real ratio. The underlying reason is a clean one: by AM-GM, (C1 + C2)^2 >= 4 C1C2, so the parallel capacitance of two capacitors is ALWAYS at least 4 times the series capacitance, with equality only when C1 = C2. The printed factor 15/4 = 3.75 is below that floor, so no pair of real capacitors can satisfy it. Each of the four printed options gives a ratio of at least 4 (29/15 -> 4.45, 15/11 -> 4.10, 15/4 -> 6.02, 111/80 -> 4.11), so none reproduces 15/4 either. Held rather than published, since publishing it would mean presenting an impossible condition as a worked exercise. The official key confirms this independently: the question was DROPPED as a bonus, with no option declared correct."
   },
   {
    "id": "jee-main-2021-02-26-s1-q14",

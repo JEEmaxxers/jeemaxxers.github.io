@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 816,
+   "count": 820,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 265,
+     "count": 269,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1140,8 +1140,36 @@
          "slug": "capacitance",
          "fullSlug": "phy-capacitance",
          "name": "Capacitors & Dielectrics",
-         "count": 7,
+         "count": 11,
          "subtopics": [
+          {
+           "id": "phy.capacitance.dielectrics-and-plate-geometry",
+           "slug": "dielectrics-and-plate-geometry",
+           "name": "Dielectrics and plate geometry",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "partly-filled-capacitor-in-series",
+             "name": "A capacitor part-filled with a dielectric slab",
+             "count": 1
+            },
+            {
+             "id": "permittivity-from-capacitance-and-resistance",
+             "name": "Relative permittivity from capacitance and leakage resistance",
+             "count": 1
+            },
+            {
+             "id": "dielectric-constant-from-the-extra-charge-drawn",
+             "name": "Dielectric constant from the extra charge drawn",
+             "count": 1
+            },
+            {
+             "id": "two-dielectric-layers-stacked-in-series",
+             "name": "Two dielectric layers stacked across the gap",
+             "count": 1
+            }
+           ]
+          },
           {
            "id": "phy.capacitance.networks-and-steady-state",
            "slug": "networks-and-steady-state",
@@ -1166,28 +1194,10 @@
            ]
           },
           {
-           "id": "phy.capacitance.dielectrics-and-plate-geometry",
-           "slug": "dielectrics-and-plate-geometry",
-           "name": "Dielectrics and plate geometry",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "partly-filled-capacitor-in-series",
-             "name": "A capacitor part-filled with a dielectric slab",
-             "count": 1
-            },
-            {
-             "id": "permittivity-from-capacitance-and-resistance",
-             "name": "Relative permittivity from capacitance and leakage resistance",
-             "count": 1
-            }
-           ]
-          },
-          {
            "id": "phy.capacitance.energy-stored-in-capacitors",
            "slug": "energy-stored-in-capacitors",
            "name": "Energy stored, and energy lost on sharing charge",
-           "count": 2,
+           "count": 3,
            "patterns": [
             {
              "id": "rate-of-change-of-energy-while-plates-move",
@@ -1197,6 +1207,24 @@
             {
              "id": "energy-lost-when-two-conductors-share-charge",
              "name": "Energy change when two conductors share charge",
+             "count": 1
+            },
+            {
+             "id": "charge-shared-with-an-uncharged-capacitor",
+             "name": "Charge shared with an uncharged capacitor",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.capacitance.polarisation-and-dielectric-behaviour",
+           "slug": "polarisation-and-dielectric-behaviour",
+           "name": "Polarisation: what a dielectric does in a field",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "polar-versus-non-polar-dielectrics",
+             "name": "Polar versus non-polar dielectrics",
              "count": 1
             }
            ]
@@ -5695,10 +5723,10 @@
   }
  },
  "totals": {
-  "published": 816,
-  "held": 16,
-  "notTranscribed": 188,
-  "subtopics": 230,
-  "patterns": 625
+  "published": 820,
+  "held": 17,
+  "notTranscribed": 183,
+  "subtopics": 231,
+  "patterns": 629
  }
 }

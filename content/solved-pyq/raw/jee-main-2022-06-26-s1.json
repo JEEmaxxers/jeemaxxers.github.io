@@ -1227,22 +1227,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.energy-stored-in-capacitors",
+   "pattern_id": "charge-shared-with-an-uncharged-capacitor",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two capacitors having capacitance $C_1$ and $C_2$ respectively are connected as shown in figure. Initially, capacitor $C_1$ is charged to a potential difference $V$ volt by a battery. The battery is then removed and the charged capacitor $C_1$ is now connected to uncharged capacitor $C_2$ by closing the switch S. The amount of charge on the capacitor $C_2$, after equilibrium, is :",
+   "options": [
+    "$\\dfrac{C_1C_2}{(C_1+C_2)}V$",
+    "$\\dfrac{(C_1+C_2)}{C_1C_2}V$",
+    "$(C_1+C_2)V$",
+    "$(C_1-C_2)V$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{C_1C_2}{(C_1+C_2)}V$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**What is conserved.** The battery is removed *before* the switch is closed, so no charge can enter or leave the pair. The total charge is whatever $C_1$ was given:\n\n$$Q = C_1V.$$\n\nThe voltage is **not** conserved — that is the trap in this question.\n\n**After the switch closes.** The two capacitors are joined plate to plate, so they are in parallel and must end at the **same** potential $V'$. Writing the total charge two ways,\n\n$$C_1V = (C_1 + C_2)V' \\quad\\Longrightarrow\\quad V' = \\frac{C_1V}{C_1+C_2}.$$\n\n**The charge on $C_2$.**\n\n$$q_2 = C_2V' = \\frac{C_1C_2}{C_1+C_2}V.$$\n\n**Two checks.** If $C_2 \\to 0$ the charge transferred goes to zero, and if $C_2 \\to \\infty$ it tends to $C_1V$ — the whole of the original charge drains into the much larger capacitor. Both limits are right.\n\n**A note on energy.** The initial energy $\\tfrac12C_1V^2$ falls to $\\tfrac12(C_1+C_2)V'^2 = \\tfrac12\\dfrac{C_1^2V^2}{C_1+C_2}$, which is smaller. The missing energy is dissipated in the connecting wires no matter how little resistance they have.\n\n**Answer: $\\dfrac{C_1C_2}{(C_1+C_2)}V$**",
+   "svg": "<svg viewBox=\"0 0 300 170\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 60 40 L 60 72\"/><path d=\"M 60 108 L 60 140\"/><path d=\"M 240 40 L 240 72\"/><path d=\"M 240 108 L 240 140\"/><path d=\"M 60 40 L 129 40\"/><path d=\"M 165 40 L 240 40\"/><path d=\"M 60 140 L 240 140\"/><g transform=\"translate(60,90) rotate(90)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><g transform=\"translate(240,90) rotate(90)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><g transform=\"translate(147,40) rotate(0)\"><path d=\"M -18 0 L -8 0\"/><path d=\"M -8 0 L 7 -11\"/><circle cx=\"-8\" cy=\"0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"8\" cy=\"0\" r=\"2.6\" fill=\"currentColor\"/><path d=\"M 8 0 L 18 0\"/></g><text x=\"44\" y=\"95\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"256\" y=\"95\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"147\" y=\"68\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text></svg>",
+   "status": "published",
+   "notes": "The circuit is redrawn here as original SVG: two capacitors joined by a loop with a switch in the upper wire, as in the source figure."
   },
   {
    "id": "jee-main-2022-06-26-s1-q41",
@@ -1256,22 +1261,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.polarisation-and-dielectric-behaviour",
+   "pattern_id": "polar-versus-non-polar-dielectrics",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below two statements : One is labelled as Assertion (A) and other is labelled as Reason (R).\n\n**Assertion (A) :** Non-polar materials do not have any permanent dipole moment.\n\n**Reason (R) :** When a non-polar material is placed in an electric field, the centre of the positive charge distribution of it's individual atom or molecule coincides with the centre of the negative charge distribution.\n\nIn the light of above statements, choose the most appropriate answer from the options given below.",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct and (R) is not the correct explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(A) is not correct but (R) is correct."
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "(A) is correct but (R) is not correct."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Assertion.** A non-polar molecule is one whose centre of positive charge and centre of negative charge **coincide in the absence of any field**. The dipole moment $p = q\\,d$ then vanishes because $d = 0$, so there is no permanent dipole moment. The assertion is **correct**.\n\n**Reason.** The reason makes the same claim about the coincidence of the two centres, but places it in the situation *when the material is placed in an electric field* — and there the opposite happens. The field pushes the positive charges one way and the negative charges the other, so the two centres are pulled **apart**:\n\n$$\\vec{p}_{\\text{induced}} = \\alpha\\vec{E} \\neq 0.$$\n\nThis induced dipole moment is the whole mechanism by which a non-polar dielectric polarises and reduces the field inside a capacitor. The reason is therefore **incorrect** as stated.\n\n**Putting them together.** The statement would have been right with one word changed — *coincides* in the **absence** of a field. As printed, it contradicts the standard picture of induced polarisation.\n\n**Answer: (A) is correct but (R) is not correct.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q42",

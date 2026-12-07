@@ -24,15 +24,22 @@
    "name": "Energy change when two conductors share charge",
    "approach_note": "Charge is conserved, energy is not. Compute $U_i = \\tfrac12 CV^2$ before and $U_f = Q^2/2C_{\\text{total}}$ after; with two identical bodies the stored energy always halves.",
    "count": 1
+  },
+  {
+   "id": "charge-shared-with-an-uncharged-capacitor",
+   "name": "Charge shared with an uncharged capacitor",
+   "approach_note": "Once the battery is removed the **charge** is fixed, not the voltage. Closing the switch puts the two capacitors in parallel, so they settle at a common potential\n\n$$V' = \\frac{Q_{\\text{total}}}{C_1 + C_2},$$\n\nand each then carries $q_i = C_iV'$. Work with the total charge first and the individual charges second — trying to track each capacitor's charge from the start invites sign errors. The stored energy always *falls* in this process, the lost part going into the connecting wires, however small their resistance.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q40",
@@ -99,6 +106,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q40",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.energy-stored-in-capacitors",
+   "pattern_id": "charge-shared-with-an-uncharged-capacitor",
+   "format": "single",
+   "question": "Two capacitors having capacitance $C_1$ and $C_2$ respectively are connected as shown in figure. Initially, capacitor $C_1$ is charged to a potential difference $V$ volt by a battery. The battery is then removed and the charged capacitor $C_1$ is now connected to uncharged capacitor $C_2$ by closing the switch S. The amount of charge on the capacitor $C_2$, after equilibrium, is :",
+   "options": [
+    "$\\dfrac{C_1C_2}{(C_1+C_2)}V$",
+    "$\\dfrac{(C_1+C_2)}{C_1C_2}V$",
+    "$(C_1+C_2)V$",
+    "$(C_1-C_2)V$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{C_1C_2}{(C_1+C_2)}V$"
+   },
+   "answer_source": "official",
+   "solution": "**What is conserved.** The battery is removed *before* the switch is closed, so no charge can enter or leave the pair. The total charge is whatever $C_1$ was given:\n\n$$Q = C_1V.$$\n\nThe voltage is **not** conserved — that is the trap in this question.\n\n**After the switch closes.** The two capacitors are joined plate to plate, so they are in parallel and must end at the **same** potential $V'$. Writing the total charge two ways,\n\n$$C_1V = (C_1 + C_2)V' \\quad\\Longrightarrow\\quad V' = \\frac{C_1V}{C_1+C_2}.$$\n\n**The charge on $C_2$.**\n\n$$q_2 = C_2V' = \\frac{C_1C_2}{C_1+C_2}V.$$\n\n**Two checks.** If $C_2 \\to 0$ the charge transferred goes to zero, and if $C_2 \\to \\infty$ it tends to $C_1V$ — the whole of the original charge drains into the much larger capacitor. Both limits are right.\n\n**A note on energy.** The initial energy $\\tfrac12C_1V^2$ falls to $\\tfrac12(C_1+C_2)V'^2 = \\tfrac12\\dfrac{C_1^2V^2}{C_1+C_2}$, which is smaller. The missing energy is dissipated in the connecting wires no matter how little resistance they have.\n\n**Answer: $\\dfrac{C_1C_2}{(C_1+C_2)}V$**",
+   "svg": "<svg viewBox=\"0 0 300 170\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 60 40 L 60 72\"/><path d=\"M 60 108 L 60 140\"/><path d=\"M 240 40 L 240 72\"/><path d=\"M 240 108 L 240 140\"/><path d=\"M 60 40 L 129 40\"/><path d=\"M 165 40 L 240 40\"/><path d=\"M 60 140 L 240 140\"/><g transform=\"translate(60,90) rotate(90)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><g transform=\"translate(240,90) rotate(90)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 18 0\"/></g><g transform=\"translate(147,40) rotate(0)\"><path d=\"M -18 0 L -8 0\"/><path d=\"M -8 0 L 7 -11\"/><circle cx=\"-8\" cy=\"0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"8\" cy=\"0\" r=\"2.6\" fill=\"currentColor\"/><path d=\"M 8 0 L 18 0\"/></g><text x=\"44\" y=\"95\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"256\" y=\"95\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"147\" y=\"68\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text></svg>",
+   "status": "published",
+   "notes": "The circuit is redrawn here as original SVG: two capacitors joined by a loop with a switch in the upper wire, as in the source figure."
   }
  ]
 }

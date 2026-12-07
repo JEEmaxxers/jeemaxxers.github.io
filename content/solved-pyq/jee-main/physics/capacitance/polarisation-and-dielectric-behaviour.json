@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.capacitance",
+ "chapterSlug": "capacitance",
+ "chapterFullSlug": "phy-capacitance",
+ "chapterName": "Capacitors & Dielectrics",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.capacitance.polarisation-and-dielectric-behaviour",
+ "subtopicSlug": "polarisation-and-dielectric-behaviour",
+ "subtopicName": "Polarisation: what a dielectric does in a field",
+ "patterns": [
+  {
+   "id": "polar-versus-non-polar-dielectrics",
+   "name": "Polar versus non-polar dielectrics",
+   "approach_note": "In a **non-polar** molecule the centres of positive and negative charge coincide *when no field is applied*, which is exactly why there is no permanent dipole moment. Switch a field on and the two centres are pulled apart, giving an **induced** dipole that disappears again when the field goes. A **polar** molecule has the two centres already separated, so it has a permanent moment and the field merely aligns it. Assertion–reason items in this family usually turn on that one phrase, *in the absence of a field*: a statement that puts the coincidence inside the field has the physics exactly backwards.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q41",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.capacitance",
+   "chapter_name": "Capacitors & Dielectrics",
+   "subtopic": "phy.capacitance.polarisation-and-dielectric-behaviour",
+   "pattern_id": "polar-versus-non-polar-dielectrics",
+   "format": "single",
+   "question": "Given below two statements : One is labelled as Assertion (A) and other is labelled as Reason (R).\n\n**Assertion (A) :** Non-polar materials do not have any permanent dipole moment.\n\n**Reason (R) :** When a non-polar material is placed in an electric field, the centre of the positive charge distribution of it's individual atom or molecule coincides with the centre of the negative charge distribution.\n\nIn the light of above statements, choose the most appropriate answer from the options given below.",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct and (R) is not the correct explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(A) is not correct but (R) is correct."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "(A) is correct but (R) is not correct."
+   },
+   "answer_source": "official",
+   "solution": "**Assertion.** A non-polar molecule is one whose centre of positive charge and centre of negative charge **coincide in the absence of any field**. The dipole moment $p = q\\,d$ then vanishes because $d = 0$, so there is no permanent dipole moment. The assertion is **correct**.\n\n**Reason.** The reason makes the same claim about the coincidence of the two centres, but places it in the situation *when the material is placed in an electric field* — and there the opposite happens. The field pushes the positive charges one way and the negative charges the other, so the two centres are pulled **apart**:\n\n$$\\vec{p}_{\\text{induced}} = \\alpha\\vec{E} \\neq 0.$$\n\nThis induced dipole moment is the whole mechanism by which a non-polar dielectric polarises and reduces the field inside a capacitor. The reason is therefore **incorrect** as stated.\n\n**Putting them together.** The statement would have been right with one word changed — *coincides* in the **absence** of a field. As printed, it contradicts the standard picture of induced polarisation.\n\n**Answer: (A) is correct but (R) is not correct.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

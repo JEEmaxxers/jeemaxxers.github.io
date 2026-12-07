@@ -1688,11 +1688,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.capacitance",
    "chapter_name": "Capacitors & Dielectrics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.capacitance.dielectrics-and-plate-geometry",
+   "pattern_id": "dielectric-constant-from-the-extra-charge-drawn",
    "format": "numerical",
-   "question": "",
+   "question": "A parallel plate capacitor with plate separation 5 mm is charged up by a battery. It is found that on introducing a dielectric sheet of thickness 2 mm, while keeping the battery connections intact, the capacitor draws 25% more charge from the battery than before. The dielectric constant of the sheet is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1700,10 +1700,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Before the slab.**\n\n$$C_0 = \\frac{\\varepsilon_0 A}{d} = \\frac{\\varepsilon_0 A}{5}\\quad (\\text{lengths in mm}).$$\n\n**After the slab.** A slab of thickness $t$ and dielectric constant $K$ behaves like an air gap of thickness $t/K$, so the effective separation is $d - t + t/K$:\n\n$$C = \\frac{\\varepsilon_0 A}{d - t + \\dfrac{t}{K}} = \\frac{\\varepsilon_0 A}{\\,5 - 2 + \\dfrac{2}{K}\\,} = \\frac{\\varepsilon_0 A}{\\,3 + \\dfrac{2}{K}\\,}.$$\n\n**Use the charge condition.** The **battery stays connected**, so $V$ is fixed and $Q = CV$ gives $Q \\propto C$. Drawing 25% more charge means\n\n$$C = 1.25\\,C_0.$$\n\n**Solve.**\n\n$$\\frac{\\varepsilon_0 A}{3 + \\dfrac{2}{K}} = 1.25\\cdot\\frac{\\varepsilon_0 A}{5}.$$\n\nThe $\\varepsilon_0 A$ cancels, which is why neither the area nor $\\varepsilon_0$ was given:\n\n$$3 + \\frac{2}{K} = \\frac{5}{1.25} = 4 \\quad\\Longrightarrow\\quad \\frac{2}{K} = 1 \\quad\\Longrightarrow\\quad K = 2.$$\n\n**Sanity check.** $K = 2$ is a modest dielectric, and filling 2 mm of a 5 mm gap with it lifts the capacitance only to $5/4$ of its old value — a believable 25%. Note how much turns on \"keeping the battery connections intact\": had the battery been disconnected, the charge would have been fixed and the voltage would have dropped instead.\n\n**Answer: 2**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q56",
