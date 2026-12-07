@@ -2763,11 +2763,11 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.range-of-expressions",
+   "pattern_id": "integer-values-attained-by-a-bounded-expression",
    "format": "numerical",
-   "question": "",
+   "question": "The number of integral values of '$k$' for which the equation $3\\sin x + 4\\cos x = k + 1$ has a solution, $k \\in \\mathbb{R}$ is _____ .",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2775,10 +2775,10 @@
     "text": "11"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The range of the left side.** For any $a\\cos x + b\\sin x$ the value runs over $\\left[-\\sqrt{a^2+b^2},\\ \\sqrt{a^2+b^2}\\right]$, and it takes every value in between because the expression is continuous. Here\n\n$$\\sqrt{3^2 + 4^2} = 5, \\qquad 3\\sin x + 4\\cos x \\in [-5,\\ 5].$$\n\n**The condition for a solution.** The equation has a solution exactly when the right side lies in that interval:\n\n$$-5 \\le k + 1 \\le 5 \\quad\\Longrightarrow\\quad -6 \\le k \\le 4.$$\n\n**Counting the integers.** The integers from $-6$ to $4$ inclusive are\n\n$$-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4,$$\n\nand there are $4 - (-6) + 1 = 11$ of them.\n\n**The answer is 11.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Both ends are attainable — $3\\sin x + 4\\cos x = 5$ at $x$ with $\\tan x = 3/4$ in the first quadrant, and $-5$ half a turn away — so the interval is closed and $k = -6$ and $k = 4$ both count. Dropping them would give 9."
   },
   {
    "id": "jee-main-2021-02-26-s1-q87",
@@ -2850,11 +2850,11 @@
    "unit": "Trigonometry",
    "chapter": "mat.trigonometry",
    "chapter_name": "Trigonometric Ratios, Identities & Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "counting-roots-of-a-quadratic-in-cosine-on-an-interval",
    "format": "numerical",
-   "question": "",
+   "question": "If $\\sqrt{3}(\\cos^2 x) = (\\sqrt{3} - 1)\\cos x + 1$, the number of solutions of the given equation when $x \\in \\left[0, \\dfrac{\\pi}{2}\\right]$ is _____ .",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2862,10 +2862,10 @@
     "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**A quadratic in $\\cos x$.** Bring everything to one side and write $c = \\cos x$:\n\n$$\\sqrt{3}\\,c^2 - (\\sqrt{3}-1)c - 1 = 0.$$\n\n**Solve it.** The discriminant is a perfect square:\n\n$$D = (\\sqrt{3}-1)^2 + 4\\sqrt{3} = 3 - 2\\sqrt{3} + 1 + 4\\sqrt{3} = 4 + 2\\sqrt{3} = (\\sqrt{3}+1)^2,$$\n\nso\n\n$$c = \\frac{(\\sqrt{3}-1) \\pm (\\sqrt{3}+1)}{2\\sqrt{3}}.$$\n\nThe two roots are\n\n$$c = \\frac{2\\sqrt{3}}{2\\sqrt{3}} = 1 \\qquad\\text{and}\\qquad c = \\frac{-2}{2\\sqrt{3}} = -\\frac{1}{\\sqrt{3}}.$$\n\n(The factorisation $\\left(c-1\\right)\\left(\\sqrt{3}\\,c + 1\\right) = 0$ shows the same thing at a glance.)\n\n**Test each root on the interval.** On $\\left[0, \\frac{\\pi}{2}\\right]$ the cosine runs from $1$ down to $0$, so it takes exactly the values in $[0, 1]$, each once.\n\n- $\\cos x = 1$: the single point $x = 0$, which the closed bracket includes. **One solution.**\n- $\\cos x = -\\dfrac{1}{\\sqrt{3}}$: negative, and cosine is never negative on this interval. **No solution.**\n\n**The answer is 1.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The second root does give solutions on a bigger interval — $x = \\pi - \\cos^{-1}(1/\\sqrt{3})$ lies in the second quadrant — so the count is entirely a matter of which interval is asked for. Had the left endpoint been excluded, the answer would have been 0."
   },
   {
    "id": "jee-main-2021-02-26-s1-q90",

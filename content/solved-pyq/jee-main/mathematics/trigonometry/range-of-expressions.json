@@ -17,7 +17,7 @@
    "id": "integer-values-attained-by-a-bounded-expression",
    "name": "Which integers a bounded expression can equal",
    "approach_note": "Simplify the expression to a single trigonometric function first — here $2(\\cos^8\\theta-\\sin^8\\theta)\\sec 2\\theta$ collapses to $2-\\sin^2 2\\theta$. Then read off the exact range, paying attention to which endpoints the stated domain **excludes**, and only then ask which integers (or perfect squares) lie inside.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "quadratic-in-cosine-parameter-range",
@@ -27,12 +27,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q13",
@@ -99,6 +101,34 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q86",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 86,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.range-of-expressions",
+   "pattern_id": "integer-values-attained-by-a-bounded-expression",
+   "format": "numerical",
+   "question": "The number of integral values of '$k$' for which the equation $3\\sin x + 4\\cos x = k + 1$ has a solution, $k \\in \\mathbb{R}$ is _____ .",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 11,
+    "text": "11"
+   },
+   "answer_source": "official",
+   "solution": "**The range of the left side.** For any $a\\cos x + b\\sin x$ the value runs over $\\left[-\\sqrt{a^2+b^2},\\ \\sqrt{a^2+b^2}\\right]$, and it takes every value in between because the expression is continuous. Here\n\n$$\\sqrt{3^2 + 4^2} = 5, \\qquad 3\\sin x + 4\\cos x \\in [-5,\\ 5].$$\n\n**The condition for a solution.** The equation has a solution exactly when the right side lies in that interval:\n\n$$-5 \\le k + 1 \\le 5 \\quad\\Longrightarrow\\quad -6 \\le k \\le 4.$$\n\n**Counting the integers.** The integers from $-6$ to $4$ inclusive are\n\n$$-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4,$$\n\nand there are $4 - (-6) + 1 = 11$ of them.\n\n**The answer is 11.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Both ends are attainable — $3\\sin x + 4\\cos x = 5$ at $x$ with $\\tan x = 3/4$ in the first quadrant, and $-5$ half a turn away — so the interval is closed and $k = -6$ and $k = 4$ both count. Dropping them would give 9."
   }
  ]
 }

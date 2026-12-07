@@ -2620,6 +2620,11 @@
    "id": "a-cos-plus-b-sin-sum-of-roots",
    "name": "Summing the roots of a cos x + b sin x = c",
    "approach_note": "Fold the left side into a single cosine, $R\\cos(\\theta+\\varphi)$, then solve $\\cos(\\theta+\\varphi)=c/R$. List every root in the open interval explicitly before adding — roots that pair up as $\\pm$ cancel, so the sum usually comes from the one or two that do not."
+  },
+  {
+   "id": "counting-roots-of-a-quadratic-in-cosine-on-an-interval",
+   "name": "Counting the roots of a quadratic in cosine on an interval",
+   "approach_note": "Solve the quadratic for $\\cos x$ first, then test each root against the range $\\cos x$ actually takes on the given interval. A root outside that range contributes nothing, and the endpoints matter — a closed bracket can be worth a whole solution."
   }
  ],
  "mat.trigonometry.identities-and-compound-angles": [

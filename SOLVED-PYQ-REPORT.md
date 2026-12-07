@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **295** |
+| **Published so far** | **298** |
 | Held (not published) | 19 |
-| Not yet transcribed | 31 |
+| Not yet transcribed | 28 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 97 | 92 | 106 | 295 |
-| Subtopics used | 61 | 57 | 57 | 175 |
-| Patterns used | 92 | 86 | 96 | 274 |
+| Published questions | 97 | 92 | 109 | 298 |
+| Subtopics used | 61 | 57 | 60 | 178 |
+| Patterns used | 92 | 86 | 99 | 277 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-964 published, 25 held, 31 still to transcribe, of 1020 questions in the two
+967 published, 25 held, 28 still to transcribe, of 1020 questions in the two
 batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -213,6 +213,7 @@ batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Classification of Elements & Periodicity | 3 | 2 | 3 |
 | Chemistry | Hydrocarbons | 3 | 2 | 3 |
 | Mathematics | Circles | 2 | 2 | 2 |
+| Mathematics | Trigonometry | 3 | 3 | 3 |
 
 ---
 

@@ -30,16 +30,23 @@
    "name": "Summing the roots of a cos x + b sin x = c",
    "approach_note": "Fold the left side into a single cosine, $R\\cos(\\theta+\\varphi)$, then solve $\\cos(\\theta+\\varphi)=c/R$. List every root in the open interval explicitly before adding — roots that pair up as $\\pm$ cancel, so the sum usually comes from the one or two that do not.",
    "count": 1
+  },
+  {
+   "id": "counting-roots-of-a-quadratic-in-cosine-on-an-interval",
+   "name": "Counting the roots of a quadratic in cosine on an interval",
+   "approach_note": "Solve the quadratic for $\\cos x$ first, then test each root against the range $\\cos x$ actually takes on the given interval. A root outside that range contributes nothing, and the endpoints matter — a closed bracket can be worth a whole solution.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q12",
@@ -134,6 +141,34 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q89",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 89,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.equations-counting-and-summing-roots",
+   "pattern_id": "counting-roots-of-a-quadratic-in-cosine-on-an-interval",
+   "format": "numerical",
+   "question": "If $\\sqrt{3}(\\cos^2 x) = (\\sqrt{3} - 1)\\cos x + 1$, the number of solutions of the given equation when $x \\in \\left[0, \\dfrac{\\pi}{2}\\right]$ is _____ .",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**A quadratic in $\\cos x$.** Bring everything to one side and write $c = \\cos x$:\n\n$$\\sqrt{3}\\,c^2 - (\\sqrt{3}-1)c - 1 = 0.$$\n\n**Solve it.** The discriminant is a perfect square:\n\n$$D = (\\sqrt{3}-1)^2 + 4\\sqrt{3} = 3 - 2\\sqrt{3} + 1 + 4\\sqrt{3} = 4 + 2\\sqrt{3} = (\\sqrt{3}+1)^2,$$\n\nso\n\n$$c = \\frac{(\\sqrt{3}-1) \\pm (\\sqrt{3}+1)}{2\\sqrt{3}}.$$\n\nThe two roots are\n\n$$c = \\frac{2\\sqrt{3}}{2\\sqrt{3}} = 1 \\qquad\\text{and}\\qquad c = \\frac{-2}{2\\sqrt{3}} = -\\frac{1}{\\sqrt{3}}.$$\n\n(The factorisation $\\left(c-1\\right)\\left(\\sqrt{3}\\,c + 1\\right) = 0$ shows the same thing at a glance.)\n\n**Test each root on the interval.** On $\\left[0, \\frac{\\pi}{2}\\right]$ the cosine runs from $1$ down to $0$, so it takes exactly the values in $[0, 1]$, each once.\n\n- $\\cos x = 1$: the single point $x = 0$, which the closed bracket includes. **One solution.**\n- $\\cos x = -\\dfrac{1}{\\sqrt{3}}$: negative, and cosine is never negative on this interval. **No solution.**\n\n**The answer is 1.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The second root does give solutions on a bigger interval — $x = \\pi - \\cos^{-1}(1/\\sqrt{3})$ lies in the second quadrant — so the count is entirely a matter of which interval is asked for. Had the left endpoint been excluded, the answer would have been 0."
   }
  ]
 }

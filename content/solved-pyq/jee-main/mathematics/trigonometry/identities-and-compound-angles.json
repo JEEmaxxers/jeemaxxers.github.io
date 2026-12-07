@@ -17,7 +17,7 @@
    "id": "triple-angle-product-of-sines",
    "name": "Product of three sines in arithmetic steps of 60 degrees",
    "approach_note": "Whenever three sine factors have arguments of the form $\\theta,\\;60^\\circ-\\theta,\\;60^\\circ+\\theta$, use $\\sin\\theta\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta)=\\tfrac14\\sin 3\\theta$. The hard part is spotting the arrangement — convert every argument to degrees first and the pattern usually jumps out.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "telescoping-sin-over-cos-chain",
@@ -39,13 +39,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q11",
@@ -168,6 +169,34 @@
    "svg": null,
    "status": "published",
    "notes": "Option 1 is blank in the source paper's option list, so it is shown here as a placeholder. The keyed answer is option 3, which is legible and is the value derived below."
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q26",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 26,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.trigonometry",
+   "chapter_name": "Trigonometric Ratios, Identities & Equations",
+   "subtopic": "mat.trigonometry.identities-and-compound-angles",
+   "pattern_id": "triple-angle-product-of-sines",
+   "format": "numerical",
+   "question": "If $\\sin^2(10°)\\,\\sin(20°)\\,\\sin(40°)\\,\\sin(50°)\\,\\sin(70°) = \\alpha - \\dfrac{1}{16}\\sin(10°)$, then $16 + \\alpha^{-1}$ is equal to _____ .",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 80,
+    "text": "80"
+   },
+   "answer_source": "official",
+   "solution": "**Pair the four angles.** Using $\\sin(90° - \\theta) = \\cos\\theta$,\n\n$$\\sin 70° = \\cos 20°, \\qquad \\sin 50° = \\cos 40°,$$\n\nso the four sines become two double-angle pairs:\n\n$$\\sin 20°\\sin 70° = \\sin 20°\\cos 20° = \\tfrac{1}{2}\\sin 40°,$$\n$$\\sin 40°\\sin 50° = \\sin 40°\\cos 40° = \\tfrac{1}{2}\\sin 80°.$$\n\nWriting $E$ for the left-hand side,\n\n$$E = \\sin^2 10° \\cdot \\tfrac{1}{4}\\sin 40°\\sin 80°.$$\n\n**Bring in the triple-angle product.** The identity $\\sin\\theta\\,\\sin(60°-\\theta)\\,\\sin(60°+\\theta) = \\tfrac{1}{4}\\sin 3\\theta$ at $\\theta = 20°$ gives\n\n$$\\sin 20°\\sin 40°\\sin 80° = \\tfrac{1}{4}\\sin 60° = \\frac{\\sqrt{3}}{8} \\quad\\Longrightarrow\\quad \\sin 40°\\sin 80° = \\frac{\\sqrt{3}}{8\\sin 20°}.$$\n\nTherefore\n\n$$E = \\frac{\\sin^2 10° \\cdot \\sqrt{3}}{32\\sin 20°} = \\frac{\\sqrt{3}\\sin^2 10°}{32 \\cdot 2\\sin 10°\\cos 10°} = \\frac{\\sqrt{3}}{64}\\tan 10°.$$\n\n**Add the second term.** By the statement, $\\alpha = E + \\tfrac{1}{16}\\sin 10°$, so\n\n$$\\alpha = \\frac{1}{64}\\left(\\sqrt{3}\\tan 10° + 4\\sin 10°\\right).$$\n\n**The bracket is exactly 1.** Multiply through by $\\cos 10°$; the claim $\\sqrt{3}\\tan 10° + 4\\sin 10° = 1$ becomes\n\n$$\\sqrt{3}\\sin 10° + 4\\sin 10°\\cos 10° = \\cos 10°,$$\n\n$$2\\sin 20° = \\cos 10° - \\sqrt{3}\\sin 10° = 2\\left(\\tfrac{1}{2}\\cos 10° - \\tfrac{\\sqrt{3}}{2}\\sin 10°\\right) = 2\\cos(10° + 60°) = 2\\cos 70°,$$\n\nand $\\cos 70° = \\sin 20°$. The identity holds.\n\n**Finish.**\n\n$$\\alpha = \\frac{1}{64}, \\qquad \\alpha^{-1} = 64, \\qquad 16 + \\alpha^{-1} = 80.$$\n\n**The answer is 80.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The odd-looking $-\\tfrac{1}{16}\\sin 10°$ on the right is what turns the leftover $\\tan 10°$ into a rational number; without it the product alone is $\\tfrac{\\sqrt{3}}{64}\\tan 10°$, which is not a nice constant."
   }
  ]
 }
