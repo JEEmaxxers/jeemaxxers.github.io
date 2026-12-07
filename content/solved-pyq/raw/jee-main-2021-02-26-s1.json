@@ -1049,22 +1049,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.periodicity",
    "chapter_name": "Classification of Elements & Periodicity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "matching-configurations-to-ionisation-energies",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match List-I with List-II.\n\n| List-I: electronic configuration of elements | List-II: $\\Delta_i H$ in kJ mol$^{-1}$ |\n| --- | --- |\n| (a) $1s^2\\,2s^2$ | (i) 801 |\n| (b) $1s^2\\,2s^2\\,2p^4$ | (ii) 899 |\n| (c) $1s^2\\,2s^2\\,2p^3$ | (iii) 1314 |\n| (d) $1s^2\\,2s^2\\,2p^1$ | (iv) 1402 |\n\nChoose the most appropriate answer from the options given below:",
+   "options": [
+    "(a) → (i), (b) → (iv), (c) → (iii), (d) → (ii)",
+    "(a) → (iv), (b) → (i), (c) → (ii), (d) → (iii)",
+    "(a) → (ii), (b) → (iii), (c) → (iv), (d) → (i)",
+    "(a) → (i), (b) → (iii), (c) → (iv), (d) → (ii)"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "(a) → (ii), (b) → (iii), (c) → (iv), (d) → (i)"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the elements.** Count the electrons in each configuration:\n\n- (a) $1s^2\\,2s^2$ — 4 electrons — **Be**\n- (b) $1s^2\\,2s^2\\,2p^4$ — 8 electrons — **O**\n- (c) $1s^2\\,2s^2\\,2p^3$ — 7 electrons — **N**\n- (d) $1s^2\\,2s^2\\,2p^1$ — 5 electrons — **B**\n\nAll four sit in period 2, so the whole question is the shape of the first-ionisation-enthalpy curve across that period.\n\n**The curve, not a straight line.** Going Be → B → N → O the enthalpy does not rise steadily. Two dips break it:\n\n- **B below Be.** Boron's outgoing electron is a $2p$ electron, which is higher in energy and screened by the filled $2s^2$; beryllium's comes out of a closed $2s^2$ shell. So B is *lower* than Be.\n- **O below N.** Nitrogen has the half-filled $2p^3$, each orbital singly occupied and exchange energy at a maximum. Oxygen's fourth $p$ electron must pair up, and that pairing repulsion makes it easier to remove. So O is *lower* than N.\n\n**The order.** Putting the four in increasing order:\n\n$$\\text{B} < \\text{Be} < \\text{O} < \\text{N}$$\n\nagainst the four values $801 < 899 < 1314 < 1402$. Pairing them off in order:\n\n$$\\text{B} = 801\\ \\text{(i)}, \\quad \\text{Be} = 899\\ \\text{(ii)}, \\quad \\text{O} = 1314\\ \\text{(iii)}, \\quad \\text{N} = 1402\\ \\text{(iv)}.$$\n\nSo (a) → (ii), (b) → (iii), (c) → (iv), (d) → (i).\n\n**The answer is (a) → (ii), (b) → (iii), (c) → (iv), (d) → (i).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "If both anomalies are ignored and the enthalpy is assumed to rise with atomic number, one gets B < Be is replaced by Be < B and N < O, which produces (a) → (i), (b) → (iv), (c) → (iii), (d) → (ii) — option 1. That option exists precisely to catch the straight-line reading."
   },
   {
    "id": "jee-main-2021-02-26-s1-q34",

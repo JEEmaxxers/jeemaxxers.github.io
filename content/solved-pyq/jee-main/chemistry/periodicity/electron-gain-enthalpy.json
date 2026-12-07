@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.periodicity",
+ "chapterSlug": "periodicity",
+ "chapterFullSlug": "che-periodicity",
+ "chapterName": "Classification of Elements & Periodicity",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.periodicity.electron-gain-enthalpy",
+ "subtopicSlug": "electron-gain-enthalpy",
+ "subtopicName": "Electron gain enthalpy across the table",
+ "patterns": [
+  {
+   "id": "ordering-elements-by-electron-gain-enthalpy",
+   "name": "Ordering elements by electron gain enthalpy",
+   "approach_note": "Order the signed values, not their sizes: a noble gas sits at the top with a positive value, and inside a group the second member is usually more negative than the first because the small first member is crowded. Halogens then chalcogens then the rest.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q66",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.electron-gain-enthalpy",
+   "pattern_id": "ordering-elements-by-electron-gain-enthalpy",
+   "format": "single",
+   "question": "The correct sequence of electron gain enthalpy of the elements listed below is\n\nA. Ar\nB. Br\nC. F\nD. S\n\nChoose the most appropriate from the options given below:",
+   "options": [
+    "D > C > B > A",
+    "C > B > D > A",
+    "A > D > C > B",
+    "A > D > B > C"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A > D > B > C"
+   },
+   "answer_source": "official",
+   "solution": "**Signed values, not magnitudes.** Electron gain enthalpy $\\Delta_{eg}H$ is the enthalpy change when an electron is added. A more negative value means the atom accepts an electron more readily. \"Sequence\" here means ordering the signed numbers, so the *least* negative comes first.\n\n**Place the four.**\n\n- **Ar** has a closed $3s^2 3p^6$ shell. The extra electron would have to start a new shell, so energy must be *supplied*: $\\Delta_{eg}H$ is **positive**, about $+96$ kJ mol$^{-1}$. It is the largest of the four straight away.\n- **S** ($3s^2 3p^4$) is a chalcogen, one place left of the halogens, so it accepts less eagerly than a halogen: about $-200$ kJ mol$^{-1}$.\n- **Br** and **F** are both halogens, the most negative group. Between them:\n\n**The F–Br inversion.** Fluorine is the smallest halogen, so its $2p$ subshell is compact and the electrons already there repel the incoming one strongly. That repulsion cancels part of the energy released, and fluorine ends up *less* negative than chlorine and marginally less negative than bromine: $\\Delta_{eg}H(\\text{F}) \\approx -328$, $\\Delta_{eg}H(\\text{Br}) \\approx -325$ kJ mol$^{-1}$. So on the signed scale Br sits just above F.\n\n**The order.**\n\n$$\\underbrace{+96}_{\\text{Ar}} \\ > \\ \\underbrace{-200}_{\\text{S}} \\ > \\ \\underbrace{-325}_{\\text{Br}} \\ > \\ \\underbrace{-328}_{\\text{F}}$$\n\nthat is **A > D > B > C**.\n\n**The answer is A > D > B > C.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Option 3 (A > D > C > B) is the same reasoning with the F–Br pair left in the naive order; it is the choice of anyone who remembers \"fluorine is the most electronegative\" and carries that over to electron gain enthalpy, where the small size works the other way."
+  }
+ ]
+}

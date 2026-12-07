@@ -41,23 +41,31 @@
    "id": "matching-configurations-to-ionisation-energies",
    "name": "Matching electronic configurations to ionisation energies",
    "approach_note": "Name the elements first from the given $n$, then order them. The two anomalies do the work: a filled $ns^2$ beats the following $ns^2np^1$, and a half-filled $np^3$ beats the following $np^4$.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "extremes-of-a-period",
    "name": "The two extremes of a period compared",
    "approach_note": "Left-hand end is the alkali metal, right-hand end (ignoring noble gases) the halogen. The metal has the period's lowest ionisation enthalpy; the halogen the most negative electron gain enthalpy — be careful whether the option is asking about the magnitude or the signed value.",
    "count": 1
+  },
+  {
+   "id": "lowest-ionisation-enthalpy-from-atomic-numbers",
+   "name": "Picking the lowest ionisation enthalpy from atomic numbers",
+   "approach_note": "Turn each atomic number into a position first. The lowest first ionisation enthalpy belongs to the element furthest left and furthest down, so an alkali metal beats everything else and the heavier alkali metal beats the lighter one.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 6,
+ "count": 8,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q59",
@@ -251,6 +259,72 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q56",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "lowest-ionisation-enthalpy-from-atomic-numbers",
+   "format": "single",
+   "question": "The atomic number of the element from the following with lowest 1$^{st}$ ionisation enthalpy is:",
+   "options": [
+    "19",
+    "87",
+    "35",
+    "32"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "87"
+   },
+   "answer_source": "official",
+   "solution": "**Turn the numbers into positions.**\n\n- $Z = 19$ — **K**, group 1, period 4\n- $Z = 87$ — **Fr**, group 1, period 7\n- $Z = 35$ — **Br**, group 17, period 4\n- $Z = 32$ — **Ge**, group 14, period 4\n\n**Across the period.** Ionisation enthalpy rises left to right as the nuclear charge grows while the shell stays the same. Among the three period-4 elements, then, K is far below Ge and Br — the alkali metal gives up its lone $4s$ electron to reach a noble-gas core, while bromine is one electron short of one and holds on hardest.\n\n**Down the group.** Ionisation enthalpy falls down a group: each step adds a shell, so the outer electron is further from the nucleus and better screened. Francium is three periods below potassium in the same group, so it is lower still.\n\n$$\\text{Fr} < \\text{K} < \\text{Ge} < \\text{Br}$$\n\nIn numbers, Fr is about 380 kJ mol$^{-1}$ against roughly 419 for K, 762 for Ge and 1140 for Br.\n\n**The answer is 87.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Francium is the lowest of these, though not of all elements — caesium ($\\approx 376$ kJ mol$^{-1}$) is marginally lower still, the relativistic contraction of the $7s$ orbital pulling francium's value back up a little."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q33",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 33,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.periodicity",
+   "chapter_name": "Classification of Elements & Periodicity",
+   "subtopic": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+   "pattern_id": "matching-configurations-to-ionisation-energies",
+   "format": "single",
+   "question": "Match List-I with List-II.\n\n| List-I: electronic configuration of elements | List-II: $\\Delta_i H$ in kJ mol$^{-1}$ |\n| --- | --- |\n| (a) $1s^2\\,2s^2$ | (i) 801 |\n| (b) $1s^2\\,2s^2\\,2p^4$ | (ii) 899 |\n| (c) $1s^2\\,2s^2\\,2p^3$ | (iii) 1314 |\n| (d) $1s^2\\,2s^2\\,2p^1$ | (iv) 1402 |\n\nChoose the most appropriate answer from the options given below:",
+   "options": [
+    "(a) → (i), (b) → (iv), (c) → (iii), (d) → (ii)",
+    "(a) → (iv), (b) → (i), (c) → (ii), (d) → (iii)",
+    "(a) → (ii), (b) → (iii), (c) → (iv), (d) → (i)",
+    "(a) → (i), (b) → (iii), (c) → (iv), (d) → (ii)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "(a) → (ii), (b) → (iii), (c) → (iv), (d) → (i)"
+   },
+   "answer_source": "official",
+   "solution": "**Name the elements.** Count the electrons in each configuration:\n\n- (a) $1s^2\\,2s^2$ — 4 electrons — **Be**\n- (b) $1s^2\\,2s^2\\,2p^4$ — 8 electrons — **O**\n- (c) $1s^2\\,2s^2\\,2p^3$ — 7 electrons — **N**\n- (d) $1s^2\\,2s^2\\,2p^1$ — 5 electrons — **B**\n\nAll four sit in period 2, so the whole question is the shape of the first-ionisation-enthalpy curve across that period.\n\n**The curve, not a straight line.** Going Be → B → N → O the enthalpy does not rise steadily. Two dips break it:\n\n- **B below Be.** Boron's outgoing electron is a $2p$ electron, which is higher in energy and screened by the filled $2s^2$; beryllium's comes out of a closed $2s^2$ shell. So B is *lower* than Be.\n- **O below N.** Nitrogen has the half-filled $2p^3$, each orbital singly occupied and exchange energy at a maximum. Oxygen's fourth $p$ electron must pair up, and that pairing repulsion makes it easier to remove. So O is *lower* than N.\n\n**The order.** Putting the four in increasing order:\n\n$$\\text{B} < \\text{Be} < \\text{O} < \\text{N}$$\n\nagainst the four values $801 < 899 < 1314 < 1402$. Pairing them off in order:\n\n$$\\text{B} = 801\\ \\text{(i)}, \\quad \\text{Be} = 899\\ \\text{(ii)}, \\quad \\text{O} = 1314\\ \\text{(iii)}, \\quad \\text{N} = 1402\\ \\text{(iv)}.$$\n\nSo (a) → (ii), (b) → (iii), (c) → (iv), (d) → (i).\n\n**The answer is (a) → (ii), (b) → (iii), (c) → (iv), (d) → (i).**",
+   "svg": null,
+   "status": "published",
+   "notes": "If both anomalies are ignored and the enthalpy is assumed to rise with atomic number, one gets B < Be is replaced by Be < B and N < O, which produces (a) → (i), (b) → (iv), (c) → (iii), (d) → (ii) — option 1. That option exists precisely to catch the straight-line reading."
   }
  ]
 }

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 956,
+   "count": 959,
    "years": [
     2026,
     2025,
@@ -2376,7 +2376,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 308,
+     "count": 311,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3167,6 +3167,94 @@
          ]
         },
         {
+         "id": "che.periodicity",
+         "slug": "periodicity",
+         "fullSlug": "che-periodicity",
+         "name": "Classification of Elements & Periodicity",
+         "count": 12,
+         "subtopics": [
+          {
+           "id": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
+           "slug": "ionisation-enthalpy-and-periodic-trends",
+           "name": "Ionisation enthalpy and trends across a period",
+           "count": 8,
+           "patterns": [
+            {
+             "id": "first-ionisation-enthalpy-order-in-a-period",
+             "name": "Order of first ionisation enthalpy within a period",
+             "count": 1
+            },
+            {
+             "id": "successive-ionisation-enthalpy-down-a-group",
+             "name": "Successive ionisation enthalpy down a group",
+             "count": 1
+            },
+            {
+             "id": "estimating-the-next-ionisation-enthalpy",
+             "name": "Estimating the next ionisation enthalpy from the previous one",
+             "count": 1
+            },
+            {
+             "id": "ionisation-energy-for-a-given-mass",
+             "name": "Energy to ionise a weighed sample",
+             "count": 1
+            },
+            {
+             "id": "matching-configurations-to-ionisation-energies",
+             "name": "Matching electronic configurations to ionisation energies",
+             "count": 2
+            },
+            {
+             "id": "extremes-of-a-period",
+             "name": "The two extremes of a period compared",
+             "count": 1
+            },
+            {
+             "id": "lowest-ionisation-enthalpy-from-atomic-numbers",
+             "name": "Picking the lowest ionisation enthalpy from atomic numbers",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.periodicity.electronegativity-oxides-and-position",
+           "slug": "electronegativity-oxides-and-position",
+           "name": "Electronegativity, oxide character and position in the table",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "electronegativity-order-and-oxidation-state",
+             "name": "Electronegativity order and the oxidation state it forces",
+             "count": 1
+            },
+            {
+             "id": "classifying-a-set-of-oxides",
+             "name": "A set containing every kind of oxide",
+             "count": 1
+            },
+            {
+             "id": "locating-an-element-from-ion-particle-counts",
+             "name": "Locating an element from the particle counts of its ion",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.periodicity.electron-gain-enthalpy",
+           "slug": "electron-gain-enthalpy",
+           "name": "Electron gain enthalpy across the table",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "ordering-elements-by-electron-gain-enthalpy",
+             "name": "Ordering elements by electron gain enthalpy",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.p-block",
          "slug": "p-block",
          "fullSlug": "che-p-block",
@@ -3531,76 +3619,6 @@
             {
              "id": "homoleptic-heteroleptic-and-named-complexes",
              "name": "Homoleptic, heteroleptic and the named complexes",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.periodicity",
-         "slug": "periodicity",
-         "fullSlug": "che-periodicity",
-         "name": "Classification of Elements & Periodicity",
-         "count": 9,
-         "subtopics": [
-          {
-           "id": "che.periodicity.ionisation-enthalpy-and-periodic-trends",
-           "slug": "ionisation-enthalpy-and-periodic-trends",
-           "name": "Ionisation enthalpy and trends across a period",
-           "count": 6,
-           "patterns": [
-            {
-             "id": "first-ionisation-enthalpy-order-in-a-period",
-             "name": "Order of first ionisation enthalpy within a period",
-             "count": 1
-            },
-            {
-             "id": "successive-ionisation-enthalpy-down-a-group",
-             "name": "Successive ionisation enthalpy down a group",
-             "count": 1
-            },
-            {
-             "id": "estimating-the-next-ionisation-enthalpy",
-             "name": "Estimating the next ionisation enthalpy from the previous one",
-             "count": 1
-            },
-            {
-             "id": "ionisation-energy-for-a-given-mass",
-             "name": "Energy to ionise a weighed sample",
-             "count": 1
-            },
-            {
-             "id": "matching-configurations-to-ionisation-energies",
-             "name": "Matching electronic configurations to ionisation energies",
-             "count": 1
-            },
-            {
-             "id": "extremes-of-a-period",
-             "name": "The two extremes of a period compared",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.periodicity.electronegativity-oxides-and-position",
-           "slug": "electronegativity-oxides-and-position",
-           "name": "Electronegativity, oxide character and position in the table",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "electronegativity-order-and-oxidation-state",
-             "name": "Electronegativity order and the oxidation state it forces",
-             "count": 1
-            },
-            {
-             "id": "classifying-a-set-of-oxides",
-             "name": "A set containing every kind of oxide",
-             "count": 1
-            },
-            {
-             "id": "locating-an-element-from-ion-particle-counts",
-             "name": "Locating an element from the particle counts of its ion",
              "count": 1
             }
            ]
@@ -6467,10 +6485,10 @@
   }
  },
  "totals": {
-  "published": 956,
+  "published": 959,
   "held": 24,
-  "notTranscribed": 40,
-  "subtopics": 255,
-  "patterns": 748
+  "notTranscribed": 37,
+  "subtopics": 256,
+  "patterns": 750
  }
 }
