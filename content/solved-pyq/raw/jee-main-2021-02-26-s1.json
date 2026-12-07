@@ -283,22 +283,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.circular-motion-dynamics",
+   "pattern_id": "scaling-from-the-force-law",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A particle is moving with uniform speed along the circumference of a circle of radius $R$ under the action of a central fictitious force $F$ which is inversely proportional to $R^{3}$. Its time period of revolution will be given by:",
+   "options": [
+    "$T\\propto R^{3/2}$",
+    "$T\\propto R^{4/3}$",
+    "$T\\propto R^{2}$",
+    "$T\\propto R^{5/2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$T\\propto R^{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The force supplies the centripetal requirement.**\n\n$$\\frac{mv^{2}}{R}=F\\propto\\frac{1}{R^{3}} .$$\n\n**Read off how the speed scales.**\n\n$$v^{2}\\propto\\frac{R}{R^{3}}=\\frac{1}{R^{2}}\\quad\\Longrightarrow\\quad v\\propto\\frac{1}{R}.$$\n\n**Feed that into the period.** One revolution covers $2\\pi R$ at speed $v$, so\n\n$$T=\\frac{2\\pi R}{v}\\propto\\frac{R}{1/R}=R^{2}.$$\n\n**Answer.** $T\\propto R^{2}$. Only the exponents matter here — chasing the proportionality constant is wasted work.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q11",
@@ -601,11 +606,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.static-friction-limits",
+   "pattern_id": "pushing-at-an-angle-into-the-surface",
    "format": "numerical",
-   "question": "",
+   "question": "As shown in the figure, a block of mass $\\sqrt3$ kg is kept on a horizontal rough surface of coefficient of friction $\\dfrac{1}{3\\sqrt3}$. The critical force to be applied on the vertical surface as shown at an angle $60^{\\circ}$ with horizontal such that it does not move, will be $3x$. The value of $x$ will be ________.\n\n$\\left[g=10\\ \\mathrm{m/s^{2}};\\ \\sin 60^{\\circ}=\\dfrac{\\sqrt3}{2};\\ \\cos 60^{\\circ}=\\dfrac12\\right]$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -613,10 +618,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Resolve the applied force.** The push arrives at $60^{\\circ}$ to the horizontal, pressed against the vertical face, so it has\n\n- a horizontal part $F\\cos 60^{\\circ}=\\dfrac{F}{2}$, which tries to slide the block, and\n- a vertical part $F\\sin 60^{\\circ}=\\dfrac{\\sqrt3}{2}F$, pressing **down** on the surface.\n\n**The normal force is not just $mg$.** That downward part adds to it:\n\n$$N=mg+F\\sin 60^{\\circ}=10\\sqrt3+\\frac{\\sqrt3}{2}F .$$\n\n**Write the no-slip condition.** With $\\mu=\\dfrac{1}{3\\sqrt3}$,\n\n$$\\mu N=\\frac{1}{3\\sqrt3}\\left(10\\sqrt3+\\frac{\\sqrt3}{2}F\\right)=\\frac{10}{3}+\\frac{F}{6},$$\n\nand the block stays put as long as\n\n$$\\frac{F}{2}\\le\\frac{10}{3}+\\frac{F}{6}.$$\n\n**Solve for the critical force.**\n\n$$\\frac{F}{2}-\\frac{F}{6}=\\frac{F}{3}\\le\\frac{10}{3}\\quad\\Longrightarrow\\quad F\\le 10\\ \\mathrm{N}.$$\n\nSo the critical force is $10$ N.\n\n**Finish.** $3x=10$, hence\n\n$$x=\\frac{10}{3}\\approx 3.33 .$$\n\nNotice what makes this work: because the push also increases $N$, the friction limit rises with $F$ as well, and the block slips only once the left-hand side wins. Treating $N$ as $mg$ alone would give $F\\le\\tfrac{20}{3}$, which is wrong.\n\nThe official key records **3**, the nearest integer to $10/3$.",
+   "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 20 160 L 285 160\"/><path d=\"M 205 39 L 170 100\"/><path d=\"M 170 100 L 170.36 92.14 L 176.61 95.72 Z\" fill=\"currentColor\"/><path d=\"M 205 64 L 170 125\"/><path d=\"M 170 125 L 170.36 117.14 L 176.61 120.72 Z\" fill=\"currentColor\"/><path d=\"M 205 89 L 170 150\"/><path d=\"M 170 150 L 170.36 142.14 L 176.61 145.72 Z\" fill=\"currentColor\"/><path d=\"M 80 95 L 170 95 L 170 160 L 80 160 Z\"/><path d=\"M 24 160 L 14 171 M 44 160 L 34 171 M 64 160 L 54 171 M 84 160 L 74 171 M 104 160 L 94 171 M 124 160 L 114 171 M 144 160 L 134 171 M 164 160 L 154 171 M 184 160 L 174 171 M 204 160 L 194 171 M 224 160 L 214 171 M 244 160 L 234 171 M 264 160 L 254 171 M 284 160 L 274 171\"/><path d=\"M 200 160 A 30 30 0 0 0 185 134\"/><text x=\"125\" y=\"132\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">m</text><text x=\"206\" y=\"155\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">60°</text></svg>",
+   "status": "published",
+   "notes": "The official key records 3. The exact critical force is 10 N, so x = 10/3 = 3.33; 3 is its nearest integer."
   },
   {
    "id": "jee-main-2021-02-26-s1-q22",
@@ -630,11 +635,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.force-and-acceleration",
+   "pattern_id": "position-after-a-constant-force",
    "format": "numerical",
-   "question": "",
+   "question": "A boy pushes a box of mass $2$ kg with a force $\\vec F=\\left(20\\hat i+10\\hat j\\right)$ N on a frictionless surface. If the box was initially at rest, then ________ m is the displacement along the $x$-axis after $10$ s.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -642,10 +647,10 @@
     "text": "500"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The axes are independent.** Only the $\\hat i$ component moves the box along $x$:\n\n$$a_{x}=\\frac{F_{x}}{m}=\\frac{20}{2}=10\\ \\mathrm{m/s^{2}} .$$\n\nThe $10\\hat j$ part produces a displacement along $y$ and has no effect on the $x$ answer.\n\n**Start from rest.**\n\n$$x=u_{x}t+\\tfrac12 a_{x}t^{2}=0+\\tfrac12(10)(10)^{2}=500\\ \\mathrm{m}.$$\n\n**Answer.** $500$ m.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q23",
@@ -659,11 +664,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.apparent-weight-in-a-lift",
+   "pattern_id": "spring-balance-reading",
    "format": "numerical",
-   "question": "",
+   "question": "A person standing on a spring balance inside a stationary lift measures $60$ kg. The weight of that person if the lift descends with uniform downward acceleration of $1.8\\ \\mathrm{m/s^{2}}$ will be ________ N. $\\left[g=10\\ \\mathrm{m/s^{2}}\\right]$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -671,10 +676,10 @@
     "text": "492"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the stationary reading tells us.** At rest the balance reads the true weight, so the person's mass is $m=60$ kg.\n\n**Newton's second law in the lift.** Taking downward as positive, with the balance pushing up with force $N$:\n\n$$mg-N=ma\\quad\\Longrightarrow\\quad N=m(g-a).$$\n\n**Substitute.**\n\n$$N=60\\,(10-1.8)=60\\times 8.2=492\\ \\mathrm{N}.$$\n\n**Answer.** $492$ N — less than the $600$ N at rest, which is the \"lighter in a descending lift\" feeling.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q24",

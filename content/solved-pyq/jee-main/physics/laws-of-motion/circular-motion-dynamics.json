@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.laws-of-motion",
+ "chapterSlug": "laws-of-motion",
+ "chapterFullSlug": "phy-laws-of-motion",
+ "chapterName": "Laws of Motion & Friction",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.laws-of-motion.circular-motion-dynamics",
+ "subtopicSlug": "circular-motion-dynamics",
+ "subtopicName": "Circular motion: period and centripetal force",
+ "patterns": [
+  {
+   "id": "scaling-from-the-force-law",
+   "name": "Power-law central force: how the period scales with radius",
+   "approach_note": "No numbers, only an exponent. Put the given force law equal to $mv^{2}/R$, read off how $v$ scales with $R$, then feed that into $T=2\\pi R/v$. Track the powers; never try to find a constant.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q10",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 10,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.circular-motion-dynamics",
+   "pattern_id": "scaling-from-the-force-law",
+   "format": "single",
+   "question": "A particle is moving with uniform speed along the circumference of a circle of radius $R$ under the action of a central fictitious force $F$ which is inversely proportional to $R^{3}$. Its time period of revolution will be given by:",
+   "options": [
+    "$T\\propto R^{3/2}$",
+    "$T\\propto R^{4/3}$",
+    "$T\\propto R^{2}$",
+    "$T\\propto R^{5/2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$T\\propto R^{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**The force supplies the centripetal requirement.**\n\n$$\\frac{mv^{2}}{R}=F\\propto\\frac{1}{R^{3}} .$$\n\n**Read off how the speed scales.**\n\n$$v^{2}\\propto\\frac{R}{R^{3}}=\\frac{1}{R^{2}}\\quad\\Longrightarrow\\quad v\\propto\\frac{1}{R}.$$\n\n**Feed that into the period.** One revolution covers $2\\pi R$ at speed $v$, so\n\n$$T=\\frac{2\\pi R}{v}\\propto\\frac{R}{1/R}=R^{2}.$$\n\n**Answer.** $T\\propto R^{2}$. Only the exponents matter here — chasing the proportionality constant is wasted work.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

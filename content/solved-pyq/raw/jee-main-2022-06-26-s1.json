@@ -935,22 +935,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.laws-of-motion",
    "chapter_name": "Laws of Motion & Friction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.laws-of-motion.apparent-weight-in-a-lift",
+   "pattern_id": "which-way-is-weight-lost",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A person is standing in an elevator. In which situation, he experiences weight loss?",
+   "options": [
+    "When the elevator moves upward with constant acceleration",
+    "When the elevator moves downward with constant acceleration",
+    "When the elevator moves upward with uniform velocity",
+    "When the elevator moves downward with uniform velocity"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "When the elevator moves downward with constant acceleration"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Apparent weight is the normal force.** With upward taken as positive and the lift's acceleration $a$,\n\n$$N-mg=ma\\quad\\Longrightarrow\\quad N=m(g+a).$$\n\n**Go through the four cases.**\n\n| Motion | $a$ | $N$ |\n| --- | :-: | --- |\n| Upward, constant acceleration | $+$ | $m(g+a)>mg$ — heavier |\n| Downward, constant acceleration | $-$ | $m(g-a)<mg$ — **lighter** |\n| Upward, uniform velocity | $0$ | $mg$ — unchanged |\n| Downward, uniform velocity | $0$ | $mg$ — unchanged |\n\n**The point.** Velocity never enters the equation, only acceleration does, so both uniform-velocity cases feel exactly like standing on the ground. Weight is lost only while the acceleration points downward.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q33",

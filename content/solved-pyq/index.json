@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 691,
+   "count": 699,
    "years": [
     2026,
     2025,
@@ -16,11 +16,138 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 222,
+     "count": 230,
      "units": [
       {
        "name": "General & Mechanics",
        "chapters": [
+        {
+         "id": "phy.laws-of-motion",
+         "slug": "laws-of-motion",
+         "fullSlug": "phy-laws-of-motion",
+         "name": "Laws of Motion & Friction",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "phy.laws-of-motion.friction-and-circular-constraints",
+           "slug": "friction-and-circular-constraints",
+           "name": "Friction, rotors and banked turns",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "rotor-minimum-speed-and-friction",
+             "name": "Rotor: minimum spin speed that holds a body on the wall",
+             "count": 1
+            },
+            {
+             "id": "sliding-time-ratio-on-a-rough-incline",
+             "name": "Ratio of sliding times, rough against smooth incline",
+             "count": 2
+            },
+            {
+             "id": "pendulum-in-a-turning-vehicle",
+             "name": "Pendulum hanging in a vehicle on a circular turn",
+             "count": 1
+            },
+            {
+             "id": "coin-on-a-turntable",
+             "name": "Coin on a spinning disc",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.laws-of-motion.connected-bodies-and-pulleys",
+           "slug": "connected-bodies-and-pulleys",
+           "name": "Connected bodies, pulleys and non-inertial frames",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "tension-ratio-in-a-stacked-atwood-machine",
+             "name": "Tension ratio when masses hang in a chain",
+             "count": 1
+            },
+            {
+             "id": "atwood-impact-speed",
+             "name": "Speed at which a falling block of an Atwood machine lands",
+             "count": 1
+            },
+            {
+             "id": "friction-inside-an-accelerating-frame",
+             "name": "Blocks held stationary inside an accelerating body",
+             "count": 1
+            },
+            {
+             "id": "two-blocks-on-a-double-incline",
+             "name": "Two blocks on the two faces of a wedge",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.laws-of-motion.force-and-acceleration",
+           "slug": "force-and-acceleration",
+           "name": "Force, acceleration and displacement",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "position-after-a-constant-force",
+             "name": "Position reached under a constant vector force",
+             "count": 2
+            },
+            {
+             "id": "velocity-after-a-constant-force",
+             "name": "Constant force for a fixed time changes only one component",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.laws-of-motion.apparent-weight-in-a-lift",
+           "slug": "apparent-weight-in-a-lift",
+           "name": "Apparent weight in a lift",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "spring-balance-reading",
+             "name": "What the spring balance reads in an accelerating lift",
+             "count": 1
+            },
+            {
+             "id": "which-way-is-weight-lost",
+             "name": "Which lift motion makes you feel lighter",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.laws-of-motion.circular-motion-dynamics",
+           "slug": "circular-motion-dynamics",
+           "name": "Circular motion: period and centripetal force",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "scaling-from-the-force-law",
+             "name": "Power-law central force: how the period scales with radius",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.laws-of-motion.static-friction-limits",
+           "slug": "static-friction-limits",
+           "name": "Static friction and the point of slipping",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "pushing-at-an-angle-into-the-surface",
+             "name": "A push angled into the surface also raises the normal force",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "phy.units",
          "slug": "units",
@@ -483,74 +610,6 @@
             {
              "id": "energy-stored-in-a-stretched-wire",
              "name": "Energy stored in a stretched wire",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.laws-of-motion",
-         "slug": "laws-of-motion",
-         "fullSlug": "phy-laws-of-motion",
-         "name": "Laws of Motion & Friction",
-         "count": 8,
-         "subtopics": [
-          {
-           "id": "phy.laws-of-motion.friction-and-circular-constraints",
-           "slug": "friction-and-circular-constraints",
-           "name": "Friction, rotors and banked turns",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "rotor-minimum-speed-and-friction",
-             "name": "Rotor: minimum spin speed that holds a body on the wall",
-             "count": 1
-            },
-            {
-             "id": "sliding-time-ratio-on-a-rough-incline",
-             "name": "Ratio of sliding times, rough against smooth incline",
-             "count": 2
-            },
-            {
-             "id": "pendulum-in-a-turning-vehicle",
-             "name": "Pendulum hanging in a vehicle on a circular turn",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.laws-of-motion.connected-bodies-and-pulleys",
-           "slug": "connected-bodies-and-pulleys",
-           "name": "Connected bodies, pulleys and non-inertial frames",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "tension-ratio-in-a-stacked-atwood-machine",
-             "name": "Tension ratio when masses hang in a chain",
-             "count": 1
-            },
-            {
-             "id": "atwood-impact-speed",
-             "name": "Speed at which a falling block of an Atwood machine lands",
-             "count": 1
-            },
-            {
-             "id": "friction-inside-an-accelerating-frame",
-             "name": "Blocks held stationary inside an accelerating body",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.laws-of-motion.force-and-acceleration",
-           "slug": "force-and-acceleration",
-           "name": "Force, acceleration and displacement",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "position-after-a-constant-force",
-             "name": "Position reached under a constant vector force",
              "count": 1
             }
            ]
@@ -5192,10 +5251,10 @@
   }
  },
  "totals": {
-  "published": 691,
+  "published": 699,
   "held": 6,
-  "notTranscribed": 323,
-  "subtopics": 219,
-  "patterns": 542
+  "notTranscribed": 315,
+  "subtopics": 222,
+  "patterns": 549
  }
 }

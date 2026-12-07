@@ -17,16 +17,25 @@
    "id": "position-after-a-constant-force",
    "name": "Position reached under a constant vector force",
    "approach_note": "Divide the force vector by the mass to get the acceleration vector, then apply $\\vec{s} = \\tfrac12 \\vec{a} t^2$ component by component. Watch the mass unit — grams against newtons.",
+   "count": 2
+  },
+  {
+   "id": "velocity-after-a-constant-force",
+   "name": "Constant force for a fixed time changes only one component",
+   "approach_note": "A force along one axis leaves the other components of the velocity exactly as they were. Compute $a=F/m$ for that axis alone and add $at$ to that component; nothing else moves.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 1,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q28",
@@ -57,6 +66,67 @@
    },
    "answer_source": "official",
    "solution": "**Acceleration.** The mass is $100$ g $= 0.1$ kg, so\n\n$$\\vec{a} = \\frac{\\vec{F}}{m} = \\frac{5\\hat{i} + 10\\hat{j}}{0.1} = (50\\hat{i} + 100\\hat{j})\\ \\mathrm{m\\,s^{-2}}$$\n\n**Displacement.** The body starts from rest, so after $t = 2$ s\n\n$$\\vec{s} = \\tfrac12 \\vec{a}\\, t^2 = \\tfrac12 (50\\hat{i} + 100\\hat{j})(4) = (100\\hat{i} + 200\\hat{j})\\ \\mathrm{m}$$\n\n**Match the components.** The position is given as $2x\\hat{i} + 5y\\hat{j}$:\n\n$$2x = 100 \\;\\Longrightarrow\\; x = 50$$\n$$5y = 200 \\;\\Longrightarrow\\; y = 40$$\n\n$$x : y = 50 : 40 = 5 : 4$$\n\nThe trap is to read off $100 : 200 = 1:2$ without dividing by the 2 and the 5 that the question attached to the components.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q27",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.force-and-acceleration",
+   "pattern_id": "velocity-after-a-constant-force",
+   "format": "single",
+   "question": "A body of mass $2$ kg moving with velocity $\\vec v_{\\mathrm{in}}=3\\hat i+4\\hat j\\ \\mathrm{ms^{-1}}$ enters into a constant force field of $6$ N directed along positive $z$-axis. If the body remains in the field for a period of $\\dfrac53$ seconds, then velocity of the body when it emerges from force field is:",
+   "options": [
+    "$4\\hat i+3\\hat j+5\\hat k$",
+    "$3\\hat i+4\\hat j-5\\hat k$",
+    "$3\\hat i+4\\hat j+5\\hat k$",
+    "$3\\hat i+4\\hat j+\\sqrt5\\,\\hat k$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$3\\hat i+4\\hat j+5\\hat k$"
+   },
+   "answer_source": "official",
+   "solution": "**Only the $z$-component changes.** The force points along $+z$, so there is no acceleration along $x$ or $y$ and those components of the velocity are untouched: they stay $3$ and $4$.\n\n**Acceleration along $z$.**\n\n$$a_{z}=\\frac{F}{m}=\\frac{6}{2}=3\\ \\mathrm{m/s^{2}} .$$\n\n**Gain in $v_{z}$.**\n\n$$\\Delta v_{z}=a_{z}t=3\\times\\frac{5}{3}=5\\ \\mathrm{m/s},$$\n\nand the body started with $v_{z}=0$.\n\n**Answer.**\n\n$$\\vec v=3\\hat i+4\\hat j+5\\hat k\\ \\mathrm{ms^{-1}} .$$\n\nOption (1) swaps the $\\hat i$ and $\\hat j$ components, which nothing in the problem does, and option (2) has the force pointing the wrong way.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q22",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 22,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.force-and-acceleration",
+   "pattern_id": "position-after-a-constant-force",
+   "format": "numerical",
+   "question": "A boy pushes a box of mass $2$ kg with a force $\\vec F=\\left(20\\hat i+10\\hat j\\right)$ N on a frictionless surface. If the box was initially at rest, then ________ m is the displacement along the $x$-axis after $10$ s.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 500,
+    "text": "500"
+   },
+   "answer_source": "official",
+   "solution": "**The axes are independent.** Only the $\\hat i$ component moves the box along $x$:\n\n$$a_{x}=\\frac{F_{x}}{m}=\\frac{20}{2}=10\\ \\mathrm{m/s^{2}} .$$\n\nThe $10\\hat j$ part produces a displacement along $y$ and has no effect on the $x$ answer.\n\n**Start from rest.**\n\n$$x=u_{x}t+\\tfrac12 a_{x}t^{2}=0+\\tfrac12(10)(10)^{2}=500\\ \\mathrm{m}.$$\n\n**Answer.** $500$ m.",
    "svg": null,
    "status": "published",
    "notes": ""

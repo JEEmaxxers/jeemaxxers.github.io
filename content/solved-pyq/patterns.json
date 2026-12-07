@@ -2642,6 +2642,25 @@
    "approach_note": "Check each standard formula separately: $\\Delta U = nC_V\\Delta T$ with $C_V = R/(\\gamma-1)$, and $\\gamma = 1 + 2/f$. Both can be true while one is not the *reason* for the other - $C_V = R/(\\gamma-1)$ comes from Mayer's relation, not from counting degrees of freedom."
   }
  ],
+ "phy.laws-of-motion.apparent-weight-in-a-lift": [
+  {
+   "id": "spring-balance-reading",
+   "name": "What the spring balance reads in an accelerating lift",
+   "approach_note": "The balance reads the normal force, not the weight: $N=m(g-a)$ for downward acceleration and $m(g+a)$ for upward. A reading given in kilograms is a mass — convert it before using it."
+  },
+  {
+   "id": "which-way-is-weight-lost",
+   "name": "Which lift motion makes you feel lighter",
+   "approach_note": "Only the acceleration counts, never the velocity. Constant velocity in either direction gives $N=mg$ exactly; weight feels lost only while the acceleration points downward."
+  }
+ ],
+ "phy.laws-of-motion.circular-motion-dynamics": [
+  {
+   "id": "scaling-from-the-force-law",
+   "name": "Power-law central force: how the period scales with radius",
+   "approach_note": "No numbers, only an exponent. Put the given force law equal to $mv^{2}/R$, read off how $v$ scales with $R$, then feed that into $T=2\\pi R/v$. Track the powers; never try to find a constant."
+  }
+ ],
  "phy.laws-of-motion.connected-bodies-and-pulleys": [
   {
    "id": "tension-ratio-in-a-stacked-atwood-machine",
@@ -2657,6 +2676,11 @@
    "id": "friction-inside-an-accelerating-frame",
    "name": "Blocks held stationary inside an accelerating body",
    "approach_note": "Work in the accelerating frame and add a pseudo-force $ma$ opposite to the acceleration on every block. The block on the smooth top surface fixes the tension; the block on the vertical face then needs friction for the vertical balance and the normal force for the horizontal one."
+  },
+  {
+   "id": "two-blocks-on-a-double-incline",
+   "name": "Two blocks on the two faces of a wedge",
+   "approach_note": "One block slides down its face while the other is dragged up the other face, so friction opposes motion in opposite senses on the two sides. Write one equation per block along its own incline, with the same $a$ and the same $T$, and solve for $T$ first."
   }
  ],
  "phy.laws-of-motion.force-and-acceleration": [
@@ -2664,6 +2688,11 @@
    "id": "position-after-a-constant-force",
    "name": "Position reached under a constant vector force",
    "approach_note": "Divide the force vector by the mass to get the acceleration vector, then apply $\\vec{s} = \\tfrac12 \\vec{a} t^2$ component by component. Watch the mass unit — grams against newtons."
+  },
+  {
+   "id": "velocity-after-a-constant-force",
+   "name": "Constant force for a fixed time changes only one component",
+   "approach_note": "A force along one axis leaves the other components of the velocity exactly as they were. Compute $a=F/m$ for that axis alone and add $at$ to that component; nothing else moves."
   }
  ],
  "phy.laws-of-motion.friction-and-circular-constraints": [
@@ -2681,6 +2710,18 @@
    "id": "pendulum-in-a-turning-vehicle",
    "name": "Pendulum hanging in a vehicle on a circular turn",
    "approach_note": "In the car's frame the bob hangs along the resultant of gravity and the outward pseudo-force, so $\\tan\\theta = a/g = v^2/rg$. Convert km/h to m/s first — that is where most of the marks are lost."
+  },
+  {
+   "id": "coin-on-a-turntable",
+   "name": "Coin on a spinning disc",
+   "approach_note": "Friction is the only horizontal force available, so it must supply the whole of $m\\omega^{2}r$. The limit $m\\omega^{2}r\\le\\mu mg$ loses the mass, which is why the answer never contains it."
+  }
+ ],
+ "phy.laws-of-motion.static-friction-limits": [
+  {
+   "id": "pushing-at-an-angle-into-the-surface",
+   "name": "A push angled into the surface also raises the normal force",
+   "approach_note": "The component that pushes the block along is not the only one that matters: the component pressing it down adds to $N$, so the friction limit grows with the applied force. Write $N=mg+F\\sin\\theta$ and $F\\cos\\theta\\le\\mu N$ together, then solve for $F$ — treating $N$ as just $mg$ is the standard slip."
   }
  ],
  "phy.magnetic-effects.field-produced-by-currents": [

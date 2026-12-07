@@ -30,16 +30,23 @@
    "name": "Pendulum hanging in a vehicle on a circular turn",
    "approach_note": "In the car's frame the bob hangs along the resultant of gravity and the outward pseudo-force, so $\\tan\\theta = a/g = v^2/rg$. Convert km/h to m/s first — that is where most of the marks are lost.",
    "count": 1
+  },
+  {
+   "id": "coin-on-a-turntable",
+   "name": "Coin on a spinning disc",
+   "approach_note": "Friction is the only horizontal force available, so it must supply the whole of $m\\omega^{2}r$. The limit $m\\omega^{2}r\\le\\mu mg$ loses the mass, which is why the answer never contains it.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q27",
@@ -164,6 +171,39 @@
    },
    "answer_source": "official",
    "solution": "**Convert the speed.**\n\n$$v = 54\\ \\mathrm{km/h} = 54 \\times \\frac{5}{18} = 15\\ \\mathrm{m\\,s^{-1}}$$\n\n**The bob in the car's frame.** The car is going round a bend, so its frame accelerates towards the centre at\n\n$$a_c = \\frac{v^2}{r}$$\n\nIn that frame the bob feels a pseudo-force $ma_c$ pointing **away** from the centre, together with its weight $mg$ downwards. The bob hangs at rest along the resultant of the two, which is also the direction of the string, and the tension balances that resultant.\n\nResolving along and perpendicular to the vertical, with $\\theta$ the angle of the string from the vertical:\n\n$$T\\sin\\theta = \\frac{mv^2}{r}, \\qquad T\\cos\\theta = mg$$\n\nDividing,\n\n$$\\tan\\theta = \\frac{v^2}{rg}$$\n\n**Substitute.**\n\n$$\\tan\\theta = \\frac{15^2}{20 \\times 10} = \\frac{225}{200} = 1.125$$\n\n$$\\theta = \\tan^{-1}(1.125)$$\n\nThe string leans outwards, away from the centre of the turn. (Had the speed been left in km/h, $\\tan\\theta$ would have come out as $54^2/200 = 14.6$ — nowhere near an option, which is the quickest check that the conversion was needed.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q33",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.friction-and-circular-constraints",
+   "pattern_id": "coin-on-a-turntable",
+   "format": "single",
+   "question": "A coin is placed on a disc. The coefficient of friction between the coin and the disc is $\\mu$. If the distance of the coin from the center of the disc is $r$, the maximum angular velocity which can be given to the disc, so that the coin does not slip away, is:",
+   "options": [
+    "$\\dfrac{\\mu g}{r}$",
+    "$\\sqrt{\\dfrac{\\mu g}{r}}$",
+    "$\\sqrt{\\dfrac{r}{\\mu g}}$",
+    "$\\dfrac{\\mu}{\\sqrt{rg}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\sqrt{\\dfrac{\\mu g}{r}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Friction is the only horizontal force.** Nothing else acts on the coin in the plane of the disc, so static friction has to supply the whole centripetal force:\n\n$$m\\omega^{2}r=f\\le f_{\\max}=\\mu N=\\mu mg .$$\n\n**Solve for $\\omega$.** The mass cancels — which is why no option contains it:\n\n$$\\omega^{2}\\le\\frac{\\mu g}{r}\\quad\\Longrightarrow\\quad \\omega_{\\max}=\\sqrt{\\frac{\\mu g}{r}} .$$\n\n**Sanity check the units.** $\\mu$ is dimensionless, so $\\mu g/r$ has units of $\\mathrm{s^{-2}}$ and its square root is a rate, as an angular velocity must be. Option (1) fails that check on its own, and option (3) is the reciprocal.",
    "svg": null,
    "status": "published",
    "notes": ""

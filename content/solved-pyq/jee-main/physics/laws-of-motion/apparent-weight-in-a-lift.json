@@ -1,0 +1,101 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.laws-of-motion",
+ "chapterSlug": "laws-of-motion",
+ "chapterFullSlug": "phy-laws-of-motion",
+ "chapterName": "Laws of Motion & Friction",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.laws-of-motion.apparent-weight-in-a-lift",
+ "subtopicSlug": "apparent-weight-in-a-lift",
+ "subtopicName": "Apparent weight in a lift",
+ "patterns": [
+  {
+   "id": "spring-balance-reading",
+   "name": "What the spring balance reads in an accelerating lift",
+   "approach_note": "The balance reads the normal force, not the weight: $N=m(g-a)$ for downward acceleration and $m(g+a)$ for upward. A reading given in kilograms is a mass — convert it before using it.",
+   "count": 1
+  },
+  {
+   "id": "which-way-is-weight-lost",
+   "name": "Which lift motion makes you feel lighter",
+   "approach_note": "Only the acceleration counts, never the velocity. Constant velocity in either direction gives $N=mg$ exactly; weight feels lost only while the acceleration points downward.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q32",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.apparent-weight-in-a-lift",
+   "pattern_id": "which-way-is-weight-lost",
+   "format": "single",
+   "question": "A person is standing in an elevator. In which situation, he experiences weight loss?",
+   "options": [
+    "When the elevator moves upward with constant acceleration",
+    "When the elevator moves downward with constant acceleration",
+    "When the elevator moves upward with uniform velocity",
+    "When the elevator moves downward with uniform velocity"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "When the elevator moves downward with constant acceleration"
+   },
+   "answer_source": "official",
+   "solution": "**Apparent weight is the normal force.** With upward taken as positive and the lift's acceleration $a$,\n\n$$N-mg=ma\\quad\\Longrightarrow\\quad N=m(g+a).$$\n\n**Go through the four cases.**\n\n| Motion | $a$ | $N$ |\n| --- | :-: | --- |\n| Upward, constant acceleration | $+$ | $m(g+a)>mg$ — heavier |\n| Downward, constant acceleration | $-$ | $m(g-a)<mg$ — **lighter** |\n| Upward, uniform velocity | $0$ | $mg$ — unchanged |\n| Downward, uniform velocity | $0$ | $mg$ — unchanged |\n\n**The point.** Velocity never enters the equation, only acceleration does, so both uniform-velocity cases feel exactly like standing on the ground. Weight is lost only while the acceleration points downward.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q23",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 23,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.laws-of-motion",
+   "chapter_name": "Laws of Motion & Friction",
+   "subtopic": "phy.laws-of-motion.apparent-weight-in-a-lift",
+   "pattern_id": "spring-balance-reading",
+   "format": "numerical",
+   "question": "A person standing on a spring balance inside a stationary lift measures $60$ kg. The weight of that person if the lift descends with uniform downward acceleration of $1.8\\ \\mathrm{m/s^{2}}$ will be ________ N. $\\left[g=10\\ \\mathrm{m/s^{2}}\\right]$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 492,
+    "text": "492"
+   },
+   "answer_source": "official",
+   "solution": "**What the stationary reading tells us.** At rest the balance reads the true weight, so the person's mass is $m=60$ kg.\n\n**Newton's second law in the lift.** Taking downward as positive, with the balance pushing up with force $N$:\n\n$$mg-N=ma\\quad\\Longrightarrow\\quad N=m(g-a).$$\n\n**Substitute.**\n\n$$N=60\\,(10-1.8)=60\\times 8.2=492\\ \\mathrm{N}.$$\n\n**Answer.** $492$ N — less than the $600$ N at rest, which is the \"lighter in a descending lift\" feeling.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
