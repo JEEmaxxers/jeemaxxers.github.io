@@ -1556,11 +1556,11 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermal-properties",
    "chapter_name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermal-properties.expansion-and-calorimetry",
+   "pattern_id": "balancing-sensible-heat-against-latent-heat",
    "format": "numerical",
-   "question": "",
+   "question": "The heat extracted out of $x$ gram of water initially at $50\\,^\\circ\\mathrm{C}$ to cool it down to $0\\,^\\circ\\mathrm{C}$ is sufficient to evaporate $(1000-x)$ gram of water also initially at $50\\,^\\circ\\mathrm{C}$. The value of $x$ (closest integer) is ________.\n\n(Take latent heat of water $2256\\ \\mathrm{kJ/kg}$, specific heat capacity of water $4200\\ \\mathrm{J/kg\\,K}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1568,10 +1568,10 @@
     "text": "922"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Work in kilograms throughout: $x$ gram is $\\dfrac{x}{1000}\\ \\mathrm{kg}$.\n\n**Heat given out by the $x$ gram.** It is cooled from $50\\,^\\circ\\mathrm{C}$ to $0\\,^\\circ\\mathrm{C}$, a drop of $50\\ \\mathrm{K}$:\n\n$$Q_{\\text{out}} = \\frac{x}{1000}\\times4200\\times50 = 210x\\ \\mathrm{J}$$\n\n**Heat needed by the $(1000-x)$ gram.** This portion starts at $50\\,^\\circ\\mathrm{C}$ and has to be **evaporated**, which takes two stages: first heating it to the boiling point at $100\\,^\\circ\\mathrm{C}$, a rise of $50\\ \\mathrm{K}$, and then supplying the latent heat.\n\n$$Q_{\\text{in}} = \\frac{1000-x}{1000}\\left[4200\\times50 + 2{,}256{,}000\\right] = \\frac{1000-x}{1000}\\left[210{,}000 + 2{,}256{,}000\\right]$$\n\n$$Q_{\\text{in}} = 2466\\,(1000-x)\\ \\mathrm{J}$$\n\n**Equate.**\n\n$$210x = 2466(1000-x)$$\n\n$$210x = 2{,}466{,}000 - 2466x \\;\\Longrightarrow\\; 2676x = 2{,}466{,}000$$\n\n$$x = \\frac{2{,}466{,}000}{2676} = 921.5$$\n\nTo the closest integer,\n\n$$x = \\mathbf{922}$$\n\n*Why $x$ is so close to $1000$:* vaporising water costs about eleven times as much energy per kilogram as cooling it through $50\\ \\mathrm{K}$, so an enormous mass of cooling water is needed to evaporate a small one - only about $78\\ \\mathrm{g}$ of the original kilogram is vaporised.\n\n*Note on the heating stage:* if the $(1000-x)$ gram were taken to evaporate at $50\\,^\\circ\\mathrm{C}$ without first being raised to $100\\,^\\circ\\mathrm{C}$, the balance would read $210x = 2256(1000-x)$ and give $x \\approx 915$. The quoted latent heat $2256\\ \\mathrm{kJ/kg}$ is the value **at the boiling point**, so the heating stage belongs in the calculation, and $922$ is the consistent answer.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s2-q48",

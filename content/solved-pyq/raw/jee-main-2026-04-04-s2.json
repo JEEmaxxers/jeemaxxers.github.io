@@ -1119,22 +1119,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermal-properties",
    "chapter_name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermal-properties.expansion-and-calorimetry",
+   "pattern_id": "successive-expansions-over-equal-temperature-steps",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The temperature of a metal strip having coefficient of linear expansion $\\alpha$ is increased from $T_1$ to $T_2$ resulting in increase of its length by $\\Delta L_1$. The temperature is further increased from $T_2$ to $T_3$ such that the increase in its length is $\\Delta L_2$.\n\nGiven $T_3 + T_1 = 2T_2$ and $T_2 - T_1 = \\Delta T$, the value of $\\Delta L_2$ is ________.",
+   "options": [
+    "$\\Delta L_1\\left[1 + 2\\alpha^2(\\Delta T)^2\\right]$",
+    "$\\Delta L_1\\left[1 + \\alpha^2(\\Delta T)^2\\right]$",
+    "$\\Delta L_1\\left[1 + 2\\alpha\\,\\Delta T\\right]$",
+    "$\\Delta L_1\\left[1 + \\alpha\\,\\Delta T\\right]$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\Delta L_1\\left[1 + \\alpha\\,\\Delta T\\right]$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - note that the two temperature steps are equal.** From $T_3 + T_1 = 2T_2$,\n\n$$T_3 - T_2 = T_2 - T_1 = \\Delta T$$\n\nSo the strip is warmed by the same $\\Delta T$ twice over.\n\n**Step 2 - the first expansion.** Let $L_1$ be the length at $T_1$:\n\n$$\\Delta L_1 = L_1\\,\\alpha\\,\\Delta T$$\n\n**Step 3 - the second expansion.** This is the step that decides the question. The second expansion is measured from the length the strip **now has**, which is\n\n$$L_2 = L_1 + \\Delta L_1 = L_1\\left(1 + \\alpha\\Delta T\\right)$$\n\nnot from the original $L_1$. Hence\n\n$$\\Delta L_2 = L_2\\,\\alpha\\,\\Delta T = L_1\\left(1+\\alpha\\Delta T\\right)\\alpha\\,\\Delta T$$\n\n**Step 4 - express it through $\\Delta L_1$.** Since $L_1\\alpha\\Delta T = \\Delta L_1$,\n\n$$\\Delta L_2 = \\Delta L_1\\left(1 + \\alpha\\,\\Delta T\\right)$$\n\nwhich is the fourth option.\n\n*Reading the answer:* equal temperature rises do **not** give equal length increases - the second is larger by the factor $(1+\\alpha\\Delta T)$, the compounding that makes thermal expansion exponential rather than linear over a large range. Since $\\alpha\\Delta T$ is typically $10^{-3}$ or smaller, the two increases differ by only about a tenth of a percent, which is why the linear formula works so well in practice.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q35",
@@ -1284,22 +1289,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetism-matter",
    "chapter_name": "Magnetism & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetism-matter.materials-and-dipole-fields",
+   "pattern_id": "magnetic-intensity-inside-a-cored-solenoid",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A solenoid has a core made of material with relative permeability $400$. The magnetic field produced in the interior of solenoid is $1.0\\ \\mathrm{T}$. The magnetic intensity in SI units is $\\alpha\\times10^{5}$. The value of $\\alpha$ is ________.\n\n(Free space permeability $\\mu_0 = 4\\pi\\times10^{-7}$ SI units.)",
+   "options": [
+    "$\\dfrac{25}{\\pi}$",
+    "$\\dfrac{1}{16\\pi}$",
+    "$\\dfrac{1}{\\pi}$",
+    "$\\dfrac{1}{4\\pi}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{1}{16\\pi}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Inside a magnetic material the flux density and the magnetic intensity are related by\n\n$$\\vec B = \\mu\\vec H = \\mu_r\\mu_0\\vec H$$\n\nso\n\n$$H = \\frac{B}{\\mu_r\\mu_0}$$\n\nSubstituting $B = 1.0\\ \\mathrm{T}$, $\\mu_r = 400$ and $\\mu_0 = 4\\pi\\times10^{-7}$:\n\n$$H = \\frac{1.0}{400\\times4\\pi\\times10^{-7}} = \\frac{1}{1600\\pi\\times10^{-7}} = \\frac{10^{7}}{1600\\pi}$$\n\n$$H = \\frac{6250}{\\pi}\\ \\mathrm{A/m} \\approx 1989\\ \\mathrm{A/m}$$\n\n**Express in the required form.** Writing $H = \\alpha\\times10^{5}$,\n\n$$\\alpha = \\frac{H}{10^{5}} = \\frac{6250}{\\pi\\times10^{5}} = \\frac{0.0625}{\\pi} = \\frac{1}{16\\pi}$$\n\nsince $0.0625 = \\tfrac{1}{16}$. So $\\alpha = \\dfrac{1}{16\\pi}$, the second option.\n\n*What the numbers mean:* $H$ depends only on the free current in the windings - it is $nI$ for a solenoid - whereas $B$ also includes the magnetisation of the core. With $\\mu_r = 400$, the core is doing almost all the work: the same current in an air-cored solenoid would produce only $1/400$ of a tesla.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q40",
@@ -1575,11 +1585,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.magnetism-matter",
    "chapter_name": "Magnetism & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.magnetism-matter.materials-and-dipole-fields",
+   "pattern_id": "field-from-two-perpendicular-dipoles",
    "format": "numerical",
-   "question": "",
+   "question": "Two identical small bar magnets each of dipole moment $3\\sqrt5\\ \\mathrm{J/T}$ are placed at a center to center separation of $10\\ \\mathrm{cm}$, with their axes perpendicular to each other as shown in figure. The value of magnetic field at the point P midway between the magnets is $\\alpha\\times10^{-3}\\ \\mathrm{T}$. The value of $\\alpha$ is ________.\n\n$(\\mu_0 = 4\\pi\\times10^{-7}\\ \\mathrm{Tm/A})$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1587,10 +1597,10 @@
     "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 - identify which line P lies on for each magnet.** P is midway between the centres, so\n\n$$r = \\frac{10\\ \\mathrm{cm}}{2} = 5\\ \\mathrm{cm} = 0.05\\ \\mathrm{m}$$\n\nfrom each magnet.\n\n- The **left** magnet has its axis along the line joining the two centres, so P lies on its **axial** line:\n\n$$B_1 = \\frac{\\mu_0}{4\\pi}\\cdot\\frac{2m}{r^3}$$\n\n- The **right** magnet has its axis perpendicular to that line, so P lies on its **equatorial** line:\n\n$$B_2 = \\frac{\\mu_0}{4\\pi}\\cdot\\frac{m}{r^3}$$\n\n**Step 2 - note the directions.** An axial field points along the magnet's own axis, so $\\vec B_1$ is **horizontal**. An equatorial field points antiparallel to the magnet's moment, so $\\vec B_2$ is **vertical**. The axes are perpendicular, so the two fields are perpendicular and add in quadrature:\n\n$$B = \\sqrt{B_1^2 + B_2^2} = \\frac{\\mu_0}{4\\pi}\\cdot\\frac{m}{r^3}\\sqrt{2^2+1^2} = \\frac{\\mu_0}{4\\pi}\\cdot\\frac{m\\sqrt5}{r^3}$$\n\n**Step 3 - put in the numbers.** With $\\dfrac{\\mu_0}{4\\pi} = 10^{-7}$, $m = 3\\sqrt5$ and $r^3 = (0.05)^3 = 1.25\\times10^{-4}$:\n\n$$B = 10^{-7}\\times\\frac{\\left(3\\sqrt5\\right)\\sqrt5}{1.25\\times10^{-4}} = 10^{-7}\\times\\frac{15}{1.25\\times10^{-4}}$$\n\n$$B = 10^{-7}\\times 1.2\\times10^{5} = 1.2\\times10^{-2}\\ \\mathrm{T} = 12\\times10^{-3}\\ \\mathrm{T}$$\n\n**Step 4 - read off $\\alpha$.**\n\n$$\\alpha = \\mathbf{12}$$\n\n*Why the $\\sqrt5$ in the dipole moment:* it is chosen so that the $\\sqrt5$ coming from combining the perpendicular axial and equatorial fields cancels it, leaving the clean $15$ in the numerator.",
+   "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"222\" cy=\"134\" r=\"3\" fill=\"currentColor\"/><circle cx=\"100\" cy=\"134\" r=\"3\" fill=\"currentColor\"/><circle cx=\"344\" cy=\"135\" r=\"3\" fill=\"currentColor\"/><path d=\"M 102 78 L 344 78\"/><path d=\"M 344 78 L 337 81.6 L 337 74.4 Z\" fill=\"currentColor\"/><path d=\"M 60 120 L 140 120 L 140 148 L 60 148 Z\"/><path d=\"M 330 95 L 358 95 L 358 175 L 330 175 Z\"/><path d=\"M 140 134 L 330 134\" stroke-dasharray=\"6 5\"/><path d=\"M 100 60 L 100 116\" stroke-dasharray=\"4 4\"/><path d=\"M 344 55 L 344 91\" stroke-dasharray=\"4 4\"/><path d=\"M 100 70 L 100 86\"/><text x=\"222\" y=\"70\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 cm</text><text x=\"222\" y=\"158\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"80\" y=\"139\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"120\" y=\"139\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"344\" y=\"116\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"344\" y=\"170\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s2-q49",

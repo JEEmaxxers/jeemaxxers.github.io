@@ -1153,22 +1153,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.waves",
    "chapter_name": "Waves & Sound",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.waves.reading-a-wave-equation",
+   "pattern_id": "velocity-from-a-wave-equation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The equation of a plane progressive wave is given by $y = 5\\cos\\pi\\!\\left(200t - \\dfrac{x}{150}\\right)$ where $x$ and $y$ are in cm and $t$ is in second. The velocity of the wave is ________ m/s.",
+   "options": [
+    "120",
+    "150",
+    "200",
+    "300"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "300"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Expand the bracket so the equation is in the standard form $y = A\\cos(\\omega t - kx)$:\n\n$$y = 5\\cos\\!\\left(200\\pi\\,t - \\frac{\\pi}{150}x\\right)$$\n\nReading off the two coefficients,\n\n$$\\omega = 200\\pi\\ \\mathrm{rad/s}, \\qquad k = \\frac{\\pi}{150}\\ \\mathrm{rad/cm}$$\n\nThe wave speed is\n\n$$v = \\frac{\\omega}{k} = \\frac{200\\pi}{\\pi/150} = 200\\times150 = 30000\\ \\mathrm{cm/s}$$\n\n**Convert.** $x$ was given in centimetres, so this speed is in cm/s:\n\n$$v = 30000\\ \\mathrm{cm/s} = 300\\ \\mathrm{m/s}$$\n\nwhich is the fourth option.\n\n*Cross-check with $v = f\\lambda$:* $f = \\omega/2\\pi = 100\\ \\mathrm{Hz}$ and $\\lambda = 2\\pi/k = 300\\ \\mathrm{cm} = 3\\ \\mathrm{m}$, so $v = 100\\times3 = 300\\ \\mathrm{m/s}$. ✓\n\n*The trap* is answering $200$ or $150$ by quoting one of the numbers in the equation, or $300$ in the wrong units - the conversion from cm/s is the only arithmetic that matters here.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q36",

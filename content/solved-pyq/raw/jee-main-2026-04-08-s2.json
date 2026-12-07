@@ -2121,10 +2121,10 @@
    "chapter": "che.goc",
    "chapter_name": "General Organic Chemistry (Electronic Effects, Intermediates, Nomenclature)",
    "chapter_source": "verified",
-   "subtopic": null,
-   "pattern_id": null,
+   "subtopic": "che.goc.aromaticity",
+   "pattern_id": "counting-aromatic-species",
    "format": "single",
-   "question": "The total number of aromatic compounds/species from the following is: (the paper draws six species — p-benzoquinone, the tropylium cation, phenanthrene, 1,2-dihydronaphthalene, the cyclobutadiene dication and the cyclohexadienyl anion.)",
+   "question": "The total number of aromatic compounds/species from the following is\n\n**I.** *p*-benzoquinone (cyclohexa-2,5-diene-1,4-dione)\n\n**II.** the cycloheptatrienyl (tropylium) cation\n\n**III.** phenanthrene\n\n**IV.** 1,2-dihydronaphthalene - a benzene ring fused to a cyclohexene ring, with two adjacent $\\mathrm{CH_2}$ groups\n\n**V.** the cyclobutadiene dication\n\n**VI.** the cyclohexadienyl anion - a six-membered ring with two C=C, one $\\mathrm{CH_2}$ and a carbanion centre",
    "options": [
     "6",
     "4",
@@ -2137,10 +2137,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Each species has to pass three tests: cyclic and planar, fully conjugated with no $sp^3$ interruption, and $(4n+2)$ $\\pi$ electrons in the ring.",
    "svg": null,
    "status": "held",
-   "notes": "HELD — our derivation does not agree with the official key. Reading the six drawn species as p-benzoquinone (cross-conjugated, non-aromatic), the tropylium cation (6 pi over seven carbons, aromatic), phenanthrene (aromatic), 1,2-dihydronaphthalene (one intact benzene ring fused to a ring carrying two sp3 carbons, so an aromatic compound), the cyclobutadiene dication (2 pi electrons, aromatic) and the cyclohexadienyl anion (one sp3 ring carbon breaks the conjugation, non-aromatic), the count is 4 — option 2. The official key selects option 3, i.e. a count of 3, which requires excluding one of those four. Not published while the discrepancy is unresolved."
+   "notes": "HELD - our count disagrees with the official key.\n\nThe six species were printed as structural drawings and are named above from those drawings.\n\nOur reading, species by species:\n- I, p-benzoquinone: the ring carries only two C=C (4 pi electrons) and the two C=O are exocyclic and cross-conjugated, so the ring is not an aromatic sextet. NOT aromatic.\n- II, tropylium cation: planar, cyclic, fully conjugated, 6 pi electrons. AROMATIC.\n- III, phenanthrene: AROMATIC.\n- IV, 1,2-dihydronaphthalene: one of the two fused rings is an intact benzene ring, so by the usual convention the compound is an aromatic compound, even though the bicyclic system as a whole is not. AROMATIC on our reading.\n- V, cyclobutadiene dication: 2 pi electrons, which is 4n+2 with n = 0; planar and cyclic. AROMATIC.\n- VI, cyclohexadienyl anion: an sp3 CH2 breaks the conjugation round the ring. NOT aromatic.\n\nThat gives 4, which is option 2. The official key is option 3, i.e. 3, which requires species IV to be counted as non-aromatic - presumably on the ground that the fused bicyclic system itself is not aromatic. We regard a compound containing an intact benzene ring as an aromatic compound, so we do not assert either answer as ours and the question is held."
   },
   {
    "id": "jee-main-2026-04-08-s2-q65",

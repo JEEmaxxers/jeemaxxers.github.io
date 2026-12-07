@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.thermal-properties",
+ "chapterSlug": "thermal-properties",
+ "chapterFullSlug": "phy-thermal-properties",
+ "chapterName": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.thermal-properties.expansion-and-calorimetry",
+ "subtopicSlug": "expansion-and-calorimetry",
+ "subtopicName": "Thermal expansion and calorimetry",
+ "patterns": [
+  {
+   "id": "successive-expansions-over-equal-temperature-steps",
+   "name": "Two successive expansions over equal temperature steps",
+   "approach_note": "Each expansion is measured from the length the body *already has*, not from the original length. So the second increase carries an extra factor of $(1+\\alpha\\Delta T)$ - which is the whole content of this kind of question.",
+   "count": 1
+  },
+  {
+   "id": "balancing-sensible-heat-against-latent-heat",
+   "name": "Balancing sensible heat against latent heat",
+   "approach_note": "Write the heat given out by one portion and the heat absorbed by the other, and equate. Check whether the portion being vaporised must first be *heated* to the boiling point - that extra $mc\\Delta T$ is usually the step that decides the answer.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-04-s2-q34",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermal-properties",
+   "chapter_name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
+   "subtopic": "phy.thermal-properties.expansion-and-calorimetry",
+   "pattern_id": "successive-expansions-over-equal-temperature-steps",
+   "format": "single",
+   "question": "The temperature of a metal strip having coefficient of linear expansion $\\alpha$ is increased from $T_1$ to $T_2$ resulting in increase of its length by $\\Delta L_1$. The temperature is further increased from $T_2$ to $T_3$ such that the increase in its length is $\\Delta L_2$.\n\nGiven $T_3 + T_1 = 2T_2$ and $T_2 - T_1 = \\Delta T$, the value of $\\Delta L_2$ is ________.",
+   "options": [
+    "$\\Delta L_1\\left[1 + 2\\alpha^2(\\Delta T)^2\\right]$",
+    "$\\Delta L_1\\left[1 + \\alpha^2(\\Delta T)^2\\right]$",
+    "$\\Delta L_1\\left[1 + 2\\alpha\\,\\Delta T\\right]$",
+    "$\\Delta L_1\\left[1 + \\alpha\\,\\Delta T\\right]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\Delta L_1\\left[1 + \\alpha\\,\\Delta T\\right]$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - note that the two temperature steps are equal.** From $T_3 + T_1 = 2T_2$,\n\n$$T_3 - T_2 = T_2 - T_1 = \\Delta T$$\n\nSo the strip is warmed by the same $\\Delta T$ twice over.\n\n**Step 2 - the first expansion.** Let $L_1$ be the length at $T_1$:\n\n$$\\Delta L_1 = L_1\\,\\alpha\\,\\Delta T$$\n\n**Step 3 - the second expansion.** This is the step that decides the question. The second expansion is measured from the length the strip **now has**, which is\n\n$$L_2 = L_1 + \\Delta L_1 = L_1\\left(1 + \\alpha\\Delta T\\right)$$\n\nnot from the original $L_1$. Hence\n\n$$\\Delta L_2 = L_2\\,\\alpha\\,\\Delta T = L_1\\left(1+\\alpha\\Delta T\\right)\\alpha\\,\\Delta T$$\n\n**Step 4 - express it through $\\Delta L_1$.** Since $L_1\\alpha\\Delta T = \\Delta L_1$,\n\n$$\\Delta L_2 = \\Delta L_1\\left(1 + \\alpha\\,\\Delta T\\right)$$\n\nwhich is the fourth option.\n\n*Reading the answer:* equal temperature rises do **not** give equal length increases - the second is larger by the factor $(1+\\alpha\\Delta T)$, the compounding that makes thermal expansion exponential rather than linear over a large range. Since $\\alpha\\Delta T$ is typically $10^{-3}$ or smaller, the two increases differ by only about a tenth of a percent, which is why the linear formula works so well in practice.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s2-q47",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 2",
+   "date": "2026-04-05",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermal-properties",
+   "chapter_name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
+   "subtopic": "phy.thermal-properties.expansion-and-calorimetry",
+   "pattern_id": "balancing-sensible-heat-against-latent-heat",
+   "format": "numerical",
+   "question": "The heat extracted out of $x$ gram of water initially at $50\\,^\\circ\\mathrm{C}$ to cool it down to $0\\,^\\circ\\mathrm{C}$ is sufficient to evaporate $(1000-x)$ gram of water also initially at $50\\,^\\circ\\mathrm{C}$. The value of $x$ (closest integer) is ________.\n\n(Take latent heat of water $2256\\ \\mathrm{kJ/kg}$, specific heat capacity of water $4200\\ \\mathrm{J/kg\\,K}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 922,
+    "text": "922"
+   },
+   "answer_source": "official",
+   "solution": "Work in kilograms throughout: $x$ gram is $\\dfrac{x}{1000}\\ \\mathrm{kg}$.\n\n**Heat given out by the $x$ gram.** It is cooled from $50\\,^\\circ\\mathrm{C}$ to $0\\,^\\circ\\mathrm{C}$, a drop of $50\\ \\mathrm{K}$:\n\n$$Q_{\\text{out}} = \\frac{x}{1000}\\times4200\\times50 = 210x\\ \\mathrm{J}$$\n\n**Heat needed by the $(1000-x)$ gram.** This portion starts at $50\\,^\\circ\\mathrm{C}$ and has to be **evaporated**, which takes two stages: first heating it to the boiling point at $100\\,^\\circ\\mathrm{C}$, a rise of $50\\ \\mathrm{K}$, and then supplying the latent heat.\n\n$$Q_{\\text{in}} = \\frac{1000-x}{1000}\\left[4200\\times50 + 2{,}256{,}000\\right] = \\frac{1000-x}{1000}\\left[210{,}000 + 2{,}256{,}000\\right]$$\n\n$$Q_{\\text{in}} = 2466\\,(1000-x)\\ \\mathrm{J}$$\n\n**Equate.**\n\n$$210x = 2466(1000-x)$$\n\n$$210x = 2{,}466{,}000 - 2466x \\;\\Longrightarrow\\; 2676x = 2{,}466{,}000$$\n\n$$x = \\frac{2{,}466{,}000}{2676} = 921.5$$\n\nTo the closest integer,\n\n$$x = \\mathbf{922}$$\n\n*Why $x$ is so close to $1000$:* vaporising water costs about eleven times as much energy per kilogram as cooling it through $50\\ \\mathrm{K}$, so an enormous mass of cooling water is needed to evaporate a small one - only about $78\\ \\mathrm{g}$ of the original kilogram is vaporised.\n\n*Note on the heating stage:* if the $(1000-x)$ gram were taken to evaporate at $50\\,^\\circ\\mathrm{C}$ without first being raised to $100\\,^\\circ\\mathrm{C}$, the balance would read $210x = 2256(1000-x)$ and give $x \\approx 915$. The quoted latent heat $2256\\ \\mathrm{kJ/kg}$ is the value **at the boiling point**, so the heating stage belongs in the calculation, and $922$ is the consistent answer.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

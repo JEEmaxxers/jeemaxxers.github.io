@@ -1085,22 +1085,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.com-collisions",
    "chapter_name": "Centre of Mass, Momentum & Collisions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.com-collisions.centre-of-mass",
+   "pattern_id": "centre-of-mass-of-point-masses",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The position of center of mass of three masses $2\\ \\mathrm{kg}$, $3\\ \\mathrm{kg}$ and $15\\ \\mathrm{kg}$ placed with respect to mid point $(p)$ of normal bisector, as shown in the figure is ________.",
+   "options": [
+    "$\\left(\\dfrac{\\sqrt3}{4},\\ 1.25\\right)$",
+    "$\\left(\\dfrac{\\sqrt3}{4},\\ 1.0\\right)$",
+    "$(0,0)$",
+    "$(1.25,\\ 0)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\left(\\dfrac{\\sqrt3}{4},\\ 1.25\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 - set up the geometry.** The $15\\ \\mathrm{kg}$ mass sits at the apex of an isosceles triangle whose two equal sides are $10\\ \\mathrm{m}$ with an included angle of $120^\\circ$. Dropping the perpendicular bisector from the apex splits that angle into two $60^\\circ$ halves, so for each slanted side\n\n$$\\text{half-base} = 10\\sin 60^\\circ = 5\\sqrt3\\ \\mathrm{m}, \\qquad \\text{height} = 10\\cos 60^\\circ = 5\\ \\mathrm{m}$$\n\n**Step 2 - choose axes.** Take the origin at the **midpoint of the base**, $x$ along the base and $y$ up the bisector. Then\n\n| mass | position |\n| --- | --- |\n| $2\\ \\mathrm{kg}$ | $\\left(-5\\sqrt3,\\ 0\\right)$ |\n| $3\\ \\mathrm{kg}$ | $\\left(+5\\sqrt3,\\ 0\\right)$ |\n| $15\\ \\mathrm{kg}$ | $\\left(0,\\ 5\\right)$ |\n\n**Step 3 - centre of mass.** Total mass $= 2+3+15 = 20\\ \\mathrm{kg}$.\n\n$$x_{cm} = \\frac{2\\left(-5\\sqrt3\\right) + 3\\left(+5\\sqrt3\\right) + 15(0)}{20} = \\frac{5\\sqrt3}{20} = \\frac{\\sqrt3}{4}$$\n\n$$y_{cm} = \\frac{2(0)+3(0)+15(5)}{20} = \\frac{75}{20} = 3.75$$\n\n**Step 4 - shift the origin to $p$.** The bisector runs from the apex $(0,5)$ to the base midpoint $(0,0)$, so its midpoint is\n\n$$p = (0,\\ 2.5)$$\n\nMeasured from $p$,\n\n$$x_{cm} = \\frac{\\sqrt3}{4}, \\qquad y_{cm} = 3.75 - 2.5 = 1.25$$\n\nSo the centre of mass is at $\\left(\\dfrac{\\sqrt3}{4},\\ 1.25\\right)$ - the first option.\n\n*Why it sits so high:* the $15\\ \\mathrm{kg}$ mass is three quarters of the total, so the centre of mass is pulled three quarters of the way from the base towards the apex, at $y = 3.75$ out of $5$. The $x$ coordinate is small because the $2\\ \\mathrm{kg}$ and $3\\ \\mathrm{kg}$ masses nearly balance - only the $1\\ \\mathrm{kg}$ excess on the right counts.",
+   "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"160\" cy=\"136\" r=\"3\" fill=\"currentColor\"/><path d=\"M 40 170 L 280 170\"/><path d=\"M 40 170 L 160 101\"/><path d=\"M 280 170 L 160 101\"/><path d=\"M 160 101 L 160 170\" stroke-dasharray=\"5 4\"/><path d=\"M 153 101 A 7 7 0 1 0 167 101 A 7 7 0 1 0 153 101\"/><path d=\"M 33 170 A 7 7 0 1 0 47 170 A 7 7 0 1 0 33 170\"/><path d=\"M 273 170 A 7 7 0 1 0 287 170 A 7 7 0 1 0 273 170\"/><path d=\"M 141 112 A 20 20 0 0 0 179 112\"/><text x=\"160\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">15 kg</text><text x=\"40\" y=\"192\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 kg</text><text x=\"280\" y=\"192\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3 kg</text><text x=\"85\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">10 m</text><text x=\"235\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">10 m</text><text x=\"148\" y=\"128\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">120°</text><text x=\"170\" y=\"141\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">p</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s1-q34",

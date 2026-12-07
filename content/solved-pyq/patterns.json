@@ -454,6 +454,13 @@
    "approach_note": "Sort into families first — every carboxylic acid beats every phenol, because a carboxylate spreads the charge over two equivalent oxygens. Only then rank inside each family by the substituent: $-R$/$-I$ groups raise acidity, $+R$ donors lower it."
   }
  ],
+ "che.goc.aromaticity": [
+  {
+   "id": "counting-aromatic-species",
+   "name": "Counting the aromatic species in a list",
+   "approach_note": "Test each species against all three requirements: cyclic and planar, every ring atom conjugated with no $sp^3$ interruption, and $(4n+2)$ $\\pi$ electrons in the ring. Charged rings are often the aromatic ones, and a cross-conjugated dione is not."
+  }
+ ],
  "che.goc.electronic-effects": [
   {
    "id": "inductive-strength-order",
@@ -2082,6 +2089,23 @@
    "approach_note": "Drop the capacitor branch and every resistor made idle by it, then do node-voltage analysis on what is left. The capacitor's charge is $C$ times the potential difference between the two nodes it is tied to."
   }
  ],
+ "phy.com-collisions.centre-of-mass": [
+  {
+   "id": "centre-of-mass-of-point-masses",
+   "name": "Centre of mass of point masses in a plane",
+   "approach_note": "Choose convenient axes first - a symmetry line is usually best - work out each mass's coordinates from the geometry, then apply $x_{cm} = \\sum m_ix_i/\\sum m_i$ to each coordinate separately. Shift at the end to whatever origin the question names."
+  },
+  {
+   "id": "motion-of-the-centre-of-mass-of-a-connected-system",
+   "name": "Motion of the centre of mass of a connected system",
+   "approach_note": "Find each body's acceleration first, remembering that connected bodies move in opposite directions, then combine them as $a_{cm} = \\sum m_i\\vec a_i/\\sum m_i$. The centre of mass accelerates far less than either body, and never faster than the heavier one."
+  },
+  {
+   "id": "path-of-the-centre-of-mass",
+   "name": "Shape of the path traced by the centre of mass",
+   "approach_note": "Compute $\\vec v_{cm}$ and $\\vec a_{cm}$ as mass-weighted averages. If they are parallel the path is a straight line; if $\\vec a_{cm}$ is constant but not parallel to $\\vec v_{cm}$ the path is a parabola."
+  }
+ ],
  "phy.current-electricity.cells-emf-and-internal-resistance": [
   {
    "id": "internal-resistance-from-two-loads",
@@ -2663,6 +2687,18 @@
    "approach_note": "Build $\\vec m=NIA\\hat n$ first, keeping the unit normal exactly as given, then take $\\vec\\tau=\\vec m\\times\\vec B$. The direction of the answer is as much of the question as the size, so expand the cross product term by term instead of only computing magnitudes."
   }
  ],
+ "phy.magnetism-matter.materials-and-dipole-fields": [
+  {
+   "id": "magnetic-intensity-inside-a-cored-solenoid",
+   "name": "Magnetic intensity inside a cored solenoid",
+   "approach_note": "$\\vec B = \\mu\\vec H$ with $\\mu = \\mu_r\\mu_0$, so $H = B/(\\mu_r\\mu_0)$. The number of turns and the current are not needed - the relative permeability already carries the effect of the core."
+  },
+  {
+   "id": "field-from-two-perpendicular-dipoles",
+   "name": "Field from two dipoles with perpendicular axes",
+   "approach_note": "Decide for each magnet whether the point lies on its axial line or its equatorial line, which fixes the factor ($2m/r^3$ against $m/r^3$) and the direction. Perpendicular axes make the two contributions perpendicular, so add them in quadrature."
+  }
+ ],
  "phy.oscillations.shm-kinematics": [
   {
    "id": "times-at-which-velocity-or-acceleration-vanishes",
@@ -2854,6 +2890,18 @@
    "approach_note": "An LED glows when the gate driving it outputs 1, so turn the question into a condition on the gate outputs and work *backwards* through the network. When two indicators must glow at once, take the conditions together — usually one of them forces most of the inputs."
   }
  ],
+ "phy.thermal-properties.expansion-and-calorimetry": [
+  {
+   "id": "successive-expansions-over-equal-temperature-steps",
+   "name": "Two successive expansions over equal temperature steps",
+   "approach_note": "Each expansion is measured from the length the body *already has*, not from the original length. So the second increase carries an extra factor of $(1+\\alpha\\Delta T)$ - which is the whole content of this kind of question."
+  },
+  {
+   "id": "balancing-sensible-heat-against-latent-heat",
+   "name": "Balancing sensible heat against latent heat",
+   "approach_note": "Write the heat given out by one portion and the heat absorbed by the other, and equate. Check whether the portion being vaporised must first be *heated* to the boiling point - that extra $mc\\Delta T$ is usually the step that decides the answer."
+  }
+ ],
  "phy.thermodynamics.adiabatic-processes": [
   {
    "id": "adiabatic-work-from-pressure-ratio",
@@ -2994,6 +3042,18 @@
    "id": "single-slit-minima-and-widths",
    "name": "Minima, and the width of the central maximum",
    "approach_note": "Minima sit at $a\\sin\\theta=n\\lambda$, so on a screen at distance $D$ the $n$-th minimum is at $y_n=\\dfrac{nD\\lambda}{a}$ and consecutive minima are evenly spaced. The central maximum runs between the two first minima, so it is **twice** as wide as the others: angular width $2\\lambda/a$, linear width $2D\\lambda/a$."
+  }
+ ],
+ "phy.waves.reading-a-wave-equation": [
+  {
+   "id": "velocity-from-a-wave-equation",
+   "name": "Wave velocity from the equation",
+   "approach_note": "Read off $\\omega$ as the coefficient of $t$ and $k$ as the coefficient of $x$, then $v = \\omega/k$. Watch the units the equation is written in - a wave written with $x$ in centimetres gives a speed in cm/s, which usually has to be converted."
+  },
+  {
+   "id": "wavelength-from-a-wave-equation",
+   "name": "Wavelength from the equation",
+   "approach_note": "The distance between successive crests is one wavelength, $\\lambda = 2\\pi/k$, where $k$ is the coefficient of $x$. The phase constant and the amplitude play no part."
   }
  ],
  "phy.work-energy.work-and-power-from-forces": [

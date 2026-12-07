@@ -1,0 +1,100 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.waves",
+ "chapterSlug": "waves",
+ "chapterFullSlug": "phy-waves",
+ "chapterName": "Waves & Sound",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.waves.reading-a-wave-equation",
+ "subtopicSlug": "reading-a-wave-equation",
+ "subtopicName": "Reading velocity and wavelength off a wave equation",
+ "patterns": [
+  {
+   "id": "velocity-from-a-wave-equation",
+   "name": "Wave velocity from the equation",
+   "approach_note": "Read off $\\omega$ as the coefficient of $t$ and $k$ as the coefficient of $x$, then $v = \\omega/k$. Watch the units the equation is written in - a wave written with $x$ in centimetres gives a speed in cm/s, which usually has to be converted.",
+   "count": 1
+  },
+  {
+   "id": "wavelength-from-a-wave-equation",
+   "name": "Wavelength from the equation",
+   "approach_note": "The distance between successive crests is one wavelength, $\\lambda = 2\\pi/k$, where $k$ is the coefficient of $x$. The phase constant and the amplitude play no part.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q35",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.waves",
+   "chapter_name": "Waves & Sound",
+   "subtopic": "phy.waves.reading-a-wave-equation",
+   "pattern_id": "velocity-from-a-wave-equation",
+   "format": "single",
+   "question": "The equation of a plane progressive wave is given by $y = 5\\cos\\pi\\!\\left(200t - \\dfrac{x}{150}\\right)$ where $x$ and $y$ are in cm and $t$ is in second. The velocity of the wave is ________ m/s.",
+   "options": [
+    "120",
+    "150",
+    "200",
+    "300"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "300"
+   },
+   "answer_source": "official",
+   "solution": "Expand the bracket so the equation is in the standard form $y = A\\cos(\\omega t - kx)$:\n\n$$y = 5\\cos\\!\\left(200\\pi\\,t - \\frac{\\pi}{150}x\\right)$$\n\nReading off the two coefficients,\n\n$$\\omega = 200\\pi\\ \\mathrm{rad/s}, \\qquad k = \\frac{\\pi}{150}\\ \\mathrm{rad/cm}$$\n\nThe wave speed is\n\n$$v = \\frac{\\omega}{k} = \\frac{200\\pi}{\\pi/150} = 200\\times150 = 30000\\ \\mathrm{cm/s}$$\n\n**Convert.** $x$ was given in centimetres, so this speed is in cm/s:\n\n$$v = 30000\\ \\mathrm{cm/s} = 300\\ \\mathrm{m/s}$$\n\nwhich is the fourth option.\n\n*Cross-check with $v = f\\lambda$:* $f = \\omega/2\\pi = 100\\ \\mathrm{Hz}$ and $\\lambda = 2\\pi/k = 300\\ \\mathrm{cm} = 3\\ \\mathrm{m}$, so $v = 100\\times3 = 300\\ \\mathrm{m/s}$. ✓\n\n*The trap* is answering $200$ or $150$ by quoting one of the numbers in the equation, or $300$ in the wrong units - the conversion from cm/s is the only arithmetic that matters here.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-05-s1-q48",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 48,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.waves",
+   "chapter_name": "Waves & Sound",
+   "subtopic": "phy.waves.reading-a-wave-equation",
+   "pattern_id": "wavelength-from-a-wave-equation",
+   "format": "numerical",
+   "question": "A transverse wave on a string is described by $y = 3\\sin\\!\\left(36t + 0.018x + \\dfrac{\\pi}{4}\\right)$, where $x$, $y$ are in cm and $t$ in seconds. The least distance between the two successive crests in the wave is ________ cm. (Nearest integer)\n\n$(\\pi = 3.14)$",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 349,
+    "text": "349"
+   },
+   "answer_source": "official",
+   "solution": "Successive crests are one **wavelength** apart, so the whole question is to extract $\\lambda$.\n\nComparing with the standard form $y = A\\sin(\\omega t + kx + \\phi)$, the coefficient of $x$ is the wave number:\n\n$$k = 0.018\\ \\mathrm{rad/cm}$$\n\nand\n\n$$\\lambda = \\frac{2\\pi}{k} = \\frac{2(3.14)}{0.018} = \\frac{6.28}{0.018} = 348.9\\ \\mathrm{cm}$$\n\nTo the nearest integer,\n\n$$\\lambda = \\mathbf{349\\ cm}$$\n\n*What is not needed:* the amplitude $3\\ \\mathrm{cm}$, the angular frequency $36\\ \\mathrm{rad/s}$ and the phase constant $\\pi/4$ all play no part. The $+$ sign between the $t$ and $x$ terms tells you the wave travels in the $-x$ direction, which also does not affect the spacing of the crests.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

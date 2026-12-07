@@ -1584,11 +1584,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.waves",
    "chapter_name": "Waves & Sound",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.waves.reading-a-wave-equation",
+   "pattern_id": "wavelength-from-a-wave-equation",
    "format": "numerical",
-   "question": "",
+   "question": "A transverse wave on a string is described by $y = 3\\sin\\!\\left(36t + 0.018x + \\dfrac{\\pi}{4}\\right)$, where $x$, $y$ are in cm and $t$ in seconds. The least distance between the two successive crests in the wave is ________ cm. (Nearest integer)\n\n$(\\pi = 3.14)$",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1596,10 +1596,10 @@
     "text": "349"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Successive crests are one **wavelength** apart, so the whole question is to extract $\\lambda$.\n\nComparing with the standard form $y = A\\sin(\\omega t + kx + \\phi)$, the coefficient of $x$ is the wave number:\n\n$$k = 0.018\\ \\mathrm{rad/cm}$$\n\nand\n\n$$\\lambda = \\frac{2\\pi}{k} = \\frac{2(3.14)}{0.018} = \\frac{6.28}{0.018} = 348.9\\ \\mathrm{cm}$$\n\nTo the nearest integer,\n\n$$\\lambda = \\mathbf{349\\ cm}$$\n\n*What is not needed:* the amplitude $3\\ \\mathrm{cm}$, the angular frequency $36\\ \\mathrm{rad/s}$ and the phase constant $\\pi/4$ all play no part. The $+$ sign between the $t$ and $x$ terms tells you the wave travels in the $-x$ direction, which also does not affect the spacing of the crests.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-05-s1-q49",

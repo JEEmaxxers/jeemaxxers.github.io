@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 660,
+   "count": 669,
    "years": [
     2026
    ],
@@ -12,7 +12,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 213,
+     "count": 222,
      "units": [
       {
        "name": "General & Mechanics",
@@ -292,6 +292,33 @@
          ]
         },
         {
+         "id": "phy.waves",
+         "slug": "waves",
+         "fullSlug": "phy-waves",
+         "name": "Waves & Sound",
+         "count": 2,
+         "subtopics": [
+          {
+           "id": "phy.waves.reading-a-wave-equation",
+           "slug": "reading-a-wave-equation",
+           "name": "Reading velocity and wavelength off a wave equation",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "velocity-from-a-wave-equation",
+             "name": "Wave velocity from the equation",
+             "count": 1
+            },
+            {
+             "id": "wavelength-from-a-wave-equation",
+             "name": "Wavelength from the equation",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.fluids",
          "slug": "fluids",
          "fullSlug": "phy-fluids",
@@ -520,6 +547,38 @@
             {
              "id": "position-after-a-constant-force",
              "name": "Position reached under a constant vector force",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.com-collisions",
+         "slug": "com-collisions",
+         "fullSlug": "phy-com-collisions",
+         "name": "Centre of Mass, Momentum & Collisions",
+         "count": 3,
+         "subtopics": [
+          {
+           "id": "phy.com-collisions.centre-of-mass",
+           "slug": "centre-of-mass",
+           "name": "Locating and moving the centre of mass",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "centre-of-mass-of-point-masses",
+             "name": "Centre of mass of point masses in a plane",
+             "count": 1
+            },
+            {
+             "id": "motion-of-the-centre-of-mass-of-a-connected-system",
+             "name": "Motion of the centre of mass of a connected system",
+             "count": 1
+            },
+            {
+             "id": "path-of-the-centre-of-mass",
+             "name": "Shape of the path traced by the centre of mass",
              "count": 1
             }
            ]
@@ -773,6 +832,33 @@
             {
              "id": "internal-energy-and-gamma-relations",
              "name": "Internal energy, Cv and the gamma-f relation",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.thermal-properties",
+         "slug": "thermal-properties",
+         "fullSlug": "phy-thermal-properties",
+         "name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
+         "count": 2,
+         "subtopics": [
+          {
+           "id": "phy.thermal-properties.expansion-and-calorimetry",
+           "slug": "expansion-and-calorimetry",
+           "name": "Thermal expansion and calorimetry",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "successive-expansions-over-equal-temperature-steps",
+             "name": "Two successive expansions over equal temperature steps",
+             "count": 1
+            },
+            {
+             "id": "balancing-sensible-heat-against-latent-heat",
+             "name": "Balancing sensible heat against latent heat",
              "count": 1
             }
            ]
@@ -1281,6 +1367,33 @@
             {
              "id": "reactance-at-the-resonant-frequency",
              "name": "Reactance at the resonant frequency",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.magnetism-matter",
+         "slug": "magnetism-matter",
+         "fullSlug": "phy-magnetism-matter",
+         "name": "Magnetism & Matter",
+         "count": 2,
+         "subtopics": [
+          {
+           "id": "phy.magnetism-matter.materials-and-dipole-fields",
+           "slug": "materials-and-dipole-fields",
+           "name": "Magnetic materials and dipole fields",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "magnetic-intensity-inside-a-cored-solenoid",
+             "name": "Magnetic intensity inside a cored solenoid",
+             "count": 1
+            },
+            {
+             "id": "field-from-two-perpendicular-dipoles",
+             "name": "Field from two dipoles with perpendicular axes",
              "count": 1
             }
            ]
@@ -5017,10 +5130,10 @@
   }
  },
  "totals": {
-  "published": 660,
+  "published": 669,
   "held": 6,
-  "notTranscribed": 9,
-  "subtopics": 213,
-  "patterns": 522
+  "notTranscribed": 0,
+  "subtopics": 218,
+  "patterns": 532
  }
 }

@@ -915,22 +915,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.com-collisions",
    "chapter_name": "Centre of Mass, Momentum & Collisions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.com-collisions.centre-of-mass",
+   "pattern_id": "motion-of-the-centre-of-mass-of-a-connected-system",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two blocks of masses $2\\ \\mathrm{kg}$ and $1\\ \\mathrm{kg}$ respectively, are tied to the ends of a string which passes over a light frictionless pulley as shown in the figure below. The masses are held at rest at the same horizontal level and then released. The distance traversed by the centre of mass in $2\\ \\mathrm{s}$ is ________ m. (Take $g = 10\\ \\mathrm{m/s^2}$)",
+   "options": [
+    "3.33",
+    "3.12",
+    "2.22",
+    "1.42"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "2.22"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Step 1 - acceleration of each block.** For an Atwood machine with a light, frictionless pulley and an inextensible string, both blocks have the same magnitude of acceleration:\n\n$$a = \\frac{(m_1-m_2)g}{m_1+m_2} = \\frac{(2-1)(10)}{2+1} = \\frac{10}{3}\\ \\mathrm{m/s^2}$$\n\nThe $2\\ \\mathrm{kg}$ block accelerates **downward**, the $1\\ \\mathrm{kg}$ block **upward**.\n\n**Step 2 - acceleration of the centre of mass.** Take downward as positive:\n\n$$a_{cm} = \\frac{m_1a_1 + m_2a_2}{m_1+m_2} = \\frac{2(+a) + 1(-a)}{3} = \\frac{a}{3} = \\frac{10}{9}\\ \\mathrm{m/s^2}$$\n\ndirected downward. (The same answer follows from the external forces: the net external force on the system is $(m_1-m_2)g$ once the tensions and the pulley reaction are accounted for, and dividing by the total mass $3\\ \\mathrm{kg}$ gives $10/9$.)\n\n**Step 3 - distance in 2 s.** The system starts from rest, so\n\n$$s = \\frac{1}{2}a_{cm}t^2 = \\frac{1}{2}\\left(\\frac{10}{9}\\right)(2)^2 = \\frac{20}{9} = 2.22\\ \\mathrm{m}$$\n\nSo the centre of mass drops $2.22\\ \\mathrm{m}$ - the third option.\n\n*Sanity check:* each block itself moves $\\tfrac12\\left(\\tfrac{10}{3}\\right)(4) = 6.67\\ \\mathrm{m}$, one down and one up. The centre of mass moves only a third as far, and downward, because the heavier block is the one descending.",
+   "svg": "<svg viewBox=\"0 0 260 235\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"130\" cy=\"72\" r=\"3\" fill=\"currentColor\"/><path d=\"M 40 30 L 222 30\"/><path d=\"M 44 30 L 36 22 M 58 30 L 50 22 M 72 30 L 64 22 M 86 30 L 78 22 M 100 30 L 92 22 M 114 30 L 106 22 M 128 30 L 120 22 M 142 30 L 134 22 M 156 30 L 148 22 M 170 30 L 162 22 M 184 30 L 176 22 M 198 30 L 190 22 M 212 30 L 204 22\"/><path d=\"M 130 30 L 130 72\"/><path d=\"M 102 72 A 28 28 0 1 0 158 72 A 28 28 0 1 0 102 72\"/><path d=\"M 118 72 A 12 12 0 1 0 142 72 A 12 12 0 1 0 118 72\"/><path d=\"M 102 72 L 102 180\"/><path d=\"M 158 72 L 158 180\"/><path d=\"M 88 180 L 116 180 L 116 206 L 88 206 Z\"/><path d=\"M 145 180 L 171 180 L 171 204 L 145 204 Z\"/><text x=\"102\" y=\"226\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 kg</text><text x=\"158\" y=\"226\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">1 kg</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s2-q29",

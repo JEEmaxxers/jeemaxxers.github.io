@@ -1051,22 +1051,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.com-collisions",
    "chapter_name": "Centre of Mass, Momentum & Collisions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.com-collisions.centre-of-mass",
+   "pattern_id": "path-of-the-centre-of-mass",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two identical bodies A and B of equal masses have initial velocities $\\vec v_1 = 4\\hat i\\ \\mathrm{m/s}$ and $\\vec v_2 = 4\\hat j\\ \\mathrm{m/s}$ respectively. The body A has acceleration $\\vec a_1 = 6\\hat i + 6\\hat j\\ \\mathrm{m/s^2}$ while the acceleration of the other body B is zero. The centre of mass of the two bodies moves in ________ path.",
+   "options": [
+    "circular",
+    "parabolic",
+    "straight line",
+    "elliptical"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "straight line"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Let each mass be $m$, so the total is $2m$.\n\n**Initial velocity of the centre of mass.**\n\n$$\\vec v_{cm} = \\frac{m\\vec v_1 + m\\vec v_2}{2m} = \\frac{4\\hat i + 4\\hat j}{2} = 2\\hat i + 2\\hat j\\ \\mathrm{m/s}$$\n\n**Acceleration of the centre of mass.**\n\n$$\\vec a_{cm} = \\frac{m\\vec a_1 + m\\vec a_2}{2m} = \\frac{\\left(6\\hat i + 6\\hat j\\right) + \\vec 0}{2} = 3\\hat i + 3\\hat j\\ \\mathrm{m/s^2}$$\n\n**Compare the two.** Both vectors point along $\\hat i + \\hat j$:\n\n$$\\vec v_{cm} = 2\\left(\\hat i+\\hat j\\right), \\qquad \\vec a_{cm} = 3\\left(\\hat i+\\hat j\\right)$$\n\nThe acceleration is **parallel** to the initial velocity, so it can only speed the centre of mass up - it can never turn it. The motion is therefore uniformly accelerated along the fixed direction $\\hat i + \\hat j$: a **straight line** at $45^\\circ$ to both axes.\n\nThe answer is the third option.\n\n*The contrast to keep in mind:* had $\\vec a_{cm}$ been constant but **not** parallel to $\\vec v_{cm}$ - as in projectile motion, where gravity is perpendicular to the initial horizontal velocity - the path would have been a parabola. A circular or elliptical path would need an acceleration that keeps changing direction, which a constant $\\vec a_{cm}$ cannot do.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-06-s2-q33",
