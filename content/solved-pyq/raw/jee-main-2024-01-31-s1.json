@@ -1391,22 +1391,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "number-of-turns-from-the-induced-emf",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A coil is placed perpendicular to a magnetic field of 5000 T. When the field is changed to 3000 T in 2 s, an induced emf of 22 V is produced in the coil. If the diameter of the coil is 0.02 m, then the number of turns in the coil is:",
+   "options": [
+    "7",
+    "140",
+    "35",
+    "70"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "70"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write Faraday's law for $N$ turns.** With the coil perpendicular to the field, the flux through each turn is $BA$, and\n\n$$\\varepsilon=N A\\left|\\frac{\\Delta B}{\\Delta t}\\right|\\ \\Longrightarrow\\ N=\\frac{\\varepsilon}{A\\left|\\Delta B/\\Delta t\\right|}.$$\n\n**Compute the rate of change of the field.** Note it is the **change**, 2000 T, not the initial 5000 T:\n\n$$\\left|\\frac{\\Delta B}{\\Delta t}\\right|=\\frac{5000-3000}{2}=1000\\ \\text{T s}^{-1}.$$\n\n**Compute the area — halving the diameter first.**\n\n$$r=\\frac{0.02}{2}=0.01\\ \\text{m},\\qquad A=\\pi r^{2}=\\frac{22}{7}\\left(10^{-2}\\right)^{2}=\\frac{22}{7}\\times10^{-4}\\ \\text{m}^{2}.$$\n\nUsing $\\pi=22/7$ is clearly intended: the emf is 22 V, and the 22s will cancel.\n\n**Substitute.**\n\n$$N=\\frac{22}{\\left(\\frac{22}{7}\\times10^{-4}\\right)(1000)}=\\frac{22\\times7}{22\\times10^{-4}\\times10^{3}}=\\frac{7}{10^{-1}}=70$$\n\n**Answer: 70, option (4).**\n\n**The two slips the options are built around.** Forgetting to halve the diameter makes the area four times too big and $N$ four times too small — giving $17.5$, which is not offered, but *using the diameter as the radius while also mishandling a factor of two* lands on **35**, option (3). Taking $\\Delta B$ as 5000 rather than 2000 gives $N=28$. And **140** is simply twice the answer, the result of a stray factor of two anywhere in the chain. Option (1), 7, drops a power of ten.\n\n**A note on the physics.** A field of 5000 T is far beyond anything achievable — the strongest sustained laboratory fields are around 45 T — so this is a numerical exercise rather than a description of a real experiment. The method is unaffected: Faraday's law has no upper limit built into it.\n\n**A check by reassembling the pieces.** With $N=70$: the flux per turn changes by $\\left(\\frac{22}{7}\\times10^{-4}\\right)(2000)=0.6286$ Wb over 2 s, giving $0.3143$ V per turn, and $70\\times0.3143=22.0$ V. ✓",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q44",
@@ -1856,11 +1861,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.inductance-and-mutual-inductance",
+   "pattern_id": "mutual-inductance-of-nested-loops",
    "format": "numerical",
-   "question": "",
+   "question": "A small square loop of wire of side $l$ is placed inside a large square loop of wire of side $L$ ($L=l^{2}$). The loops are coplanar and their centres coincide. The value of the mutual inductance of the system is $\\sqrt{x}\\times10^{-7}$ H, where $x=$ ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1868,10 +1873,10 @@
     "text": "128"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Drive the large loop, read the flux through the small one.** Mutual inductance is symmetric, so either direction gives the same $M$ — but only one direction is calculable. Driving the large loop lets us treat its field as **uniform** across the much smaller inner loop, which is what makes the flux a simple product.\n\n**Field at the centre of a square loop of side $L$.** Each side is a straight segment of length $L$ at perpendicular distance $L/2$ from the centre, subtending $45^\\circ$ on each side. For a finite wire,\n\n$$B_{\\text{side}}=\\frac{\\mu_0 I}{4\\pi d}\\left(\\sin\\theta_1+\\sin\\theta_2\\right)=\\frac{\\mu_0 I}{4\\pi (L/2)}\\left(2\\sin45^\\circ\\right)=\\frac{\\sqrt2\\,\\mu_0 I}{2\\pi L}.$$\n\nAll four sides give fields in the same direction at the centre, so\n\n$$B=4B_{\\text{side}}=\\frac{2\\sqrt2\\,\\mu_0 I}{\\pi L}.$$\n\n**Flux through the inner loop and hence $M$.**\n\n$$\\phi=B\\,l^{2}=\\frac{2\\sqrt2\\,\\mu_0 I\\,l^{2}}{\\pi L}\\ \\Longrightarrow\\ M=\\frac{\\phi}{I}=\\frac{2\\sqrt2\\,\\mu_0\\,l^{2}}{\\pi L}.$$\n\n**Use the relation the question supplies.** With $L=l^{2}$, the two lengths cancel completely:\n\n$$M=\\frac{2\\sqrt2\\,\\mu_0\\,l^{2}}{\\pi\\,l^{2}}=\\frac{2\\sqrt2\\,\\mu_0}{\\pi}.$$\n\n**Put in $\\mu_0=4\\pi\\times10^{-7}$.**\n\n$$M=\\frac{2\\sqrt2\\left(4\\pi\\times10^{-7}\\right)}{\\pi}=8\\sqrt2\\times10^{-7}\\ \\text{H}$$\n\n**Match the requested form.**\n\n$$\\sqrt x\\times10^{-7}=8\\sqrt2\\times10^{-7}\\ \\Longrightarrow\\ \\sqrt x=8\\sqrt2\\ \\Longrightarrow\\ x=64\\times2=128$$\n\n**Answer: 128**\n\n**On the condition $L=l^{2}$.** It is dimensionally odd — a length set equal to the square of a length — and is there purely so that the answer comes out as a pure number rather than depending on the loop sizes. Treat it as a numerical instruction: substitute it and move on.\n\n**Why the small loop must be the one receiving the flux.** Computing the field of the *small* loop and integrating it over the large one would be a genuinely hard integral, since that field varies enormously across the outer loop. The symmetry of $M$ turns an intractable calculation into a one-line product, and recognising that is most of the work in any mutual-inductance question.\n\n**Keeping the $\\sqrt2$ straight.** Two factors of $\\sqrt2$ nearly collide here: $\\sin45^\\circ=1/\\sqrt2$ from the geometry of each side, and the final $8\\sqrt2$. Squaring at the end, $x=(8\\sqrt2)^2=128$, is where a dropped root would show up as 64 or 256.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q59",

@@ -3190,6 +3190,16 @@
    "id": "maximum-emf-from-a-sinusoidal-field",
    "name": "Maximum emf from a sinusoidal field at an angle",
    "approach_note": "The flux is $BA\\cos\\theta$ with $\\theta$ the angle between the **normal** and the field, so the $\\cos\\theta$ is a constant factor. Differentiating a $\\sin(\\omega t)$ brings down $\\omega$, and the peak emf is $B_0 A \\omega \\cos\\theta$."
+  },
+  {
+   "id": "induced-current-from-a-flux-polynomial",
+   "name": "Induced current when the flux is given as a function of time",
+   "approach_note": "When $\\phi(t)$ is handed to you directly, the area and the field never need separating: differentiate the polynomial, substitute the instant, and the magnitude of the emf is $\\left|d\\phi/dt\\right|$, with $I=\\varepsilon/R$. The constant term in $\\phi$ is irrelevant — only the rate of change matters — so a large flux can give a small emf and vice versa."
+  },
+  {
+   "id": "number-of-turns-from-the-induced-emf",
+   "name": "Number of turns from the induced emf",
+   "approach_note": "Rearrange $\\varepsilon=N A\\,\\dfrac{\\Delta B}{\\Delta t}$ for $N$, and take the two conversions deliberately: a **diameter** must be halved before squaring, and $\\Delta B$ is the *change* in the field, not its initial value. When the data has a 22 in it, $\\pi=22/7$ is almost certainly intended and makes the arithmetic exact."
   }
  ],
  "phy.emi.inductance-and-mutual-inductance": [
@@ -3202,6 +3212,11 @@
    "id": "emf-of-a-solenoid-from-its-self-inductance",
    "name": "Solenoid emf from its self-inductance",
    "approach_note": "Compute $L = \\mu_0 n^2 A \\ell$ with $n$ as turns **per metre**, then $\\varepsilon = L\\,\\dfrac{\\Delta I}{\\Delta t}$. Converting 10 turns/cm to 1000 turns/m before squaring is where this question is won or lost."
+  },
+  {
+   "id": "average-emf-when-current-is-switched-off",
+   "name": "Average emf when a current is switched off",
+   "approach_note": "Two steps that are easy to run together. First get the **steady current** the circuit was carrying, from Ohm's law with the resistance — the inductance plays no part once the current is steady. Then $\\varepsilon_{\\text{avg}}=L\\,\\dfrac{\\Delta I}{\\Delta t}$ over the switching interval. A very short interval is what makes the induced emf far larger than the supply voltage, which is the point such questions make."
   }
  ],
  "phy.emi.magnetic-energy-and-lr-circuits": [

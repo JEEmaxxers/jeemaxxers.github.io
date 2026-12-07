@@ -1346,22 +1346,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "induced-current-from-a-flux-polynomial",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The magnetic flux through a coil perpendicular to its plane is varying according to the relation $\\phi=\\left(5t^{3}+4t^{2}+2t-5\\right)$ Weber. If the resistance of the coil is 5 ohm, then the induced current through the coil at $t=2$ s will be,",
+   "options": [
+    "15.6 A",
+    "16.6 A",
+    "17.6 A",
+    "18.6 A"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "15.6 A"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Faraday's law needs a rate, not a value.** The induced emf is\n\n$$\\varepsilon=-\\frac{d\\phi}{dt},$$\n\nand since only the magnitude is asked for, the minus sign — which carries Lenz's law, the direction of opposition — can be set aside.\n\n**Differentiate the given flux.**\n\n$$\\phi=5t^{3}+4t^{2}+2t-5\\ \\Longrightarrow\\ \\frac{d\\phi}{dt}=15t^{2}+8t+2$$\n\nThe constant $-5$ Wb vanishes on differentiating. A steady flux, however large, induces nothing.\n\n**Evaluate at $t=2$ s.**\n\n$$\\left.\\frac{d\\phi}{dt}\\right|_{t=2}=15(4)+8(2)+2=60+16+2=78\\ \\text{Wb s}^{-1}$$\n\nso $\\varepsilon=78$ V.\n\n**Apply Ohm's law to the coil.**\n\n$$I=\\frac{\\varepsilon}{R}=\\frac{78}{5}=15.6\\ \\text{A}$$\n\n**Answer: 15.6 A, option (1).**\n\n**Why no area appears.** Usually one computes $\\varepsilon=A\\,dB/dt$, but here the **flux itself** is given, so the area is already folded into the numbers. The phrase \"perpendicular to its plane\" simply confirms that the quoted $\\phi$ is the full flux, with no $\\cos\\theta$ factor to insert.\n\n**A check on the options.** The four choices are 15.6, 16.6, 17.6 and 18.6 — one apart, so they correspond to emfs of 78, 83, 88 and 93 V. They are built to catch arithmetic slips in $15t^2+8t+2$ rather than conceptual errors; evaluating the three terms separately, $60+16+2$, is the safest route.\n\n**What happens just after $t=2$.** The derivative $15t^2+8t+2$ is increasing, so the current keeps rising — this is not a steady state. The value 15.6 A is the instantaneous current at that one moment, which is all Faraday's law in differential form ever gives.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q43",
@@ -1748,11 +1753,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.emi",
    "chapter_name": "Electromagnetic Induction",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.emi.inductance-and-mutual-inductance",
+   "pattern_id": "average-emf-when-current-is-switched-off",
    "format": "numerical",
-   "question": "",
+   "question": "A 10 $\\Omega$, 20 mH coil carrying constant current is connected to a battery of 20 V through a switch. Now after switch is opened current becomes zero in 100 $\\mu$s. The average e.m.f. induced in the coil is ______ V.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1760,10 +1765,10 @@
     "text": "400"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the steady current before the switch opens.** \"Carrying constant current\" means the transient is over, so $dI/dt=0$ and the inductor contributes no voltage at all. Only the resistance limits the current:\n\n$$I_0=\\frac{V}{R}=\\frac{20}{10}=2\\ \\text{A}.$$\n\nThe 20 mH plays no part in this step — a point worth being explicit about, since the inductance is given before it is needed.\n\n**Apply the self-induction formula over the switching interval.**\n\n$$\\left|\\varepsilon_{\\text{avg}}\\right|=L\\left|\\frac{\\Delta I}{\\Delta t}\\right|=L\\,\\frac{I_0-0}{\\Delta t}$$\n\n**Substitute, converting both prefixes.**\n\n$$L=20\\ \\text{mH}=20\\times10^{-3}\\ \\text{H},\\qquad \\Delta t=100\\ \\mu\\text{s}=100\\times10^{-6}\\ \\text{s}$$\n\n$$\\left|\\varepsilon_{\\text{avg}}\\right|=\\frac{\\left(20\\times10^{-3}\\right)(2)}{100\\times10^{-6}}=\\frac{4\\times10^{-2}}{10^{-4}}=400\\ \\text{V}$$\n\n**Answer: 400 V**\n\n**Why the answer is twenty times the battery voltage.** The energy stored in the field, $\\tfrac12LI_0^{2}=\\tfrac12(0.02)(4)=0.04$ J, has to be released in only 100 microseconds. A short $\\Delta t$ in the denominator is what makes $\\varepsilon$ large, and there is no upper limit in principle — this is exactly why opening a switch on an inductive load produces a spark across the contacts, and why real circuits put a flyback diode across the coil.\n\n**On the word \"average\".** The real current does not fall linearly, so the instantaneous emf varies through the 100 $\\mu$s. The **average** emf depends only on the total change in current and the total time, by the mean-value theorem — which is why no detail of the decay shape is needed, or given.\n\n**The slip that gives 0.4 or 40000.** Both prefixes must be converted: milli is $10^{-3}$ and micro is $10^{-6}$, so they do not cancel. Writing the arithmetic as $\\dfrac{4\\times10^{-2}}{1\\times10^{-4}}$ keeps the three powers of ten visible.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q56",

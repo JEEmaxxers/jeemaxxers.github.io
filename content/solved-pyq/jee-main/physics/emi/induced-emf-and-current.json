@@ -36,16 +36,30 @@
    "name": "Maximum emf from a sinusoidal field at an angle",
    "approach_note": "The flux is $BA\\cos\\theta$ with $\\theta$ the angle between the **normal** and the field, so the $\\cos\\theta$ is a constant factor. Differentiating a $\\sin(\\omega t)$ brings down $\\omega$, and the peak emf is $B_0 A \\omega \\cos\\theta$.",
    "count": 1
+  },
+  {
+   "id": "induced-current-from-a-flux-polynomial",
+   "name": "Induced current when the flux is given as a function of time",
+   "approach_note": "When $\\phi(t)$ is handed to you directly, the area and the field never need separating: differentiate the polynomial, substitute the instant, and the magnitude of the emf is $\\left|d\\phi/dt\\right|$, with $I=\\varepsilon/R$. The constant term in $\\phi$ is irrelevant — only the rate of change matters — so a large flux can give a small emf and vice versa.",
+   "count": 1
+  },
+  {
+   "id": "number-of-turns-from-the-induced-emf",
+   "name": "Number of turns from the induced emf",
+   "approach_note": "Rearrange $\\varepsilon=N A\\,\\dfrac{\\Delta B}{\\Delta t}$ for $N$, and take the two conversions deliberately: a **diameter** must be halved before squaring, and $\\Delta B$ is the *change* in the field, not its initial value. When the data has a 22 in it, $\\pi=22/7$ is almost certainly intended and makes the arithmetic exact.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q38",
@@ -170,6 +184,72 @@
    },
    "answer_source": "official",
    "solution": "**Flux through the loop.** With $A = (0.02)^2 = 4\\times10^{-4}\\ \\mathrm{m^2}$ and the normal at $60^\\circ$ to the field,\n$$\\Phi = BA\\cos 60^\\circ = 0.4\\sin(300t) \\times 4\\times10^{-4} \\times \\tfrac12.$$\nThe $\\cos 60^\\circ$ is a fixed geometric factor — the loop does not rotate.\n\n**Differentiate.**\n$$\\varepsilon = -\\frac{d\\Phi}{dt} = -0.4(300)\\cos(300t) \\times 4\\times10^{-4} \\times \\tfrac12.$$\n\n**Peak value.** Taking $|\\cos(300t)| = 1$:\n$$\\varepsilon_{\\max} = 0.4 \\times 300 \\times 4\\times10^{-4} \\times 0.5 = 120 \\times 4\\times10^{-4} \\times 0.5 = 0.024\\ \\mathrm{V} = 24\\ \\mathrm{mV}.$$\n\n**Answer: option 4.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q43",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "number-of-turns-from-the-induced-emf",
+   "format": "single",
+   "question": "A coil is placed perpendicular to a magnetic field of 5000 T. When the field is changed to 3000 T in 2 s, an induced emf of 22 V is produced in the coil. If the diameter of the coil is 0.02 m, then the number of turns in the coil is:",
+   "options": [
+    "7",
+    "140",
+    "35",
+    "70"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "70"
+   },
+   "answer_source": "official",
+   "solution": "**Write Faraday's law for $N$ turns.** With the coil perpendicular to the field, the flux through each turn is $BA$, and\n\n$$\\varepsilon=N A\\left|\\frac{\\Delta B}{\\Delta t}\\right|\\ \\Longrightarrow\\ N=\\frac{\\varepsilon}{A\\left|\\Delta B/\\Delta t\\right|}.$$\n\n**Compute the rate of change of the field.** Note it is the **change**, 2000 T, not the initial 5000 T:\n\n$$\\left|\\frac{\\Delta B}{\\Delta t}\\right|=\\frac{5000-3000}{2}=1000\\ \\text{T s}^{-1}.$$\n\n**Compute the area — halving the diameter first.**\n\n$$r=\\frac{0.02}{2}=0.01\\ \\text{m},\\qquad A=\\pi r^{2}=\\frac{22}{7}\\left(10^{-2}\\right)^{2}=\\frac{22}{7}\\times10^{-4}\\ \\text{m}^{2}.$$\n\nUsing $\\pi=22/7$ is clearly intended: the emf is 22 V, and the 22s will cancel.\n\n**Substitute.**\n\n$$N=\\frac{22}{\\left(\\frac{22}{7}\\times10^{-4}\\right)(1000)}=\\frac{22\\times7}{22\\times10^{-4}\\times10^{3}}=\\frac{7}{10^{-1}}=70$$\n\n**Answer: 70, option (4).**\n\n**The two slips the options are built around.** Forgetting to halve the diameter makes the area four times too big and $N$ four times too small — giving $17.5$, which is not offered, but *using the diameter as the radius while also mishandling a factor of two* lands on **35**, option (3). Taking $\\Delta B$ as 5000 rather than 2000 gives $N=28$. And **140** is simply twice the answer, the result of a stray factor of two anywhere in the chain. Option (1), 7, drops a power of ten.\n\n**A note on the physics.** A field of 5000 T is far beyond anything achievable — the strongest sustained laboratory fields are around 45 T — so this is a numerical exercise rather than a description of a real experiment. The method is unaffected: Faraday's law has no upper limit built into it.\n\n**A check by reassembling the pieces.** With $N=70$: the flux per turn changes by $\\left(\\frac{22}{7}\\times10^{-4}\\right)(2000)=0.6286$ Wb over 2 s, giving $0.3143$ V per turn, and $70\\times0.3143=22.0$ V. ✓",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q42",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 42,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.induced-emf-and-current",
+   "pattern_id": "induced-current-from-a-flux-polynomial",
+   "format": "single",
+   "question": "The magnetic flux through a coil perpendicular to its plane is varying according to the relation $\\phi=\\left(5t^{3}+4t^{2}+2t-5\\right)$ Weber. If the resistance of the coil is 5 ohm, then the induced current through the coil at $t=2$ s will be,",
+   "options": [
+    "15.6 A",
+    "16.6 A",
+    "17.6 A",
+    "18.6 A"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "15.6 A"
+   },
+   "answer_source": "official",
+   "solution": "**Faraday's law needs a rate, not a value.** The induced emf is\n\n$$\\varepsilon=-\\frac{d\\phi}{dt},$$\n\nand since only the magnitude is asked for, the minus sign — which carries Lenz's law, the direction of opposition — can be set aside.\n\n**Differentiate the given flux.**\n\n$$\\phi=5t^{3}+4t^{2}+2t-5\\ \\Longrightarrow\\ \\frac{d\\phi}{dt}=15t^{2}+8t+2$$\n\nThe constant $-5$ Wb vanishes on differentiating. A steady flux, however large, induces nothing.\n\n**Evaluate at $t=2$ s.**\n\n$$\\left.\\frac{d\\phi}{dt}\\right|_{t=2}=15(4)+8(2)+2=60+16+2=78\\ \\text{Wb s}^{-1}$$\n\nso $\\varepsilon=78$ V.\n\n**Apply Ohm's law to the coil.**\n\n$$I=\\frac{\\varepsilon}{R}=\\frac{78}{5}=15.6\\ \\text{A}$$\n\n**Answer: 15.6 A, option (1).**\n\n**Why no area appears.** Usually one computes $\\varepsilon=A\\,dB/dt$, but here the **flux itself** is given, so the area is already folded into the numbers. The phrase \"perpendicular to its plane\" simply confirms that the quoted $\\phi$ is the full flux, with no $\\cos\\theta$ factor to insert.\n\n**A check on the options.** The four choices are 15.6, 16.6, 17.6 and 18.6 — one apart, so they correspond to emfs of 78, 83, 88 and 93 V. They are built to catch arithmetic slips in $15t^2+8t+2$ rather than conceptual errors; evaluating the three terms separately, $60+16+2$, is the safest route.\n\n**What happens just after $t=2$.** The derivative $15t^2+8t+2$ is increasing, so the current keeps rising — this is not a steady state. The value 15.6 A is the instantaneous current at that one moment, which is all Faraday's law in differential form ever gives.",
    "svg": null,
    "status": "published",
    "notes": ""

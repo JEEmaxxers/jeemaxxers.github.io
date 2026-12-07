@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **274** |
+| **Published so far** | **278** |
 | Held (not published) | 17 |
-| Not yet transcribed | 54 |
+| Not yet transcribed | 50 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 86 | 104 | 274 |
-| Subtopics used | 53 | 53 | 55 | 161 |
-| Patterns used | 79 | 80 | 94 | 253 |
+| Published questions | 88 | 86 | 104 | 278 |
+| Subtopics used | 55 | 53 | 55 | 163 |
+| Patterns used | 83 | 80 | 94 | 257 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-943 published, 23 held, 54 still to transcribe, of 1020 questions in the two
+947 published, 23 held, 50 still to transcribe, of 1020 questions in the two
 batches. Built site: 652 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -206,6 +206,7 @@ batches. Built site: 652 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Chemical Kinetics | 4 | 4 | 4 |
 | Mathematics | Permutations & Combinations | 3 | 2 | 3 |
 | Mathematics | Inverse Trigonometric Functions | 4 | 2 | 4 |
+| Physics | Electromagnetic Induction | 4 | 2 | 4 |
 
 ---
 

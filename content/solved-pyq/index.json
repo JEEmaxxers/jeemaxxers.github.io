@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 943,
+   "count": 947,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 306,
+     "count": 310,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1428,13 +1428,13 @@
          "slug": "emi",
          "fullSlug": "phy-emi",
          "name": "Electromagnetic Induction",
-         "count": 9,
+         "count": 13,
          "subtopics": [
           {
            "id": "phy.emi.induced-emf-and-current",
            "slug": "induced-emf-and-current",
            "name": "Induced emf and induced current",
-           "count": 4,
+           "count": 6,
            "patterns": [
             {
              "id": "power-dissipated-when-the-coil-is-rescaled",
@@ -1454,6 +1454,39 @@
             {
              "id": "maximum-emf-from-a-sinusoidal-field",
              "name": "Maximum emf from a sinusoidal field at an angle",
+             "count": 1
+            },
+            {
+             "id": "induced-current-from-a-flux-polynomial",
+             "name": "Induced current when the flux is given as a function of time",
+             "count": 1
+            },
+            {
+             "id": "number-of-turns-from-the-induced-emf",
+             "name": "Number of turns from the induced emf",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.emi.inductance-and-mutual-inductance",
+           "slug": "inductance-and-mutual-inductance",
+           "name": "Self and mutual inductance",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "mutual-inductance-of-nested-loops",
+             "name": "Mutual inductance of a small loop inside a large one",
+             "count": 2
+            },
+            {
+             "id": "emf-of-a-solenoid-from-its-self-inductance",
+             "name": "Solenoid emf from its self-inductance",
+             "count": 1
+            },
+            {
+             "id": "average-emf-when-current-is-switched-off",
+             "name": "Average emf when a current is switched off",
              "count": 1
             }
            ]
@@ -1477,24 +1510,6 @@
             {
              "id": "inductor-voltage-during-lr-growth",
              "name": "Inductor voltage at a given current during LR growth",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.emi.inductance-and-mutual-inductance",
-           "slug": "inductance-and-mutual-inductance",
-           "name": "Self and mutual inductance",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "mutual-inductance-of-nested-loops",
-             "name": "Mutual inductance of a small loop inside a large one",
-             "count": 1
-            },
-            {
-             "id": "emf-of-a-solenoid-from-its-self-inductance",
-             "name": "Solenoid emf from its self-inductance",
              "count": 1
             }
            ]
@@ -6391,10 +6406,10 @@
   }
  },
  "totals": {
-  "published": 943,
+  "published": 947,
   "held": 23,
-  "notTranscribed": 54,
+  "notTranscribed": 50,
   "subtopics": 253,
-  "patterns": 735
+  "patterns": 738
  }
 }

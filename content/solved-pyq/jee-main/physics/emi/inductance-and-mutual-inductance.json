@@ -17,22 +17,31 @@
    "id": "mutual-inductance-of-nested-loops",
    "name": "Mutual inductance of a small loop inside a large one",
    "approach_note": "Always drive the **large** loop and compute the flux through the **small** one — because $L \\gg R$, the field is essentially uniform over the small loop and the flux is just $B \\times \\pi R^2$. Mutual inductance is symmetric, so this gives the same $M$ as the impossible other direction.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "emf-of-a-solenoid-from-its-self-inductance",
    "name": "Solenoid emf from its self-inductance",
    "approach_note": "Compute $L = \\mu_0 n^2 A \\ell$ with $n$ as turns **per metre**, then $\\varepsilon = L\\,\\dfrac{\\Delta I}{\\Delta t}$. Converting 10 turns/cm to 1000 turns/m before squaring is where this question is won or lost.",
    "count": 1
+  },
+  {
+   "id": "average-emf-when-current-is-switched-off",
+   "name": "Average emf when a current is switched off",
+   "approach_note": "Two steps that are easy to run together. First get the **steady current** the circuit was carrying, from Ohm's law with the resistance — the inductance plays no part once the current is steady. Then $\\varepsilon_{\\text{avg}}=L\\,\\dfrac{\\Delta I}{\\Delta t}$ over the switching interval. A very short interval is what makes the induced emf far larger than the supply voltage, which is the point such questions make.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q43",
@@ -96,6 +105,62 @@
    },
    "answer_source": "official",
    "solution": "**Convert everything to SI.**\n$$\\ell = 0.3\\ \\mathrm{m}, \\qquad n = 10\\ \\text{turns/cm} = 1000\\ \\text{turns/m}, \\qquad A = 5\\times10^{-4}\\ \\mathrm{m^2}.$$\n\n**Self-inductance.**\n$$L = \\mu_0 n^2 A \\ell = \\left(4\\pi\\times10^{-7}\\right)\\left(10^{6}\\right)\\left(5\\times10^{-4}\\right)(0.3)$$\n$$= 4\\pi\\times10^{-7} \\times 10^{6} \\times 1.5\\times10^{-4} = 6\\pi \\times 10^{-5}\\ \\mathrm{H}.$$\n\n**Rate of change of current.**\n$$\\frac{\\Delta I}{\\Delta t} = \\frac{4 - 2}{3.14} = \\frac{2}{\\pi}\\ \\mathrm{A/s}.$$\n\n**Induced emf.** The $\\pi$ cancels — which is why 3.14 s was chosen:\n$$\\varepsilon = L\\,\\frac{\\Delta I}{\\Delta t} = 6\\pi\\times10^{-5} \\times \\frac{2}{\\pi} = 12\\times10^{-5}\\ \\mathrm{V}.$$\n\n$$\\alpha = 12.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q58",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 58,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.inductance-and-mutual-inductance",
+   "pattern_id": "mutual-inductance-of-nested-loops",
+   "format": "numerical",
+   "question": "A small square loop of wire of side $l$ is placed inside a large square loop of wire of side $L$ ($L=l^{2}$). The loops are coplanar and their centres coincide. The value of the mutual inductance of the system is $\\sqrt{x}\\times10^{-7}$ H, where $x=$ ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 128,
+    "text": "128"
+   },
+   "answer_source": "official",
+   "solution": "**Drive the large loop, read the flux through the small one.** Mutual inductance is symmetric, so either direction gives the same $M$ — but only one direction is calculable. Driving the large loop lets us treat its field as **uniform** across the much smaller inner loop, which is what makes the flux a simple product.\n\n**Field at the centre of a square loop of side $L$.** Each side is a straight segment of length $L$ at perpendicular distance $L/2$ from the centre, subtending $45^\\circ$ on each side. For a finite wire,\n\n$$B_{\\text{side}}=\\frac{\\mu_0 I}{4\\pi d}\\left(\\sin\\theta_1+\\sin\\theta_2\\right)=\\frac{\\mu_0 I}{4\\pi (L/2)}\\left(2\\sin45^\\circ\\right)=\\frac{\\sqrt2\\,\\mu_0 I}{2\\pi L}.$$\n\nAll four sides give fields in the same direction at the centre, so\n\n$$B=4B_{\\text{side}}=\\frac{2\\sqrt2\\,\\mu_0 I}{\\pi L}.$$\n\n**Flux through the inner loop and hence $M$.**\n\n$$\\phi=B\\,l^{2}=\\frac{2\\sqrt2\\,\\mu_0 I\\,l^{2}}{\\pi L}\\ \\Longrightarrow\\ M=\\frac{\\phi}{I}=\\frac{2\\sqrt2\\,\\mu_0\\,l^{2}}{\\pi L}.$$\n\n**Use the relation the question supplies.** With $L=l^{2}$, the two lengths cancel completely:\n\n$$M=\\frac{2\\sqrt2\\,\\mu_0\\,l^{2}}{\\pi\\,l^{2}}=\\frac{2\\sqrt2\\,\\mu_0}{\\pi}.$$\n\n**Put in $\\mu_0=4\\pi\\times10^{-7}$.**\n\n$$M=\\frac{2\\sqrt2\\left(4\\pi\\times10^{-7}\\right)}{\\pi}=8\\sqrt2\\times10^{-7}\\ \\text{H}$$\n\n**Match the requested form.**\n\n$$\\sqrt x\\times10^{-7}=8\\sqrt2\\times10^{-7}\\ \\Longrightarrow\\ \\sqrt x=8\\sqrt2\\ \\Longrightarrow\\ x=64\\times2=128$$\n\n**Answer: 128**\n\n**On the condition $L=l^{2}$.** It is dimensionally odd — a length set equal to the square of a length — and is there purely so that the answer comes out as a pure number rather than depending on the loop sizes. Treat it as a numerical instruction: substitute it and move on.\n\n**Why the small loop must be the one receiving the flux.** Computing the field of the *small* loop and integrating it over the large one would be a genuinely hard integral, since that field varies enormously across the outer loop. The symmetry of $M$ turns an intractable calculation into a one-line product, and recognising that is most of the work in any mutual-inductance question.\n\n**Keeping the $\\sqrt2$ straight.** Two factors of $\\sqrt2$ nearly collide here: $\\sin45^\\circ=1/\\sqrt2$ from the geometry of each side, and the final $8\\sqrt2$. Squaring at the end, $x=(8\\sqrt2)^2=128$, is where a dropped root would show up as 64 or 256.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q55",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 55,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.emi",
+   "chapter_name": "Electromagnetic Induction",
+   "subtopic": "phy.emi.inductance-and-mutual-inductance",
+   "pattern_id": "average-emf-when-current-is-switched-off",
+   "format": "numerical",
+   "question": "A 10 $\\Omega$, 20 mH coil carrying constant current is connected to a battery of 20 V through a switch. Now after switch is opened current becomes zero in 100 $\\mu$s. The average e.m.f. induced in the coil is ______ V.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 400,
+    "text": "400"
+   },
+   "answer_source": "official",
+   "solution": "**Find the steady current before the switch opens.** \"Carrying constant current\" means the transient is over, so $dI/dt=0$ and the inductor contributes no voltage at all. Only the resistance limits the current:\n\n$$I_0=\\frac{V}{R}=\\frac{20}{10}=2\\ \\text{A}.$$\n\nThe 20 mH plays no part in this step — a point worth being explicit about, since the inductance is given before it is needed.\n\n**Apply the self-induction formula over the switching interval.**\n\n$$\\left|\\varepsilon_{\\text{avg}}\\right|=L\\left|\\frac{\\Delta I}{\\Delta t}\\right|=L\\,\\frac{I_0-0}{\\Delta t}$$\n\n**Substitute, converting both prefixes.**\n\n$$L=20\\ \\text{mH}=20\\times10^{-3}\\ \\text{H},\\qquad \\Delta t=100\\ \\mu\\text{s}=100\\times10^{-6}\\ \\text{s}$$\n\n$$\\left|\\varepsilon_{\\text{avg}}\\right|=\\frac{\\left(20\\times10^{-3}\\right)(2)}{100\\times10^{-6}}=\\frac{4\\times10^{-2}}{10^{-4}}=400\\ \\text{V}$$\n\n**Answer: 400 V**\n\n**Why the answer is twenty times the battery voltage.** The energy stored in the field, $\\tfrac12LI_0^{2}=\\tfrac12(0.02)(4)=0.04$ J, has to be released in only 100 microseconds. A short $\\Delta t$ in the denominator is what makes $\\varepsilon$ large, and there is no upper limit in principle — this is exactly why opening a switch on an inductive load produces a spark across the contacts, and why real circuits put a flyback diode across the coil.\n\n**On the word \"average\".** The real current does not fall linearly, so the instantaneous emf varies through the 100 $\\mu$s. The **average** emf depends only on the total change in current and the total time, by the mean-value theorem — which is why no detail of the decay shape is needed, or given.\n\n**The slip that gives 0.4 or 40000.** Both prefixes must be converted: milli is $10^{-3}$ and micro is $10^{-6}$, so they do not cancel. Writing the arithmetic as $\\dfrac{4\\times10^{-2}}{1\\times10^{-4}}$ keeps the three powers of ten visible.",
    "svg": null,
    "status": "published",
    "notes": ""
