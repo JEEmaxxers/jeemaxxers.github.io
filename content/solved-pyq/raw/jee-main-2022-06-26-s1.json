@@ -1874,11 +1874,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.ac",
    "chapter_name": "Alternating Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ac.resonance-and-reactance",
+   "pattern_id": "parallel-lc-tank-at-resonance",
    "format": "numerical",
-   "question": "",
+   "question": "A 110 V, 50 Hz, AC source is connected in the circuit (as shown in figure). The current through the resistance 55 $\\Omega$, at resonance in the circuit, will be ______ A.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1886,10 +1886,10 @@
     "text": "0"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Identify the topology before anything else.** $L$ and $C$ are in **parallel** with each other, and that combination is in **series** with the 55 $\\Omega$ resistor and the source. A parallel $LC$ pair behaves in exactly the opposite way to a series one, so this distinction decides the whole question.\n\n**Impedance of a parallel $LC$ pair.** The two branch currents are in antiphase, so their admittances subtract:\n\n$$\\frac{1}{Z}=\\frac{1}{jX_L}+\\frac{1}{-jX_C}=j\\left(\\frac{1}{X_C}-\\frac{1}{X_L}\\right)$$\n\n**At resonance** the two reactances are equal, $X_L=X_C$, which happens at\n\n$$\\omega_0=\\frac{1}{\\sqrt{LC}}.$$\n\nThen the bracket vanishes:\n\n$$\\frac{1}{Z}=0\\ \\Longrightarrow\\ Z\\to\\infty.$$\n\nThe tank draws no current from the source at all: the two branch currents are equal and opposite and simply circulate round the $LC$ loop.\n\n**Hence the current through the resistor.** The infinite impedance sits in series with everything else, so it controls the whole branch:\n\n$$I=\\frac{V}{Z_{\\text{total}}}=\\frac{110}{\\infty+55}=0\\ \\text{A}.$$\n\n**Answer: 0 A**\n\n**Why the given numbers are decoys.** The 110 V, the 50 Hz and the 55 $\\Omega$ all tempt you towards $110/55=2$ A. But none of them matters: the resistance is irrelevant beside an infinite impedance, and the frequency is relevant only in that the question *tells* us it is the resonant one. Recognising that the answer is independent of every number given is the point.\n\n**The two resonances, side by side.**\n\n| | Series $LC$ | Parallel $LC$ |\n| --- | --- | --- |\n| Impedance at $\\omega_0$ | **zero** | **infinite** |\n| Current drawn | maximum | zero |\n| Common name | acceptor circuit | **rejector** circuit |\n\nThe parallel form is called a rejector precisely because it blocks the resonant frequency while passing others — which is how it is used to tune out an unwanted station.\n\n**What a real circuit would do.** Ideal components give exactly zero. A real inductor has winding resistance $r$, which makes the tank impedance large but finite, about $L/(Cr)$, so a small current does flow. The question says nothing about $r$, so the ideal answer is the intended one.",
+   "svg": "<svg viewBox=\"0 0 340 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An AC source in series with a 55 ohm resistor and a parallel combination of an inductor L and a capacitor C\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>An AC source in series with a 55 ohm resistor and a parallel combination of an inductor L and a capacitor C</title><path d=\"M 40 85 L 110 85\"/><path d=\"M 110 55 L 110 115\"/><path d=\"M 110 55 L 135 55\"/><path d=\"M 185 55 L 210 55\"/><path d=\"M 110 115 L 140 115\"/><path d=\"M 180 115 L 210 115\"/><path d=\"M 210 55 L 210 115\"/><path d=\"M 210 85 L 230 85\"/><path d=\"M 280 85 L 300 85\"/><path d=\"M 40 85 L 40 195\"/><path d=\"M 300 85 L 300 195\"/><path d=\"M 40 195 L 150 195\"/><path d=\"M 190 195 L 300 195\"/><g transform=\"translate(160,55) rotate(0)\"><path d=\"M -25 0 L -20 0\"/><path d=\"M -20 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0\"/><path d=\"M 20 0 L 25 0\"/></g><text x=\"160\" y=\"73\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">L</text><g transform=\"translate(160,115) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"160\" y=\"139\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C</text><g transform=\"translate(255,85) rotate(0)\"><path d=\"M -25 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 25 0\"/></g><text x=\"255\" y=\"107\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">55 Ω</text><g transform=\"translate(170,195) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><circle cx=\"0\" cy=\"0\" r=\"11\"/><path d=\"M -6 0 Q -3 -7 0 0 Q 3 7 6 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"170\" y=\"221\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">AC Source</text><circle cx=\"110\" cy=\"85\" r=\"3\" fill=\"currentColor\"/><circle cx=\"210\" cy=\"85\" r=\"3\" fill=\"currentColor\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q60",

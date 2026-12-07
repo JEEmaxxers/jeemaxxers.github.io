@@ -453,22 +453,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.ac",
    "chapter_name": "Alternating Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ac.rms-and-average-values",
+   "pattern_id": "rms-of-a-sum-of-sine-and-cosine",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An alternating current is given by the equation $i=i_1\\sin\\omega t+i_2\\cos\\omega t$. The rms current will be:",
+   "options": [
+    "$\\dfrac{1}{\\sqrt2}\\left(i_1+i_2\\right)$",
+    "$\\dfrac{1}{\\sqrt2}\\left(i_1+i_2\\right)^{2}$",
+    "$\\dfrac{1}{\\sqrt2}\\left(i_1^{2}+i_2^{2}\\right)^{\\frac12}$",
+    "$\\dfrac{1}{2}\\left(i_1^{2}+i_2^{2}\\right)^{\\frac12}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{1}{\\sqrt2}\\left(i_1^{2}+i_2^{2}\\right)^{\\frac12}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Combine the two terms into one sinusoid.** A sine and a cosine of the **same** frequency differ in phase by $90^\\circ$, so they add like perpendicular vectors:\n\n$$i_1\\sin\\omega t+i_2\\cos\\omega t=i_0\\sin(\\omega t+\\phi),\\qquad i_0=\\sqrt{i_1^{2}+i_2^{2}},\\quad \\tan\\phi=\\frac{i_2}{i_1}.$$\n\n(Expanding the right-hand side as $i_0\\sin\\omega t\\cos\\phi+i_0\\cos\\omega t\\sin\\phi$ and matching coefficients gives $i_0\\cos\\phi=i_1$ and $i_0\\sin\\phi=i_2$; squaring and adding removes $\\phi$.)\n\n**Take the rms of a single sinusoid.** For any pure sinusoid of amplitude $i_0$,\n\n$$i_{\\text{rms}}=\\frac{i_0}{\\sqrt2}=\\frac{1}{\\sqrt2}\\left(i_1^{2}+i_2^{2}\\right)^{1/2}.$$\n\n**Answer: option (3).**\n\n**The same thing by direct averaging**, which shows where the cross term goes. By definition $i_{\\text{rms}}^{2}=\\left\\langle i^{2}\\right\\rangle$, and\n\n$$i^{2}=i_1^{2}\\sin^{2}\\omega t+i_2^{2}\\cos^{2}\\omega t+2i_1i_2\\sin\\omega t\\cos\\omega t.$$\n\nOver a full cycle,\n\n$$\\left\\langle\\sin^{2}\\omega t\\right\\rangle=\\left\\langle\\cos^{2}\\omega t\\right\\rangle=\\tfrac12,\\qquad \\left\\langle\\sin\\omega t\\cos\\omega t\\right\\rangle=\\tfrac12\\left\\langle\\sin2\\omega t\\right\\rangle=0.$$\n\nThe cross term averages to **zero** — that is precisely the statement that the two components are in quadrature — leaving\n\n$$i_{\\text{rms}}^{2}=\\frac{i_1^{2}+i_2^{2}}{2}\\ \\Longrightarrow\\ i_{\\text{rms}}=\\frac{1}{\\sqrt2}\\sqrt{i_1^{2}+i_2^{2}}.\\ \\checkmark$$\n\n**Why option (1) is wrong.** $\\dfrac{i_1+i_2}{\\sqrt2}$ would be the answer if both terms were sines — in phase, so the amplitudes add arithmetically. The whole content of the question is that one is a cosine.\n\n**A dimensional filter.** Option (2) is quadratic in current and therefore cannot be a current at all; it can be discarded without any physics. Option (4) has the right structure but divides by 2 instead of $\\sqrt2$ — it would be the answer if the question asked for the **mean square** halved, or if $i_0/2$ were mistaken for the rms value.\n\n**A special case to check against.** Put $i_2=0$: the current is a plain sine of amplitude $i_1$, whose rms value must be $i_1/\\sqrt2$. Option (3) gives exactly that; so does option (1) here, which is why the case $i_1=i_2$ is the better test — there the true answer is $i_1$, while option (1) gives $\\sqrt2\\,i_1$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q15",
@@ -947,11 +952,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.ac",
    "chapter_name": "Alternating Current",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ac.resonance-and-reactance",
+   "pattern_id": "quality-factor-when-l-and-r-are-changed",
    "format": "numerical",
-   "question": "",
+   "question": "In a series LCR resonant circuit, the quality factor is measured as 100. If the inductance is increased by two fold and resistance is decreased by two fold, then the quality factor after this change will be ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -959,10 +964,10 @@
     "text": "283"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Choose the right form of $Q$.** Three expressions are in common use:\n\n$$Q=\\frac{\\omega_0 L}{R}=\\frac{1}{\\omega_0 CR}=\\frac{1}{R}\\sqrt{\\frac{L}{C}}.$$\n\nThey agree at resonance, where $\\omega_0=1/\\sqrt{LC}$. But the **third** is the one to use here, because it contains no $\\omega_0$ — and $\\omega_0$ itself changes when $L$ changes. Using $Q=\\omega_0L/R$ without remembering that would suggest $Q\\propto L$, which is wrong.\n\n**Read off the dependences.**\n\n$$Q=\\frac{1}{R}\\sqrt{\\frac{L}{C}}\\ \\Longrightarrow\\ Q\\propto\\sqrt{L},\\qquad Q\\propto\\frac{1}{R}.$$\n\n**Apply the two changes.** With $L\\to2L$ and $R\\to R/2$, and $C$ untouched:\n\n$$\\frac{Q'}{Q}=\\sqrt{\\frac{2L}{L}}\\times\\frac{R}{R/2}=\\sqrt2\\times2=2\\sqrt2$$\n\n$$Q'=2\\sqrt2\\times100=200\\sqrt2\\approx282.8$$\n\n**Answer: 283** (from an exact $200\\sqrt2=282.84$)\n\n**Why $L$ contributes only a square root.** Doubling $L$ raises the stored energy per cycle but also *lowers* the resonant frequency by $1/\\sqrt2$, and the two effects partly cancel: $\\omega_0L=\\sqrt{L/C}$ grows only as $\\sqrt L$. The resistance, by contrast, enters linearly, so halving it is the larger of the two changes — a factor of 2 against a factor of 1.41.\n\n**What $Q$ means physically.** It is the sharpness of the resonance, $Q=\\omega_0/\\Delta\\omega$, where $\\Delta\\omega$ is the bandwidth between the half-power points. Raising $Q$ from 100 to 283 makes the circuit nearly three times more selective — a better tuner, but one that rings for longer after it is struck.\n\n**The slip to avoid.** Treating $Q\\propto L$ gives $2\\times2\\times100=400$. The square root is the whole difference between that and the right answer, and it is visible only in the $\\sqrt{L/C}$ form.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q31",

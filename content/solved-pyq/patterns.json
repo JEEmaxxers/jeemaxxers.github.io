@@ -2702,6 +2702,23 @@
    "id": "reactance-at-the-resonant-frequency",
    "name": "Reactance at the resonant frequency",
    "approach_note": "At resonance $X_L = X_C$, so find $\\omega_0 = 1/\\sqrt{LC}$ first and then evaluate either reactance. Computing both is a free check that they really do come out equal."
+  },
+  {
+   "id": "quality-factor-when-l-and-r-are-changed",
+   "name": "Quality factor when L and R are changed",
+   "approach_note": "Use the form that shows every dependence at once, $Q=\\dfrac{1}{R}\\sqrt{\\dfrac{L}{C}}$, rather than $\\omega L/R$ — the latter hides the fact that changing $L$ also moves the resonant frequency. Then $Q\\propto\\sqrt L$ and $Q\\propto1/R$, so the factors can simply be multiplied in."
+  },
+  {
+   "id": "parallel-lc-tank-at-resonance",
+   "name": "A parallel LC tank at resonance",
+   "approach_note": "The two resonances are opposites. A **series** LC at resonance has zero impedance and passes maximum current; a **parallel** LC at resonance has **infinite** impedance (for ideal components) and passes none. When a parallel combination sits in series with a resistor, that infinite impedance dominates the whole branch and the current is zero whatever the resistance is — so the stated resistance and voltage are there to be ignored."
+  }
+ ],
+ "phy.ac.rms-and-average-values": [
+  {
+   "id": "rms-of-a-sum-of-sine-and-cosine",
+   "name": "RMS value of a sine plus a cosine of the same frequency",
+   "approach_note": "A sine and a cosine of the same $\\omega$ are $90^\\circ$ apart, so combine them as **perpendicular phasors**: the single amplitude is $\\sqrt{i_1^{2}+i_2^{2}}$, and the rms value is that divided by $\\sqrt2$. Adding the two amplitudes directly, $i_1+i_2$, is the error the options are built around — it would be right only if the two terms were in phase."
   }
  ],
  "phy.ac.series-lcr-impedance": [

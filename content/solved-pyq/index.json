@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 950,
+   "count": 953,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 313,
+     "count": 316,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1222,6 +1222,79 @@
          ]
         },
         {
+         "id": "phy.ac",
+         "slug": "ac",
+         "fullSlug": "phy-ac",
+         "name": "Alternating Current",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "phy.ac.series-lcr-impedance",
+           "slug": "series-lcr-impedance",
+           "name": "Series LCR: impedance, phase angle and power factor",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "power-factor-from-r-and-the-reactances",
+             "name": "Power factor straight from R and the reactances",
+             "count": 1
+            },
+            {
+             "id": "reactance-difference-from-a-given-power-factor",
+             "name": "Reactance difference from a given power factor",
+             "count": 1
+            },
+            {
+             "id": "two-switch-settings-and-two-phase-angles",
+             "name": "Two switch settings giving two phase angles",
+             "count": 1
+            },
+            {
+             "id": "current-change-when-the-frequency-changes",
+             "name": "How the current changes when the frequency changes",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ac.resonance-and-reactance",
+           "slug": "resonance-and-reactance",
+           "name": "Reactance and resonance",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "reactance-at-the-resonant-frequency",
+             "name": "Reactance at the resonant frequency",
+             "count": 1
+            },
+            {
+             "id": "quality-factor-when-l-and-r-are-changed",
+             "name": "Quality factor when L and R are changed",
+             "count": 1
+            },
+            {
+             "id": "parallel-lc-tank-at-resonance",
+             "name": "A parallel LC tank at resonance",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ac.rms-and-average-values",
+           "slug": "rms-and-average-values",
+           "name": "RMS and average values of alternating quantities",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "rms-of-a-sum-of-sine-and-cosine",
+             "name": "RMS value of a sine plus a cosine of the same frequency",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.current-electricity",
          "slug": "current-electricity",
          "fullSlug": "phy-current-electricity",
@@ -1676,56 +1749,6 @@
             {
              "id": "assertion-reason-on-radiation-pressure",
              "name": "Assertion and reason about radiation pressure",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.ac",
-         "slug": "ac",
-         "fullSlug": "phy-ac",
-         "name": "Alternating Current",
-         "count": 5,
-         "subtopics": [
-          {
-           "id": "phy.ac.series-lcr-impedance",
-           "slug": "series-lcr-impedance",
-           "name": "Series LCR: impedance, phase angle and power factor",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "power-factor-from-r-and-the-reactances",
-             "name": "Power factor straight from R and the reactances",
-             "count": 1
-            },
-            {
-             "id": "reactance-difference-from-a-given-power-factor",
-             "name": "Reactance difference from a given power factor",
-             "count": 1
-            },
-            {
-             "id": "two-switch-settings-and-two-phase-angles",
-             "name": "Two switch settings giving two phase angles",
-             "count": 1
-            },
-            {
-             "id": "current-change-when-the-frequency-changes",
-             "name": "How the current changes when the frequency changes",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.ac.resonance-and-reactance",
-           "slug": "resonance-and-reactance",
-           "name": "Reactance and resonance",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "reactance-at-the-resonant-frequency",
-             "name": "Reactance at the resonant frequency",
              "count": 1
             }
            ]
@@ -6429,10 +6452,10 @@
   }
  },
  "totals": {
-  "published": 950,
+  "published": 953,
   "held": 24,
-  "notTranscribed": 46,
-  "subtopics": 254,
-  "patterns": 742
+  "notTranscribed": 43,
+  "subtopics": 255,
+  "patterns": 745
  }
 }

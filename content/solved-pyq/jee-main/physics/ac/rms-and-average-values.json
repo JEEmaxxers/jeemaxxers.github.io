@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ac",
+ "chapterSlug": "ac",
+ "chapterFullSlug": "phy-ac",
+ "chapterName": "Alternating Current",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.ac.rms-and-average-values",
+ "subtopicSlug": "rms-and-average-values",
+ "subtopicName": "RMS and average values of alternating quantities",
+ "patterns": [
+  {
+   "id": "rms-of-a-sum-of-sine-and-cosine",
+   "name": "RMS value of a sine plus a cosine of the same frequency",
+   "approach_note": "A sine and a cosine of the same $\\omega$ are $90^\\circ$ apart, so combine them as **perpendicular phasors**: the single amplitude is $\\sqrt{i_1^{2}+i_2^{2}}$, and the rms value is that divided by $\\sqrt2$. Adding the two amplitudes directly, $i_1+i_2$, is the error the options are built around — it would be right only if the two terms were in phase.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q14",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 14,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.ac",
+   "chapter_name": "Alternating Current",
+   "subtopic": "phy.ac.rms-and-average-values",
+   "pattern_id": "rms-of-a-sum-of-sine-and-cosine",
+   "format": "single",
+   "question": "An alternating current is given by the equation $i=i_1\\sin\\omega t+i_2\\cos\\omega t$. The rms current will be:",
+   "options": [
+    "$\\dfrac{1}{\\sqrt2}\\left(i_1+i_2\\right)$",
+    "$\\dfrac{1}{\\sqrt2}\\left(i_1+i_2\\right)^{2}$",
+    "$\\dfrac{1}{\\sqrt2}\\left(i_1^{2}+i_2^{2}\\right)^{\\frac12}$",
+    "$\\dfrac{1}{2}\\left(i_1^{2}+i_2^{2}\\right)^{\\frac12}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{1}{\\sqrt2}\\left(i_1^{2}+i_2^{2}\\right)^{\\frac12}$"
+   },
+   "answer_source": "official",
+   "solution": "**Combine the two terms into one sinusoid.** A sine and a cosine of the **same** frequency differ in phase by $90^\\circ$, so they add like perpendicular vectors:\n\n$$i_1\\sin\\omega t+i_2\\cos\\omega t=i_0\\sin(\\omega t+\\phi),\\qquad i_0=\\sqrt{i_1^{2}+i_2^{2}},\\quad \\tan\\phi=\\frac{i_2}{i_1}.$$\n\n(Expanding the right-hand side as $i_0\\sin\\omega t\\cos\\phi+i_0\\cos\\omega t\\sin\\phi$ and matching coefficients gives $i_0\\cos\\phi=i_1$ and $i_0\\sin\\phi=i_2$; squaring and adding removes $\\phi$.)\n\n**Take the rms of a single sinusoid.** For any pure sinusoid of amplitude $i_0$,\n\n$$i_{\\text{rms}}=\\frac{i_0}{\\sqrt2}=\\frac{1}{\\sqrt2}\\left(i_1^{2}+i_2^{2}\\right)^{1/2}.$$\n\n**Answer: option (3).**\n\n**The same thing by direct averaging**, which shows where the cross term goes. By definition $i_{\\text{rms}}^{2}=\\left\\langle i^{2}\\right\\rangle$, and\n\n$$i^{2}=i_1^{2}\\sin^{2}\\omega t+i_2^{2}\\cos^{2}\\omega t+2i_1i_2\\sin\\omega t\\cos\\omega t.$$\n\nOver a full cycle,\n\n$$\\left\\langle\\sin^{2}\\omega t\\right\\rangle=\\left\\langle\\cos^{2}\\omega t\\right\\rangle=\\tfrac12,\\qquad \\left\\langle\\sin\\omega t\\cos\\omega t\\right\\rangle=\\tfrac12\\left\\langle\\sin2\\omega t\\right\\rangle=0.$$\n\nThe cross term averages to **zero** — that is precisely the statement that the two components are in quadrature — leaving\n\n$$i_{\\text{rms}}^{2}=\\frac{i_1^{2}+i_2^{2}}{2}\\ \\Longrightarrow\\ i_{\\text{rms}}=\\frac{1}{\\sqrt2}\\sqrt{i_1^{2}+i_2^{2}}.\\ \\checkmark$$\n\n**Why option (1) is wrong.** $\\dfrac{i_1+i_2}{\\sqrt2}$ would be the answer if both terms were sines — in phase, so the amplitudes add arithmetically. The whole content of the question is that one is a cosine.\n\n**A dimensional filter.** Option (2) is quadratic in current and therefore cannot be a current at all; it can be discarded without any physics. Option (4) has the right structure but divides by 2 instead of $\\sqrt2$ — it would be the answer if the question asked for the **mean square** halved, or if $i_0/2$ were mistaken for the rms value.\n\n**A special case to check against.** Put $i_2=0$: the current is a plain sine of amplitude $i_1$, whose rms value must be $i_1/\\sqrt2$. Option (3) gives exactly that; so does option (1) here, which is why the case $i_1=i_2$ is the better test — there the true answer is $i_1$, while option (1) gives $\\sqrt2\\,i_1$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

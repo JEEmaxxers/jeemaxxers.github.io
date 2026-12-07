@@ -18,15 +18,29 @@
    "name": "Reactance at the resonant frequency",
    "approach_note": "At resonance $X_L = X_C$, so find $\\omega_0 = 1/\\sqrt{LC}$ first and then evaluate either reactance. Computing both is a free check that they really do come out equal.",
    "count": 1
+  },
+  {
+   "id": "quality-factor-when-l-and-r-are-changed",
+   "name": "Quality factor when L and R are changed",
+   "approach_note": "Use the form that shows every dependence at once, $Q=\\dfrac{1}{R}\\sqrt{\\dfrac{L}{C}}$, rather than $\\omega L/R$ — the latter hides the fact that changing $L$ also moves the resonant frequency. Then $Q\\propto\\sqrt L$ and $Q\\propto1/R$, so the factors can simply be multiplied in.",
+   "count": 1
+  },
+  {
+   "id": "parallel-lc-tank-at-resonance",
+   "name": "A parallel LC tank at resonance",
+   "approach_note": "The two resonances are opposites. A **series** LC at resonance has zero impedance and passes maximum current; a **parallel** LC at resonance has **infinite** impedance (for ideal components) and passes none. When a parallel combination sits in series with a resistor, that infinite impedance dominates the whole branch and the current is zero whatever the resistance is — so the stated resistance and voltage are there to be ignored.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022,
+  2021
  ],
  "formats": [
   "numerical"
  ],
- "count": 1,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s2-q48",
@@ -52,6 +66,62 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 - the resonant frequency.** At resonance the two reactances are equal:\n\n$$\\omega_0 L = \\frac{1}{\\omega_0 C} \\;\\Longrightarrow\\; \\omega_0 = \\frac{1}{\\sqrt{LC}}$$\n\nWith $L = 1.6\\ \\mathrm{H}$ and $C = 40\\ \\mu\\mathrm{F} = 40\\times10^{-6}\\ \\mathrm{F}$:\n\n$$LC = (1.6)\\left(40\\times10^{-6}\\right) = 64\\times10^{-6}$$\n\n$$\\sqrt{LC} = 8\\times10^{-3}\\ \\mathrm{s} \\;\\Longrightarrow\\; \\omega_0 = \\frac{1}{8\\times10^{-3}} = 125\\ \\mathrm{rad/s}$$\n\n**Step 2 - the inductive reactance there.**\n\n$$X_L = \\omega_0 L = (125)(1.6) = 200\\ \\Omega$$\n\n**Check with the capacitor.**\n\n$$X_C = \\frac{1}{\\omega_0 C} = \\frac{1}{(125)\\left(40\\times10^{-6}\\right)} = \\frac{1}{5\\times10^{-3}} = 200\\ \\Omega \\ \\checkmark$$\n\nThe two are equal, as they must be at resonance, so the inductive reactance is $\\mathbf{200\\ \\Omega}$.\n\n*Note:* $R$ plays no part in locating the resonance or in the value of $X_L$ there - it only controls how sharp the resonance peak is.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q59",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 59,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.ac",
+   "chapter_name": "Alternating Current",
+   "subtopic": "phy.ac.resonance-and-reactance",
+   "pattern_id": "parallel-lc-tank-at-resonance",
+   "format": "numerical",
+   "question": "A 110 V, 50 Hz, AC source is connected in the circuit (as shown in figure). The current through the resistance 55 $\\Omega$, at resonance in the circuit, will be ______ A.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0,
+    "text": "0"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the topology before anything else.** $L$ and $C$ are in **parallel** with each other, and that combination is in **series** with the 55 $\\Omega$ resistor and the source. A parallel $LC$ pair behaves in exactly the opposite way to a series one, so this distinction decides the whole question.\n\n**Impedance of a parallel $LC$ pair.** The two branch currents are in antiphase, so their admittances subtract:\n\n$$\\frac{1}{Z}=\\frac{1}{jX_L}+\\frac{1}{-jX_C}=j\\left(\\frac{1}{X_C}-\\frac{1}{X_L}\\right)$$\n\n**At resonance** the two reactances are equal, $X_L=X_C$, which happens at\n\n$$\\omega_0=\\frac{1}{\\sqrt{LC}}.$$\n\nThen the bracket vanishes:\n\n$$\\frac{1}{Z}=0\\ \\Longrightarrow\\ Z\\to\\infty.$$\n\nThe tank draws no current from the source at all: the two branch currents are equal and opposite and simply circulate round the $LC$ loop.\n\n**Hence the current through the resistor.** The infinite impedance sits in series with everything else, so it controls the whole branch:\n\n$$I=\\frac{V}{Z_{\\text{total}}}=\\frac{110}{\\infty+55}=0\\ \\text{A}.$$\n\n**Answer: 0 A**\n\n**Why the given numbers are decoys.** The 110 V, the 50 Hz and the 55 $\\Omega$ all tempt you towards $110/55=2$ A. But none of them matters: the resistance is irrelevant beside an infinite impedance, and the frequency is relevant only in that the question *tells* us it is the resonant one. Recognising that the answer is independent of every number given is the point.\n\n**The two resonances, side by side.**\n\n| | Series $LC$ | Parallel $LC$ |\n| --- | --- | --- |\n| Impedance at $\\omega_0$ | **zero** | **infinite** |\n| Current drawn | maximum | zero |\n| Common name | acceptor circuit | **rejector** circuit |\n\nThe parallel form is called a rejector precisely because it blocks the resonant frequency while passing others — which is how it is used to tune out an unwanted station.\n\n**What a real circuit would do.** Ideal components give exactly zero. A real inductor has winding resistance $r$, which makes the tank impedance large but finite, about $L/(Cr)$, so a small current does flow. The question says nothing about $r$, so the ideal answer is the intended one.",
+   "svg": "<svg viewBox=\"0 0 340 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An AC source in series with a 55 ohm resistor and a parallel combination of an inductor L and a capacitor C\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>An AC source in series with a 55 ohm resistor and a parallel combination of an inductor L and a capacitor C</title><path d=\"M 40 85 L 110 85\"/><path d=\"M 110 55 L 110 115\"/><path d=\"M 110 55 L 135 55\"/><path d=\"M 185 55 L 210 55\"/><path d=\"M 110 115 L 140 115\"/><path d=\"M 180 115 L 210 115\"/><path d=\"M 210 55 L 210 115\"/><path d=\"M 210 85 L 230 85\"/><path d=\"M 280 85 L 300 85\"/><path d=\"M 40 85 L 40 195\"/><path d=\"M 300 85 L 300 195\"/><path d=\"M 40 195 L 150 195\"/><path d=\"M 190 195 L 300 195\"/><g transform=\"translate(160,55) rotate(0)\"><path d=\"M -25 0 L -20 0\"/><path d=\"M -20 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0 a 5 5 0 0 1 10 0\"/><path d=\"M 20 0 L 25 0\"/></g><text x=\"160\" y=\"73\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">L</text><g transform=\"translate(160,115) rotate(0)\"><path d=\"M -20 0 L -3 0\"/><path d=\"M -3 -10 L -3 10\"/><path d=\"M 3 -10 L 3 10\"/><path d=\"M 3 0 L 20 0\"/></g><text x=\"160\" y=\"139\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">C</text><g transform=\"translate(255,85) rotate(0)\"><path d=\"M -25 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 25 0\"/></g><text x=\"255\" y=\"107\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">55 Ω</text><g transform=\"translate(170,195) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><circle cx=\"0\" cy=\"0\" r=\"11\"/><path d=\"M -6 0 Q -3 -7 0 0 Q 3 7 6 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"170\" y=\"221\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">AC Source</text><circle cx=\"110\" cy=\"85\" r=\"3\" fill=\"currentColor\"/><circle cx=\"210\" cy=\"85\" r=\"3\" fill=\"currentColor\"/></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q30",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.ac",
+   "chapter_name": "Alternating Current",
+   "subtopic": "phy.ac.resonance-and-reactance",
+   "pattern_id": "quality-factor-when-l-and-r-are-changed",
+   "format": "numerical",
+   "question": "In a series LCR resonant circuit, the quality factor is measured as 100. If the inductance is increased by two fold and resistance is decreased by two fold, then the quality factor after this change will be ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 283,
+    "text": "283"
+   },
+   "answer_source": "official",
+   "solution": "**Choose the right form of $Q$.** Three expressions are in common use:\n\n$$Q=\\frac{\\omega_0 L}{R}=\\frac{1}{\\omega_0 CR}=\\frac{1}{R}\\sqrt{\\frac{L}{C}}.$$\n\nThey agree at resonance, where $\\omega_0=1/\\sqrt{LC}$. But the **third** is the one to use here, because it contains no $\\omega_0$ — and $\\omega_0$ itself changes when $L$ changes. Using $Q=\\omega_0L/R$ without remembering that would suggest $Q\\propto L$, which is wrong.\n\n**Read off the dependences.**\n\n$$Q=\\frac{1}{R}\\sqrt{\\frac{L}{C}}\\ \\Longrightarrow\\ Q\\propto\\sqrt{L},\\qquad Q\\propto\\frac{1}{R}.$$\n\n**Apply the two changes.** With $L\\to2L$ and $R\\to R/2$, and $C$ untouched:\n\n$$\\frac{Q'}{Q}=\\sqrt{\\frac{2L}{L}}\\times\\frac{R}{R/2}=\\sqrt2\\times2=2\\sqrt2$$\n\n$$Q'=2\\sqrt2\\times100=200\\sqrt2\\approx282.8$$\n\n**Answer: 283** (from an exact $200\\sqrt2=282.84$)\n\n**Why $L$ contributes only a square root.** Doubling $L$ raises the stored energy per cycle but also *lowers* the resonant frequency by $1/\\sqrt2$, and the two effects partly cancel: $\\omega_0L=\\sqrt{L/C}$ grows only as $\\sqrt L$. The resistance, by contrast, enters linearly, so halving it is the larger of the two changes — a factor of 2 against a factor of 1.41.\n\n**What $Q$ means physically.** It is the sharpness of the resonance, $Q=\\omega_0/\\Delta\\omega$, where $\\Delta\\omega$ is the bandwidth between the half-power points. Raising $Q$ from 100 to 283 makes the circuit nearly three times more selective — a better tuner, but one that rings for longer after it is struck.\n\n**The slip to avoid.** Treating $Q\\propto L$ gives $2\\times2\\times100=400$. The square root is the whole difference between that and the right answer, and it is visible only in the $\\sqrt{L/C}$ form.",
    "svg": null,
    "status": "published",
    "notes": ""
