@@ -24,16 +24,23 @@
    "name": "The same magnification happens at two positions",
    "approach_note": "*Double the size at two different positions* means one real inverted image (m negative) and one virtual erect image (m positive). Solve the mirror formula once for each sign and subtract the two object distances; the answer is usually a round number because the two positions straddle the focus.",
    "count": 1
+  },
+  {
+   "id": "identify-the-mirror-from-the-magnification",
+   "name": "Identifying the mirror from the magnification",
+   "approach_note": "Read off the sign and size of $m$ first: \"same orientation\" means $m > 0$ (erect, hence virtual), and the height ratio gives $|m|$. Then match against what each mirror can actually do. A **convex** mirror always gives an erect, *diminished*, virtual image. A **concave** mirror gives an erect image only when the object is inside the focus, and that image is always *magnified*. So erect **and** diminished identifies a convex mirror with no calculation at all; the mirror formula is then only needed if the question asks where the object is.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q39",
@@ -92,6 +99,39 @@
    },
    "answer_source": "official",
    "solution": "**Why there are two positions.** *Double the size* fixes only $|m|=2$. A concave mirror can do this in two ways: a real, inverted image ($m=-2$) when the object is beyond the focus, and a virtual, erect image ($m=+2$) when it is inside the focus.\n\n**Set up.** Take $f=-10$ cm and the object at $u=-x$, with $m=-\\dfrac vu$.\n\n**Real image, $m=-2$.** Then $v=2u=-2x$, and\n\n$$\\frac{1}{-2x}+\\frac{1}{-x}=-\\frac{1}{10}\\ \\Longrightarrow\\ \\frac{3}{2x}=\\frac{1}{10}\\ \\Longrightarrow\\ x=15\\ \\text{cm}.$$\n\n**Virtual image, $m=+2$.** Then $v=-2u=+2x$, and\n\n$$\\frac{1}{2x}-\\frac{1}{x}=-\\frac{1}{10}\\ \\Longrightarrow\\ -\\frac{1}{2x}=-\\frac{1}{10}\\ \\Longrightarrow\\ x=5\\ \\text{cm}.$$\n\n*(Both answers straddle the focus at $10$ cm, as they should.)*\n\n**Finish.**\n\n$$15-5=\\mathbf{10}\\ \\text{cm}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q16",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 16,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.mirrors",
+   "pattern_id": "identify-the-mirror-from-the-magnification",
+   "format": "single",
+   "question": "A short straight object of height 100 cm lies before the central axis of a spherical mirror whose focal length has absolute value $|f| = 40$ cm. The image of object produced by the mirror is of height 25 cm and has the same orientation of the object. One may conclude from the information :",
+   "options": [
+    "Image is virtual, opposite side of concave mirror.",
+    "Image is real, same side of concave mirror.",
+    "Image is virtual, opposite side of convex mirror.",
+    "Image is real, same side of convex mirror."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Image is virtual, opposite side of convex mirror."
+   },
+   "answer_source": "official",
+   "solution": "**Read the magnification off the two heights.**\n\n$$|m| = \\frac{h'}{h} = \\frac{25}{100} = \\frac{1}{4},$$\n\nand \"the same orientation\" means the image is **erect**, so $m$ is positive:\n\n$$m = +\\frac{1}{4}.$$\n\n**Erect and diminished settles it.** Of the two mirrors:\n\n- a **concave** mirror produces an erect image only when the object lies inside the focus, and that image is always **magnified** ($m > 1$);\n- a **convex** mirror always produces an erect, **diminished**, virtual image.\n\nAn image that is erect *and* one quarter the size can therefore only come from a **convex** mirror, and a positive $m$ means it is virtual — formed behind the mirror, on the side opposite the object.\n\n**Confirming with the mirror formula.** Put $u = -d$ (object in front). From $m = -v/u = \\tfrac14$ we get $v = +\\,d/4$, positive and so behind the mirror — virtual, as expected. Then\n\n$$\\frac{1}{v}+\\frac{1}{u} = \\frac{4}{d} - \\frac{1}{d} = \\frac{3}{d} = \\frac{1}{f},$$\n\nso $f = +\\,d/3$. A positive focal length is a convex mirror, and with $|f| = 40$ cm the object stands $d = 120$ cm from it. Everything is consistent.\n\n**Answer: Image is virtual, opposite side of convex mirror.**",
    "svg": null,
    "status": "published",
    "notes": ""

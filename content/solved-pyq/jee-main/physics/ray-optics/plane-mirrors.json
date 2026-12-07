@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.ray-optics",
+ "chapterSlug": "ray-optics",
+ "chapterFullSlug": "phy-ray-optics",
+ "chapterName": "Ray Optics & Optical Instruments",
+ "unit": "Optics",
+ "subtopic": "phy.ray-optics.plane-mirrors",
+ "subtopicSlug": "plane-mirrors",
+ "subtopicName": "Plane mirrors and reflection from two mirrors",
+ "patterns": [
+  {
+   "id": "deviation-by-two-inclined-mirrors",
+   "name": "Deviation by two inclined mirrors",
+   "approach_note": "A single reflection turns the ray through $\\delta = 180^\\circ - 2\\theta$, where $\\theta$ is the angle of incidence. For two mirrors inclined at $\\alpha$, the two incidence angles are tied together by the triangle formed by the mirrors and the ray between them:\n\n$$\\theta_1 + \\theta_2 = \\alpha,$$\n\nso knowing one gives the other. Adding the two deviations then gives the memorable result\n\n$$\\delta_{\\text{total}} = 360^\\circ - 2\\alpha,$$\n\nwhich depends only on the angle between the mirrors — the individual angles of incidence cancel. Use that as a check on the step-by-step answer.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q56",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 56,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.plane-mirrors",
+   "pattern_id": "deviation-by-two-inclined-mirrors",
+   "format": "numerical",
+   "question": "A light ray is incident, at an incident angle $\\theta_1$, on the system of two plane mirrors $M_1$ and $M_2$ having an inclination angle 75° between them (as shown in figure). After reflecting from mirror $M_1$ it gets reflected back by the mirror $M_2$ with an angle of reflection 30°. The total deviation of the ray will be ______ degree.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 210,
+    "text": "210"
+   },
+   "answer_source": "official",
+   "solution": "**The angles of incidence are tied together.** Let the ray strike $M_1$ at $P$ and $M_2$ at $Q$, and let $O$ be the vertex where the mirrors meet. In triangle $OPQ$:\n\n- the angle at $O$ is the inclination, $75^\\circ$;\n- at $P$ the ray $PQ$ makes $90^\\circ - \\theta_1$ with the mirror $M_1$, since $\\theta_1$ is measured from the normal;\n- at $Q$ it likewise makes $90^\\circ - \\theta_2$ with $M_2$.\n\nThe angles of a triangle sum to $180^\\circ$:\n\n$$75^\\circ + (90^\\circ - \\theta_1) + (90^\\circ - \\theta_2) = 180^\\circ \\quad\\Longrightarrow\\quad \\theta_1 + \\theta_2 = 75^\\circ.$$\n\n**Find $\\theta_1$.** The reflection at $M_2$ is at $30^\\circ$, and reflection makes the angle of incidence equal to the angle of reflection, so $\\theta_2 = 30^\\circ$ and\n\n$$\\theta_1 = 75^\\circ - 30^\\circ = 45^\\circ.$$\n\n**Deviation at each mirror.** A single reflection turns the ray through\n\n$$\\delta = 180^\\circ - 2\\theta.$$\n\n$$\\delta_1 = 180^\\circ - 2(45^\\circ) = 90^\\circ, \\qquad \\delta_2 = 180^\\circ - 2(30^\\circ) = 120^\\circ.$$\n\n**Total.** Both reflections turn the ray the same way round, so the deviations add:\n\n$$\\delta_{\\text{total}} = 90^\\circ + 120^\\circ = 210^\\circ.$$\n\n**A check that costs nothing.** Adding the two deviations in general gives\n\n$$\\delta_{\\text{total}} = (180^\\circ - 2\\theta_1) + (180^\\circ - 2\\theta_2) = 360^\\circ - 2(\\theta_1+\\theta_2) = 360^\\circ - 2\\alpha,$$\n\nso for $\\alpha = 75^\\circ$ the answer is $360^\\circ - 150^\\circ = 210^\\circ$ whatever $\\theta_1$ happens to be. The individual angles were never really needed.\n\n**Answer: 210**",
+   "svg": "<svg viewBox=\"0 0 440 272\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 60 240 L 400 240\" stroke-width=\"1.6\"/><path d=\"M 60 240 L 120.0 15.9\" stroke-width=\"1.6\"/><path d=\"M 74 240 L 64 250 M 92 240 L 82 250 M 110 240 L 100 250 M 128 240 L 118 250 M 146 240 L 136 250 M 164 240 L 154 250 M 182 240 L 172 250 M 200 240 L 190 250 M 218 240 L 208 250 M 236 240 L 226 250 M 254 240 L 244 250 M 272 240 L 262 250 M 290 240 L 280 250 M 308 240 L 298 250 M 326 240 L 316 250 M 344 240 L 334 250 M 362 240 L 352 250 M 380 240 L 370 250\" stroke-width=\"1\"/><path d=\"M 64.1 224.5 L 52.5 221.4 M 68.8 207.2 L 57.2 204.1 M 73.5 189.8 L 61.9 186.7 M 78.1 172.4 L 66.5 169.3 M 82.8 155.0 L 71.2 151.9 M 87.4 137.6 L 75.8 134.5 M 92.1 120.2 L 80.5 117.1 M 96.8 102.8 L 85.2 99.7 M 101.4 85.5 L 89.8 82.3 M 106.1 68.1 L 94.5 65.0 M 110.7 50.7 L 99.1 47.6 M 115.4 33.3 L 103.8 30.2\" stroke-width=\"1\"/><path d=\"M 300 60 L 94.2 112.5\" stroke-width=\"1.4\"/><path d=\"M 94.2 112.5 L 107.1 113.8 M 94.2 112.5 L 104.9 105.2\" stroke-width=\"1.4\"/><path d=\"M 94 240 A 34 34 0 0 0 68.8 207.2\" stroke-width=\"1.1\"/><text x=\"134\" y=\"16\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">M<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"408\" y=\"245\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">M<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"108\" y=\"231\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">75°</text><text x=\"236\" y=\"52\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">incident ray</text></svg>",
+   "status": "published",
+   "notes": "The figure is redrawn here as original SVG: the two mirrors at 75°, hatched on their back faces, with the incident ray arriving at M1, as in the source. The label \"incident ray\" is set horizontally rather than along the ray."
+  }
+ ]
+}

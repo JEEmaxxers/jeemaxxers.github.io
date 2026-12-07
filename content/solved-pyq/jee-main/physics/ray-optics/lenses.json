@@ -23,23 +23,30 @@
    "id": "lenses-in-contact-or-in-series",
    "name": "Add powers in contact; chain the images in series",
    "approach_note": "Thin lenses touching simply add their powers, so the order never matters and the sign of the total decides whether the pair converges or diverges. Lenses a distance apart are different: find the first image, then use it as the object for the second — and if it falls beyond the second lens it is a *virtual object* with a positive u.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "silvered-lens",
    "name": "A silvered lens behaves as a mirror",
    "approach_note": "Light crosses the lens, reflects at the silvered face and crosses the lens again, so the equivalent mirror power is 2P_lens + P_mirror. Then treat the whole thing as one mirror: object and image coincide when the object sits at its centre of curvature, a distance 2f from it.",
    "count": 1
+  },
+  {
+   "id": "liquid-poured-into-a-curved-lens-face",
+   "name": "Liquid lens formed in a curved lens face",
+   "approach_note": "Liquid poured into the hollow of a lens forms a second thin lens **in contact** with it: flat on the free surface ($R = \\infty$) and taking the glass surface's own radius on the other side. Compute the two focal lengths separately with the lens maker's formula and then add powers, $\\dfrac{1}{F} = \\dfrac{1}{f_{\\text{liquid}}} + \\dfrac{1}{f_{\\text{glass}}}$. The one thing to be careful about is that the shared surface appears in **both** calculations with the *same* sign — it is one physical surface, seen by the same light travelling the same way.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 5,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q49",
@@ -197,6 +204,72 @@
    },
    "answer_source": "official",
    "solution": "**Treat the silvered lens as one mirror.** Light crosses the lens, reflects at the silvered face, and crosses the lens a second time, so the powers combine as\n\n$$P_{\\text{eq}}=2P_{\\text{lens}}+P_{\\text{mirror}}.$$\n\n**Power of the lens.**\n\n$$\\frac{1}{f_L}=(\\mu-1)\\left(\\frac{1}{20}+\\frac{1}{20}\\right)=0.5\\times\\frac{1}{10}=\\frac{1}{20},$$\n\nso $P_{\\text{lens}}=\\dfrac{1}{20}\\ \\text{cm}^{-1}$.\n\n**Power of the silvered face.** As a mirror its focal length is $\\dfrac R2=10$ cm, so $P_{\\text{mirror}}=\\dfrac{1}{10}\\ \\text{cm}^{-1}$.\n\n**Combine.**\n\n$$P_{\\text{eq}}=\\frac{2}{20}+\\frac{1}{10}=\\frac{1}{10}+\\frac{1}{10}=\\frac{1}{5},$$\n\nso the system acts as a converging mirror of focal length\n\n$$f_{\\text{eq}}=5\\ \\text{cm}.$$\n\n**Finish.** For a mirror, object and image coincide when the object sits at the centre of curvature — the rays then strike the surface normally and retrace their path:\n\n$$d=2f_{\\text{eq}}=10\\ \\text{cm}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q41",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "liquid-poured-into-a-curved-lens-face",
+   "format": "single",
+   "question": "A concave-convex lens of refractive index 1.5 and the radii of curvature of its surfaces are 30 cm and 20 cm, respectively. The concave surface is upwards and is filled with a liquid of refractive index 1.3. The focal length of the liquid–glass combination will be",
+   "options": [
+    "$\\dfrac{600}{11}$ cm",
+    "$\\dfrac{700}{11}$ cm",
+    "$\\dfrac{500}{11}$ cm",
+    "$\\dfrac{800}{11}$ cm"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{600}{11}$ cm"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the geometry.** The lens lies with its **concave** face (radius 30 cm) upwards and its **convex** face (radius 20 cm) downwards. Light travels downwards, so take downwards as the positive direction. Both surfaces bulge or hollow in the same sense — the centre of curvature of each lies *above* the surface — so with this convention\n\n$$R_{\\text{top}} = -30\\ \\text{cm}, \\qquad R_{\\text{bottom}} = -20\\ \\text{cm}.$$\n\nThe liquid poured into the hollow forms a **second thin lens in contact** with the glass: flat on top where it meets the air, and taking the shape of the glass surface underneath.\n\n**The liquid lens** ($\\mu = 1.3$), with a flat upper face and the shared surface below:\n\n$$\\frac{1}{f_L} = (1.3-1)\\left(\\frac{1}{\\infty} - \\frac{1}{-30}\\right) = 0.3\\times\\frac{1}{30} = \\frac{1}{100}$$\n\n$$f_L = 100\\ \\text{cm}.$$\n\nIt is converging — a plano-convex shape, as it must be, since the liquid sits in a hollow and so bulges downwards.\n\n**The glass lens** ($\\mu = 1.5$):\n\n$$\\frac{1}{f_g} = (1.5-1)\\left(\\frac{1}{-30} - \\frac{1}{-20}\\right) = 0.5\\left(-\\frac{1}{30}+\\frac{1}{20}\\right) = 0.5\\times\\frac{1}{60} = \\frac{1}{120}$$\n\n$$f_g = 120\\ \\text{cm}.$$\n\nNote that the shared surface enters both calculations with the **same** sign: it is one physical surface, met by the same light travelling the same way.\n\n**Combine in contact** — powers add:\n\n$$\\frac{1}{F} = \\frac{1}{100} + \\frac{1}{120} = \\frac{6+5}{600} = \\frac{11}{600}$$\n\n$$F = \\frac{600}{11}\\ \\text{cm} \\approx 54.5\\ \\text{cm}.$$\n\nThe combination is shorter-focus than either lens alone, as it must be when two converging lenses are put together.\n\n**Answer: $\\dfrac{600}{11}$ cm**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q43",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lenses-in-contact-or-in-series",
+   "format": "single",
+   "question": "A convex lens of focal length 30 cm is placed in contact with a concave lens of focal length 20 cm. An object is placed at 20 cm to the left of this lens system. The distance of the image from the lens in cm is ______.",
+   "options": [
+    "$\\dfrac{60}{7}$",
+    "30",
+    "15",
+    "45"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "15"
+   },
+   "answer_source": "official",
+   "solution": "**Combine the two lenses first.** In contact, powers add. The convex lens has $f_1 = +30$ cm and the concave lens $f_2 = -20$ cm:\n\n$$\\frac{1}{F} = \\frac{1}{30} + \\frac{1}{-20} = \\frac{2-3}{60} = -\\frac{1}{60}$$\n\n$$F = -60\\ \\text{cm}.$$\n\nThe concave lens wins, so the combination is **diverging** — worth noticing before going further, because it tells us the image must come out virtual.\n\n**Apply the thin-lens formula** with $u = -20$ cm (object to the left):\n\n$$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{F}$$\n\n$$\\frac{1}{v} = \\frac{1}{F} + \\frac{1}{u} = -\\frac{1}{60} - \\frac{1}{20} = \\frac{-1-3}{60} = -\\frac{4}{60} = -\\frac{1}{15}$$\n\n$$v = -15\\ \\text{cm}.$$\n\n**Interpret the sign.** The negative $v$ puts the image 15 cm to the **left** of the lens, on the same side as the object: it is virtual and erect, exactly as a diverging system must produce for a real object. The question asks for the *distance*, so the magnitude is what is wanted.\n\n$$\\text{distance} = 15\\ \\text{cm}.$$\n\n**Answer: 15**",
    "svg": null,
    "status": "published",
    "notes": ""

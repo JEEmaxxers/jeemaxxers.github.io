@@ -24,15 +24,22 @@
    "name": "Geometry first, then the critical angle",
    "approach_note": "Find the angle at which the ray actually strikes the face in question — for a ray entering normally, the angle between the two faces transfers directly to the angle of incidence inside. Only then apply sin C = n2/n1, and remember total internal reflection needs the *outer* index to be the smaller one.",
    "count": 1
+  },
+  {
+   "id": "minimum-deviation-from-a-given-index-formula",
+   "name": "Minimum deviation when the index is given as a formula in A",
+   "approach_note": "Start from the prism relation at minimum deviation,\n\n$$\\mu = \\frac{\\sin\\!\\left(\\dfrac{A+\\delta_m}{2}\\right)}{\\sin\\!\\left(\\dfrac{A}{2}\\right)},$$\n\nand substitute the given expression for $\\mu$. The aim is to turn both sides into sines of something, so rewrite a stray cosine with $\\cos x = \\sin(90^\\circ - x)$; the $\\sin(A/2)$ then cancels and equating the arguments finishes it in one line. A $\\mu$ given as $\\cot(A/2)$, $2\\cos(A/2)$ or similar is always a signal to do exactly this.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q40",
@@ -162,6 +169,39 @@
    },
    "answer_source": "official",
    "solution": "**Write down the two angles.** For an equilateral prism $A=60^\\circ$, and the condition gives\n\n$$\\delta_{\\min}=\\frac A2=30^\\circ.$$\n\n**Apply the prism formula.**\n\n$$\\mu=\\frac{\\sin\\left(\\frac{A+\\delta_{\\min}}{2}\\right)}{\\sin\\frac A2}=\\frac{\\sin\\left(\\frac{60^\\circ+30^\\circ}{2}\\right)}{\\sin30^\\circ}=\\frac{\\sin45^\\circ}{\\sin30^\\circ}.$$\n\n**Finish.**\n\n$$\\mu=\\frac{\\frac{\\sqrt2}{2}}{\\frac12}=\\sqrt2.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q45",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 45,
+   "subject": "phy",
+   "unit": "Optics",
+   "chapter": "phy.ray-optics",
+   "chapter_name": "Ray Optics & Optical Instruments",
+   "subtopic": "phy.ray-optics.prisms-and-tir",
+   "pattern_id": "minimum-deviation-from-a-given-index-formula",
+   "format": "single",
+   "question": "The refractive index of a prism with apex angle $A$ is $\\cot A/2$. The angle of minimum deviation is :",
+   "options": [
+    "$\\delta_m = 180° - 2A$",
+    "$\\delta_m = 180° - 3A$",
+    "$\\delta_m = 180° - 4A$",
+    "$\\delta_m = 180° - A$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\delta_m = 180° - 2A$"
+   },
+   "answer_source": "official",
+   "solution": "**The prism relation at minimum deviation.**\n\n$$\\mu = \\frac{\\sin\\!\\left(\\dfrac{A+\\delta_m}{2}\\right)}{\\sin\\!\\left(\\dfrac{A}{2}\\right)}.$$\n\n**Substitute the given index.**\n\n$$\\cot\\frac{A}{2} = \\frac{\\cos\\dfrac{A}{2}}{\\sin\\dfrac{A}{2}} = \\frac{\\sin\\!\\left(\\dfrac{A+\\delta_m}{2}\\right)}{\\sin\\dfrac{A}{2}}.$$\n\nThe $\\sin(A/2)$ cancels from both sides — which is exactly why the index was dressed up as a cotangent:\n\n$$\\sin\\!\\left(\\frac{A+\\delta_m}{2}\\right) = \\cos\\frac{A}{2}.$$\n\n**Turn the cosine into a sine.** Using $\\cos x = \\sin(90^\\circ - x)$,\n\n$$\\sin\\!\\left(\\frac{A+\\delta_m}{2}\\right) = \\sin\\!\\left(90^\\circ - \\frac{A}{2}\\right).$$\n\n**Equate the arguments.**\n\n$$\\frac{A+\\delta_m}{2} = 90^\\circ - \\frac{A}{2} \\quad\\Longrightarrow\\quad A + \\delta_m = 180^\\circ - A \\quad\\Longrightarrow\\quad \\delta_m = 180^\\circ - 2A.$$\n\n**A quick plausibility check.** For $A = 60^\\circ$ this gives $\\delta_m = 60^\\circ$, with $\\mu = \\cot 30^\\circ = \\sqrt{3} \\approx 1.73$ — a high but perfectly physical index, and a believable deviation for an equilateral prism.\n\n**Answer: $\\delta_m = 180° - 2A$**",
    "svg": null,
    "status": "published",
    "notes": ""

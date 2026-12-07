@@ -1282,22 +1282,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "liquid-poured-into-a-curved-lens-face",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A concave-convex lens of refractive index 1.5 and the radii of curvature of its surfaces are 30 cm and 20 cm, respectively. The concave surface is upwards and is filled with a liquid of refractive index 1.3. The focal length of the liquid–glass combination will be",
+   "options": [
+    "$\\dfrac{600}{11}$ cm",
+    "$\\dfrac{700}{11}$ cm",
+    "$\\dfrac{500}{11}$ cm",
+    "$\\dfrac{800}{11}$ cm"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{600}{11}$ cm"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the geometry.** The lens lies with its **concave** face (radius 30 cm) upwards and its **convex** face (radius 20 cm) downwards. Light travels downwards, so take downwards as the positive direction. Both surfaces bulge or hollow in the same sense — the centre of curvature of each lies *above* the surface — so with this convention\n\n$$R_{\\text{top}} = -30\\ \\text{cm}, \\qquad R_{\\text{bottom}} = -20\\ \\text{cm}.$$\n\nThe liquid poured into the hollow forms a **second thin lens in contact** with the glass: flat on top where it meets the air, and taking the shape of the glass surface underneath.\n\n**The liquid lens** ($\\mu = 1.3$), with a flat upper face and the shared surface below:\n\n$$\\frac{1}{f_L} = (1.3-1)\\left(\\frac{1}{\\infty} - \\frac{1}{-30}\\right) = 0.3\\times\\frac{1}{30} = \\frac{1}{100}$$\n\n$$f_L = 100\\ \\text{cm}.$$\n\nIt is converging — a plano-convex shape, as it must be, since the liquid sits in a hollow and so bulges downwards.\n\n**The glass lens** ($\\mu = 1.5$):\n\n$$\\frac{1}{f_g} = (1.5-1)\\left(\\frac{1}{-30} - \\frac{1}{-20}\\right) = 0.5\\left(-\\frac{1}{30}+\\frac{1}{20}\\right) = 0.5\\times\\frac{1}{60} = \\frac{1}{120}$$\n\n$$f_g = 120\\ \\text{cm}.$$\n\nNote that the shared surface enters both calculations with the **same** sign: it is one physical surface, met by the same light travelling the same way.\n\n**Combine in contact** — powers add:\n\n$$\\frac{1}{F} = \\frac{1}{100} + \\frac{1}{120} = \\frac{6+5}{600} = \\frac{11}{600}$$\n\n$$F = \\frac{600}{11}\\ \\text{cm} \\approx 54.5\\ \\text{cm}.$$\n\nThe combination is shorter-focus than either lens alone, as it must be when two converging lenses are put together.\n\n**Answer: $\\dfrac{600}{11}$ cm**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q42",
@@ -1340,22 +1345,27 @@
    "unit": "Optics",
    "chapter": "phy.ray-optics",
    "chapter_name": "Ray Optics & Optical Instruments",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.ray-optics.lenses",
+   "pattern_id": "lenses-in-contact-or-in-series",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A convex lens of focal length 30 cm is placed in contact with a concave lens of focal length 20 cm. An object is placed at 20 cm to the left of this lens system. The distance of the image from the lens in cm is ______.",
+   "options": [
+    "$\\dfrac{60}{7}$",
+    "30",
+    "15",
+    "45"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "15"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Combine the two lenses first.** In contact, powers add. The convex lens has $f_1 = +30$ cm and the concave lens $f_2 = -20$ cm:\n\n$$\\frac{1}{F} = \\frac{1}{30} + \\frac{1}{-20} = \\frac{2-3}{60} = -\\frac{1}{60}$$\n\n$$F = -60\\ \\text{cm}.$$\n\nThe concave lens wins, so the combination is **diverging** — worth noticing before going further, because it tells us the image must come out virtual.\n\n**Apply the thin-lens formula** with $u = -20$ cm (object to the left):\n\n$$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{F}$$\n\n$$\\frac{1}{v} = \\frac{1}{F} + \\frac{1}{u} = -\\frac{1}{60} - \\frac{1}{20} = \\frac{-1-3}{60} = -\\frac{4}{60} = -\\frac{1}{15}$$\n\n$$v = -15\\ \\text{cm}.$$\n\n**Interpret the sign.** The negative $v$ puts the image 15 cm to the **left** of the lens, on the same side as the object: it is virtual and erect, exactly as a diverging system must produce for a real object. The question asks for the *distance*, so the magnitude is what is wanted.\n\n$$\\text{distance} = 15\\ \\text{cm}.$$\n\n**Answer: 15**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q44",

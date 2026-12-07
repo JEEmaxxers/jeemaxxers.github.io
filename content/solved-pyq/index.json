@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 825,
+   "count": 830,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 274,
+     "count": 279,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1645,13 +1645,13 @@
          "slug": "ray-optics",
          "fullSlug": "phy-ray-optics",
          "name": "Ray Optics & Optical Instruments",
-         "count": 15,
+         "count": 20,
          "subtopics": [
           {
            "id": "phy.ray-optics.lenses",
            "slug": "lenses",
            "name": "Thin lenses and combinations",
-           "count": 5,
+           "count": 7,
            "patterns": [
             {
              "id": "lens-makers-formula",
@@ -1661,11 +1661,16 @@
             {
              "id": "lenses-in-contact-or-in-series",
              "name": "Add powers in contact; chain the images in series",
-             "count": 2
+             "count": 3
             },
             {
              "id": "silvered-lens",
              "name": "A silvered lens behaves as a mirror",
+             "count": 1
+            },
+            {
+             "id": "liquid-poured-into-a-curved-lens-face",
+             "name": "Liquid lens formed in a curved lens face",
              "count": 1
             }
            ]
@@ -1674,7 +1679,7 @@
            "id": "phy.ray-optics.prisms-and-tir",
            "slug": "prisms-and-tir",
            "name": "Prisms and total internal reflection",
-           "count": 4,
+           "count": 5,
            "patterns": [
             {
              "id": "minimum-deviation",
@@ -1684,6 +1689,34 @@
             {
              "id": "critical-angle-inside-a-prism",
              "name": "Geometry first, then the critical angle",
+             "count": 1
+            },
+            {
+             "id": "minimum-deviation-from-a-given-index-formula",
+             "name": "Minimum deviation when the index is given as a formula in A",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.ray-optics.mirrors",
+           "slug": "mirrors",
+           "name": "Spherical mirrors",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "image-of-each-end",
+             "name": "Apply the mirror formula to each end separately",
+             "count": 1
+            },
+            {
+             "id": "two-positions-same-magnification",
+             "name": "The same magnification happens at two positions",
+             "count": 1
+            },
+            {
+             "id": "identify-the-mirror-from-the-magnification",
+             "name": "Identifying the mirror from the magnification",
              "count": 1
             }
            ]
@@ -1720,19 +1753,14 @@
            ]
           },
           {
-           "id": "phy.ray-optics.mirrors",
-           "slug": "mirrors",
-           "name": "Spherical mirrors",
-           "count": 2,
+           "id": "phy.ray-optics.plane-mirrors",
+           "slug": "plane-mirrors",
+           "name": "Plane mirrors and reflection from two mirrors",
+           "count": 1,
            "patterns": [
             {
-             "id": "image-of-each-end",
-             "name": "Apply the mirror formula to each end separately",
-             "count": 1
-            },
-            {
-             "id": "two-positions-same-magnification",
-             "name": "The same magnification happens at two positions",
+             "id": "deviation-by-two-inclined-mirrors",
+             "name": "Deviation by two inclined mirrors",
              "count": 1
             }
            ]
@@ -5756,10 +5784,10 @@
   }
  },
  "totals": {
-  "published": 825,
+  "published": 830,
   "held": 17,
-  "notTranscribed": 178,
-  "subtopics": 232,
-  "patterns": 634
+  "notTranscribed": 173,
+  "subtopics": 233,
+  "patterns": 638
  }
 }

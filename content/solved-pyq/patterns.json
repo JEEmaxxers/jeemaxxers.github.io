@@ -3249,6 +3249,11 @@
    "id": "silvered-lens",
    "name": "A silvered lens behaves as a mirror",
    "approach_note": "Light crosses the lens, reflects at the silvered face and crosses the lens again, so the equivalent mirror power is 2P_lens + P_mirror. Then treat the whole thing as one mirror: object and image coincide when the object sits at its centre of curvature, a distance 2f from it."
+  },
+  {
+   "id": "liquid-poured-into-a-curved-lens-face",
+   "name": "Liquid lens formed in a curved lens face",
+   "approach_note": "Liquid poured into the hollow of a lens forms a second thin lens **in contact** with it: flat on the free surface ($R = \\infty$) and taking the glass surface's own radius on the other side. Compute the two focal lengths separately with the lens maker's formula and then add powers, $\\dfrac{1}{F} = \\dfrac{1}{f_{\\text{liquid}}} + \\dfrac{1}{f_{\\text{glass}}}$. The one thing to be careful about is that the shared surface appears in **both** calculations with the *same* sign — it is one physical surface, seen by the same light travelling the same way."
   }
  ],
  "phy.ray-optics.mirrors": [
@@ -3261,6 +3266,18 @@
    "id": "two-positions-same-magnification",
    "name": "The same magnification happens at two positions",
    "approach_note": "*Double the size at two different positions* means one real inverted image (m negative) and one virtual erect image (m positive). Solve the mirror formula once for each sign and subtract the two object distances; the answer is usually a round number because the two positions straddle the focus."
+  },
+  {
+   "id": "identify-the-mirror-from-the-magnification",
+   "name": "Identifying the mirror from the magnification",
+   "approach_note": "Read off the sign and size of $m$ first: \"same orientation\" means $m > 0$ (erect, hence virtual), and the height ratio gives $|m|$. Then match against what each mirror can actually do. A **convex** mirror always gives an erect, *diminished*, virtual image. A **concave** mirror gives an erect image only when the object is inside the focus, and that image is always *magnified*. So erect **and** diminished identifies a convex mirror with no calculation at all; the mirror formula is then only needed if the question asks where the object is."
+  }
+ ],
+ "phy.ray-optics.plane-mirrors": [
+  {
+   "id": "deviation-by-two-inclined-mirrors",
+   "name": "Deviation by two inclined mirrors",
+   "approach_note": "A single reflection turns the ray through $\\delta = 180^\\circ - 2\\theta$, where $\\theta$ is the angle of incidence. For two mirrors inclined at $\\alpha$, the two incidence angles are tied together by the triangle formed by the mirrors and the ray between them:\n\n$$\\theta_1 + \\theta_2 = \\alpha,$$\n\nso knowing one gives the other. Adding the two deviations then gives the memorable result\n\n$$\\delta_{\\text{total}} = 360^\\circ - 2\\alpha,$$\n\nwhich depends only on the angle between the mirrors — the individual angles of incidence cancel. Use that as a check on the step-by-step answer."
   }
  ],
  "phy.ray-optics.prisms-and-tir": [
@@ -3273,6 +3290,11 @@
    "id": "critical-angle-inside-a-prism",
    "name": "Geometry first, then the critical angle",
    "approach_note": "Find the angle at which the ray actually strikes the face in question — for a ray entering normally, the angle between the two faces transfers directly to the angle of incidence inside. Only then apply sin C = n2/n1, and remember total internal reflection needs the *outer* index to be the smaller one."
+  },
+  {
+   "id": "minimum-deviation-from-a-given-index-formula",
+   "name": "Minimum deviation when the index is given as a formula in A",
+   "approach_note": "Start from the prism relation at minimum deviation,\n\n$$\\mu = \\frac{\\sin\\!\\left(\\dfrac{A+\\delta_m}{2}\\right)}{\\sin\\!\\left(\\dfrac{A}{2}\\right)},$$\n\nand substitute the given expression for $\\mu$. The aim is to turn both sides into sines of something, so rewrite a stray cosine with $\\cos x = \\sin(90^\\circ - x)$; the $\\sin(A/2)$ then cancels and equating the arguments finishes it in one line. A $\\mu$ given as $\\cot(A/2)$, $2\\cos(A/2)$ or similar is always a signal to do exactly this."
   }
  ],
  "phy.ray-optics.snells-law-and-instruments": [
