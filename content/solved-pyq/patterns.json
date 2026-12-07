@@ -793,6 +793,11 @@
    "id": "activation-energy-from-arrhenius-form",
    "name": "Activation energy read off an Arrhenius expression",
    "approach_note": "Compare the given expression with $k = A e^{-E_a/RT}$ term by term. The constant sitting in the exponent beside $1/T$ is $E_a/R$ in kelvin, so multiply it by $R$ to get $E_a$ — then divide by 1000 if kilojoules are wanted."
+  },
+  {
+   "id": "forward-and-reverse-activation-energies",
+   "name": "Relating the forward and reverse activation energies",
+   "approach_note": "Draw the energy profile rather than hunting for a formula. The transition state is one peak shared by both directions, so the two barriers are measured from opposite sides of it and $\\Delta E=E_{a,f}-E_{a,b}$. For an **exothermic** reaction the products sit lower, so the reverse barrier is the **larger** of the two — a check worth making before writing the answer down."
   }
  ],
  "che.kinetics.first-order-integrated-law": [
@@ -829,6 +834,11 @@
    "id": "completion-time-versus-half-life",
    "name": "Completion time compared with half-life",
    "approach_note": "A zero-order reaction really does finish: $[A]$ falls linearly to zero at $t = [A]_0/k$, which is exactly twice its half-life. A first-order reaction decays exponentially and never reaches zero concentration, so its time for 100% completion is infinite."
+  },
+  {
+   "id": "two-species-with-different-half-lives",
+   "name": "Two first-order species decaying at different rates",
+   "approach_note": "A half-life that does not depend on the starting concentration means **first order**, which is usually the only thing the phrase is there to tell you. Then count in half-lives rather than in rate constants: after a time $t$ a species has gone through $t/t_{1/2}$ of them, so the ratio of two such species is $2^{\\,t/t_{1/2}^{(B)}-t/t_{1/2}^{(A)}}$, and the whole question becomes one power of two."
   }
  ],
  "che.kinetics.rate-law-and-order": [

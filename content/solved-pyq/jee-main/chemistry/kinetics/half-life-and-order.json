@@ -24,16 +24,23 @@
    "name": "Completion time compared with half-life",
    "approach_note": "A zero-order reaction really does finish: $[A]$ falls linearly to zero at $t = [A]_0/k$, which is exactly twice its half-life. A first-order reaction decays exponentially and never reaches zero concentration, so its time for 100% completion is infinite.",
    "count": 1
+  },
+  {
+   "id": "two-species-with-different-half-lives",
+   "name": "Two first-order species decaying at different rates",
+   "approach_note": "A half-life that does not depend on the starting concentration means **first order**, which is usually the only thing the phrase is there to tell you. Then count in half-lives rather than in rate constants: after a time $t$ a species has gone through $t/t_{1/2}$ of them, so the ratio of two such species is $2^{\\,t/t_{1/2}^{(B)}-t/t_{1/2}^{(A)}}$, and the whole question becomes one power of two.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q58",
@@ -93,6 +100,34 @@
    "answer_source": "official",
    "solution": "**Step 1 — read the order off the shape of the plot.** The graph is a straight line **through the origin**, so\n\n$$t_{1/2} \\propto [A]_0$$\n\nThat proportionality is the signature of a **zero-order** reaction, for which\n\n$$t_{1/2} = \\frac{[A]_0}{2k}$$\n\n(For comparison: first order gives a horizontal line, second order gives a $1/[A]_0$ curve.)\n\n**Step 2 — use the proportionality directly.** Because the line passes through the origin, the ratio of the two half-lives equals the ratio of the two concentrations:\n\n$$\\frac{x}{240} = \\frac{1.5 \\times 10^{-3}}{4 \\times 10^{-3}}$$\n\n**Step 3 — solve.**\n\n$$x = 240 \\times \\frac{1.5}{4} = 240 \\times 0.375 = \\boxed{90}\\ \\mathrm{s}$$\n\n**Cross-check through $k$.** From the labelled point, $240 = \\dfrac{4 \\times 10^{-3}}{2k}$, so $k = 8.33 \\times 10^{-6}\\ \\mathrm{mol\\ L^{-1}\\ s^{-1}}$. Then $x = \\dfrac{1.5 \\times 10^{-3}}{2 \\times 8.33 \\times 10^{-6}} = 90\\ \\mathrm{s}$ — the same value.",
    "svg": "<svg viewBox=\"0 0 400 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Half life plotted against initial concentration as a straight line through the origin, with the value x at 1.5 times ten to the minus three and 240 seconds at 4 times ten to the minus three\"><title>Half life against initial concentration</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M80 25 V205 H375\"/><path d=\"M80 205 L350 55\"/></g><g stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 4\" fill=\"none\"><path d=\"M80 80 H305 V205\"/><path d=\"M80 155 H170 V205\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"50\" y=\"90\" text-anchor=\"end\">240</text><text x=\"68\" y=\"157\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"26\" y=\"110\">t</text><text x=\"34\" y=\"114\" font-size=\"9\">1/2</text><text x=\"28\" y=\"130\">s</text><text x=\"170\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">1.5×10⁻³</text><text x=\"312\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">4×10⁻³</text><text x=\"230\" y=\"246\" text-anchor=\"middle\">[A]₀ / mol L⁻¹</text></g><line x1=\"22\" y1=\"117\" x2=\"46\" y2=\"117\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q84",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 84,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.half-life-and-order",
+   "pattern_id": "two-species-with-different-half-lives",
+   "format": "numerical",
+   "question": "A flask is filled with equal moles of A and B. The half lives of A and B are 100 s and 50 s respectively and are independent of the initial concentration. The time required for the concentration of A to be four times that of B is ______ s.\n\n(Given : $\\ln 2 = 0.693$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 200,
+    "text": "200"
+   },
+   "answer_source": "official",
+   "solution": "**What \"independent of the initial concentration\" tells you.** Only a **first-order** process has a half-life that does not depend on how much you started with. So both decompositions are first order, with\n\n$$k_A=\\frac{\\ln 2}{100},\\qquad k_B=\\frac{\\ln 2}{50}=2k_A.$$\n\nB is intrinsically twice as fast as A, which is why A can come to exceed it even though they start equal.\n\n**Count in half-lives.** After a time $t$, species A has been through $t/100$ half-lives and B through $t/50$, so starting from the same amount $a$:\n\n$$[A]=a\\left(\\tfrac12\\right)^{t/100},\\qquad [B]=a\\left(\\tfrac12\\right)^{t/50}.$$\n\n**Take the ratio.** The common $a$ cancels, and subtracting the exponents leaves a single power of two:\n\n$$\\frac{[A]}{[B]}=\\left(\\tfrac12\\right)^{\\frac{t}{100}-\\frac{t}{50}}=\\left(\\tfrac12\\right)^{-t/100}=2^{\\,t/100}$$\n\n**Set it equal to 4.**\n\n$$2^{\\,t/100}=4=2^{2}\\ \\Longrightarrow\\ \\frac{t}{100}=2\\ \\Longrightarrow\\ t=200\\ \\text{s}.$$\n\n**Answer: 200 s**\n\n**Check by direct substitution.** At $t=200$ s, A has had two half-lives and B has had four:\n\n$$[A]=\\frac{a}{4},\\qquad [B]=\\frac{a}{16},\\qquad \\frac{[A]}{[B]}=4.\\ \\checkmark$$\n\n**The same thing with rate constants.** If you prefer exponentials,\n\n$$\\frac{[A]}{[B]}=\\frac{ae^{-k_At}}{ae^{-k_Bt}}=e^{(k_B-k_A)t}=e^{k_At}=4,$$\n\nso $k_At=\\ln4=2\\ln2$ and $t=2\\ln2/(\\ln2/100)=200$ s. The $\\ln 2$ cancels — which is why the value 0.693 supplied in the question is never actually needed. Noticing that in advance saves the arithmetic entirely.\n\n**The idea in one line.** Because $k_B=2k_A$, every 100 seconds costs A one halving and B two, so the ratio $[A]/[B]$ doubles every 100 seconds. To reach a factor of four takes 200 seconds.",
+   "svg": null,
    "status": "published",
    "notes": ""
   }

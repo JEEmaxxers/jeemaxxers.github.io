@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **263** |
+| **Published so far** | **267** |
 | Held (not published) | 16 |
-| Not yet transcribed | 66 |
+| Not yet transcribed | 62 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 82 | 97 | 263 |
-| Subtopics used | 53 | 49 | 51 | 153 |
-| Patterns used | 79 | 76 | 87 | 242 |
+| Published questions | 84 | 86 | 97 | 267 |
+| Subtopics used | 53 | 53 | 51 | 157 |
+| Patterns used | 79 | 80 | 87 | 246 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-932 published, 22 held, 66 still to transcribe, of 1020 questions in the two
+936 published, 22 held, 62 still to transcribe, of 1020 questions in the two
 batches. Built site: 651 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -203,6 +203,7 @@ batches. Built site: 651 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Some Basic Concepts of Chemistry (Mole Concept) | 4 | 3 | 4 |
 | Chemistry | Chemical Thermodynamics | 4 | 2 | 4 |
 | Chemistry | Equilibrium | 4 | 2 | 3 |
+| Chemistry | Chemical Kinetics | 4 | 4 | 4 |
 
 ---
 

@@ -2661,11 +2661,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.half-life-and-order",
+   "pattern_id": "two-species-with-different-half-lives",
    "format": "numerical",
-   "question": "",
+   "question": "A flask is filled with equal moles of A and B. The half lives of A and B are 100 s and 50 s respectively and are independent of the initial concentration. The time required for the concentration of A to be four times that of B is ______ s.\n\n(Given : $\\ln 2 = 0.693$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2673,10 +2673,10 @@
     "text": "200"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What \"independent of the initial concentration\" tells you.** Only a **first-order** process has a half-life that does not depend on how much you started with. So both decompositions are first order, with\n\n$$k_A=\\frac{\\ln 2}{100},\\qquad k_B=\\frac{\\ln 2}{50}=2k_A.$$\n\nB is intrinsically twice as fast as A, which is why A can come to exceed it even though they start equal.\n\n**Count in half-lives.** After a time $t$, species A has been through $t/100$ half-lives and B through $t/50$, so starting from the same amount $a$:\n\n$$[A]=a\\left(\\tfrac12\\right)^{t/100},\\qquad [B]=a\\left(\\tfrac12\\right)^{t/50}.$$\n\n**Take the ratio.** The common $a$ cancels, and subtracting the exponents leaves a single power of two:\n\n$$\\frac{[A]}{[B]}=\\left(\\tfrac12\\right)^{\\frac{t}{100}-\\frac{t}{50}}=\\left(\\tfrac12\\right)^{-t/100}=2^{\\,t/100}$$\n\n**Set it equal to 4.**\n\n$$2^{\\,t/100}=4=2^{2}\\ \\Longrightarrow\\ \\frac{t}{100}=2\\ \\Longrightarrow\\ t=200\\ \\text{s}.$$\n\n**Answer: 200 s**\n\n**Check by direct substitution.** At $t=200$ s, A has had two half-lives and B has had four:\n\n$$[A]=\\frac{a}{4},\\qquad [B]=\\frac{a}{16},\\qquad \\frac{[A]}{[B]}=4.\\ \\checkmark$$\n\n**The same thing with rate constants.** If you prefer exponentials,\n\n$$\\frac{[A]}{[B]}=\\frac{ae^{-k_At}}{ae^{-k_Bt}}=e^{(k_B-k_A)t}=e^{k_At}=4,$$\n\nso $k_At=\\ln4=2\\ln2$ and $t=2\\ln2/(\\ln2/100)=200$ s. The $\\ln 2$ cancels — which is why the value 0.693 supplied in the question is never actually needed. Noticing that in advance saves the arithmetic entirely.\n\n**The idea in one line.** Because $k_B=2k_A$, every 100 seconds costs A one halving and B two, so the ratio $[A]/[B]$ doubles every 100 seconds. To reach a factor of four takes 200 seconds.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q85",

@@ -1749,22 +1749,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.first-order-integrated-law",
+   "pattern_id": "time-for-a-given-conversion",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "In a first order decomposition reaction, the time taken for the decomposition of reactant to one fourth and one eighth of its initial concentration are $t_1$ and $t_2$ (s), respectively. The ratio $t_1/t_2$ will be:",
+   "options": [
+    "$\\dfrac{4}{3}$",
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{2}{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{2}{3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count in half-lives.** For a first-order reaction the half-life is constant, so each halving takes the same time $t_{1/2}$:\n\n$$a\\ \\to\\ \\frac{a}{2}\\ \\to\\ \\frac{a}{4}\\ \\to\\ \\frac{a}{8}$$\n\n- Falling to **one fourth** is two halvings: $t_1=2\\,t_{1/2}$.\n- Falling to **one eighth** is three halvings: $t_2=3\\,t_{1/2}$.\n\n$$\\frac{t_1}{t_2}=\\frac{2t_{1/2}}{3t_{1/2}}=\\frac{2}{3}$$\n\n**Answer: $\\dfrac{2}{3}$, option (4).**\n\n**The same result from the integrated law.** With $k=\\dfrac{2.303}{t}\\log\\dfrac{a}{a_t}$,\n\n$$t_1=\\frac{2.303}{k}\\log 4=\\frac{\\ln 4}{k},\\qquad t_2=\\frac{2.303}{k}\\log 8=\\frac{\\ln 8}{k},$$\n\n$$\\frac{t_1}{t_2}=\\frac{\\ln 4}{\\ln 8}=\\frac{2\\ln 2}{3\\ln 2}=\\frac{2}{3}.$$\n\nThe rate constant and $\\ln2$ both cancel, so no numerical data is needed — which is why the question supplies none.\n\n**A check on which way the ratio goes.** Decomposing further takes longer, so $t_2>t_1$ and the ratio $t_1/t_2$ must be **less than 1**. That alone eliminates options (1) and (2), leaving $3/4$ and $2/3$; the half-life count then picks between them. Option (3), $3/4$, is what you get by inverting the fractions one eighth and one fourth rather than counting halvings.\n\n**Why this works only for first order.** The constancy of the half-life is special to first order. For a zero-order reaction each successive half-life is shorter, and for second order each is longer, so the same question for any other order would need the concentrations themselves, not just their ratios.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q55",

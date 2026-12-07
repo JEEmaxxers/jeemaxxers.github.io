@@ -24,16 +24,23 @@
    "name": "Activation energy read off an Arrhenius expression",
    "approach_note": "Compare the given expression with $k = A e^{-E_a/RT}$ term by term. The constant sitting in the exponent beside $1/T$ is $E_a/R$ in kelvin, so multiply it by $R$ to get $E_a$ — then divide by 1000 if kilojoules are wanted.",
    "count": 1
+  },
+  {
+   "id": "forward-and-reverse-activation-energies",
+   "name": "Relating the forward and reverse activation energies",
+   "approach_note": "Draw the energy profile rather than hunting for a formula. The transition state is one peak shared by both directions, so the two barriers are measured from opposite sides of it and $\\Delta E=E_{a,f}-E_{a,b}$. For an **exothermic** reaction the products sit lower, so the reverse barrier is the **larger** of the two — a check worth making before writing the answer down.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q74",
@@ -121,6 +128,34 @@
    "answer_source": "official",
    "solution": "**Step 1 — test Statement I with the Arrhenius equation.**\n\n$$E_a = 12.6\\ \\mathrm{kcal\\ mol^{-1}} = 12.6 \\times 4.2 = 52.92\\ \\mathrm{kJ\\ mol^{-1}} = 52\\,920\\ \\mathrm{J\\ mol^{-1}}$$\n\n$$\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right) = \\frac{52\\,920}{8.314}\\left(\\frac{1}{298} - \\frac{1}{308}\\right)$$\n\n$$= 6365 \\times \\frac{308 - 298}{298 \\times 308} = 6365 \\times \\frac{10}{91\\,784} = 0.6935$$\n\n$$\\frac{k_2}{k_1} = e^{0.6935} = 2.00$$\n\nThe rate constant is indeed doubled. **Statement I is true** — this is the arithmetic behind the familiar rule of thumb that reaction rates roughly double for every $10\\,^\\circ\\mathrm{C}$ rise near room temperature.\n\n**Step 2 — test Statement II against the first-order law.** For a first-order reaction\n\n$$t_{1/2} = \\frac{0.693}{k}$$\n\nwhich contains no concentration at all. The correct graph is therefore a **horizontal line**. The graph shown rises linearly with $[A]_0$, which belongs to a **zero**-order reaction ($t_{1/2} = [A]_0/2k$). **Statement II is false.**\n\n**Step 3 — choose.** Statement I true, Statement II false — option **(3)**.\n\n**Worth filing away.** Concentration-independent half-life is the defining experimental test for first order; it is exactly what makes radioactive decay quotable as a single number.",
    "svg": "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Half life rising as a straight line with initial concentration\"><title>Half life against initial concentration</title><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M80 20 V180 H330\"/><path d=\"M80 180 L285 40\"/></g><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"13\"><text x=\"34\" y=\"92\">t</text><text x=\"42\" y=\"96\" font-size=\"9\">1/2</text><text x=\"38\" y=\"112\">s</text><text x=\"200\" y=\"208\" text-anchor=\"middle\">[A]₀ / mol L⁻¹</text></g><line x1=\"30\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q57",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.arrhenius-and-activation-energy",
+   "pattern_id": "forward-and-reverse-activation-energies",
+   "format": "numerical",
+   "question": "An exothermic reaction $\\mathrm{X}\\to\\mathrm{Y}$ has an activation energy 30 kJ mol$^{-1}$. If energy change $\\Delta E$ during the reaction is $-20$ kJ, then the activation energy for the reverse reaction in kJ is ______. (Integer answer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 50,
+    "text": "50"
+   },
+   "answer_source": "official",
+   "solution": "**Picture the energy profile.** Put the reactant X at zero on the energy axis. Two things are then fixed:\n\n- the transition state lies $E_{a,f}=30$ kJ above X;\n- the product Y lies $\\Delta E=-20$ kJ relative to X, i.e. 20 kJ **below** it, because the reaction is exothermic.\n\n$$\\text{X at }0\\qquad\\text{peak at }+30\\qquad\\text{Y at }-20$$\n\n**Read the reverse barrier straight off.** The reverse reaction starts at Y and must climb to the *same* peak — a transition state belongs to both directions:\n\n$$E_{a,b}=(+30)-(-20)=50\\ \\text{kJ mol}^{-1}.$$\n\n**The relation this encodes.**\n\n$$\\Delta E=E_{a,f}-E_{a,b}\\ \\Longrightarrow\\ E_{a,b}=E_{a,f}-\\Delta E=30-(-20)=50$$\n\n**Answer: 50**\n\n**A check that costs nothing.** For an **exothermic** reaction the products are lower than the reactants, so the uphill climb is longer from the product side: $E_{a,b}>E_{a,f}$ always. Here $50>30$, as it must be. Getting $10$ instead — by subtracting 20 rather than adding it — breaks that rule immediately, which is why the sign of $\\Delta E$ is worth writing into the diagram rather than into a formula.\n\n**Why both barriers are positive.** An activation energy is a climb, so it can never be negative; $\\Delta E$ can be of either sign because it only compares two levels. The pair $(30,50)$ with $\\Delta E=-20$ is self-consistent: the difference of the barriers reproduces the energy change.\n\n**What this means for the equilibrium.** Since the reverse barrier is the larger, the reverse rate constant is the smaller at any temperature, and $K=k_f/k_b>1$ — the equilibrium favours Y, which is what being exothermic buys here.",
+   "svg": null,
    "status": "published",
    "notes": ""
   }

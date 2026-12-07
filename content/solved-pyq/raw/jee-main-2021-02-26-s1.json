@@ -1802,11 +1802,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.kinetics",
    "chapter_name": "Chemical Kinetics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.kinetics.arrhenius-and-activation-energy",
+   "pattern_id": "forward-and-reverse-activation-energies",
    "format": "numerical",
-   "question": "",
+   "question": "An exothermic reaction $\\mathrm{X}\\to\\mathrm{Y}$ has an activation energy 30 kJ mol$^{-1}$. If energy change $\\Delta E$ during the reaction is $-20$ kJ, then the activation energy for the reverse reaction in kJ is ______. (Integer answer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1814,10 +1814,10 @@
     "text": "50"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Picture the energy profile.** Put the reactant X at zero on the energy axis. Two things are then fixed:\n\n- the transition state lies $E_{a,f}=30$ kJ above X;\n- the product Y lies $\\Delta E=-20$ kJ relative to X, i.e. 20 kJ **below** it, because the reaction is exothermic.\n\n$$\\text{X at }0\\qquad\\text{peak at }+30\\qquad\\text{Y at }-20$$\n\n**Read the reverse barrier straight off.** The reverse reaction starts at Y and must climb to the *same* peak — a transition state belongs to both directions:\n\n$$E_{a,b}=(+30)-(-20)=50\\ \\text{kJ mol}^{-1}.$$\n\n**The relation this encodes.**\n\n$$\\Delta E=E_{a,f}-E_{a,b}\\ \\Longrightarrow\\ E_{a,b}=E_{a,f}-\\Delta E=30-(-20)=50$$\n\n**Answer: 50**\n\n**A check that costs nothing.** For an **exothermic** reaction the products are lower than the reactants, so the uphill climb is longer from the product side: $E_{a,b}>E_{a,f}$ always. Here $50>30$, as it must be. Getting $10$ instead — by subtracting 20 rather than adding it — breaks that rule immediately, which is why the sign of $\\Delta E$ is worth writing into the diagram rather than into a formula.\n\n**Why both barriers are positive.** An activation energy is a climb, so it can never be negative; $\\Delta E$ can be of either sign because it only compares two levels. The pair $(30,50)$ with $\\Delta E=-20$ is self-consistent: the difference of the barriers reproduces the energy change.\n\n**What this means for the equilibrium.** Since the reverse barrier is the larger, the reverse rate constant is the smaller at any temperature, and $K=k_f/k_b>1$ — the equilibrium favours Y, which is what being exothermic buys here.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q58",

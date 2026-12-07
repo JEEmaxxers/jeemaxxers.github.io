@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 932,
+   "count": 936,
    "years": [
     2026,
     2025,
@@ -2300,7 +2300,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 304,
+     "count": 308,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2880,18 +2880,18 @@
          "slug": "kinetics",
          "fullSlug": "che-kinetics",
          "name": "Chemical Kinetics",
-         "count": 13,
+         "count": 17,
          "subtopics": [
           {
            "id": "che.kinetics.first-order-integrated-law",
            "slug": "first-order-integrated-law",
            "name": "The first-order integrated rate law",
-           "count": 4,
+           "count": 5,
            "patterns": [
             {
              "id": "time-for-a-given-conversion",
              "name": "Time for a given percentage conversion",
-             "count": 3
+             "count": 4
             },
             {
              "id": "fraction-decomposed-expression",
@@ -2904,7 +2904,7 @@
            "id": "che.kinetics.arrhenius-and-activation-energy",
            "slug": "arrhenius-and-activation-energy",
            "name": "Arrhenius equation and activation energy",
-           "count": 3,
+           "count": 4,
            "patterns": [
             {
              "id": "arrhenius-between-two-temperatures",
@@ -2915,6 +2915,11 @@
              "id": "activation-energy-from-arrhenius-form",
              "name": "Activation energy read off an Arrhenius expression",
              "count": 1
+            },
+            {
+             "id": "forward-and-reverse-activation-energies",
+             "name": "Relating the forward and reverse activation energies",
+             "count": 1
             }
            ]
           },
@@ -2922,7 +2927,7 @@
            "id": "che.kinetics.gas-phase-pressure-kinetics",
            "slug": "gas-phase-pressure-kinetics",
            "name": "Gas-phase kinetics followed by pressure",
-           "count": 2,
+           "count": 3,
            "patterns": [
             {
              "id": "total-pressure-to-partial-pressure",
@@ -2932,7 +2937,7 @@
             {
              "id": "rate-constant-from-total-pressure",
              "name": "Rate constant written in terms of total pressure",
-             "count": 1
+             "count": 2
             }
            ]
           },
@@ -2940,7 +2945,7 @@
            "id": "che.kinetics.half-life-and-order",
            "slug": "half-life-and-order",
            "name": "Half-life and how it depends on order",
-           "count": 2,
+           "count": 3,
            "patterns": [
             {
              "id": "half-life-versus-initial-concentration",
@@ -2950,6 +2955,11 @@
             {
              "id": "completion-time-versus-half-life",
              "name": "Completion time compared with half-life",
+             "count": 1
+            },
+            {
+             "id": "two-species-with-different-half-lives",
+             "name": "Two first-order species decaying at different rates",
              "count": 1
             }
            ]
@@ -6338,10 +6348,10 @@
   }
  },
  "totals": {
-  "published": 932,
+  "published": 936,
   "held": 22,
-  "notTranscribed": 66,
+  "notTranscribed": 62,
   "subtopics": 252,
-  "patterns": 725
+  "patterns": 727
  }
 }

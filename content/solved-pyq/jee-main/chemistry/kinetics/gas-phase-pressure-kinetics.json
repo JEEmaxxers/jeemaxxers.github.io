@@ -23,17 +23,18 @@
    "id": "rate-constant-from-total-pressure",
    "name": "Rate constant written in terms of total pressure",
    "approach_note": "The first-order law needs the reactant's own partial pressure, but the experiment measures the total. Build the pressure table, express $p_{\\text{reactant}}$ through $p_i$ and $p_t$, and substitute into $k = \\dfrac{1}{t}\\ln\\dfrac{p_i}{p_{\\text{reactant}}}$.",
-   "count": 1
+   "count": 2
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q72",
@@ -92,6 +93,39 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — build the pressure table.** Let $x$ be the pressure of $\\mathrm{A}$ that has reacted by time $t$:\n\n| | $\\mathrm{A}$ | $\\mathrm{B}$ | $\\mathrm{C}$ |\n|---|---|---|---|\n| start | $p_i$ | $0$ | $0$ |\n| time $t$ | $p_i - x$ | $x$ | $x$ |\n\n**Step 2 — relate $x$ to the measured total.**\n\n$$p_t = (p_i - x) + x + x = p_i + x \\;\\Rightarrow\\; x = p_t - p_i$$\n\n**Step 3 — get the reactant's own partial pressure.**\n\n$$p_{\\mathrm{A}} = p_i - x = p_i - (p_t - p_i) = 2p_i - p_t$$\n\n**Step 4 — substitute into the first-order law.** For a first-order reaction the pressure of the reactant may stand in for its concentration:\n\n$$k = \\frac{1}{t}\\ln\\frac{p_i}{p_{\\mathrm{A}}} = \\frac{1}{t}\\ln\\frac{p_i}{2p_i - p_t}$$\n\nThis is option **(1)**.\n\n**Check the limits.** At $t = 0$, $p_t = p_i$ and the ratio is $p_i/p_i = 1$, giving $\\ln 1 = 0$ — correct. When the reaction is complete, $p_t = 2p_i$ and the denominator goes to zero, sending the logarithm to infinity — also correct, since a first-order reaction finishes only after infinite time.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q65",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.gas-phase-pressure-kinetics",
+   "pattern_id": "rate-constant-from-total-pressure",
+   "format": "single",
+   "question": "Integrated rate law equation for a first order gas phase reaction is given by\n\n(where $P_i$ is initial pressure and $P_t$ is total pressure at time $t$)",
+   "options": [
+    "$k=\\dfrac{2.303}{t}\\times\\log\\dfrac{\\left(2P_i-P_t\\right)}{P_i}$",
+    "$k=\\dfrac{2.303}{t}\\times\\log\\dfrac{P_i}{\\left(2P_i-P_t\\right)}$",
+    "$k=\\dfrac{2.303}{t}\\times\\log\\dfrac{2P_i}{\\left(2P_i-P_t\\right)}$",
+    "$k=\\dfrac{2.303}{t}\\times\\dfrac{P_i}{\\left(2P_i-P_t\\right)}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$k=\\dfrac{2.303}{t}\\times\\log\\dfrac{P_i}{\\left(2P_i-P_t\\right)}$"
+   },
+   "answer_source": "official",
+   "solution": "**Where the expression $2P_i-P_t$ comes from.** The standard case is a gas decomposing into two gases,\n\n$$\\mathrm{A(g)}\\ \\longrightarrow\\ \\mathrm{B(g)}+\\mathrm{C(g)},$$\n\nso that each molecule consumed produces two. Writing the pressure drop of A as $x$:\n\n| | $\\mathrm{A}$ | $\\mathrm{B}$ | $\\mathrm{C}$ | total |\n| --- | :-: | :-: | :-: | :-: |\n| $t=0$ | $P_i$ | 0 | 0 | $P_i$ |\n| time $t$ | $P_i-x$ | $x$ | $x$ | $P_i+x$ |\n\nThe measured total pressure gives $x$ at once:\n\n$$P_t=P_i+x\\ \\Longrightarrow\\ x=P_t-P_i,$$\n\nand therefore the pressure of the **reactant still left** is\n\n$$P_A=P_i-x=P_i-(P_t-P_i)=2P_i-P_t.$$\n\nThat is the whole trick: a total pressure, which is all a manometer can read, is converted into the partial pressure of A.\n\n**Put it into the first-order integrated law.** For first order, $k=\\dfrac{2.303}{t}\\log\\dfrac{[\\mathrm{A}]_0}{[\\mathrm{A}]_t}$, and at constant volume and temperature pressure stands in for concentration:\n\n$$k=\\frac{2.303}{t}\\log\\frac{P_i}{2P_i-P_t}$$\n\n**Answer: option (2).**\n\n**Three checks that settle the other options without any algebra.**\n\n- **At $t=0$**, $P_t=P_i$, so the reactant pressure is $2P_i-P_i=P_i$ and the ratio inside the log must be 1, giving $\\log 1=0$. Option (3) gives $\\log 2\\neq0$ there, so it is wrong.\n- **The ratio must be \"initial over remaining\"**, which is greater than 1, so the logarithm is positive and $k>0$. Option (1) has it upside down and would make $k$ negative.\n- **A rate constant needs a logarithm at all.** Option (4) has dropped it, leaving a bare ratio of pressures; it would not even reduce to zero at $t=0$, and it is not an integrated rate law of any order.\n\n**Why the factor 2.303 appears.** It is simply $\\ln10$: converting $\\ln$ to $\\log_{10}$ in $kt=\\ln\\!\\big(P_i/P_A\\big)$ introduces it. Its presence in all four options means it decides nothing here, which is a reminder to look at the *structure* of an expression before its constants.",
    "svg": null,
    "status": "published",
    "notes": ""

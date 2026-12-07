@@ -17,7 +17,7 @@
    "id": "time-for-a-given-conversion",
    "name": "Time for a given percentage conversion",
    "approach_note": "Use $k = \\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]}$ in one of two directions. Given $t_{1/2}$ get $k = 0.693/t_{1/2}$ and then $t$; or given two concentrations read the number of ten-fold (or two-fold) drops directly, since each factor of 10 costs the same amount of time.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "fraction-decomposed-expression",
@@ -27,13 +27,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q57",
@@ -148,6 +149,39 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — count the half-lives.**\n\n$$n = \\frac{t}{t_{1/2}} = \\frac{6\\ \\mathrm{h}}{3\\ \\mathrm{h}} = 2$$\n\n**Step 2 — halve twice.** For a first-order reaction the fraction remaining after $n$ half-lives is $\\left(\\tfrac{1}{2}\\right)^n$:\n\n$$\\frac{[A]}{[A]_0} = \\left(\\frac{1}{2}\\right)^{2} = \\frac{1}{4} = 0.25$$\n\n$$\\therefore\\ \\text{sucrose remaining} = \\boxed{25}\\%$$\n\n**Step 3 — the same thing through the rate constant, as a check.**\n\n$$k = \\frac{0.693}{3} = 0.231\\ \\mathrm{h^{-1}}$$\n\n$$\\log\\frac{[A]_0}{[A]} = \\frac{k\\,t}{2.303} = \\frac{0.231 \\times 6}{2.303} = 0.602 = 2\\log 2$$\n\nso $[A]_0/[A] = 4$ and $[A]/[A]_0 = 25\\%$.\n\n**A note on the chemistry.** The hydrolysis of sucrose is really second order — it consumes water too — but water is present in vast excess and its concentration barely changes, so the reaction follows a *pseudo*-first-order rate law. That is why the half-life treatment applies here. (The products rotate plane-polarised light the other way, which is why this is called the **inversion** of cane sugar.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q54",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.kinetics",
+   "chapter_name": "Chemical Kinetics",
+   "subtopic": "che.kinetics.first-order-integrated-law",
+   "pattern_id": "time-for-a-given-conversion",
+   "format": "single",
+   "question": "In a first order decomposition reaction, the time taken for the decomposition of reactant to one fourth and one eighth of its initial concentration are $t_1$ and $t_2$ (s), respectively. The ratio $t_1/t_2$ will be:",
+   "options": [
+    "$\\dfrac{4}{3}$",
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{2}{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Count in half-lives.** For a first-order reaction the half-life is constant, so each halving takes the same time $t_{1/2}$:\n\n$$a\\ \\to\\ \\frac{a}{2}\\ \\to\\ \\frac{a}{4}\\ \\to\\ \\frac{a}{8}$$\n\n- Falling to **one fourth** is two halvings: $t_1=2\\,t_{1/2}$.\n- Falling to **one eighth** is three halvings: $t_2=3\\,t_{1/2}$.\n\n$$\\frac{t_1}{t_2}=\\frac{2t_{1/2}}{3t_{1/2}}=\\frac{2}{3}$$\n\n**Answer: $\\dfrac{2}{3}$, option (4).**\n\n**The same result from the integrated law.** With $k=\\dfrac{2.303}{t}\\log\\dfrac{a}{a_t}$,\n\n$$t_1=\\frac{2.303}{k}\\log 4=\\frac{\\ln 4}{k},\\qquad t_2=\\frac{2.303}{k}\\log 8=\\frac{\\ln 8}{k},$$\n\n$$\\frac{t_1}{t_2}=\\frac{\\ln 4}{\\ln 8}=\\frac{2\\ln 2}{3\\ln 2}=\\frac{2}{3}.$$\n\nThe rate constant and $\\ln2$ both cancel, so no numerical data is needed — which is why the question supplies none.\n\n**A check on which way the ratio goes.** Decomposing further takes longer, so $t_2>t_1$ and the ratio $t_1/t_2$ must be **less than 1**. That alone eliminates options (1) and (2), leaving $3/4$ and $2/3$; the half-life count then picks between them. Option (3), $3/4$, is what you get by inverting the fractions one eighth and one fourth rather than counting halvings.\n\n**Why this works only for first order.** The constancy of the half-life is special to first order. For a zero-order reaction each successive half-life is shorter, and for second order each is longer, so the same question for any other order would need the concentrations themselves, not just their ratios.",
    "svg": null,
    "status": "published",
    "notes": ""
