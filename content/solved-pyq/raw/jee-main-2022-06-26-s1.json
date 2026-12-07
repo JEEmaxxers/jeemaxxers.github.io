@@ -2664,11 +2664,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.alcohols-ethers",
    "chapter_name": "Alcohols, Phenols & Ethers",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.alcohols-ethers.phenols",
+   "pattern_id": "nitration-of-phenol-and-the-steam-volatile-isomer",
    "format": "numerical",
-   "question": "",
+   "question": "Compound 'P' on nitration with dil. $\\text{HNO}_3$ yields two isomers (A) and (B). These isomers can be separated by steam distillation. Isomers (A) and (B) show the intramolecular and intermolecular hydrogen bonding respectively. Compound (P) on reaction with conc. $\\text{HNO}_3$ yields a yellow compound 'C', a strong acid. The number of oxygen atoms is present in compound 'C' ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2676,10 +2676,10 @@
     "text": "7"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify P from the clues.** A compound that gives exactly two nitration isomers, separable by steam distillation, one of them hydrogen bonded *inside* the molecule and the other *between* molecules — that is the classic pair *o*- and *p*-nitrophenol. So\n\n$$\\text{P} = \\text{phenol}, \\qquad \\text{A} = o\\text{-nitrophenol}, \\qquad \\text{B} = p\\text{-nitrophenol}.$$\n\nThe ortho isomer, with its –OH tied to the neighbouring –NO$_2$, cannot bind its neighbours and so is the steam-volatile one.\n\n**Identify C.** With *concentrated* nitric acid the ring, already strongly activated by –OH, is nitrated three times over:\n\n$$\\text{phenol} \\xrightarrow{\\ \\text{conc. HNO}_3\\ } 2,4,6\\text{-trinitrophenol (picric acid)}.$$\n\nEverything in the clue fits: picric acid is bright yellow, and the three nitro groups pull so hard on the phenoxide that it is a genuinely strong acid (p$K_a \\approx 0.4$, comparable with a mineral acid) rather than a feeble one like phenol itself.\n\n**Count the oxygens in picric acid,** $\\text{C}_6\\text{H}_2(\\text{NO}_2)_3\\text{OH}$:\n\n$$3 \\times 2 \\ (\\text{from the three } -\\text{NO}_2) \\ + \\ 1 \\ (\\text{from the } -\\text{OH}) = 7.$$\n\n**Answer: 7**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q90",

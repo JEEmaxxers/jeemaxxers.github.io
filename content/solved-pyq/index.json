@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 774,
+   "count": 780,
    "years": [
     2026,
     2025,
@@ -1976,7 +1976,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 252,
+     "count": 258,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3170,6 +3170,76 @@
          ]
         },
         {
+         "id": "che.alcohols-ethers",
+         "slug": "alcohols-ethers",
+         "fullSlug": "che-alcohols-ethers",
+         "name": "Alcohols, Phenols & Ethers",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "che.alcohols-ethers.phenols",
+           "slug": "phenols",
+           "name": "Phenols: acidity, nitration and reduction",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "counting-compounds-soluble-in-aqueous-naoh",
+             "name": "Counting the compounds soluble in aqueous NaOH",
+             "count": 1
+            },
+            {
+             "id": "nitration-of-phenol-and-the-steam-volatile-isomer",
+             "name": "Nitration of phenol and the steam-volatile isomer",
+             "count": 3
+            },
+            {
+             "id": "phenol-to-arene-with-zinc-dust",
+             "name": "Phenol to arene with zinc dust, with a yield",
+             "count": 1
+            },
+            {
+             "id": "where-the-electrophile-lands-on-phenol",
+             "name": "Where the electrophile lands on phenol",
+             "count": 1
+            },
+            {
+             "id": "compare-acidity-from-pka-values",
+             "name": "Compare acidity from pKa values",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.alcohols-ethers.alcohols-and-ethers",
+           "slug": "alcohols-and-ethers",
+           "name": "Reactions of alcohols and cleavage of ethers",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "dehydration-of-alcohols-and-diols",
+             "name": "Acid dehydration of an alcohol and of a diol",
+             "count": 1
+            },
+            {
+             "id": "ether-cleavage-by-hi",
+             "name": "Which bond of an ether does HI break",
+             "count": 1
+            },
+            {
+             "id": "which-bond-of-the-alcohol-breaks",
+             "name": "Which bond of the alcohol breaks",
+             "count": 1
+            },
+            {
+             "id": "williamson-synthesis-pick-the-right-pairing",
+             "name": "Williamson synthesis: pick the right pairing",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.goc",
          "slug": "goc",
          "fullSlug": "che-goc",
@@ -3666,56 +3736,6 @@
             {
              "id": "aromatic-sequence-then-a-mass-from-gas-volume",
              "name": "An aromatic substitution sequence, then a mass from a gas volume",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.alcohols-ethers",
-         "slug": "alcohols-ethers",
-         "fullSlug": "che-alcohols-ethers",
-         "name": "Alcohols, Phenols & Ethers",
-         "count": 5,
-         "subtopics": [
-          {
-           "id": "che.alcohols-ethers.phenols",
-           "slug": "phenols",
-           "name": "Phenols: acidity, nitration and reduction",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "counting-compounds-soluble-in-aqueous-naoh",
-             "name": "Counting the compounds soluble in aqueous NaOH",
-             "count": 1
-            },
-            {
-             "id": "nitration-of-phenol-and-the-steam-volatile-isomer",
-             "name": "Nitration of phenol and the steam-volatile isomer",
-             "count": 1
-            },
-            {
-             "id": "phenol-to-arene-with-zinc-dust",
-             "name": "Phenol to arene with zinc dust, with a yield",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.alcohols-ethers.alcohols-and-ethers",
-           "slug": "alcohols-and-ethers",
-           "name": "Reactions of alcohols and cleavage of ethers",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "dehydration-of-alcohols-and-diols",
-             "name": "Acid dehydration of an alcohol and of a diol",
-             "count": 1
-            },
-            {
-             "id": "ether-cleavage-by-hi",
-             "name": "Which bond of an ether does HI break",
              "count": 1
             }
            ]
@@ -5506,10 +5526,10 @@
   }
  },
  "totals": {
-  "published": 774,
+  "published": 780,
   "held": 13,
-  "notTranscribed": 233,
+  "notTranscribed": 227,
   "subtopics": 227,
-  "patterns": 592
+  "patterns": 596
  }
 }
