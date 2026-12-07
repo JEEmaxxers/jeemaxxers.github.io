@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 971,
+   "count": 973,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 323,
+     "count": 325,
      "units": [
       {
        "name": "General & Mechanics",
@@ -2338,6 +2338,33 @@
             {
              "id": "photon-energy-and-the-band-gap",
              "name": "Photon wavelength from the band gap",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.communication",
+         "slug": "communication",
+         "fullSlug": "phy-communication",
+         "name": "Communication Systems",
+         "count": 2,
+         "subtopics": [
+          {
+           "id": "phy.communication.amplitude-modulation",
+           "slug": "amplitude-modulation",
+           "name": "Amplitude modulation",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "modulation-index-from-maximum-and-minimum-amplitudes",
+             "name": "Modulation index from the maximum and minimum amplitudes",
+             "count": 1
+            },
+            {
+             "id": "what-amplitude-modulation-varies",
+             "name": "Which signal's amplitude modulation actually varies",
              "count": 1
             }
            ]
@@ -6546,10 +6573,10 @@
   }
  },
  "totals": {
-  "published": 971,
+  "published": 973,
   "held": 25,
-  "notTranscribed": 24,
-  "subtopics": 258,
-  "patterns": 759
+  "notTranscribed": 22,
+  "subtopics": 259,
+  "patterns": 761
  }
 }

@@ -1,0 +1,101 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.communication",
+ "chapterSlug": "communication",
+ "chapterFullSlug": "phy-communication",
+ "chapterName": "Communication Systems",
+ "unit": "Modern Physics",
+ "subtopic": "phy.communication.amplitude-modulation",
+ "subtopicSlug": "amplitude-modulation",
+ "subtopicName": "Amplitude modulation",
+ "patterns": [
+  {
+   "id": "modulation-index-from-maximum-and-minimum-amplitudes",
+   "name": "Modulation index from the maximum and minimum amplitudes",
+   "approach_note": "The envelope swings between $A_c + A_m$ and $A_c - A_m$, so the difference gives $2A_m$ and the sum gives $2A_c$; their ratio is the modulation index directly, with no need to find either amplitude.",
+   "count": 1
+  },
+  {
+   "id": "what-amplitude-modulation-varies",
+   "name": "Which signal's amplitude modulation actually varies",
+   "approach_note": "Keep the three signals apart: the message (information) signal, the carrier, and the modulated wave that results. In amplitude modulation it is the carrier's amplitude that is made to follow the message.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q50",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.communication",
+   "chapter_name": "Communication Systems",
+   "subtopic": "phy.communication.amplitude-modulation",
+   "pattern_id": "what-amplitude-modulation-varies",
+   "format": "single",
+   "question": "Choose the correct statement for amplitude modulation:",
+   "options": [
+    "Amplitude of modulating signal is varied in accordance with the information signal.",
+    "Amplitude of modulated signal is varied in accordance with the information signal.",
+    "Amplitude of carrier signal is varied in accordance with the information signal.",
+    "Amplitude of modulated signal is varied in accordance with the modulating signal."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Amplitude of carrier signal is varied in accordance with the information signal."
+   },
+   "answer_source": "official",
+   "solution": "**Name the three waves.**\n\n- The **information (message) signal**, also called the modulating signal — low frequency, this is what is to be sent.\n- The **carrier** — a high-frequency sinusoid of constant amplitude, which travels well but carries nothing on its own.\n- The **modulated wave** — the output, the thing actually transmitted.\n\n**What amplitude modulation does.** The carrier's amplitude is made to follow the message:\n\n$$c_m(t) = \\left(A_c + A_m\\sin\\omega_m t\\right)\\sin\\omega_c t.$$\n\nThe carrier goes in with constant amplitude $A_c$ and comes out with its amplitude varying in step with the message. Its frequency is untouched — that would be frequency modulation.\n\n**Checking the options.**\n\n- The modulating signal *is* the information signal, so saying it varies in accordance with itself says nothing (option 1).\n- The modulated signal is the result, not the input being acted on; options 2 and 4 describe the output rather than the operation, and option 4 again compares a thing with itself since the modulating signal is the information signal.\n- The carrier is the one wave whose amplitude is deliberately changed.\n\n**The answer is: Amplitude of carrier signal is varied in accordance with the information signal.**",
+   "svg": null,
+   "status": "published",
+   "notes": "\"Modulating signal\" and \"information signal\" are two names for the same wave, which is what makes options 1 and 4 circular. The useful summary is: in AM the carrier's amplitude carries the message; in FM its frequency does."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q29",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.communication",
+   "chapter_name": "Communication Systems",
+   "subtopic": "phy.communication.amplitude-modulation",
+   "pattern_id": "modulation-index-from-maximum-and-minimum-amplitudes",
+   "format": "numerical",
+   "question": "The maximum and minimum amplitude of an amplitude modulated wave is 16 V and 8 V respectively. The modulation index for this amplitude modulated wave is $x \\times 10^{-2}$. The value of $x$ is _____ .",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 33,
+    "text": "33"
+   },
+   "answer_source": "official",
+   "solution": "**What the envelope does.** An amplitude-modulated wave has the carrier amplitude $A_c$ ridden up and down by the message amplitude $A_m$, so the envelope reaches\n\n$$A_{\\max} = A_c + A_m, \\qquad A_{\\min} = A_c - A_m.$$\n\n**Read off the two amplitudes.**\n\n$$A_{\\max} - A_{\\min} = 2A_m = 16 - 8 = 8 \\ \\Rightarrow\\ A_m = 4\\ \\text{V},$$\n$$A_{\\max} + A_{\\min} = 2A_c = 16 + 8 = 24 \\ \\Rightarrow\\ A_c = 12\\ \\text{V}.$$\n\n**The modulation index.**\n\n$$\\mu = \\frac{A_m}{A_c} = \\frac{A_{\\max} - A_{\\min}}{A_{\\max} + A_{\\min}} = \\frac{8}{24} = \\frac{1}{3} = 0.3333\\ldots$$\n\n**Writing it in the asked-for form.**\n\n$$\\mu = 33.33 \\times 10^{-2} \\quad\\Longrightarrow\\quad x = 33.33,$$\n\nwhich to the nearest integer is $x = 33$.\n\n**The answer is $x = 33$ (33.33 before rounding).**",
+   "svg": null,
+   "status": "published",
+   "notes": "The middle step is avoidable: the ratio $(A_{\\max}-A_{\\min})/(A_{\\max}+A_{\\min})$ gives $\\mu$ straight away. That $\\mu < 1$ matters — a modulation index above 1 over-modulates and the envelope no longer reproduces the message."
+  }
+ ]
+}
