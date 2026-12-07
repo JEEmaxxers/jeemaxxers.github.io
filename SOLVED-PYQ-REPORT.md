@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **138** |
-| Held (not published) | 9 |
-| Not yet transcribed | 198 |
+| **Published so far** | **142** |
+| Held (not published) | 10 |
+| Not yet transcribed | 193 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 34 | 36 | 68 | 138 |
-| Subtopics used | 18 | 22 | 33 | 73 |
-| Patterns used | 30 | 33 | 58 | 121 |
+| Published questions | 38 | 36 | 68 | 142 |
+| Subtopics used | 21 | 22 | 33 | 76 |
+| Patterns used | 34 | 33 | 58 | 125 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,9 +51,9 @@ adds.
 
 ### Combined
 
-807 published, 15 held, 198 still to transcribe, of 1020 questions in the two
+811 published, 16 held, 193 still to transcribe, of 1020 questions in the two
 batches. Built site: 629 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 15 held questions confirmed absent from
+0 KaTeX render errors in `dist/`. All 16 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -159,6 +159,7 @@ batches. Built site: 629 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Semiconductor Electronics | 5 | 3 | 4 |
 | Physics | Kinematics (1D, 2D, Projectile, Relative Motion) | 5 | 2 | 5 |
 | Physics | Units, Dimensions & Errors | 5 | 2 | 3 |
+| Physics | Rotational Motion | 4 | 3 | 4 |
 | Chemistry | Purification, Estimation & Tests of Organic Compounds | 8 | 4 | 7 |
 | Chemistry | General Organic Chemistry | 6 | 4 | 5 |
 | Chemistry | p-Block Elements (Groups 13–18) | 6 | 4 | 6 |
@@ -201,8 +202,8 @@ confirms.
 
 ### Batch 2
 
-Nine more are held. Only one is a disagreement with the official key; the other
-eight are source defects — the paper itself does not print something we would
+Ten more are held. Only one is a disagreement with the official key; the other
+nine are source defects — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
@@ -210,6 +211,7 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2022-06-26-s1-q71` | `che.p-block.groups-15-and-16` | The key gives red P₄ for "A + alkali → an oxoacid with no P–H bond", and no option reproduces that chemistry: white P₄ gives H₃PO₂ (two P–H), P₂O₃/H₃PO₃ gives H₃PO₃ (one P–H), and red phosphorus is not attacked by alkali at all. |
 | `jee-main-2022-06-26-s1-q77` | `che.goc.electronic-effects` | Four stereochemically drawn enamines that we could neither redraw faithfully nor derive with confidence. |
 | `jee-main-2024-01-31-s1-q07` | `mat.quadratic.roots-and-coefficients` | Option (1) is printed as ": 1 : 4", its first number missing. Our ratio 1 : 1 : 4 agrees with the key, which selects option (2). |
+| `jee-main-2025-04-08-s2-q28` | `phy.rotation.moment-of-inertia` | Option (1) is a broken image. Our λL³/8π² agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q30` | `phy.kinematics.projectile-motion` | Option (4) is a broken image. Our ratio 2√2 : 1 agrees with the key, which selects option (3). |
 | `jee-main-2025-04-08-s2-q36` | `phy.electrostatics.gauss-law-and-conductors` | Option (3) is a broken image in the source paper. Our derivation agrees with the key. |
 | `jee-main-2025-04-08-s2-q45` | `phy.semiconductors.diode-circuits` | Option (2) prints only the unit "V", its numeral having dropped out. Our derivation (0 V) agrees with the key, which selects option (2). |
@@ -217,7 +219,7 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2025-04-08-s2-q58` | `che.d-f-block.colour-and-magnetic-behaviour` | Option (4) is a broken image. Our ordering (Cr²⁺ > Cr³⁺ > Cu²⁺ > Cu⁺) agrees with the key. |
 | `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3) is a broken image. Our chemistry agrees with the key. |
 
-Six of these nine come from the same paper, `jee-main-2025-04-08-s2`, whose
+Seven of these ten come from the same paper, `jee-main-2025-04-08-s2`, whose
 source crops carry a recurring rendering failure in one option. **Open
 decision:** we have held them for faithfulness. The alternative is to publish
 with a "(option text missing in the source)" placeholder — the answer is never

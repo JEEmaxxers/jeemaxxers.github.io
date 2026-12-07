@@ -3233,6 +3233,16 @@
    "id": "momentum-force-angular-momentum-torque-check",
    "name": "Checking p, F, L and τ from a position vector",
    "approach_note": "Differentiate $\\vec r(t)$ once for $\\vec v$ and twice for $\\vec a$, then form $\\vec p = m\\vec v$, $\\vec F = m\\vec a$, $\\vec L = \\vec r \\times \\vec p$ and $\\vec\\tau = \\vec r \\times \\vec F$. Substitute the time **after** differentiating, and evaluate each of the four statements separately — these questions usually plant the error in the cross products."
+  },
+  {
+   "id": "angular-momentum-conserved-when-mass-is-added",
+   "name": "Angular momentum conserved as mass is added",
+   "approach_note": "Masses placed *gently* on a rotating body exert no external torque about the axis, so $L = I\\omega$ is conserved: $I_1\\omega_1 = I_2\\omega_2$. Build $I_2$ by adding the new masses' contributions to the old moment of inertia — point masses at radius $R$ contribute $mR^2$ each — and the radius cancels out of the ratio, which is why the answer depends only on the masses. Kinetic energy is *not* conserved here; the collision is perfectly inelastic."
+  },
+  {
+   "id": "moment-of-inertia-from-torque-and-spin-up",
+   "name": "Moment of inertia from a torque and a spin-up",
+   "approach_note": "A constant torque gives constant angular acceleration, so $\\alpha = \\dfrac{\\omega_2-\\omega_1}{t}$ and $I = \\tau/\\alpha$. Convert rpm to rad s$^{-1}$ with the factor $2\\pi/60$ before anything else — the $\\pi$ usually cancels against a $\\pi$ in the given torque, which is a good sign the conversion was done right. Then match $I$ to the standard formula for the stated axis, being careful that a disc about a **diameter** is $\\tfrac14MR^2$, not $\\tfrac12MR^2$, and read whether the question wants the radius or the diameter."
   }
  ],
  "phy.rotation.moment-of-inertia": [
@@ -3245,6 +3255,11 @@
    "id": "redistributing-mass-into-new-shapes",
    "name": "Mass redistributed into new shapes at constant density",
    "approach_note": "The material is the same, so the density is unchanged: equate $m/V$ to find the new dimensions before touching any moment of inertia. Then apply the standard formula for each shape, taking care that a disc about its **diameter** is $\\tfrac14 ma^2$, not $\\tfrac12 ma^2$."
+  },
+  {
+   "id": "parallel-axis-over-a-group-of-bodies",
+   "name": "Parallel axis applied body by body",
+   "approach_note": "Moments of inertia about a *common* axis simply add, so handle each body separately and sum. For every body ask one question: how far is **its own centre of mass** from the axis? A body whose centre lies on the axis contributes only its own $I_{\\text{cm}}$ with no $md^2$ term at all, and spotting those first halves the work. Group the identical cases together — in a symmetric arrangement there are usually only two distinct distances."
   }
  ],
  "phy.rotation.rolling-motion": [
@@ -3262,6 +3277,11 @@
    "id": "time-to-start-rolling-from-slipping",
    "name": "Time for a slipping body to start rolling",
    "approach_note": "Kinetic friction acts until $v = \\omega R$. Write $v(t) = v_0 - \\mu g t$ and $\\omega(t) = \\omega_0 + \\dfrac{2\\mu g}{R}t$ for a solid cylinder, then set them equal; $R$ cancels. Check the initial slip direction first — it decides the sign of the friction."
+  },
+  {
+   "id": "kinetic-energy-of-a-rolling-body",
+   "name": "Kinetic energy of a rolling body",
+   "approach_note": "Rolling without slipping means $v = \\omega R$, so the total kinetic energy is\n\n$$K = \\tfrac12Mv^2\\left(1 + \\frac{I_{\\text{cm}}}{MR^2}\\right),$$\n\nwhich is $\\tfrac34Mv^2$ for a disc or cylinder, $\\tfrac{7}{10}Mv^2$ for a solid sphere and $Mv^2$ for a ring. The work needed to stop the body is this whole amount, rotational part included — taking only $\\tfrac12Mv^2$ is the standard slip. Note that neither the radius nor the floor's friction appears in the answer."
   }
  ],
  "phy.semiconductors.diode-circuits": [

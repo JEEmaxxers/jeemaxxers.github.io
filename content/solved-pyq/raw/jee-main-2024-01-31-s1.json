@@ -1601,11 +1601,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "kinetic-energy-of-a-rolling-body",
    "format": "numerical",
-   "question": "",
+   "question": "A solid circular disc of mass 50 kg rolls along a horizontal floor so that its center of mass has a speed of 0.4 m/s. The absolute value of work done on the disc to stop it is ______ J.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1613,10 +1613,10 @@
     "text": "6"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Work–energy theorem.** To bring the disc to rest, the work done on it must remove all of its kinetic energy, so the magnitude of the work is the disc's total kinetic energy.\n\n**A rolling body has two kinds of kinetic energy.**\n\n$$K = \\underbrace{\\tfrac12 M v^2}_{\\text{translation}} + \\underbrace{\\tfrac12 I_{\\text{cm}}\\omega^2}_{\\text{rotation}}.$$\n\nFor a solid disc $I_{\\text{cm}} = \\tfrac12MR^2$, and rolling without slipping gives $\\omega = v/R$, so\n\n$$\\tfrac12 I_{\\text{cm}}\\omega^2 = \\tfrac12\\left(\\tfrac12MR^2\\right)\\frac{v^2}{R^2} = \\tfrac14Mv^2.$$\n\nThe radius cancels, as it always does for a rolling body, and\n\n$$K = \\tfrac12Mv^2 + \\tfrac14Mv^2 = \\tfrac34Mv^2.$$\n\n**Substitute.**\n\n$$K = \\frac{3}{4}(50)(0.4)^2 = \\frac{3}{4}(50)(0.16) = \\frac{3}{4}\\times 8 = 6\\ \\text{J}.$$\n\nTaking only the translational part would give 4 J; the extra 2 J is the spin that also has to be stopped.\n\n**Answer: 6**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q53",

@@ -30,15 +30,23 @@
    "name": "Time for a slipping body to start rolling",
    "approach_note": "Kinetic friction acts until $v = \\omega R$. Write $v(t) = v_0 - \\mu g t$ and $\\omega(t) = \\omega_0 + \\dfrac{2\\mu g}{R}t$ for a solid cylinder, then set them equal; $R$ cancels. Check the initial slip direction first — it decides the sign of the friction.",
    "count": 1
+  },
+  {
+   "id": "kinetic-energy-of-a-rolling-body",
+   "name": "Kinetic energy of a rolling body",
+   "approach_note": "Rolling without slipping means $v = \\omega R$, so the total kinetic energy is\n\n$$K = \\tfrac12Mv^2\\left(1 + \\frac{I_{\\text{cm}}}{MR^2}\\right),$$\n\nwhich is $\\tfrac34Mv^2$ for a disc or cylinder, $\\tfrac{7}{10}Mv^2$ for a solid sphere and $Mv^2$ for a ring. The work needed to stop the body is this whole amount, rotational part included — taking only $\\tfrac12Mv^2$ is the standard slip. Note that neither the radius nor the floor's friction appears in the answer.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s2-q31",
@@ -135,6 +143,34 @@
    },
    "answer_source": "official",
    "solution": "**Which way does the contact point slip?** The surface speed of the rim is $\\omega_0 R = \\dfrac{v_0}{4}$, which is less than the centre's speed $v_0$. So the contact point slides **forwards**, and kinetic friction acts **backwards** on the cylinder.\n\n**Translation.** Friction decelerates the centre:\n$$a = -\\mu_K g = -0.25 \\times 9.8 = -2.45\\ \\mathrm{m/s^2}, \\qquad v(t) = v_0 - 2.45\\,t.$$\n\n**Rotation.** The same friction, acting at the rim, provides a torque that speeds the spin up. For a solid cylinder $I = \\tfrac12 mR^2$, so\n$$\\alpha = \\frac{\\mu_K m g R}{\\tfrac12 mR^2} = \\frac{2\\mu_K g}{R} = \\frac{4.9}{R}, \\qquad \\omega(t) = \\frac{v_0}{4R} + \\frac{4.9}{R}\\,t.$$\n\n**Rolling begins when $v = \\omega R$.** The $R$ cancels:\n$$v_0 - 2.45\\,t = \\frac{v_0}{4} + 4.9\\,t \\;\\Longrightarrow\\; \\frac{3v_0}{4} = 7.35\\,t.$$\n\n**Substitute $v_0 = 49$ m/s.**\n$$t = \\frac{0.75 \\times 49}{7.35} = \\frac{36.75}{7.35} = 5\\ \\mathrm{s}.$$\n\n*(The radius $R$ and length $L$ never enter the answer.)*\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q52",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 52,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "kinetic-energy-of-a-rolling-body",
+   "format": "numerical",
+   "question": "A solid circular disc of mass 50 kg rolls along a horizontal floor so that its center of mass has a speed of 0.4 m/s. The absolute value of work done on the disc to stop it is ______ J.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 6,
+    "text": "6"
+   },
+   "answer_source": "official",
+   "solution": "**Work–energy theorem.** To bring the disc to rest, the work done on it must remove all of its kinetic energy, so the magnitude of the work is the disc's total kinetic energy.\n\n**A rolling body has two kinds of kinetic energy.**\n\n$$K = \\underbrace{\\tfrac12 M v^2}_{\\text{translation}} + \\underbrace{\\tfrac12 I_{\\text{cm}}\\omega^2}_{\\text{rotation}}.$$\n\nFor a solid disc $I_{\\text{cm}} = \\tfrac12MR^2$, and rolling without slipping gives $\\omega = v/R$, so\n\n$$\\tfrac12 I_{\\text{cm}}\\omega^2 = \\tfrac12\\left(\\tfrac12MR^2\\right)\\frac{v^2}{R^2} = \\tfrac14Mv^2.$$\n\nThe radius cancels, as it always does for a rolling body, and\n\n$$K = \\tfrac12Mv^2 + \\tfrac14Mv^2 = \\tfrac34Mv^2.$$\n\n**Substitute.**\n\n$$K = \\frac{3}{4}(50)(0.4)^2 = \\frac{3}{4}(50)(0.16) = \\frac{3}{4}\\times 8 = 6\\ \\text{J}.$$\n\nTaking only the translational part would give 4 J; the extra 2 J is the spin that also has to be stopped.\n\n**Answer: 6**",
    "svg": null,
    "status": "published",
    "notes": ""

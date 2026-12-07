@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 807,
+   "count": 811,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 256,
+     "count": 260,
      "units": [
       {
        "name": "General & Mechanics",
@@ -112,6 +112,99 @@
              "id": "fractional-error-from-the-exponents",
              "name": "Fractional error from the exponents",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.rotation",
+         "slug": "rotation",
+         "fullSlug": "phy-rotation",
+         "name": "Rotational Motion",
+         "count": 12,
+         "subtopics": [
+          {
+           "id": "phy.rotation.kinematics-torque-and-angular-momentum",
+           "slug": "kinematics-torque-and-angular-momentum",
+           "name": "Rotational kinematics, torque and angular momentum",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "angular-acceleration-from-theta-of-t",
+             "name": "Angular acceleration by differentiating θ(t)",
+             "count": 1
+            },
+            {
+             "id": "angles-in-successive-equal-intervals",
+             "name": "Angles swept in successive equal intervals",
+             "count": 1
+            },
+            {
+             "id": "momentum-force-angular-momentum-torque-check",
+             "name": "Checking p, F, L and τ from a position vector",
+             "count": 1
+            },
+            {
+             "id": "angular-momentum-conserved-when-mass-is-added",
+             "name": "Angular momentum conserved as mass is added",
+             "count": 1
+            },
+            {
+             "id": "moment-of-inertia-from-torque-and-spin-up",
+             "name": "Moment of inertia from a torque and a spin-up",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.rotation.rolling-motion",
+           "slug": "rolling-motion",
+           "name": "Rolling motion",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "identifying-the-body-from-rolling-height",
+             "name": "Identifying a rolling body from the height it reaches",
+             "count": 1
+            },
+            {
+             "id": "force-applied-at-the-top-of-a-rolling-body",
+             "name": "Force applied at the top of a rolling body",
+             "count": 1
+            },
+            {
+             "id": "time-to-start-rolling-from-slipping",
+             "name": "Time for a slipping body to start rolling",
+             "count": 1
+            },
+            {
+             "id": "kinetic-energy-of-a-rolling-body",
+             "name": "Kinetic energy of a rolling body",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.rotation.moment-of-inertia",
+           "slug": "moment-of-inertia",
+           "name": "Moment of inertia",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "equating-two-moments-of-inertia",
+             "name": "Equating the moments of inertia of two bodies",
+             "count": 1
+            },
+            {
+             "id": "redistributing-mass-into-new-shapes",
+             "name": "Mass redistributed into new shapes at constant density",
+             "count": 1
+            },
+            {
+             "id": "parallel-axis-over-a-group-of-bodies",
+             "name": "Parallel axis applied body by body",
+             "count": 1
             }
            ]
           }
@@ -422,79 +515,6 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.rotation",
-         "slug": "rotation",
-         "fullSlug": "phy-rotation",
-         "name": "Rotational Motion",
-         "count": 8,
-         "subtopics": [
-          {
-           "id": "phy.rotation.rolling-motion",
-           "slug": "rolling-motion",
-           "name": "Rolling motion",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "identifying-the-body-from-rolling-height",
-             "name": "Identifying a rolling body from the height it reaches",
-             "count": 1
-            },
-            {
-             "id": "force-applied-at-the-top-of-a-rolling-body",
-             "name": "Force applied at the top of a rolling body",
-             "count": 1
-            },
-            {
-             "id": "time-to-start-rolling-from-slipping",
-             "name": "Time for a slipping body to start rolling",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.rotation.kinematics-torque-and-angular-momentum",
-           "slug": "kinematics-torque-and-angular-momentum",
-           "name": "Rotational kinematics, torque and angular momentum",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "angular-acceleration-from-theta-of-t",
-             "name": "Angular acceleration by differentiating θ(t)",
-             "count": 1
-            },
-            {
-             "id": "angles-in-successive-equal-intervals",
-             "name": "Angles swept in successive equal intervals",
-             "count": 1
-            },
-            {
-             "id": "momentum-force-angular-momentum-torque-check",
-             "name": "Checking p, F, L and τ from a position vector",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.rotation.moment-of-inertia",
-           "slug": "moment-of-inertia",
-           "name": "Moment of inertia",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "equating-two-moments-of-inertia",
-             "name": "Equating the moments of inertia of two bodies",
-             "count": 1
-            },
-            {
-             "id": "redistributing-mass-into-new-shapes",
-             "name": "Mass redistributed into new shapes at constant density",
              "count": 1
             }
            ]
@@ -5642,10 +5662,10 @@
   }
  },
  "totals": {
-  "published": 807,
-  "held": 15,
-  "notTranscribed": 198,
+  "published": 811,
+  "held": 16,
+  "notTranscribed": 193,
   "subtopics": 229,
-  "patterns": 616
+  "patterns": 620
  }
 }

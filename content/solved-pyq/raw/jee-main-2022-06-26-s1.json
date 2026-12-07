@@ -1072,22 +1072,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "angular-momentum-conserved-when-mass-is-added",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A thin circular ring of mass $M$ and radius $R$ is rotating with a constant angular velocity $2\\ \\text{rad s}^{-1}$ in a horizontal plane about an axis vertical to its plane and passing through the center of the ring. If two objects each of mass $m$ be attached gently to the opposite ends of a diameter of ring, the ring will then rotate with an angular velocity (in $\\text{rad s}^{-1}$).",
+   "options": [
+    "$\\dfrac{M}{(M+m)}$",
+    "$\\dfrac{(M+2m)}{2M}$",
+    "$\\dfrac{2M}{(M+2m)}$",
+    "$\\dfrac{2(M+2m)}{M}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{2M}{(M+2m)}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Why angular momentum is conserved.** The masses are attached *gently* — placed on, not thrown at — so they exert no external torque about the vertical axis. Hence\n\n$$I_1\\omega_1 = I_2\\omega_2.$$\n\n**The two moments of inertia.** A thin ring about its central perpendicular axis has all of its mass at radius $R$:\n\n$$I_1 = MR^2.$$\n\nThe two added objects sit on the ring, also at radius $R$, and count as point masses:\n\n$$I_2 = MR^2 + 2mR^2 = (M+2m)R^2.$$\n\n**Solve.**\n\n$$MR^2 \\times 2 = (M+2m)R^2\\,\\omega_2 \\quad\\Longrightarrow\\quad \\omega_2 = \\frac{2M}{M+2m}.$$\n\nThe radius cancels, so the answer depends only on the masses — and $\\omega_2 < 2\\ \\text{rad s}^{-1}$, as it must be when inertia is added to a freely spinning body.\n\n**A caution.** Kinetic energy is *not* conserved here. $K = \\tfrac{L^2}{2I}$ with $L$ fixed and $I$ increased, so energy is lost — this is the rotational version of a perfectly inelastic collision.\n\n**Answer: $\\dfrac{2M}{(M+2m)}$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q36",

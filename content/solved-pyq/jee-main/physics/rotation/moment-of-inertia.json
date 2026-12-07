@@ -24,16 +24,23 @@
    "name": "Mass redistributed into new shapes at constant density",
    "approach_note": "The material is the same, so the density is unchanged: equate $m/V$ to find the new dimensions before touching any moment of inertia. Then apply the standard formula for each shape, taking care that a disc about its **diameter** is $\\tfrac14 ma^2$, not $\\tfrac12 ma^2$.",
    "count": 1
+  },
+  {
+   "id": "parallel-axis-over-a-group-of-bodies",
+   "name": "Parallel axis applied body by body",
+   "approach_note": "Moments of inertia about a *common* axis simply add, so handle each body separately and sum. For every body ask one question: how far is **its own centre of mass** from the axis? A body whose centre lies on the axis contributes only its own $I_{\\text{cm}}$ with no $md^2$ term at all, and spotting those first halves the work. Group the identical cases together — in a symmetric arrangement there are usually only two distinct distances.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q50",
@@ -92,6 +99,39 @@
    },
    "answer_source": "official",
    "solution": "**Find $r$ from the density.** The material is unchanged, so density is the same. For the original sphere $M = \\rho \\cdot \\tfrac43\\pi R^3$, and for the small one\n$$\\frac{M}{8} = \\rho \\cdot \\frac43\\pi r^3 \\;\\Longrightarrow\\; r^3 = \\frac{R^3}{8} \\;\\Longrightarrow\\; r = \\frac{R}{2}.$$\n\n**Moment of inertia of the small sphere** (about an axis through its centre):\n$$I_1 = \\frac25 \\left(\\frac{M}{8}\\right) r^2 = \\frac25 \\cdot \\frac{M}{8} \\cdot \\frac{R^2}{4} = \\frac{MR^2}{80}.$$\n\n**Moment of inertia of the disc about its diameter.** Its mass is the rest, $\\dfrac{7M}{8}$, and its radius is $2R$. For a disc about a **diameter** the formula is $\\tfrac14 m a^2$:\n$$I_2 = \\frac14 \\left(\\frac{7M}{8}\\right)(2R)^2 = \\frac14 \\cdot \\frac{7M}{8} \\cdot 4R^2 = \\frac{7MR^2}{8}.$$\n\n*(The thickness $t$ never enters — it only fixes the density bookkeeping, which is already consistent.)*\n\n**Ratio.**\n$$\\frac{I_2}{I_1} = \\frac{7MR^2/8}{MR^2/80} = \\frac78 \\times 80 = 70.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q05",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 5,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.moment-of-inertia",
+   "pattern_id": "parallel-axis-over-a-group-of-bodies",
+   "format": "single",
+   "question": "Four identical solid spheres each of mass $m$ and radius $a$ are placed with their centres on the four corners of a square of side $b$. The moment of inertia of the system about one side of square where the axis of rotation is parallel to the plane of the square is:",
+   "options": [
+    "$\\dfrac{4}{5}ma^2 + 2mb^2$",
+    "$\\dfrac{8}{5}ma^2 + 2mb^2$",
+    "$\\dfrac{8}{5}ma^2 + mb^2$",
+    "$\\dfrac{4}{5}ma^2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{8}{5}ma^2 + 2mb^2$"
+   },
+   "answer_source": "official",
+   "solution": "**Set the axis.** The axis runs along one side of the square and lies in the plane of the square. Of the four sphere centres, **two lie on that line** (the ends of that side) and **two are a perpendicular distance $b$ away** (the other two corners).\n\n**The two spheres on the axis.** Their centres sit on the axis, so there is no parallel-axis term at all — just the sphere's own moment of inertia about a diameter:\n\n$$2 \\times \\frac{2}{5}ma^2 = \\frac{4}{5}ma^2.$$\n\n**The two spheres off the axis.** Each needs the parallel-axis theorem with $d = b$:\n\n$$2 \\times \\left(\\frac{2}{5}ma^2 + mb^2\\right) = \\frac{4}{5}ma^2 + 2mb^2.$$\n\n**Add.**\n\n$$I = \\frac{4}{5}ma^2 + \\frac{4}{5}ma^2 + 2mb^2 = \\frac{8}{5}ma^2 + 2mb^2.$$\n\nThe $\\tfrac85 ma^2$ collects *all four* spheres' own inertia — every sphere contributes that, whether or not it sits on the axis — while only two of them contribute an $mb^2$ term. Dropping the on-axis pair's $\\tfrac25 ma^2$ is what produces the other options.\n\n**Answer: $\\dfrac{8}{5}ma^2 + 2mb^2$**",
    "svg": null,
    "status": "published",
    "notes": ""
