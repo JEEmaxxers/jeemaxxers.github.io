@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 715,
+   "count": 721,
    "years": [
     2026,
     2025,
@@ -1946,7 +1946,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 230,
+     "count": 236,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2522,6 +2522,117 @@
        "name": "Inorganic Chemistry",
        "chapters": [
         {
+         "id": "che.p-block",
+         "slug": "p-block",
+         "fullSlug": "che-p-block",
+         "name": "p-Block Elements (Groups 13–18)",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "che.p-block.groups-13-and-14",
+           "slug": "groups-13-and-14",
+           "name": "Groups 13 and 14: inert pair effect and aluminium chemistry",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "identifying-thallium-from-the-inert-pair-effect",
+             "name": "Identifying a group 13 element from inert-pair behaviour",
+             "count": 1
+            },
+            {
+             "id": "electropositive-character-across-group-13",
+             "name": "Electropositive character and ionisation enthalpies in group 13",
+             "count": 1
+            },
+            {
+             "id": "aluminate-formula-and-halogen-ion-geometry",
+             "name": "Formula of the aluminate ion, plus halogen-ion shapes",
+             "count": 1
+            },
+            {
+             "id": "identify-a-compound-from-its-uses",
+             "name": "Identify a compound from a list of its properties and uses",
+             "count": 1
+            },
+            {
+             "id": "stability-order-of-the-lower-oxidation-state",
+             "name": "Stability order of the lower oxidation state down a group",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.groups-15-and-16",
+           "slug": "groups-15-and-16",
+           "name": "Groups 15 and 16: anomalous behaviour and hydrides",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "anomalous-behaviour-of-oxygen",
+             "name": "Why oxygen differs from the rest of group 16",
+             "count": 1
+            },
+            {
+             "id": "anomalous-behaviour-of-nitrogen",
+             "name": "Correct statements about nitrogen's anomalous behaviour",
+             "count": 1
+            },
+            {
+             "id": "trends-in-group-15-hydrides",
+             "name": "Trends down the group 15 hydrides",
+             "count": 1
+            },
+            {
+             "id": "hydrogen-bonding-breaks-the-size-trend",
+             "name": "Hydrogen bonding breaks the size trend in hydrides",
+             "count": 1
+            },
+            {
+             "id": "acidity-versus-bond-strength-in-hydrides",
+             "name": "Acidity rises as the E-H bond weakens",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.halogens-and-oxide-character",
+           "slug": "halogens-and-oxide-character",
+           "name": "Halogens and the acid-base character of oxides",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "oxidising-power-of-halogens-and-the-layer-test",
+             "name": "Oxidising power of the halogens and the layer test",
+             "count": 1
+            },
+            {
+             "id": "pairs-of-oxides-of-the-same-nature",
+             "name": "Counting pairs of oxides with the same character",
+             "count": 1
+            },
+            {
+             "id": "acid-base-character-of-group-14-oxides",
+             "name": "Acid-base character of the group 14 oxides",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.noble-gases",
+           "slug": "noble-gases",
+           "name": "Group 18: the noble gases",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "judge-each-statement-on-its-own",
+             "name": "Two-statement questions: judge each on its own first",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.bonding",
          "slug": "bonding",
          "fullSlug": "che-bonding",
@@ -2668,79 +2779,6 @@
             {
              "id": "locating-an-element-from-ion-particle-counts",
              "name": "Locating an element from the particle counts of its ion",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.p-block",
-         "slug": "p-block",
-         "fullSlug": "che-p-block",
-         "name": "p-Block Elements (Groups 13–18)",
-         "count": 8,
-         "subtopics": [
-          {
-           "id": "che.p-block.groups-13-and-14",
-           "slug": "groups-13-and-14",
-           "name": "Groups 13 and 14: inert pair effect and aluminium chemistry",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "identifying-thallium-from-the-inert-pair-effect",
-             "name": "Identifying a group 13 element from inert-pair behaviour",
-             "count": 1
-            },
-            {
-             "id": "electropositive-character-across-group-13",
-             "name": "Electropositive character and ionisation enthalpies in group 13",
-             "count": 1
-            },
-            {
-             "id": "aluminate-formula-and-halogen-ion-geometry",
-             "name": "Formula of the aluminate ion, plus halogen-ion shapes",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.p-block.groups-15-and-16",
-           "slug": "groups-15-and-16",
-           "name": "Groups 15 and 16: anomalous behaviour and hydrides",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "anomalous-behaviour-of-oxygen",
-             "name": "Why oxygen differs from the rest of group 16",
-             "count": 1
-            },
-            {
-             "id": "anomalous-behaviour-of-nitrogen",
-             "name": "Correct statements about nitrogen's anomalous behaviour",
-             "count": 1
-            },
-            {
-             "id": "trends-in-group-15-hydrides",
-             "name": "Trends down the group 15 hydrides",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.p-block.halogens-and-oxide-character",
-           "slug": "halogens-and-oxide-character",
-           "name": "Halogens and the acid-base character of oxides",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "oxidising-power-of-halogens-and-the-layer-test",
-             "name": "Oxidising power of the halogens and the layer test",
-             "count": 1
-            },
-            {
-             "id": "pairs-of-oxides-of-the-same-nature",
-             "name": "Counting pairs of oxides with the same character",
              "count": 1
             }
            ]
@@ -5294,10 +5332,10 @@
   }
  },
  "totals": {
-  "published": 715,
-  "held": 6,
-  "notTranscribed": 299,
-  "subtopics": 223,
-  "patterns": 556
+  "published": 721,
+  "held": 7,
+  "notTranscribed": 292,
+  "subtopics": 224,
+  "patterns": 562
  }
 }

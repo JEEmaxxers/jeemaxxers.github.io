@@ -1674,22 +1674,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "acidity-versus-bond-strength-in-hydrides",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I :** $\\mathrm{H_2Se}$ is more acidic than $\\mathrm{H_2Te}$\n\n**Statement II :** $\\mathrm{H_2Se}$ has higher bond enthalpy for dissociation than $\\mathrm{H_2Te}$\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is false but Statement II is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement II first — it is the one that settles the other.**\n\nTellurium is a larger atom than selenium, so the $\\mathrm{Te\\text{-}H}$ bond is longer and the overlap poorer. Bond enthalpy therefore falls down the group:\n\n$$\\mathrm{H\\text{-}O} \\;>\\; \\mathrm{H\\text{-}S} \\;>\\; \\mathrm{H\\text{-}Se} \\;>\\; \\mathrm{H\\text{-}Te},$$\n\nroughly $463 > 347 > 276 > 238\\ \\mathrm{kJ\\,mol^{-1}}$. So $\\mathrm{H_2Se}$ does have the higher dissociation enthalpy. **Statement II is true.**\n\n**Statement I.**\n\nFor hydrides of one group, acidity is governed by how easily the $\\mathrm{E\\text{-}H}$ bond lets go of $\\mathrm{H^+}$ — that is, by bond strength rather than by electronegativity. The weaker the bond, the stronger the acid, so acidity increases **down** the group:\n\n$$\\mathrm{H_2O} < \\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te}.$$\n\nThat makes $\\mathrm{H_2Te}$ the stronger acid, not $\\mathrm{H_2Se}$. **Statement I is false.**\n\n**So Statement I is false but Statement II is true — option (4).**\n\n*The point being tested:* the two statements run in opposite directions, and Statement II is in fact the **reason** Statement I is wrong. A lower bond enthalpy means a stronger acid, so the hydride with the higher bond enthalpy — $\\mathrm{H_2Se}$ — must be the weaker one. Arguing from electronegativity instead ($\\mathrm{Se}$ more electronegative than $\\mathrm{Te}$, so $\\mathrm{H_2Se}$ more acidic) is the trap, and it gives the wrong answer for every hydride series in the $p$-block.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q58",

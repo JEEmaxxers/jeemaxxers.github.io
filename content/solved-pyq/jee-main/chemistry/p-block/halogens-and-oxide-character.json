@@ -24,15 +24,22 @@
    "name": "Counting pairs of oxides with the same character",
    "approach_note": "Classify each oxide separately, then compare within the pair. High oxidation state means acidic whatever the metal, so Mn$_2$O$_7$ sits with Cl$_2$O$_7$; a low-oxidation-state transition metal oxide like V$_2$O$_3$ is basic.",
    "count": 1
+  },
+  {
+   "id": "acid-base-character-of-group-14-oxides",
+   "name": "Acid-base character of the group 14 oxides",
+   "approach_note": "Oxide character follows the metallic character of the central element: non-metal oxides are acidic, metal oxides basic, and the ones in between amphoteric. Down group 14 the elements turn metallic, so among the dioxides $\\mathrm{CO_2}$, $\\mathrm{SiO_2}$ and $\\mathrm{GeO_2}$ are acidic while $\\mathrm{SnO_2}$ and $\\mathrm{PbO_2}$ are amphoteric; among the monoxides $\\mathrm{CO}$ is neutral, $\\mathrm{GeO}$ acidic, and $\\mathrm{SnO}$, $\\mathrm{PbO}$ amphoteric.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q60",
@@ -96,6 +103,39 @@
    },
    "answer_source": "official",
    "solution": "**Statement I.** Classify each oxide, then compare within its pair.\n\n| pair | characters | same? |\n|---|---|---|\n| Al$_2$O$_3$, Cr$_2$O$_3$ | amphoteric, amphoteric | yes |\n| Cl$_2$O$_7$, Mn$_2$O$_7$ | acidic, acidic | yes |\n| Na$_2$O, V$_2$O$_3$ | basic, basic | yes |\n| CO, N$_2$O | neutral, neutral | yes |\n\nThe two points worth pausing on are both transition-metal oxides, where the **oxidation state** decides the character rather than the metallic nature of the element:\n\n- Mn in Mn$_2$O$_7$ is at $+7$, its highest state, so the oxide is strongly acidic — it is the anhydride of HMnO$_4$, just as Cl$_2$O$_7$ is the anhydride of HClO$_4$.\n- V in V$_2$O$_3$ is at the low $+3$ state and the oxide is basic. (Had the pair used V$_2$O$_5$, with vanadium at $+5$, the oxide would have been amphoteric and the pair would not have matched.)\n\nAll four pairs match, so the count really is 4. **True.**\n\n**Statement II.** Across period 3 the oxides run from basic to acidic as the element becomes less metallic:\n$$\\underset{\\text{basic}}{\\mathrm{Na_2O}} \\;\\rightarrow\\; \\underset{\\text{amphoteric}}{\\mathrm{Al_2O_3}} \\;\\rightarrow\\; \\underset{\\text{acidic}}{\\mathrm{Cl_2O_7}}$$\nwith CO neutral. So among the four listed, Na$_2$O is the most basic and Cl$_2$O$_7$ the most acidic. **True.**\n\nBoth statements are true.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q67",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 67,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "acid-base-character-of-group-14-oxides",
+   "format": "single",
+   "question": "Consider the oxides of group 14 elements $\\mathrm{SiO_2}$, $\\mathrm{GeO_2}$, $\\mathrm{SnO_2}$, $\\mathrm{PbO_2}$, $\\mathrm{CO}$ and $\\mathrm{GeO}$. The amphoteric oxides are",
+   "options": [
+    "$\\mathrm{SiO_2}$, $\\mathrm{GeO_2}$",
+    "$\\mathrm{SnO_2}$, $\\mathrm{CO}$",
+    "$\\mathrm{GeO}$, $\\mathrm{GeO_2}$",
+    "$\\mathrm{SnO_2}$, $\\mathrm{PbO_2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\mathrm{SnO_2}$, $\\mathrm{PbO_2}$"
+   },
+   "answer_source": "official",
+   "solution": "**The rule.**\n\nAn oxide's acid-base character follows the metallic character of the central element: non-metal oxides are acidic, metal oxides basic, and elements sitting on the metal/non-metal border give amphoteric oxides. Down group 14 the elements go from non-metal (C, Si) through metalloid (Ge) to metal (Sn, Pb), so the oxides shift from acidic towards amphoteric.\n\n**Go through the list.**\n\n| Oxide | Character |\n| --- | --- |\n| $\\mathrm{CO}$ | neutral — it forms no acid or base with water |\n| $\\mathrm{GeO}$ | acidic |\n| $\\mathrm{SiO_2}$ | acidic (dissolves in alkali to give silicate) |\n| $\\mathrm{GeO_2}$ | acidic |\n| $\\mathrm{SnO_2}$ | **amphoteric** |\n| $\\mathrm{PbO_2}$ | **amphoteric** |\n\nSo the amphoteric pair is $\\mathrm{SnO_2}$ and $\\mathrm{PbO_2}$ — option (4).\n\n**Why those two.**\n\nTin and lead are genuine metals, so their dioxides react with acid as a base would; but the metal is in the high $+4$ state, which gives the oxide enough covalent, acid-like character to dissolve in alkali as well:\n\n$$\\mathrm{SnO_2 + 2NaOH \\longrightarrow Na_2SnO_3 + H_2O}, \\qquad \\mathrm{SnO_2 + 4HCl \\longrightarrow SnCl_4 + 2H_2O}.$$\n\n*Two things to keep straight:* $\\mathrm{CO}$ is **neutral**, not acidic — it is $\\mathrm{CO_2}$ that is acidic — which kills option (2) at once. And among the **monoxides** the amphoteric ones are $\\mathrm{SnO}$ and $\\mathrm{PbO}$, not $\\mathrm{GeO}$, which rules out option (3).",
    "svg": null,
    "status": "published",
    "notes": ""

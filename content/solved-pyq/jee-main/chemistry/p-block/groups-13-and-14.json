@@ -30,15 +30,29 @@
    "name": "Formula of the aluminate ion, plus halogen-ion shapes",
    "approach_note": "Aluminium in excess alkali gives the tetrahedral $[\\mathrm{Al(OH)}_4]^-$, not a six-coordinate ion — a formula slip that is easy to miss. The second statement is a routine VSEPR count: total the valence electrons, add the charge, and subtract the bond pairs.",
    "count": 1
+  },
+  {
+   "id": "identify-a-compound-from-its-uses",
+   "name": "Identify a compound from a list of its properties and uses",
+   "approach_note": "Treat each clue as a filter rather than reading the options first. \"Strong oxidising agent\" demands an element in its **higher** oxidation state; \"amphoteric\" demands an oxide (or hydroxide) of a metal near the metal/non-metal boundary; a named application pins down the element. A compound that survives every filter is the answer.",
+   "count": 1
+  },
+  {
+   "id": "stability-order-of-the-lower-oxidation-state",
+   "name": "Stability order of the lower oxidation state down a group",
+   "approach_note": "The inert pair effect says the $ns^2$ pair becomes progressively harder to use for bonding as a group is descended, so the oxidation state that is **two less** than the group maximum grows steadily more stable. Down group 13 that is $+1$: stability runs $\\mathrm{Al} < \\mathrm{Ga} < \\mathrm{In} < \\mathrm{Tl}$, the exact reverse of the $+3$ order.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q58",
@@ -135,6 +149,72 @@
    },
    "answer_source": "official",
    "solution": "**Statement I.** A negative $E^\\circ_{\\mathrm{M}^{n+}/\\mathrm{M}}$ means the metal is oxidised in preference to hydrogen — it gives up electrons readily, i.e. it is electropositive. The values are\n\n$$E^\\circ_{\\mathrm{Al^{3+}/Al}} = -1.66\\ \\mathrm{V}, \\qquad E^\\circ_{\\mathrm{Tl^{3+}/Tl}} = +0.72\\ \\mathrm{V}$$\n\nAluminium's is strongly negative and thallium's is positive, so aluminium is much the more electropositive of the two. (The reversal down the group is the inert pair effect again: thallium holds its $6s^2$ pair so tightly that reaching the $+3$ state costs more than it gains.) **True.**\n\n**Statement II.** Compare the cost of reaching the $+3$ state:\n\n$$\\text{B: } 801 + 2427 + 3660 = 6888\\ \\mathrm{kJ\\,mol^{-1}}$$\n$$\\text{Al: } 577 + 1816 + 2744 = 5137\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nBoron's total is some 1750 kJ mol$^{-1}$ higher, because boron is a very small second-period atom whose electrons are held close to the nucleus. No lattice or hydration energy can repay that much, so a free B$^{3+}$ ion is never formed and boron's compounds are **covalent** throughout. Aluminium's total is low enough to be repaid by the large hydration enthalpy of the small, triply charged Al$^{3+}$, so aluminium does form the ion. **True.**\n\nBoth statements are true, and the second correctly explains why only boron is restricted to covalency.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q66",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 66,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "stability-order-of-the-lower-oxidation-state",
+   "format": "single",
+   "question": "Choose the correct stability order of group 13 elements in their $+1$ oxidation state.",
+   "options": [
+    "$\\mathrm{Al} < \\mathrm{Ga} < \\mathrm{In} < \\mathrm{Tl}$",
+    "$\\mathrm{Tl} < \\mathrm{In} < \\mathrm{Ga} < \\mathrm{Al}$",
+    "$\\mathrm{Al} < \\mathrm{Ga} < \\mathrm{Tl} < \\mathrm{In}$",
+    "$\\mathrm{Al} < \\mathrm{Tl} < \\mathrm{Ga} < \\mathrm{In}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\mathrm{Al} < \\mathrm{Ga} < \\mathrm{In} < \\mathrm{Tl}$"
+   },
+   "answer_source": "official",
+   "solution": "**The relevant idea is the inert pair effect.**\n\nA group 13 atom has the valence configuration $ns^2\\,np^1$. Using all three electrons gives the $+3$ state; using only the $p$ electron and leaving the $ns^2$ pair behind gives the $+1$ state.\n\nGoing down the group the $ns^2$ pair becomes harder and harder to involve in bonding. Two reasons are usually given:\n\n- poor shielding by the intervening $d$ (and, for $\\mathrm{Tl}$, $f$) electrons leaves the $s$ pair more tightly held by the nucleus; and\n- the bonds formed by the heavier atoms are weaker, so the energy released on forming three bonds no longer pays for unpairing the $s$ electrons.\n\n**Consequence for the $+1$ state.**\n\nSince the $ns^2$ pair gets progressively more reluctant to bond, the state that leaves it untouched — $+1$ — becomes progressively **more** stable down the group:\n\n$$\\mathrm{Al} < \\mathrm{Ga} < \\mathrm{In} < \\mathrm{Tl}.$$\n\nThis is option (A).\n\n**Check against known chemistry.**\n\n- Aluminium(I) has essentially no ordinary chemistry; $\\mathrm{Al^{3+}}$ is the only state met at this level.\n- $\\mathrm{Ga(I)}$ and $\\mathrm{In(I)}$ compounds exist but disproportionate readily.\n- Thallium is the opposite extreme: $\\mathrm{Tl^{+}}$ is the stable ion, and $\\mathrm{Tl^{3+}}$ is a strong oxidising agent that falls back to $\\mathrm{Tl^{+}}$.\n\n*The mirror-image trap:* option (B) is the stability order of the $+3$ state, which runs the other way. Reading the question as \"stability of the elements\" rather than \"stability in their $+1$ oxidation state\" lands you there.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q37",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 37,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "identify-a-compound-from-its-uses",
+   "format": "single",
+   "question": "Compound A used as a strong oxidizing agent is amphoteric in nature. It is the part of lead storage batteries. Compound A is :",
+   "options": [
+    "$\\mathrm{PbO}$",
+    "$\\mathrm{PbO_2}$",
+    "$\\mathrm{Pb_3O_4}$",
+    "$\\mathrm{PbSO_4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\mathrm{PbO_2}$"
+   },
+   "answer_source": "official",
+   "solution": "Three clues are given, and each one removes options.\n\n**Clue 1 — strong oxidising agent.**\n\nLead's higher oxidation state is $+4$, and because of the inert pair effect $\\mathrm{Pb(IV)}$ is unstable and readily drops to $\\mathrm{Pb(II)}$. That is exactly what makes a compound oxidising. So the compound must contain $\\mathrm{Pb(IV)}$.\n\n- $\\mathrm{PbO}$ — lead is $+2$, its stable state; not an oxidising agent.\n- $\\mathrm{PbSO_4}$ — lead is $+2$ again, and sulfate is not oxidising here either.\n- $\\mathrm{Pb_3O_4}$ — red lead, which is $2\\mathrm{PbO}\\cdot\\mathrm{PbO_2}$, so it does contain $\\mathrm{Pb(IV)}$; keep it for now.\n- $\\mathrm{PbO_2}$ — lead is $+4$; this is the textbook strong oxidant.\n\n**Clue 2 — amphoteric.**\n\n$\\mathrm{PbO_2}$ dissolves in acid and in alkali alike, the second giving plumbate:\n\n$$\\mathrm{PbO_2 + 2NaOH \\longrightarrow Na_2PbO_3 + H_2O}.$$\n\n$\\mathrm{PbSO_4}$ is a salt, not an amphoteric oxide, which removes it outright.\n\n**Clue 3 — part of lead storage batteries.**\n\nIn a lead-acid cell the positive plate is $\\mathrm{PbO_2}$ and the negative plate is spongy $\\mathrm{Pb}$:\n\n$$\\mathrm{PbO_2 + Pb + 2H_2SO_4 \\longrightarrow 2PbSO_4 + 2H_2O}.$$\n\n$\\mathrm{Pb_3O_4}$ plays no part in the cell, so it drops out; $\\mathrm{PbSO_4}$ is present, but only as the **discharge product**, and it fails both earlier clues.\n\nOnly $\\mathrm{PbO_2}$ satisfies all three, so the answer is option (2).\n\n*Worth remembering:* the one clue that does the most work here is \"strong oxidising agent\". Lead in $+2$ can never be it, which kills half the list before anything else is considered.",
    "svg": null,
    "status": "published",
    "notes": ""

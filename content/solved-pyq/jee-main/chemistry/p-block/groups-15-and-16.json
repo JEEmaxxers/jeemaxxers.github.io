@@ -30,15 +30,29 @@
    "name": "Trends down the group 15 hydrides",
    "approach_note": "Every trend here follows the weakening E–H bond and the increasingly inert lone pair as the atom gets bigger: stability and basicity fall, reducing power rises, and the bond angle shrinks towards $90^\\circ$ as the bonds lose $s$ character.",
    "count": 1
+  },
+  {
+   "id": "hydrogen-bonding-breaks-the-size-trend",
+   "name": "Hydrogen bonding breaks the size trend in hydrides",
+   "approach_note": "Across $\\mathrm{H_2S}$, $\\mathrm{H_2Se}$, $\\mathrm{H_2Te}$ the molecules are held only by dispersion forces, which grow with molecular size, so melting and boiling points rise steadily. $\\mathrm{H_2O}$ is the exception: hydrogen bonding lifts it clear of the whole series, so it goes at the **top** of the order, not the bottom.",
+   "count": 1
+  },
+  {
+   "id": "acidity-versus-bond-strength-in-hydrides",
+   "name": "Acidity rises as the E-H bond weakens",
+   "approach_note": "For the hydrides of one group, acidity is decided by how easily the $\\mathrm{E\\text{-}H}$ bond breaks, not by electronegativity. The atom grows down the group, the bond lengthens and its enthalpy falls, so acidity **increases** downwards: $\\mathrm{H_2O} < \\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te}$. Bond enthalpy and acidity therefore run in opposite directions — a pairing these two-statement questions test repeatedly.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q59",
@@ -135,6 +149,72 @@
    },
    "answer_source": "official",
    "solution": "Every one of these trends follows from the same two facts: the central atom gets **bigger** down the group, and the E–H bond therefore gets **longer and weaker**.\n\n**C — true (take this one first, it drives the rest).** A longer, weaker E–H bond means a less stable hydride. The bond dissociation enthalpies fall steadily:\n$$\\mathrm{N\\!-\\!H}\\ 389 > \\mathrm{P\\!-\\!H}\\ 322 > \\mathrm{As\\!-\\!H}\\ 297 > \\mathrm{Sb\\!-\\!H}\\ 255 > \\mathrm{Bi\\!-\\!H}\\ \\approx 194\\ \\mathrm{kJ\\,mol^{-1}}$$\nBiH$_3$ is so unstable it decomposes at room temperature.\n\n**A — true.** A hydride that falls apart easily releases hydrogen easily, and releasing hydrogen is what makes it a reducing agent. So reducing power runs the opposite way to stability and **increases** from NH$_3$ to BiH$_3$ — NH$_3$ is not a reducing agent in any ordinary sense, while BiH$_3$ is the strongest in the group.\n\n**B — true.** Basicity, in the Lewis sense, is the willingness to donate the lone pair. As the atom grows the lone pair spreads over a much larger orbital, so its electron density is lower and it is donated less readily:\n$$\\mathrm{NH_3 > PH_3 > AsH_3 > SbH_3 > BiH_3}$$\n\n**D — true.** The bond angles are\n$$\\mathrm{NH_3}\\ 107.8^\\circ,\\quad \\mathrm{PH_3}\\ 93.6^\\circ,\\quad \\mathrm{AsH_3}\\ 91.8^\\circ,\\quad \\mathrm{SbH_3}\\ 91.3^\\circ$$\na clear decrease towards $90^\\circ$. As the central atom gets larger and less electronegative the bonding pairs sit further away and repel each other less, and the bonds use almost pure $p$ orbitals rather than $sp^3$ hybrids — which is exactly what a $90^\\circ$ angle means.\n\nAll four statements are correct.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q57",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 57,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "acidity-versus-bond-strength-in-hydrides",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I :** $\\mathrm{H_2Se}$ is more acidic than $\\mathrm{H_2Te}$\n\n**Statement II :** $\\mathrm{H_2Se}$ has higher bond enthalpy for dissociation than $\\mathrm{H_2Te}$\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Statement I is false but Statement II is true"
+   },
+   "answer_source": "official",
+   "solution": "**Statement II first — it is the one that settles the other.**\n\nTellurium is a larger atom than selenium, so the $\\mathrm{Te\\text{-}H}$ bond is longer and the overlap poorer. Bond enthalpy therefore falls down the group:\n\n$$\\mathrm{H\\text{-}O} \\;>\\; \\mathrm{H\\text{-}S} \\;>\\; \\mathrm{H\\text{-}Se} \\;>\\; \\mathrm{H\\text{-}Te},$$\n\nroughly $463 > 347 > 276 > 238\\ \\mathrm{kJ\\,mol^{-1}}$. So $\\mathrm{H_2Se}$ does have the higher dissociation enthalpy. **Statement II is true.**\n\n**Statement I.**\n\nFor hydrides of one group, acidity is governed by how easily the $\\mathrm{E\\text{-}H}$ bond lets go of $\\mathrm{H^+}$ — that is, by bond strength rather than by electronegativity. The weaker the bond, the stronger the acid, so acidity increases **down** the group:\n\n$$\\mathrm{H_2O} < \\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te}.$$\n\nThat makes $\\mathrm{H_2Te}$ the stronger acid, not $\\mathrm{H_2Se}$. **Statement I is false.**\n\n**So Statement I is false but Statement II is true — option (4).**\n\n*The point being tested:* the two statements run in opposite directions, and Statement II is in fact the **reason** Statement I is wrong. A lower bond enthalpy means a stronger acid, so the hydride with the higher bond enthalpy — $\\mathrm{H_2Se}$ — must be the weaker one. Arguing from electronegativity instead ($\\mathrm{Se}$ more electronegative than $\\mathrm{Te}$, so $\\mathrm{H_2Se}$ more acidic) is the trap, and it gives the wrong answer for every hydride series in the $p$-block.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q70",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "hydrogen-bonding-breaks-the-size-trend",
+   "format": "single",
+   "question": "The correct order of melting points of hydrides of group 16 elements is :",
+   "options": [
+    "$\\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te} < \\mathrm{H_2O}$",
+    "$\\mathrm{H_2O} < \\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te}$",
+    "$\\mathrm{H_2S} < \\mathrm{H_2Te} < \\mathrm{H_2Se} < \\mathrm{H_2O}$",
+    "$\\mathrm{H_2Se} < \\mathrm{H_2S} < \\mathrm{H_2Te} < \\mathrm{H_2O}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te} < \\mathrm{H_2O}$"
+   },
+   "answer_source": "official",
+   "solution": "**Deal with the three heavy hydrides first.**\n\n$\\mathrm{H_2S}$, $\\mathrm{H_2Se}$ and $\\mathrm{H_2Te}$ are all simple bent molecules with no hydrogen bonding — sulfur, selenium and tellurium are too large and too weakly electronegative for it. The only forces between the molecules are London dispersion forces, and those strengthen as the molecule gets bigger and more polarisable. So the melting points rise steadily with size:\n\n$$\\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te}.$$\n\nApproximate values: $187\\ \\mathrm{K}$, $207\\ \\mathrm{K}$, $224\\ \\mathrm{K}$.\n\n**Now place water.**\n\nOxygen is small and strongly electronegative, so $\\mathrm{H_2O}$ molecules hydrogen bond to one another — each molecule has two lone pairs and two $\\mathrm{O\\text{-}H}$ bonds, so the network is extensive. Melting ice means breaking that network, which costs far more than breaking the dispersion forces in any of the others. Water melts at $273\\ \\mathrm{K}$, well above $\\mathrm{H_2Te}$.\n\n**Put the two pieces together.**\n\n$$\\mathrm{H_2S} < \\mathrm{H_2Se} < \\mathrm{H_2Te} < \\mathrm{H_2O},$$\n\nwhich is option (A).\n\n*The usual mistake:* assuming the anomaly puts water at the bottom. Hydrogen bonding always pushes a melting or boiling point **up**, so $\\mathrm{H_2O}$ goes at the end of the order — option (B), which starts with water, is the trap. Note also that $\\mathrm{H_2S}$ stays the lowest of the four on either count; the anomaly affects water only.",
    "svg": null,
    "status": "published",
    "notes": ""
