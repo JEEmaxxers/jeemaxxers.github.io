@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **240** |
+| **Published so far** | **244** |
 | Held (not published) | 15 |
-| Not yet transcribed | 90 |
+| Not yet transcribed | 86 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 59 | 97 | 240 |
-| Subtopics used | 40 | 35 | 45 | 120 |
-| Patterns used | 79 | 55 | 87 | 221 |
+| Published questions | 84 | 63 | 97 | 244 |
+| Subtopics used | 40 | 37 | 45 | 122 |
+| Patterns used | 79 | 58 | 87 | 224 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-909 published, 21 held, 90 still to transcribe, of 1020 questions in the two
-batches. Built site: 646 pages. `node scripts/audit.mjs --dist` passes.
+913 published, 21 held, 86 still to transcribe, of 1020 questions in the two
+batches. Built site: 648 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -197,6 +197,7 @@ batches. Built site: 646 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Waves | 2 | 2 | 2 |
 | Physics | Kinetic Theory of Gases | 4 | 2 | 4 |
 | Chemistry | Chemical Bonding & Molecular Structure | 4 | 3 | 4 |
+| Chemistry | Haloalkanes & Haloarenes | 4 | 3 | 4 |
 
 ---
 
@@ -260,7 +261,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 43 |
+| Original SVG figures drawn and published (batch 2 so far) | 49 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

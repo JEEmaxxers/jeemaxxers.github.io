@@ -638,6 +638,25 @@
    "approach_note": "Enol content rises when the enol form gains something the keto form lacks. In order of strength: an **aromatic** enol (the biggest effect by far), conjugation of the $\\mathrm{C=C}$ with a second carbonyl, and an intramolecular hydrogen bond closing a six-membered ring. A 1,3-dicarbonyl scores on the last two; a 1,3,5-tricarbonyl ring enolises all the way to a benzene ring and wins outright."
   }
  ],
+ "che.haloalkanes.elimination-and-reaction-sequences": [
+  {
+   "id": "alcoholic-versus-aqueous-koh-in-a-sequence",
+   "name": "Alcoholic versus aqueous alkali deciding elimination or substitution",
+   "approach_note": "The base and the substrate can be identical; the **solvent** decides the product. In water the hydroxide is heavily solvated and reacts as a **nucleophile**, giving the alcohol; in alcohol it is less solvated (and partly becomes alkoxide), reacts as a **base**, pulls off a $\\beta$-hydrogen and gives the alkene. In a chain of steps, track which carbon carries the halogen after each one — a Markovnikov addition in the middle is what moves it."
+  }
+ ],
+ "che.haloalkanes.free-radical-halogenation": [
+  {
+   "id": "benzylic-bromination-under-uv-light",
+   "name": "Benzylic bromination under UV light",
+   "approach_note": "Read the conditions before the structure. $\\mathrm{Br_2}$ with **light or heat and no Lewis acid** is a free-radical reaction, and radicals attack the **weakest C–H in the molecule**, which on an alkylbenzene is always the benzylic one. $\\mathrm{Br_2}$ with $\\mathrm{FeBr_3}$ or $\\mathrm{AlBr_3}$ is the opposite reaction — electrophilic substitution on the ring. Every ring-brominated option in such a question is the answer to the *other* set of conditions."
+  },
+  {
+   "id": "reagent-order-for-ring-versus-side-chain-halogenation",
+   "name": "Choosing the reagent order for ring versus side-chain work",
+   "approach_note": "Split the target into the separate things that must happen, then pick conditions for each: a halogen onto the **ring** needs a Lewis acid ($\\mathrm{Fe}$, $\\mathrm{FeX_3}$, anhydrous $\\mathrm{AlCl_3}$); a halogen onto the **side chain** needs radicals (heat or UV, no Lewis acid); and a $\\mathrm{C=C}$ from a halide needs **alcoholic** KOH, never aqueous. Check the order too — a double bond made early would be destroyed by the halogen added later."
+  }
+ ],
  "che.haloalkanes.physical-properties": [
   {
    "id": "boiling-and-melting-point-order",

@@ -2145,22 +2145,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.haloalkanes",
    "chapter_name": "Haloalkanes & Haloarenes",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.haloalkanes.free-radical-halogenation",
+   "pattern_id": "reagent-order-for-ring-versus-side-chain-halogenation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Choose the correct set of reagents for the following conversion.",
+   "options": [
+    "$\\mathrm{Cl_2}$/anhy. $\\mathrm{AlCl_3}$ ; $\\mathrm{Br_2}$/Fe ; alc. KOH",
+    "$\\mathrm{Br_2}$/Fe ; $\\mathrm{Cl_2}$, $\\Delta$ ; alc. KOH",
+    "$\\mathrm{Br_2}$/anhy. $\\mathrm{AlCl_3}$ ; $\\mathrm{Cl_2}$, $\\Delta$ ; aq. KOH",
+    "$\\mathrm{Cl_2}$/Fe ; $\\mathrm{Br_2}$/anhy. $\\mathrm{AlCl_3}$ ; aq. KOH"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\mathrm{Br_2}$/Fe ; $\\mathrm{Cl_2}$, $\\Delta$ ; alc. KOH"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Break the target into the changes that must happen.** Ethylbenzene is $\\mathrm{C_6H_5{-}CH_2CH_3}$; the product is $p\\text{-}\\mathrm{Br{-}C_6H_4{-}CH{=}CH_2}$. Three separate jobs:\n\n1. put a **bromine on the ring**, at the *para* position;\n2. put a leaving group on the **side chain**;\n3. remove $\\mathrm{HX}$ from the side chain to make the $\\mathrm{C{=}C}$.\n\nEach job has its own characteristic conditions, and matching them is the whole question.\n\n**Job 1 — bromine on the ring needs a Lewis acid.** Electrophilic aromatic substitution requires $\\mathrm{Br_2}$ to be polarised, by $\\mathrm{Fe}$ (which makes $\\mathrm{FeBr_3}$ in situ) or by anhydrous $\\mathrm{AlBr_3}$. The ethyl group is weakly activating and *ortho/para* directing, and the *ortho* positions are crowded by it, so the **para** product dominates:\n\n$$\\mathrm{C_6H_5CH_2CH_3}\\ \\xrightarrow{\\ \\mathrm{Br_2/Fe}\\ }\\ p\\text{-}\\mathrm{BrC_6H_4CH_2CH_3}.$$\n\n**Job 2 — halogen on the side chain needs radicals.** $\\mathrm{Cl_2}$ with **heat or light and no Lewis acid** is free-radical halogenation, which takes the weakest C–H — the benzylic one:\n\n$$p\\text{-}\\mathrm{BrC_6H_4CH_2CH_3}\\ \\xrightarrow{\\ \\mathrm{Cl_2},\\ \\Delta\\ }\\ p\\text{-}\\mathrm{BrC_6H_4CHClCH_3}.$$\n\nThe Lewis acid is the switch between the two kinds of halogenation: present, the ring reacts; absent and with heat or light, the side chain does.\n\n**Job 3 — the double bond needs alcoholic alkali.** Dehydrohalogenation of the benzylic chloride gives the styrene:\n\n$$p\\text{-}\\mathrm{BrC_6H_4CHClCH_3}\\ \\xrightarrow{\\ \\text{alc. KOH}\\ }\\ p\\text{-}\\mathrm{BrC_6H_4CH{=}CH_2}.$$\n\n**Answer: $\\mathrm{Br_2}$/Fe ; $\\mathrm{Cl_2}$, $\\Delta$ ; alc. KOH — option (2).**\n\n**Why each of the others fails.**\n\n| Option | Where it goes wrong |\n| --- | --- |\n| (1) $\\mathrm{Cl_2}$/anhy. $\\mathrm{AlCl_3}$ ; $\\mathrm{Br_2}$/Fe ; alc. KOH | Both of the first two steps are *ring* halogenations, so the side chain is never touched. You end with a chloro-bromo-ethylbenzene and nothing for the alkali to eliminate. Also the wrong halogen goes on the ring first. |\n| (3) $\\mathrm{Br_2}$/anhy. $\\mathrm{AlCl_3}$ ; $\\mathrm{Cl_2}$, $\\Delta$ ; aq. KOH | The first two steps are right, but **aqueous** KOH substitutes rather than eliminates, giving the benzylic alcohol $p\\text{-}\\mathrm{BrC_6H_4CH(OH)CH_3}$ — not the alkene. |\n| (4) $\\mathrm{Cl_2}$/Fe ; $\\mathrm{Br_2}$/anhy. $\\mathrm{AlCl_3}$ ; aq. KOH | Wrong on both counts: two ring halogenations, then aqueous alkali. |\n\n**Why the order cannot be reversed.** The double bond has to be made **last**. If the side chain were turned into a vinyl group before the ring bromination, $\\mathrm{Br_2}$ would simply add across that $\\mathrm{C{=}C}$ — electrophilic addition to an alkene is far faster than substitution on a benzene ring — and the alkene would be destroyed. Build the ring substituent first, then the side chain, then unsaturate.\n\n**The two-word test for this whole family.** *Lewis acid* means ring; *light or heat* means side chain. *Aqueous* alkali means alcohol; *alcoholic* alkali means alkene. Those two pairs settle almost every reagent-set question on haloalkanes and haloarenes.",
+   "svg": "<svg viewBox=\"0 0 300 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ethyl benzene converted to 4-bromostyrene\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Ethyl benzene converted to 4-bromostyrene</title><line x1=\"232\" y1=\"56\" x2=\"259.71\" y2=\"72\"/><line x1=\"235.39\" y1=\"61.65\" x2=\"253.12\" y2=\"71.89\"/><line x1=\"259.71\" y1=\"72\" x2=\"259.71\" y2=\"104\"/><line x1=\"259.71\" y1=\"104\" x2=\"232\" y2=\"120\"/><line x1=\"253.12\" y1=\"104.11\" x2=\"235.39\" y2=\"114.35\"/><line x1=\"232\" y1=\"120\" x2=\"204.29\" y2=\"104\"/><line x1=\"204.29\" y1=\"104\" x2=\"204.29\" y2=\"72\"/><line x1=\"207.49\" y1=\"98.24\" x2=\"207.49\" y2=\"77.76\"/><line x1=\"204.29\" y1=\"72\" x2=\"232\" y2=\"56\"/><line x1=\"232\" y1=\"56\" x2=\"232\" y2=\"39\"/><line x1=\"232\" y1=\"120\" x2=\"232\" y2=\"139\"/><text x=\"6\" y=\"88\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Ethyl benzene</text><text x=\"232\" y=\"28\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH=CH₂</text><text x=\"232\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Br</text><line x1=\"104\" y1=\"88\" x2=\"166\" y2=\"88\"/><path d=\"M 172 88 L 165 84.8 L 165 91.2 Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q67",

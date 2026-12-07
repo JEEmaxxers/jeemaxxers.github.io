@@ -1,0 +1,94 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.haloalkanes",
+ "chapterSlug": "haloalkanes",
+ "chapterFullSlug": "che-haloalkanes",
+ "chapterName": "Haloalkanes & Haloarenes",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.haloalkanes.elimination-and-reaction-sequences",
+ "subtopicSlug": "elimination-and-reaction-sequences",
+ "subtopicName": "Elimination, substitution and multi-step sequences",
+ "patterns": [
+  {
+   "id": "alcoholic-versus-aqueous-koh-in-a-sequence",
+   "name": "Alcoholic versus aqueous alkali deciding elimination or substitution",
+   "approach_note": "The base and the substrate can be identical; the **solvent** decides the product. In water the hydroxide is heavily solvated and reacts as a **nucleophile**, giving the alcohol; in alcohol it is less solvated (and partly becomes alkoxide), reacts as a **base**, pulls off a $\\beta$-hydrogen and gives the alkene. In a chain of steps, track which carbon carries the halogen after each one — a Markovnikov addition in the middle is what moves it.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2024
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q76",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 76,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.elimination-and-reaction-sequences",
+   "pattern_id": "alcoholic-versus-aqueous-koh-in-a-sequence",
+   "format": "single",
+   "question": "The product (C) in the below mentioned reaction is:\n\n$$\\mathrm{CH_3-CH_2-CH_2-Br}\\ \\xrightarrow[\\Delta]{\\mathrm{KOH\\,(alc)}}\\ A\\ \\xrightarrow{\\ \\mathrm{HBr}\\ }\\ B\\ \\xrightarrow[\\mathrm{KOH\\,(aq)}]{\\Delta}\\ C$$",
+   "options": [
+    "Propene",
+    "Propyne",
+    "Propan-1-ol",
+    "Propan-2-ol"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Propan-2-ol"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — alcoholic KOH gives elimination.** With the base dissolved in alcohol, hydroxide is poorly solvated and partly converted to ethoxide, so it behaves as a **base** rather than a nucleophile. It removes a $\\beta$-hydrogen and the bromide leaves (E2):\n\n$$\\mathrm{CH_3CH_2CH_2Br}\\ \\xrightarrow[\\Delta]{\\mathrm{KOH\\,(alc)}}\\ \\mathrm{CH_3CH{=}CH_2}\\qquad(A=\\text{propene}).$$\n\nPropene is the only alkene possible — the halogen is on a terminal carbon, so there is just one $\\beta$-carbon to take a hydrogen from, and no Saytzeff question arises.\n\n**Step 2 — HBr adds by Markovnikov's rule.** No peroxide is mentioned, so this is ordinary ionic addition. The proton adds first, and it adds where it leaves the **more stable carbocation**:\n\n$$\\mathrm{CH_3CH{=}CH_2}+\\mathrm{H^+}\\ \\longrightarrow\\ \\mathrm{CH_3\\overset{+}{C}HCH_3}\\ \\text{(secondary)}\\quad\\text{not}\\quad \\mathrm{CH_3CH_2\\overset{+}{C}H_2}\\ \\text{(primary)}.$$\n\nBromide then captures the secondary cation:\n\n$$B=\\mathrm{CH_3CHBrCH_3}\\ \\ \\text{(2-bromopropane)}.$$\n\n**This is the whole point of the question.** The bromine started on C-1 and has now moved to C-2. The elimination–addition pair is a standard way of walking a halogen along a chain.\n\n**Step 3 — aqueous KOH gives substitution.** In water the hydroxide is heavily hydrogen-bonded, its basicity is damped, and it reacts as a **nucleophile** instead:\n\n$$\\mathrm{CH_3CHBrCH_3}\\ \\xrightarrow[\\Delta]{\\mathrm{KOH\\,(aq)}}\\ \\mathrm{CH_3CH(OH)CH_3}\\qquad(C=\\text{propan-2-ol}).$$\n\n**Answer: propan-2-ol, option (4).**\n\n**Checking the distractors.**\n\n- **Propene (1)** is $A$, not $C$ — the answer if you stopped after the first arrow.\n- **Propyne (2)** would need a *second* dehydrohalogenation from a **di**halide. One bromine cannot give a triple bond.\n- **Propan-1-ol (3)** is what you get if the HBr addition is read as anti-Markovnikov. That happens only in the presence of peroxides (the Kharasch effect), which the question does not provide; with peroxides the bromine would return to C-1 and the sequence would end where it started.\n\n**The rule to carry away.** Same base, same substrate, different solvent, different product: *alcoholic* alkali eliminates, *aqueous* alkali substitutes. Questions like this one usually hide a Markovnikov step between the two so that the final alcohol is not the one you would get by simply hydrolysing the starting halide.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q88",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 88,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.haloalkanes",
+   "chapter_name": "Haloalkanes & Haloarenes",
+   "subtopic": "che.haloalkanes.elimination-and-reaction-sequences",
+   "pattern_id": "alcoholic-versus-aqueous-koh-in-a-sequence",
+   "format": "numerical",
+   "question": "For the pair of reactions shown below, the total number of hydrogen atoms in product A and product B is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 10,
+    "text": "10"
+   },
+   "answer_source": "official",
+   "solution": "**One substrate, one base, two solvents.** Bromoethane and sodium hydroxide appear in both branches. The only difference is what the reaction is run in, and that is enough to change the product completely.\n\n**Branch A — in ethanol: elimination.** In alcohol the hydroxide is poorly solvated, and some of it is converted to ethoxide, $\\mathrm{C_2H_5O^-}$. Both are strong, weakly solvated **bases**, so they remove a $\\beta$-hydrogen while bromide leaves (E2):\n\n$$\\mathrm{CH_3CH_2Br}\\ \\xrightarrow{\\ \\mathrm{NaOH}/\\mathrm{C_2H_5OH}\\ }\\ \\mathrm{CH_2{=}CH_2}\\qquad(A=\\text{ethene}).$$\n\n**Branch B — in water: substitution.** In water each hydroxide ion is wrapped in hydrogen bonds. Its basicity is damped far more than its nucleophilicity, so it attacks carbon instead of hydrogen (S$_\\mathrm{N}$2 on a primary halide):\n\n$$\\mathrm{CH_3CH_2Br}\\ \\xrightarrow{\\ \\mathrm{NaOH}/\\mathrm{H_2O}\\ }\\ \\mathrm{CH_3CH_2OH}\\qquad(B=\\text{ethanol}).$$\n\n**Count the hydrogens.**\n\n| Product | Formula | H atoms |\n| --- | --- | --- |\n| A — ethene | $\\mathrm{C_2H_4}$ | 4 |\n| B — ethanol | $\\mathrm{C_2H_5OH}$ | 6 |\n| | **Total** | **10** |\n\nEthanol is $\\mathrm{C_2H_6O}$ written out, so its six hydrogens are the five on carbon plus the one on oxygen. The hydroxyl hydrogen counts — the question asks for hydrogen *atoms* in the product, not for hydrogens on carbon.\n\n**Answer: 10**\n\n**Two traps.** Writing ethanol's hydrogens as 5 by forgetting the $\\mathrm{-OH}$ gives 9. Treating both branches as substitution gives ethanol twice and 12. The whole question turns on reading the solvent written over each arrow, not the reagent written beside it.",
+   "svg": "<svg viewBox=\"0 0 340 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bromoethane with sodium hydroxide, branching to product A in ethanol and product B in water\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Bromoethane with sodium hydroxide, branching to product A in ethanol and product B in water</title><line x1=\"136\" y1=\"78\" x2=\"156\" y2=\"78\"/><line x1=\"156\" y1=\"42\" x2=\"156\" y2=\"114\"/><text x=\"8\" y=\"78\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃CH₂Br + NaOH</text><text x=\"254\" y=\"42\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Product A</text><text x=\"254\" y=\"114\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Product B</text><line x1=\"156\" y1=\"42\" x2=\"240\" y2=\"42\"/><path d=\"M 246 42 L 239 38.8 L 239 45.2 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"201\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">C₂H₅OH</text><line x1=\"156\" y1=\"114\" x2=\"240\" y2=\"114\"/><path d=\"M 246 114 L 239 110.8 L 239 117.2 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"201\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">H₂O</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
