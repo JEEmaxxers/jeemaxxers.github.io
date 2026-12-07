@@ -986,22 +986,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "differentiate-an-implicit-t-x-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The relation between time $t$ and distance $x$ is $t = \\alpha x^2 + \\beta x$, where $\\alpha$ and $\\beta$ are constants. The relation between acceleration ($a$) and velocity ($v$) is:",
+   "options": [
+    "$a = -2\\alpha v^3$",
+    "$a = -3\\alpha v^2$",
+    "$a = -4\\alpha v^4$",
+    "$a = -5\\alpha v^5$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$a = -2\\alpha v^3$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Do not invert the relation.** Solving $t = \\alpha x^2 + \\beta x$ for $x$ would bring in a square root and make everything harder. Differentiate as it stands.\n\n**First differentiation — get $v$.** Differentiating both sides with respect to $t$, and remembering $\\dfrac{dx}{dt} = v$:\n\n$$1 = \\left(2\\alpha x + \\beta\\right)\\frac{dx}{dt} = \\left(2\\alpha x + \\beta\\right) v \\quad\\Longrightarrow\\quad v = \\frac{1}{2\\alpha x + \\beta}.$$\n\nThis is the key relation, and it also says\n\n$$2\\alpha x + \\beta = \\frac{1}{v}.$$\n\n**Second differentiation — get $a$.** Differentiate $v = \\left(2\\alpha x + \\beta\\right)^{-1}$ with respect to $t$:\n\n$$a = \\frac{dv}{dt} = -\\left(2\\alpha x + \\beta\\right)^{-2}\\cdot 2\\alpha\\,\\frac{dx}{dt} = -\\,2\\alpha\\, v \\left(2\\alpha x + \\beta\\right)^{-2}.$$\n\n**Eliminate $x$.** Since $\\left(2\\alpha x + \\beta\\right)^{-2} = v^2$,\n\n$$a = -2\\alpha\\, v \\cdot v^{2} = -2\\alpha v^{3}.$$\n\n**Reading the result.** $\\beta$ has dropped out entirely, and the minus sign says the motion is always decelerating — which makes sense, because $t$ grows faster than linearly with $x$, so equal distances take ever longer. Note also that $v \\propto (2\\alpha x + \\beta)^{-1}$ falls off as the body advances.\n\n**Answer: $a = -2\\alpha v^3$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q33",
@@ -1557,11 +1562,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "maximise-a-two-stage-fall-time",
    "format": "numerical",
-   "question": "",
+   "question": "A body starts falling freely from height $H$ hits an inclined plane in its path at height $h$. As a result of this perfectly elastic impact, the direction of the velocity of the body becomes horizontal. The value of $\\dfrac{H}{h}$ for which the body will take the maximum time to reach the ground is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1569,10 +1574,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Split the motion at the impact.**\n\n*Stage 1 — free fall through $H - h$.* Starting from rest,\n\n$$H - h = \\tfrac12 g t_1^2 \\quad\\Longrightarrow\\quad t_1 = \\sqrt{\\frac{2(H-h)}{g}}.$$\n\n*Stage 2 — projectile from height $h$.* The impact is perfectly elastic, so the speed is unchanged, and the direction becomes horizontal. The **vertical** component of the velocity is therefore zero at the start of this stage, and the fall through $h$ takes\n\n$$h = \\tfrac12 g t_2^2 \\quad\\Longrightarrow\\quad t_2 = \\sqrt{\\frac{2h}{g}},$$\n\nexactly as if it had been dropped. The horizontal speed it carries covers ground but costs no time.\n\n**Total time.**\n\n$$T = t_1 + t_2 = \\sqrt{\\frac{2}{g}}\\left(\\sqrt{H-h} + \\sqrt{h}\\right).$$\n\n**Maximise over $h$,** with $H$ fixed:\n\n$$\\frac{dT}{dh} = \\sqrt{\\frac{2}{g}}\\left(\\frac{-1}{2\\sqrt{H-h}} + \\frac{1}{2\\sqrt{h}}\\right) = 0 \\quad\\Longrightarrow\\quad \\sqrt{h} = \\sqrt{H-h} \\quad\\Longrightarrow\\quad h = \\frac{H}{2}.$$\n\nThe second derivative is negative on $(0,H)$, so this is a maximum — as it must be, since $T$ collapses to the plain free-fall time $\\sqrt{2H/g}$ at both ends $h = 0$ and $h = H$.\n\n**Answer: $\\dfrac{H}{h} = 2$**\n\nThe maximum total time is $\\sqrt{2}$ times the undisturbed free-fall time, since $2\\sqrt{H/2} = \\sqrt{2H}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q52",

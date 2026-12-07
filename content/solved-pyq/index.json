@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 797,
+   "count": 802,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 246,
+     "count": 251,
      "units": [
       {
        "name": "General & Mechanics",
@@ -240,6 +240,99 @@
          ]
         },
         {
+         "id": "phy.kinematics",
+         "slug": "kinematics",
+         "fullSlug": "phy-kinematics",
+         "name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "phy.kinematics.motion-in-a-straight-line",
+           "slug": "motion-in-a-straight-line",
+           "name": "Motion in a straight line",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "free-fall-and-drop-from-a-moving-body",
+             "name": "Free fall, and dropping from a moving body",
+             "count": 3
+            },
+            {
+             "id": "distance-in-the-nth-second",
+             "name": "Distance covered in the nth second",
+             "count": 1
+            },
+            {
+             "id": "reading-a-velocity-time-graph",
+             "name": "Reading a velocity–time graph",
+             "count": 1
+            },
+            {
+             "id": "which-quantity-vanishes-at-the-highest-point",
+             "name": "Which quantity vanishes at the highest point",
+             "count": 1
+            },
+            {
+             "id": "differentiate-an-implicit-t-x-relation",
+             "name": "Differentiate a relation that gives t in terms of x",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.kinematics.projectile-motion",
+           "slug": "projectile-motion",
+           "name": "Projectile motion",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "range-and-angle-relations",
+             "name": "Range, angle and time of flight",
+             "count": 2
+            },
+            {
+             "id": "velocity-from-parametric-coordinates",
+             "name": "Velocity from the coordinates as functions of time",
+             "count": 1
+            },
+            {
+             "id": "maximum-range-envelope",
+             "name": "Farthest point reachable at a fixed speed",
+             "count": 1
+            },
+            {
+             "id": "match-the-horizontal-component-to-intercept",
+             "name": "Match the horizontal component to intercept",
+             "count": 1
+            },
+            {
+             "id": "maximise-a-two-stage-fall-time",
+             "name": "Maximise the total time of a two-stage fall",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.kinematics.vectors-and-relative-motion",
+           "slug": "vectors-and-relative-motion",
+           "name": "Vectors and relative motion",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "acceleration-from-a-velocity-field",
+             "name": "Acceleration from a velocity field",
+             "count": 1
+            },
+            {
+             "id": "relative-velocity-along-a-line",
+             "name": "Relative velocity along a straight line",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.units",
          "slug": "units",
          "fullSlug": "phy-units",
@@ -311,79 +404,6 @@
             {
              "id": "distance-in-a-new-length-unit",
              "name": "A distance expressed in a new unit of length",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.kinematics",
-         "slug": "kinematics",
-         "fullSlug": "phy-kinematics",
-         "name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "phy.kinematics.motion-in-a-straight-line",
-           "slug": "motion-in-a-straight-line",
-           "name": "Motion in a straight line",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "free-fall-and-drop-from-a-moving-body",
-             "name": "Free fall, and dropping from a moving body",
-             "count": 2
-            },
-            {
-             "id": "distance-in-the-nth-second",
-             "name": "Distance covered in the nth second",
-             "count": 1
-            },
-            {
-             "id": "reading-a-velocity-time-graph",
-             "name": "Reading a velocity–time graph",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.kinematics.projectile-motion",
-           "slug": "projectile-motion",
-           "name": "Projectile motion",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "range-and-angle-relations",
-             "name": "Range, angle and time of flight",
-             "count": 2
-            },
-            {
-             "id": "velocity-from-parametric-coordinates",
-             "name": "Velocity from the coordinates as functions of time",
-             "count": 1
-            },
-            {
-             "id": "maximum-range-envelope",
-             "name": "Farthest point reachable at a fixed speed",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.kinematics.vectors-and-relative-motion",
-           "slug": "vectors-and-relative-motion",
-           "name": "Vectors and relative motion",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "acceleration-from-a-velocity-field",
-             "name": "Acceleration from a velocity field",
-             "count": 1
-            },
-            {
-             "id": "relative-velocity-along-a-line",
-             "name": "Relative velocity along a straight line",
              "count": 1
             }
            ]
@@ -5604,10 +5624,10 @@
   }
  },
  "totals": {
-  "published": 797,
-  "held": 14,
-  "notTranscribed": 209,
+  "published": 802,
+  "held": 15,
+  "notTranscribed": 203,
   "subtopics": 228,
-  "patterns": 610
+  "patterns": 614
  }
 }

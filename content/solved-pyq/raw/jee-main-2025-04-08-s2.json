@@ -918,22 +918,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "range-and-angle-relations",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two balls with same mass and initial velocity, are projected at different angles in such a way that maximum height reached by first ball is 8 times higher than that of the second ball. T1 and T2 are the total flying times of first and second ball, respectively, then the ratio of T1 and T2 is",
+   "options": [
+    "sqrt(2) : 1",
+    "2 : 1",
+    "2 sqrt(2) : 1",
+    "(option text missing in the source: a broken image in place of the text)"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "2 sqrt(2) : 1"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (4) did not render in the source paper (a broken image in place of the text), so the question cannot be transcribed faithfully. The physics is unambiguous and agrees with the official key, which selects option (3): H = u^2 sin^2(theta)/(2g) and T = 2u sin(theta)/g, so T is proportional to the square root of H, and T1/T2 = sqrt(8) = 2 sqrt(2). Sixth question held from this paper for the same rendering failure (see q36, q45, q55, q58, q60)."
   },
   {
    "id": "jee-main-2025-04-08-s2-q31",

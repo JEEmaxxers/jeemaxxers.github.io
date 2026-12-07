@@ -30,16 +30,30 @@
    "name": "Farthest point reachable at a fixed speed",
    "approach_note": "Firing in all directions at one speed, the farthest point on the ground is the maximum range $\\dfrac{u^{2}}{g}$, attained at $45^{\\circ}$. The matching vertical figure is $\\dfrac{u^{2}}{2g}$ straight up.",
    "count": 1
+  },
+  {
+   "id": "match-the-horizontal-component-to-intercept",
+   "name": "Match the horizontal component to intercept",
+   "approach_note": "A projectile fired at a target moving horizontally overhead can only hit it if the two stay in the same vertical line the whole time, which means their **horizontal velocities must be equal**: $u\\cos\\theta = v_{\\text{target}}$. Gravity acts only vertically, so it never changes the horizontal component and plays no part in finding the angle. The altitude is not needed either — it only decides whether the bullet still has enough speed when it arrives.",
+   "count": 1
+  },
+  {
+   "id": "maximise-a-two-stage-fall-time",
+   "name": "Maximise the total time of a two-stage fall",
+   "approach_note": "Split the motion where its character changes and write the total time as a sum of the two stages. A free fall through a height $s$ takes $\\sqrt{2s/g}$, and so does a projectile launched *horizontally* from height $s$, because its initial vertical velocity is zero — which is what makes an elastic bounce into the horizontal so convenient. The total then has the form $\\sqrt{2/g}\\left(\\sqrt{H-h} + \\sqrt{h}\\right)$; differentiating with respect to $h$ gives the symmetric answer $h = H/2$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q29",
@@ -164,6 +178,62 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — same speed, same range means complementary angles.**\n\n$R = \\dfrac{u^{2}\\sin2\\theta}{g}$ is unchanged when $\\theta \\to 90^{\\circ}-\\theta$, because $\\sin\\left(180^{\\circ}-2\\theta\\right) = \\sin 2\\theta$. So the two launch angles are $\\theta$ and $90^{\\circ}-\\theta$.\n\n**Step 2 — multiply the two times of flight.**\n\n$$T_1 = \\frac{2u\\sin\\theta}{g}, \\qquad T_2 = \\frac{2u\\sin(90^{\\circ}-\\theta)}{g} = \\frac{2u\\cos\\theta}{g}$$\n\n$$T_1 T_2 = \\frac{4u^{2}\\sin\\theta\\cos\\theta}{g^{2}} = \\frac{2u^{2}\\sin 2\\theta}{g^{2}} = \\frac{2}{g}\\cdot\\frac{u^{2}\\sin2\\theta}{g} = \\frac{2R}{g}$$\n\n**Step 3 — rearrange and substitute.**\n\n$$R = \\frac{g\\,T_1T_2}{2} = \\frac{10 \\times 5 \\times 10}{2} = 250\\ \\mathrm{m}$$\n\n**Answer: option 1 — 250.**\n\n**Worth memorising.** $R = \\dfrac{g\\,T_1T_2}{2}$ for a complementary pair removes both $u$ and $\\theta$ in a single step. (As a check: $T_1 = 5$ gives $u\\sin\\theta = 25$ and $T_2 = 10$ gives $u\\cos\\theta = 50$, so $u = \\sqrt{25^{2}+50^{2}} \\approx 55.9\\ \\mathrm{m/s}$ and $R = \\tfrac{2(25)(50)}{10} = 250\\ \\mathrm{m}$ ✓)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q51",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 51,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "maximise-a-two-stage-fall-time",
+   "format": "numerical",
+   "question": "A body starts falling freely from height $H$ hits an inclined plane in its path at height $h$. As a result of this perfectly elastic impact, the direction of the velocity of the body becomes horizontal. The value of $\\dfrac{H}{h}$ for which the body will take the maximum time to reach the ground is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Split the motion at the impact.**\n\n*Stage 1 — free fall through $H - h$.* Starting from rest,\n\n$$H - h = \\tfrac12 g t_1^2 \\quad\\Longrightarrow\\quad t_1 = \\sqrt{\\frac{2(H-h)}{g}}.$$\n\n*Stage 2 — projectile from height $h$.* The impact is perfectly elastic, so the speed is unchanged, and the direction becomes horizontal. The **vertical** component of the velocity is therefore zero at the start of this stage, and the fall through $h$ takes\n\n$$h = \\tfrac12 g t_2^2 \\quad\\Longrightarrow\\quad t_2 = \\sqrt{\\frac{2h}{g}},$$\n\nexactly as if it had been dropped. The horizontal speed it carries covers ground but costs no time.\n\n**Total time.**\n\n$$T = t_1 + t_2 = \\sqrt{\\frac{2}{g}}\\left(\\sqrt{H-h} + \\sqrt{h}\\right).$$\n\n**Maximise over $h$,** with $H$ fixed:\n\n$$\\frac{dT}{dh} = \\sqrt{\\frac{2}{g}}\\left(\\frac{-1}{2\\sqrt{H-h}} + \\frac{1}{2\\sqrt{h}}\\right) = 0 \\quad\\Longrightarrow\\quad \\sqrt{h} = \\sqrt{H-h} \\quad\\Longrightarrow\\quad h = \\frac{H}{2}.$$\n\nThe second derivative is negative on $(0,H)$, so this is a maximum — as it must be, since $T$ collapses to the plain free-fall time $\\sqrt{2H/g}$ at both ends $h = 0$ and $h = H$.\n\n**Answer: $\\dfrac{H}{h} = 2$**\n\nThe maximum total time is $\\sqrt{2}$ times the undisturbed free-fall time, since $2\\sqrt{H/2} = \\sqrt{2H}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q51",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 51,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "match-the-horizontal-component-to-intercept",
+   "format": "numerical",
+   "question": "A fighter jet is flying horizontally at a certain altitude with a speed of $200\\ \\text{m s}^{-1}$. When it passes directly overhead an anti-aircraft gun, a bullet is fired from the gun, at an angle $\\theta$ with the horizontal, to hit the jet. If the bullet speed is 400 m/s, the value of $\\theta$ will be ______°.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 60,
+    "text": "60"
+   },
+   "answer_source": "official",
+   "solution": "**What \"hitting the jet\" requires.** The bullet leaves the gun at the moment the jet is directly overhead. Gravity acts only downwards, so it never alters the bullet's horizontal velocity; and the jet flies horizontally at constant speed. For the two to meet, they must stay in the same vertical line throughout, which happens exactly when their horizontal velocities are **equal**:\n\n$$u\\cos\\theta = v_{\\text{jet}}.$$\n\n**Substitute.**\n\n$$400\\cos\\theta = 200 \\quad\\Longrightarrow\\quad \\cos\\theta = \\frac{1}{2} \\quad\\Longrightarrow\\quad \\theta = 60^\\circ.$$\n\n**Why the altitude is not given.** It plays no part in the angle. The horizontal condition fixes $\\theta$ on its own; the altitude would only decide whether the bullet still has enough upward velocity left when it arrives — a separate question the problem does not ask.\n\n**Answer: 60**",
    "svg": null,
    "status": "published",
    "notes": ""

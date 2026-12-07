@@ -17,7 +17,7 @@
    "id": "free-fall-and-drop-from-a-moving-body",
    "name": "Free fall, and dropping from a moving body",
    "approach_note": "An object released from a moving carrier keeps the carrier's velocity as its own initial velocity — \"dropped\" does not mean \"starts from rest\" unless the carrier was at rest. Fix a sign convention, write $s = ut + \\tfrac12 at^{2}$ once, and let the signs do the work.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "distance-in-the-nth-second",
@@ -30,16 +30,30 @@
    "name": "Reading a velocity–time graph",
    "approach_note": "Signed area gives displacement; the sum of the **absolute** areas gives distance. Average velocity is displacement over total time, while average speed is distance over total time — questions here almost always test that the two differ.",
    "count": 1
+  },
+  {
+   "id": "which-quantity-vanishes-at-the-highest-point",
+   "name": "Which quantity vanishes at the highest point",
+   "approach_note": "At the top of a vertical throw only the **velocity** is zero, and with it everything proportional to velocity — momentum and kinetic energy. The acceleration is still $g$ downwards and the weight is still $mg$, which is precisely why the body does not stay there; potential energy is at its maximum, not zero. The trap is to reason \"the body is momentarily at rest, so nothing is acting on it\": being at rest for an instant says nothing about the force.",
+   "count": 1
+  },
+  {
+   "id": "differentiate-an-implicit-t-x-relation",
+   "name": "Differentiate a relation that gives t in terms of x",
+   "approach_note": "When the data is $t = f(x)$ rather than $x = f(t)$, do not try to invert it. Differentiate with respect to $t$ and let the chain rule produce $v$: $1 = f'(x)\\,v$, so $v = 1/f'(x)$. Differentiating a second time gives $a = -f''(x)v^3$, and because $f'(x) = 1/v$ every $x$ left over can be written in terms of $v$ — which is why answers in this family always come out as a constant times a power of $v$, with a minus sign.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s2-q29",
@@ -159,6 +173,100 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — use the nth-second formula to get each acceleration.**\n\n$$s_{n} = u + \\frac{a(2n-1)}{2}, \\qquad n = 5 \\;\\Longrightarrow\\; s_{5} = u + \\frac{9a}{2}$$\n\n**First mass** ($u = 5$, $s_5 = 104$):\n\n$$104 = 5 + 4.5\\,a_1 \\;\\Longrightarrow\\; a_1 = \\frac{99}{4.5} = 22\\ \\mathrm{m/s^{2}}$$\n\n**Second mass** ($u = 12$, $s_5 = 129$):\n\n$$129 = 12 + 4.5\\,a_2 \\;\\Longrightarrow\\; a_2 = \\frac{117}{4.5} = 26\\ \\mathrm{m/s^{2}}$$\n\n**Step 2 — velocities after 10 s.**\n\n$$v_1 = 5 + 22(10) = 225\\ \\mathrm{m/s}, \\qquad v_2 = 12 + 26(10) = 272\\ \\mathrm{m/s}$$\n\n**Step 3 — momenta and their ratio.**\n\n$$p_1 = 3.4 \\times 225 = 765\\ \\mathrm{kg\\,m/s}, \\qquad p_2 = 2.5 \\times 272 = 680\\ \\mathrm{kg\\,m/s}$$\n\n$$\\frac{p_1}{p_2} = \\frac{765}{680} = \\frac{9}{8}$$\n\n**Step 4 — read off $x$.**\n\n$$\\frac{x}{8} = \\frac98 \\;\\Longrightarrow\\; x = 9$$\n\n**Answer: 9.**\n\n**Why $s_n$ is not $ut+\\tfrac12at^{2}$.** The distance \"in the 5th second\" is $s(5)-s(4)$, a one-second slice, not the total distance up to $t=5$. Expanding that difference is exactly how $u + \\tfrac{a(2n-1)}{2}$ is derived — and note it has units of length even though it looks like a velocity.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q32",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "differentiate-an-implicit-t-x-relation",
+   "format": "single",
+   "question": "The relation between time $t$ and distance $x$ is $t = \\alpha x^2 + \\beta x$, where $\\alpha$ and $\\beta$ are constants. The relation between acceleration ($a$) and velocity ($v$) is:",
+   "options": [
+    "$a = -2\\alpha v^3$",
+    "$a = -3\\alpha v^2$",
+    "$a = -4\\alpha v^4$",
+    "$a = -5\\alpha v^5$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$a = -2\\alpha v^3$"
+   },
+   "answer_source": "official",
+   "solution": "**Do not invert the relation.** Solving $t = \\alpha x^2 + \\beta x$ for $x$ would bring in a square root and make everything harder. Differentiate as it stands.\n\n**First differentiation — get $v$.** Differentiating both sides with respect to $t$, and remembering $\\dfrac{dx}{dt} = v$:\n\n$$1 = \\left(2\\alpha x + \\beta\\right)\\frac{dx}{dt} = \\left(2\\alpha x + \\beta\\right) v \\quad\\Longrightarrow\\quad v = \\frac{1}{2\\alpha x + \\beta}.$$\n\nThis is the key relation, and it also says\n\n$$2\\alpha x + \\beta = \\frac{1}{v}.$$\n\n**Second differentiation — get $a$.** Differentiate $v = \\left(2\\alpha x + \\beta\\right)^{-1}$ with respect to $t$:\n\n$$a = \\frac{dv}{dt} = -\\left(2\\alpha x + \\beta\\right)^{-2}\\cdot 2\\alpha\\,\\frac{dx}{dt} = -\\,2\\alpha\\, v \\left(2\\alpha x + \\beta\\right)^{-2}.$$\n\n**Eliminate $x$.** Since $\\left(2\\alpha x + \\beta\\right)^{-2} = v^2$,\n\n$$a = -2\\alpha\\, v \\cdot v^{2} = -2\\alpha v^{3}.$$\n\n**Reading the result.** $\\beta$ has dropped out entirely, and the minus sign says the motion is always decelerating — which makes sense, because $t$ grows faster than linearly with $x$, so equal distances take ever longer. Note also that $v \\propto (2\\alpha x + \\beta)^{-1}$ falls off as the body advances.\n\n**Answer: $a = -2\\alpha v^3$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q33",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "which-quantity-vanishes-at-the-highest-point",
+   "format": "single",
+   "question": "An object is thrown vertically upwards. At its maximum height, which of the following quantity becomes zero?",
+   "options": [
+    "Momentum",
+    "Potential Energy",
+    "Acceleration",
+    "Force"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Momentum"
+   },
+   "answer_source": "official",
+   "solution": "**What the highest point actually means.** The object rises while gravity decelerates it, and the top of the flight is the instant at which the upward velocity has been reduced to zero and has not yet reversed:\n\n$$v = 0 \\quad\\text{at the maximum height.}$$\n\nThat is the *only* thing that vanishes there.\n\n**Check each option.**\n\n| Quantity | Value at the top | Why |\n| --- | --- | --- |\n| **Momentum** $p = mv$ | $\\mathbf{0}$ | directly proportional to the velocity |\n| Potential energy $mgh$ | **maximum** | the height is greatest there |\n| Acceleration | $g$, downwards | gravity does not switch off |\n| Force | $mg$, downwards | the weight is unchanged |\n\n**The idea worth keeping.** Zero velocity and zero acceleration are independent things. If the acceleration *were* zero at the top, the object would remain hanging there forever; it is precisely because $g$ still acts that the motion turns around and the body comes back down. The same instant is the maximum of the potential energy and the minimum (zero) of the kinetic energy, their sum staying constant.\n\n**Answer: Momentum**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q52",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 52,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "free-fall-and-drop-from-a-moving-body",
+   "format": "numerical",
+   "question": "A ball of mass 0.5 kg is dropped from the height of 10 m. The height, at which the magnitude of velocity becomes equal to the magnitude of acceleration due to gravity, is ______ m. [Use $g = 10\\ \\text{m/s}^2$]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Read the condition carefully.** It equates two quantities that are not even of the same kind — a speed and an acceleration — but numerically, with $g = 10$,\n\n$$|v| = 10\\ \\text{m/s}.$$\n\nThe mass 0.5 kg is irrelevant: in free fall every body has the same motion.\n\n**Relate speed to the distance fallen.** The ball starts from rest, so after falling a distance $d$,\n\n$$v^2 = 2gd.$$\n\nIf $h$ is the height *above the ground* at that moment, then $d = 10 - h$.\n\n**Solve.**\n\n$$10^2 = 2(10)(10-h) \\quad\\Longrightarrow\\quad 100 = 200 - 20h \\quad\\Longrightarrow\\quad h = 5\\ \\text{m}.$$\n\n**Check the sense of it.** The ball has fallen 5 m, halfway down. Its kinetic energy is then half of what it will have at the ground, which matches the energy picture — and the answer is the height asked for, not the distance fallen. Here the two happen to coincide, but it is worth being deliberate about which one the question wants.\n\n**Answer: 5**",
    "svg": null,
    "status": "published",
    "notes": ""

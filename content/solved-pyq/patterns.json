@@ -2884,6 +2884,16 @@
    "id": "reading-a-velocity-time-graph",
    "name": "Reading a velocity–time graph",
    "approach_note": "Signed area gives displacement; the sum of the **absolute** areas gives distance. Average velocity is displacement over total time, while average speed is distance over total time — questions here almost always test that the two differ."
+  },
+  {
+   "id": "which-quantity-vanishes-at-the-highest-point",
+   "name": "Which quantity vanishes at the highest point",
+   "approach_note": "At the top of a vertical throw only the **velocity** is zero, and with it everything proportional to velocity — momentum and kinetic energy. The acceleration is still $g$ downwards and the weight is still $mg$, which is precisely why the body does not stay there; potential energy is at its maximum, not zero. The trap is to reason \"the body is momentarily at rest, so nothing is acting on it\": being at rest for an instant says nothing about the force."
+  },
+  {
+   "id": "differentiate-an-implicit-t-x-relation",
+   "name": "Differentiate a relation that gives t in terms of x",
+   "approach_note": "When the data is $t = f(x)$ rather than $x = f(t)$, do not try to invert it. Differentiate with respect to $t$ and let the chain rule produce $v$: $1 = f'(x)\\,v$, so $v = 1/f'(x)$. Differentiating a second time gives $a = -f''(x)v^3$, and because $f'(x) = 1/v$ every $x$ left over can be written in terms of $v$ — which is why answers in this family always come out as a constant times a power of $v$, with a minus sign."
   }
  ],
  "phy.kinematics.projectile-motion": [
@@ -2901,6 +2911,16 @@
    "id": "maximum-range-envelope",
    "name": "Farthest point reachable at a fixed speed",
    "approach_note": "Firing in all directions at one speed, the farthest point on the ground is the maximum range $\\dfrac{u^{2}}{g}$, attained at $45^{\\circ}$. The matching vertical figure is $\\dfrac{u^{2}}{2g}$ straight up."
+  },
+  {
+   "id": "match-the-horizontal-component-to-intercept",
+   "name": "Match the horizontal component to intercept",
+   "approach_note": "A projectile fired at a target moving horizontally overhead can only hit it if the two stay in the same vertical line the whole time, which means their **horizontal velocities must be equal**: $u\\cos\\theta = v_{\\text{target}}$. Gravity acts only vertically, so it never changes the horizontal component and plays no part in finding the angle. The altitude is not needed either — it only decides whether the bullet still has enough speed when it arrives."
+  },
+  {
+   "id": "maximise-a-two-stage-fall-time",
+   "name": "Maximise the total time of a two-stage fall",
+   "approach_note": "Split the motion where its character changes and write the total time as a sum of the two stages. A free fall through a height $s$ takes $\\sqrt{2s/g}$, and so does a projectile launched *horizontally* from height $s$, because its initial vertical velocity is zero — which is what makes an elastic bounce into the horizontal so convenient. The total then has the form $\\sqrt{2/g}\\left(\\sqrt{H-h} + \\sqrt{h}\\right)$; differentiating with respect to $h$ gives the symmetric answer $h = H/2$."
   }
  ],
  "phy.kinematics.vectors-and-relative-motion": [

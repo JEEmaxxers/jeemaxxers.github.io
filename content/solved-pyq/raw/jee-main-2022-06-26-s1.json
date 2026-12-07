@@ -1004,22 +1004,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "which-quantity-vanishes-at-the-highest-point",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An object is thrown vertically upwards. At its maximum height, which of the following quantity becomes zero?",
+   "options": [
+    "Momentum",
+    "Potential Energy",
+    "Acceleration",
+    "Force"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Momentum"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the highest point actually means.** The object rises while gravity decelerates it, and the top of the flight is the instant at which the upward velocity has been reduced to zero and has not yet reversed:\n\n$$v = 0 \\quad\\text{at the maximum height.}$$\n\nThat is the *only* thing that vanishes there.\n\n**Check each option.**\n\n| Quantity | Value at the top | Why |\n| --- | --- | --- |\n| **Momentum** $p = mv$ | $\\mathbf{0}$ | directly proportional to the velocity |\n| Potential energy $mgh$ | **maximum** | the height is greatest there |\n| Acceleration | $g$, downwards | gravity does not switch off |\n| Force | $mg$, downwards | the weight is unchanged |\n\n**The idea worth keeping.** Zero velocity and zero acceleration are independent things. If the acceleration *were* zero at the top, the object would remain hanging there forever; it is precisely because $g$ still acts that the motion turns around and the body comes back down. The same instant is the maximum of the potential energy and the minimum (zero) of the kinetic energy, their sum staying constant.\n\n**Answer: Momentum**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q34",
@@ -1531,11 +1536,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "match-the-horizontal-component-to-intercept",
    "format": "numerical",
-   "question": "",
+   "question": "A fighter jet is flying horizontally at a certain altitude with a speed of $200\\ \\text{m s}^{-1}$. When it passes directly overhead an anti-aircraft gun, a bullet is fired from the gun, at an angle $\\theta$ with the horizontal, to hit the jet. If the bullet speed is 400 m/s, the value of $\\theta$ will be ______°.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1543,10 +1548,10 @@
     "text": "60"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What \"hitting the jet\" requires.** The bullet leaves the gun at the moment the jet is directly overhead. Gravity acts only downwards, so it never alters the bullet's horizontal velocity; and the jet flies horizontally at constant speed. For the two to meet, they must stay in the same vertical line throughout, which happens exactly when their horizontal velocities are **equal**:\n\n$$u\\cos\\theta = v_{\\text{jet}}.$$\n\n**Substitute.**\n\n$$400\\cos\\theta = 200 \\quad\\Longrightarrow\\quad \\cos\\theta = \\frac{1}{2} \\quad\\Longrightarrow\\quad \\theta = 60^\\circ.$$\n\n**Why the altitude is not given.** It plays no part in the angle. The horizontal condition fixes $\\theta$ on its own; the altitude would only decide whether the bullet still has enough upward velocity left when it arrives — a separate question the problem does not ask.\n\n**Answer: 60**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q52",
@@ -1560,11 +1565,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.kinematics",
    "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinematics.motion-in-a-straight-line",
+   "pattern_id": "free-fall-and-drop-from-a-moving-body",
    "format": "numerical",
-   "question": "",
+   "question": "A ball of mass 0.5 kg is dropped from the height of 10 m. The height, at which the magnitude of velocity becomes equal to the magnitude of acceleration due to gravity, is ______ m. [Use $g = 10\\ \\text{m/s}^2$]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1572,10 +1577,10 @@
     "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the condition carefully.** It equates two quantities that are not even of the same kind — a speed and an acceleration — but numerically, with $g = 10$,\n\n$$|v| = 10\\ \\text{m/s}.$$\n\nThe mass 0.5 kg is irrelevant: in free fall every body has the same motion.\n\n**Relate speed to the distance fallen.** The ball starts from rest, so after falling a distance $d$,\n\n$$v^2 = 2gd.$$\n\nIf $h$ is the height *above the ground* at that moment, then $d = 10 - h$.\n\n**Solve.**\n\n$$10^2 = 2(10)(10-h) \\quad\\Longrightarrow\\quad 100 = 200 - 20h \\quad\\Longrightarrow\\quad h = 5\\ \\text{m}.$$\n\n**Check the sense of it.** The ball has fallen 5 m, halfway down. Its kinetic energy is then half of what it will have at the ground, which matches the energy picture — and the answer is the height asked for, not the distance fallen. Here the two happen to coincide, but it is worth being deliberate about which one the question wants.\n\n**Answer: 5**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q53",
