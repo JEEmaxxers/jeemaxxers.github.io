@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "iterates-of-a-mobius-function-are-periodic",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f(x) = \\dfrac{x-1}{x+1}$, $x \\in \\mathbb{R} - \\{0, -1, 1\\}$. If $f^{\\,n+1}(x) = f(f^{\\,n}(x))$ for all $n \\in \\mathbb{N}$, then $f^{6}(6) + f^{7}(7)$ is equal to :",
+   "options": [
+    "$\\dfrac{7}{6}$",
+    "$-\\dfrac{3}{2}$",
+    "$\\dfrac{7}{12}$",
+    "$-\\dfrac{11}{12}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$-\\dfrac{3}{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Compute the iterates until they repeat.**\n\n$$f^{2}(x) = f\\!\\left(\\frac{x-1}{x+1}\\right) = \\frac{\\dfrac{x-1}{x+1}-1}{\\dfrac{x-1}{x+1}+1} = \\frac{(x-1)-(x+1)}{(x-1)+(x+1)} = \\frac{-2}{2x} = -\\frac{1}{x}.$$\n\n$$f^{3}(x) = f\\!\\left(-\\frac1x\\right) = \\frac{-\\frac1x - 1}{-\\frac1x + 1} = \\frac{-1-x}{-1+x} = \\frac{1+x}{1-x}.$$\n\n$$f^{4}(x) = f\\!\\left(\\frac{1+x}{1-x}\\right) = \\frac{(1+x)-(1-x)}{(1+x)+(1-x)} = \\frac{2x}{2} = x.$$\n\nSo $f^{4}$ is the identity — the iterates have **period 4**.\n\n**Reduce the exponents modulo 4.**\n\n$$f^{6} = f^{4}\\circ f^{2} = f^{2}, \\qquad f^{7} = f^{4}\\circ f^{3} = f^{3}.$$\n\n**Evaluate.**\n\n$$f^{6}(6) = f^{2}(6) = -\\frac16, \\qquad f^{7}(7) = f^{3}(7) = \\frac{1+7}{1-7} = \\frac{8}{-6} = -\\frac43.$$\n\n$$f^{6}(6) + f^{7}(7) = -\\frac16 - \\frac43 = -\\frac16 - \\frac86 = -\\frac96 = -\\frac32,$$\n\noption (B).\n\n*The design of the question:* $6$ and $7$ are chosen so that the two iterates land on **different** members of the cycle, $f^2$ and $f^3$, so you cannot get away with spotting the period and stopping. Note also that the excluded values $0, -1, 1$ are precisely the points where one of the four iterates would be undefined.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q02",
@@ -810,11 +815,11 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.sets-and-counting",
+   "pattern_id": "count-by-inclusion-exclusion-on-multiples",
    "format": "numerical",
-   "question": "",
+   "question": "Let $A = \\{n \\in \\mathbb{N} : \\text{H.C.F.}\\,(n, 45) = 1\\}$ and Let $B = \\{2k : k \\in \\{1, 2, \\ldots, 100\\}\\}$. Then the sum of all the elements of $A \\cap B$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -822,10 +827,10 @@
     "text": "5264"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Translate the condition.**\n\n$45 = 3^2 \\times 5$, so $\\gcd(n,45)=1$ means $n$ is divisible by neither 3 nor 5.\n\n$B$ is the set of even numbers $2k$ with $k = 1,\\dots,100$. Since $\\gcd(2,45)=1$,\n\n$$\\gcd(2k, 45) = \\gcd(k, 45),$$\n\nso $2k \\in A$ exactly when $k$ is divisible by neither 3 nor 5. Therefore\n\n$$\\sum_{A\\cap B} = 2\\sum_{\\substack{1\\le k\\le 100 \\\\ 3\\nmid k,\\;5\\nmid k}} k.$$\n\n**Inclusion-exclusion on the inner sum.**\n\n$$\\sum_{k=1}^{100} k = \\frac{100\\cdot 101}{2} = 5050.$$\n\nMultiples of 3 up to 100 (there are 33 of them):\n\n$$3(1+2+\\cdots+33) = 3\\cdot\\frac{33\\cdot34}{2} = 3\\cdot 561 = 1683.$$\n\nMultiples of 5 (20 of them):\n\n$$5(1+2+\\cdots+20) = 5\\cdot 210 = 1050.$$\n\nMultiples of 15 (6 of them), subtracted twice above so added back once:\n\n$$15(1+2+\\cdots+6) = 15\\cdot 21 = 315.$$\n\n$$\\sum_{\\substack{3\\nmid k,\\,5\\nmid k}} k = 5050 - 1683 - 1050 + 315 = 2632.$$\n\n**Double it.**\n\n$$\\sum_{A\\cap B} = 2 \\times 2632 = \\boxed{5264}.$$\n\n*The step that saves all the work:* noticing that $\\gcd(2k,45)=\\gcd(k,45)$, so the condition can be tested on $k$ rather than on the even number itself. Working directly with the 100 even numbers and striking out those divisible by 3 or 5 gives the same answer but takes several times as long.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q28",

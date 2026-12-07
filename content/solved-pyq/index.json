@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 740,
+   "count": 747,
    "years": [
     2026,
     2025,
@@ -3671,7 +3671,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 269,
+     "count": 276,
      "units": [
       {
        "name": "Algebra",
@@ -3803,6 +3803,107 @@
              "id": "columns-from-basis-vectors",
              "name": "Read columns off Ae and rows off A-transpose e",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.sets-relations-functions",
+         "slug": "sets-relations-functions",
+         "fullSlug": "mat-sets-relations-functions",
+         "name": "Sets, Relations & Functions",
+         "count": 17,
+         "subtopics": [
+          {
+           "id": "mat.sets-relations-functions.relations",
+           "slug": "relations",
+           "name": "Relations",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "counting-elements-of-a-relation",
+             "name": "Counting the elements of a relation",
+             "count": 3
+            },
+            {
+             "id": "checking-equivalence-properties",
+             "name": "Testing reflexive, symmetric and transitive",
+             "count": 1
+            },
+            {
+             "id": "making-a-relation-transitive",
+             "name": "Completing a relation to a transitive one",
+             "count": 2
+            },
+            {
+             "id": "equivalence-class-from-the-defining-quantity",
+             "name": "Equivalence class = level set of the defining quantity",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.sets-relations-functions.types-of-functions",
+           "slug": "types-of-functions",
+           "name": "Types of functions",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "one-one-and-onto-for-a-rational-function",
+             "name": "Is a rational function one-one or onto?",
+             "count": 1
+            },
+            {
+             "id": "inverse-function-equations",
+             "name": "Equations involving a function and its inverse",
+             "count": 1
+            },
+            {
+             "id": "functional-equations",
+             "name": "Finding the function from a functional equation",
+             "count": 1
+            },
+            {
+             "id": "iterates-of-a-mobius-function-are-periodic",
+             "name": "Iterating a rational function of the form (ax+b)/(cx+d)",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.sets-relations-functions.domain-and-range",
+           "slug": "domain-and-range",
+           "name": "Domain and range",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "domain-with-greatest-integer-inside",
+             "name": "Domain when a greatest-integer term sits inside",
+             "count": 2
+            },
+            {
+             "id": "domain-of-a-logarithmic-radical",
+             "name": "Domain of a root of a logarithm",
+             "count": 1
+            },
+            {
+             "id": "domain-of-an-inverse-trig-of-a-rational",
+             "name": "Domain of an inverse trig function of a rational expression",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.sets-relations-functions.sets-and-counting",
+           "slug": "sets-and-counting",
+           "name": "Sets, intersections and counting",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "count-by-inclusion-exclusion-on-multiples",
+             "name": "Sum or count a set by inclusion-exclusion on multiples",
+             "count": 1
             }
            ]
           }
@@ -4204,79 +4305,6 @@
             {
              "id": "sum-of-two-coefficients-vanishing",
              "name": "Two coefficients that cancel",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.sets-relations-functions",
-         "slug": "sets-relations-functions",
-         "fullSlug": "mat-sets-relations-functions",
-         "name": "Sets, Relations & Functions",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "mat.sets-relations-functions.relations",
-           "slug": "relations",
-           "name": "Relations",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "counting-elements-of-a-relation",
-             "name": "Counting the elements of a relation",
-             "count": 2
-            },
-            {
-             "id": "checking-equivalence-properties",
-             "name": "Testing reflexive, symmetric and transitive",
-             "count": 1
-            },
-            {
-             "id": "making-a-relation-transitive",
-             "name": "Completing a relation to a transitive one",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.sets-relations-functions.domain-and-range",
-           "slug": "domain-and-range",
-           "name": "Domain and range",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "domain-with-greatest-integer-inside",
-             "name": "Domain when a greatest-integer term sits inside",
-             "count": 2
-            },
-            {
-             "id": "domain-of-a-logarithmic-radical",
-             "name": "Domain of a root of a logarithm",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.sets-relations-functions.types-of-functions",
-           "slug": "types-of-functions",
-           "name": "Types of functions",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "one-one-and-onto-for-a-rational-function",
-             "name": "Is a rational function one-one or onto?",
-             "count": 1
-            },
-            {
-             "id": "inverse-function-equations",
-             "name": "Equations involving a function and its inverse",
-             "count": 1
-            },
-            {
-             "id": "functional-equations",
-             "name": "Finding the function from a functional equation",
              "count": 1
             }
            ]
@@ -5392,10 +5420,10 @@
   }
  },
  "totals": {
-  "published": 740,
+  "published": 747,
   "held": 9,
-  "notTranscribed": 271,
-  "subtopics": 224,
-  "patterns": 574
+  "notTranscribed": 264,
+  "subtopics": 225,
+  "patterns": 578
  }
 }

@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "iterates-of-a-mobius-function-are-periodic",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $f(x) = \\dfrac{4x+3}{6x-4}$, $x \\neq \\dfrac{2}{3}$ and $(f\\circ f)(x) = g(x)$, where $g : \\mathbb{R} - \\left\\{\\dfrac{2}{3}\\right\\} \\to \\mathbb{R} - \\left\\{\\dfrac{2}{3}\\right\\}$, then $(g\\circ g\\circ g)(4)$ is equal to",
+   "options": [
+    "$\\dfrac{19}{20}$",
+    "$4$",
+    "$-\\dfrac{19}{20}$",
+    "$-4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Compute $f\\circ f$.**\n\n$$f(f(x)) = \\frac{4\\cdot\\dfrac{4x+3}{6x-4} + 3}{6\\cdot\\dfrac{4x+3}{6x-4} - 4}.$$\n\nMultiply numerator and denominator by $6x-4$:\n\n$$= \\frac{4(4x+3) + 3(6x-4)}{6(4x+3) - 4(6x-4)} = \\frac{16x + 12 + 18x - 12}{24x + 18 - 24x + 16} = \\frac{34x}{34} = x.$$\n\nSo\n\n$$g(x) = (f\\circ f)(x) = x.$$\n\n$f$ is its own inverse — an **involution** — and $g$ is simply the identity function on $\\mathbb{R}-\\left\\{\\frac23\\right\\}$.\n\n**Apply $g$ three times.**\n\n$$(g\\circ g\\circ g)(4) = g\\big(g(g(4))\\big) = 4,$$\n\noption (2).\n\n*How to see it coming:* for $f(x)=\\dfrac{ax+b}{cx+d}$, $f\\circ f$ is the identity exactly when $a + d = 0$. Here $a = 4$ and $d = -4$, so the involution is guaranteed before any algebra is done. Once $g$ is the identity, the number of times it is applied — and the value 4 — are both irrelevant.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "In the source crop a stray number (\"4058593504.\") is printed in front of the text of option (4); the option itself is -4."
   },
   {
    "id": "jee-main-2024-01-31-s1-q02",
@@ -642,11 +647,11 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "making-a-relation-transitive",
    "format": "numerical",
-   "question": "",
+   "question": "Let $A = \\{1, 2, 3, 4\\}$ and $R = \\{(1, 2), (2,3), (1,4)\\}$ be a relation on $A$. Let $S$ be the equivalence relation on $A$ such that $R \\subset S$ and the number of elements in $S$ is $n$. Then, the minimum value of $n$ is __________",
    "options": [],
    "answer": {
     "kind": "value",
@@ -654,10 +659,10 @@
     "text": "16"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the closure forces.**\n\n$S$ must contain $R$ and be an equivalence relation, so it must contain whatever reflexivity, symmetry and transitivity demand.\n\n- $(1,2) \\in S$ puts 1 and 2 in the same class.\n- $(2,3) \\in S$ puts 2 and 3 in the same class, so by transitivity 1 and 3 are together too.\n- $(1,4) \\in S$ brings 4 into that same class.\n\n**All four elements end up in one class.**\n\nThe classes of an equivalence relation partition $A$, and here the partition has collapsed to the single block $\\{1,2,3,4\\}$. An equivalence relation whose only class is the whole set relates **every** pair:\n\n$$S = A \\times A.$$\n\n**Count.**\n\n$$n = |A \\times A| = 4 \\times 4 = \\boxed{16}.$$\n\nThis is a minimum and also the only possibility — once the chain $1\\!-\\!2\\!-\\!3$ and the link $1\\!-\\!4$ are forced, no smaller equivalence relation can contain $R$.\n\n*Thinking of it as a graph:* draw $R$ as edges on the four vertices. The equivalence closure makes every connected component into a complete graph with loops. Here the three edges connect all four vertices, so the component is everything and the answer is $4^2$. Had $R$ been $\\{(1,2),(3,4)\\}$ there would have been two components of size 2, giving $2^2 + 2^2 = 8$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q22",

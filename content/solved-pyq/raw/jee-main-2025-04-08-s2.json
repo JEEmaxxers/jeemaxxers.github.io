@@ -22,22 +22,27 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.relations",
+   "pattern_id": "counting-elements-of-a-relation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A = \\{0, 1, 2, 3, 4, 5\\}$. Let $R$ be a relation on $A$ defined by $(x, y) \\in R$ if and only if $\\max\\{x, y\\} \\in \\{3, 4\\}$. Then among the statements\n\n$(S_1)$ : The number of elements in $R$ is 18, and\n\n$(S_2)$ : The relation $R$ is symmetric but neither reflexive nor transitive",
+   "options": [
+    "both are true",
+    "both are false",
+    "only $(S_1)$ is true",
+    "only $(S_2)$ is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "only $(S_2)$ is true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**$(S_1)$ — count the pairs.**\n\nSplit by the value of $\\max\\{x,y\\}$.\n\n*Maximum equal to 3:* both coordinates lie in $\\{0,1,2,3\\}$ and at least one equals 3. Pairs with both in $\\{0,1,2,3\\}$: $4^2 = 16$; pairs with both in $\\{0,1,2\\}$: $3^2 = 9$. So $16 - 9 = 7$.\n\n*Maximum equal to 4:* both in $\\{0,1,2,3,4\\}$ with at least one equal to 4: $5^2 - 4^2 = 25 - 16 = 9$.\n\n$$|R| = 7 + 9 = 16 \\neq 18.$$\n\n**$(S_1)$ is false.**\n\n**$(S_2)$ — test the three properties.**\n\n*Symmetric:* $\\max\\{x,y\\} = \\max\\{y,x\\}$, so $(x,y)\\in R \\Rightarrow (y,x)\\in R$. **Yes.**\n\n*Reflexive:* $(0,0)$ would need $\\max\\{0,0\\} = 0 \\in \\{3,4\\}$, which is false. **Not reflexive.**\n\n*Transitive:* $(0,3) \\in R$ since $\\max = 3$, and $(3,0) \\in R$ for the same reason, but $(0,0) \\notin R$. **Not transitive.**\n\nSo $R$ is symmetric but neither reflexive nor transitive — **$(S_2)$ is true.**\n\n**Only $(S_2)$ is true, option (4).**\n\n*Counting trap:* writing $|R| = 2\\times 6 - 1$ for each of 3 and 4, as though the pairs containing a 3 were just $(3,k)$ and $(k,3)$, gives $11+11=22$ and double counts besides. The condition is on the **maximum**, so a pair containing 3 only qualifies if the other entry does not exceed 3 — which is why the count is $4^2-3^2$, not $2\\cdot 6 - 1$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q02",
@@ -632,11 +637,11 @@
    "unit": "Algebra",
    "chapter": "mat.sets-relations-functions",
    "chapter_name": "Sets, Relations & Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sets-relations-functions.domain-and-range",
+   "pattern_id": "domain-of-an-inverse-trig-of-a-rational",
    "format": "numerical",
-   "question": "",
+   "question": "Let the domain of the function $f(x) = \\cos^{-1}\\left(\\dfrac{4x+5}{3x-7}\\right)$ be $[\\alpha, \\beta]$ and the domain of $g(x) = \\log_2\\left(2 - 6\\log_{27}(2x+5)\\right)$ be $(\\gamma, \\delta)$. Then $\\left|7(\\alpha+\\beta) + 4(\\gamma+\\delta)\\right|$ is equal to __________",
    "options": [],
    "answer": {
     "kind": "value",
@@ -644,10 +649,10 @@
     "text": "96"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Part 1 — the domain of $f$.**\n\n$\\cos^{-1}u$ needs $-1 \\le u \\le 1$, which is two separate inequalities. Move everything to one side each time; do **not** cross-multiply, since the sign of $3x-7$ is unknown.\n\n*Upper:* $\\dfrac{4x+5}{3x-7} \\le 1 \\;\\Longleftrightarrow\\; \\dfrac{4x+5-(3x-7)}{3x-7}\\le 0 \\;\\Longleftrightarrow\\; \\dfrac{x+12}{3x-7}\\le 0 \\;\\Longleftrightarrow\\; x \\in \\left[-12, \\tfrac73\\right).$\n\n*Lower:* $\\dfrac{4x+5}{3x-7} \\ge -1 \\;\\Longleftrightarrow\\; \\dfrac{4x+5+(3x-7)}{3x-7}\\ge 0 \\;\\Longleftrightarrow\\; \\dfrac{7x-2}{3x-7}\\ge 0 \\;\\Longleftrightarrow\\; x \\le \\tfrac27 \\;\\text{ or }\\; x > \\tfrac73.$\n\nIntersecting the two:\n\n$$\\text{domain of } f = \\left[-12,\\;\\tfrac27\\right], \\qquad \\alpha = -12,\\;\\; \\beta = \\tfrac27.$$\n\n$$7(\\alpha+\\beta) = 7\\left(-12 + \\tfrac27\\right) = -84 + 2 = -82.$$\n\n**Part 2 — the domain of $g$.**\n\nTwo conditions, innermost first.\n\n*The inner logarithm:* $2x + 5 > 0 \\;\\Longrightarrow\\; x > -\\tfrac52$.\n\n*The outer logarithm:* $2 - 6\\log_{27}(2x+5) > 0 \\;\\Longrightarrow\\; \\log_{27}(2x+5) < \\tfrac13 \\;\\Longrightarrow\\; 2x+5 < 27^{1/3} = 3 \\;\\Longrightarrow\\; x < -1$.\n\n$$\\text{domain of } g = \\left(-\\tfrac52,\\;-1\\right), \\qquad \\gamma = -\\tfrac52,\\;\\; \\delta = -1.$$\n\n$$4(\\gamma+\\delta) = 4\\left(-\\tfrac52 - 1\\right) = 4\\left(-\\tfrac72\\right) = -14.$$\n\n**Combine.**\n\n$$\\left|7(\\alpha+\\beta) + 4(\\gamma+\\delta)\\right| = \\left|-82 - 14\\right| = \\boxed{96}.$$\n\n*Two details that decide the marks:* the point $x = \\frac73$ where the denominator vanishes is excluded by the first inequality and re-admitted by the second, so the intersection stops cleanly at $\\frac27$ and the domain really is a closed interval. And $27^{1/3} = 3$, not $9$ — writing $\\log_{27}$ as $\\frac13\\log_3$ makes the step hard to get wrong.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q22",

@@ -30,15 +30,23 @@
    "name": "Finding the function from a functional equation",
    "approach_note": "Substitute the value that kills the most terms — usually $x = 0$ — to get a closed formula for $f$ in one step. Then put that formula back into the original equation and compare coefficients to pin down any remaining parameter.",
    "count": 1
+  },
+  {
+   "id": "iterates-of-a-mobius-function-are-periodic",
+   "name": "Iterating a rational function of the form (ax+b)/(cx+d)",
+   "approach_note": "Compose $f$ with itself step by step and watch for the identity to come back: these functions cycle with a small period, usually 2, 3 or 4. Once $f^{k}(x)=x$ is found, every higher iterate reduces modulo $k$, so $f^{6}=f^{2}$ when the period is 4. Never compute six compositions by hand.",
+   "count": 2
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q01",
@@ -135,6 +143,72 @@
    },
    "answer_source": "official",
    "solution": "**Step 0 — $f$ really is defined on all of $\\mathbb{R}$.**\n\nThe denominator $3x^{2}+x+3$ has discriminant $1 - 36 = -35 < 0$ and a positive leading coefficient, so it is strictly positive everywhere.\n\n**Step 1 — not one-one.**\n\nDivide numerator and denominator by $x^{2}$:\n\n$$\\lim_{x\\to+\\infty} f(x) = \\lim_{x\\to-\\infty} f(x) = \\frac{2}{3}$$\n\nA continuous non-constant function with the *same* limit at both ends of the real line must turn around somewhere, so it takes some value more than once. Hence $f$ is **not injective**.\n\n(Concretely, $f(0) = \\tfrac23$ and $f$ also approaches $\\tfrac23$ as $x \\to \\pm\\infty$ without being constant.)\n\n**Step 2 — find the range, which settles ontoness.**\n\nPut $y = f(x)$ and clear the denominator:\n\n$$y\\left(3x^{2}+x+3\\right) = 2x^{2}-3x+2$$\n\n$$(3y-2)x^{2} + (y+3)x + (3y-2) = 0$$\n\n*Case $y = \\tfrac23$:* the quadratic terms vanish and the equation becomes $\\tfrac{11}{3}x = 0$, so $x=0$. The value $\\tfrac23$ **is** attained.\n\n*Case $y \\ne \\tfrac23$:* a real $x$ exists iff the discriminant is non-negative:\n\n$$(y+3)^{2} - 4(3y-2)^{2} \\ge 0$$\n\nFactor as a difference of squares:\n\n$$\\big[(y+3)-2(3y-2)\\big]\\big[(y+3)+2(3y-2)\\big] \\ge 0$$\n\n$$\\left(7-5y\\right)\\left(7y-1\\right) \\ge 0 \\;\\Longrightarrow\\; \\frac{1}{7} \\le y \\le \\frac{7}{5}$$\n\n**Step 3 — conclude.**\n\n$$\\text{Range}(f) = \\left[\\tfrac17,\\ \\tfrac75\\right] \\subsetneq \\mathbb{R}$$\n\nso $f$ is **not onto** either.\n\n**Answer: option 4 — neither one-one nor onto.**\n\n**The general picture.** Any ratio of two quadratics with no real poles is bounded, which rules out ontoness onto $\\mathbb{R}$ immediately; and being bounded and continuous on $\\mathbb{R}$, it attains a maximum, which rules out injectivity. For $f: \\mathbb{R} \\to \\mathbb{R}$ of this shape, option 4 is almost always the answer — but the discriminant computation is still worth doing, because the endpoints $\\tfrac17$ and $\\tfrac75$ are exactly the minimum and maximum values of $f$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q01",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "iterates-of-a-mobius-function-are-periodic",
+   "format": "single",
+   "question": "If $f(x) = \\dfrac{4x+3}{6x-4}$, $x \\neq \\dfrac{2}{3}$ and $(f\\circ f)(x) = g(x)$, where $g : \\mathbb{R} - \\left\\{\\dfrac{2}{3}\\right\\} \\to \\mathbb{R} - \\left\\{\\dfrac{2}{3}\\right\\}$, then $(g\\circ g\\circ g)(4)$ is equal to",
+   "options": [
+    "$\\dfrac{19}{20}$",
+    "$4$",
+    "$-\\dfrac{19}{20}$",
+    "$-4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Compute $f\\circ f$.**\n\n$$f(f(x)) = \\frac{4\\cdot\\dfrac{4x+3}{6x-4} + 3}{6\\cdot\\dfrac{4x+3}{6x-4} - 4}.$$\n\nMultiply numerator and denominator by $6x-4$:\n\n$$= \\frac{4(4x+3) + 3(6x-4)}{6(4x+3) - 4(6x-4)} = \\frac{16x + 12 + 18x - 12}{24x + 18 - 24x + 16} = \\frac{34x}{34} = x.$$\n\nSo\n\n$$g(x) = (f\\circ f)(x) = x.$$\n\n$f$ is its own inverse — an **involution** — and $g$ is simply the identity function on $\\mathbb{R}-\\left\\{\\frac23\\right\\}$.\n\n**Apply $g$ three times.**\n\n$$(g\\circ g\\circ g)(4) = g\\big(g(g(4))\\big) = 4,$$\n\noption (2).\n\n*How to see it coming:* for $f(x)=\\dfrac{ax+b}{cx+d}$, $f\\circ f$ is the identity exactly when $a + d = 0$. Here $a = 4$ and $d = -4$, so the involution is guaranteed before any algebra is done. Once $g$ is the identity, the number of times it is applied — and the value 4 — are both irrelevant.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop a stray number (\"4058593504.\") is printed in front of the text of option (4); the option itself is -4."
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q01",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.types-of-functions",
+   "pattern_id": "iterates-of-a-mobius-function-are-periodic",
+   "format": "single",
+   "question": "Let $f(x) = \\dfrac{x-1}{x+1}$, $x \\in \\mathbb{R} - \\{0, -1, 1\\}$. If $f^{\\,n+1}(x) = f(f^{\\,n}(x))$ for all $n \\in \\mathbb{N}$, then $f^{6}(6) + f^{7}(7)$ is equal to :",
+   "options": [
+    "$\\dfrac{7}{6}$",
+    "$-\\dfrac{3}{2}$",
+    "$\\dfrac{7}{12}$",
+    "$-\\dfrac{11}{12}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$-\\dfrac{3}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Compute the iterates until they repeat.**\n\n$$f^{2}(x) = f\\!\\left(\\frac{x-1}{x+1}\\right) = \\frac{\\dfrac{x-1}{x+1}-1}{\\dfrac{x-1}{x+1}+1} = \\frac{(x-1)-(x+1)}{(x-1)+(x+1)} = \\frac{-2}{2x} = -\\frac{1}{x}.$$\n\n$$f^{3}(x) = f\\!\\left(-\\frac1x\\right) = \\frac{-\\frac1x - 1}{-\\frac1x + 1} = \\frac{-1-x}{-1+x} = \\frac{1+x}{1-x}.$$\n\n$$f^{4}(x) = f\\!\\left(\\frac{1+x}{1-x}\\right) = \\frac{(1+x)-(1-x)}{(1+x)+(1-x)} = \\frac{2x}{2} = x.$$\n\nSo $f^{4}$ is the identity — the iterates have **period 4**.\n\n**Reduce the exponents modulo 4.**\n\n$$f^{6} = f^{4}\\circ f^{2} = f^{2}, \\qquad f^{7} = f^{4}\\circ f^{3} = f^{3}.$$\n\n**Evaluate.**\n\n$$f^{6}(6) = f^{2}(6) = -\\frac16, \\qquad f^{7}(7) = f^{3}(7) = \\frac{1+7}{1-7} = \\frac{8}{-6} = -\\frac43.$$\n\n$$f^{6}(6) + f^{7}(7) = -\\frac16 - \\frac43 = -\\frac16 - \\frac86 = -\\frac96 = -\\frac32,$$\n\noption (B).\n\n*The design of the question:* $6$ and $7$ are chosen so that the two iterates land on **different** members of the cycle, $f^2$ and $f^3$, so you cannot get away with spotting the period and stopping. Note also that the excluded values $0, -1, 1$ are precisely the points where one of the four iterates would be undefined.",
    "svg": null,
    "status": "published",
    "notes": ""

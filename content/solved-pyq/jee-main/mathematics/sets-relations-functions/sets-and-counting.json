@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.sets-relations-functions",
+ "chapterSlug": "sets-relations-functions",
+ "chapterFullSlug": "mat-sets-relations-functions",
+ "chapterName": "Sets, Relations & Functions",
+ "unit": "Algebra",
+ "subtopic": "mat.sets-relations-functions.sets-and-counting",
+ "subtopicSlug": "sets-and-counting",
+ "subtopicName": "Sets, intersections and counting",
+ "patterns": [
+  {
+   "id": "count-by-inclusion-exclusion-on-multiples",
+   "name": "Sum or count a set by inclusion-exclusion on multiples",
+   "approach_note": "\"Coprime to $N$\" means \"divisible by none of the prime factors of $N$\". Add up everything in the range, then subtract the multiples of each prime factor and add back the multiples of each product of two. Keep the arithmetic in the form $p\\left(1+2+\\cdots+\\left\\lfloor n/p\\right\\rfloor\\right)$ rather than listing terms.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q27",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 27,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sets-relations-functions",
+   "chapter_name": "Sets, Relations & Functions",
+   "subtopic": "mat.sets-relations-functions.sets-and-counting",
+   "pattern_id": "count-by-inclusion-exclusion-on-multiples",
+   "format": "numerical",
+   "question": "Let $A = \\{n \\in \\mathbb{N} : \\text{H.C.F.}\\,(n, 45) = 1\\}$ and Let $B = \\{2k : k \\in \\{1, 2, \\ldots, 100\\}\\}$. Then the sum of all the elements of $A \\cap B$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5264,
+    "text": "5264"
+   },
+   "answer_source": "official",
+   "solution": "**Translate the condition.**\n\n$45 = 3^2 \\times 5$, so $\\gcd(n,45)=1$ means $n$ is divisible by neither 3 nor 5.\n\n$B$ is the set of even numbers $2k$ with $k = 1,\\dots,100$. Since $\\gcd(2,45)=1$,\n\n$$\\gcd(2k, 45) = \\gcd(k, 45),$$\n\nso $2k \\in A$ exactly when $k$ is divisible by neither 3 nor 5. Therefore\n\n$$\\sum_{A\\cap B} = 2\\sum_{\\substack{1\\le k\\le 100 \\\\ 3\\nmid k,\\;5\\nmid k}} k.$$\n\n**Inclusion-exclusion on the inner sum.**\n\n$$\\sum_{k=1}^{100} k = \\frac{100\\cdot 101}{2} = 5050.$$\n\nMultiples of 3 up to 100 (there are 33 of them):\n\n$$3(1+2+\\cdots+33) = 3\\cdot\\frac{33\\cdot34}{2} = 3\\cdot 561 = 1683.$$\n\nMultiples of 5 (20 of them):\n\n$$5(1+2+\\cdots+20) = 5\\cdot 210 = 1050.$$\n\nMultiples of 15 (6 of them), subtracted twice above so added back once:\n\n$$15(1+2+\\cdots+6) = 15\\cdot 21 = 315.$$\n\n$$\\sum_{\\substack{3\\nmid k,\\,5\\nmid k}} k = 5050 - 1683 - 1050 + 315 = 2632.$$\n\n**Double it.**\n\n$$\\sum_{A\\cap B} = 2 \\times 2632 = \\boxed{5264}.$$\n\n*The step that saves all the work:* noticing that $\\gcd(2k,45)=\\gcd(k,45)$, so the condition can be tested on $k$ rather than on the even number itself. Working directly with the 100 even numbers and striking out those divisible by 3 or 5 gives the same answer but takes several times as long.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

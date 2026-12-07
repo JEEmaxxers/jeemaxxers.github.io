@@ -1924,6 +1924,11 @@
    "id": "domain-of-a-logarithmic-radical",
    "name": "Domain of a root of a logarithm",
    "approach_note": "Two conditions stack: the log's argument must be strictly positive, and the log itself must be $\\ge 0$ for the square root. With a base below $1$ the second condition **reverses** — $\\log_b u \\ge 0$ becomes $0 < u \\le 1$."
+  },
+  {
+   "id": "domain-of-an-inverse-trig-of-a-rational",
+   "name": "Domain of an inverse trig function of a rational expression",
+   "approach_note": "$\\cos^{-1}u$ and $\\sin^{-1}u$ need $-1\\le u\\le 1$, which for a rational $u$ is **two** inequalities, each solved by moving everything to one side and taking the sign of a quotient — never by cross-multiplying, since the denominator's sign is unknown. Intersect the two solution sets at the end; the denominator's zero usually falls outside, which is what makes the answer a closed interval."
   }
  ],
  "mat.sets-relations-functions.relations": [
@@ -1941,6 +1946,18 @@
    "id": "making-a-relation-transitive",
    "name": "Completing a relation to a transitive one",
    "approach_note": "Work out which pairs the transitive closure is *forced* to contain — usually a full product set over the elements that actually appear — then subtract what is already there. Check that the closure really is transitive before subtracting."
+  },
+  {
+   "id": "equivalence-class-from-the-defining-quantity",
+   "name": "Equivalence class = level set of the defining quantity",
+   "approach_note": "When a relation says \"$P$ and $Q$ agree in some quantity\", that quantity is automatically reflexive, symmetric and transitive, so the relation is an equivalence and the class of a point is the whole **level set** of that quantity through it. Compute the quantity at the given point first, then write the set where it takes that value."
+  }
+ ],
+ "mat.sets-relations-functions.sets-and-counting": [
+  {
+   "id": "count-by-inclusion-exclusion-on-multiples",
+   "name": "Sum or count a set by inclusion-exclusion on multiples",
+   "approach_note": "\"Coprime to $N$\" means \"divisible by none of the prime factors of $N$\". Add up everything in the range, then subtract the multiples of each prime factor and add back the multiples of each product of two. Keep the arithmetic in the form $p\\left(1+2+\\cdots+\\left\\lfloor n/p\\right\\rfloor\\right)$ rather than listing terms."
   }
  ],
  "mat.sets-relations-functions.types-of-functions": [
@@ -1958,6 +1975,11 @@
    "id": "functional-equations",
    "name": "Finding the function from a functional equation",
    "approach_note": "Substitute the value that kills the most terms — usually $x = 0$ — to get a closed formula for $f$ in one step. Then put that formula back into the original equation and compare coefficients to pin down any remaining parameter."
+  },
+  {
+   "id": "iterates-of-a-mobius-function-are-periodic",
+   "name": "Iterating a rational function of the form (ax+b)/(cx+d)",
+   "approach_note": "Compose $f$ with itself step by step and watch for the identity to come back: these functions cycle with a small period, usually 2, 3 or 4. Once $f^{k}(x)=x$ is found, every higher iterate reduces modulo $k$, so $f^{6}=f^{2}$ when the period is 4. Never compute six compositions by hand."
   }
  ],
  "mat.statistics.frequency-data-and-mean-deviation": [
