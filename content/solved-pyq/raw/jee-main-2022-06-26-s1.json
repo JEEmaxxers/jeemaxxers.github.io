@@ -1164,22 +1164,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.oscillations",
    "chapter_name": "Oscillations (SHM)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.oscillations.spring-and-pendulum-systems",
+   "pattern_id": "pendulum-in-an-accelerating-lift",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Time period of a simple pendulum in a stationary lift is $T$. If the lift accelerates with $\\dfrac{g}{6}$ vertically upwards then the time period will be : (Where $g$ = acceleration due to gravity)",
+   "options": [
+    "$\\sqrt{\\dfrac{6}{5}}\\,T$",
+    "$\\sqrt{\\dfrac{5}{6}}\\,T$",
+    "$\\sqrt{\\dfrac{6}{7}}\\,T$",
+    "$\\sqrt{\\dfrac{7}{6}}\\,T$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\sqrt{\\dfrac{6}{7}}\\,T$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Effective gravity in an accelerating lift.** Work in the lift's frame. The pseudo-force on the bob points *downwards* when the lift accelerates upwards, so it adds to the weight:\n\n$$g_{\\text{eff}} = g + a = g + \\frac{g}{6} = \\frac{7g}{6}.$$\n\n**Apply the pendulum formula.** The length is unchanged, so\n\n$$\\frac{T'}{T} = \\frac{2\\pi\\sqrt{L/g_{\\text{eff}}}}{2\\pi\\sqrt{L/g}} = \\sqrt{\\frac{g}{g_{\\text{eff}}}} = \\sqrt{\\frac{g}{7g/6}} = \\sqrt{\\frac{6}{7}}.$$\n\n$$T' = \\sqrt{\\frac{6}{7}}\\,T.$$\n\n**Check the sense of it.** $\\sqrt{6/7} < 1$, so the pendulum swings **faster** in an upward-accelerating lift — which is right: the restoring force is stronger, so the bob is pulled back to the centre more briskly. The tempting wrong answer $\\sqrt{7/6}\\,T$ comes from putting $g_{\\text{eff}}$ in the numerator; the period carries $g$ in the *denominator* under the root, so the ratio inverts.\n\n**Answer: $\\sqrt{\\dfrac{6}{7}}\\,T$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q39",

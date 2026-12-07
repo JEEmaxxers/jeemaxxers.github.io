@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.oscillations",
+ "chapterSlug": "oscillations",
+ "chapterFullSlug": "phy-oscillations",
+ "chapterName": "Oscillations (SHM)",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.oscillations.shm-in-gravitational-systems",
+ "subtopicSlug": "shm-in-gravitational-systems",
+ "subtopicName": "SHM produced by gravity: tunnels and effective gravity",
+ "patterns": [
+  {
+   "id": "oscillation-in-a-tunnel-through-the-earth",
+   "name": "Oscillation in a tunnel bored through the earth",
+   "approach_note": "Inside a uniform earth the gravitational field grows linearly with distance from the centre, $g_r = \\dfrac{GM r}{R^3} = \\dfrac{g r}{R}$. Resolve it along the tunnel: for a chord at perpendicular distance $d$ from the centre, the component along the tunnel is $\\dfrac{g}{R}\\times(\\text{distance along the tunnel})$, because the geometric factor that projects $r$ onto the chord is exactly the same factor that picks out the along-tunnel displacement. The $d$ therefore cancels and\n\n$$T = 2\\pi\\sqrt{\\frac{R}{g}}$$\n\nfor **every** chord, the diameter included. A tunnel's depth changes the amplitude and the maximum speed, never the period.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q08",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 8,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.oscillations",
+   "chapter_name": "Oscillations (SHM)",
+   "subtopic": "phy.oscillations.shm-in-gravitational-systems",
+   "pattern_id": "oscillation-in-a-tunnel-through-the-earth",
+   "format": "single",
+   "question": "Assume that a tunnel is dug along a chord of the earth, at a perpendicular distance $(R/2)$ from the earth's centre, where $R$ is the radius of the Earth. The wall of the tunnel is frictionless. If a particle is released in this tunnel, it will execute a simple harmonic motion with a time period :",
+   "options": [
+    "$\\dfrac{2\\pi R}{g}$",
+    "$2\\pi\\sqrt{\\dfrac{R}{g}}$",
+    "$\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{g}{R}}$",
+    "$\\dfrac{g}{2\\pi R}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2\\pi\\sqrt{\\dfrac{R}{g}}$"
+   },
+   "answer_source": "official",
+   "solution": "**The field inside a uniform earth.** Only the mass *inside* radius $r$ pulls on the particle, and that mass is $M r^3/R^3$. So\n\n$$g_r = \\frac{G(Mr^3/R^3)}{r^2} = \\frac{GM}{R^3}r = \\frac{g}{R}\\,r,$$\n\ndirected towards the centre — the field grows **linearly** with $r$.\n\n**Resolve along the tunnel.** Let $y$ be the particle's displacement along the tunnel from the tunnel's midpoint (the point nearest the centre), and let $d = R/2$ be the perpendicular distance of the chord from the centre. The geometry is a right triangle with legs $d$ and $y$, so $r^2 = d^2 + y^2$, and the component of $g_r$ along the tunnel is $g_r\\cos\\theta$ where $\\cos\\theta = y/r$:\n\n$$a_{\\parallel} = -\\frac{g}{R}r \\cdot \\frac{y}{r} = -\\frac{g}{R}\\,y.$$\n\n**The $r$ cancels.** This is the whole point: the factor $r$ that makes the field grow is exactly cancelled by the factor $1/r$ that projects it onto the chord. What is left is\n\n$$a_{\\parallel} = -\\omega^2 y, \\qquad \\omega^2 = \\frac{g}{R},$$\n\nthe defining equation of SHM, with\n\n$$T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{R}{g}}.$$\n\n**The depth never enters.** $d = R/2$ was given but cancelled out; the same period — about 84 minutes — applies to a tunnel through the centre and to any chord. The chord's depth fixes the amplitude and the maximum speed, not the timing.\n\nThe other options can be rejected on dimensions alone: a period must have dimensions of time, and only option (2) does.\n\n**Answer: $2\\pi\\sqrt{\\dfrac{R}{g}}$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

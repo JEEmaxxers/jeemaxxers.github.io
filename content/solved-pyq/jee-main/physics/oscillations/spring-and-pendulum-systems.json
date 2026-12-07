@@ -30,15 +30,29 @@
    "name": "Physical pendulum swinging about a tangent axis",
    "approach_note": "Use $T = 2\\pi\\sqrt{I/Mgd}$, where $d$ is the distance from the pivot to the centre of mass. Get $I$ with the parallel-axis theorem - and read the figure carefully to see whether the axis lies in the plane of the body or perpendicular to it, because the two give different $I$.",
    "count": 1
+  },
+  {
+   "id": "springs-combined-in-series-or-parallel",
+   "name": "Springs combined in series or in parallel",
+   "approach_note": "Springs in **series** share the force and add their extensions, so the compliances add: $\\dfrac{1}{k_{\\text{eq}}} = \\dfrac{1}{k_1} + \\dfrac{1}{k_2}$, making the combination *softer*. Springs in **parallel** share the extension and add their forces: $k_{\\text{eq}} = k_1 + k_2$, *stiffer*. Then push the result through $T = 2\\pi\\sqrt{m/k}$, remembering that $T \\propto 1/\\sqrt{k}$ — so halving $k$ does not double $T$, it multiplies it by $\\sqrt2$. Cutting a spring into $n$ pieces is the same idea run backwards: each piece has constant $nk$.",
+   "count": 1
+  },
+  {
+   "id": "pendulum-in-an-accelerating-lift",
+   "name": "Pendulum in an accelerating lift",
+   "approach_note": "In a lift accelerating with $a$ the bob behaves as though gravity were $g_{\\text{eff}}$: $g + a$ going **up** (or slowing on the way down), $g - a$ going **down**, so that\n\n$$T' = 2\\pi\\sqrt{\\frac{L}{g_{\\text{eff}}}} = T\\sqrt{\\frac{g}{g_{\\text{eff}}}}.$$\n\nUpward acceleration shortens the period, downward lengthens it, and free fall ($a = g$) stops the pendulum altogether. Note the direction of the square root: $g_{\\text{eff}}$ sits in the **denominator**, so the ratio of periods is the *reciprocal* square root of the ratio of gravities — the commonest slip in this family.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q35",
@@ -135,6 +149,72 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 - how stiffness depends on length.** Stretch a spring and each turn shares the extension, so a spring of length $\\ell$ under force $F$ extends by an amount proportional to $\\ell$. Hence\n\n$$k \\propto \\frac{1}{\\ell}$$\n\nCutting the spring to half its length doubles the stiffness:\n\n$$k_2 = 2k_1$$\n\n(The same result follows from treating the original spring as two identical halves in series: $\\dfrac{1}{k_1} = \\dfrac{1}{k_2} + \\dfrac{1}{k_2}$, so $k_2 = 2k_1$.)\n\n**Step 2 - the frequency.** With the same mass hanging,\n\n$$\\nu = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}} \\;\\Longrightarrow\\; \\frac{\\nu_2}{\\nu_1} = \\sqrt{\\frac{k_2}{k_1}} = \\sqrt{2}$$\n\nSo $\\dfrac{\\nu_2}{\\nu_1} = \\sqrt 2$, the third option.\n\n*Why not 2:* the frequency goes as the **square root** of the stiffness. Doubling $k$ multiplies $\\nu$ by $\\sqrt2 \\approx 1.41$, not by $2$ - you would need four times the stiffness, i.e. a quarter of the original length, to double the frequency.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q38",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.oscillations",
+   "chapter_name": "Oscillations (SHM)",
+   "subtopic": "phy.oscillations.spring-and-pendulum-systems",
+   "pattern_id": "pendulum-in-an-accelerating-lift",
+   "format": "single",
+   "question": "Time period of a simple pendulum in a stationary lift is $T$. If the lift accelerates with $\\dfrac{g}{6}$ vertically upwards then the time period will be : (Where $g$ = acceleration due to gravity)",
+   "options": [
+    "$\\sqrt{\\dfrac{6}{5}}\\,T$",
+    "$\\sqrt{\\dfrac{5}{6}}\\,T$",
+    "$\\sqrt{\\dfrac{6}{7}}\\,T$",
+    "$\\sqrt{\\dfrac{7}{6}}\\,T$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\sqrt{\\dfrac{6}{7}}\\,T$"
+   },
+   "answer_source": "official",
+   "solution": "**Effective gravity in an accelerating lift.** Work in the lift's frame. The pseudo-force on the bob points *downwards* when the lift accelerates upwards, so it adds to the weight:\n\n$$g_{\\text{eff}} = g + a = g + \\frac{g}{6} = \\frac{7g}{6}.$$\n\n**Apply the pendulum formula.** The length is unchanged, so\n\n$$\\frac{T'}{T} = \\frac{2\\pi\\sqrt{L/g_{\\text{eff}}}}{2\\pi\\sqrt{L/g}} = \\sqrt{\\frac{g}{g_{\\text{eff}}}} = \\sqrt{\\frac{g}{7g/6}} = \\sqrt{\\frac{6}{7}}.$$\n\n$$T' = \\sqrt{\\frac{6}{7}}\\,T.$$\n\n**Check the sense of it.** $\\sqrt{6/7} < 1$, so the pendulum swings **faster** in an upward-accelerating lift — which is right: the restoring force is stronger, so the bob is pulled back to the centre more briskly. The tempting wrong answer $\\sqrt{7/6}\\,T$ comes from putting $g_{\\text{eff}}$ in the numerator; the period carries $g$ in the *denominator* under the root, so the ratio inverts.\n\n**Answer: $\\sqrt{\\dfrac{6}{7}}\\,T$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q11",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 11,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.oscillations",
+   "chapter_name": "Oscillations (SHM)",
+   "subtopic": "phy.oscillations.spring-and-pendulum-systems",
+   "pattern_id": "springs-combined-in-series-or-parallel",
+   "format": "single",
+   "question": "If two similar springs each of spring constant $K_1$ are joined in series, the new spring constant and time period would be changed by a factor :",
+   "options": [
+    "$\\dfrac{1}{2},\\ \\sqrt{2}$",
+    "$\\dfrac{1}{4},\\ 2\\sqrt{2}$",
+    "$\\dfrac{1}{2},\\ 2\\sqrt{2}$",
+    "$\\dfrac{1}{4},\\ \\sqrt{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{1}{2},\\ \\sqrt{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Springs in series are softer.** The same force $F$ passes through both springs, and the total extension is the sum of the two:\n\n$$x = x_1 + x_2 = \\frac{F}{K_1} + \\frac{F}{K_1} = \\frac{2F}{K_1}.$$\n\nSince $x = F/K_{\\text{eq}}$,\n\n$$K_{\\text{eq}} = \\frac{K_1}{2} \\quad\\Longrightarrow\\quad \\text{the spring constant changes by a factor } \\tfrac12.$$\n\n**Now the period.** For a mass on a spring,\n\n$$T = 2\\pi\\sqrt{\\frac{m}{K}} \\quad\\Longrightarrow\\quad T \\propto \\frac{1}{\\sqrt{K}}.$$\n\nSo\n\n$$\\frac{T_{\\text{new}}}{T_{\\text{old}}} = \\sqrt{\\frac{K_1}{K_{\\text{eq}}}} = \\sqrt{\\frac{K_1}{K_1/2}} = \\sqrt{2}.$$\n\n**Why the answer is not $\\tfrac12,\\ 2$.** The period depends on the *square root* of the spring constant, so halving $K$ multiplies $T$ by $\\sqrt2 \\approx 1.41$, not by 2. A softer spring does oscillate more slowly, but less dramatically than the change in $K$ suggests.\n\n**Answer: $\\dfrac{1}{2},\\ \\sqrt{2}$**",
    "svg": null,
    "status": "published",
    "notes": ""

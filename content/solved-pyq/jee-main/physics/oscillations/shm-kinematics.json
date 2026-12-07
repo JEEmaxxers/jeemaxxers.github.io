@@ -36,16 +36,30 @@
    "name": "Classifying functions as periodic, SHM or neither",
    "approach_note": "Expand powers of sines and cosines into sums of harmonics. A single harmonic is SHM; a sum of two different harmonics is periodic but not SHM; and two frequencies whose ratio is irrational never repeat at all.",
    "count": 1
+  },
+  {
+   "id": "new-amplitude-after-a-sudden-speed-change",
+   "name": "New amplitude after a sudden change of speed",
+   "approach_note": "An impulse that changes the speed at a known displacement leaves the position untouched and changes only the velocity, so use\n\n$$A^2 = x^2 + \\frac{v^2}{\\omega^2}$$\n\ntwice: once to read $\\omega$ (or $v$) off the original motion, once with the new velocity at the *same* $x$. The angular frequency never changes — it belongs to the spring and the mass, not to the motion — which is what makes the two equations comparable. Scaling the amplitude directly by the speed factor is wrong, because only part of $A$ comes from the velocity term.",
+   "count": 1
+  },
+  {
+   "id": "speed-from-amplitude-and-displacement",
+   "name": "Speed at a given displacement",
+   "approach_note": "The workhorse relation is\n\n$$v = \\omega\\sqrt{A^2 - y^2},$$\n\nwhere $y$ is measured **from the equilibrium position**, not from a wall or an end-stop. Getting that origin right is most of the work in a spring problem: the equilibrium is where the spring sits at its natural length, so a spring of natural length $\\ell_0$ attached to a wall has $y = \\ell_0 - x$ when the block is a distance $x$ from the wall. The amplitude is the largest value of that same displacement.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q45",
@@ -170,6 +184,67 @@
    },
    "answer_source": "official",
    "solution": "The motion starts at the extreme position $x = A$, so measure time from there and write\n\n$$x = A\\cos\\omega t, \\qquad \\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{5}\\ \\mathrm{rad/s}$$\n\nSet $x = \\dfrac{A}{\\sqrt{2}}$:\n\n$$A\\cos\\omega t = \\frac{A}{\\sqrt 2} \\;\\Longrightarrow\\; \\cos\\omega t = \\frac{1}{\\sqrt 2} \\;\\Longrightarrow\\; \\omega t = \\frac{\\pi}{4}$$\n\nTherefore\n\n$$t = \\frac{\\pi/4}{\\omega} = \\frac{\\pi/4}{2\\pi/5} = \\frac{5}{8}\\ \\mathrm{s}$$\n\nSo the time required is $\\dfrac{5}{8}\\ \\mathrm{s}$, the third option.\n\n*Phase-clock shortcut:* a phase of $\\pi/4$ is one eighth of a full cycle, so the answer is simply $T/8 = 5/8\\ \\mathrm{s}$. The useful landmarks to memorise are extreme $\\to A/\\sqrt2$ in $T/8$, extreme $\\to A/2$ in $T/6$, and extreme $\\to 0$ in $T/4$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q29",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.oscillations",
+   "chapter_name": "Oscillations (SHM)",
+   "subtopic": "phy.oscillations.shm-kinematics",
+   "pattern_id": "speed-from-amplitude-and-displacement",
+   "format": "single",
+   "question": "A block of mass 2 kg is attached to one end of a massless spring whose other end is fixed at a wall. The spring-mass system moves on a frictionless horizontal table. The spring's natural length is 2 m and spring constant is 200 N/m. The block is pushed such that the length of the spring becomes 1 m and then released. At distance $x$ m ($x < 2$) from the wall, the speed of the block will be",
+   "options": [
+    "$10\\left[1-(2-x)\\right]^{\\frac{3}{2}}\\ m/s$",
+    "$10\\left[1-(2-x)^2\\right]^{2}\\ m/s$",
+    "$10\\left[1-(2-x)^2\\right]^{\\frac{1}{2}}\\ m/s$",
+    "$10\\left[1-(2-x)^2\\right]\\ m/s$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$10\\left[1-(2-x)^2\\right]^{\\frac{1}{2}}\\ m/s$"
+   },
+   "answer_source": "official",
+   "solution": "**Locate the equilibrium.** On a frictionless table the block rests where the spring is at its natural length, so equilibrium is at a distance 2 m from the wall. Displacements must be measured from *there*, not from the wall.\n\n**Amplitude.** The block is released from rest at a spring length of 1 m, i.e. 1 m from equilibrium. Released from rest, that point is a turning point, so\n\n$$A = 2 - 1 = 1\\ \\text{m}.$$\n\n**Angular frequency.**\n\n$$\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{200}{2}} = 10\\ \\text{rad s}^{-1}.$$\n\n**Displacement at a general position.** When the block is at distance $x$ from the wall, the spring's length is $x$, so the displacement from equilibrium has magnitude\n\n$$|y| = |2 - x|.$$\n\n**Put it together.**\n\n$$v = \\omega\\sqrt{A^2 - y^2} = 10\\sqrt{1 - (2-x)^2} = 10\\left[1 - (2-x)^2\\right]^{1/2}\\ \\text{m s}^{-1}.$$\n\n**Two checks.** At $x = 2$ (equilibrium) this gives the maximum speed $10\\ \\text{m s}^{-1} = \\omega A$, and at $x = 1$ (the release point) it gives zero, as it must. Options (1), (2) and (4) fail one or both of these, and option (1) is not even dimensionally sensible inside the bracket.\n\n**Answer: $10\\left[1-(2-x)^2\\right]^{\\frac{1}{2}}\\ m/s$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q54",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 54,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.oscillations",
+   "chapter_name": "Oscillations (SHM)",
+   "subtopic": "phy.oscillations.shm-kinematics",
+   "pattern_id": "new-amplitude-after-a-sudden-speed-change",
+   "format": "numerical",
+   "question": "A particle performs simple harmonic motion with amplitude $A$. Its speed is increased to three times at an instant when its displacement is $\\dfrac{2A}{3}$. The new amplitude of motion is $\\dfrac{nA}{3}$. The value of $n$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 7,
+    "text": "7"
+   },
+   "answer_source": "official",
+   "solution": "**The relation to use.** At displacement $y$ in SHM of amplitude $A$,\n\n$$v = \\omega\\sqrt{A^2 - y^2} \\quad\\Longleftrightarrow\\quad A^2 = y^2 + \\frac{v^2}{\\omega^2}.$$\n\n**Speed just before the change,** at $y = \\dfrac{2A}{3}$:\n\n$$v^2 = \\omega^2\\left(A^2 - \\frac{4A^2}{9}\\right) = \\frac{5A^2\\omega^2}{9}.$$\n\n**Speed just after.** The speed is tripled, so\n\n$$v'^2 = 9v^2 = 9\\cdot\\frac{5A^2\\omega^2}{9} = 5A^2\\omega^2.$$\n\nThe displacement is unchanged — the change is instantaneous — and $\\omega$ is unchanged too, since it is set by the spring and the mass, not by how the particle happens to be moving.\n\n**New amplitude.**\n\n$$A'^2 = y^2 + \\frac{v'^2}{\\omega^2} = \\frac{4A^2}{9} + 5A^2 = \\frac{4A^2 + 45A^2}{9} = \\frac{49A^2}{9}.$$\n\n$$A' = \\frac{7A}{3}.$$\n\n**Read off $n$.** Comparing with $A' = \\dfrac{nA}{3}$ gives $n = 7$.\n\nNotice that tripling the speed did **not** triple the amplitude: the amplitude grew by a factor $7/3 \\approx 2.33$, because the fixed displacement $\\tfrac{2A}{3}$ contributes to $A'$ as well and dilutes the effect.\n\n**Answer: 7**",
    "svg": null,
    "status": "published",
    "notes": ""

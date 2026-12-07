@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **142** |
+| **Published so far** | **147** |
 | Held (not published) | 10 |
-| Not yet transcribed | 193 |
+| Not yet transcribed | 188 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 38 | 36 | 68 | 142 |
-| Subtopics used | 21 | 22 | 33 | 76 |
-| Patterns used | 34 | 33 | 58 | 125 |
+| Published questions | 43 | 36 | 68 | 147 |
+| Subtopics used | 24 | 22 | 33 | 79 |
+| Patterns used | 39 | 33 | 58 | 130 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-811 published, 16 held, 193 still to transcribe, of 1020 questions in the two
-batches. Built site: 629 pages. `node scripts/audit.mjs --dist` passes.
+816 published, 16 held, 188 still to transcribe, of 1020 questions in the two
+batches. Built site: 630 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 16 held questions confirmed absent from
 `dist/`.
 
@@ -160,6 +160,7 @@ batches. Built site: 629 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Kinematics (1D, 2D, Projectile, Relative Motion) | 5 | 2 | 5 |
 | Physics | Units, Dimensions & Errors | 5 | 2 | 3 |
 | Physics | Rotational Motion | 4 | 3 | 4 |
+| Physics | Oscillations (SHM) | 5 | 3 | 5 |
 | Chemistry | Purification, Estimation & Tests of Organic Compounds | 8 | 4 | 7 |
 | Chemistry | General Organic Chemistry | 6 | 4 | 5 |
 | Chemistry | p-Block Elements (Groups 13–18) | 6 | 4 | 6 |

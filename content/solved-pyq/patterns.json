@@ -3119,6 +3119,13 @@
    "approach_note": "Decide for each magnet whether the point lies on its axial line or its equatorial line, which fixes the factor ($2m/r^3$ against $m/r^3$) and the direction. Perpendicular axes make the two contributions perpendicular, so add them in quadrature."
   }
  ],
+ "phy.oscillations.shm-in-gravitational-systems": [
+  {
+   "id": "oscillation-in-a-tunnel-through-the-earth",
+   "name": "Oscillation in a tunnel bored through the earth",
+   "approach_note": "Inside a uniform earth the gravitational field grows linearly with distance from the centre, $g_r = \\dfrac{GM r}{R^3} = \\dfrac{g r}{R}$. Resolve it along the tunnel: for a chord at perpendicular distance $d$ from the centre, the component along the tunnel is $\\dfrac{g}{R}\\times(\\text{distance along the tunnel})$, because the geometric factor that projects $r$ onto the chord is exactly the same factor that picks out the along-tunnel displacement. The $d$ therefore cancels and\n\n$$T = 2\\pi\\sqrt{\\frac{R}{g}}$$\n\nfor **every** chord, the diameter included. A tunnel's depth changes the amplitude and the maximum speed, never the period."
+  }
+ ],
  "phy.oscillations.shm-kinematics": [
   {
    "id": "times-at-which-velocity-or-acceleration-vanishes",
@@ -3139,6 +3146,16 @@
    "id": "classify-functions-as-periodic-or-shm",
    "name": "Classifying functions as periodic, SHM or neither",
    "approach_note": "Expand powers of sines and cosines into sums of harmonics. A single harmonic is SHM; a sum of two different harmonics is periodic but not SHM; and two frequencies whose ratio is irrational never repeat at all."
+  },
+  {
+   "id": "new-amplitude-after-a-sudden-speed-change",
+   "name": "New amplitude after a sudden change of speed",
+   "approach_note": "An impulse that changes the speed at a known displacement leaves the position untouched and changes only the velocity, so use\n\n$$A^2 = x^2 + \\frac{v^2}{\\omega^2}$$\n\ntwice: once to read $\\omega$ (or $v$) off the original motion, once with the new velocity at the *same* $x$. The angular frequency never changes — it belongs to the spring and the mass, not to the motion — which is what makes the two equations comparable. Scaling the amplitude directly by the speed factor is wrong, because only part of $A$ comes from the velocity term."
+  },
+  {
+   "id": "speed-from-amplitude-and-displacement",
+   "name": "Speed at a given displacement",
+   "approach_note": "The workhorse relation is\n\n$$v = \\omega\\sqrt{A^2 - y^2},$$\n\nwhere $y$ is measured **from the equilibrium position**, not from a wall or an end-stop. Getting that origin right is most of the work in a spring problem: the equilibrium is where the spring sits at its natural length, so a spring of natural length $\\ell_0$ attached to a wall has $y = \\ell_0 - x$ when the block is a distance $x$ from the wall. The amplitude is the largest value of that same displacement."
   }
  ],
  "phy.oscillations.spring-and-pendulum-systems": [
@@ -3156,6 +3173,16 @@
    "id": "physical-pendulum-about-a-tangent-axis",
    "name": "Physical pendulum swinging about a tangent axis",
    "approach_note": "Use $T = 2\\pi\\sqrt{I/Mgd}$, where $d$ is the distance from the pivot to the centre of mass. Get $I$ with the parallel-axis theorem - and read the figure carefully to see whether the axis lies in the plane of the body or perpendicular to it, because the two give different $I$."
+  },
+  {
+   "id": "springs-combined-in-series-or-parallel",
+   "name": "Springs combined in series or in parallel",
+   "approach_note": "Springs in **series** share the force and add their extensions, so the compliances add: $\\dfrac{1}{k_{\\text{eq}}} = \\dfrac{1}{k_1} + \\dfrac{1}{k_2}$, making the combination *softer*. Springs in **parallel** share the extension and add their forces: $k_{\\text{eq}} = k_1 + k_2$, *stiffer*. Then push the result through $T = 2\\pi\\sqrt{m/k}$, remembering that $T \\propto 1/\\sqrt{k}$ — so halving $k$ does not double $T$, it multiplies it by $\\sqrt2$. Cutting a spring into $n$ pieces is the same idea run backwards: each piece has constant $nk$."
+  },
+  {
+   "id": "pendulum-in-an-accelerating-lift",
+   "name": "Pendulum in an accelerating lift",
+   "approach_note": "In a lift accelerating with $a$ the bob behaves as though gravity were $g_{\\text{eff}}$: $g + a$ going **up** (or slowing on the way down), $g - a$ going **down**, so that\n\n$$T' = 2\\pi\\sqrt{\\frac{L}{g_{\\text{eff}}}} = T\\sqrt{\\frac{g}{g_{\\text{eff}}}}.$$\n\nUpward acceleration shortens the period, downward lengthens it, and free fall ($a = g$) stops the pendulum altogether. Note the direction of the square root: $g_{\\text{eff}}$ sits in the **denominator**, so the ratio of periods is the *reciprocal* square root of the ratio of gravities — the commonest slip in this family."
   }
  ],
  "phy.ray-optics.lenses": [
