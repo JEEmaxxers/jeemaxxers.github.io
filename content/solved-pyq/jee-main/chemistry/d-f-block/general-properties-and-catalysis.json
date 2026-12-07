@@ -24,15 +24,22 @@
    "name": "Properties of interstitial compounds",
    "approach_note": "Small atoms ($\\mathrm{H}$, $\\mathrm{C}$, $\\mathrm{N}$, $\\mathrm{B}$) slot into the holes of the metal lattice without disturbing the metallic bonding. So these compounds stay conducting and non-ionic, become **harder** and higher melting than the parent metal, and are usually non-stoichiometric. Any option calling them soft or ionic is the odd one out.",
    "count": 1
+  },
+  {
+   "id": "metals-and-their-industrial-uses",
+   "name": "Which metals are used where",
+   "approach_note": "Tie each metal to the specific product it appears in rather than to a vague industry. For cells: $\\text{MnO}_2$ is the cathode of the ordinary dry cell, and nickel and cadmium are the two electrodes of the Ni–Cd rechargeable cell. Iron and chromium belong to alloys, construction and plating, not to cells. Because the list that survives often *is not* among the printed combinations, read the options as a set-matching exercise and eliminate every one containing a metal you have ruled out.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s1-q60",
@@ -129,6 +136,39 @@
    },
    "answer_source": "official",
    "solution": "**Statement I — the word \"only\" is the error.** A first-row transition metal catalyst uses **both** its $3d$ and its $4s$ electrons to bond the reactant molecules to the surface. The two sets lie close in energy, which is exactly why these metals adsorb so readily and are such good heterogeneous catalysts. Restricting it to $3d$ electrons makes the statement **incorrect**.\n\n**Statement II — the second half is the error.** Adsorption does raise the local concentration of reactants on the surface, and that part is right. But the surface bonds formed to the metal draw electron density out of the reactant molecules and **weaken** their bonds — that is what lowers the activation energy. If adsorption strengthened those bonds, the catalyst would slow the reaction down rather than speed it up. The statement is **incorrect**.\n\nBoth statements are incorrect.\n\nIn both cases a single word carries the mistake: \"only\" in the first, \"strengthens\" in the second. Reading a statement that is almost entirely familiar, it is worth checking each qualifier separately.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q69",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.general-properties-and-catalysis",
+   "pattern_id": "metals-and-their-industrial-uses",
+   "format": "single",
+   "question": "The metals that are employed in the battery industries are\n\nA. Fe\n\nB. Mn\n\nC. Ni\n\nD. Cr\n\nE. Cd\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C, D and E",
+    "A, B, C and D only",
+    "B, D and E only",
+    "B, C and E only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "B, C and E only"
+   },
+   "answer_source": "official",
+   "solution": "Go metal by metal and ask which cell it actually appears in.\n\n| Metal | Where it is used | In a battery? |\n| --- | --- | --- |\n| Fe | steel, construction, alloys | no |\n| **Mn** | $\\text{MnO}_2$ is the cathode material of the ordinary dry (Leclanché) cell | **yes** |\n| **Ni** | the positive electrode of nickel–cadmium and nickel–metal-hydride cells | **yes** |\n| Cr | stainless steel, electroplating, tanning | no |\n| **Cd** | the negative electrode of the nickel–cadmium cell | **yes** |\n\nNickel and cadmium come as a pair — they are the two electrodes of the same rechargeable cell — and manganese comes in through the dry cell everyone has used. Iron and chromium are alloy and plating metals; neither has a cell named after it in this context.\n\nSo the battery metals here are B, C and E.\n\n**Answer: B, C and E only**",
    "svg": null,
    "status": "published",
    "notes": ""

@@ -2035,22 +2035,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.important-compounds-of-transition-metals",
+   "pattern_id": "judge-each-statement-on-its-own",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify correct statements from below:\n\nA. The chromate ion is square planar.\n\nB. Dichromates are generally prepared from chromates.\n\nC. The green manganate ion is diamagnetic.\n\nD. Dark green coloured $\\text{K}_2\\text{MnO}_4$ disproportionates in a neutral or acidic medium to give permanganate.\n\nE. With increasing oxidation number of transition metal, ionic character of the oxides decreases.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, D, E only",
+    "A, B, C only",
+    "B, C, D only",
+    "A, D, E only"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "B, D, E only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Take the five statements one at a time.\n\n**A — false.** $\\text{CrO}_4^{2-}$ has chromium at $+6$ surrounded by four oxygens with no lone pair on the central atom, so it is $sp^3$ and **tetrahedral**. The same is true of $\\text{Cr}_2\\text{O}_7^{2-}$, $\\text{MnO}_4^{-}$ and $\\text{MnO}_4^{2-}$ — all four of these oxoanions are built from tetrahedra, never square planes.\n\n**B — true.** Chromite ore is roasted with alkali to sodium chromate, which is then acidified:\n\n$$2\\,\\text{CrO}_4^{2-} + 2\\,\\text{H}^+ \\longrightarrow \\text{Cr}_2\\text{O}_7^{2-} + \\text{H}_2\\text{O}.$$\n\nThe chromate is the intermediate, so dichromates really are prepared from chromates.\n\n**C — false.** Manganate is $\\text{MnO}_4^{2-}$, which puts manganese at $+6$:\n\n$$x + 4(-2) = -2 \\quad\\Longrightarrow\\quad x = +6, \\qquad \\text{Mn}^{6+}: 3d^{1}.$$\n\nOne unpaired electron makes it **paramagnetic**. (Permanganate, $\\text{MnO}_4^{-}$, is the $d^0$ ion and *is* diamagnetic — that is the one being confused with it.)\n\n**D — true.** Manganate is only stable in strong alkali. In neutral or acidic solution it disproportionates:\n\n$$3\\,\\text{MnO}_4^{2-} + 4\\,\\text{H}^+ \\longrightarrow 2\\,\\text{MnO}_4^{-} + \\text{MnO}_2 + 2\\,\\text{H}_2\\text{O},$$\n\nwith manganese going both up to $+7$ and down to $+4$ from $+6$.\n\n**E — true.** A higher oxidation number means a smaller, more highly charged cation, which polarises $\\text{O}^{2-}$ more strongly, so the bonding becomes more covalent. Manganese shows it off: MnO is ionic and basic, $\\text{Mn}_2\\text{O}_3$ and $\\text{MnO}_2$ are amphoteric, and $\\text{Mn}_2\\text{O}_7$ is a covalent, acidic liquid.\n\nThe true statements are B, D and E.\n\n**Answer: B, D, E only**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q69",
@@ -2064,22 +2069,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.d-f-block",
    "chapter_name": "d- and f-Block Elements",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.d-f-block.general-properties-and-catalysis",
+   "pattern_id": "metals-and-their-industrial-uses",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The metals that are employed in the battery industries are\n\nA. Fe\n\nB. Mn\n\nC. Ni\n\nD. Cr\n\nE. Cd\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C, D and E",
+    "A, B, C and D only",
+    "B, D and E only",
+    "B, C and E only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "B, C and E only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Go metal by metal and ask which cell it actually appears in.\n\n| Metal | Where it is used | In a battery? |\n| --- | --- | --- |\n| Fe | steel, construction, alloys | no |\n| **Mn** | $\\text{MnO}_2$ is the cathode material of the ordinary dry (Leclanché) cell | **yes** |\n| **Ni** | the positive electrode of nickel–cadmium and nickel–metal-hydride cells | **yes** |\n| Cr | stainless steel, electroplating, tanning | no |\n| **Cd** | the negative electrode of the nickel–cadmium cell | **yes** |\n\nNickel and cadmium come as a pair — they are the two electrodes of the same rechargeable cell — and manganese comes in through the dry cell everyone has used. Iron and chromium are alloy and plating metals; neither has a cell named after it in this context.\n\nSo the battery metals here are B, C and E.\n\n**Answer: B, C and E only**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q70",

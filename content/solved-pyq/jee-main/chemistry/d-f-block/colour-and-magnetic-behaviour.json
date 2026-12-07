@@ -17,7 +17,7 @@
    "id": "count-unpaired-electrons-from-the-configuration",
    "name": "Counting unpaired electrons",
    "approach_note": "Write the ion's configuration by removing $ns$ electrons **before** $(n-1)d$ ones, then fill the $d$ (or $f$) set by Hund's rule and count the singly occupied orbitals. Zero unpaired means diamagnetic; everything else is paramagnetic.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "coloured-or-diamagnetic-from-partially-filled-shells",
@@ -27,13 +27,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q74",
@@ -125,6 +126,34 @@
    },
    "answer_source": "official",
    "solution": "**Statement I — an ion is coloured when its $d$ shell is partially filled.**\n\n| Ion | Configuration | Coloured? |\n|---|---|---|\n| $\\mathrm{Ti^{4+}}$ | $3d^{0}$ | no |\n| $\\mathrm{V^{2+}}$ | $3d^{3}$ | yes |\n| $\\mathrm{Mn^{2+}}$ | $3d^{5}$ | yes |\n| $\\mathrm{Fe^{3+}}$ | $3d^{5}$ | yes |\n| $\\mathrm{Cr^{2+}}$ | $3d^{4}$ | yes |\n\nNow test the pairs: $[\\mathrm{Ti^{4+}},\\mathrm{V^{2+}}]$ fails because $\\mathrm{Ti^{4+}}$ is $d^0$ and colourless, while $[\\mathrm{V^{2+}},\\mathrm{Mn^{2+}}]$, $[\\mathrm{Mn^{2+}},\\mathrm{Fe^{3+}}]$ and $[\\mathrm{V^{2+}},\\mathrm{Cr^{2+}}]$ all have two coloured ions. That is **3** pairs. **Statement I is correct.**\n\n**Statement II — diamagnetic means no unpaired $f$ electrons.**\n\n| Ion | Configuration | Diamagnetic? |\n|---|---|---|\n| $\\mathrm{La^{3+}}$ | $[\\mathrm{Xe}]4f^{0}$ | yes |\n| $\\mathrm{Yb^{2+}}$ | $[\\mathrm{Xe}]4f^{14}$ | yes |\n| $\\mathrm{Lu^{3+}}$ | $[\\mathrm{Xe}]4f^{14}$ | yes |\n| $\\mathrm{Ce^{4+}}$ | $[\\mathrm{Xe}]4f^{0}$ | yes |\n| $\\mathrm{Ac^{3+}}$ | $[\\mathrm{Rn}]5f^{0}$ | yes |\n| $\\mathrm{Lr^{3+}}$ | $[\\mathrm{Rn}]5f^{14}$ | yes |\n\nEvery one of the six ions sits at a closed shell — $f^0$ or $f^{14}$ — so all **3** pairs qualify. **Statement II is correct.**\n\nBoth statements are correct. Note how the same single test, \"is the $d$ or $f$ shell partially filled?\", answers both halves: partially filled gives colour *and* paramagnetism, closed gives neither.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q86",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 86,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "count-unpaired-electrons-from-the-configuration",
+   "format": "numerical",
+   "question": "The spin-only magnetic moment value of the most basic oxide of vanadium among $\\text{V}_2\\text{O}_3$, $\\text{V}_2\\text{O}_4$ and $\\text{V}_2\\text{O}_5$ is ______ B.M. (Nearest integer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — pick the most basic oxide.** For a transition metal, the character of the oxide tracks the oxidation number: the lower the oxidation state, the larger and less polarising the cation, the more ionic the oxide and the more basic it behaves. Raising the oxidation state makes the bonding more covalent and the oxide more acidic.\n\n| Oxide | Oxidation state of V | Character |\n| --- | --- | --- |\n| $\\text{V}_2\\text{O}_3$ | $+3$ | **basic** |\n| $\\text{V}_2\\text{O}_4$ | $+4$ | amphoteric |\n| $\\text{V}_2\\text{O}_5$ | $+5$ | amphoteric, largely acidic |\n\nSo the oxide in question is $\\text{V}_2\\text{O}_3$.\n\n**Step 2 — count the unpaired electrons.** Vanadium is $[\\text{Ar}]3d^{3}4s^{2}$, so\n\n$$\\text{V}^{3+}: [\\text{Ar}]3d^{2} \\quad\\Longrightarrow\\quad n = 2 \\text{ unpaired electrons}.$$\n\n**Step 3 — spin-only formula.**\n\n$$\\mu = \\sqrt{n(n+2)} = \\sqrt{2 \\times 4} = \\sqrt{8} = 2.83\\ \\text{B.M.}$$\n\nTo the nearest integer, 3.\n\n**Answer: 3**",
    "svg": null,
    "status": "published",
    "notes": ""

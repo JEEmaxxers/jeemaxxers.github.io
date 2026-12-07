@@ -18,15 +18,22 @@
    "name": "f-block configurations and contraction trends",
    "approach_note": "Write the $4f$ (or $5f$) count for each element, remembering that $\\mathrm{Gd}$, $\\mathrm{Lu}$, $\\mathrm{Cm}$ and $\\mathrm{Lr}$ park one electron in the $d$ orbital. The stable counts $f^0$, $f^7$ and $f^{14}$ explain which ions act as oxidants ($\\mathrm{Ce^{4+}}$, $\\mathrm{Tb^{4+}}$) and which as reductants ($\\mathrm{Eu^{2+}}$, $\\mathrm{Yb^{2+}}$); $5f$ shields worse than $4f$, so actinoid contraction per element is the larger one.",
    "count": 2
+  },
+  {
+   "id": "which-oxidation-state-a-lanthanoid-can-reach",
+   "name": "Which oxidation state a lanthanoid can reach",
+   "approach_note": "Every lanthanoid is reliably $+3$; the question is always about the *extra* state. Ask what the 4f shell looks like after the electrons are removed. A state that leaves $f^0$, $f^7$ or $f^{14}$ — or lands one step away from them — is the one that exists. That puts $+4$ at the start of the series and just after gadolinium (Ce, Pr, Nd, Tb, Dy, giving oxides $\\text{MO}_2$), and $+2$ near the ends of the two halves (Sm, Eu, Yb, giving $\\text{M}^{2+}$). An element that favours $+2$ will not also reach $+4$, so the two lists never overlap.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q59",
@@ -90,6 +97,39 @@
    },
    "answer_source": "official",
    "solution": "**A — false.** Going down a group of transition metals the **higher** oxidation states become *more* stable, so $\\mathrm{Mo(VI)}$ and $\\mathrm{W(VI)}$ are more stable than $\\mathrm{Cr(VI)}$. That is exactly why $\\mathrm{CrO_3}$ and dichromate are strong oxidants while $\\mathrm{MoO_3}$ and $\\mathrm{WO_3}$ are not.\n\n**B — true.** Each of these ions is one electron away from a stable $f^0$, $f^7$ or $f^{14}$ shell:\n\n$$\\mathrm{Ce^{4+}}\\,(4f^{0})+e^-\\to\\mathrm{Ce^{3+}}\\,(4f^{1}),\\qquad \\mathrm{Tb^{4+}}\\,(4f^{7})\\ \\text{gains an electron readily}$$\n\nso both act as **oxidants**. Conversely\n\n$$\\mathrm{Eu^{2+}}\\,(4f^{7})\\to\\mathrm{Eu^{3+}}\\,(4f^{6}),\\qquad \\mathrm{Yb^{2+}}\\,(4f^{14})\\to\\mathrm{Yb^{3+}}\\,(4f^{13})$$\n\nboth give up an electron easily and are **reductants**.\n\n**C — false.** Count them:\n\n$$\\mathrm{Am}\\,(Z=95):[\\mathrm{Rn}]5f^{7}7s^{2}\\ \\Rightarrow\\ 7\\ \\text{unpaired}$$\n\n$$\\mathrm{Cm}\\,(Z=96):[\\mathrm{Rn}]5f^{7}6d^{1}7s^{2}\\ \\Rightarrow\\ 8\\ \\text{unpaired}$$\n\nCurium puts its extra electron in $6d$ to keep the $5f$ shell half-filled, so it has eight, not seven.\n\n**D — true.** The $5f$ orbitals are more diffuse and shield the nuclear charge even more poorly than $4f$, so the size drop per element is larger across the actinoids.\n\n**B and D only.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q38",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 38,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.lanthanoids-and-actinoids",
+   "pattern_id": "which-oxidation-state-a-lanthanoid-can-reach",
+   "format": "single",
+   "question": "Which one of the following lanthanoids does not form $\\text{MO}_2$? [M is lanthanoid metal]",
+   "options": [
+    "Nd",
+    "Dy",
+    "Pr",
+    "Yb"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "Yb"
+   },
+   "answer_source": "official",
+   "solution": "**What $\\text{MO}_2$ demands.** An oxide $\\text{MO}_2$ puts the metal at $+4$. Every lanthanoid reaches $+3$ easily, so the question is really: *which of these four cannot be pushed one step further?*\n\n**Where $+4$ comes from.** The extra state exists only where losing the fourth electron leaves the 4f shell at, or close to, a specially stable filling — empty, half-filled or full:\n\n| Metal | $\\text{M}^{3+}$ | $\\text{M}^{4+}$ | $+4$ available? |\n| --- | --- | --- | --- |\n| Pr | $4f^{2}$ | $4f^{1}$ | yes — $\\text{PrO}_2$ |\n| Nd | $4f^{3}$ | $4f^{2}$ | yes — $\\text{NdO}_2$ |\n| Dy | $4f^{9}$ | $4f^{8}$ | yes — $\\text{DyO}_2$ |\n| Yb | $4f^{13}$ | $4f^{12}$ | **no** |\n\n(The same reasoning gives the two best-known members of the list, $\\text{CeO}_2$ with $4f^{0}$ and $\\text{TbO}_2$ with $4f^{7}$.)\n\n**Why ytterbium is the odd one out.** Yb sits at the far end of the series, and the shell it is close to completing is the full one. Removing *fewer* electrons is what pays here: $\\text{Yb}^{2+}$ is $4f^{14}$, a filled shell, which is why ytterbium — with samarium and europium — is one of the lanthanoids known for a stable $+2$ state. An element pulled towards $+2$ is not going to reach $+4$, so there is no $\\text{YbO}_2$.\n\n**Answer: Yb**",
    "svg": null,
    "status": "published",
    "notes": ""

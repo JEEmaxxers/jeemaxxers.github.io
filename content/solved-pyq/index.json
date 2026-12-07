@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 769,
+   "count": 774,
    "years": [
     2026,
     2025,
@@ -1976,7 +1976,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 247,
+     "count": 252,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2663,6 +2663,115 @@
          ]
         },
         {
+         "id": "che.d-f-block",
+         "slug": "d-f-block",
+         "fullSlug": "che-d-f-block",
+         "name": "d- and f-Block Elements",
+         "count": 18,
+         "subtopics": [
+          {
+           "id": "che.d-f-block.colour-and-magnetic-behaviour",
+           "slug": "colour-and-magnetic-behaviour",
+           "name": "Colour and magnetic behaviour",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "count-unpaired-electrons-from-the-configuration",
+             "name": "Counting unpaired electrons",
+             "count": 3
+            },
+            {
+             "id": "coloured-or-diamagnetic-from-partially-filled-shells",
+             "name": "Coloured or diamagnetic?",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.important-compounds-of-transition-metals",
+           "slug": "important-compounds-of-transition-metals",
+           "name": "Dichromate and permanganate chemistry",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "oxidising-power-of-dichromate-and-permanganate",
+             "name": "Dichromate and permanganate as oxidants",
+             "count": 2
+            },
+            {
+             "id": "chromate-dichromate-interconversion",
+             "name": "Chromate ⇌ dichromate: not a redox change",
+             "count": 1
+            },
+            {
+             "id": "judge-each-statement-on-its-own",
+             "name": "Judge each statement on its own",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.general-properties-and-catalysis",
+           "slug": "general-properties-and-catalysis",
+           "name": "Interstitial compounds and catalysis",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "catalysis-by-transition-metals",
+             "name": "Catalysts in named industrial processes",
+             "count": 2
+            },
+            {
+             "id": "interstitial-compounds-properties",
+             "name": "Properties of interstitial compounds",
+             "count": 1
+            },
+            {
+             "id": "metals-and-their-industrial-uses",
+             "name": "Which metals are used where",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
+           "slug": "electronic-configuration-and-ionisation-enthalpy",
+           "name": "Electronic configuration and ionisation enthalpy",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "compare-successive-ionisation-enthalpies",
+             "name": "Comparing successive ionisation enthalpies",
+             "count": 2
+            },
+            {
+             "id": "pick-the-ion-from-two-independent-clues",
+             "name": "Two clues, applied in order",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.d-f-block.lanthanoids-and-actinoids",
+           "slug": "lanthanoids-and-actinoids",
+           "name": "Lanthanoids and actinoids",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "f-block-configurations-and-contraction-trends",
+             "name": "f-block configurations and contraction trends",
+             "count": 2
+            },
+            {
+             "id": "which-oxidation-state-a-lanthanoid-can-reach",
+             "name": "Which oxidation state a lanthanoid can reach",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.coordination",
          "slug": "coordination",
          "fullSlug": "che-coordination",
@@ -2914,95 +3023,6 @@
              "id": "locating-an-element-from-ion-particle-counts",
              "name": "Locating an element from the particle counts of its ion",
              "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.d-f-block",
-         "slug": "d-f-block",
-         "fullSlug": "che-d-f-block",
-         "name": "d- and f-Block Elements",
-         "count": 13,
-         "subtopics": [
-          {
-           "id": "che.d-f-block.colour-and-magnetic-behaviour",
-           "slug": "colour-and-magnetic-behaviour",
-           "name": "Colour and magnetic behaviour",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "count-unpaired-electrons-from-the-configuration",
-             "name": "Counting unpaired electrons",
-             "count": 2
-            },
-            {
-             "id": "coloured-or-diamagnetic-from-partially-filled-shells",
-             "name": "Coloured or diamagnetic?",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.d-f-block.electronic-configuration-and-ionisation-enthalpy",
-           "slug": "electronic-configuration-and-ionisation-enthalpy",
-           "name": "Electronic configuration and ionisation enthalpy",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "compare-successive-ionisation-enthalpies",
-             "name": "Comparing successive ionisation enthalpies",
-             "count": 2
-            },
-            {
-             "id": "pick-the-ion-from-two-independent-clues",
-             "name": "Two clues, applied in order",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.d-f-block.general-properties-and-catalysis",
-           "slug": "general-properties-and-catalysis",
-           "name": "Interstitial compounds and catalysis",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "catalysis-by-transition-metals",
-             "name": "Catalysts in named industrial processes",
-             "count": 2
-            },
-            {
-             "id": "interstitial-compounds-properties",
-             "name": "Properties of interstitial compounds",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.d-f-block.important-compounds-of-transition-metals",
-           "slug": "important-compounds-of-transition-metals",
-           "name": "Dichromate and permanganate chemistry",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "oxidising-power-of-dichromate-and-permanganate",
-             "name": "Dichromate and permanganate as oxidants",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.d-f-block.lanthanoids-and-actinoids",
-           "slug": "lanthanoids-and-actinoids",
-           "name": "Lanthanoids and actinoids",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "f-block-configurations-and-contraction-trends",
-             "name": "f-block configurations and contraction trends",
-             "count": 2
             }
            ]
           }
@@ -5486,10 +5506,10 @@
   }
  },
  "totals": {
-  "published": 769,
-  "held": 12,
-  "notTranscribed": 239,
+  "published": 774,
+  "held": 13,
+  "notTranscribed": 233,
   "subtopics": 227,
-  "patterns": 588
+  "patterns": 592
  }
 }
