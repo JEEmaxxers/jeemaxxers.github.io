@@ -303,22 +303,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+   "pattern_id": "rotating-a-line-about-a-point-on-it",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A line passing through the point $P(a,0)$ makes an acute angle $\\alpha$ with the positive $x$-axis. Let this line be rotated about the point $P$ through an angle $\\dfrac{\\alpha}{2}$ in the clock-wise direction. If in the new position, the slope of the line is $2-\\sqrt3$ and its distance from the origin is $\\dfrac{1}{\\sqrt2}$, then the value of $3a^{2}\\tan^{2}\\alpha-2\\sqrt3$ is",
+   "options": [
+    "$8$",
+    "$5$",
+    "(option not legible in the source)",
+    "$4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$4$"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (3) did not print in the source paper; the slot shows a broken-image placeholder, so the option list cannot be transcribed faithfully. Our derivation gives 4, which is option (4), and the official key agrees; the question is held only because one option is missing, not because of any disagreement over the answer. This is the eighth question of this batch held for the same reason (see the open decision logged in section 3 of the report)."
   },
   {
    "id": "jee-main-2025-04-08-s2-q11",
@@ -332,22 +337,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.quadrilaterals-in-coordinates",
+   "pattern_id": "square-from-the-equations-of-its-diagonals",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $a$ be the length of a side of a square $OABC$ with $O$ being the origin. Its side $OA$ makes an acute angle $\\alpha$ with the positive $x$-axis and the equations of its diagonals are $\\left(\\sqrt3+1\\right)x+\\left(\\sqrt3-1\\right)y=0$ and $\\left(\\sqrt3-1\\right)x-\\left(\\sqrt3+1\\right)y+8\\sqrt3=0$. Then $a^{2}$ is equal to",
+   "options": [
+    "$16$",
+    "$24$",
+    "$48$",
+    "$32$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$48$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Match each equation to a diagonal.** The square is $OABC$, so its vertices in order are $O,A,B,C$ and the diagonals are $OB$ and $AC$. The first line, $(\\sqrt3+1)x+(\\sqrt3-1)y=0$, has no constant term, so it passes through the origin — that is the diagonal $OB$. The second must then be $AC$.\n\n**Confirm they behave like a square's diagonals.** Their slopes are\n\n$$m_{1}=-\\frac{\\sqrt3+1}{\\sqrt3-1},\\qquad m_{2}=\\frac{\\sqrt3-1}{\\sqrt3+1},$$\n\nand $m_{1}m_{2}=-1$, so the diagonals are perpendicular, as they must be.\n\n**The key distance.** The diagonals meet at the centre, which is the midpoint of $OB$. Since $OB\\perp AC$, the segment from $O$ to the centre is perpendicular to $AC$, so\n\n$$\\text{distance from }O\\text{ to the line }AC=|O\\text{–centre}|=\\frac{\\text{diagonal}}{2}=\\frac{a\\sqrt2}{2}=\\frac{a}{\\sqrt2}.$$\n\nThis is the whole idea: the perpendicular distance from one vertex to the *opposite* diagonal is half a diagonal.\n\n**Compute that distance.** For the line $(\\sqrt3-1)x-(\\sqrt3+1)y+8\\sqrt3=0$ at the origin,\n\n$$d=\\frac{|8\\sqrt3|}{\\sqrt{(\\sqrt3-1)^{2}+(\\sqrt3+1)^{2}}}.$$\n\nThe denominator is pleasant: $(\\sqrt3-1)^{2}+(\\sqrt3+1)^{2}=(4-2\\sqrt3)+(4+2\\sqrt3)=8$, so\n\n$$d=\\frac{8\\sqrt3}{2\\sqrt2}=\\frac{4\\sqrt3}{\\sqrt2}=2\\sqrt6.$$\n\n**Solve for $a^{2}$.**\n\n$$\\frac{a}{\\sqrt2}=2\\sqrt6\\ \\Longrightarrow\\ a=2\\sqrt{12}=4\\sqrt3\\ \\Longrightarrow\\ a^{2}=48.$$\n\n**Answer: 48, option (3).**\n\n**The acute-angle condition is consistency, not computation.** The diagonal $OB$ has slope $-\\dfrac{\\sqrt3+1}{\\sqrt3-1}=-\\dfrac{(\\sqrt3+1)^{2}}{2}=-(2+\\sqrt3)=\\tan105^{\\circ}$. In a square, $OB$ bisects the right angle $\\angle AOC$, so it is inclined at $\\alpha+45^{\\circ}$. Hence $\\alpha+45^{\\circ}=105^{\\circ}$, giving $\\alpha=60^{\\circ}$ — acute, exactly as the question asserts. The data are self-consistent, and this check also tells us which of the two possible squares on these diagonals is intended.\n\n**Where the wrong options come from.** Forgetting the factor $\\sqrt2$ between side and diagonal gives $a^{2}=24$; taking $d$ as the full diagonal rather than half gives $a^{2}=12$ or $24$ depending on where the slip falls; and $\\sqrt{(\\sqrt3-1)^{2}+(\\sqrt3+1)^{2}}$ mistakenly simplified to $4$ instead of $2\\sqrt2$ gives $a^{2}=24$ again. Keeping the single relation $d=a/\\sqrt2$ in view protects against all of them.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q12",

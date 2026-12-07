@@ -2263,6 +2263,35 @@
    "approach_note": "Reflect the **source point** in the mirror once, and every reflected ray passes through that single image point. Each reflected ray is then the line joining the image to the point where its incident ray met the mirror."
   }
  ],
+ "mat.straight-lines.distances-angles-and-triangles": [
+  {
+   "id": "classifying-the-triangle-formed-by-three-lines",
+   "name": "Classifying the triangle three lines form",
+   "approach_note": "First check whether the three lines are concurrent — if they are, there is no triangle at all, and \"none of the above\" becomes live. Otherwise find the three intersection points and compare the **squared** side lengths: equal squares give isosceles or equilateral, and the Pythagorean relation $p^{2}+q^{2}=r^{2}$ gives right-angled. Squares throughout, so no surds ever appear."
+  },
+  {
+   "id": "equilateral-triangle-with-a-side-on-a-given-line",
+   "name": "Equilateral triangle with one side on a given line",
+   "approach_note": "The perpendicular distance from the opposite vertex to the line *is* the altitude, and for an equilateral triangle $h=\\tfrac{\\sqrt3}{2}a$. So compute the distance once, recover $a$, and finish with $\\text{area}=\\tfrac{\\sqrt3}{4}a^{2}$. Combining the two relations gives the shortcut $\\text{area}=h^{2}/\\sqrt3$ — you never need the vertices themselves."
+  },
+  {
+   "id": "rotating-a-line-about-a-point-on-it",
+   "name": "Rotating a line about a point on it",
+   "approach_note": "Rotation about a point of the line changes only the inclination, never the point. Clockwise through $\\theta$ sends inclination $\\alpha$ to $\\alpha-\\theta$, so read the new slope as a tangent and recover the angle — the exact values $\\tan 15^{\\circ}=2-\\sqrt3$ and $\\tan 75^{\\circ}=2+\\sqrt3$ turn up constantly here. Then use the distance condition on the **new** line to pin down the remaining unknown."
+  }
+ ],
+ "mat.straight-lines.quadrilaterals-in-coordinates": [
+  {
+   "id": "parallelogram-from-the-midpoint-of-its-diagonals",
+   "name": "Parallelogram from the common midpoint of its diagonals",
+   "approach_note": "In $ABCD$ the diagonals are $AC$ and $BD$, and they bisect each other. If $B$ and $D$ are known, the midpoint of $BD$ gives $\\alpha+\\gamma$ and $\\beta+\\delta$ at once — often the whole answer, with every other condition in the question serving only to confirm that such a figure exists. Identify the diagonals from the vertex **order** before anything else."
+  },
+  {
+   "id": "square-from-the-equations-of-its-diagonals",
+   "name": "Square from the equations of its diagonals",
+   "approach_note": "The diagonals meet at the centre and are perpendicular, so the distance from a vertex to the *other* diagonal equals half a diagonal, $a/\\sqrt2$. If one diagonal passes through the origin and the vertex is the origin, the perpendicular distance from the origin to the second line gives $a/\\sqrt2$ immediately — no intersection point, no vertices."
+  }
+ ],
  "mat.straight-lines.triangle-centres-and-loci": [
   {
    "id": "incentre-from-the-midpoints-of-the-sides",

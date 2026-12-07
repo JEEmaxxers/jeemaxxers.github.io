@@ -1,0 +1,105 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.straight-lines",
+ "chapterSlug": "straight-lines",
+ "chapterFullSlug": "mat-straight-lines",
+ "chapterName": "Straight Lines & Pair of Lines",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+ "subtopicSlug": "distances-angles-and-triangles",
+ "subtopicName": "Distances, angles and the triangles lines form",
+ "patterns": [
+  {
+   "id": "classifying-the-triangle-formed-by-three-lines",
+   "name": "Classifying the triangle three lines form",
+   "approach_note": "First check whether the three lines are concurrent — if they are, there is no triangle at all, and \"none of the above\" becomes live. Otherwise find the three intersection points and compare the **squared** side lengths: equal squares give isosceles or equilateral, and the Pythagorean relation $p^{2}+q^{2}=r^{2}$ gives right-angled. Squares throughout, so no surds ever appear.",
+   "count": 1
+  },
+  {
+   "id": "equilateral-triangle-with-a-side-on-a-given-line",
+   "name": "Equilateral triangle with one side on a given line",
+   "approach_note": "The perpendicular distance from the opposite vertex to the line *is* the altitude, and for an equilateral triangle $h=\\tfrac{\\sqrt3}{2}a$. So compute the distance once, recover $a$, and finish with $\\text{area}=\\tfrac{\\sqrt3}{4}a^{2}$. Combining the two relations gives the shortcut $\\text{area}=h^{2}/\\sqrt3$ — you never need the vertices themselves.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q11",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.straight-lines",
+   "chapter_name": "Straight Lines & Pair of Lines",
+   "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+   "pattern_id": "equilateral-triangle-with-a-side-on-a-given-line",
+   "format": "single",
+   "question": "Let $R$ be the point $(3,7)$ and let $P$ and $Q$ be two points on the line $x+y=5$ such that $PQR$ is an equilateral triangle. Then the area of $\\triangle PQR$ is:",
+   "options": [
+    "$\\dfrac{25}{4\\sqrt3}$",
+    "$\\dfrac{25\\sqrt3}{2}$",
+    "$\\dfrac{25}{\\sqrt3}$",
+    "$\\dfrac{25}{2\\sqrt3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{25}{2\\sqrt3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Do not look for $P$ and $Q$.** They are both on $x+y=5$, so $PQ$ is a side lying along that line and $R$ is the opposite vertex. The perpendicular distance from $R$ to the line is therefore the **altitude** of the equilateral triangle, and one distance computation replaces all the coordinate geometry.\n\n**The altitude.** With the line written as $x+y-5=0$ and $R=(3,7)$,\n\n$$h=\\frac{|3+7-5|}{\\sqrt{1^{2}+1^{2}}}=\\frac{5}{\\sqrt2}.$$\n\n**From altitude to side.** In an equilateral triangle of side $a$, the altitude splits it into two $30$–$60$–$90$ triangles, giving $h=\\dfrac{\\sqrt3}{2}a$, so\n\n$$a=\\frac{2h}{\\sqrt3}=\\frac{10}{\\sqrt2\\,\\sqrt3},\\qquad a^{2}=\\frac{100}{6}=\\frac{50}{3}.$$\n\n**The area.**\n\n$$\\text{Area}=\\frac{\\sqrt3}{4}a^{2}=\\frac{\\sqrt3}{4}\\cdot\\frac{50}{3}=\\frac{50\\sqrt3}{12}=\\frac{25\\sqrt3}{6}.$$\n\nRationalising the other way, $\\dfrac{25\\sqrt3}{6}=\\dfrac{25\\sqrt3}{6}\\cdot\\dfrac{\\sqrt3}{\\sqrt3}\\Big/\\dfrac{\\sqrt3}{\\sqrt3}$ — more simply, multiply numerator and denominator of $\\dfrac{25}{2\\sqrt3}$ by $\\sqrt3$ to get $\\dfrac{25\\sqrt3}{6}$. The two forms are the same number, about $7.22$.\n\n**Answer: $\\dfrac{25}{2\\sqrt3}$, option D.**\n\n**The shortcut, worth memorising.** Eliminating $a$ between $h=\\tfrac{\\sqrt3}{2}a$ and $\\text{Area}=\\tfrac{\\sqrt3}{4}a^{2}$ gives\n\n$$\\boxed{\\ \\text{Area}=\\frac{h^{2}}{\\sqrt3}\\ }$$\n\nfor any equilateral triangle. Here $h^{2}=\\tfrac{25}{2}$, so the area is $\\dfrac{25}{2\\sqrt3}$ in one line.\n\n**Sanity check on the options.** The altitude is $5/\\sqrt2\\approx3.54$, so the side is about $4.08$ and the area should be near $7.2$. Option A is about $3.6$ (half of the right answer — the slip of using $\\tfrac{\\sqrt3}{8}a^{2}$ or halving the altitude), option B about $21.7$ and option C about $14.4$ (twice the right answer, from taking $h=a$ or forgetting a factor). Only D is the right size.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q63",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 63,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.straight-lines",
+   "chapter_name": "Straight Lines & Pair of Lines",
+   "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+   "pattern_id": "classifying-the-triangle-formed-by-three-lines",
+   "format": "single",
+   "question": "The intersection of three lines $x-y=0$, $x+2y=3$ and $2x+y=6$ is a:",
+   "options": [
+    "Right angled triangle",
+    "Isosceles triangle",
+    "Equilateral triangle",
+    "None of the above"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Isosceles triangle"
+   },
+   "answer_source": "official",
+   "solution": "**First make sure there is a triangle.** Three lines give a triangle only if no two are parallel and the three are not concurrent. The slopes are $1$, $-\\tfrac12$ and $-2$ — all different — so we get three distinct intersection points, and we can check concurrency simply by finding them.\n\n**The three vertices.**\n\n- $x-y=0$ with $x+2y=3$: substituting $x=y$ gives $3y=3$, so $A=(1,1)$.\n- $x-y=0$ with $2x+y=6$: substituting $x=y$ gives $3y=6$, so $B=(2,2)$.\n- $x+2y=3$ with $2x+y=6$: doubling the second gives $4x+2y=12$; subtracting the first leaves $3x=9$, so $x=3$ and $y=0$, i.e. $C=(3,0)$.\n\nThree distinct points, so the lines are not concurrent and a genuine triangle exists.\n\n**Compare squared side lengths.** Squares keep the arithmetic free of surds:\n\n$$AB^{2}=(2-1)^{2}+(2-1)^{2}=2,$$\n$$BC^{2}=(3-2)^{2}+(0-2)^{2}=1+4=5,$$\n$$CA^{2}=(1-3)^{2}+(1-0)^{2}=4+1=5.$$\n\n**Read off the type.** $BC^{2}=CA^{2}$, so $BC=CA=\\sqrt5$ while $AB=\\sqrt2$ differs. The triangle is **isosceles**, with apex at $C=(3,0)$.\n\nIt is not equilateral, since $2\\neq5$. And it is not right-angled: the only candidate for a right angle is at the apex $C$ opposite the shortest side, and there $CA^{2}+CB^{2}=10\\neq2=AB^{2}$. (For completeness, at $A$: $2+5=7\\neq5$; at $B$: $2+5=7\\neq5$. No right angle anywhere.)\n\n**Answer: Isosceles triangle, option (2).**\n\n**A quicker route to the same conclusion.** The two lines $x+2y=3$ and $2x+y=6$ have slopes $-\\tfrac12$ and $-2$, which are reciprocals of each other. That makes them mirror images in the line $y=x$ — and $y=x$ is precisely the third line. A triangle with two sides symmetric about the third is isosceles, and the apex is where those two sides meet, namely $C$. Spotting that symmetry answers the question with no coordinates at all.\n\n**Why \"none of the above\" is the real trap.** Questions phrased as \"the intersection of three lines\" often have concurrent lines, in which case the intersection is a single *point* and (4) would be right. Always test for concurrency before classifying.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

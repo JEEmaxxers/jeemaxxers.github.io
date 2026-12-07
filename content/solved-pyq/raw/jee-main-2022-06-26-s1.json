@@ -346,22 +346,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+   "pattern_id": "equilateral-triangle-with-a-side-on-a-given-line",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $R$ be the point $(3,7)$ and let $P$ and $Q$ be two points on the line $x+y=5$ such that $PQR$ is an equilateral triangle. Then the area of $\\triangle PQR$ is:",
+   "options": [
+    "$\\dfrac{25}{4\\sqrt3}$",
+    "$\\dfrac{25\\sqrt3}{2}$",
+    "$\\dfrac{25}{\\sqrt3}$",
+    "$\\dfrac{25}{2\\sqrt3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{25}{2\\sqrt3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Do not look for $P$ and $Q$.** They are both on $x+y=5$, so $PQ$ is a side lying along that line and $R$ is the opposite vertex. The perpendicular distance from $R$ to the line is therefore the **altitude** of the equilateral triangle, and one distance computation replaces all the coordinate geometry.\n\n**The altitude.** With the line written as $x+y-5=0$ and $R=(3,7)$,\n\n$$h=\\frac{|3+7-5|}{\\sqrt{1^{2}+1^{2}}}=\\frac{5}{\\sqrt2}.$$\n\n**From altitude to side.** In an equilateral triangle of side $a$, the altitude splits it into two $30$–$60$–$90$ triangles, giving $h=\\dfrac{\\sqrt3}{2}a$, so\n\n$$a=\\frac{2h}{\\sqrt3}=\\frac{10}{\\sqrt2\\,\\sqrt3},\\qquad a^{2}=\\frac{100}{6}=\\frac{50}{3}.$$\n\n**The area.**\n\n$$\\text{Area}=\\frac{\\sqrt3}{4}a^{2}=\\frac{\\sqrt3}{4}\\cdot\\frac{50}{3}=\\frac{50\\sqrt3}{12}=\\frac{25\\sqrt3}{6}.$$\n\nRationalising the other way, $\\dfrac{25\\sqrt3}{6}=\\dfrac{25\\sqrt3}{6}\\cdot\\dfrac{\\sqrt3}{\\sqrt3}\\Big/\\dfrac{\\sqrt3}{\\sqrt3}$ — more simply, multiply numerator and denominator of $\\dfrac{25}{2\\sqrt3}$ by $\\sqrt3$ to get $\\dfrac{25\\sqrt3}{6}$. The two forms are the same number, about $7.22$.\n\n**Answer: $\\dfrac{25}{2\\sqrt3}$, option D.**\n\n**The shortcut, worth memorising.** Eliminating $a$ between $h=\\tfrac{\\sqrt3}{2}a$ and $\\text{Area}=\\tfrac{\\sqrt3}{4}a^{2}$ gives\n\n$$\\boxed{\\ \\text{Area}=\\frac{h^{2}}{\\sqrt3}\\ }$$\n\nfor any equilateral triangle. Here $h^{2}=\\tfrac{25}{2}$, so the area is $\\dfrac{25}{2\\sqrt3}$ in one line.\n\n**Sanity check on the options.** The altitude is $5/\\sqrt2\\approx3.54$, so the side is about $4.08$ and the area should be near $7.2$. Option A is about $3.6$ (half of the right answer — the slip of using $\\tfrac{\\sqrt3}{8}a^{2}$ or halving the altitude), option B about $21.7$ and option C about $14.4$ (twice the right answer, from taking $h=a$ or forgetting a factor). Only D is the right size.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q12",

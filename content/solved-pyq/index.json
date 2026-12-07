@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 859,
+   "count": 863,
    "years": [
     2026,
     2025,
@@ -4063,7 +4063,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 298,
+     "count": 302,
      "units": [
       {
        "name": "Algebra",
@@ -5107,6 +5107,102 @@
          ]
         },
         {
+         "id": "mat.straight-lines",
+         "slug": "straight-lines",
+         "fullSlug": "mat-straight-lines",
+         "name": "Straight Lines & Pair of Lines",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "mat.straight-lines.triangle-centres-and-loci",
+           "slug": "triangle-centres-and-loci",
+           "name": "Triangle centres and loci in the plane",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "incentre-from-the-midpoints-of-the-sides",
+             "name": "Incentre when only the midpoints of the sides are given",
+             "count": 1
+            },
+            {
+             "id": "circumcentre-from-a-vertex-midpoint-and-centroid",
+             "name": "Circumcentre from a vertex, a midpoint and the centroid",
+             "count": 1
+            },
+            {
+             "id": "orthocentre-of-an-equilateral-triangle-from-a-vertex-and-the-opposite-side",
+             "name": "Orthocentre of an equilateral triangle from one vertex and the opposite side",
+             "count": 1
+            },
+            {
+             "id": "locus-of-the-midpoint-of-an-intercept",
+             "name": "Locus of the midpoint of the intercept between the axes",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.straight-lines.angle-bisectors-and-reflections",
+           "slug": "angle-bisectors-and-reflections",
+           "name": "Angle bisectors and reflections in a line",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "telling-the-obtuse-bisector-from-the-acute-one",
+             "name": "Telling the obtuse-angle bisector from the acute one",
+             "count": 1
+            },
+            {
+             "id": "isosceles-configuration-about-an-angle-bisector",
+             "name": "Two equal segments on half-lines symmetric about a bisector",
+             "count": 1
+            },
+            {
+             "id": "reflecting-a-ray-in-a-mirror-line",
+             "name": "Reflecting a ray off a mirror line",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.straight-lines.distances-angles-and-triangles",
+           "slug": "distances-angles-and-triangles",
+           "name": "Distances, angles and the triangles lines form",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "classifying-the-triangle-formed-by-three-lines",
+             "name": "Classifying the triangle three lines form",
+             "count": 1
+            },
+            {
+             "id": "equilateral-triangle-with-a-side-on-a-given-line",
+             "name": "Equilateral triangle with one side on a given line",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.straight-lines.quadrilaterals-in-coordinates",
+           "slug": "quadrilaterals-in-coordinates",
+           "name": "Quadrilaterals in coordinates",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "parallelogram-from-the-midpoint-of-its-diagonals",
+             "name": "Parallelogram from the common midpoint of its diagonals",
+             "count": 1
+            },
+            {
+             "id": "square-from-the-equations-of-its-diagonals",
+             "name": "Square from the equations of its diagonals",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.conics",
          "slug": "conics",
          "fullSlug": "mat-conics",
@@ -5206,66 +5302,6 @@
             {
              "id": "circle-touching-a-parabola",
              "name": "Circle touching a parabola",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.straight-lines",
-         "slug": "straight-lines",
-         "fullSlug": "mat-straight-lines",
-         "name": "Straight Lines & Pair of Lines",
-         "count": 7,
-         "subtopics": [
-          {
-           "id": "mat.straight-lines.triangle-centres-and-loci",
-           "slug": "triangle-centres-and-loci",
-           "name": "Triangle centres and loci in the plane",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "incentre-from-the-midpoints-of-the-sides",
-             "name": "Incentre when only the midpoints of the sides are given",
-             "count": 1
-            },
-            {
-             "id": "circumcentre-from-a-vertex-midpoint-and-centroid",
-             "name": "Circumcentre from a vertex, a midpoint and the centroid",
-             "count": 1
-            },
-            {
-             "id": "orthocentre-of-an-equilateral-triangle-from-a-vertex-and-the-opposite-side",
-             "name": "Orthocentre of an equilateral triangle from one vertex and the opposite side",
-             "count": 1
-            },
-            {
-             "id": "locus-of-the-midpoint-of-an-intercept",
-             "name": "Locus of the midpoint of the intercept between the axes",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.straight-lines.angle-bisectors-and-reflections",
-           "slug": "angle-bisectors-and-reflections",
-           "name": "Angle bisectors and reflections in a line",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "telling-the-obtuse-bisector-from-the-acute-one",
-             "name": "Telling the obtuse-angle bisector from the acute one",
-             "count": 1
-            },
-            {
-             "id": "isosceles-configuration-about-an-angle-bisector",
-             "name": "Two equal segments on half-lines symmetric about a bisector",
-             "count": 1
-            },
-            {
-             "id": "reflecting-a-ray-in-a-mirror-line",
-             "name": "Reflecting a ray off a mirror line",
              "count": 1
             }
            ]
@@ -5918,10 +5954,10 @@
   }
  },
  "totals": {
-  "published": 859,
-  "held": 18,
-  "notTranscribed": 143,
-  "subtopics": 236,
-  "patterns": 661
+  "published": 863,
+  "held": 19,
+  "notTranscribed": 138,
+  "subtopics": 238,
+  "patterns": 666
  }
 }

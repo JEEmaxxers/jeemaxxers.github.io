@@ -1935,22 +1935,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.straight-lines",
    "chapter_name": "Straight Lines & Pair of Lines",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+   "pattern_id": "classifying-the-triangle-formed-by-three-lines",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The intersection of three lines $x-y=0$, $x+2y=3$ and $2x+y=6$ is a:",
+   "options": [
+    "Right angled triangle",
+    "Isosceles triangle",
+    "Equilateral triangle",
+    "None of the above"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "Isosceles triangle"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**First make sure there is a triangle.** Three lines give a triangle only if no two are parallel and the three are not concurrent. The slopes are $1$, $-\\tfrac12$ and $-2$ — all different — so we get three distinct intersection points, and we can check concurrency simply by finding them.\n\n**The three vertices.**\n\n- $x-y=0$ with $x+2y=3$: substituting $x=y$ gives $3y=3$, so $A=(1,1)$.\n- $x-y=0$ with $2x+y=6$: substituting $x=y$ gives $3y=6$, so $B=(2,2)$.\n- $x+2y=3$ with $2x+y=6$: doubling the second gives $4x+2y=12$; subtracting the first leaves $3x=9$, so $x=3$ and $y=0$, i.e. $C=(3,0)$.\n\nThree distinct points, so the lines are not concurrent and a genuine triangle exists.\n\n**Compare squared side lengths.** Squares keep the arithmetic free of surds:\n\n$$AB^{2}=(2-1)^{2}+(2-1)^{2}=2,$$\n$$BC^{2}=(3-2)^{2}+(0-2)^{2}=1+4=5,$$\n$$CA^{2}=(1-3)^{2}+(1-0)^{2}=4+1=5.$$\n\n**Read off the type.** $BC^{2}=CA^{2}$, so $BC=CA=\\sqrt5$ while $AB=\\sqrt2$ differs. The triangle is **isosceles**, with apex at $C=(3,0)$.\n\nIt is not equilateral, since $2\\neq5$. And it is not right-angled: the only candidate for a right angle is at the apex $C$ opposite the shortest side, and there $CA^{2}+CB^{2}=10\\neq2=AB^{2}$. (For completeness, at $A$: $2+5=7\\neq5$; at $B$: $2+5=7\\neq5$. No right angle anywhere.)\n\n**Answer: Isosceles triangle, option (2).**\n\n**A quicker route to the same conclusion.** The two lines $x+2y=3$ and $2x+y=6$ have slopes $-\\tfrac12$ and $-2$, which are reciprocals of each other. That makes them mirror images in the line $y=x$ — and $y=x$ is precisely the third line. A triangle with two sides symmetric about the third is isosceles, and the apex is where those two sides meet, namely $C$. Spotting that symmetry answers the question with no coordinates at all.\n\n**Why \"none of the above\" is the real trap.** Questions phrased as \"the intersection of three lines\" often have concurrent lines, in which case the intersection is a single *point* and (4) would be right. Always test for concurrency before classifying.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q64",

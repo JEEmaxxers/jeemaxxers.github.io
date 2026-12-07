@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **185** |
-| Held (not published) | 12 |
-| Not yet transcribed | 143 |
+| **Published so far** | **194** |
+| Held (not published) | 13 |
+| Not yet transcribed | 138 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 62 | 55 | 73 | 190 |
-| Subtopics used | 38 | 33 | 36 | 107 |
-| Patterns used | 57 | 51 | 62 | 170 |
+| Published questions | 62 | 55 | 77 | 194 |
+| Subtopics used | 38 | 33 | 38 | 109 |
+| Patterns used | 57 | 51 | 67 | 175 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,9 +51,9 @@ adds.
 
 ### Combined
 
-859 published, 18 held, 143 still to transcribe, of 1020 questions in the two
-batches. Built site: 636 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 18 held questions confirmed absent from
+863 published, 19 held, 138 still to transcribe, of 1020 questions in the two
+batches. Built site: 638 pages. `node scripts/audit.mjs --dist` passes.
+0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -185,6 +185,7 @@ batches. Built site: 636 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Matrices & Determinants | 7 | 4 | 6 |
 | Mathematics | Sets, Relations & Functions | 7 | 4 | 6 |
 | Mathematics | Vectors | 5 | 3 | 5 |
+| Mathematics | Straight Lines | 4 | 2 | 4 |
 
 ---
 
@@ -212,8 +213,8 @@ confirms.
 
 ### Batch 2
 
-Twelve more are held. Two are disagreements with the official key; the other
-ten are questions the source itself does not state usably — the paper itself does not print something we would
+Thirteen more are held. Two are disagreements with the official key; the other
+eleven are questions the source itself does not state usably — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
@@ -230,13 +231,14 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2025-04-08-s2-q55` | `che.coordination.bonding-theories-and-metal-carbonyls` | Option (3) is a broken image. The key also records two accepted answers here, reflecting the real sp³d² / d²sp³ disagreement over [CrF₆]³⁻. |
 | `jee-main-2025-04-08-s2-q58` | `che.d-f-block.colour-and-magnetic-behaviour` | Option (4) is a broken image. Our ordering (Cr²⁺ > Cr³⁺ > Cu²⁺ > Cu⁺) agrees with the key. |
 | `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3) is a broken image. Our chemistry agrees with the key. |
+| `jee-main-2025-04-08-s2-q10` | `mat.straight-lines.distances-angles-and-triangles` | Option (3) is a broken image. Our value (4) agrees with the key, which selects option (4). |
 
-Seven of these ten come from the same paper, `jee-main-2025-04-08-s2`, whose
+Eight of these eleven come from the same paper, `jee-main-2025-04-08-s2`, whose
 source crops carry a recurring rendering failure in one option. **Open
 decision:** we have held them for faithfulness. The alternative is to publish
 with a "(option text missing in the source)" placeholder — the answer is never
-the missing option except in q45, and our derivation matches the key in all
-five. Flagged for a call rather than switched silently.
+the missing option except in q45, and our derivation matches the key in every
+one of them. Flagged for a call rather than switched silently.
 
 ---
 
