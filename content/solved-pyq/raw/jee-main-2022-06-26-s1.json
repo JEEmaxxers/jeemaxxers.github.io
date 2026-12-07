@@ -732,11 +732,11 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
    "format": "numerical",
-   "question": "",
+   "question": "Let the solution curve $y = y(x)$ of the differential equation $(4 + x^2)\\,dy - 2x(x^2 + 3y + 4)\\,dx = 0$ pass through the origin. Then $y(2)$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -744,10 +744,10 @@
     "text": "12"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Put it in linear form.**\n\n$$(4 + x^2)\\frac{dy}{dx} = 2x\\left(x^2 + 3y + 4\\right) = 2x(x^2+4) + 6xy,$$\n\nso dividing by $4 + x^2$,\n\n$$\\frac{dy}{dx} - \\frac{6x}{4+x^2}\\,y = \\frac{2x(x^2+4)}{4+x^2} = 2x.$$\n\nThe right side collapsing to a bare $2x$ is the whole point of the way the question is written.\n\n**Integrating factor.**\n\n$$\\int P\\,dx = -\\int\\frac{6x}{4+x^2}\\,dx = -3\\ln(4+x^2), \\qquad \\mu = e^{-3\\ln(4+x^2)} = (4+x^2)^{-3}.$$\n\n**Integrate.**\n\n$$\\frac{d}{dx}\\left[\\frac{y}{(4+x^2)^3}\\right] = \\frac{2x}{(4+x^2)^3}.$$\n\nWith $u = 4 + x^2$, $du = 2x\\,dx$:\n\n$$\\int\\frac{2x\\,dx}{(4+x^2)^3} = \\int u^{-3}\\,du = -\\frac{1}{2u^2} = -\\frac{1}{2(4+x^2)^2}.$$\n\nSo\n\n$$\\frac{y}{(4+x^2)^3} = -\\frac{1}{2(4+x^2)^2} + C.$$\n\n**Use the origin.**\n\nAt $x = 0$, $y = 0$: $\\;0 = -\\dfrac{1}{2\\cdot 16} + C$, so $C = \\dfrac{1}{32}$. Hence\n\n$$y = \\frac{(4+x^2)^3}{32} - \\frac{4+x^2}{2}.$$\n\n**Evaluate at $x = 2$.**\n\nThere $4 + x^2 = 8$, so\n\n$$y(2) = \\frac{8^3}{32} - \\frac{8}{2} = \\frac{512}{32} - 4 = 16 - 4 = \\boxed{12}.$$\n\n*Watch the sign:* the equation arrives as $(4+x^2)\\,dy - 2x(\\cdots)\\,dx = 0$, so $P(x)$ is $-\\dfrac{6x}{4+x^2}$ and the integrating factor sits in the **denominator**, $(4+x^2)^{-3}$. Dropping that minus gives $(4+x^2)^3$ and an integral that does not close.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q26",
@@ -877,11 +877,11 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "integrate-after-a-trig-identity",
    "format": "numerical",
-   "question": "",
+   "question": "Let $S = (0, 2\\pi) - \\left\\{\\dfrac{\\pi}{2}, \\dfrac{3\\pi}{4}, \\dfrac{3\\pi}{2}, \\dfrac{7\\pi}{4}\\right\\}$. Let $y = y(x)$, $x \\in S$, be the solution curve of the differential equation $\\dfrac{dy}{dx} = \\dfrac{1}{1 + \\sin 2x}$, $y\\!\\left(\\dfrac{\\pi}{4}\\right) = \\dfrac{1}{2}$. If the sum of abscissas of all the points of intersection of the curve $y = y(x)$ with the curve $y = \\sqrt{2}\\sin x$ is $\\dfrac{k\\pi}{12}$, then $k$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -889,10 +889,10 @@
     "text": "42"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Simplify the right side.**\n\n$$1 + \\sin 2x = \\sin^2x + \\cos^2x + 2\\sin x\\cos x = (\\sin x + \\cos x)^2 = 2\\cos^2\\!\\left(x - \\frac{\\pi}{4}\\right),$$\n\nusing $\\sin x + \\cos x = \\sqrt2\\cos\\!\\left(x - \\frac\\pi4\\right)$. So\n\n$$\\frac{dy}{dx} = \\frac{1}{2}\\sec^2\\!\\left(x - \\frac{\\pi}{4}\\right) \\quad\\Longrightarrow\\quad y = \\frac{1}{2}\\tan\\!\\left(x - \\frac{\\pi}{4}\\right) + C.$$\n\n**Fix $C$.**\n\nAt $x = \\frac\\pi4$ the tangent is $0$, so $C = \\dfrac12$ and\n\n$$y = \\frac{1}{2}\\left[\\tan\\!\\left(x - \\frac{\\pi}{4}\\right) + 1\\right].$$\n\n**Tidy it into a usable form.**\n\n$$\\tan\\!\\left(x-\\frac\\pi4\\right) + 1 = \\frac{\\sin\\!\\left(x-\\frac\\pi4\\right)+\\cos\\!\\left(x-\\frac\\pi4\\right)}{\\cos\\!\\left(x-\\frac\\pi4\\right)} = \\frac{\\sqrt2\\sin x}{\\cos\\!\\left(x-\\frac\\pi4\\right)},$$\n\nand since $\\cos\\!\\left(x-\\frac\\pi4\\right) = \\dfrac{\\sin x + \\cos x}{\\sqrt2}$,\n\n$$y = \\frac{\\sin x}{\\sin x + \\cos x}.$$\n\n(The four points removed from $(0,2\\pi)$ are exactly where $\\cos\\!\\left(x-\\frac\\pi4\\right)$ or the tangent blows up.)\n\n**Intersect with $y = \\sqrt2\\sin x$.**\n\n$$\\sqrt2\\,\\sin x = \\frac{\\sin x}{\\sin x + \\cos x} \\quad\\Longrightarrow\\quad \\sin x\\left[\\sqrt2(\\sin x + \\cos x) - 1\\right] = 0.$$\n\n*First factor:* $\\sin x = 0$ gives $x = \\pi$ in $(0,2\\pi)$ — and $\\pi \\in S$.\n\n*Second factor:* $\\sqrt2(\\sin x + \\cos x) = 1$, i.e. $2\\sin\\!\\left(x + \\frac\\pi4\\right) = 1$, so $\\sin\\!\\left(x+\\frac\\pi4\\right) = \\dfrac12$. With $x + \\frac\\pi4 \\in \\left(\\frac\\pi4, \\frac{9\\pi}{4}\\right)$ the solutions are\n\n$$x + \\frac{\\pi}{4} = \\frac{5\\pi}{6} \\;\\Rightarrow\\; x = \\frac{7\\pi}{12}, \\qquad x + \\frac{\\pi}{4} = \\frac{13\\pi}{6} \\;\\Rightarrow\\; x = \\frac{23\\pi}{12}.$$\n\n(The usual third candidate $x+\\frac\\pi4 = \\frac\\pi6$ is below the range.) Both lie in $S$.\n\n**Add the abscissas.**\n\n$$\\pi + \\frac{7\\pi}{12} + \\frac{23\\pi}{12} = \\frac{12\\pi + 7\\pi + 23\\pi}{12} = \\frac{42\\pi}{12},$$\n\nso $k = \\boxed{42}$.\n\n*A note on $S$:* removing those four points breaks $(0,2\\pi)$ into five pieces, and strictly a solution of $y' = f(x)$ may carry a different constant on each piece. The question intends — and the official key uses — the single formula $y = \\dfrac{\\sin x}{\\sin x + \\cos x}$ throughout, fixed by the one condition at $x = \\frac\\pi4$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q31",

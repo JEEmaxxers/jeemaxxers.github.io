@@ -17,7 +17,7 @@
    "id": "homogeneous-substitution",
    "name": "Homogeneous equation: substitute y = vx",
    "approach_note": "If every term has the same total degree in $x$ and $y$ — or the equation can be written in terms of $y/x$ alone — put $y = vx$, so $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$. The $v$ terms cancel and what is left separates. When it is $x$ that appears on top, substitute $x = vy$ instead.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "recognise-an-exact-derivative",
@@ -27,13 +27,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q20",
@@ -155,6 +156,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q12",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.homogeneous-and-exact",
+   "pattern_id": "homogeneous-substitution",
+   "format": "single",
+   "question": "The solution curve of the differential equation $y\\dfrac{dx}{dy} = x\\left(\\log_e x - \\log_e y + 1\\right)$, $x > 0$, $y > 0$ passing through the point $(e, 1)$ is",
+   "options": [
+    "$2\\left|\\log_e \\dfrac{x}{y}\\right| = y + 1$",
+    "$\\left|\\log_e \\dfrac{y}{x}\\right| = y^2$",
+    "$\\left|\\log_e \\dfrac{y}{x}\\right| = x$",
+    "$\\left|\\log_e \\dfrac{x}{y}\\right| = y$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\left|\\log_e \\dfrac{x}{y}\\right| = y$"
+   },
+   "answer_source": "official",
+   "solution": "**Recognise the shape.**\n\nThe equation is written with $\\dfrac{dx}{dy}$, and $\\log_e x - \\log_e y = \\log_e\\dfrac{x}{y}$, so everything depends on $x$ and $y$ only through the ratio $\\dfrac{x}{y}$:\n\n$$\\frac{dx}{dy} = \\frac{x}{y}\\left(\\log_e\\frac{x}{y} + 1\\right).$$\n\nThat is homogeneous with $x$ as the dependent variable, so substitute $x = vy$.\n\n**Substitute.**\n\n$$x = vy \\quad\\Longrightarrow\\quad \\frac{dx}{dy} = v + y\\frac{dv}{dy},$$\n\nand the equation becomes\n\n$$v + y\\frac{dv}{dy} = v\\left(\\log_e v + 1\\right) = v\\log_e v + v.$$\n\nThe $v$ on each side cancels — the hallmark of a homogeneous equation — leaving\n\n$$y\\frac{dv}{dy} = v\\log_e v.$$\n\n**Separate and integrate.**\n\n$$\\frac{dv}{v\\log_e v} = \\frac{dy}{y}.$$\n\nOn the left put $w = \\log_e v$, $dw = \\dfrac{dv}{v}$, so the integral is $\\int\\dfrac{dw}{w} = \\log_e|w|$:\n\n$$\\log_e\\left|\\log_e v\\right| = \\log_e y + \\log_e C \\quad\\Longrightarrow\\quad \\left|\\log_e v\\right| = Cy,$$\n\nusing $y > 0$. Restoring $v = \\dfrac{x}{y}$:\n\n$$\\left|\\log_e\\frac{x}{y}\\right| = Cy.$$\n\n**Use the point $(e, 1)$.**\n\n$$\\left|\\log_e\\frac{e}{1}\\right| = C\\cdot 1 \\quad\\Longrightarrow\\quad 1 = C.$$\n\nSo the curve is\n\n$$\\left|\\log_e\\frac{x}{y}\\right| = y,$$\n\nwhich is option (4).\n\n*The thing to get right:* the equation gives $\\dfrac{dx}{dy}$, not $\\dfrac{dy}{dx}$. Flipping it and then substituting $y = vx$ out of habit produces an equation that does not separate cleanly; take the equation as it stands and let $x$ be the dependent variable.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop the text of option (2) is printed flush with the left margin instead of beside its label; it is the relation $\\left|\\log_e \\frac{y}{x}\\right| = y^2$."
   }
  ]
 }

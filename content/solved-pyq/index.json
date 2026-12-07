@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 707,
+   "count": 715,
    "years": [
     2026,
     2025,
@@ -3618,7 +3618,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 247,
+     "count": 255,
      "units": [
       {
        "name": "Algebra",
@@ -4757,6 +4757,110 @@
        "name": "Calculus",
        "chapters": [
         {
+         "id": "mat.differential-equations",
+         "slug": "differential-equations",
+         "fullSlug": "mat-differential-equations",
+         "name": "Differential Equations",
+         "count": 20,
+         "subtopics": [
+          {
+           "id": "mat.differential-equations.linear-first-order",
+           "slug": "linear-first-order",
+           "name": "Linear equations and the integrating factor",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "standard-integrating-factor",
+             "name": "The standard integrating factor",
+             "count": 4
+            },
+            {
+             "id": "integrating-factor-from-a-disguised-coefficient",
+             "name": "Spotting a logarithmic derivative in P(x)",
+             "count": 2
+            },
+            {
+             "id": "substitution-that-linearises",
+             "name": "A substitution that makes the equation linear",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.homogeneous-and-exact",
+           "slug": "homogeneous-and-exact",
+           "name": "Homogeneous and exact equations",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "homogeneous-substitution",
+             "name": "Homogeneous equation: substitute y = vx",
+             "count": 3
+            },
+            {
+             "id": "recognise-an-exact-derivative",
+             "name": "Recognising an exact derivative",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.variables-separable",
+           "slug": "variables-separable",
+           "name": "Variables separable",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "separate-integrate-and-fix-the-constant",
+             "name": "Separate, integrate, then fix the constant",
+             "count": 2
+            },
+            {
+             "id": "exponential-growth-and-decay",
+             "name": "Growth and decay: rate proportional to amount",
+             "count": 1
+            },
+            {
+             "id": "integrate-after-a-trig-identity",
+             "name": "A trig identity turns the right side into a standard integral",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.from-an-integral-or-functional-equation",
+           "slug": "from-an-integral-or-functional-equation",
+           "name": "Equations built from an integral or functional equation",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "differentiate-an-integral-equation",
+             "name": "Differentiating an integral equation",
+             "count": 2
+            },
+            {
+             "id": "equal-higher-derivatives",
+             "name": "Two functions with equal higher derivatives",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.differential-equations.order-degree-and-forming-an-equation",
+           "slug": "order-degree-and-forming-an-equation",
+           "name": "Order, degree and forming an equation",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "eliminate-the-arbitrary-constant",
+             "name": "Eliminate the arbitrary constant to form the equation",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.definite-integration",
          "slug": "definite-integration",
          "fullSlug": "mat-definite-integration",
@@ -4930,82 +5034,6 @@
              "id": "limit-defines-a-function-then-solve",
              "name": "A limit that defines a function",
              "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.differential-equations",
-         "slug": "differential-equations",
-         "fullSlug": "mat-differential-equations",
-         "name": "Differential Equations",
-         "count": 12,
-         "subtopics": [
-          {
-           "id": "mat.differential-equations.homogeneous-and-exact",
-           "slug": "homogeneous-and-exact",
-           "name": "Homogeneous and exact equations",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "homogeneous-substitution",
-             "name": "Homogeneous equation: substitute y = vx",
-             "count": 2
-            },
-            {
-             "id": "recognise-an-exact-derivative",
-             "name": "Recognising an exact derivative",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "mat.differential-equations.from-an-integral-or-functional-equation",
-           "slug": "from-an-integral-or-functional-equation",
-           "name": "Equations built from an integral or functional equation",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "differentiate-an-integral-equation",
-             "name": "Differentiating an integral equation",
-             "count": 2
-            },
-            {
-             "id": "equal-higher-derivatives",
-             "name": "Two functions with equal higher derivatives",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.differential-equations.linear-first-order",
-           "slug": "linear-first-order",
-           "name": "Linear equations and the integrating factor",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "standard-integrating-factor",
-             "name": "The standard integrating factor",
-             "count": 2
-            },
-            {
-             "id": "integrating-factor-from-a-disguised-coefficient",
-             "name": "Spotting a logarithmic derivative in P(x)",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.differential-equations.variables-separable",
-           "slug": "variables-separable",
-           "name": "Variables separable",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "separate-integrate-and-fix-the-constant",
-             "name": "Separate, integrate, then fix the constant",
-             "count": 2
             }
            ]
           }
@@ -5266,10 +5294,10 @@
   }
  },
  "totals": {
-  "published": 707,
+  "published": 715,
   "held": 6,
-  "notTranscribed": 307,
-  "subtopics": 222,
-  "patterns": 552
+  "notTranscribed": 299,
+  "subtopics": 223,
+  "patterns": 556
  }
 }

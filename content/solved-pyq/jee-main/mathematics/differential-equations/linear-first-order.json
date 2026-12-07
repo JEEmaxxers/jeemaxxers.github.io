@@ -17,23 +17,33 @@
    "id": "standard-integrating-factor",
    "name": "The standard integrating factor",
    "approach_note": "Put the equation in the form $\\dfrac{dy}{dx} + P(x)\\,y = Q(x)$ first — divide through by whatever multiplies $\\dfrac{dy}{dx}$. Then $\\mu = e^{\\int P\\,dx}$ turns the left side into $\\dfrac{d}{dx}(\\mu y)$, so $\\mu y = \\int \\mu Q\\,dx + C$. Watch for $\\int \\tan x\\,dx = \\ln\\sec x$, which makes $\\mu = \\sec x$.",
-   "count": 2
+   "count": 4
   },
   {
    "id": "integrating-factor-from-a-disguised-coefficient",
    "name": "Spotting a logarithmic derivative in P(x)",
    "approach_note": "When $P(x)$ arrives as an ugly quotient, test whether it is already $\\dfrac{u'}{u}$ for some product or quotient $u$ visible in the denominator. If it is, the integrating factor is simply $u$ — no integration needed — and $\\mu Q$ usually collapses to something elementary.",
+   "count": 2
+  },
+  {
+   "id": "substitution-that-linearises",
+   "name": "A substitution that makes the equation linear",
+   "approach_note": "If the $y$-part of the equation is exactly $h'(y)\\dfrac{dy}{dx}$ for some $h$, put $t=h(y)$: then $\\dfrac{dt}{dx}=h'(y)\\dfrac{dy}{dx}$ and the whole equation becomes linear in $t$. $e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx}$ and $\\sec^2y\\,\\dfrac{dy}{dx}$ are the usual giveaways; Bernoulli's $y^{-n}$ substitution is the same idea.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024,
+  2022,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q19",
@@ -125,6 +135,128 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — put it in standard form.** Divide through by $x\\sqrt{1-x^{2}}\\,dx$:\n\n$$\\frac{dy}{dx} + \\frac{y}{x} = \\frac{\\cos^{-1}x}{\\sqrt{1-x^{2}}}$$\n\n**Step 2 — integrating factor.** $P = \\dfrac1x$, so $\\mu = e^{\\ln x} = x$ and\n\n$$\\frac{d}{dx}(xy) = \\frac{x\\cos^{-1}x}{\\sqrt{1-x^{2}}}$$\n\n(Equivalently: the original left side was already $d(xy)$ in disguise.)\n\n**Step 3 — integrate by the substitution $x = \\cos u$.** Then $u = \\cos^{-1}x$, $\\sqrt{1-x^{2}} = \\sin u$ and $dx = -\\sin u\\,du$:\n\n$$\\int\\frac{x\\cos^{-1}x}{\\sqrt{1-x^{2}}}\\,dx = \\int\\frac{\\cos u\\cdot u}{\\sin u}\\left(-\\sin u\\,du\\right) = -\\int u\\cos u\\,du$$\n\n$$= -\\left(u\\sin u + \\cos u\\right) = -\\left(\\cos^{-1}x\\,\\sqrt{1-x^{2}} + x\\right)$$\n\nSo\n\n$$xy = -\\cos^{-1}x\\,\\sqrt{1-x^{2}} - x + C$$\n\n**Step 4 — use the limit at $x \\to 1^{-}$.** As $x \\to 1^{-}$ both $\\cos^{-1}x \\to 0$ and $\\sqrt{1-x^{2}} \\to 0$, so the first term vanishes and $xy \\to -1 + C$. Since $y \\to 1$ and $x \\to 1$, the left side tends to 1:\n\n$$1 = -1 + C \\;\\Longrightarrow\\; C = 2$$\n\n**Step 5 — evaluate at $x = \\tfrac12$.** Here $\\cos^{-1}\\tfrac12 = \\dfrac{\\pi}{3}$ and $\\sqrt{1-\\tfrac14} = \\dfrac{\\sqrt3}{2}$:\n\n$$\\frac12\\,y = -\\frac{\\pi}{3}\\cdot\\frac{\\sqrt3}{2} - \\frac12 + 2 = \\frac32 - \\frac{\\pi\\sqrt3}{6}$$\n\n$$y\\!\\left(\\frac12\\right) = 3 - \\frac{\\pi\\sqrt3}{3} = \\boxed{3 - \\frac{\\pi}{\\sqrt3}}$$\n\noption **(1)**.\n\n**On the boundary condition.** The point $x = 1$ is not in the domain $(0,1)$ — that is why the condition is given as a one-sided limit rather than a value. The limit still determines $C$, because both $\\cos^{-1}x$ and $\\sqrt{1-x^2}$ are continuous up to the endpoint.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q20",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 20,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
+   "format": "single",
+   "question": "Let $f(x) = x - 1$ and $g(x) = e^x$ for $x \\in \\mathbb{R}$. If $\\dfrac{dy}{dx} = \\left(e^{-2\\sqrt{x}}\\,g\\big(f(f(x))\\big) - \\dfrac{y}{\\sqrt{x}}\\right)$, $y(0) = 0$, then $y(1)$ is",
+   "options": [
+    "$\\dfrac{e-1}{e^4}$",
+    "$\\dfrac{2e-1}{e^3}$",
+    "$\\dfrac{1-e^2}{e^4}$",
+    "$\\dfrac{1-e^3}{e^4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{e-1}{e^4}$"
+   },
+   "answer_source": "official",
+   "solution": "**Unwrap the composition.**\n\n$$f(x) = x - 1 \\;\\Longrightarrow\\; f(f(x)) = (x-1)-1 = x - 2, \\qquad g\\big(f(f(x))\\big) = e^{x-2}.$$\n\nSo the equation is\n\n$$\\frac{dy}{dx} = e^{-2\\sqrt{x}}\\,e^{x-2} - \\frac{y}{\\sqrt{x}} \\quad\\Longrightarrow\\quad \\frac{dy}{dx} + \\frac{1}{\\sqrt{x}}\\,y = e^{\\,x - 2 - 2\\sqrt{x}}.$$\n\n**Integrating factor.**\n\n$$\\int \\frac{dx}{\\sqrt{x}} = 2\\sqrt{x}, \\qquad \\mu = e^{2\\sqrt{x}}.$$\n\nThat is exactly the factor that kills the awkward $-2\\sqrt x$ in the exponent on the right:\n\n$$\\frac{d}{dx}\\left(y\\,e^{2\\sqrt{x}}\\right) = e^{\\,x-2-2\\sqrt{x}}\\cdot e^{2\\sqrt{x}} = e^{\\,x-2}.$$\n\n**Integrate.**\n\n$$y\\,e^{2\\sqrt{x}} = e^{\\,x-2} + C.$$\n\n**Fix $C$.**\n\nAt $x = 0$, $y = 0$: $\\;0 = e^{-2} + C$, so $C = -e^{-2}$ and\n\n$$y = e^{-2\\sqrt{x}}\\left(e^{\\,x-2} - e^{-2}\\right).$$\n\n**Evaluate at $x = 1$.**\n\n$$y(1) = e^{-2}\\left(e^{-1} - e^{-2}\\right) = e^{-2}\\cdot\\frac{e - 1}{e^{2}} = \\frac{e-1}{e^{4}}.$$\n\nSo the answer is option (1).\n\n*Design of the question:* the $e^{-2\\sqrt x}$ sitting in front of $g\\big(f(f(x))\\big)$ is not decoration — it is placed there precisely so that multiplying by $\\mu = e^{2\\sqrt x}$ leaves a plain $e^{x-2}$. If after multiplying by the integrating factor you still have a $\\sqrt x$ in the exponent, the composition $f(f(x))$ has been evaluated wrongly.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q11",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "integrating-factor-from-a-disguised-coefficient",
+   "format": "single",
+   "question": "Let $y = y(x)$ be the solution of the differential equation $\\dfrac{dy}{dx} = \\dfrac{(\\tan x) + y}{\\sin x\\left(\\sec x - \\sin x\\tan x\\right)}$, $x \\in \\left(0, \\dfrac{\\pi}{2}\\right)$ satisfying the condition $y\\!\\left(\\dfrac{\\pi}{4}\\right) = 2$. Then, $y\\!\\left(\\dfrac{\\pi}{3}\\right)$ is",
+   "options": [
+    "$\\sqrt{3}\\left(2 + \\log_e 3\\right)$",
+    "$\\dfrac{\\sqrt{3}}{2}\\left(2 + \\log_e 3\\right)$",
+    "$\\sqrt{3}\\left(2 + \\log_e \\sqrt{3}\\right)$",
+    "$\\sqrt{3}\\left(1 + 2\\log_e 3\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\sqrt{3}\\left(2 + \\log_e \\sqrt{3}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Clean up the denominator first.**\n\n$$\\sin x\\left(\\sec x - \\sin x\\tan x\\right) = \\sin x\\left(\\frac{1}{\\cos x} - \\frac{\\sin^2x}{\\cos x}\\right) = \\sin x\\cdot\\frac{1 - \\sin^2 x}{\\cos x} = \\sin x\\cos x.$$\n\nThe whole ornate expression is just $\\sin x\\cos x$. So\n\n$$\\frac{dy}{dx} = \\frac{\\tan x + y}{\\sin x\\cos x} \\quad\\Longrightarrow\\quad \\frac{dy}{dx} - \\frac{y}{\\sin x\\cos x} = \\frac{\\tan x}{\\sin x\\cos x} = \\frac{1}{\\cos^2 x} = \\sec^2 x.$$\n\n**Integrating factor.**\n\n$$\\int \\frac{dx}{\\sin x\\cos x} = \\int\\frac{2\\,dx}{\\sin 2x} = \\log_e|\\tan x|,$$\n\nso $P(x) = -\\dfrac{1}{\\sin x\\cos x}$ gives\n\n$$\\mu = e^{-\\log_e \\tan x} = \\cot x \\qquad (\\tan x > 0 \\text{ on } (0,\\tfrac\\pi2)).$$\n\n**Integrate.**\n\n$$\\frac{d}{dx}\\left(y\\cot x\\right) = \\sec^2x\\cdot\\cot x = \\frac{1}{\\cos^2x}\\cdot\\frac{\\cos x}{\\sin x} = \\frac{1}{\\sin x\\cos x},$$\n\nwhich is the same integral as before. Hence\n\n$$y\\cot x = \\log_e(\\tan x) + C.$$\n\n**Fix $C$.**\n\nAt $x = \\frac\\pi4$: $\\cot\\frac\\pi4 = 1$, $\\tan\\frac\\pi4 = 1$, $y = 2$, so $2 = 0 + C$ and $C = 2$. Therefore\n\n$$y = \\tan x\\left(\\log_e \\tan x + 2\\right).$$\n\n**Evaluate.**\n\nAt $x = \\frac\\pi3$, $\\tan x = \\sqrt3$:\n\n$$y\\!\\left(\\frac{\\pi}{3}\\right) = \\sqrt3\\left(2 + \\log_e\\sqrt3\\right).$$\n\nSo the answer is option (3).\n\n*Near-miss check:* $\\log_e\\sqrt3 = \\frac12\\log_e 3$, so the value also equals $\\dfrac{\\sqrt3}{2}\\left(4 + \\log_e 3\\right)$ — which is **not** option (2), $\\dfrac{\\sqrt3}{2}(2+\\log_e 3)$. Option (2) is what you get by forgetting that the constant $2$ is outside the logarithm when you halve.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q25",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
+   "format": "numerical",
+   "question": "Let the solution curve $y = y(x)$ of the differential equation $(4 + x^2)\\,dy - 2x(x^2 + 3y + 4)\\,dx = 0$ pass through the origin. Then $y(2)$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 12,
+    "text": "12"
+   },
+   "answer_source": "official",
+   "solution": "**Put it in linear form.**\n\n$$(4 + x^2)\\frac{dy}{dx} = 2x\\left(x^2 + 3y + 4\\right) = 2x(x^2+4) + 6xy,$$\n\nso dividing by $4 + x^2$,\n\n$$\\frac{dy}{dx} - \\frac{6x}{4+x^2}\\,y = \\frac{2x(x^2+4)}{4+x^2} = 2x.$$\n\nThe right side collapsing to a bare $2x$ is the whole point of the way the question is written.\n\n**Integrating factor.**\n\n$$\\int P\\,dx = -\\int\\frac{6x}{4+x^2}\\,dx = -3\\ln(4+x^2), \\qquad \\mu = e^{-3\\ln(4+x^2)} = (4+x^2)^{-3}.$$\n\n**Integrate.**\n\n$$\\frac{d}{dx}\\left[\\frac{y}{(4+x^2)^3}\\right] = \\frac{2x}{(4+x^2)^3}.$$\n\nWith $u = 4 + x^2$, $du = 2x\\,dx$:\n\n$$\\int\\frac{2x\\,dx}{(4+x^2)^3} = \\int u^{-3}\\,du = -\\frac{1}{2u^2} = -\\frac{1}{2(4+x^2)^2}.$$\n\nSo\n\n$$\\frac{y}{(4+x^2)^3} = -\\frac{1}{2(4+x^2)^2} + C.$$\n\n**Use the origin.**\n\nAt $x = 0$, $y = 0$: $\\;0 = -\\dfrac{1}{2\\cdot 16} + C$, so $C = \\dfrac{1}{32}$. Hence\n\n$$y = \\frac{(4+x^2)^3}{32} - \\frac{4+x^2}{2}.$$\n\n**Evaluate at $x = 2$.**\n\nThere $4 + x^2 = 8$, so\n\n$$y(2) = \\frac{8^3}{32} - \\frac{8}{2} = \\frac{512}{32} - 4 = 16 - 4 = \\boxed{12}.$$\n\n*Watch the sign:* the equation arrives as $(4+x^2)\\,dy - 2x(\\cdots)\\,dx = 0$, so $P(x)$ is $-\\dfrac{6x}{4+x^2}$ and the integrating factor sits in the **denominator**, $(4+x^2)^{-3}$. Dropping that minus gives $(4+x^2)^3$ and an integral that does not close.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q84",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 84,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "substitution-that-linearises",
+   "format": "numerical",
+   "question": "If $y = y(x)$ is the solution of the equation $e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx} + e^{\\sin y}\\cos x = \\cos x$, $y(0) = 0$; then $1 + y\\!\\left(\\dfrac{\\pi}{6}\\right) + \\dfrac{\\sqrt{3}}{2}\\,y\\!\\left(\\dfrac{\\pi}{3}\\right) + \\dfrac{1}{\\sqrt{2}}\\,y\\!\\left(\\dfrac{\\pi}{4}\\right)$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Spot the substitution.**\n\nThe $y$-part of the first term is $e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx}$, which is exactly $\\dfrac{d}{dx}\\left(e^{\\sin y}\\right)$. So put\n\n$$t = e^{\\sin y}, \\qquad \\frac{dt}{dx} = e^{\\sin y}\\cos y\\,\\frac{dy}{dx}.$$\n\nThe equation becomes linear in $t$:\n\n$$\\frac{dt}{dx} + t\\cos x = \\cos x.$$\n\n**Integrating factor.**\n\n$$\\mu = e^{\\int \\cos x\\,dx} = e^{\\sin x}, \\qquad \\frac{d}{dx}\\left(t\\,e^{\\sin x}\\right) = \\cos x\\,e^{\\sin x}.$$\n\nThe right side is the derivative of $e^{\\sin x}$, so integrating gives\n\n$$t\\,e^{\\sin x} = e^{\\sin x} + C \\quad\\Longrightarrow\\quad e^{\\sin y} = 1 + C e^{-\\sin x}.$$\n\n**Fix $C$.**\n\nAt $x = 0$, $y = 0$: $\\;e^0 = 1 + C e^0$, so $1 = 1 + C$ and $C = 0$.\n\n**The solution is the zero function.**\n\n$$e^{\\sin y} = 1 \\quad\\Longrightarrow\\quad \\sin y = 0,$$\n\nand the branch through $(0,0)$ is $y(x) = 0$ for every $x$.\n\n**Evaluate.**\n\nEvery $y$-value in the expression is $0$, so\n\n$$1 + 0 + \\frac{\\sqrt3}{2}\\cdot 0 + \\frac{1}{\\sqrt2}\\cdot 0 = \\boxed{1}.$$\n\n*Why the question is built this way:* the three awkward coefficients $1$, $\\frac{\\sqrt3}{2}$, $\\frac{1}{\\sqrt2}$ are decoys. They look as though you will need $y$ at three separate points, which pushes you into trying to invert $e^{\\sin y} = 1 + Ce^{-\\sin x}$ for general $C$. Fixing the constant first collapses the whole thing.",
    "svg": null,
    "status": "published",
    "notes": ""

@@ -18,15 +18,30 @@
    "name": "Separate, integrate, then fix the constant",
    "approach_note": "Get every $y$ (with $dy$) on one side and every $x$ (with $dx$) on the other, integrate both sides once, and only then substitute the given point to pin down $C$. Keep an eye out for the two integrals that recur: $\\int \\ln x\\,dx = x\\ln x - x$, and $\\int \\dfrac{dy}{(y-a)^2+b^2} = \\dfrac{1}{b}\\tan^{-1}\\dfrac{y-a}{b}$ after completing the square.",
    "count": 2
+  },
+  {
+   "id": "exponential-growth-and-decay",
+   "name": "Growth and decay: rate proportional to amount",
+   "approach_note": "\"Rate of change proportional to the amount present\" is always $\\dfrac{dN}{dt}=\\lambda N$, so $N=N_0e^{\\lambda t}$. Never compute $\\lambda$ as a decimal: one data point gives $e^{\\lambda t_1}=r$, and every later question is a ratio, so $\\lambda$ can be carried as $\\dfrac{1}{t_1}\\ln r$ and the logs cancel at the end.",
+   "count": 1
+  },
+  {
+   "id": "integrate-after-a-trig-identity",
+   "name": "A trig identity turns the right side into a standard integral",
+   "approach_note": "When $\\dfrac{dy}{dx}$ is a pure function of $x$ the equation is already separated; the work is the integral. Look for $1\\pm\\sin 2x=(\\sin x\\pm\\cos x)^2$ and $\\sin x+\\cos x=\\sqrt2\\cos\\!\\left(x-\\frac{\\pi}{4}\\right)$, which convert an awkward quotient into $\\sec^2$ of a shifted angle.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q17",
@@ -93,6 +108,67 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q30",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 30,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "integrate-after-a-trig-identity",
+   "format": "numerical",
+   "question": "Let $S = (0, 2\\pi) - \\left\\{\\dfrac{\\pi}{2}, \\dfrac{3\\pi}{4}, \\dfrac{3\\pi}{2}, \\dfrac{7\\pi}{4}\\right\\}$. Let $y = y(x)$, $x \\in S$, be the solution curve of the differential equation $\\dfrac{dy}{dx} = \\dfrac{1}{1 + \\sin 2x}$, $y\\!\\left(\\dfrac{\\pi}{4}\\right) = \\dfrac{1}{2}$. If the sum of abscissas of all the points of intersection of the curve $y = y(x)$ with the curve $y = \\sqrt{2}\\sin x$ is $\\dfrac{k\\pi}{12}$, then $k$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 42,
+    "text": "42"
+   },
+   "answer_source": "official",
+   "solution": "**Simplify the right side.**\n\n$$1 + \\sin 2x = \\sin^2x + \\cos^2x + 2\\sin x\\cos x = (\\sin x + \\cos x)^2 = 2\\cos^2\\!\\left(x - \\frac{\\pi}{4}\\right),$$\n\nusing $\\sin x + \\cos x = \\sqrt2\\cos\\!\\left(x - \\frac\\pi4\\right)$. So\n\n$$\\frac{dy}{dx} = \\frac{1}{2}\\sec^2\\!\\left(x - \\frac{\\pi}{4}\\right) \\quad\\Longrightarrow\\quad y = \\frac{1}{2}\\tan\\!\\left(x - \\frac{\\pi}{4}\\right) + C.$$\n\n**Fix $C$.**\n\nAt $x = \\frac\\pi4$ the tangent is $0$, so $C = \\dfrac12$ and\n\n$$y = \\frac{1}{2}\\left[\\tan\\!\\left(x - \\frac{\\pi}{4}\\right) + 1\\right].$$\n\n**Tidy it into a usable form.**\n\n$$\\tan\\!\\left(x-\\frac\\pi4\\right) + 1 = \\frac{\\sin\\!\\left(x-\\frac\\pi4\\right)+\\cos\\!\\left(x-\\frac\\pi4\\right)}{\\cos\\!\\left(x-\\frac\\pi4\\right)} = \\frac{\\sqrt2\\sin x}{\\cos\\!\\left(x-\\frac\\pi4\\right)},$$\n\nand since $\\cos\\!\\left(x-\\frac\\pi4\\right) = \\dfrac{\\sin x + \\cos x}{\\sqrt2}$,\n\n$$y = \\frac{\\sin x}{\\sin x + \\cos x}.$$\n\n(The four points removed from $(0,2\\pi)$ are exactly where $\\cos\\!\\left(x-\\frac\\pi4\\right)$ or the tangent blows up.)\n\n**Intersect with $y = \\sqrt2\\sin x$.**\n\n$$\\sqrt2\\,\\sin x = \\frac{\\sin x}{\\sin x + \\cos x} \\quad\\Longrightarrow\\quad \\sin x\\left[\\sqrt2(\\sin x + \\cos x) - 1\\right] = 0.$$\n\n*First factor:* $\\sin x = 0$ gives $x = \\pi$ in $(0,2\\pi)$ — and $\\pi \\in S$.\n\n*Second factor:* $\\sqrt2(\\sin x + \\cos x) = 1$, i.e. $2\\sin\\!\\left(x + \\frac\\pi4\\right) = 1$, so $\\sin\\!\\left(x+\\frac\\pi4\\right) = \\dfrac12$. With $x + \\frac\\pi4 \\in \\left(\\frac\\pi4, \\frac{9\\pi}{4}\\right)$ the solutions are\n\n$$x + \\frac{\\pi}{4} = \\frac{5\\pi}{6} \\;\\Rightarrow\\; x = \\frac{7\\pi}{12}, \\qquad x + \\frac{\\pi}{4} = \\frac{13\\pi}{6} \\;\\Rightarrow\\; x = \\frac{23\\pi}{12}.$$\n\n(The usual third candidate $x+\\frac\\pi4 = \\frac\\pi6$ is below the range.) Both lie in $S$.\n\n**Add the abscissas.**\n\n$$\\pi + \\frac{7\\pi}{12} + \\frac{23\\pi}{12} = \\frac{12\\pi + 7\\pi + 23\\pi}{12} = \\frac{42\\pi}{12},$$\n\nso $k = \\boxed{42}$.\n\n*A note on $S$:* removing those four points breaks $(0,2\\pi)$ into five pieces, and strictly a solution of $y' = f(x)$ may carry a different constant on each piece. The question intends — and the official key uses — the single formula $y = \\dfrac{\\sin x}{\\sin x + \\cos x}$ throughout, fixed by the one condition at $x = \\frac\\pi4$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q65",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 65,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "exponential-growth-and-decay",
+   "format": "single",
+   "question": "The rate of growth of bacteria in a culture is proportional to the number of bacteria present and the bacteria count is 1000 at initial time $t = 0$. The number of bacteria is increased by 20% in 2 hours. If the population of bacteria is 2000 after $\\dfrac{k}{\\log_e\\left(\\frac{6}{5}\\right)}$ hours, then $\\left(\\dfrac{k}{\\log_e 2}\\right)^2$ is equal to:",
+   "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$16$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the growth law.**\n\n\"Rate proportional to the number present\" is\n\n$$\\frac{dN}{dt} = \\lambda N \\quad\\Longrightarrow\\quad \\frac{dN}{N} = \\lambda\\,dt \\quad\\Longrightarrow\\quad N = N_0 e^{\\lambda t},$$\n\nand $N_0 = 1000$ because $N = 1000$ at $t = 0$.\n\n**Use the 20% figure to get $\\lambda$.**\n\nAfter 2 hours the count is $1000 \\times 1.2 = 1200$:\n\n$$1000e^{2\\lambda} = 1200 \\quad\\Longrightarrow\\quad e^{2\\lambda} = \\frac{6}{5} \\quad\\Longrightarrow\\quad \\lambda = \\frac{1}{2}\\log_e\\!\\frac{6}{5}.$$\n\nLeave it in this form — the logarithm is going to cancel.\n\n**Find the time at which the count is 2000.**\n\n$$1000e^{\\lambda T} = 2000 \\quad\\Longrightarrow\\quad \\lambda T = \\log_e 2 \\quad\\Longrightarrow\\quad T = \\frac{\\log_e 2}{\\frac12\\log_e\\frac65} = \\frac{2\\log_e 2}{\\log_e\\frac65}.$$\n\n**Read off $k$.**\n\nThe question writes that time as $\\dfrac{k}{\\log_e\\left(\\frac65\\right)}$, so comparing the two expressions gives\n\n$$k = 2\\log_e 2.$$\n\n**Finish.**\n\n$$\\left(\\frac{k}{\\log_e 2}\\right)^2 = \\left(\\frac{2\\log_e 2}{\\log_e 2}\\right)^2 = 2^2 = 4.$$\n\nSo the answer is option (2).\n\n*Where this goes wrong:* converting $\\lambda$ to a decimal early. $\\frac12\\log_e 1.2 \\approx 0.0912$ gives $T \\approx 7.6$ hours, which is correct but useless — the question is asking for an exact ratio, and only the symbolic form shows that $k$ is a clean multiple of $\\log_e 2$.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop the OCR has left stray list numbering (\"18.\", \"19.\") in front of options (2) and (3). The four options are 2, 4, 8 and 16."
   }
  ]
 }

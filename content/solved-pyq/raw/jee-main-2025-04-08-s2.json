@@ -588,22 +588,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "standard-integrating-factor",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f(x) = x - 1$ and $g(x) = e^x$ for $x \\in \\mathbb{R}$. If $\\dfrac{dy}{dx} = \\left(e^{-2\\sqrt{x}}\\,g\\big(f(f(x))\\big) - \\dfrac{y}{\\sqrt{x}}\\right)$, $y(0) = 0$, then $y(1)$ is",
+   "options": [
+    "$\\dfrac{e-1}{e^4}$",
+    "$\\dfrac{2e-1}{e^3}$",
+    "$\\dfrac{1-e^2}{e^4}$",
+    "$\\dfrac{1-e^3}{e^4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{e-1}{e^4}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Unwrap the composition.**\n\n$$f(x) = x - 1 \\;\\Longrightarrow\\; f(f(x)) = (x-1)-1 = x - 2, \\qquad g\\big(f(f(x))\\big) = e^{x-2}.$$\n\nSo the equation is\n\n$$\\frac{dy}{dx} = e^{-2\\sqrt{x}}\\,e^{x-2} - \\frac{y}{\\sqrt{x}} \\quad\\Longrightarrow\\quad \\frac{dy}{dx} + \\frac{1}{\\sqrt{x}}\\,y = e^{\\,x - 2 - 2\\sqrt{x}}.$$\n\n**Integrating factor.**\n\n$$\\int \\frac{dx}{\\sqrt{x}} = 2\\sqrt{x}, \\qquad \\mu = e^{2\\sqrt{x}}.$$\n\nThat is exactly the factor that kills the awkward $-2\\sqrt x$ in the exponent on the right:\n\n$$\\frac{d}{dx}\\left(y\\,e^{2\\sqrt{x}}\\right) = e^{\\,x-2-2\\sqrt{x}}\\cdot e^{2\\sqrt{x}} = e^{\\,x-2}.$$\n\n**Integrate.**\n\n$$y\\,e^{2\\sqrt{x}} = e^{\\,x-2} + C.$$\n\n**Fix $C$.**\n\nAt $x = 0$, $y = 0$: $\\;0 = e^{-2} + C$, so $C = -e^{-2}$ and\n\n$$y = e^{-2\\sqrt{x}}\\left(e^{\\,x-2} - e^{-2}\\right).$$\n\n**Evaluate at $x = 1$.**\n\n$$y(1) = e^{-2}\\left(e^{-1} - e^{-2}\\right) = e^{-2}\\cdot\\frac{e - 1}{e^{2}} = \\frac{e-1}{e^{4}}.$$\n\nSo the answer is option (1).\n\n*Design of the question:* the $e^{-2\\sqrt x}$ sitting in front of $g\\big(f(f(x))\\big)$ is not decoration — it is placed there precisely so that multiplying by $\\mu = e^{2\\sqrt x}$ leaves a plain $e^{x-2}$. If after multiplying by the integrating factor you still have a $\\sqrt x$ in the exponent, the composition $f(f(x))$ has been evaluated wrongly.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q21",

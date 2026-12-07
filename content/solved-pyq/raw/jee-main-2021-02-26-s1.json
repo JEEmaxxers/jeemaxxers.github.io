@@ -1897,22 +1897,27 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.variables-separable",
+   "pattern_id": "exponential-growth-and-decay",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The rate of growth of bacteria in a culture is proportional to the number of bacteria present and the bacteria count is 1000 at initial time $t = 0$. The number of bacteria is increased by 20% in 2 hours. If the population of bacteria is 2000 after $\\dfrac{k}{\\log_e\\left(\\frac{6}{5}\\right)}$ hours, then $\\left(\\dfrac{k}{\\log_e 2}\\right)^2$ is equal to:",
+   "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$16$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the growth law.**\n\n\"Rate proportional to the number present\" is\n\n$$\\frac{dN}{dt} = \\lambda N \\quad\\Longrightarrow\\quad \\frac{dN}{N} = \\lambda\\,dt \\quad\\Longrightarrow\\quad N = N_0 e^{\\lambda t},$$\n\nand $N_0 = 1000$ because $N = 1000$ at $t = 0$.\n\n**Use the 20% figure to get $\\lambda$.**\n\nAfter 2 hours the count is $1000 \\times 1.2 = 1200$:\n\n$$1000e^{2\\lambda} = 1200 \\quad\\Longrightarrow\\quad e^{2\\lambda} = \\frac{6}{5} \\quad\\Longrightarrow\\quad \\lambda = \\frac{1}{2}\\log_e\\!\\frac{6}{5}.$$\n\nLeave it in this form — the logarithm is going to cancel.\n\n**Find the time at which the count is 2000.**\n\n$$1000e^{\\lambda T} = 2000 \\quad\\Longrightarrow\\quad \\lambda T = \\log_e 2 \\quad\\Longrightarrow\\quad T = \\frac{\\log_e 2}{\\frac12\\log_e\\frac65} = \\frac{2\\log_e 2}{\\log_e\\frac65}.$$\n\n**Read off $k$.**\n\nThe question writes that time as $\\dfrac{k}{\\log_e\\left(\\frac65\\right)}$, so comparing the two expressions gives\n\n$$k = 2\\log_e 2.$$\n\n**Finish.**\n\n$$\\left(\\frac{k}{\\log_e 2}\\right)^2 = \\left(\\frac{2\\log_e 2}{\\log_e 2}\\right)^2 = 2^2 = 4.$$\n\nSo the answer is option (2).\n\n*Where this goes wrong:* converting $\\lambda$ to a decimal early. $\\frac12\\log_e 1.2 \\approx 0.0912$ gives $T \\approx 7.6$ hours, which is correct but useless — the question is asking for an exact ratio, and only the symbolic form shows that $k$ is a clean multiple of $\\log_e 2$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "In the source crop the OCR has left stray list numbering (\"18.\", \"19.\") in front of options (2) and (3). The four options are 2, 4, 8 and 16."
   },
   {
    "id": "jee-main-2021-02-26-s1-q66",
@@ -2376,11 +2381,11 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.order-degree-and-forming-an-equation",
+   "pattern_id": "eliminate-the-arbitrary-constant",
    "format": "numerical",
-   "question": "",
+   "question": "The difference between degree and order of a differential equation that represents the family of curves given by $y^2 = a\\left(x + \\dfrac{\\sqrt{a}}{2}\\right)$, $a > 0$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2388,10 +2393,10 @@
     "text": "2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Differentiate once to catch the constant.**\n\nThe family has one arbitrary constant $a$, so one differentiation is enough. Writing the curve as\n\n$$y^2 = ax + \\frac{a^{3/2}}{2},$$\n\nand differentiating with respect to $x$ (the second term is a constant):\n\n$$2y\\,y' = a.$$\n\n**Substitute $a$ back.**\n\nPut $a = 2yy'$ into the original equation:\n\n$$y^2 = (2yy')x + \\frac{(2yy')^{3/2}}{2} \\quad\\Longrightarrow\\quad y^2 - 2xyy' = \\frac{(2yy')^{3/2}}{2}.$$\n\n**Clear the fractional power.**\n\nDegree is only defined once every derivative appears to a whole-number power, so square both sides:\n\n$$\\left(y^2 - 2xyy'\\right)^2 = \\frac{(2yy')^3}{4} = \\frac{8y^3(y')^3}{4} = 2y^3(y')^3.$$\n\n**Read off order and degree.**\n\nThe highest derivative present is $y'$, so the **order is 1**. The highest power of $y'$ in this polynomial form is $(y')^3$ — note the left side expands to terms in $(y')^2$ at worst — so the **degree is 3**.\n\n$$\\text{degree} - \\text{order} = 3 - 1 = \\boxed{2}.$$\n\n*The trap:* reading the degree off the unsquared equation. There $y'$ carries the power $3/2$, which is not a degree at all; the definition requires the equation to be polynomial in the derivatives first.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q82",
@@ -2462,11 +2467,11 @@
    "unit": "Calculus",
    "chapter": "mat.differential-equations",
    "chapter_name": "Differential Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differential-equations.linear-first-order",
+   "pattern_id": "substitution-that-linearises",
    "format": "numerical",
-   "question": "",
+   "question": "If $y = y(x)$ is the solution of the equation $e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx} + e^{\\sin y}\\cos x = \\cos x$, $y(0) = 0$; then $1 + y\\!\\left(\\dfrac{\\pi}{6}\\right) + \\dfrac{\\sqrt{3}}{2}\\,y\\!\\left(\\dfrac{\\pi}{3}\\right) + \\dfrac{1}{\\sqrt{2}}\\,y\\!\\left(\\dfrac{\\pi}{4}\\right)$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2474,10 +2479,10 @@
     "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Spot the substitution.**\n\nThe $y$-part of the first term is $e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx}$, which is exactly $\\dfrac{d}{dx}\\left(e^{\\sin y}\\right)$. So put\n\n$$t = e^{\\sin y}, \\qquad \\frac{dt}{dx} = e^{\\sin y}\\cos y\\,\\frac{dy}{dx}.$$\n\nThe equation becomes linear in $t$:\n\n$$\\frac{dt}{dx} + t\\cos x = \\cos x.$$\n\n**Integrating factor.**\n\n$$\\mu = e^{\\int \\cos x\\,dx} = e^{\\sin x}, \\qquad \\frac{d}{dx}\\left(t\\,e^{\\sin x}\\right) = \\cos x\\,e^{\\sin x}.$$\n\nThe right side is the derivative of $e^{\\sin x}$, so integrating gives\n\n$$t\\,e^{\\sin x} = e^{\\sin x} + C \\quad\\Longrightarrow\\quad e^{\\sin y} = 1 + C e^{-\\sin x}.$$\n\n**Fix $C$.**\n\nAt $x = 0$, $y = 0$: $\\;e^0 = 1 + C e^0$, so $1 = 1 + C$ and $C = 0$.\n\n**The solution is the zero function.**\n\n$$e^{\\sin y} = 1 \\quad\\Longrightarrow\\quad \\sin y = 0,$$\n\nand the branch through $(0,0)$ is $y(x) = 0$ for every $x$.\n\n**Evaluate.**\n\nEvery $y$-value in the expression is $0$, so\n\n$$1 + 0 + \\frac{\\sqrt3}{2}\\cdot 0 + \\frac{1}{\\sqrt2}\\cdot 0 = \\boxed{1}.$$\n\n*Why the question is built this way:* the three awkward coefficients $1$, $\\frac{\\sqrt3}{2}$, $\\frac{1}{\\sqrt2}$ are decoys. They look as though you will need $y$ at three separate points, which pushes you into trying to invert $e^{\\sin y} = 1 + Ce^{-\\sin x}$ for general $C$. Fixing the constant first collapses the whole thing.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q85",

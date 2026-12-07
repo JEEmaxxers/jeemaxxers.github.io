@@ -1437,6 +1437,18 @@
    "id": "integrating-factor-from-a-disguised-coefficient",
    "name": "Spotting a logarithmic derivative in P(x)",
    "approach_note": "When $P(x)$ arrives as an ugly quotient, test whether it is already $\\dfrac{u'}{u}$ for some product or quotient $u$ visible in the denominator. If it is, the integrating factor is simply $u$ — no integration needed — and $\\mu Q$ usually collapses to something elementary."
+  },
+  {
+   "id": "substitution-that-linearises",
+   "name": "A substitution that makes the equation linear",
+   "approach_note": "If the $y$-part of the equation is exactly $h'(y)\\dfrac{dy}{dx}$ for some $h$, put $t=h(y)$: then $\\dfrac{dt}{dx}=h'(y)\\dfrac{dy}{dx}$ and the whole equation becomes linear in $t$. $e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx}$ and $\\sec^2y\\,\\dfrac{dy}{dx}$ are the usual giveaways; Bernoulli's $y^{-n}$ substitution is the same idea."
+  }
+ ],
+ "mat.differential-equations.order-degree-and-forming-an-equation": [
+  {
+   "id": "eliminate-the-arbitrary-constant",
+   "name": "Eliminate the arbitrary constant to form the equation",
+   "approach_note": "A family with one arbitrary constant gives a first-order equation: differentiate once, solve that relation for the constant, and put it back into the original curve. The *degree* is read only after every derivative has been cleared of radicals and fractional powers — so square (or cube) until $\\dfrac{dy}{dx}$ appears to whole-number powers, then read the highest power of the highest derivative."
   }
  ],
  "mat.differential-equations.variables-separable": [
@@ -1444,6 +1456,16 @@
    "id": "separate-integrate-and-fix-the-constant",
    "name": "Separate, integrate, then fix the constant",
    "approach_note": "Get every $y$ (with $dy$) on one side and every $x$ (with $dx$) on the other, integrate both sides once, and only then substitute the given point to pin down $C$. Keep an eye out for the two integrals that recur: $\\int \\ln x\\,dx = x\\ln x - x$, and $\\int \\dfrac{dy}{(y-a)^2+b^2} = \\dfrac{1}{b}\\tan^{-1}\\dfrac{y-a}{b}$ after completing the square."
+  },
+  {
+   "id": "exponential-growth-and-decay",
+   "name": "Growth and decay: rate proportional to amount",
+   "approach_note": "\"Rate of change proportional to the amount present\" is always $\\dfrac{dN}{dt}=\\lambda N$, so $N=N_0e^{\\lambda t}$. Never compute $\\lambda$ as a decimal: one data point gives $e^{\\lambda t_1}=r$, and every later question is a ratio, so $\\lambda$ can be carried as $\\dfrac{1}{t_1}\\ln r$ and the logs cancel at the end."
+  },
+  {
+   "id": "integrate-after-a-trig-identity",
+   "name": "A trig identity turns the right side into a standard integral",
+   "approach_note": "When $\\dfrac{dy}{dx}$ is a pure function of $x$ the equation is already separated; the work is the integral. Look for $1\\pm\\sin 2x=(\\sin x\\pm\\cos x)^2$ and $\\sin x+\\cos x=\\sqrt2\\cos\\!\\left(x-\\frac{\\pi}{4}\\right)$, which convert an awkward quotient into $\\sec^2$ of a shifted angle."
   }
  ],
  "mat.differentiation.derivatives-and-functional-equations": [

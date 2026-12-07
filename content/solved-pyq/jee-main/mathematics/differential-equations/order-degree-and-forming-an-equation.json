@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.differential-equations",
+ "chapterSlug": "differential-equations",
+ "chapterFullSlug": "mat-differential-equations",
+ "chapterName": "Differential Equations",
+ "unit": "Calculus",
+ "subtopic": "mat.differential-equations.order-degree-and-forming-an-equation",
+ "subtopicSlug": "order-degree-and-forming-an-equation",
+ "subtopicName": "Order, degree and forming an equation",
+ "patterns": [
+  {
+   "id": "eliminate-the-arbitrary-constant",
+   "name": "Eliminate the arbitrary constant to form the equation",
+   "approach_note": "A family with one arbitrary constant gives a first-order equation: differentiate once, solve that relation for the constant, and put it back into the original curve. The *degree* is read only after every derivative has been cleared of radicals and fractional powers — so square (or cube) until $\\dfrac{dy}{dx}$ appears to whole-number powers, then read the highest power of the highest derivative.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q81",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 81,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.differential-equations",
+   "chapter_name": "Differential Equations",
+   "subtopic": "mat.differential-equations.order-degree-and-forming-an-equation",
+   "pattern_id": "eliminate-the-arbitrary-constant",
+   "format": "numerical",
+   "question": "The difference between degree and order of a differential equation that represents the family of curves given by $y^2 = a\\left(x + \\dfrac{\\sqrt{a}}{2}\\right)$, $a > 0$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Differentiate once to catch the constant.**\n\nThe family has one arbitrary constant $a$, so one differentiation is enough. Writing the curve as\n\n$$y^2 = ax + \\frac{a^{3/2}}{2},$$\n\nand differentiating with respect to $x$ (the second term is a constant):\n\n$$2y\\,y' = a.$$\n\n**Substitute $a$ back.**\n\nPut $a = 2yy'$ into the original equation:\n\n$$y^2 = (2yy')x + \\frac{(2yy')^{3/2}}{2} \\quad\\Longrightarrow\\quad y^2 - 2xyy' = \\frac{(2yy')^{3/2}}{2}.$$\n\n**Clear the fractional power.**\n\nDegree is only defined once every derivative appears to a whole-number power, so square both sides:\n\n$$\\left(y^2 - 2xyy'\\right)^2 = \\frac{(2yy')^3}{4} = \\frac{8y^3(y')^3}{4} = 2y^3(y')^3.$$\n\n**Read off order and degree.**\n\nThe highest derivative present is $y'$, so the **order is 1**. The highest power of $y'$ in this polynomial form is $(y')^3$ — note the left side expands to terms in $(y')^2$ at worst — so the **degree is 3**.\n\n$$\\text{degree} - \\text{order} = 3 - 1 = \\boxed{2}.$$\n\n*The trap:* reading the degree off the unsquared equation. There $y'$ carries the power $3/2$, which is not a degree at all; the definition requires the equation to be polynomial in the derivatives first.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
