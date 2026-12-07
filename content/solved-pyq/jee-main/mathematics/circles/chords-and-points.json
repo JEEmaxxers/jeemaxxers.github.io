@@ -36,16 +36,23 @@
    "name": "Locus of the foot of a perpendicular",
    "approach_note": "Call the foot $(h,k)$ and find one metric relation it must satisfy. The right-angle-at-a-point condition plus the altitude relation $OM^{2} = MA\\cdot MB$, with $MA\\cdot MB$ read off as the power of $M$, turns into an equation in $h,k$ straight away.",
    "count": 1
+  },
+  {
+   "id": "area-of-a-triangle-on-a-perpendicular-chord",
+   "name": "Area of a triangle built on a perpendicular chord",
+   "approach_note": "The chord perpendicular to a diameter is bisected by it, and the two pieces of the diameter multiply to give the square of the half-chord. Then the triangle's base is the whole chord and its height is the remaining piece of the diameter.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q13",
@@ -168,6 +175,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q66",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 66,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "area-of-a-triangle-on-a-perpendicular-chord",
+   "format": "single",
+   "question": "In the circle given below, let OA = 1 unit, OB = 13 unit and PQ $\\perp$ OB. Then, the area of the triangle PQB (in square units) is:",
+   "options": [
+    "$24\\sqrt{2}$",
+    "$24\\sqrt{3}$",
+    "$26\\sqrt{2}$",
+    "$26\\sqrt{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$24\\sqrt{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Reading the picture.** O and B both lie on the circle and both lie on the $x$-axis, so OB is a diameter of length 13. A is the point of the diameter where the chord PQ cuts it, with OA = 1 and therefore\n\n$$AB = OB - OA = 13 - 1 = 12.$$\n\n**The half-chord.** PQ is perpendicular to the diameter at A, so the diameter bisects it: $PA = AQ$. The intersecting-chords relation at A, between the chord PQ and the chord OB, gives\n\n$$PA \\cdot AQ = OA \\cdot AB \\quad\\Longrightarrow\\quad PA^2 = 1 \\times 12 = 12,$$\n\n$$PA = 2\\sqrt{3}, \\qquad PQ = 2\\,PA = 4\\sqrt{3}.$$\n\n(The same thing falls out of the circle's equation: with the centre at $(6.5, 0)$ and radius $6.5$, the line $x = 1$ meets it where $y^2 = 6.5^2 - 5.5^2 = 12$.)\n\n**The area.** In triangle PQB take PQ as the base. B sits on the $x$-axis and PQ is perpendicular to that axis at A, so the height from B to the line PQ is exactly AB:\n\n$$[\\,PQB\\,] = \\tfrac{1}{2} \\times PQ \\times AB = \\tfrac{1}{2} \\times 4\\sqrt{3} \\times 12 = 24\\sqrt{3}.$$\n\n**The answer is $24\\sqrt{3}$.**",
+   "svg": "<svg viewBox=\"0 0 360 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A circle through the origin O and the point B on the x-axis, with the chord PQ perpendicular to OB at the point A, and the triangle PQB drawn\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Circle through O and B, with the chord PQ perpendicular to OB at A and the triangle PQB</title><line x1=\"8\" y1=\"150\" x2=\"340\" y2=\"150\"/><path d=\"M 348 150 L 338 146 L 338 154 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"40\" y1=\"292\" x2=\"40\" y2=\"28\"/><path d=\"M 40 20 L 36 30 L 44 30 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"338\" y=\"170\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"22\" y=\"32\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">y</text><circle cx=\"170\" cy=\"150\" r=\"130\"/><line x1=\"60\" y1=\"80.7\" x2=\"60\" y2=\"219.3\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"80.7\" x2=\"300\" y2=\"150\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"219.3\" x2=\"300\" y2=\"150\" stroke-width=\"1.8\"/><path d=\"M 70 150 L 70 140 L 60 140\"/><circle cx=\"60\" cy=\"80.7\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"219.3\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"300\" cy=\"150\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"150\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"40\" cy=\"150\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"72\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"50\" y=\"239\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"25\" y=\"170\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"66\" y=\"170\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"303\" y=\"172\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">B</text></svg>",
+   "status": "published",
+   "notes": "Using OB = 13 as the height instead of AB = 12 gives $26\\sqrt{3}$ — option 4 is there for exactly that slip. The $\\sqrt{2}$ options come from reading $PA^2 = OA \\cdot OB = 13$ or from halving the wrong length."
   }
  ]
 }

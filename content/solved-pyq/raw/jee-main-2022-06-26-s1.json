@@ -395,22 +395,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.circles",
    "chapter_name": "Circles",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.circles.equation-of-a-circle",
+   "pattern_id": "radius-from-two-points-and-a-locus-of-the-centre",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let C be a circle passing through the points A(2, −1) and B(3, 4). The line segment AB is not a diameter of C. If $r$ is the radius of C and its centre lies on the circle $(x-5)^2 + (y-1)^2 = \\dfrac{13}{2}$, then $r^2$ is equal to:",
+   "options": [
+    "32",
+    "$\\dfrac{65}{2}$",
+    "$\\dfrac{61}{2}$",
+    "30"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{65}{2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**First locus — the perpendicular bisector.** The centre is equidistant from A and B, so it lies on the perpendicular bisector of AB. The midpoint is $\\left(\\tfrac{5}{2}, \\tfrac{3}{2}\\right)$ and the slope of AB is\n\n$$m = \\frac{4-(-1)}{3-2} = 5,$$\n\nso the bisector has slope $-\\tfrac{1}{5}$:\n\n$$y - \\tfrac{3}{2} = -\\tfrac{1}{5}\\left(x - \\tfrac{5}{2}\\right) \\quad\\Longrightarrow\\quad x + 5y = 10.$$\n\n**Second locus — the given circle.** Put $x = 10 - 5y$ into $(x-5)^2 + (y-1)^2 = \\tfrac{13}{2}$:\n\n$$(5 - 5y)^2 + (y-1)^2 = \\tfrac{13}{2}$$\n\n$$25(y-1)^2 + (y-1)^2 = \\tfrac{13}{2}$$\n\n$$26(y-1)^2 = \\tfrac{13}{2} \\quad\\Longrightarrow\\quad (y-1)^2 = \\tfrac{1}{4}, \\qquad y = \\tfrac{3}{2} \\ \\text{or}\\ \\tfrac{1}{2}.$$\n\n**Using the condition that is given.** The two candidate centres are\n\n$$y = \\tfrac{3}{2} \\Rightarrow x = \\tfrac{5}{2}: \\quad \\left(\\tfrac{5}{2}, \\tfrac{3}{2}\\right), \\qquad y = \\tfrac{1}{2} \\Rightarrow x = \\tfrac{15}{2}: \\quad \\left(\\tfrac{15}{2}, \\tfrac{1}{2}\\right).$$\n\nThe first is the midpoint of AB itself — that circle has AB as a diameter, which the question rules out. So the centre is $\\left(\\tfrac{15}{2}, \\tfrac{1}{2}\\right)$.\n\n**The radius.** Measure to A(2, −1):\n\n$$r^2 = \\left(\\tfrac{15}{2} - 2\\right)^2 + \\left(\\tfrac{1}{2} + 1\\right)^2 = \\left(\\tfrac{11}{2}\\right)^2 + \\left(\\tfrac{3}{2}\\right)^2 = \\frac{121 + 9}{4} = \\frac{130}{4} = \\frac{65}{2}.$$\n\nChecking against B(3, 4): $\\left(\\tfrac{9}{2}\\right)^2 + \\left(-\\tfrac{7}{2}\\right)^2 = \\tfrac{81+49}{4} = \\tfrac{130}{4}$ — the same.\n\n**The answer is $\\dfrac{65}{2}$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The rejected root is not a stray solution: the circle on AB as diameter has centre $\\left(\\tfrac{5}{2},\\tfrac{3}{2}\\right)$ and $r^2 = \\tfrac{26}{4} = \\tfrac{13}{2}$, which really does lie on the given circle. That is why the question has to exclude it in words."
   },
   {
    "id": "jee-main-2022-06-26-s1-q13",

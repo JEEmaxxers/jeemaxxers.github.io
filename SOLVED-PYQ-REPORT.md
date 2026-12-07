@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **293** |
-| Held (not published) | 18 |
-| Not yet transcribed | 34 |
+| **Published so far** | **295** |
+| Held (not published) | 19 |
+| Not yet transcribed | 31 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 97 | 92 | 104 | 293 |
-| Subtopics used | 61 | 57 | 55 | 173 |
-| Patterns used | 92 | 86 | 94 | 272 |
+| Published questions | 97 | 92 | 106 | 295 |
+| Subtopics used | 61 | 57 | 57 | 175 |
+| Patterns used | 92 | 86 | 96 | 274 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-962 published, 24 held, 34 still to transcribe, of 1020 questions in the two
+964 published, 25 held, 31 still to transcribe, of 1020 questions in the two
 batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -212,6 +212,7 @@ batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Electromagnetic Waves | 3 | 2 | 3 |
 | Chemistry | Classification of Elements & Periodicity | 3 | 2 | 3 |
 | Chemistry | Hydrocarbons | 3 | 2 | 3 |
+| Mathematics | Circles | 2 | 2 | 2 |
 
 ---
 
@@ -239,8 +240,8 @@ confirms.
 
 ### Batch 2
 
-Eighteen more are held. Three are disagreements with the official key; the other
-fifteen are questions the source itself does not state usably — the paper itself does not print something we would
+Nineteen more are held. Three are disagreements with the official key; the other
+sixteen are questions the source itself does not state usably — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
@@ -263,8 +264,9 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2025-04-08-s2-q10` | `mat.straight-lines.distances-angles-and-triangles` | Option (3) is a broken image. Our value (4) agrees with the key, which selects option (4). |
 | `jee-main-2025-04-08-s2-q34` | `phy.waves.waves-on-a-string` | Option (3) is a broken image. Our ratio 2 agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q40` | `phy.waves.superposition-of-harmonic-waves` | Option (2) is a broken image. Our pair [2 sqrt(3), pi/6] agrees with the key, which selects option (1). |
+| `jee-main-2024-01-31-s1-q13` | `mat.circles` | Option (3) is a broken image. Our radius 6 agrees with the key, which selects option (2). The first broken-option case outside the 2025-04-08-s2 paper. |
 
-Ten of these thirteen come from the same paper, `jee-main-2025-04-08-s2`, whose
+Twelve of these sixteen come from the same paper, `jee-main-2025-04-08-s2`, whose
 source crops carry a recurring rendering failure in one option. **Open
 decision:** we have held them for faithfulness. The alternative is to publish
 with a "(option text missing in the source)" placeholder — the answer is never
@@ -278,7 +280,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 57 |
+| Original SVG figures drawn and published (batch 2 so far) | 58 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

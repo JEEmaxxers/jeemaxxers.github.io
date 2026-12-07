@@ -1571,6 +1571,11 @@
    "id": "locus-of-the-foot-of-a-perpendicular",
    "name": "Locus of the foot of a perpendicular",
    "approach_note": "Call the foot $(h,k)$ and find one metric relation it must satisfy. The right-angle-at-a-point condition plus the altitude relation $OM^{2} = MA\\cdot MB$, with $MA\\cdot MB$ read off as the power of $M$, turns into an equation in $h,k$ straight away."
+  },
+  {
+   "id": "area-of-a-triangle-on-a-perpendicular-chord",
+   "name": "Area of a triangle built on a perpendicular chord",
+   "approach_note": "The chord perpendicular to a diameter is bisected by it, and the two pieces of the diameter multiply to give the square of the half-chord. Then the triangle's base is the whole chord and its height is the remaining piece of the diameter."
   }
  ],
  "mat.circles.circles-with-other-curves": [
@@ -1600,6 +1605,11 @@
    "id": "circle-from-an-inscribed-figure",
    "name": "Radius from an inscribed figure",
    "approach_note": "An equilateral triangle inscribed in a circle of radius $R$ has area $\\tfrac{3\\sqrt3}{4}R^{2}$ and side $R\\sqrt3$. Use the given area or side to get $R$, then combine $R^{2} = g^{2}+f^{2}-c$ with whatever locates the centre."
+  },
+  {
+   "id": "radius-from-two-points-and-a-locus-of-the-centre",
+   "name": "Radius from two points on the circle and a locus for the centre",
+   "approach_note": "A circle through two given points has its centre on their perpendicular bisector; intersect that line with whatever else the centre must satisfy. Two solutions usually come out, and the condition excluded in the question (here \"AB is not a diameter\") throws one away."
   }
  ],
  "mat.complex.algebra-and-conjugates": [

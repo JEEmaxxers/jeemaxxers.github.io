@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 962,
+   "count": 964,
    "years": [
     2026,
     2025,
@@ -4421,7 +4421,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 329,
+     "count": 331,
      "units": [
       {
        "name": "Algebra",
@@ -5654,6 +5654,94 @@
          ]
         },
         {
+         "id": "mat.circles",
+         "slug": "circles",
+         "fullSlug": "mat-circles",
+         "name": "Circles",
+         "count": 12,
+         "subtopics": [
+          {
+           "id": "mat.circles.chords-and-points",
+           "slug": "chords-and-points",
+           "name": "Chords, midpoints and loci",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "chord-with-a-given-midpoint",
+             "name": "Chord whose midpoint is constrained",
+             "count": 1
+            },
+            {
+             "id": "extreme-value-of-a-chord-expression",
+             "name": "Maximising a length built from a chord",
+             "count": 1
+            },
+            {
+             "id": "equidistant-point-on-a-circle",
+             "name": "A point of the circle equidistant from two others",
+             "count": 1
+            },
+            {
+             "id": "locus-of-the-foot-of-a-perpendicular",
+             "name": "Locus of the foot of a perpendicular",
+             "count": 1
+            },
+            {
+             "id": "area-of-a-triangle-on-a-perpendicular-chord",
+             "name": "Area of a triangle built on a perpendicular chord",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.circles.equation-of-a-circle",
+           "slug": "equation-of-a-circle",
+           "name": "Finding the equation of a circle",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "circle-from-intercept-conditions",
+             "name": "Circle from its behaviour on the axes",
+             "count": 2
+            },
+            {
+             "id": "centre-from-two-lines",
+             "name": "Centre as the meeting point of two lines",
+             "count": 1
+            },
+            {
+             "id": "circle-from-an-inscribed-figure",
+             "name": "Radius from an inscribed figure",
+             "count": 1
+            },
+            {
+             "id": "radius-from-two-points-and-a-locus-of-the-centre",
+             "name": "Radius from two points on the circle and a locus for the centre",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.circles.circles-with-other-curves",
+           "slug": "circles-with-other-curves",
+           "name": "Circles together with other curves",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "max-distance-from-a-fixed-point",
+             "name": "Greatest distance from a fixed point to a circle",
+             "count": 1
+            },
+            {
+             "id": "centroid-condition-across-three-curves",
+             "name": "A centroid condition linking three curves",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.conics",
          "slug": "conics",
          "fullSlug": "mat-conics",
@@ -5753,84 +5841,6 @@
             {
              "id": "circle-touching-a-parabola",
              "name": "Circle touching a parabola",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.circles",
-         "slug": "circles",
-         "fullSlug": "mat-circles",
-         "name": "Circles",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "mat.circles.chords-and-points",
-           "slug": "chords-and-points",
-           "name": "Chords, midpoints and loci",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "chord-with-a-given-midpoint",
-             "name": "Chord whose midpoint is constrained",
-             "count": 1
-            },
-            {
-             "id": "extreme-value-of-a-chord-expression",
-             "name": "Maximising a length built from a chord",
-             "count": 1
-            },
-            {
-             "id": "equidistant-point-on-a-circle",
-             "name": "A point of the circle equidistant from two others",
-             "count": 1
-            },
-            {
-             "id": "locus-of-the-foot-of-a-perpendicular",
-             "name": "Locus of the foot of a perpendicular",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.circles.equation-of-a-circle",
-           "slug": "equation-of-a-circle",
-           "name": "Finding the equation of a circle",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "circle-from-intercept-conditions",
-             "name": "Circle from its behaviour on the axes",
-             "count": 2
-            },
-            {
-             "id": "centre-from-two-lines",
-             "name": "Centre as the meeting point of two lines",
-             "count": 1
-            },
-            {
-             "id": "circle-from-an-inscribed-figure",
-             "name": "Radius from an inscribed figure",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.circles.circles-with-other-curves",
-           "slug": "circles-with-other-curves",
-           "name": "Circles together with other curves",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "max-distance-from-a-fixed-point",
-             "name": "Greatest distance from a fixed point to a circle",
-             "count": 1
-            },
-            {
-             "id": "centroid-condition-across-three-curves",
-             "name": "A centroid condition linking three curves",
              "count": 1
             }
            ]
@@ -6495,10 +6505,10 @@
   }
  },
  "totals": {
-  "published": 962,
-  "held": 24,
-  "notTranscribed": 34,
+  "published": 964,
+  "held": 25,
+  "notTranscribed": 31,
   "subtopics": 256,
-  "patterns": 752
+  "patterns": 754
  }
 }
