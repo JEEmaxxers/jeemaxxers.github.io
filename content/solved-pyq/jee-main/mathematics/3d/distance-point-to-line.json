@@ -17,7 +17,7 @@
    "id": "perpendicular-distance-by-projection",
    "name": "Subtract the projection from the whole vector",
    "approach_note": "Take any convenient point A on the line and form AP. Pythagoras in the right triangle gives distance squared = |AP| squared - (projection of AP on the direction) squared, and the projection is the dot product over the length. No parameter and no foot are needed, which is why this is faster than the perpendicularity route.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "distance-along-a-given-direction",
@@ -27,12 +27,13 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q15",
@@ -96,6 +97,39 @@
    },
    "answer_source": "official",
    "solution": "**Use Pythagoras rather than finding the foot.** Take the obvious point $A=(2,5,2)$ on the line, with direction $\\vec d=(2,3,4)$.\n\n$$\\vec{AP}=(3,1,5).$$\n\n**The three quantities needed.**\n\n$$|\\vec{AP}|^2=9+1+25=35,\\qquad \\vec{AP}\\cdot\\vec d=6+3+20=29,\\qquad |\\vec d|^2=4+9+16=29.$$\n\n**Split $\\vec{AP}$ into its parts.** The component along the line has length $\\dfrac{\\vec{AP}\\cdot\\vec d}{|\\vec d|}=\\dfrac{29}{\\sqrt{29}}=\\sqrt{29}$, so its square is $29$.\n\n**Finish.** The perpendicular part is what is left:\n\n$$d^2=|\\vec{AP}|^2-\\frac{(\\vec{AP}\\cdot\\vec d)^2}{|\\vec d|^2}=35-29=6.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q15",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.distance-point-to-line",
+   "pattern_id": "perpendicular-distance-by-projection",
+   "format": "single",
+   "question": "The distance of the point $Q(0,2,-2)$ from the line passing through the point $P(5,-4,3)$ and perpendicular to the lines $\\vec r=\\left(-3\\hat i+2\\hat k\\right)+\\lambda\\left(2\\hat i+3\\hat j+5\\hat k\\right),\\;\\lambda\\in\\mathbb{R}$ and $\\vec r=\\left(\\hat i-2\\hat j+\\hat k\\right)+\\mu\\left(-\\hat i+3\\hat j+2\\hat k\\right),\\;\\mu\\in\\mathbb{R}$, is:",
+   "options": [
+    "$\\sqrt{86}$",
+    "$\\sqrt{74}$",
+    "$\\sqrt{54}$",
+    "$\\sqrt{20}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\sqrt{74}$"
+   },
+   "answer_source": "official",
+   "solution": "**Get the line's direction.** Perpendicular to both given directions means the cross product:\n\n$$(2,3,5)\\times(-1,3,2)=\\big(3\\cdot2-5\\cdot3,\\;-(2\\cdot2-5\\cdot(-1)),\\;2\\cdot3-3\\cdot(-1)\\big)=(-9,-9,9).$$\n\nDividing by $-9$, the direction is $\\vec d=(1,1,-1)$. (Only the direction matters, so the sign and the scale can be thrown away.)\n\n**The vector from $P$ to $Q$.**\n\n$$\\overrightarrow{PQ}=(0-5,\\;2+4,\\;-2-3)=(-5,6,-5),\\qquad |\\overrightarrow{PQ}|^{2}=25+36+25=86 .$$\n\n**Subtract the projection.** The component of $\\overrightarrow{PQ}$ along the line is\n\n$$\\frac{\\overrightarrow{PQ}\\cdot\\vec d}{|\\vec d|}=\\frac{-5+6+5}{\\sqrt3}=\\frac{6}{\\sqrt3},\\qquad\\text{so its square is }\\frac{36}{3}=12 .$$\n\nBy Pythagoras, the perpendicular distance satisfies\n\n$$d^{2}=|\\overrightarrow{PQ}|^{2}-\\left(\\text{projection}\\right)^{2}=86-12=74 .$$\n\n**Answer.** $d=\\sqrt{74}$. Note that $\\sqrt{86}$ is the distance $PQ$ itself — the trap for anyone who forgets to remove the projection.",
    "svg": null,
    "status": "published",
    "notes": ""

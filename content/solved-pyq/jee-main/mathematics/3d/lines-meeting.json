@@ -17,7 +17,7 @@
    "id": "equate-the-two-parametrisations",
    "name": "Give each line its own parameter and equate the points",
    "approach_note": "Two lines are given and something about their common point is asked. Write a general point on each with *different* parameters, set the three coordinates equal, solve two of the equations and let the third one supply the remaining unknown. Using the same letter for both parameters is the classic way to lose the question.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "transversal-through-two-lines",
@@ -27,13 +27,14 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q13",
@@ -158,6 +159,34 @@
    },
    "answer_source": "official",
    "solution": "**Direction of $L_1$.** The directions of $L_2$ and $L_3$ are $(1,2,2)$ and $(2,2,1)$, so\n\n$$\\vec d_1=(1,2,2)\\times(2,2,1)=\\hat i(2-4)-\\hat j(1-4)+\\hat k(2-4)=(-2,3,-2).$$\n\nSince $L_1$ passes through the origin, its points are $u(-2,3,-2)$.\n\n**Intersect $L_1$ with $L_2$.** Setting $u(-2,3,-2)=(3+t,\\ 2t-1,\\ 2t+4)$:\n\n$$-2u=3+t,\\qquad 3u=2t-1,\\qquad -2u=2t+4.$$\n\nThe first and third have the same left side, so $3+t=2t+4$, giving $t=-1$. Then $-2u=2$, so $u=-1$, and the middle equation checks: $3(-1)=-3=2(-1)-1$. ✓\n\nThe meeting point is\n\n$$I=(2,-3,2).$$\n\n**Walk along $L_3$.** A point on $L_3$ is $(3+2s,\\ 3+2s,\\ 2+s)$, so\n\n$$\\vec{I\\!A}=(1+2s,\\ 6+2s,\\ s),$$\n\n$$|\\vec{I\\!A}|^2=(1+2s)^2+(6+2s)^2+s^2=9s^2+28s+37=17.$$\n\n**Solve and use the integer condition.**\n\n$$9s^2+28s+20=0\\ \\Longrightarrow\\ s=-2\\ \\text{or}\\ s=-\\tfrac{10}{9}.$$\n\nOnly $s=-2$ gives integer coordinates, which is why the question says $a\\in\\mathbb{Z}$:\n\n$$(a,b,c)=(-1,-1,0).$$\n\n**Finish.** $a+b+c=-2$, so $(a+b+c)^2=\\mathbf{4}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q24",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.lines-meeting",
+   "pattern_id": "equate-the-two-parametrisations",
+   "format": "numerical",
+   "question": "Let the area of the triangle formed by the lines $x+2=y-1=z$, $\\;\\dfrac{x-3}{5}=\\dfrac{y}{-1}=\\dfrac{z-1}{1}$ and $\\;\\dfrac{x}{-3}=\\dfrac{y-3}{3}=\\dfrac{z-2}{1}$ be $A$. Then $A^{2}$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 56,
+    "text": "56"
+   },
+   "answer_source": "official",
+   "solution": "**Parametrise all three.**\n\n$$L_{1}:(-2+t,\\;1+t,\\;t),\\qquad L_{2}:(3+5s,\\;-s,\\;1+s),\\qquad L_{3}:(-3u,\\;3+3u,\\;2+u).$$\n\n**Each pair meets in one vertex.** Give each line its own parameter and match coordinates.\n\n$L_{1}\\cap L_{2}$: from the $z$'s, $t=1+s$; from the $y$'s, $1+t=-s$. Together $2+s=-s$, so $s=-1$, $t=0$; the $x$'s then agree ($-2=-2$). Vertex $P(-2,1,0)$.\n\n$L_{1}\\cap L_{3}$: from the $z$'s, $t=2+u$; from the $x$'s, $-2+t=-3u$, giving $u=-3u$, so $u=0$, $t=2$; the $y$'s agree ($3=3$). Vertex $Q(0,3,2)$.\n\n$L_{2}\\cap L_{3}$: from the $z$'s, $s=1+u$; from the $y$'s, $-s=3+3u$, giving $-1-u=3+3u$, so $u=-1$, $s=0$; the $x$'s agree ($3=3$). Vertex $R(3,0,1)$.\n\n**Area from a cross product.**\n\n$$\\overrightarrow{PQ}=(2,2,2),\\qquad \\overrightarrow{PR}=(5,-1,1),$$\n\n$$\\overrightarrow{PQ}\\times\\overrightarrow{PR}=\\big(2+2,\\;-(2-10),\\;-2-10\\big)=(4,8,-12).$$\n\nSo $\\left|\\overrightarrow{PQ}\\times\\overrightarrow{PR}\\right|^{2}=16+64+144=224$ and\n\n$$A=\\tfrac12\\sqrt{224},\\qquad A^{2}=\\frac{224}{4}=56 .$$",
    "svg": null,
    "status": "published",
    "notes": ""

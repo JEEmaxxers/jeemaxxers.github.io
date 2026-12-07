@@ -17,7 +17,7 @@
    "id": "skew-lines-formula",
    "name": "Shortest distance between two skew lines",
    "approach_note": "Cross the two directions to get the common perpendicular, then project the vector joining the two base points onto it: the distance is that scalar triple product divided by the length of the cross product. Convert each line to a point and a direction first — the fractions in the point are there to make the arithmetic look worse than it is.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "parallel-lines-distance",
@@ -30,15 +30,23 @@
    "name": "Cross two directions, then take the angle",
    "approach_note": "A line described only as *perpendicular to both* has the cross product of the two directions as its own direction — simplify it to its smallest integer form. Then the angle with a third line comes from the dot product, and tan is got from cos via sin = sqrt(1 - cos squared).",
    "count": 1
+  },
+  {
+   "id": "angle-after-fixing-a-parameter",
+   "name": "Pin an unknown with perpendicularity, then take the angle",
+   "approach_note": "Two-step questions: one condition fixes the unknown, the next asks for an angle. The trap is the direction ratios — an equation written as $(2y+3)/\\alpha$ is $(y+3/2)$ over $\\alpha/2$, so the $y$-component is $\\alpha/2$, not $\\alpha$. Normalise every denominator to a bare $x$, $y$, $z$ before reading directions off.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q13",
@@ -168,6 +176,72 @@
    },
    "answer_source": "official",
    "solution": "**Find $\\mu$ from the line alone.** A general point is $(4+t,\\ 9+2t,\\ 5+t)$. Matching the $x$ coordinate of the foot, $4+t=1$ gives $t=-3$, and then\n\n$$\\mu=9-6=3,\\qquad z=5-3=2\\ \\checkmark.$$\n\n**Find $\\lambda$ from perpendicularity.** The vector from $(\\lambda,2,3)$ to $(1,3,2)$ is $(1-\\lambda,\\ 1,\\ -1)$, and dotting with $(1,2,1)$:\n\n$$(1-\\lambda)+2-1=0\\ \\Longrightarrow\\ \\lambda=2.$$\n\n**Look at the two lines before reaching for a formula.** They are\n\n$$\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z+4}{6}\\qquad\\text{and}\\qquad \\frac{x-2}{2}=\\frac{y-3}{3}=\\frac{z+5}{6}.$$\n\nThe direction $(2,3,6)$ is **the same for both** — these lines are parallel, not skew, so the usual $\\vec b_1\\times\\vec b_2$ would be the zero vector and the skew formula would collapse.\n\n**Use the parallel-line formula.** With $\\vec{AB}=(1,1,-1)$ joining the base points and $\\vec d=(2,3,6)$, $|\\vec d|=7$:\n\n$$\\vec{AB}\\times\\vec d=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&1&-1\\\\2&3&6\\end{vmatrix}=\\hat i(6+3)-\\hat j(6+2)+\\hat k(3-2)=(9,-8,1).$$\n\n**Finish.**\n\n$$d=\\frac{\\sqrt{81+64+1}}{7}=\\frac{\\sqrt{146}}{7}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q15",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "skew-lines-formula",
+   "format": "single",
+   "question": "Let the values of $\\lambda$ for which the shortest distance between the lines $\\dfrac{x-1}{2}=\\dfrac{y-2}{3}=\\dfrac{z-3}{4}$ and $\\dfrac{x-\\lambda}{3}=\\dfrac{y-4}{4}=\\dfrac{z-5}{5}$ is $\\dfrac{1}{\\sqrt6}$ be $\\lambda_{1}$ and $\\lambda_{2}$. Then the radius of the circle passing through the points $(0,0)$, $(\\lambda_{1},\\lambda_{2})$ and $(\\lambda_{2},\\lambda_{1})$ is",
+   "options": [
+    "$4$",
+    "$\\dfrac{\\sqrt2}{3}$",
+    "$3$",
+    "$\\dfrac{5\\sqrt2}{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{5\\sqrt2}{3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Shortest distance between two skew lines.** With $A(1,2,3)$, $\\vec d_{1}=(2,3,4)$ and $B(\\lambda,4,5)$, $\\vec d_{2}=(3,4,5)$,\n\n$$\\vec d_{1}\\times\\vec d_{2}=\\big(15-16,\\;-(10-12),\\;8-9\\big)=(-1,2,-1),\\qquad |\\vec d_{1}\\times\\vec d_{2}|=\\sqrt6 .$$\n\nWith $\\overrightarrow{AB}=(\\lambda-1,2,2)$,\n\n$$\\text{SD}=\\frac{\\left|\\overrightarrow{AB}\\cdot(\\vec d_{1}\\times\\vec d_{2})\\right|}{\\sqrt6}=\\frac{\\left|-(\\lambda-1)+4-2\\right|}{\\sqrt6}=\\frac{|3-\\lambda|}{\\sqrt6}.$$\n\n**Solve.** Setting this equal to $\\dfrac{1}{\\sqrt6}$ gives $|3-\\lambda|=1$, so $\\lambda=2$ or $\\lambda=4$. Take $\\lambda_{1}=2,\\ \\lambda_{2}=4$ (swapping them just swaps the two points, which does not move the circle).\n\n**Circle through $(0,0)$, $(2,4)$, $(4,2)$.** Use $x^{2}+y^{2}+Dx+Ey+F=0$. The origin gives $F=0$, and the other two give\n\n$$20+2D+4E=0,\\qquad 20+4D+2E=0 .$$\n\nBy symmetry $D=E$, and either equation then gives $6D=-20$, so $D=E=-\\dfrac{10}{3}$.\n\n**Radius.**\n\n$$r=\\sqrt{\\frac{D^{2}}{4}+\\frac{E^{2}}{4}-F}=\\sqrt{\\frac{25}{9}+\\frac{25}{9}}=\\sqrt{\\frac{50}{9}}=\\frac{5\\sqrt2}{3}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q14",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.shortest-distance-and-angles",
+   "pattern_id": "angle-after-fixing-a-parameter",
+   "format": "single",
+   "question": "If the two lines $l_{1}:\\dfrac{x-2}{3}=\\dfrac{y+1}{-2},\\;z=2$ and $l_{2}:\\dfrac{x-1}{1}=\\dfrac{2y+3}{\\alpha}=\\dfrac{z+5}{2}$ are perpendicular, then an angle between the lines $l_{2}$ and $l_{3}:\\dfrac{1-x}{3}=\\dfrac{2y-1}{-4}=\\dfrac{z}{4}$ is:",
+   "options": [
+    "$\\cos^{-1}\\left(\\dfrac{29}{4}\\right)$",
+    "$\\sec^{-1}\\left(\\dfrac{29}{4}\\right)$",
+    "$\\cos^{-1}\\left(\\dfrac{2}{29}\\right)$",
+    "$\\cos^{-1}\\left(\\dfrac{2}{\\sqrt{29}}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\sec^{-1}\\left(\\dfrac{29}{4}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Read the directions carefully.** A denominator only gives the direction ratio when the numerator is a bare $x$, $y$ or $z$.\n\n- $l_{1}$: $z=2$ is constant, so the direction is $(3,-2,0)$.\n- $l_{2}$: $\\dfrac{2y+3}{\\alpha}=\\dfrac{y+\\tfrac32}{\\alpha/2}$, so the direction is $\\left(1,\\tfrac{\\alpha}{2},2\\right)$.\n- $l_{3}$: $\\dfrac{1-x}{3}=\\dfrac{x-1}{-3}$ and $\\dfrac{2y-1}{-4}=\\dfrac{y-\\tfrac12}{-2}$, so the direction is $(-3,-2,4)$.\n\n**Use the perpendicularity to fix $\\alpha$.** For $l_{1}\\perp l_{2}$,\n\n$$3(1)+(-2)\\left(\\frac{\\alpha}{2}\\right)+0(2)=0\\;\\Longrightarrow\\;3-\\alpha=0\\;\\Longrightarrow\\;\\alpha=3 .$$\n\nSo $l_{2}$ has direction $\\left(1,\\tfrac32,2\\right)$, or $(2,3,4)$ after clearing the fraction.\n\n**Take the angle with $l_{3}$.**\n\n$$\\cos\\theta=\\frac{|(2)(-3)+(3)(-2)+(4)(4)|}{\\sqrt{4+9+16}\\;\\sqrt{9+4+16}}=\\frac{|-6-6+16|}{\\sqrt{29}\\cdot\\sqrt{29}}=\\frac{4}{29}.$$\n\n**Match the options.** $\\theta=\\cos^{-1}\\!\\left(\\tfrac{4}{29}\\right)$, and since $\\sec\\theta=\\tfrac{29}{4}$ this is the same as $\\sec^{-1}\\!\\left(\\tfrac{29}{4}\\right)$. The option $\\cos^{-1}\\!\\left(\\tfrac{29}{4}\\right)$ is not even defined, as $\\tfrac{29}{4}>1$.",
    "svg": null,
    "status": "published",
    "notes": ""

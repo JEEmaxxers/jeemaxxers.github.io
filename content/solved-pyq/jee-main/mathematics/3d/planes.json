@@ -1,0 +1,179 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.3d",
+ "chapterSlug": "3d",
+ "chapterFullSlug": "mat-3d",
+ "chapterName": "Three-Dimensional Geometry (Lines & Planes)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.3d.planes",
+ "subtopicSlug": "planes",
+ "subtopicName": "Planes, coplanarity and images",
+ "patterns": [
+  {
+   "id": "plane-from-a-point-and-a-normal",
+   "name": "Plane from one point and a normal direction",
+   "approach_note": "If the plane is perpendicular to a given line, that line's direction *is* the normal, so the whole plane drops out of $n_1(x-x_0)+n_2(y-y_0)+n_3(z-z_0)=0$. Get the normal first and the rest is substitution.",
+   "count": 1
+  },
+  {
+   "id": "compare-normals-for-parallel-planes",
+   "name": "Compare normals to see which planes are parallel",
+   "approach_note": "Strip each equation to its normal $(a,b,c)$ and reduce it to lowest terms before comparing. Two planes are parallel exactly when the reduced normals match; if the constants then differ the planes are distinct, and if they agree the planes are the same one written twice.",
+   "count": 1
+  },
+  {
+   "id": "four-points-coplanar-determinant",
+   "name": "Four points coplanar, solved as a determinant",
+   "approach_note": "Take one point as a base, form the three vectors to the others, and set their scalar triple product to zero. With an unknown in the coordinates this becomes a polynomial in that unknown — and when the question asks for the sum of its values, use the sum of roots rather than solving it.",
+   "count": 1
+  },
+  {
+   "id": "plane-through-the-intersection",
+   "name": "Plane through the intersection of two planes",
+   "approach_note": "Write $P_1+\\lambda P_2=0$: every plane through the common line is in that family, so one extra condition fixes $\\lambda$. Rotating a plane through a right angle about that line just means the new plane's normal is perpendicular to the old one's.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q15",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.planes",
+   "pattern_id": "plane-through-the-intersection",
+   "format": "single",
+   "question": "Let the plane $2x+3y+z+20=0$ be rotated through a right angle about its line of intersection with the plane $x-3y+5z=8$. If the mirror image of the point $\\left(2,-\\dfrac12,2\\right)$ in the rotated plane is $B(a,b,c)$, then:",
+   "options": [
+    "$\\dfrac{a}{8}=\\dfrac{b}{5}=\\dfrac{c}{-4}$",
+    "$\\dfrac{a}{4}=\\dfrac{b}{5}=\\dfrac{c}{-2}$",
+    "$\\dfrac{a}{8}=\\dfrac{b}{-5}=\\dfrac{c}{4}$",
+    "$\\dfrac{a}{4}=\\dfrac{b}{5}=\\dfrac{c}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{a}{8}=\\dfrac{b}{5}=\\dfrac{c}{-4}$"
+   },
+   "answer_source": "official",
+   "solution": "**Every plane through that line is in one family.** Write\n\n$$(2x+3y+z+20)+\\lambda(x-3y+5z-8)=0,$$\n\nthat is $(2+\\lambda)x+(3-3\\lambda)y+(1+5\\lambda)z+(20-8\\lambda)=0$.\n\n**A right-angle rotation means perpendicular to the original.** Dotting the new normal with $(2,3,1)$:\n\n$$2(2+\\lambda)+3(3-3\\lambda)+1(1+5\\lambda)=0\\;\\Longrightarrow\\;14-2\\lambda=0\\;\\Longrightarrow\\;\\lambda=7 .$$\n\n**The rotated plane.** Substituting $\\lambda=7$ gives $9x-18y+36z-36=0$, and dividing by $9$,\n\n$$x-2y+4z-4=0 .$$\n\n**Reflect the point.** For $P=\\left(2,-\\tfrac12,2\\right)$ the plane value is\n\n$$2-2\\left(-\\tfrac12\\right)+4(2)-4=2+1+8-4=7,\\qquad |\\vec n|^{2}=1+4+16=21 .$$\n\nThe image is $P-\\dfrac{2\\times 7}{21}\\,\\vec n=P-\\dfrac{2}{3}(1,-2,4)$:\n\n$$B=\\left(2-\\tfrac23,\\;-\\tfrac12+\\tfrac43,\\;2-\\tfrac83\\right)=\\left(\\tfrac43,\\;\\tfrac56,\\;-\\tfrac23\\right).$$\n\n**Read off the ratios.** Multiplying through by $6$, $(a,b,c)\\propto(8,5,-4)$, so\n\n$$\\frac{a}{8}=\\frac{b}{5}=\\frac{c}{-4}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q62",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 62,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.planes",
+   "pattern_id": "four-points-coplanar-determinant",
+   "format": "single",
+   "question": "If $(1,5,35)$, $(7,5,5)$, $(1,\\lambda,7)$ and $(2\\lambda,1,2)$ are coplanar, then the sum of all possible values of $\\lambda$ is:",
+   "options": [
+    "$\\dfrac{39}{5}$",
+    "$-\\dfrac{39}{5}$",
+    "$-\\dfrac{44}{5}$",
+    "$\\dfrac{44}{5}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{44}{5}$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the triple product.** Take $A(1,5,35)$ as the base point and form the three edge vectors\n\n$$\\overrightarrow{AB}=(6,0,-30),\\qquad \\overrightarrow{AC}=(0,\\lambda-5,-28),\\qquad \\overrightarrow{AD}=(2\\lambda-1,-4,-33).$$\n\nFour points are coplanar exactly when these three are, i.e. when their scalar triple product vanishes:\n\n$$\\begin{vmatrix} 6 & 0 & -30\\\\ 0 & \\lambda-5 & -28\\\\ 2\\lambda-1 & -4 & -33\\end{vmatrix}=0 .$$\n\n**Expand along the first row.** The middle entry is $0$, so only two terms survive:\n\n$$6\\big[(\\lambda-5)(-33)-(-28)(-4)\\big]-30\\big[0\\cdot(-4)-(\\lambda-5)(2\\lambda-1)\\big]=0 .$$\n\nThe first bracket is $-33\\lambda+165-112=-33\\lambda+53$. The second is $-(\\lambda-5)(2\\lambda-1)=-(2\\lambda^{2}-11\\lambda+5)$, and the $-30$ in front turns it into $+30(2\\lambda^{2}-11\\lambda+5)$. So\n\n$$-198\\lambda+318+60\\lambda^{2}-330\\lambda+150=0,$$\n\n$$60\\lambda^{2}-528\\lambda+468=0\\;\\Longrightarrow\\;5\\lambda^{2}-44\\lambda+39=0 .$$\n\n**Do not solve it.** The question asks only for the sum of the values, which is the sum of the roots:\n\n$$\\lambda_{1}+\\lambda_{2}=\\frac{44}{5}.$$\n\n(The discriminant $44^{2}-4\\cdot5\\cdot39=1156>0$, so both roots are real and both really do occur.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q79",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 79,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.planes",
+   "pattern_id": "compare-normals-for-parallel-planes",
+   "format": "single",
+   "question": "Consider the three planes\n\n$$P_{1}:3x+15y+21z=9,\\qquad P_{2}:x-3y-z=5,\\qquad P_{3}:2x+10y+14z=5 .$$\n\nThen, which one of the following is true?",
+   "options": [
+    "$P_{1}$ and $P_{2}$ are parallel.",
+    "$P_{1}$ and $P_{3}$ are parallel.",
+    "$P_{1}$, $P_{2}$ and $P_{3}$ all are parallel.",
+    "$P_{2}$ and $P_{3}$ are parallel."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$P_{1}$ and $P_{3}$ are parallel."
+   },
+   "answer_source": "official",
+   "solution": "**Reduce each normal to lowest terms.**\n\n- $P_{1}$: normal $(3,15,21)=3(1,5,7)$, and dividing the equation by $3$ gives $x+5y+7z=3$.\n- $P_{2}$: normal $(1,-3,-1)$, already reduced.\n- $P_{3}$: normal $(2,10,14)=2(1,5,7)$, and dividing by $2$ gives $x+5y+7z=\\tfrac52$.\n\n**Compare.** $P_{1}$ and $P_{3}$ have the same reduced normal $(1,5,7)$, so they are parallel. Their constants differ ($3$ against $\\tfrac52$), so they are two distinct parallel planes and not the same plane written twice.\n\n$P_{2}$'s normal $(1,-3,-1)$ is not a multiple of $(1,5,7)$ — the ratios $1:1$, $-3:5$ and $-1:7$ disagree — so $P_{2}$ is parallel to neither.\n\n**Conclusion.** Only $P_{1}$ and $P_{3}$ are parallel, which rules out every other option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q87",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 87,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.3d",
+   "chapter_name": "Three-Dimensional Geometry (Lines & Planes)",
+   "subtopic": "mat.3d.planes",
+   "pattern_id": "plane-from-a-point-and-a-normal",
+   "format": "numerical",
+   "question": "Let $(\\lambda,2,1)$ be a point on the plane which passes through the point $(4,-2,2)$. If the plane is perpendicular to the line joining the points $(-2,-21,29)$ and $(-1,-16,23)$, then $\\left(\\dfrac{\\lambda}{11}\\right)^{2}-\\dfrac{4\\lambda}{11}-4$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 8,
+    "text": "8"
+   },
+   "answer_source": "official",
+   "solution": "**The line's direction is the plane's normal.** Subtracting the two given points,\n\n$$\\vec n=(-1-(-2),\\;-16-(-21),\\;23-29)=(1,5,-6).$$\n\n**Write the plane.** It passes through $(4,-2,2)$, so\n\n$$1(x-4)+5(y+2)-6(z-2)=0\\;\\Longrightarrow\\;x+5y-6z+18=0 .$$\n\n(The constant is $-4+10+12=18$.)\n\n**Put the given point on it.** Substituting $(\\lambda,2,1)$:\n\n$$\\lambda+10-6+18=0\\;\\Longrightarrow\\;\\lambda=-22,\\qquad\\text{so}\\quad \\frac{\\lambda}{11}=-2 .$$\n\n**Evaluate.** The expression is built around $\\lambda/11$, so substitute that:\n\n$$\\left(\\frac{\\lambda}{11}\\right)^{2}-4\\cdot\\frac{\\lambda}{11}-4=(-2)^{2}-4(-2)-4=4+8-4=8 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
