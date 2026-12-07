@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 905,
+   "count": 909,
    "years": [
     2026,
     2025,
@@ -2300,7 +2300,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 277,
+     "count": 281,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2934,6 +2934,107 @@
        "name": "Inorganic Chemistry",
        "chapters": [
         {
+         "id": "che.bonding",
+         "slug": "bonding",
+         "fullSlug": "che-bonding",
+         "name": "Chemical Bonding & Molecular Structure",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "che.bonding.vsepr-shapes-and-hybridisation",
+           "slug": "vsepr-shapes-and-hybridisation",
+           "name": "VSEPR shapes and hybridisation",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "isostructural-species",
+             "name": "Finding isostructural species",
+             "count": 1
+            },
+            {
+             "id": "counting-species-by-hybridisation",
+             "name": "Counting species by hybridisation",
+             "count": 2
+            },
+            {
+             "id": "shapes-of-autoionisation-ions",
+             "name": "Shapes of the ions from autoionisation",
+             "count": 1
+            },
+            {
+             "id": "octet-rule-and-lone-pair-counting",
+             "name": "Octet rule and lone-pair counting",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.bonding.lewis-structures-and-bond-parameters",
+           "slug": "lewis-structures-and-bond-parameters",
+           "name": "Lewis structures and bond parameters",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "comparing-lewis-structures-of-two-species",
+             "name": "Comparing the Lewis structures of two species",
+             "count": 1
+            },
+            {
+             "id": "counting-sigma-bond-pairs-and-lone-pairs",
+             "name": "Counting sigma bond pairs and lone pairs",
+             "count": 1
+            },
+            {
+             "id": "covalent-radius-and-bond-length",
+             "name": "Covalent radius and bond length",
+             "count": 1
+            },
+            {
+             "id": "bond-angle-trends-and-ionic-character",
+             "name": "Bond angle trends and ionic character",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.bonding.molecular-orbital-theory",
+           "slug": "molecular-orbital-theory",
+           "name": "Molecular orbital theory",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "bond-order-and-unpaired-electrons-of-o2-species",
+             "name": "Bond order and unpaired electrons of the oxygen family",
+             "count": 2
+            },
+            {
+             "id": "recognising-a-molecular-orbital-picture",
+             "name": "Recognising a molecular orbital from its picture",
+             "count": 1
+            },
+            {
+             "id": "conditions-for-linear-combination-of-atomic-orbitals",
+             "name": "The conditions atomic orbitals must meet to combine",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.bonding.intermolecular-forces-and-hydrogen-bonding",
+           "slug": "intermolecular-forces-and-hydrogen-bonding",
+           "name": "Intermolecular forces and hydrogen bonding",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "is-hydrogen-bonding-only-dipole-dipole",
+             "name": "Whether hydrogen bonding is only a dipole–dipole effect",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.p-block",
          "slug": "p-block",
          "fullSlug": "che-p-block",
@@ -3251,89 +3352,6 @@
             {
              "id": "homoleptic-heteroleptic-and-named-complexes",
              "name": "Homoleptic, heteroleptic and the named complexes",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.bonding",
-         "slug": "bonding",
-         "fullSlug": "che-bonding",
-         "name": "Chemical Bonding & Molecular Structure",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "che.bonding.lewis-structures-and-bond-parameters",
-           "slug": "lewis-structures-and-bond-parameters",
-           "name": "Lewis structures and bond parameters",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "comparing-lewis-structures-of-two-species",
-             "name": "Comparing the Lewis structures of two species",
-             "count": 1
-            },
-            {
-             "id": "counting-sigma-bond-pairs-and-lone-pairs",
-             "name": "Counting sigma bond pairs and lone pairs",
-             "count": 1
-            },
-            {
-             "id": "covalent-radius-and-bond-length",
-             "name": "Covalent radius and bond length",
-             "count": 1
-            },
-            {
-             "id": "bond-angle-trends-and-ionic-character",
-             "name": "Bond angle trends and ionic character",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.bonding.vsepr-shapes-and-hybridisation",
-           "slug": "vsepr-shapes-and-hybridisation",
-           "name": "VSEPR shapes and hybridisation",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "isostructural-species",
-             "name": "Finding isostructural species",
-             "count": 1
-            },
-            {
-             "id": "counting-species-by-hybridisation",
-             "name": "Counting species by hybridisation",
-             "count": 1
-            },
-            {
-             "id": "shapes-of-autoionisation-ions",
-             "name": "Shapes of the ions from autoionisation",
-             "count": 1
-            },
-            {
-             "id": "octet-rule-and-lone-pair-counting",
-             "name": "Octet rule and lone-pair counting",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.bonding.molecular-orbital-theory",
-           "slug": "molecular-orbital-theory",
-           "name": "Molecular orbital theory",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "bond-order-and-unpaired-electrons-of-o2-species",
-             "name": "Bond order and unpaired electrons of the oxygen family",
-             "count": 1
-            },
-            {
-             "id": "recognising-a-molecular-orbital-picture",
-             "name": "Recognising a molecular orbital from its picture",
              "count": 1
             }
            ]
@@ -6210,10 +6228,10 @@
   }
  },
  "totals": {
-  "published": 905,
+  "published": 909,
   "held": 21,
-  "notTranscribed": 94,
-  "subtopics": 246,
-  "patterns": 708
+  "notTranscribed": 90,
+  "subtopics": 247,
+  "patterns": 710
  }
 }

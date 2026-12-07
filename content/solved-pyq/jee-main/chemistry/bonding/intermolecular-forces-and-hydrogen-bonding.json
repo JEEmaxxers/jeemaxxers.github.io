@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.bonding",
+ "chapterSlug": "bonding",
+ "chapterFullSlug": "che-bonding",
+ "chapterName": "Chemical Bonding & Molecular Structure",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.bonding.intermolecular-forces-and-hydrogen-bonding",
+ "subtopicSlug": "intermolecular-forces-and-hydrogen-bonding",
+ "subtopicName": "Intermolecular forces and hydrogen bonding",
+ "patterns": [
+  {
+   "id": "is-hydrogen-bonding-only-dipole-dipole",
+   "name": "Whether hydrogen bonding is only a dipole–dipole effect",
+   "approach_note": "Watch for the word **only** in an assertion — it turns a reasonable statement into a false one. Hydrogen bonding is more than an electrostatic dipole–dipole attraction: it carries partial covalent and charge-transfer character, which is why it is directional and far stronger than ordinary dipole–dipole forces. When the four options offer no \"both false\" choice, establishing that the assertion is false settles the question on its own.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q32",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 32,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.bonding",
+   "chapter_name": "Chemical Bonding & Molecular Structure",
+   "subtopic": "che.bonding.intermolecular-forces-and-hydrogen-bonding",
+   "pattern_id": "is-hydrogen-bonding-only-dipole-dipole",
+   "format": "single",
+   "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\n\n**Assertion A:** Dipole-dipole interactions are the only non-covalent interactions, resulting in hydrogen bond formation.\n\n**Reason R:** Fluorine is the most electronegative element and hydrogen bonds in HF are symmetrical.\n\nIn the light of the above statements, choose the **most appropriate** answer from the options given below:",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A is false but R is true"
+   },
+   "answer_source": "official",
+   "solution": "**Test the assertion, and notice the word \"only\".** A hydrogen bond is not a pure dipole–dipole interaction. Alongside the electrostatic attraction between the $\\text{H}^{\\delta+}$ and the lone pair on N, O or F, a hydrogen bond carries\n\n- **partial covalent character** — the lone pair donates into the $\\sigma^{*}$ orbital of the X–H bond, which is why hydrogen bonds are strongly *directional* and prefer a near-linear X–H$\\cdots$Y arrangement, something a purely electrostatic attraction would not require;\n- **charge-transfer and dispersion contributions**, small but real.\n\nThat extra character is also why hydrogen bonds (roughly 10–40 kJ mol$^{-1}$) are an order of magnitude stronger than ordinary dipole–dipole forces (a few kJ mol$^{-1}$). The word \"only\" makes the assertion false.\n\n**A is false.**\n\n**Test the reason.** Fluorine is indeed the most electronegative element ($\\chi=3.98$ on the Pauling scale) — uncontroversially true. The second clause, about symmetrical hydrogen bonds in HF, refers to the bifluoride arrangement in which the proton sits midway between two fluorines, as in $\\left[\\text{F}\\cdots\\text{H}\\cdots\\text{F}\\right]^{-}$: among all elements, only fluorine's electronegativity is high enough to produce such symmetric hydrogen bonding. **R is true.**\n\n**Answer: A is false but R is true — option (4).**\n\n**The structural shortcut.** The four options offer no \"both A and R are false\" choice. So once you are confident that A is false — and the word \"only\" is a reliable tell — option (4) is the only one left, whatever view you take of R. Scanning the option list for what it *omits* is a habit worth building for assertion–reason questions.\n\n**Why the reason could not explain the assertion anyway.** Even if both statements were true, R concerns the *strength and geometry* of hydrogen bonds in one particular compound, while A makes a claim about the *nature* of the interactions responsible for hydrogen bonding in general. The second does not bear on the first, so options (1) and (2) would still be hard to justify.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **236** |
+| **Published so far** | **240** |
 | Held (not published) | 15 |
-| Not yet transcribed | 94 |
+| Not yet transcribed | 90 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 84 | 55 | 97 | 236 |
-| Subtopics used | 40 | 33 | 45 | 118 |
-| Patterns used | 79 | 51 | 87 | 217 |
+| Published questions | 84 | 59 | 97 | 240 |
+| Subtopics used | 40 | 35 | 45 | 120 |
+| Patterns used | 79 | 55 | 87 | 221 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-905 published, 21 held, 94 still to transcribe, of 1020 questions in the two
-batches. Built site: 645 pages. `node scripts/audit.mjs --dist` passes.
+909 published, 21 held, 90 still to transcribe, of 1020 questions in the two
+batches. Built site: 646 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -196,6 +196,7 @@ batches. Built site: 645 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Dual Nature of Matter & Radiation | 4 | 2 | 4 |
 | Physics | Waves | 2 | 2 | 2 |
 | Physics | Kinetic Theory of Gases | 4 | 2 | 4 |
+| Chemistry | Chemical Bonding & Molecular Structure | 4 | 3 | 4 |
 
 ---
 

@@ -17,22 +17,30 @@
    "id": "bond-order-and-unpaired-electrons-of-o2-species",
    "name": "Bond order and unpaired electrons of the oxygen family",
    "approach_note": "Fill the MO diagram once for $\\mathrm{O_2}$ and then add or remove electrons from the $\\pi^*$ level. Bond order falls as you add electrons, so bond length rises; the unpaired count is whatever the $\\pi^*$ pair of orbitals holds — $2,1,1,0$ for $\\mathrm{O_2},\\mathrm{O_2^+},\\mathrm{O_2^-},\\mathrm{O_2^{2-}}$. Note the two middle species **tie**, which is what order-based statements usually get wrong.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "recognising-a-molecular-orbital-picture",
    "name": "Recognising a molecular orbital from its picture",
    "approach_note": "Decide two things from the drawing. First the **type**: lobes overlapping head-on along the internuclear axis are $\\sigma$, lobes overlapping sideways above and below it are $\\pi$. Then the **phase**: shading that matches across the two atoms is bonding, shading that is reversed (a node between the nuclei) is antibonding.",
    "count": 1
+  },
+  {
+   "id": "conditions-for-linear-combination-of-atomic-orbitals",
+   "name": "The conditions atomic orbitals must meet to combine",
+   "approach_note": "Three requirements, and the distractors invert each in turn: comparable **energy**, appreciable (that is, **maximum**, never minimum) **overlap**, and the **same symmetry** about the internuclear axis. The symmetry condition is the one with teeth — it is why a $2p_{z}$ and a $2p_{x}$ on neighbouring atoms give zero net overlap, the bonding and antibonding lobes cancelling exactly.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q53",
@@ -105,6 +113,72 @@
     "<svg viewBox=\"0 0 170 180\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><circle cx=\"112\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><path d=\"M 60 90 C 32 78 30 34 60 28 C 90 34 88 78 60 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 60 90 C 32 102 30 146 60 152 C 90 146 88 102 60 90 Z\"/><path d=\"M 112 90 C 84 78 82 34 112 28 C 142 34 140 78 112 90 Z\"/><path d=\"M 112 90 C 84 102 82 146 112 152 C 142 146 140 102 112 90 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/></svg>",
     "<svg viewBox=\"0 0 230 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"72\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><circle cx=\"150\" cy=\"60\" r=\"3\" fill=\"currentColor\"/><path d=\"M 72 60 C 60 32 26 30 14 60 C 26 90 60 88 72 60 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 72 60 C 82 36 104 34 114 60 C 104 86 82 84 72 60 Z\"/><path d=\"M 150 60 C 140 36 118 34 108 60 C 118 86 140 84 150 60 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M 150 60 C 162 32 196 30 208 60 C 196 90 162 88 150 60 Z\"/></svg>"
    ]
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q61",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 61,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.bonding",
+   "chapter_name": "Chemical Bonding & Molecular Structure",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "conditions-for-linear-combination-of-atomic-orbitals",
+   "format": "single",
+   "question": "The linear combination of atomic orbitals to form molecular orbitals takes place only when the combining atomic orbitals\n\nA. have the same energy\n\nB. have the minimum overlap\n\nC. have same symmetry about the molecular axis\n\nD. have different symmetry about the molecular axis\n\nChoose the **most appropriate** from the options given below:",
+   "options": [
+    "A, B, C only",
+    "B, C, D only",
+    "A and C only",
+    "B and D only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A and C only"
+   },
+   "answer_source": "official",
+   "solution": "**There are three conditions for effective LCAO, and the question tests each.**\n\n**A — same (or comparable) energy. TRUE.** Orbitals of widely different energy mix only weakly; the resulting molecular orbitals look almost like the original atomic ones and little bonding is gained. This is why the $1s$ of hydrogen combines with the $2p$ of fluorine in HF rather than with fluorine's much lower-lying $1s$.\n\n**B — minimum overlap. FALSE,** and the exact reverse of the truth. The energy lowering on forming a bonding orbital grows with the overlap integral, so orbitals must overlap **appreciably** — the requirement is maximum, not minimum, overlap. This is the single word the question turns on.\n\n**C — same symmetry about the molecular axis. TRUE.** The orbitals must have matching symmetry with respect to the internuclear axis, or the overlap cancels.\n\n**D — different symmetry. FALSE,** being the negation of C.\n\n**Answer: A and C only — option (3).**\n\n**Why the symmetry condition has real teeth.** Take the internuclear axis as $z$ and consider a $2p_{z}$ orbital on one atom alongside a $2p_{x}$ on the other. The $2p_{x}$ has one lobe above the axis and one below, of opposite sign. Whatever constructive overlap the upper lobe makes with the $2p_{z}$, the lower lobe makes an exactly equal destructive overlap. The net overlap integral is **zero**, and no molecular orbital forms, no matter how close the atoms are or how well matched their energies. Only orbital pairs of the same symmetry — $s$ with $s$, $s$ with $p_{z}$, $p_{z}$ with $p_{z}$ ($\\sigma$ type), or $p_{x}$ with $p_{x}$ ($\\pi$ type) — survive.\n\n**Noticing the structure of the options.** B and D are both false, so any option containing either can be eliminated at once, removing (1), (2) and (4) and leaving (3). Checking A and C then merely confirms the answer. Scanning for the clearly false statements first is usually faster than verifying the true ones.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q64",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.bonding",
+   "chapter_name": "Chemical Bonding & Molecular Structure",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "bond-order-and-unpaired-electrons-of-o2-species",
+   "format": "single",
+   "question": "Consider the ions/molecule $\\text{O}_2^{+}$, $\\text{O}_2$, $\\text{O}_2^{-}$, $\\text{O}_2^{2-}$. For increasing bond order the correct option is:",
+   "options": [
+    "$\\text{O}_2^{2-}<\\text{O}_2^{-}<\\text{O}_2<\\text{O}_2^{+}$",
+    "$\\text{O}_2^{-}<\\text{O}_2^{2-}<\\text{O}_2<\\text{O}_2^{+}$",
+    "$\\text{O}_2^{-}<\\text{O}_2^{2-}<\\text{O}_2^{+}<\\text{O}_2$",
+    "$\\text{O}_2^{-}<\\text{O}_2^{+}<\\text{O}_2^{2-}<\\text{O}_2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\text{O}_2^{2-}<\\text{O}_2^{-}<\\text{O}_2<\\text{O}_2^{+}$"
+   },
+   "answer_source": "official",
+   "solution": "**Start from neutral $\\text{O}_2$.** With 16 electrons, its molecular-orbital configuration is\n\n$$\\sigma_{1s}^{2}\\,\\sigma^{*2}_{1s}\\,\\sigma_{2s}^{2}\\,\\sigma^{*2}_{2s}\\,\\sigma_{2p_z}^{2}\\,\\pi_{2p_x}^{2}\\pi_{2p_y}^{2}\\,\\pi^{*1}_{2p_x}\\pi^{*1}_{2p_y},$$\n\ngiving bond order $\\tfrac12(10-6)=2$, with two unpaired electrons in the $\\pi^{*}$ orbitals — the famous paramagnetism of oxygen.\n\n**Now the key observation.** The frontier orbitals of $\\text{O}_2$ are **antibonding** ($\\pi^{*}$), and they are only half filled. So:\n\n- **Removing** an electron takes it out of an antibonding orbital, which *raises* the bond order;\n- **Adding** electrons fills antibonding orbitals, which *lowers* it.\n\nEach electron changes the bond order by exactly $\\tfrac12$.\n\n**Tabulate.**\n\n| species | electrons | antibonding $\\pi^{*}$ electrons | bond order |\n| --- | ---: | ---: | ---: |\n| $\\text{O}_2^{+}$ | 15 | 1 | $\\tfrac12(10-5)=2.5$ |\n| $\\text{O}_2$ | 16 | 2 | $\\tfrac12(10-6)=2.0$ |\n| $\\text{O}_2^{-}$ | 17 | 3 | $\\tfrac12(10-7)=1.5$ |\n| $\\text{O}_2^{2-}$ | 18 | 4 | $\\tfrac12(10-8)=1.0$ |\n\n**Order them increasingly.**\n\n$$\\text{O}_2^{2-}\\ (1.0)<\\text{O}_2^{-}\\ (1.5)<\\text{O}_2\\ (2.0)<\\text{O}_2^{+}\\ (2.5).$$\n\n**Answer: $\\text{O}_2^{2-}<\\text{O}_2^{-}<\\text{O}_2<\\text{O}_2^{+}$ — option A.**\n\n**The one-line version.** Because every added electron goes into a $\\pi^{*}$ orbital, bond order simply decreases as charge becomes more negative. So the increasing order of bond order is just the decreasing order of charge: $2-$, $1-$, $0$, $1+$. No table needed once that is seen.\n\n**A check against reality.** The bond lengths follow the bond orders exactly in the opposite direction: $\\text{O}_2^{+}$ 112 pm, $\\text{O}_2$ 121 pm, $\\text{O}_2^{-}$ (superoxide) 128 pm, $\\text{O}_2^{2-}$ (peroxide) 149 pm. A higher bond order means a shorter, stronger bond.\n\n**Magnetism, often asked alongside.** $\\text{O}_2^{+}$ and $\\text{O}_2^{-}$ have one unpaired electron each and $\\text{O}_2$ has two — all paramagnetic — while $\\text{O}_2^{2-}$ has both $\\pi^{*}$ orbitals filled and is diamagnetic.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
   }
  ]
 }

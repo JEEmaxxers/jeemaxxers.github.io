@@ -2009,22 +2009,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.bonding",
    "chapter_name": "Chemical Bonding & Molecular Structure",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.bonding.molecular-orbital-theory",
+   "pattern_id": "bond-order-and-unpaired-electrons-of-o2-species",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Consider the ions/molecule $\\text{O}_2^{+}$, $\\text{O}_2$, $\\text{O}_2^{-}$, $\\text{O}_2^{2-}$. For increasing bond order the correct option is:",
+   "options": [
+    "$\\text{O}_2^{2-}<\\text{O}_2^{-}<\\text{O}_2<\\text{O}_2^{+}$",
+    "$\\text{O}_2^{-}<\\text{O}_2^{2-}<\\text{O}_2<\\text{O}_2^{+}$",
+    "$\\text{O}_2^{-}<\\text{O}_2^{2-}<\\text{O}_2^{+}<\\text{O}_2$",
+    "$\\text{O}_2^{-}<\\text{O}_2^{+}<\\text{O}_2^{2-}<\\text{O}_2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\text{O}_2^{2-}<\\text{O}_2^{-}<\\text{O}_2<\\text{O}_2^{+}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Start from neutral $\\text{O}_2$.** With 16 electrons, its molecular-orbital configuration is\n\n$$\\sigma_{1s}^{2}\\,\\sigma^{*2}_{1s}\\,\\sigma_{2s}^{2}\\,\\sigma^{*2}_{2s}\\,\\sigma_{2p_z}^{2}\\,\\pi_{2p_x}^{2}\\pi_{2p_y}^{2}\\,\\pi^{*1}_{2p_x}\\pi^{*1}_{2p_y},$$\n\ngiving bond order $\\tfrac12(10-6)=2$, with two unpaired electrons in the $\\pi^{*}$ orbitals — the famous paramagnetism of oxygen.\n\n**Now the key observation.** The frontier orbitals of $\\text{O}_2$ are **antibonding** ($\\pi^{*}$), and they are only half filled. So:\n\n- **Removing** an electron takes it out of an antibonding orbital, which *raises* the bond order;\n- **Adding** electrons fills antibonding orbitals, which *lowers* it.\n\nEach electron changes the bond order by exactly $\\tfrac12$.\n\n**Tabulate.**\n\n| species | electrons | antibonding $\\pi^{*}$ electrons | bond order |\n| --- | ---: | ---: | ---: |\n| $\\text{O}_2^{+}$ | 15 | 1 | $\\tfrac12(10-5)=2.5$ |\n| $\\text{O}_2$ | 16 | 2 | $\\tfrac12(10-6)=2.0$ |\n| $\\text{O}_2^{-}$ | 17 | 3 | $\\tfrac12(10-7)=1.5$ |\n| $\\text{O}_2^{2-}$ | 18 | 4 | $\\tfrac12(10-8)=1.0$ |\n\n**Order them increasingly.**\n\n$$\\text{O}_2^{2-}\\ (1.0)<\\text{O}_2^{-}\\ (1.5)<\\text{O}_2\\ (2.0)<\\text{O}_2^{+}\\ (2.5).$$\n\n**Answer: $\\text{O}_2^{2-}<\\text{O}_2^{-}<\\text{O}_2<\\text{O}_2^{+}$ — option A.**\n\n**The one-line version.** Because every added electron goes into a $\\pi^{*}$ orbital, bond order simply decreases as charge becomes more negative. So the increasing order of bond order is just the decreasing order of charge: $2-$, $1-$, $0$, $1+$. No table needed once that is seen.\n\n**A check against reality.** The bond lengths follow the bond orders exactly in the opposite direction: $\\text{O}_2^{+}$ 112 pm, $\\text{O}_2$ 121 pm, $\\text{O}_2^{-}$ (superoxide) 128 pm, $\\text{O}_2^{2-}$ (peroxide) 149 pm. A higher bond order means a shorter, stronger bond.\n\n**Magnetism, often asked alongside.** $\\text{O}_2^{+}$ and $\\text{O}_2^{-}$ have one unpaired electron each and $\\text{O}_2$ has two — all paramagnetic — while $\\text{O}_2^{2-}$ has both $\\pi^{*}$ orbitals filled and is diamagnetic.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q65",
