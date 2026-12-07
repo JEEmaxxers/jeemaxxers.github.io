@@ -24,15 +24,29 @@
    "name": "Sum a determinant by summing one column",
    "approach_note": "Recognise it when only one row or column depends on the summation index. A determinant is linear in each column separately, so the sum of the determinants is the determinant with that column replaced by the column of sums — the standard results for the sums of n, n squared and n cubed then finish it.",
    "count": 1
+  },
+  {
+   "id": "row-differences-collapse-a-determinant",
+   "name": "Subtract neighbouring rows to collapse a determinant",
+   "approach_note": "When the rows of a determinant are consecutive members of one pattern — $a+1$, $a+2$, $a+3$ — replace $R_2$ by $R_2-R_1$ and $R_3$ by $R_3-R_2$. A column of constants becomes a column of zeros and the quadratic entries drop to linear ones, usually leaving a $2\\times2$ determinant whose value is a pure number with no $a$ in it at all.",
+   "count": 1
+  },
+  {
+   "id": "differentiate-a-determinant-row-by-row",
+   "name": "Differentiating a determinant one row at a time",
+   "approach_note": "$\\dfrac{d}{dx}\\det$ is **not** the determinant of the derivatives. Instead it is a sum of $n$ determinants, the $k$-th having row $k$ differentiated and every other row left alone. Substitute $x=0$ only after writing those $n$ determinants down; usually most of them have a zero row or two equal rows and vanish.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q06",
@@ -99,6 +113,72 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q03",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "differentiate-a-determinant-row-by-row",
+   "format": "single",
+   "question": "If $f(x) = \\begin{vmatrix} x^3 & 2x^2+1 & 1+3x \\\\ 3x^2+2 & 2x & x^3+6 \\\\ x^3-x & 4 & x^2-2 \\end{vmatrix}$ for all $x \\in \\mathbb{R}$, then $2f(0) + f'(0)$ is equal to",
+   "options": [
+    "$24$",
+    "$18$",
+    "$42$",
+    "$48$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$42$"
+   },
+   "answer_source": "official",
+   "solution": "**First, $f(0)$.**\n\nPut $x = 0$ in every entry:\n\n$$f(0) = \\begin{vmatrix} 0 & 1 & 1 \\\\ 2 & 0 & 6 \\\\ 0 & 4 & -2 \\end{vmatrix} = 0(0\\cdot(-2) - 24) - 1(-4 - 0) + 1(8 - 0) = 4 + 8 = 12.$$\n\n**Now $f'(0)$ — differentiate one row at a time.**\n\nThe derivative of a $3\\times3$ determinant is the **sum of three** determinants, each with exactly one row replaced by its derivative:\n\n$$f'(x) = \\begin{vmatrix} R_1' \\\\ R_2 \\\\ R_3\\end{vmatrix} + \\begin{vmatrix} R_1 \\\\ R_2' \\\\ R_3\\end{vmatrix} + \\begin{vmatrix} R_1 \\\\ R_2 \\\\ R_3'\\end{vmatrix}.$$\n\nAt $x = 0$ the rows and their derivatives are\n\n| | row at $x=0$ | derivative at $x=0$ |\n| --- | --- | --- |\n| $R_1 = (x^3,\\;2x^2+1,\\;1+3x)$ | $(0,1,1)$ | $(3x^2,4x,3) \\to (0,0,3)$ |\n| $R_2 = (3x^2+2,\\;2x,\\;x^3+6)$ | $(2,0,6)$ | $(6x,2,3x^2) \\to (0,2,0)$ |\n| $R_3 = (x^3-x,\\;4,\\;x^2-2)$ | $(0,4,-2)$ | $(3x^2-1,0,2x) \\to (-1,0,0)$ |\n\nNow the three determinants:\n\n$$D_1 = \\begin{vmatrix} 0 & 0 & 3 \\\\ 2 & 0 & 6 \\\\ 0 & 4 & -2\\end{vmatrix} = 3\\begin{vmatrix} 2 & 0 \\\\ 0 & 4\\end{vmatrix} = 24,$$\n\n$$D_2 = \\begin{vmatrix} 0 & 1 & 1 \\\\ 0 & 2 & 0 \\\\ 0 & 4 & -2\\end{vmatrix} = 0 \\quad\\text{(first column is all zeros)},$$\n\n$$D_3 = \\begin{vmatrix} 0 & 1 & 1 \\\\ 2 & 0 & 6 \\\\ -1 & 0 & 0\\end{vmatrix} = (-1)\\begin{vmatrix} 1 & 1 \\\\ 0 & 6\\end{vmatrix} = -6.$$\n\nSo $f'(0) = 24 + 0 - 6 = 18$.\n\n**Combine.**\n\n$$2f(0) + f'(0) = 2(12) + 18 = \\boxed{42},$$\n\noption (3).\n\n*The mistake this question is designed to catch:* expanding the determinant into a polynomial in $x$ first. The entries go up to $x^3$, so the expansion is a degree-9 polynomial — a page of algebra for two numbers. Row-by-row differentiation needs only the rows at $x=0$, and two of the three determinants nearly collapse.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q64",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 64,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "row-differences-collapse-a-determinant",
+   "format": "single",
+   "question": "The value of $\\begin{vmatrix} (a+1)(a+2) & a+2 & 1 \\\\ (a+2)(a+3) & a+3 & 1 \\\\ (a+3)(a+4) & a+4 & 1 \\end{vmatrix}$ is :",
+   "options": [
+    "$(a+1)(a+2)(a+3)$",
+    "$(a+2)(a+3)(a+4)$",
+    "$-2$",
+    "$0$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-2$"
+   },
+   "answer_source": "official",
+   "solution": "**Take differences of neighbouring rows.**\n\nThe three rows run through consecutive values, so $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_2$ cost nothing and remove a great deal.\n\nFirst column:\n\n$$(a+2)(a+3) - (a+1)(a+2) = (a+2)\\big[(a+3)-(a+1)\\big] = 2(a+2),$$\n$$(a+3)(a+4) - (a+2)(a+3) = (a+3)\\big[(a+4)-(a+2)\\big] = 2(a+3).$$\n\nSecond column: $(a+3)-(a+2) = 1$ and $(a+4)-(a+3) = 1$.\n\nThird column: $1-1 = 0$ twice.\n\nSo the determinant equals\n\n$$\\begin{vmatrix} (a+1)(a+2) & a+2 & 1 \\\\ 2(a+2) & 1 & 0 \\\\ 2(a+3) & 1 & 0 \\end{vmatrix}.$$\n\n**Expand along the third column.**\n\nOnly the top entry survives, with cofactor sign $(-1)^{1+3} = +$:\n\n$$= 1\\cdot\\begin{vmatrix} 2(a+2) & 1 \\\\ 2(a+3) & 1\\end{vmatrix} = 2(a+2) - 2(a+3) = -2.$$\n\nSo the value is $-2$, option (3) — a constant, with $a$ gone entirely.\n\n**Sanity check with a number.** Put $a = 0$:\n\n$$\\begin{vmatrix} 2 & 2 & 1 \\\\ 6 & 3 & 1 \\\\ 12 & 4 & 1\\end{vmatrix} = 2(3-4) - 2(6-12) + (24-36) = -2 + 12 - 12 = -2. \\checkmark$$\n\n*Why the answer cannot depend on $a$:* every entry is at most quadratic in $a$, and the two row subtractions drop the degree by one each time. Options (1) and (2) are cubic, so a single substitution like $a=0$ rules them both out before any work is done.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop the OCR has left stray list numbering (\"13.\", \"14.\", \"15.\") in front of options (1), (2) and (3)."
   }
  ]
 }

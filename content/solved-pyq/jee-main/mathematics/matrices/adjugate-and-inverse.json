@@ -17,7 +17,7 @@
    "id": "adjugate-towers",
    "name": "Collapse a tower of adj with the standard identities",
    "approach_note": "Nested adjugates are never multiplied out. Three identities flatten them for an n x n matrix: adj(A) = det(A) A^(-1), adj(adj A) = det(A)^(n-2) A, and det(adj A) = det(A)^(n-1). Apply them from the inside out and what is left is a scalar times A.",
-   "count": 2
+   "count": 4
   },
   {
    "id": "build-the-adjugate-then-take-a-determinant",
@@ -27,13 +27,15 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q06",
@@ -125,6 +127,72 @@
    },
    "answer_source": "official",
    "solution": "**Build the adjugate.** It is the transpose of the cofactor matrix:\n\n$$C_{11}=15,\\quad C_{12}=-10,\\quad C_{13}=8,$$\n$$C_{21}=-(5-8)=3,\\quad C_{22}=5\\alpha,\\quad C_{23}=-4\\alpha,$$\n$$C_{31}=(0-6)=-6,\\quad C_{32}=-(0-4)=4,\\quad C_{33}=3\\alpha-2.$$\n\nTransposing,\n\n$$\\operatorname{adj}A=\\begin{pmatrix}15&3&-6\\\\-10&5\\alpha&4\\\\8&-4\\alpha&3\\alpha-2\\end{pmatrix}.$$\n\n**Add the given matrix.** Notice what it is designed to do — it cancels the $\\alpha$ terms in the second column:\n\n$$B=\\begin{pmatrix}16&3&-6\\\\-10&0&4\\\\8&0&\\alpha-2\\end{pmatrix}.$$\n\n**Expand along the emptied column.** Only the entry $3$ survives in column 2:\n\n$$\\det B=-3\\begin{vmatrix}-10&4\\\\8&\\alpha-2\\end{vmatrix}=-3\\big(-10(\\alpha-2)-32\\big)=-3(-10\\alpha-12)=30\\alpha+36.$$\n\nSetting $30\\alpha+36=66$ gives $\\alpha=1$.\n\n**Finish.** Now\n\n$$\\det A=\\alpha(15-0)-1(10-0)+2(8-0)=15\\alpha+6=21,$$\n\nand for a $3\\times3$ matrix $\\det(\\operatorname{adj}A)=(\\det A)^{2}=21^2=441$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q04",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "adjugate-towers",
+   "format": "single",
+   "question": "Let $A = \\begin{bmatrix} 2 & 2+p & 2+p+q \\\\ 4 & 6+2p & 8+3p+2q \\\\ 6 & 12+3p & 20+6p+3q \\end{bmatrix}$. If $\\det\\left(\\mathrm{adj}\\left(\\mathrm{adj}\\,(3A)\\right)\\right) = 2^m \\cdot 3^n$, $m, n \\in \\mathbb{N}$, then $m + n$ is equal to",
+   "options": [
+    "$20$",
+    "$22$",
+    "$24$",
+    "$26$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$24$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — strip $p$ and $q$ out of the determinant.**\n\nColumn operations are the quickest route. Take $C_3 \\to C_3 - C_2$ and then $C_2 \\to C_2 - C_1$:\n\n$$|A| = \\begin{vmatrix} 2 & p & q \\\\ 4 & 2+2p & 2+p+2q \\\\ 6 & 6+3p & 8+3p+3q \\end{vmatrix}.$$\n\nNow $R_2 \\to R_2 - 2R_1$ and $R_3 \\to R_3 - 3R_1$ wipe out $p$ and $q$ completely:\n\n$$|A| = \\begin{vmatrix} 2 & p & q \\\\ 0 & 2 & 2+p \\\\ 0 & 6 & 8+3p \\end{vmatrix} = 2\\begin{vmatrix} 2 & 2+p \\\\ 6 & 8+3p\\end{vmatrix} = 2\\big[2(8+3p) - 6(2+p)\\big].$$\n\n$$= 2\\big[16 + 6p - 12 - 6p\\big] = 2\\cdot 4 = 8.$$\n\nSo $|A| = 8$ whatever $p$ and $q$ are — the parameters are decoration.\n\n**Step 2 — scale by 3.**\n\n$A$ is $3\\times3$, so\n\n$$|3A| = 3^3|A| = 27 \\times 8 = 216 = 2^3\\cdot 3^3.$$\n\n**Step 3 — two adjugates.**\n\nFor an $n\\times n$ matrix, $|\\mathrm{adj}\\,M| = |M|^{n-1}$, which for $n = 3$ is $|M|^2$. Applying it twice squares twice:\n\n$$\\left|\\mathrm{adj}\\big(\\mathrm{adj}\\,(3A)\\big)\\right| = \\left(|3A|^2\\right)^2 = |3A|^4 = \\left(2^3\\cdot 3^3\\right)^4 = 2^{12}\\cdot 3^{12}.$$\n\n**Step 4 — read off $m$ and $n$.**\n\n$$m = 12, \\quad n = 12, \\quad m + n = \\boxed{24},$$\n\noption (3).\n\n*The general rule worth storing:* $\\left|\\mathrm{adj}^k(M)\\right| = |M|^{(n-1)^k}$. For $n = 3$ that is $|M|^{2^k}$ — the exponent doubles with each adjugate, so a third adjugate would give $|3A|^8$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q03",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "adjugate-towers",
+   "format": "single",
+   "question": "Let A be a $3 \\times 3$ invertible matrix. If $|\\mathrm{adj}\\,(24A)| = |\\mathrm{adj}\\,(3\\,\\mathrm{adj}\\,(2A))|$, then $|A|^2$ is equal to :",
+   "options": [
+    "$6^6$",
+    "$2^{12}$",
+    "$2^6$",
+    "$1$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$2^6$"
+   },
+   "answer_source": "official",
+   "solution": "**The two facts needed.**\n\nFor an $n \\times n$ matrix $M$ and a scalar $k$:\n\n$$|kM| = k^n|M|, \\qquad |\\mathrm{adj}\\,M| = |M|^{\\,n-1}.$$\n\nHere $n = 3$, so $|kM| = k^3|M|$ and $|\\mathrm{adj}\\,M| = |M|^2$. Write $|A| = d$.\n\n**Left side.**\n\n$$|24A| = 24^3 d \\quad\\Longrightarrow\\quad |\\mathrm{adj}\\,(24A)| = \\left(24^3 d\\right)^2 = 24^6 d^2.$$\n\n**Right side — work outwards from the middle.**\n\n$$|2A| = 2^3 d = 8d, \\qquad |\\mathrm{adj}\\,(2A)| = (8d)^2 = 64d^2.$$\n\nNow $\\mathrm{adj}\\,(2A)$ is itself a $3\\times3$ matrix, so multiplying it by 3 multiplies its determinant by $3^3$:\n\n$$\\left|3\\,\\mathrm{adj}\\,(2A)\\right| = 27 \\times 64 d^2 = 1728\\,d^2,$$\n\nand taking the adjugate of **that** squares it again:\n\n$$\\left|\\mathrm{adj}\\big(3\\,\\mathrm{adj}\\,(2A)\\big)\\right| = \\left(1728\\,d^2\\right)^2 = 1728^2 d^4.$$\n\n**Equate and solve.**\n\n$$24^6 d^2 = 1728^2 d^4.$$\n\nSince $24^6 = \\left(24^3\\right)^2 = 13824^2$ and $A$ is invertible so $d \\neq 0$,\n\n$$d^2 = \\left(\\frac{13824}{1728}\\right)^2 = 8^2 = 64 = 2^6.$$\n\nSo $|A|^2 = 2^6$, option (C).\n\n*The step people skip:* the scalar 3 sits in front of a $3\\times3$ matrix, so it contributes $3^3 = 27$, not 3. Treating it as a plain factor of 3 gives $d^2 = 8\\cdot 27 \\cdot$ something and lands on one of the other options.",
    "svg": null,
    "status": "published",
    "notes": ""

@@ -109,22 +109,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.adjugate-and-inverse",
+   "pattern_id": "adjugate-towers",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $A = \\begin{bmatrix} 2 & 2+p & 2+p+q \\\\ 4 & 6+2p & 8+3p+2q \\\\ 6 & 12+3p & 20+6p+3q \\end{bmatrix}$. If $\\det\\left(\\mathrm{adj}\\left(\\mathrm{adj}\\,(3A)\\right)\\right) = 2^m \\cdot 3^n$, $m, n \\in \\mathbb{N}$, then $m + n$ is equal to",
+   "options": [
+    "$20$",
+    "$22$",
+    "$24$",
+    "$26$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$24$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — strip $p$ and $q$ out of the determinant.**\n\nColumn operations are the quickest route. Take $C_3 \\to C_3 - C_2$ and then $C_2 \\to C_2 - C_1$:\n\n$$|A| = \\begin{vmatrix} 2 & p & q \\\\ 4 & 2+2p & 2+p+2q \\\\ 6 & 6+3p & 8+3p+3q \\end{vmatrix}.$$\n\nNow $R_2 \\to R_2 - 2R_1$ and $R_3 \\to R_3 - 3R_1$ wipe out $p$ and $q$ completely:\n\n$$|A| = \\begin{vmatrix} 2 & p & q \\\\ 0 & 2 & 2+p \\\\ 0 & 6 & 8+3p \\end{vmatrix} = 2\\begin{vmatrix} 2 & 2+p \\\\ 6 & 8+3p\\end{vmatrix} = 2\\big[2(8+3p) - 6(2+p)\\big].$$\n\n$$= 2\\big[16 + 6p - 12 - 6p\\big] = 2\\cdot 4 = 8.$$\n\nSo $|A| = 8$ whatever $p$ and $q$ are — the parameters are decoration.\n\n**Step 2 — scale by 3.**\n\n$A$ is $3\\times3$, so\n\n$$|3A| = 3^3|A| = 27 \\times 8 = 216 = 2^3\\cdot 3^3.$$\n\n**Step 3 — two adjugates.**\n\nFor an $n\\times n$ matrix, $|\\mathrm{adj}\\,M| = |M|^{n-1}$, which for $n = 3$ is $|M|^2$. Applying it twice squares twice:\n\n$$\\left|\\mathrm{adj}\\big(\\mathrm{adj}\\,(3A)\\big)\\right| = \\left(|3A|^2\\right)^2 = |3A|^4 = \\left(2^3\\cdot 3^3\\right)^4 = 2^{12}\\cdot 3^{12}.$$\n\n**Step 4 — read off $m$ and $n$.**\n\n$$m = 12, \\quad n = 12, \\quad m + n = \\boxed{24},$$\n\noption (3).\n\n*The general rule worth storing:* $\\left|\\mathrm{adj}^k(M)\\right| = |M|^{(n-1)^k}$. For $n = 3$ that is $|M|^{2^k}$ — the exponent doubles with each adjugate, so a third adjugate would give $|3A|^8$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q05",

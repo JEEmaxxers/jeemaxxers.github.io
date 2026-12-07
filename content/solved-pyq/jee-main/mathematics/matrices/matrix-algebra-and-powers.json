@@ -30,16 +30,23 @@
    "name": "Split A as I + N and expand the power binomially",
    "approach_note": "A triangular matrix with ones on the diagonal, raised to a large power, always means this. Write A = I + N; the powers of N run out quickly (N^3 = O for a 3x3), so the binomial expansion has only three terms however large the exponent is.",
    "count": 1
+  },
+  {
+   "id": "count-matrices-from-a-trace-condition",
+   "name": "Counting matrices that satisfy a trace condition",
+   "approach_note": "Write the general matrix of the stated type with letters — a symmetric $2\\times2$ is $\\begin{pmatrix} a & b \\\\ b & c\\end{pmatrix}$ — compute the required quantity in those letters, and the condition becomes a single Diophantine equation. Then count integer solutions by fixing the variable with the largest coefficient first, since it has the fewest cases.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q04",
@@ -164,6 +171,39 @@
    },
    "answer_source": "official",
    "solution": "**Split off the identity.** Write $A=I+N$ with\n\n$$N=A-I=\\begin{pmatrix}0&0&0\\\\3&0&0\\\\9&3&0\\end{pmatrix}.$$\n\n**The powers of $N$ run out.** Multiplying,\n\n$$N^2=\\begin{pmatrix}0&0&0\\\\0&0&0\\\\9&0&0\\end{pmatrix},\\qquad N^3=O.$$\n\n**Expand binomially.** Since $I$ commutes with everything, the binomial theorem applies and stops after three terms:\n\n$$A^{99}=(I+N)^{99}=I+99N+\\binom{99}{2}N^2=I+99N+4851N^2.$$\n\nTherefore\n\n$$B=A^{99}-I=99N+4851N^2.$$\n\n**Read off the entries.** $N^2$ contributes only to position $(3,1)$:\n\n$$b_{31}=99(9)+4851(9)=9(99+4851)=9(4950)=44550,$$\n\nwhile\n\n$$b_{21}=99(3)=297,\\qquad b_{32}=99(3)=297.$$\n\n**Finish.**\n\n$$\\frac{b_{31}-b_{21}}{b_{32}}=\\frac{44550-297}{297}=\\frac{44253}{297}=149.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q73",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 73,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "count-matrices-from-a-trace-condition",
+   "format": "single",
+   "question": "Let A be a symmetric matrix of order 2 with integer entries. If the sum of the diagonal elements of $A^2$ is 1, then the possible number of such matrices is :",
+   "options": [
+    "$1$",
+    "$4$",
+    "$6$",
+    "$12$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**Write the general matrix.**\n\nA symmetric $2\\times2$ matrix with integer entries is\n\n$$A = \\begin{pmatrix} a & b \\\\ b & c \\end{pmatrix}, \\qquad a,b,c \\in \\mathbb{Z}.$$\n\n**Compute the diagonal of $A^2$.**\n\n$$A^2 = \\begin{pmatrix} a & b \\\\ b & c\\end{pmatrix}\\begin{pmatrix} a & b \\\\ b & c\\end{pmatrix} = \\begin{pmatrix} a^2+b^2 & ab+bc \\\\ ab+bc & b^2+c^2 \\end{pmatrix}.$$\n\nSo the sum of the diagonal entries is\n\n$$\\operatorname{tr}(A^2) = a^2 + 2b^2 + c^2 = 1.$$\n\n**Count the integer solutions.**\n\nEvery term is a non-negative integer, and $b$ carries the largest coefficient, so fix $b$ first:\n\n- If $|b| \\ge 1$ then $2b^2 \\ge 2 > 1$, impossible. So $b = 0$.\n- That leaves $a^2 + c^2 = 1$, whose integer solutions are $(a,c) = (1,0),\\,(-1,0),\\,(0,1),\\,(0,-1)$.\n\n**Four matrices**, namely\n\n$$\\begin{pmatrix} 1 & 0 \\\\ 0 & 0\\end{pmatrix},\\quad \\begin{pmatrix} -1 & 0 \\\\ 0 & 0\\end{pmatrix},\\quad \\begin{pmatrix} 0 & 0 \\\\ 0 & 1\\end{pmatrix},\\quad \\begin{pmatrix} 0 & 0 \\\\ 0 & -1\\end{pmatrix},$$\n\nso the answer is option (2).\n\n*Two things that cost marks here:* the off-diagonal entry appears **twice** in the trace of $A^2$, giving $2b^2$ and not $b^2$ — that factor of 2 is the whole reason $b$ must be zero. And \"integer entries\" means negatives count, so each of $a^2 = 1$ and $c^2 = 1$ contributes two matrices, not one.",
    "svg": null,
    "status": "published",
    "notes": ""

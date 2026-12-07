@@ -80,22 +80,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "differentiate-a-determinant-row-by-row",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $f(x) = \\begin{vmatrix} x^3 & 2x^2+1 & 1+3x \\\\ 3x^2+2 & 2x & x^3+6 \\\\ x^3-x & 4 & x^2-2 \\end{vmatrix}$ for all $x \\in \\mathbb{R}$, then $2f(0) + f'(0)$ is equal to",
+   "options": [
+    "$24$",
+    "$18$",
+    "$42$",
+    "$48$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$42$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**First, $f(0)$.**\n\nPut $x = 0$ in every entry:\n\n$$f(0) = \\begin{vmatrix} 0 & 1 & 1 \\\\ 2 & 0 & 6 \\\\ 0 & 4 & -2 \\end{vmatrix} = 0(0\\cdot(-2) - 24) - 1(-4 - 0) + 1(8 - 0) = 4 + 8 = 12.$$\n\n**Now $f'(0)$ — differentiate one row at a time.**\n\nThe derivative of a $3\\times3$ determinant is the **sum of three** determinants, each with exactly one row replaced by its derivative:\n\n$$f'(x) = \\begin{vmatrix} R_1' \\\\ R_2 \\\\ R_3\\end{vmatrix} + \\begin{vmatrix} R_1 \\\\ R_2' \\\\ R_3\\end{vmatrix} + \\begin{vmatrix} R_1 \\\\ R_2 \\\\ R_3'\\end{vmatrix}.$$\n\nAt $x = 0$ the rows and their derivatives are\n\n| | row at $x=0$ | derivative at $x=0$ |\n| --- | --- | --- |\n| $R_1 = (x^3,\\;2x^2+1,\\;1+3x)$ | $(0,1,1)$ | $(3x^2,4x,3) \\to (0,0,3)$ |\n| $R_2 = (3x^2+2,\\;2x,\\;x^3+6)$ | $(2,0,6)$ | $(6x,2,3x^2) \\to (0,2,0)$ |\n| $R_3 = (x^3-x,\\;4,\\;x^2-2)$ | $(0,4,-2)$ | $(3x^2-1,0,2x) \\to (-1,0,0)$ |\n\nNow the three determinants:\n\n$$D_1 = \\begin{vmatrix} 0 & 0 & 3 \\\\ 2 & 0 & 6 \\\\ 0 & 4 & -2\\end{vmatrix} = 3\\begin{vmatrix} 2 & 0 \\\\ 0 & 4\\end{vmatrix} = 24,$$\n\n$$D_2 = \\begin{vmatrix} 0 & 1 & 1 \\\\ 0 & 2 & 0 \\\\ 0 & 4 & -2\\end{vmatrix} = 0 \\quad\\text{(first column is all zeros)},$$\n\n$$D_3 = \\begin{vmatrix} 0 & 1 & 1 \\\\ 2 & 0 & 6 \\\\ -1 & 0 & 0\\end{vmatrix} = (-1)\\begin{vmatrix} 1 & 1 \\\\ 0 & 6\\end{vmatrix} = -6.$$\n\nSo $f'(0) = 24 + 0 - 6 = 18$.\n\n**Combine.**\n\n$$2f(0) + f'(0) = 2(12) + 18 = \\boxed{42},$$\n\noption (3).\n\n*The mistake this question is designed to catch:* expanding the determinant into a polynomial in $x$ first. The entries go up to $x^3$, so the expansion is a degree-9 polynomial — a page of algebra for two numbers. Row-by-row differentiation needs only the rows at $x=0$, and two of the three determinants nearly collapse.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q04",
@@ -109,22 +114,27 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "infinite-solutions-need-every-delta-zero",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If the system of linear equations\n\n$$x - 2y + z = -4$$\n$$2x + \\alpha y + 3z = 5$$\n$$3x - y + \\beta z = 3$$\n\nhas infinitely many solutions, then $12\\alpha + 13\\beta$ is equal to",
+   "options": [
+    "$54$",
+    "$58$",
+    "$60$",
+    "$64$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$58$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What \"infinitely many solutions\" requires.**\n\nAll four determinants must vanish:\n\n$$\\Delta = \\Delta_1 = \\Delta_2 = \\Delta_3 = 0.$$\n\nThere are two unknowns, $\\alpha$ and $\\beta$, so rather than starting with $\\Delta$ — which contains both, multiplied together — pick the determinants that contain only one each.\n\n**$\\Delta_2$ gives $\\beta$.** (Replace the second column by the constants.)\n\n$$\\Delta_2 = \\begin{vmatrix} 1 & -4 & 1 \\\\ 2 & 5 & 3 \\\\ 3 & 3 & \\beta \\end{vmatrix} = (5\\beta - 9) + 4(2\\beta - 9) + (6 - 15) = 13\\beta - 54.$$\n\nNo $\\alpha$ appears, because $\\alpha$ lived in the column that was replaced. Setting $\\Delta_2 = 0$:\n\n$$13\\beta = 54.$$\n\n**$\\Delta_3$ gives $\\alpha$.** (Replace the third column by the constants, which removes $\\beta$.)\n\n$$\\Delta_3 = \\begin{vmatrix} 1 & -2 & -4 \\\\ 2 & \\alpha & 5 \\\\ 3 & -1 & 3 \\end{vmatrix} = (3\\alpha + 5) + 2(6 - 15) - 4(-2 - 3\\alpha) = 15\\alpha - 5.$$\n\nSetting $\\Delta_3 = 0$:\n\n$$\\alpha = \\frac{1}{3}, \\qquad\\text{so}\\qquad 12\\alpha = 4.$$\n\n**Check with $\\Delta$.**\n\n$$\\Delta = \\begin{vmatrix} 1 & -2 & 1 \\\\ 2 & \\alpha & 3 \\\\ 3 & -1 & \\beta\\end{vmatrix} = (\\alpha\\beta + 3) + 2(2\\beta - 9) + (-2 - 3\\alpha) = \\alpha\\beta + 4\\beta - 3\\alpha - 17.$$\n\nWith $\\alpha = \\frac13$ and $\\beta = \\frac{54}{13}$:\n\n$$\\frac{1}{3}\\cdot\\frac{54}{13} + 4\\cdot\\frac{54}{13} - 1 - 17 = \\frac{18}{13} + \\frac{216}{13} - 18 = 18 - 18 = 0. \\checkmark$$\n\n**Finish.**\n\n$$12\\alpha + 13\\beta = 4 + 54 = \\boxed{58},$$\n\noption (2).\n\n*Why the question asks for $12\\alpha + 13\\beta$ and not $\\alpha + \\beta$:* the two values are $\\frac13$ and $\\frac{54}{13}$, and those coefficients are chosen to clear exactly those denominators. Seeing $13$ and $12$ in the target expression is a hint about which determinants to compute and that the answers will be fractions.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q05",

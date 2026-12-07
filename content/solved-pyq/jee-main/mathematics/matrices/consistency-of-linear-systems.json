@@ -23,16 +23,24 @@
    "id": "inconsistent-after-det-zero",
    "name": "No solution: the determinant vanishes but the equations clash",
    "approach_note": "*No solution* is a two-part condition, and only the first part is the determinant. Set the determinant to zero to get a relation between the unknowns, then check that the resulting planes really do contradict each other instead of coinciding — if they coincide you have infinitely many solutions, not none.",
+   "count": 2
+  },
+  {
+   "id": "infinite-solutions-need-every-delta-zero",
+   "name": "Infinitely many solutions: every determinant must vanish",
+   "approach_note": "For a $3\\times3$ system, infinitely many solutions require $\\Delta=\\Delta_1=\\Delta_2=\\Delta_3=0$, whereas no solution needs $\\Delta=0$ with at least one $\\Delta_i\\neq0$. When two unknown parameters are involved, do not start with $\\Delta$: pick the $\\Delta_i$ that happens to contain only **one** of them, since it gives that parameter outright, and use $\\Delta=0$ at the end as a check.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q03",
@@ -162,6 +170,72 @@
    },
    "answer_source": "official",
    "solution": "**Look for the combination before reaching for a determinant.** The third equation starts $2x+3y$, and adding the first two equations gives\n\n$$(x+y+z)+(x+2y+5z)=6+10\\ \\Longrightarrow\\ 2x+3y+6z=16.$$\n\nThe $x$ and $y$ coefficients already match the third equation exactly, so the combination is simply $E_1+E_2$.\n\n**Match the rest.** For infinitely many solutions the third equation must *be* that equation, so\n\n$$\\lambda=6,\\qquad \\mu=16.$$\n\n*(Any other $\\mu$ with $\\lambda=6$ would give parallel, contradictory planes and no solution at all.)*\n\n**Finish.** $\\lambda+\\mu=6+16=22$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q04",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "infinite-solutions-need-every-delta-zero",
+   "format": "single",
+   "question": "If the system of linear equations\n\n$$x - 2y + z = -4$$\n$$2x + \\alpha y + 3z = 5$$\n$$3x - y + \\beta z = 3$$\n\nhas infinitely many solutions, then $12\\alpha + 13\\beta$ is equal to",
+   "options": [
+    "$54$",
+    "$58$",
+    "$60$",
+    "$64$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$58$"
+   },
+   "answer_source": "official",
+   "solution": "**What \"infinitely many solutions\" requires.**\n\nAll four determinants must vanish:\n\n$$\\Delta = \\Delta_1 = \\Delta_2 = \\Delta_3 = 0.$$\n\nThere are two unknowns, $\\alpha$ and $\\beta$, so rather than starting with $\\Delta$ — which contains both, multiplied together — pick the determinants that contain only one each.\n\n**$\\Delta_2$ gives $\\beta$.** (Replace the second column by the constants.)\n\n$$\\Delta_2 = \\begin{vmatrix} 1 & -4 & 1 \\\\ 2 & 5 & 3 \\\\ 3 & 3 & \\beta \\end{vmatrix} = (5\\beta - 9) + 4(2\\beta - 9) + (6 - 15) = 13\\beta - 54.$$\n\nNo $\\alpha$ appears, because $\\alpha$ lived in the column that was replaced. Setting $\\Delta_2 = 0$:\n\n$$13\\beta = 54.$$\n\n**$\\Delta_3$ gives $\\alpha$.** (Replace the third column by the constants, which removes $\\beta$.)\n\n$$\\Delta_3 = \\begin{vmatrix} 1 & -2 & -4 \\\\ 2 & \\alpha & 5 \\\\ 3 & -1 & 3 \\end{vmatrix} = (3\\alpha + 5) + 2(6 - 15) - 4(-2 - 3\\alpha) = 15\\alpha - 5.$$\n\nSetting $\\Delta_3 = 0$:\n\n$$\\alpha = \\frac{1}{3}, \\qquad\\text{so}\\qquad 12\\alpha = 4.$$\n\n**Check with $\\Delta$.**\n\n$$\\Delta = \\begin{vmatrix} 1 & -2 & 1 \\\\ 2 & \\alpha & 3 \\\\ 3 & -1 & \\beta\\end{vmatrix} = (\\alpha\\beta + 3) + 2(2\\beta - 9) + (-2 - 3\\alpha) = \\alpha\\beta + 4\\beta - 3\\alpha - 17.$$\n\nWith $\\alpha = \\frac13$ and $\\beta = \\frac{54}{13}$:\n\n$$\\frac{1}{3}\\cdot\\frac{54}{13} + 4\\cdot\\frac{54}{13} - 1 - 17 = \\frac{18}{13} + \\frac{216}{13} - 18 = 18 - 18 = 0. \\checkmark$$\n\n**Finish.**\n\n$$12\\alpha + 13\\beta = 4 + 54 = \\boxed{58},$$\n\noption (2).\n\n*Why the question asks for $12\\alpha + 13\\beta$ and not $\\alpha + \\beta$:* the two values are $\\frac13$ and $\\frac{54}{13}$, and those coefficients are chosen to clear exactly those denominators. Seeing $13$ and $12$ in the target expression is a hint about which determinants to compute and that the answers will be fractions.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q04",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "inconsistent-after-det-zero",
+   "format": "single",
+   "question": "The ordered pair $(a, b)$, for which the system of linear equations\n\n$$3x - 2y + z = b$$\n$$5x - 8y + 9z = 3$$\n$$2x + y + az = -1$$\n\nhas no solution, is :",
+   "options": [
+    "$\\left(3, \\dfrac{1}{3}\\right)$",
+    "$\\left(-3, \\dfrac{1}{3}\\right)$",
+    "$\\left(-3, -\\dfrac{1}{3}\\right)$",
+    "$\\left(3, -\\dfrac{1}{3}\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\left(-3, -\\dfrac{1}{3}\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the determinant must vanish.**\n\nA system with a non-zero coefficient determinant has exactly one solution, so \"no solution\" forces $\\Delta = 0$:\n\n$$\\Delta = \\begin{vmatrix} 3 & -2 & 1 \\\\ 5 & -8 & 9 \\\\ 2 & 1 & a \\end{vmatrix} = 3(-8a - 9) + 2(5a - 18) + (5 + 16).$$\n\n$$\\Delta = -24a - 27 + 10a - 36 + 21 = -14a - 42 = -14(a+3).$$\n\nSo $a = -3$. Both remaining options with $a = -3$ are (B) and (C), and only $b$ is left to decide.\n\n**Step 2 — find the relation between the left sides.**\n\nWith $a = -3$ the three left sides are linearly dependent. Looking for $\\lambda,\\mu$ with\n\n$$\\lambda(3x - 2y + z) + \\mu(2x + y - 3z) = 5x - 8y + 9z$$\n\ngives $3\\lambda + 2\\mu = 5$, $-2\\lambda + \\mu = -8$, $\\lambda - 3\\mu = 9$, and the first two yield $\\lambda = 3$, $\\mu = -2$, which satisfies the third as well. So\n\n$$\\mathrm{E}_2 = 3\\,\\mathrm{E}_1 - 2\\,\\mathrm{E}_3 \\quad\\text{on the left-hand sides.}$$\n\n**Step 3 — make the right sides disagree.**\n\nApplying the same combination to the constants, consistency would need\n\n$$3 = 3b - 2(-1) = 3b + 2 \\quad\\Longrightarrow\\quad b = \\frac{1}{3}.$$\n\nThat value makes the third equation a consequence of the other two — infinitely many solutions, not none. For **no** solution the constants must contradict the relation, so\n\n$$b \\neq \\frac{1}{3},$$\n\nand of the options left that means $b = -\\dfrac{1}{3}$.\n\n**Answer: $(a,b) = \\left(-3, -\\dfrac13\\right)$, option (C).**\n\n*The distinction being tested:* $\\Delta = 0$ alone does not mean \"no solution\" — it means \"not exactly one solution\". Options (B) and (C) share the same $a$ precisely so that you have to separate the inconsistent case from the infinitely-many case.",
    "svg": null,
    "status": "published",
    "notes": ""

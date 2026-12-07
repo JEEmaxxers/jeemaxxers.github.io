@@ -1617,6 +1617,11 @@
    "id": "inconsistent-after-det-zero",
    "name": "No solution: the determinant vanishes but the equations clash",
    "approach_note": "*No solution* is a two-part condition, and only the first part is the determinant. Set the determinant to zero to get a relation between the unknowns, then check that the resulting planes really do contradict each other instead of coinciding — if they coincide you have infinitely many solutions, not none."
+  },
+  {
+   "id": "infinite-solutions-need-every-delta-zero",
+   "name": "Infinitely many solutions: every determinant must vanish",
+   "approach_note": "For a $3\\times3$ system, infinitely many solutions require $\\Delta=\\Delta_1=\\Delta_2=\\Delta_3=0$, whereas no solution needs $\\Delta=0$ with at least one $\\Delta_i\\neq0$. When two unknown parameters are involved, do not start with $\\Delta$: pick the $\\Delta_i$ that happens to contain only **one** of them, since it gives that parameter outright, and use $\\Delta=0$ at the end as a check."
   }
  ],
  "mat.matrices.determinant-properties": [
@@ -1629,6 +1634,16 @@
    "id": "linear-in-one-column",
    "name": "Sum a determinant by summing one column",
    "approach_note": "Recognise it when only one row or column depends on the summation index. A determinant is linear in each column separately, so the sum of the determinants is the determinant with that column replaced by the column of sums — the standard results for the sums of n, n squared and n cubed then finish it."
+  },
+  {
+   "id": "row-differences-collapse-a-determinant",
+   "name": "Subtract neighbouring rows to collapse a determinant",
+   "approach_note": "When the rows of a determinant are consecutive members of one pattern — $a+1$, $a+2$, $a+3$ — replace $R_2$ by $R_2-R_1$ and $R_3$ by $R_3-R_2$. A column of constants becomes a column of zeros and the quadratic entries drop to linear ones, usually leaving a $2\\times2$ determinant whose value is a pure number with no $a$ in it at all."
+  },
+  {
+   "id": "differentiate-a-determinant-row-by-row",
+   "name": "Differentiating a determinant one row at a time",
+   "approach_note": "$\\dfrac{d}{dx}\\det$ is **not** the determinant of the derivatives. Instead it is a sum of $n$ determinants, the $k$-th having row $k$ differentiated and every other row left alone. Substitute $x=0$ only after writing those $n$ determinants down; usually most of them have a zero row or two equal rows and vanish."
   }
  ],
  "mat.matrices.finding-a-matrix": [
@@ -1660,6 +1675,11 @@
    "id": "binomial-on-a-nilpotent-part",
    "name": "Split A as I + N and expand the power binomially",
    "approach_note": "A triangular matrix with ones on the diagonal, raised to a large power, always means this. Write A = I + N; the powers of N run out quickly (N^3 = O for a 3x3), so the binomial expansion has only three terms however large the exponent is."
+  },
+  {
+   "id": "count-matrices-from-a-trace-condition",
+   "name": "Counting matrices that satisfy a trace condition",
+   "approach_note": "Write the general matrix of the stated type with letters — a symmetric $2\\times2$ is $\\begin{pmatrix} a & b \\\\ b & c\\end{pmatrix}$ — compute the required quantity in those letters, and the condition becomes a single Diophantine equation. Then count integer solutions by fixing the variable with the largest coefficient first, since it has the fewest cases."
   }
  ],
  "mat.pnc.arrangements": [

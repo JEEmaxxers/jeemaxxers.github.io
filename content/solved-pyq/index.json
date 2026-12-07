@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 726,
+   "count": 733,
    "years": [
     2026,
     2025,
@@ -3671,11 +3671,143 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 255,
+     "count": 262,
      "units": [
       {
        "name": "Algebra",
        "chapters": [
+        {
+         "id": "mat.matrices",
+         "slug": "matrices",
+         "fullSlug": "mat-matrices",
+         "name": "Matrices & Determinants",
+         "count": 24,
+         "subtopics": [
+          {
+           "id": "mat.matrices.consistency-of-linear-systems",
+           "slug": "consistency-of-linear-systems",
+           "name": "Consistency of a linear system",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "combination-of-the-first-two",
+             "name": "Infinitely many solutions: the third equation repeats the other two",
+             "count": 3
+            },
+            {
+             "id": "inconsistent-after-det-zero",
+             "name": "No solution: the determinant vanishes but the equations clash",
+             "count": 2
+            },
+            {
+             "id": "infinite-solutions-need-every-delta-zero",
+             "name": "Infinitely many solutions: every determinant must vanish",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.adjugate-and-inverse",
+           "slug": "adjugate-and-inverse",
+           "name": "Adjugate, inverse and their determinants",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "adjugate-towers",
+             "name": "Collapse a tower of adj with the standard identities",
+             "count": 4
+            },
+            {
+             "id": "build-the-adjugate-then-take-a-determinant",
+             "name": "Write out the adjugate, then take a determinant",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.matrix-algebra-and-powers",
+           "slug": "matrix-algebra-and-powers",
+           "name": "Matrix algebra, trace and powers",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "cayley-hamilton-2x2",
+             "name": "Read the trace and determinant off a 2x2 matrix equation",
+             "count": 2
+            },
+            {
+             "id": "trace-tricks",
+             "name": "Use tr(XY) = tr(YX) instead of finding the matrices",
+             "count": 1
+            },
+            {
+             "id": "binomial-on-a-nilpotent-part",
+             "name": "Split A as I + N and expand the power binomially",
+             "count": 1
+            },
+            {
+             "id": "count-matrices-from-a-trace-condition",
+             "name": "Counting matrices that satisfy a trace condition",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.determinant-properties",
+           "slug": "determinant-properties",
+           "name": "Evaluating determinants with their properties",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "characteristic-equation",
+             "name": "Expand det(A - xI) into a cubic and solve it",
+             "count": 1
+            },
+            {
+             "id": "linear-in-one-column",
+             "name": "Sum a determinant by summing one column",
+             "count": 1
+            },
+            {
+             "id": "row-differences-collapse-a-determinant",
+             "name": "Subtract neighbouring rows to collapse a determinant",
+             "count": 1
+            },
+            {
+             "id": "differentiate-a-determinant-row-by-row",
+             "name": "Differentiating a determinant one row at a time",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.homogeneous-systems",
+           "slug": "homogeneous-systems",
+           "name": "Homogeneous systems and non-trivial solutions",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "det-zero-for-a-non-trivial-solution",
+             "name": "Set the determinant to zero for a non-trivial solution",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.finding-a-matrix",
+           "slug": "finding-a-matrix",
+           "name": "Recovering a matrix from its action",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "columns-from-basis-vectors",
+             "name": "Read columns off Ae and rows off A-transpose e",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "mat.quadratic",
          "slug": "quadratic",
@@ -3818,118 +3950,6 @@
              "id": "demoivre",
              "name": "Modulus-argument form, then De Moivre",
              "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.matrices",
-         "slug": "matrices",
-         "fullSlug": "mat-matrices",
-         "name": "Matrices & Determinants",
-         "count": 17,
-         "subtopics": [
-          {
-           "id": "mat.matrices.consistency-of-linear-systems",
-           "slug": "consistency-of-linear-systems",
-           "name": "Consistency of a linear system",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "combination-of-the-first-two",
-             "name": "Infinitely many solutions: the third equation repeats the other two",
-             "count": 3
-            },
-            {
-             "id": "inconsistent-after-det-zero",
-             "name": "No solution: the determinant vanishes but the equations clash",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.matrices.matrix-algebra-and-powers",
-           "slug": "matrix-algebra-and-powers",
-           "name": "Matrix algebra, trace and powers",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "cayley-hamilton-2x2",
-             "name": "Read the trace and determinant off a 2x2 matrix equation",
-             "count": 2
-            },
-            {
-             "id": "trace-tricks",
-             "name": "Use tr(XY) = tr(YX) instead of finding the matrices",
-             "count": 1
-            },
-            {
-             "id": "binomial-on-a-nilpotent-part",
-             "name": "Split A as I + N and expand the power binomially",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.matrices.adjugate-and-inverse",
-           "slug": "adjugate-and-inverse",
-           "name": "Adjugate, inverse and their determinants",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "adjugate-towers",
-             "name": "Collapse a tower of adj with the standard identities",
-             "count": 2
-            },
-            {
-             "id": "build-the-adjugate-then-take-a-determinant",
-             "name": "Write out the adjugate, then take a determinant",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.matrices.determinant-properties",
-           "slug": "determinant-properties",
-           "name": "Evaluating determinants with their properties",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "characteristic-equation",
-             "name": "Expand det(A - xI) into a cubic and solve it",
-             "count": 1
-            },
-            {
-             "id": "linear-in-one-column",
-             "name": "Sum a determinant by summing one column",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.matrices.homogeneous-systems",
-           "slug": "homogeneous-systems",
-           "name": "Homogeneous systems and non-trivial solutions",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "det-zero-for-a-non-trivial-solution",
-             "name": "Set the determinant to zero for a non-trivial solution",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "mat.matrices.finding-a-matrix",
-           "slug": "finding-a-matrix",
-           "name": "Recovering a matrix from its action",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "columns-from-basis-vectors",
-             "name": "Read columns off Ae and rows off A-transpose e",
-             "count": 2
             }
            ]
           }
@@ -5347,10 +5367,10 @@
   }
  },
  "totals": {
-  "published": 726,
+  "published": 733,
   "held": 9,
-  "notTranscribed": 285,
+  "notTranscribed": 278,
   "subtopics": 224,
-  "patterns": 565
+  "patterns": 569
  }
 }
