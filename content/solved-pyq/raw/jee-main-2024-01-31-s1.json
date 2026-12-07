@@ -556,22 +556,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.random-variables-and-variance",
+   "pattern_id": "variance-of-a-hypergeometric-count",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Three rotten apples are accidently mixed with fifteen good apples. Assuming the random variable $x$ to be the number of rotten apples in a draw of two apples, the variance of $x$ is",
+   "options": [
+    "$\\dfrac{37}{153}$",
+    "$\\dfrac{40}{153}$",
+    "$\\dfrac{47}{153}$",
+    "$\\dfrac{57}{153}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{40}{153}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**This is sampling without replacement, so it is not binomial.** Eighteen apples, two drawn together; $x\\in\\{0,1,2\\}$ counts the rotten ones. Every probability sits over the same denominator\n\n$$\\binom{18}{2}=\\frac{18\\cdot17}{2}=153,$$\n\nwhich is where the $153$ in all four options comes from.\n\n**The distribution.**\n\n| $x$ | favourable count | $P(x)$ |\n| --- | --- | --- |\n| $0$ | $\\binom{15}{2}=105$ | $105/153$ |\n| $1$ | $\\binom{3}{1}\\binom{15}{1}=45$ | $45/153$ |\n| $2$ | $\\binom{3}{2}=3$ | $3/153$ |\n\nCheck: $105+45+3=153$, so the probabilities sum to $1$.\n\n**Mean.**\n\n$$E[x]=\\frac{0(105)+1(45)+2(3)}{153}=\\frac{51}{153}=\\frac13.$$\n\nThis matches intuition — a third of the apples drawn should on average be rotten in the same proportion as the box, $2\\times\\tfrac{3}{18}=\\tfrac13$. (The mean is the same as the binomial one; it is the *variance* that sampling without replacement changes.)\n\n**Second moment.**\n\n$$E[x^{2}]=\\frac{0^{2}(105)+1^{2}(45)+2^{2}(3)}{153}=\\frac{45+12}{153}=\\frac{57}{153}.$$\n\n**Variance.** Using $\\operatorname{Var}(x)=E[x^{2}]-\\left(E[x]\\right)^{2}$ and writing $\\tfrac19=\\tfrac{17}{153}$ (since $153=9\\times17$):\n\n$$\\operatorname{Var}(x)=\\frac{57}{153}-\\frac19=\\frac{57}{153}-\\frac{17}{153}=\\frac{40}{153}.$$\n\n**Answer: $\\dfrac{40}{153}$, option (2)** (about $0.261$).\n\n**Where the distractors come from.** Option (4), $\\tfrac{57}{153}$, is $E[x^{2}]$ — forgetting to subtract the square of the mean altogether. And the binomial answer $npq=2\\cdot\\tfrac16\\cdot\\tfrac56=\\tfrac{5}{18}=\\tfrac{42.5}{153}$ is close to but not equal to the right value, which is exactly why none of the options equals it: drawing without replacement makes the two picks slightly *negatively* correlated, so the true variance is a little smaller than the binomial one. That correction factor, $\\dfrac{N-n}{N-1}=\\dfrac{16}{17}$, turns $\\tfrac{5}{18}$ into $\\tfrac{5}{18}\\cdot\\tfrac{16}{17}=\\tfrac{40}{153}$ — a useful cross-check once the main computation is done.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q18",
@@ -619,22 +624,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "independent-draws-with-replacement",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two marbles are drawn in succession from a box containing 10 red, 30 white, 20 blue and 15 orange marbles, with replacement being made after each drawing. Then the probability, that first drawn marble is red and second drawn marble is white, is",
+   "options": [
+    "$\\dfrac{4}{25}$",
+    "$\\dfrac{2}{25}$",
+    "$\\dfrac{4}{75}$",
+    "$\\dfrac{2}{3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{4}{75}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the box once.**\n\n$$10+30+20+15=75\\ \\text{marbles}.$$\n\n**\"With replacement\" makes the draws independent.** The marble is returned before the second draw, so the box is in exactly the same state both times, and the probability of the compound event is a plain product:\n\n$$P(\\text{1st red and 2nd white})=P(\\text{red})\\times P(\\text{white})=\\frac{10}{75}\\times\\frac{30}{75}.$$\n\n**Simplify each factor first.**\n\n$$\\frac{10}{75}=\\frac{2}{15},\\qquad \\frac{30}{75}=\\frac{2}{5},$$\n\n$$P=\\frac{2}{15}\\cdot\\frac{2}{5}=\\frac{4}{75}.$$\n\n**Answer: $\\dfrac{4}{75}$, option (3)** (about $0.053$).\n\n**No ordering factor belongs here.** The question names the order — first red, then white — so this is one specific sequence, not \"one red and one white in some order\". If it *had* asked for the unordered pair, the answer would be doubled to $\\tfrac{8}{75}$, since the reverse order is equally likely. Option (1), $\\tfrac{4}{25}=\\tfrac{12}{75}$, is not that doubling either; it comes from using $\\tfrac{2}{5}$ twice.\n\n**What would change without replacement.** The second draw would then be from 74 marbles, all 30 white ones still present, giving $\\tfrac{10}{75}\\cdot\\tfrac{30}{74}=\\tfrac{2}{37}\\approx0.054$ — close, but not equal. Always check for the phrase \"with replacement\" before writing the second factor; it is the only thing distinguishing these two calculations.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q20",

@@ -555,22 +555,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "equal-binomial-probabilities-fix-the-bias",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let a biased coin be tossed 5 times. If the probability of getting 4 heads is equal to the probability of getting 5 heads, then the probability of getting atmost two heads is:",
+   "options": [
+    "$\\dfrac{275}{6^{5}}$",
+    "$\\dfrac{36}{5^{4}}$",
+    "$\\dfrac{181}{5^{5}}$",
+    "$\\dfrac{46}{6^{4}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{46}{6^{4}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The coin is biased, so the given equality determines $p$.** Write $p$ for the probability of a head and $q=1-p$ for a tail. With $n=5$,\n\n$$P(4\\text{ heads})=\\binom{5}{4}p^{4}q=5p^{4}q,\\qquad P(5\\text{ heads})=p^{5}.$$\n\nSetting them equal and cancelling $p^{4}$ (which is nonzero, since otherwise both sides vanish trivially):\n\n$$5q=p.$$\n\nTogether with $p+q=1$ this gives $5q+q=1$, so\n\n$$q=\\frac16,\\qquad p=\\frac56.$$\n\nA heavily head-biased coin, which fits: $P(5\\text{ heads})$ being as large as $P(4\\text{ heads})$ is only possible if heads are very likely.\n\n**\"At most two heads\" means $0$, $1$ or $2$.**\n\n$$P(X\\leq2)=q^{5}+\\binom{5}{1}pq^{4}+\\binom{5}{2}p^{2}q^{3}.$$\n\n**Factor out $q^{5}=1/6^{5}$ before substituting numbers.** Since $p=5q$, every term carries five factors of $q$:\n\n$$P(X\\leq2)=q^{5}\\left[1+5\\cdot5+10\\cdot5^{2}\\right]=q^{5}\\left[1+25+250\\right]=\\frac{276}{6^{5}}.$$\n\nThis substitution $p=5q$ is what keeps the arithmetic to three small integers instead of a sum of fractions.\n\n**Match the stated form.** $276=46\\times6$, so\n\n$$\\frac{276}{6^{5}}=\\frac{46\\times6}{6^{5}}=\\frac{46}{6^{4}}.$$\n\n**Answer: $\\dfrac{46}{6^{4}}$, option D** (about $0.0355$).\n\n**Check the size.** Heads come up five times in six, so seeing at most two heads in five tosses should be rare — a few per cent. The value $0.036$ is believable; option A, $275/6^{5}\\approx0.035$, is deliberately almost identical and is what you get from the single slip $1+25+250=275$. Add the three numbers twice.\n\n**Why the other two forms are wrong outright.** Options B and C have powers of $5$ in the denominator, which would require $q=\\tfrac15$ — the answer you get from mistakenly writing $5p=q$ instead of $5q=p$. Keep track of which side carried the $\\binom{5}{4}=5$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q18",

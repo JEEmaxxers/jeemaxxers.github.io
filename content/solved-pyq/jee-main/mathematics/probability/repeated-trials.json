@@ -24,16 +24,30 @@
    "name": "Two overlapping windows of tosses",
    "approach_note": "When the two stated windows overlap, split the tosses into three blocks — before, shared, after — and sum over the number of heads $k$ in the shared block. Each term is a product of three binomial coefficients, and the range of $k$ is set by requiring every block count to be feasible.",
    "count": 1
+  },
+  {
+   "id": "equal-binomial-probabilities-fix-the-number-of-trials",
+   "name": "Equal binomial probabilities fixing the number of trials",
+   "approach_note": "For a **fair** coin the powers of $\\tfrac12$ are the same on both sides, so $P(r\\text{ heads})=P(s\\text{ heads})$ reduces to $\\binom{n}{r}=\\binom{n}{s}$. With $r\\neq s$ that forces $r+s=n$, by the symmetry $\\binom{n}{r}=\\binom{n}{n-r}$. One line gives $n$; everything after it is arithmetic.",
+   "count": 1
+  },
+  {
+   "id": "equal-binomial-probabilities-fix-the-bias",
+   "name": "Equal binomial probabilities fixing the bias",
+   "approach_note": "For a **biased** coin the same equality instead determines $p$: cancel the common factor $p^{\\min}q^{\\min}$ from both sides and you are left with a linear relation between $p$ and $q$, which $p+q=1$ then solves. Expect ugly fractions like $\\tfrac56$ — and factor the common $q^{n}$ out of the final sum rather than adding decimals.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q08",
@@ -92,6 +106,72 @@
    },
    "answer_source": "official",
    "solution": "**Identify the blocks.** The first six tosses are $1$–$6$ and the last five are $4$–$8$, so they **overlap** in tosses $4, 5, 6$. Split the eight tosses into\n$$X = \\{1,2,3\\}, \\qquad Y = \\{4,5,6\\}, \\qquad Z = \\{7,8\\},$$\nand let $x, k, z$ be the number of heads in each block.\n\n**Translate the two conditions.**\n$$x + k = 4 \\quad\\text{(first six)}, \\qquad k + z = 3 \\quad\\text{(last five)}.$$\n\n**Which $k$ are feasible?** We need $0 \\le x = 4-k \\le 3$ and $0 \\le z = 3-k \\le 2$, which together force $k \\in \\{1, 2, 3\\}$.\n\n**Count the sequences.** For each $k$ the number of head-patterns is $\\binom{3}{x}\\binom{3}{k}\\binom{2}{z}$:\n\n| $k$ | $x$ | $z$ | count |\n| --- | --- | --- | --- |\n| 1 | 3 | 2 | $1 \\times 3 \\times 1 = 3$ |\n| 2 | 2 | 1 | $3 \\times 3 \\times 2 = 18$ |\n| 3 | 1 | 0 | $3 \\times 1 \\times 1 = 3$ |\n\nTotal favourable sequences $= 3 + 18 + 3 = 24$.\n\n**Probability.** All $2^8 = 256$ sequences are equally likely, so\n$$p = \\frac{24}{256} = \\frac{3}{32}, \\qquad 96p = 96 \\cdot \\frac{3}{32} = 9.$$\n\n**Answer: 9.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q17",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "equal-binomial-probabilities-fix-the-bias",
+   "format": "single",
+   "question": "Let a biased coin be tossed 5 times. If the probability of getting 4 heads is equal to the probability of getting 5 heads, then the probability of getting atmost two heads is:",
+   "options": [
+    "$\\dfrac{275}{6^{5}}$",
+    "$\\dfrac{36}{5^{4}}$",
+    "$\\dfrac{181}{5^{5}}$",
+    "$\\dfrac{46}{6^{4}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{46}{6^{4}}$"
+   },
+   "answer_source": "official",
+   "solution": "**The coin is biased, so the given equality determines $p$.** Write $p$ for the probability of a head and $q=1-p$ for a tail. With $n=5$,\n\n$$P(4\\text{ heads})=\\binom{5}{4}p^{4}q=5p^{4}q,\\qquad P(5\\text{ heads})=p^{5}.$$\n\nSetting them equal and cancelling $p^{4}$ (which is nonzero, since otherwise both sides vanish trivially):\n\n$$5q=p.$$\n\nTogether with $p+q=1$ this gives $5q+q=1$, so\n\n$$q=\\frac16,\\qquad p=\\frac56.$$\n\nA heavily head-biased coin, which fits: $P(5\\text{ heads})$ being as large as $P(4\\text{ heads})$ is only possible if heads are very likely.\n\n**\"At most two heads\" means $0$, $1$ or $2$.**\n\n$$P(X\\leq2)=q^{5}+\\binom{5}{1}pq^{4}+\\binom{5}{2}p^{2}q^{3}.$$\n\n**Factor out $q^{5}=1/6^{5}$ before substituting numbers.** Since $p=5q$, every term carries five factors of $q$:\n\n$$P(X\\leq2)=q^{5}\\left[1+5\\cdot5+10\\cdot5^{2}\\right]=q^{5}\\left[1+25+250\\right]=\\frac{276}{6^{5}}.$$\n\nThis substitution $p=5q$ is what keeps the arithmetic to three small integers instead of a sum of fractions.\n\n**Match the stated form.** $276=46\\times6$, so\n\n$$\\frac{276}{6^{5}}=\\frac{46\\times6}{6^{5}}=\\frac{46}{6^{4}}.$$\n\n**Answer: $\\dfrac{46}{6^{4}}$, option D** (about $0.0355$).\n\n**Check the size.** Heads come up five times in six, so seeing at most two heads in five tosses should be rare — a few per cent. The value $0.036$ is believable; option A, $275/6^{5}\\approx0.035$, is deliberately almost identical and is what you get from the single slip $1+25+250=275$. Add the three numbers twice.\n\n**Why the other two forms are wrong outright.** Options B and C have powers of $5$ in the denominator, which would require $q=\\tfrac15$ — the answer you get from mistakenly writing $5p=q$ instead of $5q=p$. Keep track of which side carried the $\\binom{5}{4}=5$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q75",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 75,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "equal-binomial-probabilities-fix-the-number-of-trials",
+   "format": "single",
+   "question": "A fair coin is tossed a fixed number of times. If the probability of getting 7 heads is equal to probability of getting 9 heads, then the probability of getting 2 heads is:",
+   "options": [
+    "$\\dfrac{15}{2^{8}}$",
+    "$\\dfrac{15}{2^{12}}$",
+    "$\\dfrac{15}{2^{13}}$",
+    "$\\dfrac{15}{2^{14}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{15}{2^{13}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the binomial probabilities.** With $n$ tosses of a fair coin,\n\n$$P(r\\text{ heads})=\\binom{n}{r}\\left(\\frac12\\right)^{r}\\left(\\frac12\\right)^{n-r}=\\binom{n}{r}\\frac{1}{2^{n}}.$$\n\nThe factor $1/2^{n}$ is the **same for every $r$** — that is the special gift of a fair coin.\n\n**Use the given equality.** $P(7)=P(9)$ therefore collapses to\n\n$$\\binom{n}{7}=\\binom{n}{9}.$$\n\nTwo binomial coefficients of the same $n$ are equal only when the lower indices are equal or complementary. Here $7\\neq9$, so we need the complementary case $9=n-7$, i.e.\n\n$$n=16.$$\n\n**Compute the required probability.**\n\n$$P(2\\text{ heads})=\\binom{16}{2}\\frac{1}{2^{16}}=\\frac{120}{2^{16}}.$$\n\n**Simplify by pulling powers of 2 out of 120.** Since $120=8\\times15=2^{3}\\times15$,\n\n$$P=\\frac{2^{3}\\cdot15}{2^{16}}=\\frac{15}{2^{13}}.$$\n\n**Answer: $\\dfrac{15}{2^{13}}$, option (3).**\n\n**Why every option has a 15 on top.** The question is engineered so that the only thing being tested is whether you get $n$ right and then cancel the powers of two correctly. A slip to $n=15$ gives $\\binom{15}{2}=105=\\tfrac{105}{2^{15}}$, which does not even have the right numerator — so the real fork is between $2^{13}$ and the neighbouring exponents, i.e. between cancelling $2^{3}$, $2^{2}$ or $2^{4}$ out of $120$. Write $120=2^{3}\\cdot 15$ explicitly and the ambiguity vanishes.\n\n**A note on the symmetry used.** $\\binom{n}{r}=\\binom{n}{n-r}$ says that getting $r$ heads is as likely as getting $r$ tails — obvious for a fair coin, and here it converts a probability statement into the single equation $7+9=n$.",
    "svg": null,
    "status": "published",
    "notes": ""

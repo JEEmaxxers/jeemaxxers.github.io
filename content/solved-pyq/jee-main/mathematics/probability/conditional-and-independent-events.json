@@ -1,0 +1,105 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.conditional-and-independent-events",
+ "subtopicSlug": "conditional-and-independent-events",
+ "subtopicName": "Conditional probability and independent events",
+ "patterns": [
+  {
+   "id": "independent-draws-with-replacement",
+   "name": "Independent draws with replacement",
+   "approach_note": "\"With replacement\" is the whole question: the box is identical before each draw, so the two events are independent and the answer is a plain product of two single-draw probabilities. The order stated (\"first red, second white\") already fixes which is which, so there is no $2!$ and no $\\binom{2}{1}$ to insert.",
+   "count": 1
+  },
+  {
+   "id": "conditioning-on-a-compound-event",
+   "name": "Conditioning on a compound event",
+   "approach_note": "Go back to the definition $P(E\\mid F)=P(E\\cap F)/P(F)$ and simplify the intersection with set algebra *before* reaching for numbers — a term like $B\\cap\\bar B$ is empty and disappears. Recover the missing pieces from $P(A)=P(A\\cap B)+P(A\\cap\\bar B)$, which is usually faster than the inclusion–exclusion identity.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2024
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q09",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "conditioning-on-a-compound-event",
+   "format": "single",
+   "question": "If $A$ and $B$ are two events such that $P(A)=0.7$, $P(B)=0.4$ and $P\\left(A\\cap\\bar B\\right)=0.5$, where $\\bar B$ denotes the complement of $B$, then $P\\left(B\\mid\\left(A\\cup\\bar B\\right)\\right)$ is equal to",
+   "options": [
+    "$\\dfrac16$",
+    "$\\dfrac14$",
+    "$\\dfrac12$",
+    "$\\dfrac13$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac14$"
+   },
+   "answer_source": "official",
+   "solution": "**Fill in the missing piece first.** The event $A$ splits cleanly according to whether $B$ happens:\n\n$$P(A)=P(A\\cap B)+P\\left(A\\cap\\bar B\\right)\\ \\Longrightarrow\\ P(A\\cap B)=0.7-0.5=0.2.$$\n\nThis one line is worth more than any formula here: every remaining quantity follows from it.\n\n**Simplify the numerator with set algebra, not numbers.** By definition,\n\n$$P\\left(B\\mid A\\cup\\bar B\\right)=\\frac{P\\left(B\\cap\\left(A\\cup\\bar B\\right)\\right)}{P\\left(A\\cup\\bar B\\right)},$$\n\nand distributing the intersection over the union,\n\n$$B\\cap\\left(A\\cup\\bar B\\right)=(B\\cap A)\\cup\\left(B\\cap\\bar B\\right)=(A\\cap B)\\cup\\varnothing=A\\cap B.$$\n\nSo the numerator is simply $P(A\\cap B)=0.2$. An event and its complement cannot both occur, so that second term was never going to survive.\n\n**The denominator, by inclusion–exclusion.** With $P\\left(\\bar B\\right)=1-0.4=0.6$,\n\n$$P\\left(A\\cup\\bar B\\right)=P(A)+P\\left(\\bar B\\right)-P\\left(A\\cap\\bar B\\right)=0.7+0.6-0.5=0.8.$$\n\n**Divide.**\n\n$$P\\left(B\\mid A\\cup\\bar B\\right)=\\frac{0.2}{0.8}=\\frac14.$$\n\n**Answer: $\\dfrac14$, option (2).**\n\n**A check with the full four-cell table.** The four atoms are determined by the data:\n\n| | $B$ | $\\bar B$ | total |\n| --- | ---: | ---: | ---: |\n| $A$ | $0.2$ | $0.5$ | $0.7$ |\n| $\\bar A$ | $0.2$ | $0.1$ | $0.3$ |\n| total | $0.4$ | $0.6$ | $1$ |\n\nThe condition $A\\cup\\bar B$ covers every cell except $\\bar A\\cap B$, so it has probability $1-0.2=0.8$; within it, $B$ occurs only in the cell $A\\cap B$, of probability $0.2$. Same answer, and the table also confirms the data are consistent — all four entries are non-negative.\n\n**The habit to build.** When a condition is a union or an intersection of complements, simplify the *event* before computing any probability. Here the numerator reduced to a single atom, and the apparently awkward $A\\cup\\bar B$ turned out to be just \"everything except $\\bar A\\cap B$\".",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q19",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 19,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "independent-draws-with-replacement",
+   "format": "single",
+   "question": "Two marbles are drawn in succession from a box containing 10 red, 30 white, 20 blue and 15 orange marbles, with replacement being made after each drawing. Then the probability, that first drawn marble is red and second drawn marble is white, is",
+   "options": [
+    "$\\dfrac{4}{25}$",
+    "$\\dfrac{2}{25}$",
+    "$\\dfrac{4}{75}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{4}{75}$"
+   },
+   "answer_source": "official",
+   "solution": "**Count the box once.**\n\n$$10+30+20+15=75\\ \\text{marbles}.$$\n\n**\"With replacement\" makes the draws independent.** The marble is returned before the second draw, so the box is in exactly the same state both times, and the probability of the compound event is a plain product:\n\n$$P(\\text{1st red and 2nd white})=P(\\text{red})\\times P(\\text{white})=\\frac{10}{75}\\times\\frac{30}{75}.$$\n\n**Simplify each factor first.**\n\n$$\\frac{10}{75}=\\frac{2}{15},\\qquad \\frac{30}{75}=\\frac{2}{5},$$\n\n$$P=\\frac{2}{15}\\cdot\\frac{2}{5}=\\frac{4}{75}.$$\n\n**Answer: $\\dfrac{4}{75}$, option (3)** (about $0.053$).\n\n**No ordering factor belongs here.** The question names the order — first red, then white — so this is one specific sequence, not \"one red and one white in some order\". If it *had* asked for the unordered pair, the answer would be doubled to $\\tfrac{8}{75}$, since the reverse order is equally likely. Option (1), $\\tfrac{4}{25}=\\tfrac{12}{75}$, is not that doubling either; it comes from using $\\tfrac{2}{5}$ twice.\n\n**What would change without replacement.** The second draw would then be from 74 marbles, all 30 white ones still present, giving $\\tfrac{10}{75}\\cdot\\tfrac{30}{74}=\\tfrac{2}{37}\\approx0.054$ — close, but not equal. Always check for the phrase \"with replacement\" before writing the second factor; it is the only thing distinguishing these two calculations.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

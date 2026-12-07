@@ -1984,6 +1984,18 @@
    "approach_note": "Condition on the game at which the winner's $n$-th win arrives. If the series ends at game $n+k$, the winner must take the last game and exactly $n-1$ of the first $n+k-1$, giving $\\binom{n+k-1}{n-1}$ sequences. Sum over $k = 0, 1, \\dots, n-1$."
   }
  ],
+ "mat.probability.conditional-and-independent-events": [
+  {
+   "id": "independent-draws-with-replacement",
+   "name": "Independent draws with replacement",
+   "approach_note": "\"With replacement\" is the whole question: the box is identical before each draw, so the two events are independent and the answer is a plain product of two single-draw probabilities. The order stated (\"first red, second white\") already fixes which is which, so there is no $2!$ and no $\\binom{2}{1}$ to insert."
+  },
+  {
+   "id": "conditioning-on-a-compound-event",
+   "name": "Conditioning on a compound event",
+   "approach_note": "Go back to the definition $P(E\\mid F)=P(E\\cap F)/P(F)$ and simplify the intersection with set algebra *before* reaching for numbers — a term like $B\\cap\\bar B$ is empty and disappears. Recover the missing pieces from $P(A)=P(A\\cap B)+P(A\\cap\\bar B)$, which is usually faster than the inclusion–exclusion identity."
+  }
+ ],
  "mat.probability.counting-based-probability": [
   {
    "id": "counting-favourable-integer-triples",
@@ -2001,6 +2013,13 @@
    "approach_note": "Count the total number of ways to split the objects into unordered pairs placed in order, $\\dfrac{(2n)!}{2^n}$, and the favourable ones, $(n!)^2$ — one factor for choosing which object of each type lands in each pair. Dividing is far safer than chaining conditional probabilities draw by draw."
   }
  ],
+ "mat.probability.random-variables-and-variance": [
+  {
+   "id": "variance-of-a-hypergeometric-count",
+   "name": "Variance of a count drawn without replacement",
+   "approach_note": "Drawing without replacement makes the trials dependent, so the binomial formula $npq$ does **not** apply. Build the distribution by counting: $P(X=k)=\\binom{a}{k}\\binom{b}{n-k}\\big/\\binom{a+b}{n}$. Keep every probability over the common denominator $\\binom{a+b}{n}$ throughout, compute $E[X]$ and $E[X^{2}]$ as integers over it, and only subtract at the very end."
+  }
+ ],
  "mat.probability.repeated-trials": [
   {
    "id": "recurrence-for-reaching-an-exact-score",
@@ -2011,6 +2030,16 @@
    "id": "overlapping-windows-of-tosses",
    "name": "Two overlapping windows of tosses",
    "approach_note": "When the two stated windows overlap, split the tosses into three blocks — before, shared, after — and sum over the number of heads $k$ in the shared block. Each term is a product of three binomial coefficients, and the range of $k$ is set by requiring every block count to be feasible."
+  },
+  {
+   "id": "equal-binomial-probabilities-fix-the-number-of-trials",
+   "name": "Equal binomial probabilities fixing the number of trials",
+   "approach_note": "For a **fair** coin the powers of $\\tfrac12$ are the same on both sides, so $P(r\\text{ heads})=P(s\\text{ heads})$ reduces to $\\binom{n}{r}=\\binom{n}{s}$. With $r\\neq s$ that forces $r+s=n$, by the symmetry $\\binom{n}{r}=\\binom{n}{n-r}$. One line gives $n$; everything after it is arithmetic."
+  },
+  {
+   "id": "equal-binomial-probabilities-fix-the-bias",
+   "name": "Equal binomial probabilities fixing the bias",
+   "approach_note": "For a **biased** coin the same equality instead determines $p$: cancel the common factor $p^{\\min}q^{\\min}$ from both sides and you are left with a linear relation between $p$ and $q$, which $p+q=1$ then solves. Expect ugly fractions like $\\tfrac56$ — and factor the common $q^{n}$ out of the final sum rather than adding decimals."
   }
  ],
  "mat.probability.total-probability-and-bayes": [

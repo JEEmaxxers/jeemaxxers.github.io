@@ -2333,22 +2333,27 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "equal-binomial-probabilities-fix-the-number-of-trials",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A fair coin is tossed a fixed number of times. If the probability of getting 7 heads is equal to probability of getting 9 heads, then the probability of getting 2 heads is:",
+   "options": [
+    "$\\dfrac{15}{2^{8}}$",
+    "$\\dfrac{15}{2^{12}}$",
+    "$\\dfrac{15}{2^{13}}$",
+    "$\\dfrac{15}{2^{14}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{15}{2^{13}}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the binomial probabilities.** With $n$ tosses of a fair coin,\n\n$$P(r\\text{ heads})=\\binom{n}{r}\\left(\\frac12\\right)^{r}\\left(\\frac12\\right)^{n-r}=\\binom{n}{r}\\frac{1}{2^{n}}.$$\n\nThe factor $1/2^{n}$ is the **same for every $r$** — that is the special gift of a fair coin.\n\n**Use the given equality.** $P(7)=P(9)$ therefore collapses to\n\n$$\\binom{n}{7}=\\binom{n}{9}.$$\n\nTwo binomial coefficients of the same $n$ are equal only when the lower indices are equal or complementary. Here $7\\neq9$, so we need the complementary case $9=n-7$, i.e.\n\n$$n=16.$$\n\n**Compute the required probability.**\n\n$$P(2\\text{ heads})=\\binom{16}{2}\\frac{1}{2^{16}}=\\frac{120}{2^{16}}.$$\n\n**Simplify by pulling powers of 2 out of 120.** Since $120=8\\times15=2^{3}\\times15$,\n\n$$P=\\frac{2^{3}\\cdot15}{2^{16}}=\\frac{15}{2^{13}}.$$\n\n**Answer: $\\dfrac{15}{2^{13}}$, option (3).**\n\n**Why every option has a 15 on top.** The question is engineered so that the only thing being tested is whether you get $n$ right and then cancel the powers of two correctly. A slip to $n=15$ gives $\\binom{15}{2}=105=\\tfrac{105}{2^{15}}$, which does not even have the right numerator — so the real fork is between $2^{13}$ and the neighbouring exponents, i.e. between cancelling $2^{3}$, $2^{2}$ or $2^{4}$ out of $120$. Write $120=2^{3}\\cdot 15$ explicitly and the ambiguity vanishes.\n\n**A note on the symmetry used.** $\\binom{n}{r}=\\binom{n}{n-r}$ says that getting $r$ heads is as likely as getting $r$ tails — obvious for a fair coin, and here it converts a probability statement into the single equation $7+9=n$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q76",
