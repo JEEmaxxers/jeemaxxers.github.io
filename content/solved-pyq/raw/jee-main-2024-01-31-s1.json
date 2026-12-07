@@ -2744,11 +2744,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "one-equivalent-of-grignard-quenched-by-an-acidic-hydrogen",
    "format": "numerical",
-   "question": "",
+   "question": "The product of the following reaction is P.\n\n$$\\text{4-hydroxybenzaldehyde} \\ \\xrightarrow[\\ \\text{(ii) aq. } \\ce{NH4Cl}\\ ]{\\ \\text{(i) } \\ce{PhMgBr}\\ (1\\ \\text{equiv.})\\ } \\ \\text{P}$$\n\nThe number of hydroxyl groups present in the product P is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2756,10 +2756,10 @@
     "text": "0"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
+   "solution": "**A Grignard reagent is a base first.** $\\ce{PhMgBr}$ is an extremely strong base, and it removes an acidic proton far faster than it adds to a carbonyl group. The substrate here is **4-hydroxybenzaldehyde**, which carries a **phenolic O–H** — acidic enough ($\\mathrm{p}K_a \\approx 10$) to be deprotonated instantly.\n\n**Count the equivalents.** Only **one** equivalent of $\\ce{PhMgBr}$ is supplied, and the phenol consumes it entirely:\n\n$$\\ce{4-HO-C6H4-CHO + PhMgBr -> 4-(BrMgO)-C6H4-CHO + C6H6}$$\n\nThe Grignard is destroyed, leaving as benzene. **Nothing is left to attack the aldehyde.**\n\n**The work-up.** Aqueous $\\ce{NH4Cl}$ is a mild acid; it simply protonates the magnesium phenoxide back to the phenol:\n\n$$\\ce{4-(BrMgO)-C6H4-CHO ->[aq. NH4Cl] 4-HO-C6H4-CHO}$$\n\nSo **P is the starting material, recovered unchanged** — 4-hydroxybenzaldehyde.\n\n**Count the hydroxyl groups.** The molecule has exactly one, the phenolic OH. The CHO group is an aldehyde, not a hydroxyl, and it never became an alcohol because no addition took place.\n\n$$\\text{number of OH groups} = 1.$$\n\n**What a second equivalent would have done.** With 2 equivalents, the first would still be sacrificed to the phenol and the second would add to the CHO, giving a secondary benzylic alcohol and hence **two** hydroxyl groups. The \"1 equiv.\" in the question is the whole point of it.\n\n**Answer: 1**",
+   "svg": "<svg viewBox=\"0 0 180 190\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><line x1=\"86\" y1=\"62\" x2=\"115.44\" y2=\"79\"/><line x1=\"89.7\" y1=\"67.83\" x2=\"108.54\" y2=\"78.71\"/><line x1=\"115.44\" y1=\"79\" x2=\"115.44\" y2=\"113\"/><line x1=\"115.44\" y1=\"113\" x2=\"86\" y2=\"130\"/><line x1=\"108.54\" y1=\"113.29\" x2=\"89.7\" y2=\"124.17\"/><line x1=\"86\" y1=\"130\" x2=\"56.56\" y2=\"113\"/><line x1=\"56.56\" y1=\"113\" x2=\"56.56\" y2=\"79\"/><line x1=\"59.76\" y1=\"106.88\" x2=\"59.76\" y2=\"85.12\"/><line x1=\"56.56\" y1=\"79\" x2=\"86\" y2=\"62\"/><line x1=\"86\" y1=\"62\" x2=\"86\" y2=\"46\"/><line x1=\"86\" y1=\"130\" x2=\"86\" y2=\"148\"/><text x=\"86\" y=\"42\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"86\" y=\"152\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text></svg>",
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - our derivation disagrees with the official key. The key records 0 hydroxyl groups; we derive 1. 4-Hydroxybenzaldehyde carries an acidic phenolic O-H, and a Grignard reagent is a far stronger base than it is a nucleophile, so the single equivalent of PhMgBr is consumed by proton transfer (leaving as benzene) and never reaches the aldehyde. Step (ii), aqueous NH4Cl, is a mild acidic work-up whose purpose is precisely to protonate the magnesium phenoxide back to the phenol, so P is 4-hydroxybenzaldehyde, recovered unchanged, with exactly one hydroxyl group. We can see only two readings that would give 0: taking P to be the magnesium phenoxide before work-up, which the stated step (ii) rules out, or counting only alcoholic and not phenolic hydroxyls, which the question does not say. Held rather than published, since publishing would mean printing a solution that contradicts the answer shown beside it."
   },
   {
    "id": "jee-main-2024-01-31-s1-q90",

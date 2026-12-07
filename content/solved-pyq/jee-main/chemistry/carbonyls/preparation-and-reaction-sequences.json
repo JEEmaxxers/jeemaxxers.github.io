@@ -24,16 +24,30 @@
    "name": "An aromatic substitution sequence, then a mass from a gas volume",
    "approach_note": "Follow the directing effects step by step — an alkyl group sends the next substituent para, and dichromate oxidises a side chain all the way to COOH. Then one mole of acid gives one mole of CO$_2$ with bicarbonate.",
    "count": 1
+  },
+  {
+   "id": "gem-dihalide-hydrolysis-to-a-carbonyl",
+   "name": "Hydrolysis of a gem-dihalide to a carbonyl",
+   "approach_note": "Two halogens on the **same** carbon hydrolyse to a *gem*-diol, which immediately loses water to give a carbonyl. So a 1,1-dihalide gives an **aldehyde** and a 2,2-dihalide gives a **ketone** — the position of the halogens, not their number, decides which. Then use the tests to tell the two apart: hydroxylamine (and 2,4-DNP) condense with *any* carbonyl and so prove nothing on their own, while **Tollens' reagent** is the discriminator, positive for aldehydes and negative for ketones. A compound that answers to hydroxylamine but fails Tollens is a ketone.",
+   "count": 1
+  },
+  {
+   "id": "amide-to-acid-to-ester-identified-by-tests",
+   "name": "Amide to acid to ester, identified by tests",
+   "approach_note": "Work the clues in the order they are given. **Lassaigne's test positive for N** puts a nitrogen in the first compound; a **molar mass** then usually pins the formula outright. **Effervescence with aqueous NaHCO₃** is specific to a carboxylic acid — strong enough to displace carbonic acid, where a phenol is not — so it identifies the second compound without ambiguity. A **fruity smell** after EtOH/H₂SO₄ is an ester. Together these force the sequence amide → acid → ester, and the reagents confirm it: NaOH then H₃O⁺ hydrolyses an amide, and EtOH with hot H₂SO₄ is Fischer esterification.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2021
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q72",
@@ -92,6 +106,72 @@
    },
    "answer_source": "official",
    "solution": "**Steps (i) and (ii) — nitrile hydrolysis.** Hot aqueous alkali converts a nitrile to the carboxylate, and acidification then gives the free acid. The nitrile carbon *becomes* the carboxyl carbon, so the chain length does not change:\n\n$$\\mathrm{CH_3CH_2C\\!\\equiv\\!N} \\xrightarrow{\\ \\mathrm{OH^-/H_2O},\\,\\Delta\\ } \\mathrm{CH_3CH_2COO^-} \\xrightarrow{\\ \\mathrm{H_3O^+}\\ } \\mathrm{CH_3CH_2COOH}$$\n\nPropanenitrile gives **propanoic acid**.\n\n**Steps (iii) and (iv) — Hell–Volhard–Zelinsky.** Cl$_2$ with a trace of red phosphorus halogenates a carboxylic acid specifically at the **$\\alpha$ carbon**, the one next to COOH. Phosphorus converts the acid to the acyl chloride, which enolises far more readily than the acid itself; the enol picks up the halogen, and the final aqueous work-up hydrolyses the acyl chloride back to the acid:\n\n$$\\mathrm{CH_3CH_2COOH} \\xrightarrow{\\ \\mathrm{Cl_2/red\\ P}\\ } \\mathrm{CH_3CHCl\\text{-}COCl} \\xrightarrow{\\ \\mathrm{H_2O}\\ } \\mathrm{CH_3CHCl\\text{-}COOH}$$\n\nThe product is **2-chloropropanoic acid**. The $\\beta$ position is untouched, which rules out 3-chloropropanoic acid, and the COOH group survives, which rules out both chloropropanes.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q69",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 69,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "amide-to-acid-to-ester-identified-by-tests",
+   "format": "single",
+   "question": "$$\\text{A} \\ \\xrightarrow[\\ \\text{(ii) } \\ce{H3O+}\\ ]{\\ \\text{(i) } \\ce{NaOH}\\ } \\ \\text{B} \\ \\xrightarrow[\\ \\text{(ii) } \\ce{H2SO4},\\ \\Delta\\ ]{\\ \\text{(i) } \\ce{EtOH}\\ } \\ \\text{C}$$\n\n'A' shows positive Lassaigne's test for N and its molar mass is 121.\n\n'B' gives effervescence with aq $\\ce{NaHCO3}$.\n\n'C' gives fruity smell.\n\nIdentify A, B and C from the following.",
+   "options": [
+    "$A = \\ce{C6H5CONH2}$ (benzamide), $B = \\ce{C6H5CO2H}$ (benzoic acid), $C = \\ce{C6H5CO2Et}$ (ethyl benzoate)",
+    "$A = \\ce{C6H5CH2NHNH2}$ (benzylhydrazine), $B = \\ce{C6H5CO2H}$, $C = \\ce{C6H5CO2Et}$",
+    "$A = $ 4-aminobenzaldehyde, $B = $ 4-H$_2$NC$_6$H$_4$-CH(OH)-CO-C$_6$H$_4$NH$_2$-4, $C = $ 4-H$_2$NC$_6$H$_4$-CH(OH)-C(OH)(OEt)-C$_6$H$_4$NH$_2$-4",
+    "$A = $ 2-aminobenzaldehyde, $B = $ 2-aminobenzoic acid, $C = $ ethyl 2-(ethylamino)benzoate"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$A = \\ce{C6H5CONH2}$ (benzamide), $B = \\ce{C6H5CO2H}$ (benzoic acid), $C = \\ce{C6H5CO2Et}$ (ethyl benzoate)"
+   },
+   "answer_source": "official",
+   "solution": "**Clue 1 — A contains nitrogen and has $M = 121$.** A positive Lassaigne test puts an N in the molecule. The formula $\\ce{C7H7NO}$ weighs\n\n$$7(12) + 7(1) + 14 + 16 = 84 + 7 + 14 + 16 = 121,$$\n\nso A is $\\ce{C7H7NO}$. Several isomers fit — benzamide and the aminobenzaldehydes among them — so the mass alone does not finish the job.\n\n**Clue 2 — B effervesces with aqueous $\\ce{NaHCO3}$.** This is the sharp one. Only an acid strong enough to displace carbonic acid will fizz with bicarbonate, and among organic functional groups that means a **carboxylic acid** (a phenol, being far weaker, does not react). So B is an acid.\n\n**Clue 3 — C has a fruity smell** after treatment with EtOH and hot $\\ce{H2SO4}$. That is Fischer esterification, and the smell confirms an **ester**.\n\n**Read the reagents backwards into A.** $\\ce{NaOH}$ followed by $\\ce{H3O+}$ taking a nitrogen compound to a carboxylic acid is **amide hydrolysis**. So A is the amide of the acid B.\n\n**Assemble the sequence.**\n\n$$\\underset{\\text{benzamide, }M=121}{\\ce{C6H5CONH2}} \\ \\xrightarrow[\\ce{H3O+}]{\\ce{NaOH}}\\ \\underset{\\text{benzoic acid}}{\\ce{C6H5COOH}} \\ \\xrightarrow[\\ce{H2SO4},\\,\\Delta]{\\ce{EtOH}}\\ \\underset{\\text{ethyl benzoate}}{\\ce{C6H5COOC2H5}}$$\n\nEvery clue is satisfied: benzamide has N and $M = 121$, benzoic acid fizzes with bicarbonate, ethyl benzoate smells fruity.\n\n**Why the others fail.**\n\n- **Benzylhydrazine** $\\ce{C7H10N2}$ has $M = 122$, not 121, and its hydrolysis does not give benzoic acid.\n- **4-aminobenzaldehyde** does have $M = 121$, but with NaOH it would undergo Cannizzaro (it has no α-hydrogen), giving an acid *and* an alcohol — and the B offered in that option is a ketol, which would not effervesce with bicarbonate.\n- **2-aminobenzaldehyde** fails for the same Cannizzaro reason, and EtOH/$\\ce{H2SO4}$ cannot ethylate an aromatic amine to the NHEt shown.\n\n**Answer: $A = \\ce{C6H5CONH2}$ (benzamide), $B = \\ce{C6H5CO2H}$ (benzoic acid), $C = \\ce{C6H5CO2Et}$ (ethyl benzoate)**",
+   "svg": null,
+   "status": "published",
+   "notes": "The option structures in the source are drawn as substituted benzene rings; they are given here as condensed formulas with names, which fixes each compound unambiguously."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q44",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 44,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "gem-dihalide-hydrolysis-to-a-carbonyl",
+   "format": "single",
+   "question": "$$\\text{A}\\ (\\text{C}_4\\text{H}_8\\text{Cl}_2) \\ \\xrightarrow[\\ 373\\ \\text{K}\\ ]{\\ \\text{Hydrolysis}\\ }\\ \\text{B}\\ (\\text{C}_4\\text{H}_8\\text{O})$$\n\nB reacts with Hydroxyl amine but does not give Tollen's test. Identify A and B.",
+   "options": [
+    "1,1-Dichlorobutane and Butanal",
+    "2,2-Dichlorobutane and Butanal",
+    "1,1-Dichlorobutane and 2-Butanone",
+    "2,2-Dichlorobutane and Butan-2-one"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "2,2-Dichlorobutane and Butan-2-one"
+   },
+   "answer_source": "official",
+   "solution": "**What the hydrolysis does.** Both chlorines sit on the same carbon — that is what $\\text{C}_4\\text{H}_8\\text{Cl}_2$ going to $\\text{C}_4\\text{H}_8\\text{O}$ requires, since a *gem*-dihalide hydrolyses to an unstable *gem*-diol which at once loses water:\n\n$$\\ce{>CCl2 ->[H2O] >C(OH)2 -> >C=O + H2O}$$\n\nSo B is a carbonyl compound, and **where** the two chlorines sat decides which kind:\n\n- 1,1-dichlorobutane $\\to$ butanal (an **aldehyde**),\n- 2,2-dichlorobutane $\\to$ butan-2-one (a **ketone**).\n\n**Now use the two tests — and notice they do different jobs.**\n\n| Test | What it shows |\n| --- | --- |\n| Reacts with hydroxylamine | B has a **carbonyl group** (any aldehyde or ketone condenses to the oxime) |\n| **Does not** give Tollens' test | B is **not an aldehyde** — Tollens' reagent oxidises aldehydes to acids, depositing silver, and leaves ketones alone |\n\nThe hydroxylamine result on its own proves only that B is a carbonyl compound; it is the **negative** Tollens result that carries the information, and it rules out butanal.\n\n**So B is a ketone:** butan-2-one, $\\ce{CH3COCH2CH3}$, and therefore A is **2,2-dichlorobutane**, $\\ce{CH3CCl2CH2CH3}$.\n\n**Check the formula.** 2,2-dichlorobutane is $\\text{C}_4\\text{H}_8\\text{Cl}_2$ ✓ and butan-2-one is $\\text{C}_4\\text{H}_8\\text{O}$ ✓.\n\nNote that options (2) and (3) pair the wrong dihalide with the wrong product — each would require the carbonyl to appear at a carbon that bore no chlorine.\n\n**Answer: 2,2-Dichlorobutane and Butan-2-one**",
    "svg": null,
    "status": "published",
    "notes": ""

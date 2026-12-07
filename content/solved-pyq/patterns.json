@@ -291,6 +291,11 @@
    "id": "crossed-aldol-and-counting-pi-electrons",
    "name": "Crossed aldol between two aromatic carbonyls, then counting $\\pi$ electrons",
    "approach_note": "Only the partner with $\\alpha$-hydrogens can supply the carbanion, so a crossed condensation of an aryl aldehyde with an aryl ketone gives one clean chalcone. For the count, each benzene ring supplies 6 $\\pi$ electrons and each remaining double bond 2."
+  },
+  {
+   "id": "intramolecular-aldol-of-a-keto-aldehyde",
+   "name": "Intramolecular aldol of a keto-aldehyde",
+   "approach_note": "Two selectivities decide the product, and they point the same way. The **ketone** supplies the enolate, because its α-hydrogens are removed more readily under the reaction's thermodynamic control, and the **aldehyde** is the electrophile, being both more electrophilic and less hindered. Then ring size settles the rest: among the enolates available, the one that closes a **five- or six-membered** ring wins over any that would give a strained small ring or a floppy large one. Finish by dehydrating to put the new C=C in conjugation with the surviving carbonyl — the enone is the thermodynamic sink that drives the whole sequence."
   }
  ],
  "che.carbonyls.nucleophilic-addition-and-derivatives": [
@@ -308,6 +313,16 @@
    "id": "selective-reduction-then-amide-hydrolysis",
    "name": "Selective reduction of an aldehyde beside an amide, then hydrolysis",
    "approach_note": "NaBH$_4$ reduces aldehydes and ketones but leaves amides and esters alone — work out which group survives before moving on. Hot aqueous alkali then opens the lactam, and acidification gives the free acid, not the alcohol."
+  },
+  {
+   "id": "double-grignard-closing-a-ring-on-a-diketone",
+   "name": "A double Grignard closing a ring on a diketone",
+   "approach_note": "A di-Grignard has a carbanion at **each** end, so it attacks both carbonyls of a diketone and stitches the two fragments into a ring. Count the ring size before anything else: it is (carbons of the Grignard chain) + (the carbonyl carbons and everything between them). Each former carbonyl carbon ends up as a **tertiary alcohol** still carrying its original substituent, so a methyl ketone gives a carbon bearing both OH and CH₃. Nothing is lost and nothing is rearranged — the product is simply the two pieces joined at both ends."
+  },
+  {
+   "id": "one-equivalent-of-grignard-quenched-by-an-acidic-hydrogen",
+   "name": "One equivalent of Grignard quenched by an acidic hydrogen",
+   "approach_note": "A Grignard reagent is a powerful **base** as well as a nucleophile, and it reacts with any acidic O–H or N–H far faster than it adds to a carbonyl. So when a substrate carries a phenol, alcohol, acid or amine, the **first** equivalent is destroyed by simple proton transfer and is lost as the alkane. Count equivalents before drawing any addition: with only one equivalent available and one acidic hydrogen present, nothing adds to the carbonyl at all, and the acidic group is simply returned on aqueous work-up. The substrate comes back unchanged."
   }
  ],
  "che.carbonyls.preparation-and-reaction-sequences": [
@@ -325,6 +340,16 @@
    "id": "aromatic-sequence-then-a-mass-from-gas-volume",
    "name": "An aromatic substitution sequence, then a mass from a gas volume",
    "approach_note": "Follow the directing effects step by step — an alkyl group sends the next substituent para, and dichromate oxidises a side chain all the way to COOH. Then one mole of acid gives one mole of CO$_2$ with bicarbonate."
+  },
+  {
+   "id": "gem-dihalide-hydrolysis-to-a-carbonyl",
+   "name": "Hydrolysis of a gem-dihalide to a carbonyl",
+   "approach_note": "Two halogens on the **same** carbon hydrolyse to a *gem*-diol, which immediately loses water to give a carbonyl. So a 1,1-dihalide gives an **aldehyde** and a 2,2-dihalide gives a **ketone** — the position of the halogens, not their number, decides which. Then use the tests to tell the two apart: hydroxylamine (and 2,4-DNP) condense with *any* carbonyl and so prove nothing on their own, while **Tollens' reagent** is the discriminator, positive for aldehydes and negative for ketones. A compound that answers to hydroxylamine but fails Tollens is a ketone."
+  },
+  {
+   "id": "amide-to-acid-to-ester-identified-by-tests",
+   "name": "Amide to acid to ester, identified by tests",
+   "approach_note": "Work the clues in the order they are given. **Lassaigne's test positive for N** puts a nitrogen in the first compound; a **molar mass** then usually pins the formula outright. **Effervescence with aqueous NaHCO₃** is specific to a carboxylic acid — strong enough to displace carbonic acid, where a phenol is not — so it identifies the second compound without ambiguity. A **fruity smell** after EtOH/H₂SO₄ is an ester. Together these force the sequence amide → acid → ester, and the reagents confirm it: NaOH then H₃O⁺ hydrolyses an amide, and EtOH with hot H₂SO₄ is Fischer esterification."
   }
  ],
  "che.coordination.bonding-theories-and-metal-carbonyls": [

@@ -30,16 +30,23 @@
    "name": "Crossed aldol between two aromatic carbonyls, then counting $\\pi$ electrons",
    "approach_note": "Only the partner with $\\alpha$-hydrogens can supply the carbanion, so a crossed condensation of an aryl aldehyde with an aryl ketone gives one clean chalcone. For the count, each benzene ring supplies 6 $\\pi$ electrons and each remaining double bond 2.",
    "count": 1
+  },
+  {
+   "id": "intramolecular-aldol-of-a-keto-aldehyde",
+   "name": "Intramolecular aldol of a keto-aldehyde",
+   "approach_note": "Two selectivities decide the product, and they point the same way. The **ketone** supplies the enolate, because its α-hydrogens are removed more readily under the reaction's thermodynamic control, and the **aldehyde** is the electrophile, being both more electrophilic and less hindered. Then ring size settles the rest: among the enolates available, the one that closes a **five- or six-membered** ring wins over any that would give a strained small ring or a floppy large one. Finish by dehydrating to put the new C=C in conjugation with the surviving carbonyl — the enone is the thermodynamic sink that drives the whole sequence.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q66",
@@ -134,6 +141,45 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q68",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "intramolecular-aldol-of-a-keto-aldehyde",
+   "format": "single",
+   "question": "When $\\ce{CH3-CO-CH2-CH2-CH2-CH2-CHO}$ (6-oxoheptanal) undergoes intramolecular aldol condensation, the major product formed is :",
+   "options": [
+    "Cyclohept-2-en-1-one",
+    "2-Methylcyclopent-2-en-1-one",
+    "1-Acetylcyclopent-1-ene",
+    "2-Methylcyclopent-1-ene-1-carbaldehyde"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "1-Acetylcyclopent-1-ene"
+   },
+   "answer_source": "official",
+   "solution": "**Number the substrate.** 6-oxoheptanal has seven carbons:\n\n$$\\overset{1}{\\ce{CHO}}-\\overset{2}{\\ce{CH2}}-\\overset{3}{\\ce{CH2}}-\\overset{4}{\\ce{CH2}}-\\overset{5}{\\ce{CH2}}-\\overset{6}{\\ce{C}}(=\\ce{O})-\\overset{7}{\\ce{CH3}}$$\n\nThere are three sets of α-hydrogens — at C2 (α to the aldehyde) and at C5 and C7 (α to the ketone) — so three ring closures are conceivable. Two rules pick the winner.\n\n**Rule 1 — the ketone gives the enolate, the aldehyde takes the attack.** Aldehydes are both more electrophilic and less hindered than ketones, so the aldehyde is the **acceptor**; the enolate comes from the **ketone**. That eliminates the C2 enolate at once.\n\n**Rule 2 — five- and six-membered rings win.** Of the two ketone enolates:\n\n| Enolate | Attacks | Ring formed |\n| --- | --- | --- |\n| C5 | C1 | C1–C2–C3–C4–C5 = **5-membered** ✓ |\n| C7 | C1 | C1…C7 = 7-membered ✗ |\n\nThe five-membered closure is strongly preferred.\n\n**Carry it through.** C5 bonds to C1, giving a cyclopentane ring in which C1 bears an OH and C5 still carries the acetyl group $\\ce{-CO-CH3}$ (which was C6 and C7). Dehydration then removes the C1 hydroxyl together with the hydrogen on C5:\n\n$$\\ce{C1=C5}$$\n\nand this new double bond is conjugated with the acetyl carbonyl — the conjugated enone being exactly the thermodynamic sink that drives an aldol *condensation* past the aldol stage.\n\n**The product is 1-acetylcyclopentene** — a cyclopentene ring carrying $\\ce{-CO-CH3}$ on one of the doubly bonded carbons (the third structure).\n\n**Why the others are wrong.** The cycloheptenone comes from the disfavoured C7 enolate and a seven-membered closure. The 2-methylcyclopentenone would need a different carbon skeleton altogether. The methyl-substituted cyclopentene carbaldehyde arises from the **aldehyde** enolate attacking the **ketone** — the reverse of the selectivity in Rule 1.\n\n**Answer: 1-acetylcyclopentene** (the third structure).",
+   "svg": null,
+   "status": "published",
+   "notes": "The substrate is given here as a condensed formula rather than as a drawing; the four option structures are redrawn as original SVG.",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 160 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><line x1=\"76\" y1=\"48\" x2=\"102.58\" y2=\"60.8\"/><line x1=\"102.58\" y1=\"60.8\" x2=\"109.15\" y2=\"89.57\"/><line x1=\"100.64\" y1=\"66.69\" x2=\"104.85\" y2=\"85.1\"/><line x1=\"109.15\" y1=\"89.57\" x2=\"90.75\" y2=\"112.63\"/><line x1=\"90.75\" y1=\"112.63\" x2=\"61.25\" y2=\"112.63\"/><line x1=\"61.25\" y1=\"112.63\" x2=\"42.85\" y2=\"89.57\"/><line x1=\"42.85\" y1=\"89.57\" x2=\"49.42\" y2=\"60.8\"/><line x1=\"49.42\" y1=\"60.8\" x2=\"76\" y2=\"48\"/><line x1=\"77.6\" y1=\"48\" x2=\"77.6\" y2=\"30\"/><line x1=\"74.4\" y1=\"30\" x2=\"74.4\" y2=\"48\"/><text x=\"76\" y=\"26\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 170 145\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><line x1=\"66\" y1=\"37\" x2=\"95.48\" y2=\"58.42\"/><line x1=\"69.43\" y1=\"43.44\" x2=\"88.29\" y2=\"57.15\"/><line x1=\"95.48\" y1=\"58.42\" x2=\"84.22\" y2=\"93.08\"/><line x1=\"84.22\" y1=\"93.08\" x2=\"47.78\" y2=\"93.08\"/><line x1=\"47.78\" y1=\"93.08\" x2=\"36.52\" y2=\"58.42\"/><line x1=\"36.52\" y1=\"58.42\" x2=\"66\" y2=\"37\"/><line x1=\"95.48\" y1=\"58.42\" x2=\"124\" y2=\"42\"/><line x1=\"83.11\" y1=\"94.23\" x2=\"104.89\" y2=\"115.15\"/><line x1=\"107.11\" y1=\"112.85\" x2=\"85.33\" y2=\"91.93\"/><text x=\"110\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 190 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><line x1=\"62\" y1=\"35\" x2=\"91.48\" y2=\"56.42\"/><line x1=\"91.48\" y1=\"56.42\" x2=\"80.22\" y2=\"91.08\"/><line x1=\"80.22\" y1=\"91.08\" x2=\"43.78\" y2=\"91.08\"/><line x1=\"73.66\" y1=\"87.88\" x2=\"50.34\" y2=\"87.88\"/><line x1=\"43.78\" y1=\"91.08\" x2=\"32.52\" y2=\"56.42\"/><line x1=\"32.52\" y1=\"56.42\" x2=\"62\" y2=\"35\"/><line x1=\"80.22\" y1=\"91.08\" x2=\"118\" y2=\"82\"/><line x1=\"116.4\" y1=\"82\" x2=\"116.4\" y2=\"116\"/><line x1=\"119.6\" y1=\"116\" x2=\"119.6\" y2=\"82\"/><line x1=\"118\" y1=\"82\" x2=\"150\" y2=\"64\"/><text x=\"118\" y=\"122\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 190 160\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><line x1=\"62\" y1=\"39\" x2=\"91.48\" y2=\"60.42\"/><line x1=\"91.48\" y1=\"60.42\" x2=\"80.22\" y2=\"95.08\"/><line x1=\"80.22\" y1=\"95.08\" x2=\"43.78\" y2=\"95.08\"/><line x1=\"73.66\" y1=\"91.88\" x2=\"50.34\" y2=\"91.88\"/><line x1=\"43.78\" y1=\"95.08\" x2=\"32.52\" y2=\"60.42\"/><line x1=\"32.52\" y1=\"60.42\" x2=\"62\" y2=\"39\"/><line x1=\"80.22\" y1=\"95.08\" x2=\"118\" y2=\"80\"/><line x1=\"119.6\" y1=\"80\" x2=\"119.6\" y2=\"46\"/><line x1=\"116.4\" y1=\"46\" x2=\"116.4\" y2=\"80\"/><line x1=\"118\" y1=\"80\" x2=\"150\" y2=\"98\"/><line x1=\"43.78\" y1=\"95.08\" x2=\"20\" y2=\"128\"/><text x=\"118\" y=\"40\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"155\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H</text></svg>"
+   ]
   }
  ]
 }

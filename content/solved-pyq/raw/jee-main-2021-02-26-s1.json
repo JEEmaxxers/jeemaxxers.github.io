@@ -1353,22 +1353,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "gem-dihalide-hydrolysis-to-a-carbonyl",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$$\\text{A}\\ (\\text{C}_4\\text{H}_8\\text{Cl}_2) \\ \\xrightarrow[\\ 373\\ \\text{K}\\ ]{\\ \\text{Hydrolysis}\\ }\\ \\text{B}\\ (\\text{C}_4\\text{H}_8\\text{O})$$\n\nB reacts with Hydroxyl amine but does not give Tollen's test. Identify A and B.",
+   "options": [
+    "1,1-Dichlorobutane and Butanal",
+    "2,2-Dichlorobutane and Butanal",
+    "1,1-Dichlorobutane and 2-Butanone",
+    "2,2-Dichlorobutane and Butan-2-one"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "2,2-Dichlorobutane and Butan-2-one"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the hydrolysis does.** Both chlorines sit on the same carbon — that is what $\\text{C}_4\\text{H}_8\\text{Cl}_2$ going to $\\text{C}_4\\text{H}_8\\text{O}$ requires, since a *gem*-dihalide hydrolyses to an unstable *gem*-diol which at once loses water:\n\n$$\\ce{>CCl2 ->[H2O] >C(OH)2 -> >C=O + H2O}$$\n\nSo B is a carbonyl compound, and **where** the two chlorines sat decides which kind:\n\n- 1,1-dichlorobutane $\\to$ butanal (an **aldehyde**),\n- 2,2-dichlorobutane $\\to$ butan-2-one (a **ketone**).\n\n**Now use the two tests — and notice they do different jobs.**\n\n| Test | What it shows |\n| --- | --- |\n| Reacts with hydroxylamine | B has a **carbonyl group** (any aldehyde or ketone condenses to the oxime) |\n| **Does not** give Tollens' test | B is **not an aldehyde** — Tollens' reagent oxidises aldehydes to acids, depositing silver, and leaves ketones alone |\n\nThe hydroxylamine result on its own proves only that B is a carbonyl compound; it is the **negative** Tollens result that carries the information, and it rules out butanal.\n\n**So B is a ketone:** butan-2-one, $\\ce{CH3COCH2CH3}$, and therefore A is **2,2-dichlorobutane**, $\\ce{CH3CCl2CH2CH3}$.\n\n**Check the formula.** 2,2-dichlorobutane is $\\text{C}_4\\text{H}_8\\text{Cl}_2$ ✓ and butan-2-one is $\\text{C}_4\\text{H}_8\\text{O}$ ✓.\n\nNote that options (2) and (3) pair the wrong dihalide with the wrong product — each would require the carbonyl to appear at a carbon that bore no chlorine.\n\n**Answer: 2,2-Dichlorobutane and Butan-2-one**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q45",

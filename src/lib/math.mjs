@@ -1,5 +1,8 @@
 /** Build-time math + markdown. Everything is rendered to HTML during the build: no client-side JS. */
 import katex from "katex";
+// mhchem gives KaTeX the \ce{} command, so chemical equations can be typed as chemistry
+// rather than hand-spaced maths. It registers itself on the katex instance above.
+import "katex/contrib/mhchem";
 import { marked } from "marked";
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

@@ -18,7 +18,9 @@
  *   }
  *
  * Point references are either a literal [x, y] or "r<ring>.<vertex>". Ring vertex 0 sits at the
- * angle `rot` (default -90, i.e. straight up) and the rest run clockwise every 60 degrees.
+ * angle `rot` (default -90, i.e. straight up) and the rest run clockwise every 360/n degrees, where
+ * `n` is the ring size (default 6). A six-ring defaults to alternating double bonds, [0, 2, 4];
+ * any other size defaults to none, so a plain cyclopentane needs no `double` key at all.
  */
 
 const DEG = Math.PI / 180;
@@ -31,9 +33,14 @@ export function formula(text) {
   return String(text).replace(/([A-Za-z\)\]])(\d+)/g, (_, pre, d) => pre + [...d].map((c) => SUB[c]).join(""));
 }
 
+function ringSides(ring) {
+  return ring.n ?? 6;
+}
+
 function ringVertex(ring, i) {
   const r = ring.r ?? 34;
-  const a = ((ring.rot ?? -90) + 60 * i) * DEG;
+  const n = ringSides(ring);
+  const a = ((ring.rot ?? -90) + (360 / n) * i) * DEG;
   return [ring.cx + r * Math.cos(a), ring.cy + r * Math.sin(a)];
 }
 
@@ -43,7 +50,7 @@ function resolve(ref, rings) {
   if (!m) throw new Error(`chem-svg: cannot resolve point "${ref}"`);
   const ring = rings[Number(m[1])];
   if (!ring) throw new Error(`chem-svg: no ring ${m[1]}`);
-  return ringVertex(ring, Number(m[2]) % 6);
+  return ringVertex(ring, Number(m[2]) % ringSides(ring));
 }
 
 const key = (p) => `${Math.round(p[0])},${Math.round(p[1])}`;
@@ -208,9 +215,10 @@ export function renderSpec(spec) {
   const out = [];
 
   for (const ring of rings) {
-    const dbl = new Set(ring.double ?? [0, 2, 4]);
+    const sides = ringSides(ring);
+    const dbl = new Set(ring.double ?? (sides === 6 ? [0, 2, 4] : []));
     const centre = [ring.cx, ring.cy];
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < sides; i++) {
       const a = ringVertex(ring, i), b = ringVertex(ring, i + 1);
       const [p, q] = trimmed(a, b, clearAt(a), clearAt(b));
       out.push(line(p, q));
