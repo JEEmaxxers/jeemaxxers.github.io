@@ -29,16 +29,32 @@
    "id": "deviation-from-raoults-law",
    "name": "Judging deviation from Raoult's law",
    "approach_note": "Compare the A–B interaction in the mixture with the A–A and B–B interactions in the pure liquids. Weaker in the mixture — typically because one component's hydrogen bonds get broken up — means the molecules escape more easily, giving a **positive** deviation; stronger new interactions give a negative one.",
+   "count": 2
+  },
+  {
+   "id": "react-a-gas-with-a-base-then-find-the-lowering",
+   "name": "React a gas with a base, then find the lowering",
+   "approach_note": "Two separate problems in sequence. First the **stoichiometry**: find the moles of each reactant and decide *which salt* forms — an acidic gas with one equivalent of hydroxide gives the hydrogen salt (NaHSO₃), with two it gives the normal salt (Na₂SO₃). Then the **colligative** part: count the particles that salt releases ($i$) and use\n\n$$\\Delta P = P^\\circ\\,x_{\\text{solute}} \\approx P^\\circ\\,\\frac{i\\,n_{\\text{solute}}}{n_{\\text{solvent}}}$$\n\nfor a dilute solution. Getting the salt wrong changes $i$ and the mole count together, so the stoichiometry step is worth doing carefully before any vapour pressure is touched.",
+   "count": 1
+  },
+  {
+   "id": "azeotrope-type-from-the-deviation",
+   "name": "Azeotrope type from the direction of deviation",
+   "approach_note": "The two ideas are the same idea. **Positive** deviation means the unlike molecules attract each other *less* than the like ones do, so escaping is easier, the vapour pressure is raised and the mixture boils **lower** than either component — a **minimum boiling** azeotrope. **Negative** deviation is the mirror image: a new strong attraction (usually hydrogen bonding, as in phenol with aniline or chloroform with acetone) holds molecules in, lowering the vapour pressure and giving a **maximum boiling** azeotrope. So the whole question reduces to asking whether mixing creates a new attraction or destroys an existing one.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 3,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s1-q54",
@@ -135,6 +151,100 @@
    },
    "answer_source": "official",
    "solution": "**Statement I — check the mole fraction.**\n\nTake $100$ g of solution: $30$ g methanol and $70$ g $\\mathrm{CCl_4}$.\n\n$$M_{\\mathrm{CH_3OH}}=12+4(1)+16=32,\\qquad M_{\\mathrm{CCl_4}}=12+4(35.5)=154.$$\n\n$$n_{\\mathrm{CH_3OH}}=\\frac{30}{32}=0.9375,\\qquad n_{\\mathrm{CCl_4}}=\\frac{70}{154}=0.4545.$$\n\n$$x_{\\mathrm{CCl_4}}=\\frac{0.4545}{0.9375+0.4545}=\\frac{0.4545}{1.3920}=0.327\\approx0.33.$$\n\n**Statement I is true.**\n\n**Statement II — the deviation.**\n\nPure methanol is extensively hydrogen bonded. Adding $\\mathrm{CCl_4}$, which cannot hydrogen bond, pushes between the methanol molecules and **breaks** those hydrogen bonds. The new methanol–$\\mathrm{CCl_4}$ interactions are weaker than the methanol–methanol ones they replace, so molecules escape into the vapour more easily than Raoult's law predicts.\n\nThat is a **positive** deviation, with $\\Delta H_{\\text{mix}}>0$ and $\\Delta V_{\\text{mix}}>0$. **Statement II is true.**\n\nBoth statements are true.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q52",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "azeotrope-type-from-the-deviation",
+   "format": "single",
+   "question": "Which of the following binary mixture does not show the behaviour of minimum boiling azeotropes?",
+   "options": [
+    "$\\ce{H2O} + \\ce{CH3COC2H5}$",
+    "$\\ce{CS2} + \\ce{CH3COCH3}$",
+    "$\\ce{CH3OH} + \\ce{CHCl3}$",
+    "$\\ce{C6H5OH} + \\ce{C6H5NH2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\ce{C6H5OH} + \\ce{C6H5NH2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Link the two ideas first.** A **minimum boiling** azeotrope is simply what a strongly **positive** deviation from Raoult's law produces: weaker A–B attractions raise the vapour pressure, so the mixture boils below both pure components. A **negative** deviation does the reverse and gives a **maximum boiling** azeotrope. So the question is really asking which mixture deviates *negatively*.\n\n**Examine each pair.**\n\n| Mixture | Interaction on mixing | Deviation | Azeotrope |\n| --- | --- | --- | --- |\n| Water + butanone | Water's own hydrogen-bond network is broken up by the ketone | Positive | minimum boiling |\n| $\\ce{CS2}$ + acetone | Acetone's dipole–dipole attractions replaced by weak dispersion forces | Positive | minimum boiling |\n| Methanol + chloroform | Methanol's hydrogen-bonded network is disrupted | Positive | minimum boiling |\n| **Phenol + aniline** | A **strong new** O–H⋯N hydrogen bond forms between the two | **Negative** | **maximum boiling** ✓ |\n\n**Phenol with aniline is the odd one out.** Phenol is a good hydrogen-bond donor and aniline's nitrogen a good acceptor, so the unlike pair attracts each other *more* strongly than either attracts its own kind. Escaping tendency falls, the vapour pressure drops below Raoult's prediction, mixing is exothermic, and the mixture forms a **maximum** boiling azeotrope — not a minimum one.\n\nIn the other three cases mixing **destroys** an existing association (hydrogen bonding in water and methanol, dipole–dipole attraction in acetone) and creates nothing comparable in its place.\n\n**Answer: $\\ce{C6H5OH} + \\ce{C6H5NH2}$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q62",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 62,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "deviation-from-raoults-law",
+   "format": "single",
+   "question": "Identify the mixture that shows positive deviations from Raoult's Law",
+   "options": [
+    "$\\ce{CHCl3} + \\ce{(CH3)2CO}$",
+    "$\\ce{(CH3)2CO} + \\ce{C6H5NH2}$",
+    "$\\ce{CHCl3} + \\ce{C6H6}$",
+    "$\\ce{(CH3)2CO} + \\ce{CS2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\ce{(CH3)2CO} + \\ce{CS2}$"
+   },
+   "answer_source": "official",
+   "solution": "**The test.** A mixture deviates **positively** when the A–B attraction is *weaker* than the A–A and B–B attractions it replaces. Molecules then escape more easily, the vapour pressure exceeds Raoult's prediction, and mixing is endothermic with a volume increase. A **negative** deviation means a new, stronger attraction has been created between the unlike molecules — in practice, almost always hydrogen bonding.\n\n**Take the options in turn.**\n\n| Mixture | What happens on mixing | Deviation |\n| --- | --- | --- |\n| $\\ce{CHCl3} + \\ce{(CH3)2CO}$ | The acidic C–H of chloroform hydrogen-bonds to the acetone carbonyl — a **new** attraction | **Negative** |\n| $\\ce{(CH3)2CO} + \\ce{C6H5NH2}$ | Aniline's N–H hydrogen-bonds to the acetone C=O | **Negative** |\n| $\\ce{CHCl3} + \\ce{C6H6}$ | Chloroform's acidic H interacts with the benzene $\\pi$ cloud | roughly ideal / slightly negative |\n| $\\ce{(CH3)2CO} + \\ce{CS2}$ | Strong **dipole–dipole** forces between acetone molecules are replaced by weak dispersion forces with non-polar $\\ce{CS2}$ | **Positive** ✓ |\n\n**Why acetone + carbon disulphide is the one.** Acetone is markedly polar and its molecules hold each other through dipole–dipole attraction. Carbon disulphide is linear and non-polar, so a $\\ce{CS2}$ neighbour cannot replace what an acetone neighbour provided. Breaking up acetone's own associations therefore costs more than the new interaction returns: escaping tendency rises, the vapour pressure is higher than Raoult's law predicts, and the pair forms a **minimum boiling azeotrope**.\n\nNote the pattern in the three rejected options: each creates a hydrogen bond across the pair, which is the signature of negative deviation.\n\n**Answer: $\\ce{(CH3)2CO} + \\ce{CS2}$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q54",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 54,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "react-a-gas-with-a-base-then-find-the-lowering",
+   "format": "numerical",
+   "question": "224 mL of $\\ce{SO2(g)}$ at 298 K and 1 atm is passed through 100 mL of 0.1 M NaOH solution. The non-volatile solute produced is dissolved in 36 g of water. The lowering of vapour pressure of solution (assuming the solution is dilute) $\\left(P^\\circ_{(\\ce{H2O})} = 24\\ \\text{mm of Hg}\\right)$ is $x \\times 10^{-2}$ mm of Hg, the value of $x$ is ______. (Integer answer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 24,
+    "text": "24"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — moles of each reactant.**\n\n$$n(\\ce{SO2}) = \\frac{224\\ \\text{mL}}{22400\\ \\text{mL mol}^{-1}} = 0.01\\ \\text{mol}, \\qquad n(\\ce{NaOH}) = 0.100\\ \\text{L}\\times0.1\\ \\text{M} = 0.01\\ \\text{mol}.$$\n\n**Step 2 — which salt forms?** This is the step that decides everything. The two possibilities need different amounts of base:\n\n$$\\ce{SO2 + 2NaOH -> Na2SO3 + H2O} \\qquad \\ce{SO2 + NaOH -> NaHSO3}$$\n\nHere $\\ce{SO2}$ and $\\ce{NaOH}$ are present in a **1 : 1** ratio, which is exactly the stoichiometry of the second reaction. There is not enough hydroxide to reach the normal salt, so the product is the **hydrogen salt**:\n\n$$n(\\ce{NaHSO3}) = 0.01\\ \\text{mol}.$$\n\n**Step 3 — count the particles.** Sodium hydrogen sulphite is a strong electrolyte:\n\n$$\\ce{NaHSO3 -> Na+ + HSO3-} \\quad\\Longrightarrow\\quad i = 2.$$\n\nSo the dissolved particles number $0.01 \\times 2 = 0.02$ mol.\n\n**Step 4 — the lowering of vapour pressure.** Water: $36\\ \\text{g} \\div 18\\ \\text{g mol}^{-1} = 2$ mol. For a dilute solution,\n\n$$\\frac{\\Delta P}{P^\\circ} = x_{\\text{solute}} \\approx \\frac{n_{\\text{particles}}}{n_{\\text{water}}} = \\frac{0.02}{2} = 0.01.$$\n\n$$\\Delta P = 24 \\times 0.01 = 0.24\\ \\text{mm Hg} = 24\\times10^{-2}\\ \\text{mm Hg}.$$\n\n**Read off $x$:** $x = 24$.\n\n**What would change with the other salt.** Had the base been in excess and $\\ce{Na2SO3}$ formed, there would be only 0.005 mol of salt but $i = 3$, giving 0.015 mol of particles and $\\Delta P = 0.18$ mm Hg. The stoichiometry and the van't Hoff factor pull in opposite directions, so neither can be guessed.\n\n**Answer: 24**",
    "svg": null,
    "status": "published",
    "notes": ""

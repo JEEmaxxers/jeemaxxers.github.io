@@ -1906,22 +1906,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "deviation-from-raoults-law",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the mixture that shows positive deviations from Raoult's Law",
+   "options": [
+    "$\\ce{CHCl3} + \\ce{(CH3)2CO}$",
+    "$\\ce{(CH3)2CO} + \\ce{C6H5NH2}$",
+    "$\\ce{CHCl3} + \\ce{C6H6}$",
+    "$\\ce{(CH3)2CO} + \\ce{CS2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\ce{(CH3)2CO} + \\ce{CS2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The test.** A mixture deviates **positively** when the A–B attraction is *weaker* than the A–A and B–B attractions it replaces. Molecules then escape more easily, the vapour pressure exceeds Raoult's prediction, and mixing is endothermic with a volume increase. A **negative** deviation means a new, stronger attraction has been created between the unlike molecules — in practice, almost always hydrogen bonding.\n\n**Take the options in turn.**\n\n| Mixture | What happens on mixing | Deviation |\n| --- | --- | --- |\n| $\\ce{CHCl3} + \\ce{(CH3)2CO}$ | The acidic C–H of chloroform hydrogen-bonds to the acetone carbonyl — a **new** attraction | **Negative** |\n| $\\ce{(CH3)2CO} + \\ce{C6H5NH2}$ | Aniline's N–H hydrogen-bonds to the acetone C=O | **Negative** |\n| $\\ce{CHCl3} + \\ce{C6H6}$ | Chloroform's acidic H interacts with the benzene $\\pi$ cloud | roughly ideal / slightly negative |\n| $\\ce{(CH3)2CO} + \\ce{CS2}$ | Strong **dipole–dipole** forces between acetone molecules are replaced by weak dispersion forces with non-polar $\\ce{CS2}$ | **Positive** ✓ |\n\n**Why acetone + carbon disulphide is the one.** Acetone is markedly polar and its molecules hold each other through dipole–dipole attraction. Carbon disulphide is linear and non-polar, so a $\\ce{CS2}$ neighbour cannot replace what an acetone neighbour provided. Breaking up acetone's own associations therefore costs more than the new interaction returns: escaping tendency rises, the vapour pressure is higher than Raoult's law predicts, and the pair forms a **minimum boiling azeotrope**.\n\nNote the pattern in the three rejected options: each creates a hydrogen bond across the pair, which is the signature of negative deviation.\n\n**Answer: $\\ce{(CH3)2CO} + \\ce{CS2}$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q63",

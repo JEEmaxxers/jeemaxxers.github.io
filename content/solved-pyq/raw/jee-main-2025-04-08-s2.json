@@ -1626,22 +1626,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "azeotrope-type-from-the-deviation",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Which of the following binary mixture does not show the behaviour of minimum boiling azeotropes?",
+   "options": [
+    "$\\ce{H2O} + \\ce{CH3COC2H5}$",
+    "$\\ce{CS2} + \\ce{CH3COCH3}$",
+    "$\\ce{CH3OH} + \\ce{CHCl3}$",
+    "$\\ce{C6H5OH} + \\ce{C6H5NH2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\ce{C6H5OH} + \\ce{C6H5NH2}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Link the two ideas first.** A **minimum boiling** azeotrope is simply what a strongly **positive** deviation from Raoult's law produces: weaker A–B attractions raise the vapour pressure, so the mixture boils below both pure components. A **negative** deviation does the reverse and gives a **maximum boiling** azeotrope. So the question is really asking which mixture deviates *negatively*.\n\n**Examine each pair.**\n\n| Mixture | Interaction on mixing | Deviation | Azeotrope |\n| --- | --- | --- | --- |\n| Water + butanone | Water's own hydrogen-bond network is broken up by the ketone | Positive | minimum boiling |\n| $\\ce{CS2}$ + acetone | Acetone's dipole–dipole attractions replaced by weak dispersion forces | Positive | minimum boiling |\n| Methanol + chloroform | Methanol's hydrogen-bonded network is disrupted | Positive | minimum boiling |\n| **Phenol + aniline** | A **strong new** O–H⋯N hydrogen bond forms between the two | **Negative** | **maximum boiling** ✓ |\n\n**Phenol with aniline is the odd one out.** Phenol is a good hydrogen-bond donor and aniline's nitrogen a good acceptor, so the unlike pair attracts each other *more* strongly than either attracts its own kind. Escaping tendency falls, the vapour pressure drops below Raoult's prediction, mixing is exothermic, and the mixture forms a **maximum** boiling azeotrope — not a minimum one.\n\nIn the other three cases mixing **destroys** an existing association (hydrogen bonding in water and methanol, dipole–dipole attraction in acetone) and creates nothing comparable in its place.\n\n**Answer: $\\ce{C6H5OH} + \\ce{C6H5NH2}$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q53",
@@ -1655,22 +1660,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "dissociation-constant-from-freezing-point-depression",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "$$\\ce{HA(aq) <=> H+(aq) + A^-(aq)}$$\n\nThe freezing point depression of a 0.1 m aqueous solution of a monobasic weak acid HA is 0.20 °C. The dissociation constant for the acid is\n\nGiven : $K_f(\\ce{H2O}) = 1.8$ K kg mol$^{-1}$, molality $\\equiv$ molarity",
+   "options": [
+    "$1.1 \\times 10^{-2}$",
+    "$1.38 \\times 10^{-3}$",
+    "$1.89 \\times 10^{-1}$",
+    "$1.90 \\times 10^{-3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$1.38 \\times 10^{-3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — the van't Hoff factor.**\n\n$$i = \\frac{\\Delta T_f}{K_f\\,m} = \\frac{0.20}{(1.8)(0.1)} = \\frac{0.20}{0.18} = 1.1111.$$\n\nThat $i$ lies just above 1, exactly as it should for a **weak** acid: only a small fraction of the molecules have broken up.\n\n**Step 2 — the degree of dissociation.** One HA gives two particles, so\n\n$$i = 1 + \\alpha \\quad\\Longrightarrow\\quad \\alpha = i - 1 = 0.1111.$$\n\nAbout 11% of the acid is ionised.\n\n**Step 3 — the dissociation constant.** With $C = 0.1$ M (the question lets us equate molality and molarity),\n\n$$K_a = \\frac{C\\alpha^2}{1-\\alpha} = \\frac{(0.1)(0.1111)^2}{1-0.1111} = \\frac{(0.1)(0.012346)}{0.8889} = \\frac{1.2346\\times10^{-3}}{0.8889}$$\n\n$$K_a = 1.389\\times10^{-3} \\approx 1.38\\times10^{-3}.$$\n\n**Keep the $(1-\\alpha)$.** Dropping it would give $K_a = C\\alpha^2 = 1.23\\times10^{-3}$, which is about 11% low and would point at no option cleanly. The approximation $K_a \\approx C\\alpha^2$ is only safe when $\\alpha$ is a few per cent at most, and 11% is past that.\n\n**Answer: $1.38 \\times 10^{-3}$**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q54",

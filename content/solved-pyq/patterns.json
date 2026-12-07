@@ -1109,6 +1109,16 @@
    "id": "deviation-from-raoults-law",
    "name": "Judging deviation from Raoult's law",
    "approach_note": "Compare the A–B interaction in the mixture with the A–A and B–B interactions in the pure liquids. Weaker in the mixture — typically because one component's hydrogen bonds get broken up — means the molecules escape more easily, giving a **positive** deviation; stronger new interactions give a negative one."
+  },
+  {
+   "id": "react-a-gas-with-a-base-then-find-the-lowering",
+   "name": "React a gas with a base, then find the lowering",
+   "approach_note": "Two separate problems in sequence. First the **stoichiometry**: find the moles of each reactant and decide *which salt* forms — an acidic gas with one equivalent of hydroxide gives the hydrogen salt (NaHSO₃), with two it gives the normal salt (Na₂SO₃). Then the **colligative** part: count the particles that salt releases ($i$) and use\n\n$$\\Delta P = P^\\circ\\,x_{\\text{solute}} \\approx P^\\circ\\,\\frac{i\\,n_{\\text{solute}}}{n_{\\text{solvent}}}$$\n\nfor a dilute solution. Getting the salt wrong changes $i$ and the mole count together, so the stoichiometry step is worth doing carefully before any vapour pressure is touched."
+  },
+  {
+   "id": "azeotrope-type-from-the-deviation",
+   "name": "Azeotrope type from the direction of deviation",
+   "approach_note": "The two ideas are the same idea. **Positive** deviation means the unlike molecules attract each other *less* than the like ones do, so escaping is easier, the vapour pressure is raised and the mixture boils **lower** than either component — a **minimum boiling** azeotrope. **Negative** deviation is the mirror image: a new strong attraction (usually hydrogen bonding, as in phenol with aniline or chloroform with acetone) holds molecules in, lowering the vapour pressure and giving a **maximum boiling** azeotrope. So the whole question reduces to asking whether mixing creates a new attraction or destroys an existing one."
   }
  ],
  "che.solutions.freezing-and-boiling-point": [
@@ -1126,6 +1136,11 @@
    "id": "comparing-kf-and-kb",
    "name": "Comparing the freezing and boiling constants",
    "approach_note": "For water $K_f=1.86$ and $K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}$, so $K_f$ is the larger by more than a factor of three. For the same solution that makes the **depression in freezing point** bigger than the elevation in boiling point — the opposite of what the statement form of this question usually asserts."
+  },
+  {
+   "id": "dissociation-constant-from-freezing-point-depression",
+   "name": "Dissociation constant from a freezing point depression",
+   "approach_note": "Three steps, each feeding the next. Get $i$ from the measurement, $i = \\Delta T_f/(K_f m)$. Convert it to the degree of dissociation: for an acid breaking into **two** particles, $i = 1+\\alpha$, so $\\alpha = i-1$. Then put $\\alpha$ into the equilibrium expression\n\n$$K_a = \\frac{C\\alpha^2}{1-\\alpha}.$$\n\nDo **not** drop the $(1-\\alpha)$ here: with $\\alpha$ around 0.1 it changes the answer by more than 10%, and the options in this family are usually spaced closely enough to punish the approximation."
   }
  ],
  "che.solutions.osmotic-pressure": [

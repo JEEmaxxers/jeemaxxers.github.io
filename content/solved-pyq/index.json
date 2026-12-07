@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 844,
+   "count": 849,
    "years": [
     2026,
     2025,
@@ -2184,7 +2184,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 267,
+     "count": 272,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2277,6 +2277,99 @@
              "id": "ionisation-energy-per-mole-from-a-threshold-wavelength",
              "name": "Ionisation energy per mole from a threshold wavelength",
              "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.solutions",
+         "slug": "solutions",
+         "fullSlug": "che-solutions",
+         "name": "Solutions & Colligative Properties",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "che.solutions.concentration-and-raoults-law",
+           "slug": "concentration-and-raoults-law",
+           "name": "Concentration terms and Raoult's law",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "mole-fraction-from-a-weight-percentage",
+             "name": "Mole fraction from a weight percentage",
+             "count": 1
+            },
+            {
+             "id": "vapour-pressure-from-raoults-law",
+             "name": "Vapour pressure of a solution from Raoult's law",
+             "count": 1
+            },
+            {
+             "id": "deviation-from-raoults-law",
+             "name": "Judging deviation from Raoult's law",
+             "count": 2
+            },
+            {
+             "id": "react-a-gas-with-a-base-then-find-the-lowering",
+             "name": "React a gas with a base, then find the lowering",
+             "count": 1
+            },
+            {
+             "id": "azeotrope-type-from-the-deviation",
+             "name": "Azeotrope type from the direction of deviation",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.solutions.freezing-and-boiling-point",
+           "slug": "freezing-and-boiling-point",
+           "name": "Freezing point depression and boiling point elevation",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "van-t-hoff-factor-and-dissociation",
+             "name": "Van't Hoff factor and the degree of dissociation",
+             "count": 2
+            },
+            {
+             "id": "combining-two-colligative-properties",
+             "name": "Combining two colligative properties",
+             "count": 1
+            },
+            {
+             "id": "comparing-kf-and-kb",
+             "name": "Comparing the freezing and boiling constants",
+             "count": 1
+            },
+            {
+             "id": "dissociation-constant-from-freezing-point-depression",
+             "name": "Dissociation constant from a freezing point depression",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.solutions.osmotic-pressure",
+           "slug": "osmotic-pressure",
+           "name": "Osmotic pressure",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "osmotic-pressure-on-mixing-two-solutions",
+             "name": "Osmotic pressure on mixing two solutions",
+             "count": 1
+            },
+            {
+             "id": "molar-mass-from-osmotic-pressure",
+             "name": "Molar mass from osmotic pressure",
+             "count": 1
+            },
+            {
+             "id": "comparing-tonicity-across-a-membrane",
+             "name": "Comparing tonicity across a membrane",
+             "count": 2
             }
            ]
           }
@@ -2414,84 +2507,6 @@
             {
              "id": "bomb-calorimeter-internal-energy-to-enthalpy",
              "name": "From bomb calorimeter heat to enthalpy",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.solutions",
-         "slug": "solutions",
-         "fullSlug": "che-solutions",
-         "name": "Solutions & Colligative Properties",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "che.solutions.osmotic-pressure",
-           "slug": "osmotic-pressure",
-           "name": "Osmotic pressure",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "osmotic-pressure-on-mixing-two-solutions",
-             "name": "Osmotic pressure on mixing two solutions",
-             "count": 1
-            },
-            {
-             "id": "molar-mass-from-osmotic-pressure",
-             "name": "Molar mass from osmotic pressure",
-             "count": 1
-            },
-            {
-             "id": "comparing-tonicity-across-a-membrane",
-             "name": "Comparing tonicity across a membrane",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.solutions.concentration-and-raoults-law",
-           "slug": "concentration-and-raoults-law",
-           "name": "Concentration terms and Raoult's law",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "mole-fraction-from-a-weight-percentage",
-             "name": "Mole fraction from a weight percentage",
-             "count": 1
-            },
-            {
-             "id": "vapour-pressure-from-raoults-law",
-             "name": "Vapour pressure of a solution from Raoult's law",
-             "count": 1
-            },
-            {
-             "id": "deviation-from-raoults-law",
-             "name": "Judging deviation from Raoult's law",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.solutions.freezing-and-boiling-point",
-           "slug": "freezing-and-boiling-point",
-           "name": "Freezing point depression and boiling point elevation",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "van-t-hoff-factor-and-dissociation",
-             "name": "Van't Hoff factor and the degree of dissociation",
-             "count": 1
-            },
-            {
-             "id": "combining-two-colligative-properties",
-             "name": "Combining two colligative properties",
-             "count": 1
-            },
-            {
-             "id": "comparing-kf-and-kb",
-             "name": "Comparing the freezing and boiling constants",
              "count": 1
             }
            ]
@@ -5847,10 +5862,10 @@
   }
  },
  "totals": {
-  "published": 844,
+  "published": 849,
   "held": 18,
-  "notTranscribed": 158,
+  "notTranscribed": 153,
   "subtopics": 234,
-  "patterns": 650
+  "patterns": 653
  }
 }

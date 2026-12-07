@@ -17,7 +17,7 @@
    "id": "van-t-hoff-factor-and-dissociation",
    "name": "Van't Hoff factor and the degree of dissociation",
    "approach_note": "Get $i$ from the measured colligative effect, $\\Delta T_f=i\\,K_f\\,m$. For a weak monobasic acid $i=1+\\alpha$, so $\\alpha$ follows at once, and then $K_a=\\dfrac{C\\alpha^2}{1-\\alpha}$. Keep $\\alpha$ to several digits — it is small, and rounding it early moves $K_a$ by a whole power of ten.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "combining-two-colligative-properties",
@@ -30,16 +30,24 @@
    "name": "Comparing the freezing and boiling constants",
    "approach_note": "For water $K_f=1.86$ and $K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}$, so $K_f$ is the larger by more than a factor of three. For the same solution that makes the **depression in freezing point** bigger than the elevation in boiling point — the opposite of what the statement form of this question usually asserts.",
    "count": 1
+  },
+  {
+   "id": "dissociation-constant-from-freezing-point-depression",
+   "name": "Dissociation constant from a freezing point depression",
+   "approach_note": "Three steps, each feeding the next. Get $i$ from the measurement, $i = \\Delta T_f/(K_f m)$. Convert it to the degree of dissociation: for an acid breaking into **two** particles, $i = 1+\\alpha$, so $\\alpha = i-1$. Then put $\\alpha$ into the equilibrium expression\n\n$$K_a = \\frac{C\\alpha^2}{1-\\alpha}.$$\n\nDo **not** drop the $(1-\\alpha)$ here: with $\\alpha$ around 0.1 it changes the answer by more than 10%, and the options in this family are usually spaced closely enough to punish the approximation.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q55",
@@ -132,6 +140,67 @@
    "answer_source": "official",
    "solution": "**A — compare $K_b$ and $K_f$ for water.**\n\n$$K_f=1.86\\ \\mathrm{K\\,kg\\,mol^{-1}},\\qquad K_b=0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}.$$\n\n$K_f$ is the larger by more than a factor of three, so the claim that $K_b>K_f$ is wrong. **A is not correct.**\n\n**B — compare the two effects for one solution.**\n\nBoth follow $\\Delta T=K\\,m$ with the **same** molality, so the one with the bigger constant wins:\n\n$$\\Delta T_f=1.86\\,m>\\Delta T_b=0.52\\,m.$$\n\nThe depression in freezing point is the larger, so B has it backwards. **B is not correct.**\n\n**C — molar masses of proteins.**\n\nProteins have enormous molar masses, so their solutions are extremely dilute and the freezing and boiling point changes are far too small to measure reliably. Osmotic pressure is measurable at these concentrations and is used at room temperature, which also avoids denaturing the protein. **C is correct**, so it is not part of the answer.\n\n**D — the benzoic acid dimer.**\n\nBenzoic acid does dimerise in benzene, which is why its van't Hoff factor there is about $0.5$. But the dimer is held together by **two** hydrogen bonds, not one: each $\\mathrm{O{-}H}$ donates to the carbonyl oxygen of the other molecule, closing an eight-membered ring. The structure drawn shows a single hydrogen bond and so does not represent the dimer. **D is not correct.**\n\nThe statements that are not correct are **A, B and D**.",
    "svg": "<svg viewBox=\"0 0 420 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 74 78 L 100 78\"/><path d=\"M 105 62 L 105 48\"/><path d=\"M 111 62 L 111 48\"/><path d=\"M 120 78 L 142 78\"/><path d=\"M 182 78 L 238 78\" stroke-dasharray=\"2 5\"/><path d=\"M 258 74 L 276 74\"/><path d=\"M 258 82 L 276 82\"/><path d=\"M 290 62 L 290 48\"/><path d=\"M 300 78 L 322 78\"/><text x=\"50\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">6</tspan><tspan dy=\"-3.38\"> </tspan>H<tspan font-size=\"10\" dy=\"3.38\">5</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"108\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"108\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"160\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"248\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"290\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"290\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"348\" y=\"78\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C<tspan font-size=\"10\" dy=\"3.38\">6</tspan><tspan dy=\"-3.38\"> </tspan>H<tspan font-size=\"10\" dy=\"3.38\">5</tspan><tspan dy=\"-3.38\"> </tspan></text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q53",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 53,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "dissociation-constant-from-freezing-point-depression",
+   "format": "single",
+   "question": "$$\\ce{HA(aq) <=> H+(aq) + A^-(aq)}$$\n\nThe freezing point depression of a 0.1 m aqueous solution of a monobasic weak acid HA is 0.20 °C. The dissociation constant for the acid is\n\nGiven : $K_f(\\ce{H2O}) = 1.8$ K kg mol$^{-1}$, molality $\\equiv$ molarity",
+   "options": [
+    "$1.1 \\times 10^{-2}$",
+    "$1.38 \\times 10^{-3}$",
+    "$1.89 \\times 10^{-1}$",
+    "$1.90 \\times 10^{-3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$1.38 \\times 10^{-3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the van't Hoff factor.**\n\n$$i = \\frac{\\Delta T_f}{K_f\\,m} = \\frac{0.20}{(1.8)(0.1)} = \\frac{0.20}{0.18} = 1.1111.$$\n\nThat $i$ lies just above 1, exactly as it should for a **weak** acid: only a small fraction of the molecules have broken up.\n\n**Step 2 — the degree of dissociation.** One HA gives two particles, so\n\n$$i = 1 + \\alpha \\quad\\Longrightarrow\\quad \\alpha = i - 1 = 0.1111.$$\n\nAbout 11% of the acid is ionised.\n\n**Step 3 — the dissociation constant.** With $C = 0.1$ M (the question lets us equate molality and molarity),\n\n$$K_a = \\frac{C\\alpha^2}{1-\\alpha} = \\frac{(0.1)(0.1111)^2}{1-0.1111} = \\frac{(0.1)(0.012346)}{0.8889} = \\frac{1.2346\\times10^{-3}}{0.8889}$$\n\n$$K_a = 1.389\\times10^{-3} \\approx 1.38\\times10^{-3}.$$\n\n**Keep the $(1-\\alpha)$.** Dropping it would give $K_a = C\\alpha^2 = 1.23\\times10^{-3}$, which is about 11% low and would point at no option cleanly. The approximation $K_a \\approx C\\alpha^2$ is only safe when $\\alpha$ is a few per cent at most, and 11% is past that.\n\n**Answer: $1.38 \\times 10^{-3}$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q82",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 82,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.solutions",
+   "chapter_name": "Solutions & Colligative Properties",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "van-t-hoff-factor-and-dissociation",
+   "format": "numerical",
+   "question": "A 0.5 percent solution of potassium chloride was found to freeze at −0.24 °C. The percentage dissociation of potassium chloride is ______. (Nearest integer)\n\n(Molal depression constant for water is 1.80 K kg mol$^{-1}$ and molar mass of KCl is 74.6 g mol$^{-1}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 98,
+    "text": "98"
+   },
+   "answer_source": "official",
+   "solution": "**Read the concentration.** \"0.5 percent solution\" means 0.5 g of KCl in 100 g of **solution**, so the solvent is\n\n$$100 - 0.5 = 99.5\\ \\text{g of water}.$$\n\n**Molality.**\n\n$$m = \\frac{0.5/74.6\\ \\text{mol}}{0.0995\\ \\text{kg}} = \\frac{6.702\\times10^{-3}}{0.0995} = 0.06736\\ \\text{mol kg}^{-1}.$$\n\n**Van't Hoff factor from the measurement.** With $\\Delta T_f = 0.24$ K,\n\n$$i = \\frac{\\Delta T_f}{K_f\\,m} = \\frac{0.24}{(1.80)(0.06736)} = \\frac{0.24}{0.12125} = 1.979.$$\n\n**Convert to a degree of dissociation.** KCl gives two ions,\n\n$$\\ce{KCl -> K+ + Cl-},$$\n\nso one particle becomes two and\n\n$$i = 1 + \\alpha \\quad\\Longrightarrow\\quad \\alpha = i - 1 = 0.979.$$\n\n$$\\text{percentage dissociation} = 97.9\\% \\approx 98\\%.$$\n\n**Is that sensible?** KCl is a strong electrolyte, so near-complete dissociation is exactly what should come out; the shortfall from 100% is the usual ion-pairing effect in a real solution, and it is why $i$ falls a little short of 2 rather than exceeding it.\n\n**Answer: 98**",
+   "svg": null,
    "status": "published",
    "notes": ""
   }

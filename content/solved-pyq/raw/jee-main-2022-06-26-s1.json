@@ -2527,11 +2527,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.freezing-and-boiling-point",
+   "pattern_id": "van-t-hoff-factor-and-dissociation",
    "format": "numerical",
-   "question": "",
+   "question": "A 0.5 percent solution of potassium chloride was found to freeze at −0.24 °C. The percentage dissociation of potassium chloride is ______. (Nearest integer)\n\n(Molal depression constant for water is 1.80 K kg mol$^{-1}$ and molar mass of KCl is 74.6 g mol$^{-1}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2539,10 +2539,10 @@
     "text": "98"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the concentration.** \"0.5 percent solution\" means 0.5 g of KCl in 100 g of **solution**, so the solvent is\n\n$$100 - 0.5 = 99.5\\ \\text{g of water}.$$\n\n**Molality.**\n\n$$m = \\frac{0.5/74.6\\ \\text{mol}}{0.0995\\ \\text{kg}} = \\frac{6.702\\times10^{-3}}{0.0995} = 0.06736\\ \\text{mol kg}^{-1}.$$\n\n**Van't Hoff factor from the measurement.** With $\\Delta T_f = 0.24$ K,\n\n$$i = \\frac{\\Delta T_f}{K_f\\,m} = \\frac{0.24}{(1.80)(0.06736)} = \\frac{0.24}{0.12125} = 1.979.$$\n\n**Convert to a degree of dissociation.** KCl gives two ions,\n\n$$\\ce{KCl -> K+ + Cl-},$$\n\nso one particle becomes two and\n\n$$i = 1 + \\alpha \\quad\\Longrightarrow\\quad \\alpha = i - 1 = 0.979.$$\n\n$$\\text{percentage dissociation} = 97.9\\% \\approx 98\\%.$$\n\n**Is that sensible?** KCl is a strong electrolyte, so near-complete dissociation is exactly what should come out; the shortfall from 100% is the usual ion-pairing effect in a real solution, and it is why $i$ falls a little short of 2 rather than exceeding it.\n\n**Answer: 98**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q83",

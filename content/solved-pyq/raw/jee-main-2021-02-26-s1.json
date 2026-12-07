@@ -1664,11 +1664,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.solutions",
    "chapter_name": "Solutions & Colligative Properties",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.solutions.concentration-and-raoults-law",
+   "pattern_id": "react-a-gas-with-a-base-then-find-the-lowering",
    "format": "numerical",
-   "question": "",
+   "question": "224 mL of $\\ce{SO2(g)}$ at 298 K and 1 atm is passed through 100 mL of 0.1 M NaOH solution. The non-volatile solute produced is dissolved in 36 g of water. The lowering of vapour pressure of solution (assuming the solution is dilute) $\\left(P^\\circ_{(\\ce{H2O})} = 24\\ \\text{mm of Hg}\\right)$ is $x \\times 10^{-2}$ mm of Hg, the value of $x$ is ______. (Integer answer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1676,10 +1676,10 @@
     "text": "24"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — moles of each reactant.**\n\n$$n(\\ce{SO2}) = \\frac{224\\ \\text{mL}}{22400\\ \\text{mL mol}^{-1}} = 0.01\\ \\text{mol}, \\qquad n(\\ce{NaOH}) = 0.100\\ \\text{L}\\times0.1\\ \\text{M} = 0.01\\ \\text{mol}.$$\n\n**Step 2 — which salt forms?** This is the step that decides everything. The two possibilities need different amounts of base:\n\n$$\\ce{SO2 + 2NaOH -> Na2SO3 + H2O} \\qquad \\ce{SO2 + NaOH -> NaHSO3}$$\n\nHere $\\ce{SO2}$ and $\\ce{NaOH}$ are present in a **1 : 1** ratio, which is exactly the stoichiometry of the second reaction. There is not enough hydroxide to reach the normal salt, so the product is the **hydrogen salt**:\n\n$$n(\\ce{NaHSO3}) = 0.01\\ \\text{mol}.$$\n\n**Step 3 — count the particles.** Sodium hydrogen sulphite is a strong electrolyte:\n\n$$\\ce{NaHSO3 -> Na+ + HSO3-} \\quad\\Longrightarrow\\quad i = 2.$$\n\nSo the dissolved particles number $0.01 \\times 2 = 0.02$ mol.\n\n**Step 4 — the lowering of vapour pressure.** Water: $36\\ \\text{g} \\div 18\\ \\text{g mol}^{-1} = 2$ mol. For a dilute solution,\n\n$$\\frac{\\Delta P}{P^\\circ} = x_{\\text{solute}} \\approx \\frac{n_{\\text{particles}}}{n_{\\text{water}}} = \\frac{0.02}{2} = 0.01.$$\n\n$$\\Delta P = 24 \\times 0.01 = 0.24\\ \\text{mm Hg} = 24\\times10^{-2}\\ \\text{mm Hg}.$$\n\n**Read off $x$:** $x = 24$.\n\n**What would change with the other salt.** Had the base been in excess and $\\ce{Na2SO3}$ formed, there would be only 0.005 mol of salt but $i = 3$, giving 0.015 mol of particles and $\\Delta P = 0.18$ mm Hg. The stoichiometry and the van't Hoff factor pull in opposite directions, so neither can be guessed.\n\n**Answer: 24**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q55",
