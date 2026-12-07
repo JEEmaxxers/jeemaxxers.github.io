@@ -29,7 +29,7 @@
    "id": "cross-product-equation-with-a-dot-constraint",
    "name": "r×a = given, plus a dot constraint",
    "approach_note": "Rewrite the equation as $(\\vec r-\\vec w)\\times\\vec a=\\vec 0$ for some known $\\vec w$, which forces $\\vec r=\\vec w+t\\vec a$. The dot constraint then fixes the single scalar $t$. A cross-product equation never determines $\\vec r$ on its own — it always leaves this one-parameter family.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "dotting-with-the-cross-product-to-kill-a-term",
@@ -42,16 +42,24 @@
    "name": "Two cross products summing to zero",
    "approach_note": "Collect both terms over the common vector: $m(\\vec a\\times\\vec b)+n(\\vec b\\times\\vec c)=\\vec 0$ becomes $\\vec b\\times(n\\vec c-m\\vec a)=\\vec 0$, so $n\\vec c-m\\vec a$ is parallel to $\\vec b$. That gives $\\vec c$ with one free scalar, which the dot condition then pins down.",
    "count": 1
+  },
+  {
+   "id": "unit-vector-in-a-plane-perpendicular-to-a-given-vector",
+   "name": "Unit vector in the plane of two vectors, perpendicular to one of them",
+   "approach_note": "\"In the plane of $\\vec a$ and $\\vec b$\" means $\\vec c=\\alpha\\vec a+\\beta\\vec b$ — impose that first, so the unknown has two scalars rather than three. The perpendicularity condition then gives one linear relation between $\\alpha$ and $\\beta$, fixing the direction, and normalising fixes the length. Watch for distractor options perpendicular to $\\vec a$ but **out** of the plane: test them against $\\vec a\\times\\vec b$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q14",
@@ -209,6 +217,72 @@
    },
    "answer_source": "official",
    "solution": "**Collect both terms over $\\vec b$.** Writing $\\vec a \\times \\vec b = -\\,\\vec b \\times \\vec a$,\n$$-2\\left(\\vec b \\times \\vec a\\right) + 3\\left(\\vec b \\times \\vec c\\right) = \\vec 0 \\quad\\Longrightarrow\\quad \\vec b \\times \\left(3\\vec c - 2\\vec a\\right) = \\vec 0.$$\nSo $3\\vec c - 2\\vec a$ is parallel to $\\vec b$:\n$$3\\vec c = 2\\vec a + t\\,\\vec b \\quad\\text{for some scalar } t.$$\n\n**Fix $t$ with the dot condition.** Dotting with $\\vec a$,\n$$3\\left(\\vec a \\cdot \\vec c\\right) = 2\\left|\\vec a\\right|^2 + t\\left(\\vec a \\cdot \\vec b\\right).$$\nHere $\\left|\\vec a\\right|^2 = 16 + 1 + 9 = 26$ and $\\vec a \\cdot \\vec b = 40 - 2 - 3 = 35$, while $\\vec a \\cdot \\vec c = 15$, so\n$$45 = 52 + 35t \\;\\Longrightarrow\\; t = -\\frac15.$$\n\n**Write $\\vec c$.**\n$$3\\vec c = 2\\vec a - \\frac{\\vec b}{5} = \\frac{10\\vec a - \\vec b}{5},$$\n$$10\\vec a - \\vec b = (40, -10, 30) - (10, 2, -1) = (30, -12, 31),$$\n$$\\vec c = \\frac{(30, -12, 31)}{15}.$$\n\n**Evaluate the required dot product.**\n$$\\vec c \\cdot \\left(\\hat i + \\hat j - 3\\hat k\\right) = \\frac{30 - 12 - 93}{15} = \\frac{-75}{15} = -5.$$\n\n**Answer: option 2.**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q14",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "unit-vector-in-a-plane-perpendicular-to-a-given-vector",
+   "format": "single",
+   "question": "Let $\\vec a=\\hat i+2\\hat j+\\hat k$ and $\\vec b=2\\hat i+\\hat j-\\hat k$. Let $\\hat c$ be a unit vector in the plane of the vectors $\\vec a$ and $\\vec b$ and be perpendicular to $\\vec a$. Then such a vector $\\hat c$ is:",
+   "options": [
+    "$\\dfrac{1}{\\sqrt3}\\left(\\hat i-\\hat j+\\hat k\\right)$",
+    "$\\dfrac{1}{\\sqrt3}\\left(-\\hat i+\\hat j-\\hat k\\right)$",
+    "$\\dfrac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right)$",
+    "$\\dfrac{1}{\\sqrt5}\\left(\\hat j-2\\hat k\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right)$"
+   },
+   "answer_source": "official",
+   "solution": "**Translate each phrase into an equation.** There are three conditions, and each removes one degree of freedom from the three-component unknown $\\hat c$:\n\n- *in the plane of $\\vec a$ and $\\vec b$* $\\Rightarrow$ $\\hat c=\\alpha\\vec a+\\beta\\vec b$;\n- *perpendicular to $\\vec a$* $\\Rightarrow$ $\\hat c\\cdot\\vec a=0$;\n- *unit vector* $\\Rightarrow$ $|\\hat c|=1$.\n\nImposing coplanarity first is what makes this short: the unknown becomes two scalars instead of three.\n\n**Apply the perpendicularity condition.** We need\n\n$$\\vec a\\cdot\\vec a=1+4+1=6,\\qquad \\vec a\\cdot\\vec b=2+2-1=3.$$\n\nThen $0=\\hat c\\cdot\\vec a=\\alpha(6)+\\beta(3)$, so $\\beta=-2\\alpha$. Taking $\\alpha=1$ gives the direction\n\n$$\\vec a-2\\vec b=(\\hat i+2\\hat j+\\hat k)-2(2\\hat i+\\hat j-\\hat k)=-3\\hat i+0\\hat j+3\\hat k=3\\left(-\\hat i+\\hat k\\right).$$\n\n**Normalise.** $|-\\hat i+\\hat k|=\\sqrt{1+1}=\\sqrt2$, so\n\n$$\\hat c=\\pm\\frac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right).$$\n\n**Answer: $\\dfrac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right)$, option (3).**\n\nBoth signs are legitimate — the question says \"such a vector\", acknowledging that the answer is a direction with two orientations — and option (3) presents one of them.\n\n**Why the distractors are tempting, and how to kill them.** Options (1), (2) and (4) are *all* perpendicular to $\\vec a$:\n\n$$(\\hat i-\\hat j+\\hat k)\\cdot\\vec a=1-2+1=0,\\qquad (\\hat j-2\\hat k)\\cdot\\vec a=2-2=0,$$\n\nand (2) is just $-$(1). Perpendicularity alone leaves a whole plane of candidates, so it cannot distinguish them. The deciding test is coplanarity, which means being perpendicular to the normal\n\n$$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\ 1&2&1\\\\ 2&1&-1\\end{vmatrix}=-3\\hat i+3\\hat j-3\\hat k=-3\\left(\\hat i-\\hat j+\\hat k\\right).$$\n\nNow the trap is laid bare: options (1) and (2) are *parallel* to this normal, so they are perpendicular to the plane rather than lying in it. Option (4) gives $(\\hat j-2\\hat k)\\cdot(\\hat i-\\hat j+\\hat k)=0-1-2=-3\\neq0$, so it too leaves the plane. Only $-\\hat i+\\hat k$ satisfies $(-\\hat i+\\hat k)\\cdot(\\hat i-\\hat j+\\hat k)=-1+0+1=0$ and survives both tests.\n\n**The takeaway.** With a cross product available, $\\hat c\\propto(\\vec a\\times\\vec b)\\times\\vec a$ gives the answer in one stroke — that vector is automatically perpendicular to $\\vec a$ and, being perpendicular to the normal, automatically in the plane.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q18",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "cross-product-equation-with-a-dot-constraint",
+   "format": "single",
+   "question": "Let $\\vec a=3\\hat i+\\hat j-2\\hat k$, $\\vec b=4\\hat i+\\hat j+7\\hat k$ and $\\vec c=\\hat i-3\\hat j+4\\hat k$ be three vectors. If a vector $\\vec p$ satisfies $\\vec p\\times\\vec b=\\vec c\\times\\vec b$ and $\\vec p\\cdot\\vec a=0$, then $\\vec p\\cdot\\left(\\hat i-\\hat j-\\hat k\\right)$ is equal to",
+   "options": [
+    "$28$",
+    "$24$",
+    "$36$",
+    "$32$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$32$"
+   },
+   "answer_source": "official",
+   "solution": "**A cross-product equation never pins down a vector by itself.** Move everything to one side:\n\n$$\\vec p\\times\\vec b=\\vec c\\times\\vec b\\ \\Longrightarrow\\ (\\vec p-\\vec c)\\times\\vec b=\\vec 0.$$\n\nA cross product vanishes exactly when the two vectors are parallel, so $\\vec p-\\vec c$ is a multiple of $\\vec b$:\n\n$$\\vec p=\\vec c+\\lambda\\vec b\\qquad\\text{for some scalar }\\lambda.$$\n\nThat is the whole solution set of the first condition — a line of vectors, not a single one. The dot condition is what selects a member of it.\n\n**Use $\\vec p\\cdot\\vec a=0$ to find $\\lambda$.** Dot the expression above with $\\vec a$:\n\n$$0=\\vec c\\cdot\\vec a+\\lambda\\,(\\vec b\\cdot\\vec a).$$\n\nThe two dot products are\n\n$$\\vec c\\cdot\\vec a=(1)(3)+(-3)(1)+(4)(-2)=3-3-8=-8,$$\n\n$$\\vec b\\cdot\\vec a=(4)(3)+(1)(1)+(7)(-2)=12+1-14=-1.$$\n\nHence $0=-8+\\lambda(-1)$, giving $\\lambda=-8$.\n\n**Assemble $\\vec p$.**\n\n$$\\vec p=\\vec c-8\\vec b=(\\hat i-3\\hat j+4\\hat k)-8(4\\hat i+\\hat j+7\\hat k)=-31\\hat i-11\\hat j-52\\hat k.$$\n\nIt is worth checking the constraint we just imposed: $\\vec p\\cdot\\vec a=(-31)(3)+(-11)(1)+(-52)(-2)=-93-11+104=0$. Good.\n\n**Evaluate the requested dot product.**\n\n$$\\vec p\\cdot(\\hat i-\\hat j-\\hat k)=(-31)(1)+(-11)(-1)+(-52)(-1)=-31+11+52=32.$$\n\n**Answer: 32, option (4).**\n\n**A shortcut worth noticing.** We never needed $\\vec p$ in full. Since $\\vec p=\\vec c-8\\vec b$, and writing $\\vec d=\\hat i-\\hat j-\\hat k$,\n\n$$\\vec p\\cdot\\vec d=\\vec c\\cdot\\vec d-8\\,\\vec b\\cdot\\vec d=(1+3-4)-8(4-1-7)=0-8(-4)=32,$$\n\nwhich is two lines of arithmetic instead of a full component vector. Whenever the answer is a single dot product, carry the *combination* rather than expanding it.",
    "svg": null,
    "status": "published",
    "notes": ""

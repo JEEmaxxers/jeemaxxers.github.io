@@ -1,0 +1,105 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.vectors",
+ "chapterSlug": "vectors",
+ "chapterFullSlug": "mat-vectors",
+ "chapterName": "Vector Algebra",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.vectors.triple-products",
+ "subtopicSlug": "triple-products",
+ "subtopicName": "Vector and scalar triple products",
+ "patterns": [
+  {
+   "id": "repeated-vector-triple-product",
+   "name": "Unwinding a nest of vector triple products",
+   "approach_note": "Work strictly from the inside out, applying $\\vec x\\times(\\vec y\\times\\vec z)=\\vec y(\\vec x\\cdot\\vec z)-\\vec z(\\vec x\\cdot\\vec y)$ once per layer and simplifying before you open the next. When the outer vector is repeated and perpendicular to the inner one, each pair of layers just multiplies by $-|\\vec a|^{2}$, so the nest collapses in a predictable rhythm instead of exploding.",
+   "count": 1
+  },
+  {
+   "id": "scalar-triple-product-of-three-vector-triple-products",
+   "name": "Scalar triple product of three vector triple products",
+   "approach_note": "Expand each entry with the BAC–CAB rule so that all three become linear combinations of the same $\\vec a,\\vec b,\\vec c$. The bracket is then $\\det(M)\\,[\\vec a\\ \\vec b\\ \\vec c]$, where $M$ holds the coefficients row by row. You never need $\\vec a,\\vec b,\\vec c$ themselves — only that $3\\times3$ determinant.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q16",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.triple-products",
+   "pattern_id": "scalar-triple-product-of-three-vector-triple-products",
+   "format": "single",
+   "question": "If $\\vec a\\cdot\\vec b=1$, $\\vec b\\cdot\\vec c=2$ and $\\vec c\\cdot\\vec a=3$, then the value of $\\left[\\vec a\\times\\left(\\vec b\\times\\vec c\\right),\\ \\vec b\\times\\left(\\vec c\\times\\vec a\\right),\\ \\vec c\\times\\left(\\vec b\\times\\vec a\\right)\\right]$ is:",
+   "options": [
+    "$0$",
+    "$-6\\,\\vec a\\cdot\\left(\\vec b\\times\\vec c\\right)$",
+    "$12\\,\\vec c\\cdot\\left(\\vec a\\times\\vec b\\right)$",
+    "$-12\\,\\vec b\\cdot\\left(\\vec c\\times\\vec a\\right)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$0$"
+   },
+   "answer_source": "official",
+   "solution": "**Reduce all three entries to the same basis.** Each entry is a vector triple product, so the BAC–CAB rule turns it into a combination of $\\vec a,\\vec b,\\vec c$. Using $\\vec x\\times(\\vec y\\times\\vec z)=\\vec y(\\vec x\\cdot\\vec z)-\\vec z(\\vec x\\cdot\\vec y)$ and the given dot products:\n\n$$\\vec u=\\vec a\\times(\\vec b\\times\\vec c)=\\vec b\\,(\\vec a\\cdot\\vec c)-\\vec c\\,(\\vec a\\cdot\\vec b)=3\\vec b-\\vec c,$$\n\n$$\\vec v=\\vec b\\times(\\vec c\\times\\vec a)=\\vec c\\,(\\vec b\\cdot\\vec a)-\\vec a\\,(\\vec b\\cdot\\vec c)=\\vec c-2\\vec a,$$\n\n$$\\vec w=\\vec c\\times(\\vec b\\times\\vec a)=\\vec b\\,(\\vec c\\cdot\\vec a)-\\vec a\\,(\\vec c\\cdot\\vec b)=3\\vec b-2\\vec a.$$\n\nNote the third one carefully: the bracket is $\\vec b\\times\\vec a$, **not** $\\vec a\\times\\vec b$, so the roles of $\\vec y$ and $\\vec z$ are $\\vec b$ and $\\vec a$ in that order.\n\n**Use the determinant rule for scalar triple products.** If three vectors are written as $\\vec u=m_{1}\\vec a+m_{2}\\vec b+m_{3}\\vec c$ and so on, then\n\n$$[\\vec u\\ \\vec v\\ \\vec w]=\\det\\!\\begin{pmatrix}m_{1}&m_{2}&m_{3}\\\\ n_{1}&n_{2}&n_{3}\\\\ p_{1}&p_{2}&p_{3}\\end{pmatrix}\\,[\\vec a\\ \\vec b\\ \\vec c].$$\n\nReading off the coefficients in the order $(\\vec a,\\vec b,\\vec c)$:\n\n| vector | coeff. of $\\vec a$ | coeff. of $\\vec b$ | coeff. of $\\vec c$ |\n| --- | --- | --- | --- |\n| $\\vec u$ | $0$ | $3$ | $-1$ |\n| $\\vec v$ | $-2$ | $0$ | $1$ |\n| $\\vec w$ | $-2$ | $3$ | $0$ |\n\n**Evaluate the determinant.** Expanding along the first row,\n\n$$\\det=0\\big(0\\cdot 0-1\\cdot 3\\big)-3\\big((-2)\\cdot 0-1\\cdot(-2)\\big)+(-1)\\big((-2)\\cdot 3-0\\cdot(-2)\\big)$$\n\n$$=0-3(2)+(-1)(-6)=-6+6=0.$$\n\nSo the bracket is $0\\cdot[\\vec a\\ \\vec b\\ \\vec c]=0$, whatever $\\vec a,\\vec b,\\vec c$ happen to be.\n\n**Answer: $0$, option A.**\n\n**Why it vanishes, structurally.** The determinant being zero means $\\vec u,\\vec v,\\vec w$ are linearly dependent — they are coplanar — and a scalar triple product of coplanar vectors is always $0$. Indeed one can check directly that $\\vec w=\\vec u+\\vec v+(\\text{nothing})$? Let us verify: $\\vec u+\\vec v=3\\vec b-\\vec c+\\vec c-2\\vec a=3\\vec b-2\\vec a=\\vec w$. Exactly. The third entry is the sum of the first two, so the three can never span a volume.\n\n**On the other options.** Each of B, C, D is a nonzero multiple of $[\\vec a\\ \\vec b\\ \\vec c]$ (note $\\vec c\\cdot(\\vec a\\times\\vec b)=[\\vec a\\ \\vec b\\ \\vec c]$ and $\\vec b\\cdot(\\vec c\\times\\vec a)=[\\vec a\\ \\vec b\\ \\vec c]$ too, by cyclic symmetry). They would all be correct only in the degenerate case where $\\vec a,\\vec b,\\vec c$ are themselves coplanar — the question asks for a value valid in general, and only $0$ is.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q61",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 61,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.vectors",
+   "chapter_name": "Vector Algebra",
+   "subtopic": "mat.vectors.triple-products",
+   "pattern_id": "repeated-vector-triple-product",
+   "format": "single",
+   "question": "If $\\vec a$ and $\\vec b$ are perpendicular, then $\\vec a\\times\\left(\\vec a\\times\\left(\\vec a\\times\\left(\\vec a\\times\\vec b\\right)\\right)\\right)$ is equal to:",
+   "options": [
+    "$\\vec 0$",
+    "$\\dfrac12\\,|\\vec a|^{4}\\,\\vec b$",
+    "$|\\vec a|^{4}\\,\\vec b$",
+    "$\\vec a\\times\\vec b$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$|\\vec a|^{4}\\,\\vec b$"
+   },
+   "answer_source": "official",
+   "solution": "**One rule, applied from the inside out.** The vector triple product expansion is\n\n$$\\vec x\\times(\\vec y\\times\\vec z)=\\vec y\\,(\\vec x\\cdot\\vec z)-\\vec z\\,(\\vec x\\cdot\\vec y).$$\n\nThe only piece of data we have is $\\vec a\\cdot\\vec b=0$, so let us see how far that single fact carries us. Write $|\\vec a|^{2}=\\vec a\\cdot\\vec a$ throughout.\n\n**Layer 2 (the first one we can expand).** The innermost bracket $\\vec a\\times\\vec b$ is already irreducible, so start one level out:\n\n$$\\vec a\\times(\\vec a\\times\\vec b)=\\vec a\\,(\\vec a\\cdot\\vec b)-\\vec b\\,(\\vec a\\cdot\\vec a)=\\vec a\\cdot 0-|\\vec a|^{2}\\vec b=-|\\vec a|^{2}\\,\\vec b.$$\n\nThis is the heart of the problem. Because $\\vec a\\perp\\vec b$, applying $\\vec a\\times{}$ **twice** simply multiplies by $-|\\vec a|^{2}$ and returns a vector in the direction of $\\vec b$ again.\n\n**Layer 3.** Substituting that result,\n\n$$\\vec a\\times\\left(\\vec a\\times(\\vec a\\times\\vec b)\\right)=\\vec a\\times\\left(-|\\vec a|^{2}\\vec b\\right)=-|\\vec a|^{2}\\,(\\vec a\\times\\vec b),$$\n\nsince $|\\vec a|^{2}$ is just a scalar and pulls out.\n\n**Layer 4.** One more time:\n\n$$\\vec a\\times\\left(-|\\vec a|^{2}(\\vec a\\times\\vec b)\\right)=-|\\vec a|^{2}\\left[\\vec a\\times(\\vec a\\times\\vec b)\\right]=-|\\vec a|^{2}\\left(-|\\vec a|^{2}\\vec b\\right)=|\\vec a|^{4}\\,\\vec b.$$\n\n**Answer: $|\\vec a|^{4}\\vec b$, option (3).**\n\n**A check in coordinates.** Take $\\vec a=a\\hat i$ and $\\vec b=b\\hat j$, which are certainly perpendicular. Then $\\vec a\\times\\vec b=ab\\,\\hat k$; crossing with $\\vec a$ again gives $a^{2}b\\,(\\hat i\\times\\hat k)=-a^{2}b\\,\\hat j$; again gives $-a^{3}b\\,\\hat k$; and once more gives $-a^{4}b\\,(\\hat i\\times\\hat k)=a^{4}b\\,\\hat j=|\\vec a|^{4}\\vec b$. The general argument and the concrete one agree.\n\n**Why the other options fail.** $\\vec 0$ would need $\\vec a\\parallel\\vec b$, the opposite of what is given. The factor $\\tfrac12$ in option (2) has nothing to generate it — no step produces a halving. And option (4) has the wrong *type* of answer: after an even number of crossings with $\\vec a$ the result lies along $\\vec b$, not along $\\vec a\\times\\vec b$.\n\n**The pattern worth keeping.** With $\\vec a\\perp\\vec b$, each application of $\\vec a\\times{}$ rotates by a quarter turn in the plane perpendicular to $\\vec a$ and scales by $|\\vec a|$. Four applications are a full turn: direction restored, magnitude multiplied by $|\\vec a|^{4}$. That is exactly what we computed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

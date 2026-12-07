@@ -37,13 +37,13 @@ is used anywhere, and no third-party solution was consulted.
 | In the batch | 345 |
 | **Published so far** | **185** |
 | Held (not published) | 12 |
-| Not yet transcribed | 148 |
+| Not yet transcribed | 143 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 62 | 55 | 68 | 185 |
-| Subtopics used | 38 | 33 | 33 | 104 |
-| Patterns used | 57 | 51 | 58 | 166 |
+| Published questions | 62 | 55 | 73 | 190 |
+| Subtopics used | 38 | 33 | 36 | 107 |
+| Patterns used | 57 | 51 | 62 | 170 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-854 published, 18 held, 148 still to transcribe, of 1020 questions in the two
-batches. Built site: 635 pages. `node scripts/audit.mjs --dist` passes.
+859 published, 18 held, 143 still to transcribe, of 1020 questions in the two
+batches. Built site: 636 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 18 held questions confirmed absent from
 `dist/`.
 
@@ -184,6 +184,7 @@ batches. Built site: 635 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Limits, Continuity & Differentiability | 7 | 2 | 6 |
 | Mathematics | Matrices & Determinants | 7 | 4 | 6 |
 | Mathematics | Sets, Relations & Functions | 7 | 4 | 6 |
+| Mathematics | Vectors | 5 | 3 | 5 |
 
 ---
 

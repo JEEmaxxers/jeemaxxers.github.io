@@ -1867,22 +1867,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.triple-products",
+   "pattern_id": "repeated-vector-triple-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $\\vec a$ and $\\vec b$ are perpendicular, then $\\vec a\\times\\left(\\vec a\\times\\left(\\vec a\\times\\left(\\vec a\\times\\vec b\\right)\\right)\\right)$ is equal to:",
+   "options": [
+    "$\\vec 0$",
+    "$\\dfrac12\\,|\\vec a|^{4}\\,\\vec b$",
+    "$|\\vec a|^{4}\\,\\vec b$",
+    "$\\vec a\\times\\vec b$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$|\\vec a|^{4}\\,\\vec b$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**One rule, applied from the inside out.** The vector triple product expansion is\n\n$$\\vec x\\times(\\vec y\\times\\vec z)=\\vec y\\,(\\vec x\\cdot\\vec z)-\\vec z\\,(\\vec x\\cdot\\vec y).$$\n\nThe only piece of data we have is $\\vec a\\cdot\\vec b=0$, so let us see how far that single fact carries us. Write $|\\vec a|^{2}=\\vec a\\cdot\\vec a$ throughout.\n\n**Layer 2 (the first one we can expand).** The innermost bracket $\\vec a\\times\\vec b$ is already irreducible, so start one level out:\n\n$$\\vec a\\times(\\vec a\\times\\vec b)=\\vec a\\,(\\vec a\\cdot\\vec b)-\\vec b\\,(\\vec a\\cdot\\vec a)=\\vec a\\cdot 0-|\\vec a|^{2}\\vec b=-|\\vec a|^{2}\\,\\vec b.$$\n\nThis is the heart of the problem. Because $\\vec a\\perp\\vec b$, applying $\\vec a\\times{}$ **twice** simply multiplies by $-|\\vec a|^{2}$ and returns a vector in the direction of $\\vec b$ again.\n\n**Layer 3.** Substituting that result,\n\n$$\\vec a\\times\\left(\\vec a\\times(\\vec a\\times\\vec b)\\right)=\\vec a\\times\\left(-|\\vec a|^{2}\\vec b\\right)=-|\\vec a|^{2}\\,(\\vec a\\times\\vec b),$$\n\nsince $|\\vec a|^{2}$ is just a scalar and pulls out.\n\n**Layer 4.** One more time:\n\n$$\\vec a\\times\\left(-|\\vec a|^{2}(\\vec a\\times\\vec b)\\right)=-|\\vec a|^{2}\\left[\\vec a\\times(\\vec a\\times\\vec b)\\right]=-|\\vec a|^{2}\\left(-|\\vec a|^{2}\\vec b\\right)=|\\vec a|^{4}\\,\\vec b.$$\n\n**Answer: $|\\vec a|^{4}\\vec b$, option (3).**\n\n**A check in coordinates.** Take $\\vec a=a\\hat i$ and $\\vec b=b\\hat j$, which are certainly perpendicular. Then $\\vec a\\times\\vec b=ab\\,\\hat k$; crossing with $\\vec a$ again gives $a^{2}b\\,(\\hat i\\times\\hat k)=-a^{2}b\\,\\hat j$; again gives $-a^{3}b\\,\\hat k$; and once more gives $-a^{4}b\\,(\\hat i\\times\\hat k)=a^{4}b\\,\\hat j=|\\vec a|^{4}\\vec b$. The general argument and the concrete one agree.\n\n**Why the other options fail.** $\\vec 0$ would need $\\vec a\\parallel\\vec b$, the opposite of what is given. The factor $\\tfrac12$ in option (2) has nothing to generate it — no step produces a halving. And option (4) has the wrong *type* of answer: after an even number of crossings with $\\vec a$ the result lies along $\\vec b$, not along $\\vec a\\times\\vec b$.\n\n**The pattern worth keeping.** With $\\vec a\\perp\\vec b$, each application of $\\vec a\\times{}$ rotates by a quarter turn in the plane perpendicular to $\\vec a$ and scales by $|\\vec a|$. Four applications are a full turn: direction restored, magnitude multiplied by $|\\vec a|^{4}$. That is exactly what we computed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q62",

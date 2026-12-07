@@ -2346,6 +2346,11 @@
    "id": "area-of-a-triangle-from-combined-sides",
    "name": "Area of a triangle whose sides are combinations of a and b",
    "approach_note": "Expand $(m\\vec a+n\\vec b)\\times(p\\vec a+q\\vec b)$ using $\\vec a\\times\\vec a=\\vec b\\times\\vec b=\\vec 0$ and $\\vec b\\times\\vec a=-\\vec a\\times\\vec b$; everything collapses to $(mq-np)(\\vec a\\times\\vec b)$. Compute $\\vec a\\times\\vec b$ once and the rest is arithmetic. The triangle takes a factor $\\tfrac12$, the parallelogram does not."
+  },
+  {
+   "id": "angle-between-a-vector-and-a-constructed-combination",
+   "name": "Angle between a vector and a combination built from it",
+   "approach_note": "Get $\\vec b\\cdot\\vec c$ and $|\\vec c|^{2}$ by expanding symbolically, never in components. Two facts do almost all the work: $\\vec b\\cdot(\\vec a\\times\\vec b)=0$, and $|\\vec a\\times\\vec b|^{2}=|\\vec a|^{2}|\\vec b|^{2}-(\\vec a\\cdot\\vec b)^{2}$. Then $\\cos\\alpha$ falls out, and $\\sin^{2}\\alpha=1-\\cos^{2}\\alpha$."
   }
  ],
  "mat.vectors.position-vectors-and-geometry": [
@@ -2385,6 +2390,23 @@
    "id": "two-cross-products-summing-to-zero",
    "name": "Two cross products summing to zero",
    "approach_note": "Collect both terms over the common vector: $m(\\vec a\\times\\vec b)+n(\\vec b\\times\\vec c)=\\vec 0$ becomes $\\vec b\\times(n\\vec c-m\\vec a)=\\vec 0$, so $n\\vec c-m\\vec a$ is parallel to $\\vec b$. That gives $\\vec c$ with one free scalar, which the dot condition then pins down."
+  },
+  {
+   "id": "unit-vector-in-a-plane-perpendicular-to-a-given-vector",
+   "name": "Unit vector in the plane of two vectors, perpendicular to one of them",
+   "approach_note": "\"In the plane of $\\vec a$ and $\\vec b$\" means $\\vec c=\\alpha\\vec a+\\beta\\vec b$ — impose that first, so the unknown has two scalars rather than three. The perpendicularity condition then gives one linear relation between $\\alpha$ and $\\beta$, fixing the direction, and normalising fixes the length. Watch for distractor options perpendicular to $\\vec a$ but **out** of the plane: test them against $\\vec a\\times\\vec b$."
+  }
+ ],
+ "mat.vectors.triple-products": [
+  {
+   "id": "repeated-vector-triple-product",
+   "name": "Unwinding a nest of vector triple products",
+   "approach_note": "Work strictly from the inside out, applying $\\vec x\\times(\\vec y\\times\\vec z)=\\vec y(\\vec x\\cdot\\vec z)-\\vec z(\\vec x\\cdot\\vec y)$ once per layer and simplifying before you open the next. When the outer vector is repeated and perpendicular to the inner one, each pair of layers just multiplies by $-|\\vec a|^{2}$, so the nest collapses in a predictable rhythm instead of exploding."
+  },
+  {
+   "id": "scalar-triple-product-of-three-vector-triple-products",
+   "name": "Scalar triple product of three vector triple products",
+   "approach_note": "Expand each entry with the BAC–CAB rule so that all three become linear combinations of the same $\\vec a,\\vec b,\\vec c$. The bracket is then $\\det(M)\\,[\\vec a\\ \\vec b\\ \\vec c]$, where $M$ holds the coefficients row by row. You never need $\\vec a,\\vec b,\\vec c$ themselves — only that $3\\times3$ determinant."
   }
  ],
  "phy.ac.resonance-and-reactance": [

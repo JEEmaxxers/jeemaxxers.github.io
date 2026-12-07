@@ -424,22 +424,27 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.vectors",
    "chapter_name": "Vector Algebra",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.vectors.solving-vector-equations",
+   "pattern_id": "unit-vector-in-a-plane-perpendicular-to-a-given-vector",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\vec a=\\hat i+2\\hat j+\\hat k$ and $\\vec b=2\\hat i+\\hat j-\\hat k$. Let $\\hat c$ be a unit vector in the plane of the vectors $\\vec a$ and $\\vec b$ and be perpendicular to $\\vec a$. Then such a vector $\\hat c$ is:",
+   "options": [
+    "$\\dfrac{1}{\\sqrt3}\\left(\\hat i-\\hat j+\\hat k\\right)$",
+    "$\\dfrac{1}{\\sqrt3}\\left(-\\hat i+\\hat j-\\hat k\\right)$",
+    "$\\dfrac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right)$",
+    "$\\dfrac{1}{\\sqrt5}\\left(\\hat j-2\\hat k\\right)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right)$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Translate each phrase into an equation.** There are three conditions, and each removes one degree of freedom from the three-component unknown $\\hat c$:\n\n- *in the plane of $\\vec a$ and $\\vec b$* $\\Rightarrow$ $\\hat c=\\alpha\\vec a+\\beta\\vec b$;\n- *perpendicular to $\\vec a$* $\\Rightarrow$ $\\hat c\\cdot\\vec a=0$;\n- *unit vector* $\\Rightarrow$ $|\\hat c|=1$.\n\nImposing coplanarity first is what makes this short: the unknown becomes two scalars instead of three.\n\n**Apply the perpendicularity condition.** We need\n\n$$\\vec a\\cdot\\vec a=1+4+1=6,\\qquad \\vec a\\cdot\\vec b=2+2-1=3.$$\n\nThen $0=\\hat c\\cdot\\vec a=\\alpha(6)+\\beta(3)$, so $\\beta=-2\\alpha$. Taking $\\alpha=1$ gives the direction\n\n$$\\vec a-2\\vec b=(\\hat i+2\\hat j+\\hat k)-2(2\\hat i+\\hat j-\\hat k)=-3\\hat i+0\\hat j+3\\hat k=3\\left(-\\hat i+\\hat k\\right).$$\n\n**Normalise.** $|-\\hat i+\\hat k|=\\sqrt{1+1}=\\sqrt2$, so\n\n$$\\hat c=\\pm\\frac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right).$$\n\n**Answer: $\\dfrac{1}{\\sqrt2}\\left(-\\hat i+\\hat k\\right)$, option (3).**\n\nBoth signs are legitimate — the question says \"such a vector\", acknowledging that the answer is a direction with two orientations — and option (3) presents one of them.\n\n**Why the distractors are tempting, and how to kill them.** Options (1), (2) and (4) are *all* perpendicular to $\\vec a$:\n\n$$(\\hat i-\\hat j+\\hat k)\\cdot\\vec a=1-2+1=0,\\qquad (\\hat j-2\\hat k)\\cdot\\vec a=2-2=0,$$\n\nand (2) is just $-$(1). Perpendicularity alone leaves a whole plane of candidates, so it cannot distinguish them. The deciding test is coplanarity, which means being perpendicular to the normal\n\n$$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\ 1&2&1\\\\ 2&1&-1\\end{vmatrix}=-3\\hat i+3\\hat j-3\\hat k=-3\\left(\\hat i-\\hat j+\\hat k\\right).$$\n\nNow the trap is laid bare: options (1) and (2) are *parallel* to this normal, so they are perpendicular to the plane rather than lying in it. Option (4) gives $(\\hat j-2\\hat k)\\cdot(\\hat i-\\hat j+\\hat k)=0-1-2=-3\\neq0$, so it too leaves the plane. Only $-\\hat i+\\hat k$ satisfies $(-\\hat i+\\hat k)\\cdot(\\hat i-\\hat j+\\hat k)=-1+0+1=0$ and survives both tests.\n\n**The takeaway.** With a cross product available, $\\hat c\\propto(\\vec a\\times\\vec b)\\times\\vec a$ gives the answer in one stroke — that vector is automatically perpendicular to $\\vec a$ and, being perpendicular to the normal, automatically in the plane.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q15",

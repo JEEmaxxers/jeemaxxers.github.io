@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 854,
+   "count": 859,
    "years": [
     2026,
     2025,
@@ -4063,7 +4063,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 293,
+     "count": 298,
      "units": [
       {
        "name": "Algebra",
@@ -4882,6 +4882,112 @@
        "name": "Coordinate Geometry",
        "chapters": [
         {
+         "id": "mat.vectors",
+         "slug": "vectors",
+         "fullSlug": "mat-vectors",
+         "name": "Vector Algebra",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "mat.vectors.solving-vector-equations",
+           "slug": "solving-vector-equations",
+           "name": "Solving vector equations",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "unknown-coefficients-from-two-dot-conditions",
+             "name": "Unknown coefficients of a linear combination from two dot conditions",
+             "count": 1
+            },
+            {
+             "id": "expressing-a-scalar-via-dot-products",
+             "name": "Expressing an unknown scalar through A·u and A·v",
+             "count": 1
+            },
+            {
+             "id": "cross-product-equation-with-a-dot-constraint",
+             "name": "r×a = given, plus a dot constraint",
+             "count": 2
+            },
+            {
+             "id": "dotting-with-the-cross-product-to-kill-a-term",
+             "name": "Using c·(a×c) = 0 to kill a term",
+             "count": 1
+            },
+            {
+             "id": "two-cross-products-summing-to-zero",
+             "name": "Two cross products summing to zero",
+             "count": 1
+            },
+            {
+             "id": "unit-vector-in-a-plane-perpendicular-to-a-given-vector",
+             "name": "Unit vector in the plane of two vectors, perpendicular to one of them",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.vectors.magnitudes-areas-and-maxima",
+           "slug": "magnitudes-areas-and-maxima",
+           "name": "Magnitudes, areas and maxima",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "maximising-a-combination-of-two-magnitudes",
+             "name": "Maximising a weighted sum of |p+q| and |p−q|",
+             "count": 1
+            },
+            {
+             "id": "area-of-a-triangle-from-combined-sides",
+             "name": "Area of a triangle whose sides are combinations of a and b",
+             "count": 1
+            },
+            {
+             "id": "angle-between-a-vector-and-a-constructed-combination",
+             "name": "Angle between a vector and a combination built from it",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.vectors.position-vectors-and-geometry",
+           "slug": "position-vectors-and-geometry",
+           "name": "Position vectors and plane geometry",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "section-points-and-difference-vectors",
+             "name": "Section points written as difference vectors",
+             "count": 1
+            },
+            {
+             "id": "angle-between-adjacent-sides-of-a-parallelogram",
+             "name": "Rotating a side of a parallelogram to a right angle",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.vectors.triple-products",
+           "slug": "triple-products",
+           "name": "Vector and scalar triple products",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "repeated-vector-triple-product",
+             "name": "Unwinding a nest of vector triple products",
+             "count": 1
+            },
+            {
+             "id": "scalar-triple-product-of-three-vector-triple-products",
+             "name": "Scalar triple product of three vector triple products",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.3d",
          "slug": "3d",
          "fullSlug": "mat-3d",
@@ -5160,84 +5266,6 @@
             {
              "id": "reflecting-a-ray-in-a-mirror-line",
              "name": "Reflecting a ray off a mirror line",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.vectors",
-         "slug": "vectors",
-         "fullSlug": "mat-vectors",
-         "name": "Vector Algebra",
-         "count": 9,
-         "subtopics": [
-          {
-           "id": "mat.vectors.solving-vector-equations",
-           "slug": "solving-vector-equations",
-           "name": "Solving vector equations",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "unknown-coefficients-from-two-dot-conditions",
-             "name": "Unknown coefficients of a linear combination from two dot conditions",
-             "count": 1
-            },
-            {
-             "id": "expressing-a-scalar-via-dot-products",
-             "name": "Expressing an unknown scalar through A·u and A·v",
-             "count": 1
-            },
-            {
-             "id": "cross-product-equation-with-a-dot-constraint",
-             "name": "r×a = given, plus a dot constraint",
-             "count": 1
-            },
-            {
-             "id": "dotting-with-the-cross-product-to-kill-a-term",
-             "name": "Using c·(a×c) = 0 to kill a term",
-             "count": 1
-            },
-            {
-             "id": "two-cross-products-summing-to-zero",
-             "name": "Two cross products summing to zero",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.vectors.magnitudes-areas-and-maxima",
-           "slug": "magnitudes-areas-and-maxima",
-           "name": "Magnitudes, areas and maxima",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "maximising-a-combination-of-two-magnitudes",
-             "name": "Maximising a weighted sum of |p+q| and |p−q|",
-             "count": 1
-            },
-            {
-             "id": "area-of-a-triangle-from-combined-sides",
-             "name": "Area of a triangle whose sides are combinations of a and b",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.vectors.position-vectors-and-geometry",
-           "slug": "position-vectors-and-geometry",
-           "name": "Position vectors and plane geometry",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "section-points-and-difference-vectors",
-             "name": "Section points written as difference vectors",
-             "count": 1
-            },
-            {
-             "id": "angle-between-adjacent-sides-of-a-parallelogram",
-             "name": "Rotating a side of a parallelogram to a right angle",
              "count": 1
             }
            ]
@@ -5890,10 +5918,10 @@
   }
  },
  "totals": {
-  "published": 854,
+  "published": 859,
   "held": 18,
-  "notTranscribed": 148,
-  "subtopics": 235,
-  "patterns": 657
+  "notTranscribed": 143,
+  "subtopics": 236,
+  "patterns": 661
  }
 }
