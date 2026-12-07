@@ -1147,22 +1147,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.gravitation",
    "chapter_name": "Gravitation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "net-force-on-one-corner-of-a-square-of-masses",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Four identical particles of mass $m$ are kept at the four corners of a square. If the gravitational force exerted on one of the masses by the other masses is $\\left(\\dfrac{2\\sqrt2+1}{32}\\right)\\dfrac{Gm^{2}}{L^{2}}$, the length of the sides of the square is",
+   "options": [
+    "$\\dfrac{L}{2}$",
+    "$4L$",
+    "$2L$",
+    "$3L$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$4L$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up.** Call the side of the square $a$ — deliberately *not* $L$, since $L$ is only a length appearing in the given expression. Take the corner we are interested in, and look at the three forces on it.\n\n**The two adjacent masses.** Each is at distance $a$, so each pulls with\n\n$$F_{1}=\\frac{Gm^{2}}{a^{2}},$$\n\nand the two pulls are at right angles to one another (along the two sides). Their resultant is\n\n$$\\sqrt{F_{1}^{2}+F_{1}^{2}}=\\sqrt2\\,\\frac{Gm^{2}}{a^{2}},$$\n\ndirected along the diagonal, towards the opposite corner.\n\n**The diagonally opposite mass.** It is at distance $a\\sqrt2$, so\n\n$$F_{2}=\\frac{Gm^{2}}{\\left(a\\sqrt2\\right)^{2}}=\\frac{Gm^{2}}{2a^{2}},$$\n\nand it pulls along **the same diagonal**. That is the key simplification: after combining the two adjacent pulls, all three forces lie on one line and simply add.\n\n**Total force.**\n\n$$F=\\frac{Gm^{2}}{a^{2}}\\left(\\sqrt2+\\frac12\\right)=\\frac{Gm^{2}}{a^{2}}\\cdot\\frac{2\\sqrt2+1}{2}.$$\n\n**Match it to the given expression.**\n\n$$\\frac{2\\sqrt2+1}{2a^{2}}\\,Gm^{2}=\\frac{2\\sqrt2+1}{32}\\cdot\\frac{Gm^{2}}{L^{2}}.$$\n\nThe factor $2\\sqrt2+1$ cancels — confirming the physics is right — and leaves\n\n$$2a^{2}=32L^{2}\\ \\Longrightarrow\\ a^{2}=16L^{2}\\ \\Longrightarrow\\ a=4L.$$\n\n**Answer: $4L$, option (2).**\n\n**The structure of the answer tells you the method was right.** The combination $2\\sqrt2+1$ in the question is exactly $2\\left(\\sqrt2+\\tfrac12\\right)$, i.e. twice the bracket our three forces produced. If your bracket had come out as anything else — say $\\sqrt2+1$ from forgetting the $\\tfrac12$ on the diagonal term, or $2+\\tfrac12$ from adding the adjacent pulls as scalars instead of vectors — the surd would not have cancelled, and that mismatch is itself the warning.\n\n**Direction, for completeness.** The net force points along the diagonal towards the centre of the square, which is where all four net forces point. That is why four such masses, released from rest, collapse symmetrically inwards.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q37",

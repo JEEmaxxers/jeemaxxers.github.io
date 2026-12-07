@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 883,
+   "count": 887,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 284,
+     "count": 288,
      "units": [
       {
        "name": "General & Mechanics",
@@ -112,6 +112,76 @@
              "id": "fractional-error-from-the-exponents",
              "name": "Fractional error from the exponents",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.gravitation",
+         "slug": "gravitation",
+         "fullSlug": "phy-gravitation",
+         "name": "Gravitation",
+         "count": 9,
+         "subtopics": [
+          {
+           "id": "phy.gravitation.orbits-and-gravitational-energy",
+           "slug": "orbits-and-gravitational-energy",
+           "name": "Orbits, escape speed and gravitational energy",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "keplers-third-law-with-different-central-masses",
+             "name": "Kepler's third law when the central masses differ",
+             "count": 1
+            },
+            {
+             "id": "speed-and-energy-on-falling-from-infinity",
+             "name": "Speed and energy of a body falling from infinity",
+             "count": 1
+            },
+            {
+             "id": "potential-energy-change-over-a-large-height",
+             "name": "Change in potential energy over a large height",
+             "count": 1
+            },
+            {
+             "id": "which-orbital-quantity-is-actually-constant",
+             "name": "Which orbital quantity is actually constant",
+             "count": 1
+            },
+            {
+             "id": "force-between-a-ring-and-a-sphere-on-its-axis",
+             "name": "Force between a ring and a sphere on its axis",
+             "count": 1
+            },
+            {
+             "id": "net-force-on-one-corner-of-a-square-of-masses",
+             "name": "Net force on one corner of a square of masses",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.gravitation.variation-of-g",
+           "slug": "variation-of-g",
+           "name": "How g varies with height and depth",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "height-for-a-given-fraction-of-g",
+             "name": "Height at which g falls to a given fraction",
+             "count": 1
+            },
+            {
+             "id": "combined-depth-and-height-change-in-g",
+             "name": "Change in g between a depth and a height",
+             "count": 1
+            },
+            {
+             "id": "shape-of-the-g-versus-r-graph",
+             "name": "Shape of the g-versus-r graph through the earth",
+             "count": 1
             }
            ]
           }
@@ -608,56 +678,6 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.gravitation",
-         "slug": "gravitation",
-         "fullSlug": "phy-gravitation",
-         "name": "Gravitation",
-         "count": 5,
-         "subtopics": [
-          {
-           "id": "phy.gravitation.orbits-and-gravitational-energy",
-           "slug": "orbits-and-gravitational-energy",
-           "name": "Orbits, escape speed and gravitational energy",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "keplers-third-law-with-different-central-masses",
-             "name": "Kepler's third law when the central masses differ",
-             "count": 1
-            },
-            {
-             "id": "speed-and-energy-on-falling-from-infinity",
-             "name": "Speed and energy of a body falling from infinity",
-             "count": 1
-            },
-            {
-             "id": "potential-energy-change-over-a-large-height",
-             "name": "Change in potential energy over a large height",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.gravitation.variation-of-g",
-           "slug": "variation-of-g",
-           "name": "How g varies with height and depth",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "height-for-a-given-fraction-of-g",
-             "name": "Height at which g falls to a given fraction",
-             "count": 1
-            },
-            {
-             "id": "combined-depth-and-height-change-in-g",
-             "name": "Change in g between a depth and a height",
              "count": 1
             }
            ]
@@ -6094,10 +6114,10 @@
   }
  },
  "totals": {
-  "published": 883,
+  "published": 887,
   "held": 19,
-  "notTranscribed": 118,
+  "notTranscribed": 114,
   "subtopics": 243,
-  "patterns": 686
+  "patterns": 690
  }
 }

@@ -24,15 +24,22 @@
    "name": "Change in g between a depth and a height",
    "approach_note": "For small distances use the two linear approximations $g_{\\text{depth}} = g(1 - d/R)$ and $g_{\\text{height}} = g(1 - 2h/R)$. The factor of 2 in the second is the whole point of the question: the same distance up costs twice as much as the same distance down.",
    "count": 1
+  },
+  {
+   "id": "shape-of-the-g-versus-r-graph",
+   "name": "Shape of the g-versus-r graph through the earth",
+   "approach_note": "Two regimes with different physics. Inside, only the mass enclosed by radius $r$ acts, and for uniform density that mass goes as $r^{3}$, giving $g\\propto r$ — a **straight line** from the origin, not a curve. Outside, the whole mass acts from the centre and $g\\propto1/r^{2}$. The two meet at the surface with the maximum value, so the graph is a straight ramp joined to a decaying tail.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q30",
@@ -99,6 +106,45 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q36",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.gravitation",
+   "chapter_name": "Gravitation",
+   "subtopic": "phy.gravitation.variation-of-g",
+   "pattern_id": "shape-of-the-g-versus-r-graph",
+   "format": "single",
+   "question": "The variation of acceleration due to gravity ($g$) with distance ($r$) from the center of the earth is correctly represented by:\n\n(Given $R=$ radius of earth)",
+   "options": [
+    "a straight line rising from the origin to a peak at $r=R$, then falling as $1/r^{2}$",
+    "a constant value up to $r=R$, then falling as $1/r^{2}$",
+    "a $1/r^{2}$ curve over the whole range, with no change of behaviour at $r=R$",
+    "a curve rising with decreasing slope to a peak at $r=R$, then falling as $1/r^{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "a straight line rising from the origin to a peak at $r=R$, then falling as $1/r^{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**There are two regimes, and they obey different physics.**\n\n**Outside the earth ($r>R$).** The whole mass $M$ acts as if concentrated at the centre, so\n\n$$g=\\frac{GM}{r^{2}}\\ \\propto\\ \\frac{1}{r^{2}},$$\n\na decaying tail. Every option shows this part correctly, so it decides nothing.\n\n**Inside the earth ($r<R$).** By the shell theorem, the shells *outside* radius $r$ contribute no field at all; only the mass enclosed within $r$ acts. For uniform density $\\rho$,\n\n$$M_{\\text{enc}}=\\frac43\\pi r^{3}\\rho\\ \\Longrightarrow\\ g=\\frac{GM_{\\text{enc}}}{r^{2}}=\\frac{4}{3}\\pi G\\rho\\,r\\ \\propto\\ r.$$\n\nSo inside the earth $g$ grows **linearly** — a straight line from the origin, with no curvature at all.\n\n**They must agree at the surface.** Setting $r=R$ in either expression gives $g_{\\text{surface}}=GM/R^{2}$, so the straight line meets the decaying curve at the top, and the maximum of $g$ is at the surface.\n\n**Read the options against that.**\n\n- **A** — straight line up to $r=R$, inverse-square beyond, peak at the surface. **This is the correct one.**\n- **B** — constant inside, which would require all the mass to pull from the centre even when you are below the surface. The shell theorem forbids it; in particular $g$ must be zero at the centre, where mass pulls equally in all directions.\n- **C** — inverse-square all the way in, which diverges to infinity at the centre. Physically impossible.\n- **D** — the right endpoints but the wrong shape inside: it is concave, bending over as it rises, whereas $g\\propto r$ is a straight ramp.\n\n**Answer: graph A, option A.**\n\n**The giveaway test, if you are unsure.** Check $r\\to0$. The true value is $g=0$ at the centre. Graph C sends $g\\to\\infty$ and graph B keeps $g$ at its full surface value, so both fail instantly, leaving the choice between the straight ramp of A and the curved one of D — and the derivation above says straight.\n\n**A caveat worth knowing.** The linear interior assumes **uniform** density. The real earth has a much denser core, so the measured $g$ actually rises slightly on the way down before falling to zero at the centre. The question's \"correctly represented by\" means the standard uniform-density model.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 200 145\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 118 L 182 118\"/><path d=\"M 182 118 L 175 114.4 L 175 121.6 Z\" fill=\"currentColor\"/><path d=\"M 32 118 L 32 18\"/><path d=\"M 32 18 L 28.4 25 L 35.6 25 Z\" fill=\"currentColor\"/><path d=\"M 18 86 L 18 66\"/><path d=\"M 18 66 L 14.4 73 L 21.6 73 Z\" fill=\"currentColor\"/><text x=\"18\" y=\"100\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">g</text><text x=\"24\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"150\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">r</text><path d=\"M 158 129 L 176 129\"/><path d=\"M 176 129 L 169 125.4 L 169 132.6 Z\" fill=\"currentColor\"/><text x=\"96\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">R</text><path d=\"M 96 44 L 96 118\" stroke-dasharray=\"4 3\"/><path d=\"M 32 118 L 96 44\"/><path d=\"M 96.0 44.0 L 98.0 48.4 L 100.0 52.4 L 102.0 56.1 L 104.0 59.5 L 106.0 62.6 L 108.0 65.5 L 110.0 68.2 L 112.0 70.6 L 114.0 72.9 L 116.0 75.0 L 118.0 77.0 L 120.0 78.9 L 122.0 80.6 L 124.0 82.2 L 126.0 83.7 L 128.0 85.1 L 130.0 86.4 L 132.0 87.7 L 134.0 88.9 L 136.0 90.0 L 138.0 91.0 L 140.0 92.0 L 142.0 93.0 L 144.0 93.8 L 146.0 94.7 L 148.0 95.5 L 150.0 96.2 L 152.0 97.0 L 154.0 97.6 L 156.0 98.3 L 158.0 98.9 L 160.0 99.5 L 162.0 100.1 L 164.0 100.6 L 166.0 101.1 L 168.0 101.6 L 170.0 102.1 L 172.0 102.5\"/></svg>",
+    "<svg viewBox=\"0 0 200 145\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 118 L 182 118\"/><path d=\"M 182 118 L 175 114.4 L 175 121.6 Z\" fill=\"currentColor\"/><path d=\"M 32 118 L 32 18\"/><path d=\"M 32 18 L 28.4 25 L 35.6 25 Z\" fill=\"currentColor\"/><path d=\"M 18 86 L 18 66\"/><path d=\"M 18 66 L 14.4 73 L 21.6 73 Z\" fill=\"currentColor\"/><text x=\"18\" y=\"100\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">g</text><text x=\"24\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"150\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">r</text><path d=\"M 158 129 L 176 129\"/><path d=\"M 176 129 L 169 125.4 L 169 132.6 Z\" fill=\"currentColor\"/><text x=\"96\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">R</text><path d=\"M 96 44 L 96 118\" stroke-dasharray=\"4 3\"/><path d=\"M 32 44 L 96 44\"/><path d=\"M 96.0 44.0 L 98.0 48.4 L 100.0 52.4 L 102.0 56.1 L 104.0 59.5 L 106.0 62.6 L 108.0 65.5 L 110.0 68.2 L 112.0 70.6 L 114.0 72.9 L 116.0 75.0 L 118.0 77.0 L 120.0 78.9 L 122.0 80.6 L 124.0 82.2 L 126.0 83.7 L 128.0 85.1 L 130.0 86.4 L 132.0 87.7 L 134.0 88.9 L 136.0 90.0 L 138.0 91.0 L 140.0 92.0 L 142.0 93.0 L 144.0 93.8 L 146.0 94.7 L 148.0 95.5 L 150.0 96.2 L 152.0 97.0 L 154.0 97.6 L 156.0 98.3 L 158.0 98.9 L 160.0 99.5 L 162.0 100.1 L 164.0 100.6 L 166.0 101.1 L 168.0 101.6 L 170.0 102.1 L 172.0 102.5\"/></svg>",
+    "<svg viewBox=\"0 0 200 145\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 118 L 182 118\"/><path d=\"M 182 118 L 175 114.4 L 175 121.6 Z\" fill=\"currentColor\"/><path d=\"M 32 118 L 32 18\"/><path d=\"M 32 18 L 28.4 25 L 35.6 25 Z\" fill=\"currentColor\"/><path d=\"M 18 86 L 18 66\"/><path d=\"M 18 66 L 14.4 73 L 21.6 73 Z\" fill=\"currentColor\"/><text x=\"18\" y=\"100\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">g</text><text x=\"24\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"150\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">r</text><path d=\"M 158 129 L 176 129\"/><path d=\"M 176 129 L 169 125.4 L 169 132.6 Z\" fill=\"currentColor\"/><path d=\"M 66.0 31.5 L 68.0 40.8 L 70.0 48.7 L 72.0 55.5 L 74.0 61.3 L 76.0 66.3 L 78.0 70.7 L 80.0 74.6 L 82.0 78.0 L 84.0 81.0 L 86.0 83.7 L 88.0 86.1 L 90.0 88.3 L 92.0 90.2 L 94.0 92.0 L 96.0 93.6 L 98.0 95.0 L 100.0 96.4 L 102.0 97.6 L 104.0 98.7 L 106.0 99.7 L 108.0 100.7 L 110.0 101.6 L 112.0 102.4 L 114.0 103.1 L 116.0 103.8 L 118.0 104.5 L 120.0 105.1 L 122.0 105.7 L 124.0 106.2 L 126.0 106.7 L 128.0 107.1 L 130.0 107.6 L 132.0 108.0 L 134.0 108.4 L 136.0 108.8 L 138.0 109.1 L 140.0 109.4 L 142.0 109.7 L 144.0 110.0 L 146.0 110.3 L 148.0 110.6 L 150.0 110.8 L 152.0 111.1 L 154.0 111.3 L 156.0 111.5 L 158.0 111.7\"/></svg>",
+    "<svg viewBox=\"0 0 200 145\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 118 L 182 118\"/><path d=\"M 182 118 L 175 114.4 L 175 121.6 Z\" fill=\"currentColor\"/><path d=\"M 32 118 L 32 18\"/><path d=\"M 32 18 L 28.4 25 L 35.6 25 Z\" fill=\"currentColor\"/><path d=\"M 18 86 L 18 66\"/><path d=\"M 18 66 L 14.4 73 L 21.6 73 Z\" fill=\"currentColor\"/><text x=\"18\" y=\"100\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">g</text><text x=\"24\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"150\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">r</text><path d=\"M 158 129 L 176 129\"/><path d=\"M 176 129 L 169 125.4 L 169 132.6 Z\" fill=\"currentColor\"/><text x=\"96\" y=\"133\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">R</text><path d=\"M 96 44 L 96 118\" stroke-dasharray=\"4 3\"/><path d=\"M 32.0 118.0 L 34.0 104.9 L 36.0 99.5 L 38.0 95.3 L 40.0 91.8 L 42.0 88.7 L 44.0 86.0 L 46.0 83.4 L 48.0 81.0 L 50.0 78.8 L 52.0 76.6 L 54.0 74.6 L 56.0 72.7 L 58.0 70.8 L 60.0 69.1 L 62.0 67.3 L 64.0 65.7 L 66.0 64.1 L 68.0 62.5 L 70.0 61.0 L 72.0 59.5 L 74.0 58.1 L 76.0 56.6 L 78.0 55.3 L 80.0 53.9 L 82.0 52.6 L 84.0 51.3 L 86.0 50.0 L 88.0 48.8 L 90.0 47.6 L 92.0 46.3 L 94.0 45.2 L 96.0 44.0\"/><path d=\"M 96.0 44.0 L 98.0 48.4 L 100.0 52.4 L 102.0 56.1 L 104.0 59.5 L 106.0 62.6 L 108.0 65.5 L 110.0 68.2 L 112.0 70.6 L 114.0 72.9 L 116.0 75.0 L 118.0 77.0 L 120.0 78.9 L 122.0 80.6 L 124.0 82.2 L 126.0 83.7 L 128.0 85.1 L 130.0 86.4 L 132.0 87.7 L 134.0 88.9 L 136.0 90.0 L 138.0 91.0 L 140.0 92.0 L 142.0 93.0 L 144.0 93.8 L 146.0 94.7 L 148.0 95.5 L 150.0 96.2 L 152.0 97.0 L 154.0 97.6 L 156.0 98.3 L 158.0 98.9 L 160.0 99.5 L 162.0 100.1 L 164.0 100.6 L 166.0 101.1 L 168.0 101.6 L 170.0 102.1 L 172.0 102.5\"/></svg>"
+   ]
   }
  ]
 }

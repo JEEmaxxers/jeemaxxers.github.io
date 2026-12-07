@@ -85,22 +85,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.gravitation",
    "chapter_name": "Gravitation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "which-orbital-quantity-is-actually-constant",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A planet revolving in elliptical orbit has:\n\nA. a constant velocity of revolution.\n\nB. has the least velocity when it is nearest to the sun.\n\nC. its areal velocity is directly proportional to its velocity.\n\nD. areal velocity is inversely proportional to its velocity.\n\nE. to follow a trajectory such that the areal velocity is constant.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A only",
+    "C only",
+    "D only",
+    "E only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "E only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Take the five statements one at a time, against Kepler's laws.**\n\n**A — false.** The speed of a planet on an ellipse is not constant. From conservation of angular momentum $L=mvr_{\\perp}$, a smaller distance forces a larger speed. Only a *circular* orbit has constant speed.\n\n**B — false, and backwards.** At perihelion (nearest the sun) the distance is least, so by the same angular-momentum argument the speed is **greatest**, not least. This is the familiar statement that planets sweep quickly past the sun and dawdle at the far end of the orbit.\n\n**C and D — both false, for the same structural reason.** Kepler's second law says the areal velocity\n\n$$\\frac{dA}{dt}=\\frac{L}{2m}$$\n\nis **constant**, because the angular momentum $L$ of the planet is conserved (gravity is a central force, so it exerts no torque about the sun). A constant quantity cannot be proportional — directly or inversely — to a speed that varies around the orbit. Both statements fail on their own terms, whatever the constant of proportionality.\n\n**E — true.** This is exactly Kepler's second law: the line joining the planet to the sun sweeps out equal areas in equal times.\n\n**Answer: E only, option (4).**\n\n**Where the areal-velocity formula comes from.** In a small time $dt$ the radius vector sweeps a thin triangle of area $dA=\\tfrac12\\left|\\vec r\\times\\vec v\\right|dt$, and since $\\vec L=m\\left(\\vec r\\times\\vec v\\right)$,\n\n$$\\frac{dA}{dt}=\\frac{\\left|\\vec L\\right|}{2m}.$$\n\nSo \"areal velocity is constant\" and \"angular momentum is conserved\" are the same statement in different clothes — which is why C and D are not near-misses but category errors.\n\n**What else is constant.** The total energy $E=-\\dfrac{GMm}{2a}$ (with $a$ the semi-major axis) is also conserved, and the orbital period follows from $T^{2}\\propto a^{3}$. Speed, kinetic energy, potential energy and angular speed all vary.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q04",
@@ -114,22 +119,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.gravitation",
    "chapter_name": "Gravitation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "force-between-a-ring-and-a-sphere-on-its-axis",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Find the gravitational force of attraction between the ring and sphere as shown in the diagram, where the plane of the ring is perpendicular to the line joining the centres. If $\\sqrt8\\,R$ is the distance between the centres of a ring (of mass $m$) and a sphere (mass $M$) where both have equal radius $R$.",
+   "options": [
+    "$\\dfrac{\\sqrt8}{27}\\cdot\\dfrac{GmM}{R^{2}}$",
+    "$\\dfrac{\\sqrt8}{9}\\cdot\\dfrac{GmM}{R}$",
+    "$\\dfrac{1}{3\\sqrt8}\\cdot\\dfrac{GMm}{R^{2}}$",
+    "$\\dfrac{2\\sqrt2}{3}\\cdot\\dfrac{GMm}{R^{2}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{\\sqrt8}{27}\\cdot\\dfrac{GmM}{R^{2}}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Decide which body supplies the field.** The sphere is uniform and the ring lies entirely outside it, so the sphere attracts *as though all its mass sat at its centre* — but the ring is **not** a point, so we cannot simply write $GmM/d^{2}$. Instead use the ring's own field, evaluated at the sphere's centre, which lies on the ring's axis. Then\n\n$$F=M\\times E_{\\text{ring}}(x),\\qquad x=\\sqrt8\\,R.$$\n\n**The axial field of a ring.** For a ring of mass $m$ and radius $R$, at an axial distance $x$ from its centre,\n\n$$E_{\\text{ring}}=\\frac{Gm\\,x}{\\left(x^{2}+R^{2}\\right)^{3/2}}.$$\n\n(Every element of the ring is at the same slant distance $\\sqrt{x^{2}+R^{2}}$; the components perpendicular to the axis cancel by symmetry, and the surviving axial fraction is $x/\\sqrt{x^{2}+R^{2}}$.)\n\n**Substitute $x=\\sqrt8\\,R$.** The denominator is the only place arithmetic can go wrong:\n\n$$x^{2}+R^{2}=8R^{2}+R^{2}=9R^{2},\\qquad \\left(9R^{2}\\right)^{3/2}=27R^{3}.$$\n\nThe number $\\sqrt8$ was chosen precisely so that this comes out as a perfect cube.\n\n**Assemble the force.**\n\n$$F=M\\cdot\\frac{Gm\\left(\\sqrt8\\,R\\right)}{27R^{3}}=\\frac{\\sqrt8}{27}\\cdot\\frac{GmM}{R^{2}}.$$\n\n**Answer: $\\dfrac{\\sqrt8}{27}\\cdot\\dfrac{GmM}{R^{2}}$, option (1).**\n\n**Note what did not matter.** The *sphere's* radius is never used. It is given as $R$ only to make the picture symmetric and to tempt you into putting it in the formula — but a uniform sphere's external field depends on its mass alone. The $R$ in $\\left(x^{2}+R^{2}\\right)^{3/2}$ is the **ring's** radius.\n\n**Checking the options for sense.** Option (2) has dimensions of $G m M/R$, an energy, not a force — rule it out on dimensions alone. Option (4), $\\tfrac{2\\sqrt2}{3}=\\tfrac{\\sqrt8}{3}$, is what you get by using $\\left(9R^{2}\\right)^{1/2}=3R$ instead of the $3/2$ power. Option (3) is the point-mass answer $GmM/\\left(\\sqrt8R\\right)^{2}\\cdot\\tfrac{\\sqrt8}{3}$ — a partial correction. Only (1) carries the full $27$.",
+   "svg": "<svg viewBox=\"0 0 300 185\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"75\" cy=\"100\" r=\"45\"/><circle cx=\"202\" cy=\"100\" r=\"45\" fill=\"currentColor\" fill-opacity=\"0.1\"/><path d=\"M 75 100 L 75 57\"/><path d=\"M 75 55 L 71.4 62 L 78.6 62 Z\" fill=\"currentColor\"/><path d=\"M 202 100 L 202 57\"/><path d=\"M 202 55 L 198.4 62 L 205.6 62 Z\" fill=\"currentColor\"/><path d=\"M 75 100 L 202 100\"/><circle cx=\"75\" cy=\"100\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"202\" cy=\"100\" r=\"2.5\" fill=\"currentColor\"/><text x=\"75\" y=\"42\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">m</text><text x=\"202\" y=\"42\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"85\" y=\"83\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"212\" y=\"83\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"64\" y=\"117\" font-size=\"13\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">X</text><text x=\"213\" y=\"117\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">Y</text><text x=\"138\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">√8R</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q05",

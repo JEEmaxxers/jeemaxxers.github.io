@@ -30,15 +30,35 @@
    "name": "Change in potential energy over a large height",
    "approach_note": "$mgh$ is only valid for $h \\ll R$. When the height is a multiple of the Earth's radius use $U = -GMm/r$ at both ends, then replace $GM$ by $gR^2$ to express the answer in terms of $g$ and $R$.",
    "count": 1
+  },
+  {
+   "id": "which-orbital-quantity-is-actually-constant",
+   "name": "Which orbital quantity is actually constant",
+   "approach_note": "In an elliptical orbit the speed, the distance and the angular speed all change; the two things that do **not** are the total energy and the areal velocity $\\tfrac{dA}{dt}=\\tfrac{L}{2M}$, both guaranteed by conservation laws. Any statement linking areal velocity to speed — proportional or inversely proportional — is wrong twice over, because a constant cannot be proportional to something that varies.",
+   "count": 1
+  },
+  {
+   "id": "force-between-a-ring-and-a-sphere-on-its-axis",
+   "name": "Force between a ring and a sphere on its axis",
+   "approach_note": "Use the axial field of the **ring**, $E=\\dfrac{GM_{\\text{ring}}x}{\\left(x^{2}+R^{2}\\right)^{3/2}}$, and treat the sphere as a point mass at its centre — a uniform sphere attracts exactly as a point mass from outside, and it sits on the ring's axis. Never try to use the sphere's field on the ring; the ring is not a point. The $R^{2}$ in the formula is the **ring's** radius, which is why the sphere's radius never enters.",
+   "count": 1
+  },
+  {
+   "id": "net-force-on-one-corner-of-a-square-of-masses",
+   "name": "Net force on one corner of a square of masses",
+   "approach_note": "The two adjacent masses pull at right angles with equal magnitude $Gm^{2}/a^{2}$, so they combine to $\\sqrt2\\,Gm^{2}/a^{2}$ **along the diagonal** — the same direction as the pull of the far corner, $Gm^{2}/2a^{2}$. So the three forces add as scalars along one line, giving $\\dfrac{Gm^{2}}{a^{2}}\\left(\\sqrt2+\\tfrac12\\right)$. Match that to the printed expression to read off the side.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q30",
@@ -136,6 +156,105 @@
    "answer_source": "official",
    "solution": "The height $h = 2R_e$ is not small compared with the Earth's radius, so $mgh$ cannot be used. Work with the exact potential energy $U = -\\dfrac{GMm}{r}$.\n\n**At the surface:** $r = R_e$, so\n\n$$U_i = -\\frac{GMm}{R_e}$$\n\n**At the final point:** the distance from the centre is $r = R_e + 2R_e = 3R_e$, so\n\n$$U_f = -\\frac{GMm}{3R_e}$$\n\n**The increase:**\n\n$$\\Delta U = U_f - U_i = -\\frac{GMm}{3R_e} + \\frac{GMm}{R_e} = \\frac{GMm}{R_e}\\left(1 - \\frac{1}{3}\\right) = \\frac{2}{3}\\cdot\\frac{GMm}{R_e}$$\n\nFinally substitute $GM = gR_e^2$:\n\n$$\\Delta U = \\frac{2}{3}\\cdot\\frac{gR_e^2\\,m}{R_e} = \\frac{2}{3}mgR_e$$\n\nwhich is the fourth option.\n\n*Why not $2mgR_e$:* the naive $mgh$ with $h = 2R_e$ gives $2mgR_e$, three times too large, because $g$ weakens steadily as the body rises. The exact answer must always be smaller than $mgh$, and it can never exceed $mgR_e$ - the energy needed to go all the way to infinity.",
    "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q36",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.gravitation",
+   "chapter_name": "Gravitation",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "net-force-on-one-corner-of-a-square-of-masses",
+   "format": "single",
+   "question": "Four identical particles of mass $m$ are kept at the four corners of a square. If the gravitational force exerted on one of the masses by the other masses is $\\left(\\dfrac{2\\sqrt2+1}{32}\\right)\\dfrac{Gm^{2}}{L^{2}}$, the length of the sides of the square is",
+   "options": [
+    "$\\dfrac{L}{2}$",
+    "$4L$",
+    "$2L$",
+    "$3L$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4L$"
+   },
+   "answer_source": "official",
+   "solution": "**Set up.** Call the side of the square $a$ — deliberately *not* $L$, since $L$ is only a length appearing in the given expression. Take the corner we are interested in, and look at the three forces on it.\n\n**The two adjacent masses.** Each is at distance $a$, so each pulls with\n\n$$F_{1}=\\frac{Gm^{2}}{a^{2}},$$\n\nand the two pulls are at right angles to one another (along the two sides). Their resultant is\n\n$$\\sqrt{F_{1}^{2}+F_{1}^{2}}=\\sqrt2\\,\\frac{Gm^{2}}{a^{2}},$$\n\ndirected along the diagonal, towards the opposite corner.\n\n**The diagonally opposite mass.** It is at distance $a\\sqrt2$, so\n\n$$F_{2}=\\frac{Gm^{2}}{\\left(a\\sqrt2\\right)^{2}}=\\frac{Gm^{2}}{2a^{2}},$$\n\nand it pulls along **the same diagonal**. That is the key simplification: after combining the two adjacent pulls, all three forces lie on one line and simply add.\n\n**Total force.**\n\n$$F=\\frac{Gm^{2}}{a^{2}}\\left(\\sqrt2+\\frac12\\right)=\\frac{Gm^{2}}{a^{2}}\\cdot\\frac{2\\sqrt2+1}{2}.$$\n\n**Match it to the given expression.**\n\n$$\\frac{2\\sqrt2+1}{2a^{2}}\\,Gm^{2}=\\frac{2\\sqrt2+1}{32}\\cdot\\frac{Gm^{2}}{L^{2}}.$$\n\nThe factor $2\\sqrt2+1$ cancels — confirming the physics is right — and leaves\n\n$$2a^{2}=32L^{2}\\ \\Longrightarrow\\ a^{2}=16L^{2}\\ \\Longrightarrow\\ a=4L.$$\n\n**Answer: $4L$, option (2).**\n\n**The structure of the answer tells you the method was right.** The combination $2\\sqrt2+1$ in the question is exactly $2\\left(\\sqrt2+\\tfrac12\\right)$, i.e. twice the bracket our three forces produced. If your bracket had come out as anything else — say $\\sqrt2+1$ from forgetting the $\\tfrac12$ on the diagonal term, or $2+\\tfrac12$ from adding the adjacent pulls as scalars instead of vectors — the surd would not have cancelled, and that mismatch is itself the warning.\n\n**Direction, for completeness.** The net force points along the diagonal towards the centre of the square, which is where all four net forces point. That is why four such masses, released from rest, collapse symmetrically inwards.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q03",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 3,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.gravitation",
+   "chapter_name": "Gravitation",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "which-orbital-quantity-is-actually-constant",
+   "format": "single",
+   "question": "A planet revolving in elliptical orbit has:\n\nA. a constant velocity of revolution.\n\nB. has the least velocity when it is nearest to the sun.\n\nC. its areal velocity is directly proportional to its velocity.\n\nD. areal velocity is inversely proportional to its velocity.\n\nE. to follow a trajectory such that the areal velocity is constant.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A only",
+    "C only",
+    "D only",
+    "E only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "E only"
+   },
+   "answer_source": "official",
+   "solution": "**Take the five statements one at a time, against Kepler's laws.**\n\n**A — false.** The speed of a planet on an ellipse is not constant. From conservation of angular momentum $L=mvr_{\\perp}$, a smaller distance forces a larger speed. Only a *circular* orbit has constant speed.\n\n**B — false, and backwards.** At perihelion (nearest the sun) the distance is least, so by the same angular-momentum argument the speed is **greatest**, not least. This is the familiar statement that planets sweep quickly past the sun and dawdle at the far end of the orbit.\n\n**C and D — both false, for the same structural reason.** Kepler's second law says the areal velocity\n\n$$\\frac{dA}{dt}=\\frac{L}{2m}$$\n\nis **constant**, because the angular momentum $L$ of the planet is conserved (gravity is a central force, so it exerts no torque about the sun). A constant quantity cannot be proportional — directly or inversely — to a speed that varies around the orbit. Both statements fail on their own terms, whatever the constant of proportionality.\n\n**E — true.** This is exactly Kepler's second law: the line joining the planet to the sun sweeps out equal areas in equal times.\n\n**Answer: E only, option (4).**\n\n**Where the areal-velocity formula comes from.** In a small time $dt$ the radius vector sweeps a thin triangle of area $dA=\\tfrac12\\left|\\vec r\\times\\vec v\\right|dt$, and since $\\vec L=m\\left(\\vec r\\times\\vec v\\right)$,\n\n$$\\frac{dA}{dt}=\\frac{\\left|\\vec L\\right|}{2m}.$$\n\nSo \"areal velocity is constant\" and \"angular momentum is conserved\" are the same statement in different clothes — which is why C and D are not near-misses but category errors.\n\n**What else is constant.** The total energy $E=-\\dfrac{GMm}{2a}$ (with $a$ the semi-major axis) is also conserved, and the orbital period follows from $T^{2}\\propto a^{3}$. Speed, kinetic energy, potential energy and angular speed all vary.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q04",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 4,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.gravitation",
+   "chapter_name": "Gravitation",
+   "subtopic": "phy.gravitation.orbits-and-gravitational-energy",
+   "pattern_id": "force-between-a-ring-and-a-sphere-on-its-axis",
+   "format": "single",
+   "question": "Find the gravitational force of attraction between the ring and sphere as shown in the diagram, where the plane of the ring is perpendicular to the line joining the centres. If $\\sqrt8\\,R$ is the distance between the centres of a ring (of mass $m$) and a sphere (mass $M$) where both have equal radius $R$.",
+   "options": [
+    "$\\dfrac{\\sqrt8}{27}\\cdot\\dfrac{GmM}{R^{2}}$",
+    "$\\dfrac{\\sqrt8}{9}\\cdot\\dfrac{GmM}{R}$",
+    "$\\dfrac{1}{3\\sqrt8}\\cdot\\dfrac{GMm}{R^{2}}$",
+    "$\\dfrac{2\\sqrt2}{3}\\cdot\\dfrac{GMm}{R^{2}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{\\sqrt8}{27}\\cdot\\dfrac{GmM}{R^{2}}$"
+   },
+   "answer_source": "official",
+   "solution": "**Decide which body supplies the field.** The sphere is uniform and the ring lies entirely outside it, so the sphere attracts *as though all its mass sat at its centre* — but the ring is **not** a point, so we cannot simply write $GmM/d^{2}$. Instead use the ring's own field, evaluated at the sphere's centre, which lies on the ring's axis. Then\n\n$$F=M\\times E_{\\text{ring}}(x),\\qquad x=\\sqrt8\\,R.$$\n\n**The axial field of a ring.** For a ring of mass $m$ and radius $R$, at an axial distance $x$ from its centre,\n\n$$E_{\\text{ring}}=\\frac{Gm\\,x}{\\left(x^{2}+R^{2}\\right)^{3/2}}.$$\n\n(Every element of the ring is at the same slant distance $\\sqrt{x^{2}+R^{2}}$; the components perpendicular to the axis cancel by symmetry, and the surviving axial fraction is $x/\\sqrt{x^{2}+R^{2}}$.)\n\n**Substitute $x=\\sqrt8\\,R$.** The denominator is the only place arithmetic can go wrong:\n\n$$x^{2}+R^{2}=8R^{2}+R^{2}=9R^{2},\\qquad \\left(9R^{2}\\right)^{3/2}=27R^{3}.$$\n\nThe number $\\sqrt8$ was chosen precisely so that this comes out as a perfect cube.\n\n**Assemble the force.**\n\n$$F=M\\cdot\\frac{Gm\\left(\\sqrt8\\,R\\right)}{27R^{3}}=\\frac{\\sqrt8}{27}\\cdot\\frac{GmM}{R^{2}}.$$\n\n**Answer: $\\dfrac{\\sqrt8}{27}\\cdot\\dfrac{GmM}{R^{2}}$, option (1).**\n\n**Note what did not matter.** The *sphere's* radius is never used. It is given as $R$ only to make the picture symmetric and to tempt you into putting it in the formula — but a uniform sphere's external field depends on its mass alone. The $R$ in $\\left(x^{2}+R^{2}\\right)^{3/2}$ is the **ring's** radius.\n\n**Checking the options for sense.** Option (2) has dimensions of $G m M/R$, an energy, not a force — rule it out on dimensions alone. Option (4), $\\tfrac{2\\sqrt2}{3}=\\tfrac{\\sqrt8}{3}$, is what you get by using $\\left(9R^{2}\\right)^{1/2}=3R$ instead of the $3/2$ power. Option (3) is the point-mass answer $GmM/\\left(\\sqrt8R\\right)^{2}\\cdot\\tfrac{\\sqrt8}{3}$ — a partial correction. Only (1) carries the full $27$.",
+   "svg": "<svg viewBox=\"0 0 300 185\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"75\" cy=\"100\" r=\"45\"/><circle cx=\"202\" cy=\"100\" r=\"45\" fill=\"currentColor\" fill-opacity=\"0.1\"/><path d=\"M 75 100 L 75 57\"/><path d=\"M 75 55 L 71.4 62 L 78.6 62 Z\" fill=\"currentColor\"/><path d=\"M 202 100 L 202 57\"/><path d=\"M 202 55 L 198.4 62 L 205.6 62 Z\" fill=\"currentColor\"/><path d=\"M 75 100 L 202 100\"/><circle cx=\"75\" cy=\"100\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"202\" cy=\"100\" r=\"2.5\" fill=\"currentColor\"/><text x=\"75\" y=\"42\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">m</text><text x=\"202\" y=\"42\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"85\" y=\"83\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"212\" y=\"83\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"64\" y=\"117\" font-size=\"13\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">X</text><text x=\"213\" y=\"117\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">Y</text><text x=\"138\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">√8R</text></svg>",
    "status": "published",
    "notes": ""
   }

@@ -75,6 +75,8 @@ for (const [id, p] of Object.entries(patch)) {
   if (p.subtopic !== undefined) q.subtopic = p.subtopic;
   if (p.pattern_id !== undefined) q.pattern_id = p.pattern_id;
   if (p.svg !== undefined) q.svg = p.svg;
+  // Hand-drawn option figures, the raw counterpart of option_svg_specs below.
+  if (p.option_svgs !== undefined) q.option_svgs = p.option_svgs;
   // Skeletal structures are declared as a spec and drawn here, so the record still holds plain
   // generated SVG and nothing downstream has to know about the shorthand.
   if (p.svg_spec !== undefined) q.svg = renderSpec(p.svg_spec);

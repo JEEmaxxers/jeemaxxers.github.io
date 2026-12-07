@@ -3164,6 +3164,21 @@
    "id": "potential-energy-change-over-a-large-height",
    "name": "Change in potential energy over a large height",
    "approach_note": "$mgh$ is only valid for $h \\ll R$. When the height is a multiple of the Earth's radius use $U = -GMm/r$ at both ends, then replace $GM$ by $gR^2$ to express the answer in terms of $g$ and $R$."
+  },
+  {
+   "id": "which-orbital-quantity-is-actually-constant",
+   "name": "Which orbital quantity is actually constant",
+   "approach_note": "In an elliptical orbit the speed, the distance and the angular speed all change; the two things that do **not** are the total energy and the areal velocity $\\tfrac{dA}{dt}=\\tfrac{L}{2M}$, both guaranteed by conservation laws. Any statement linking areal velocity to speed — proportional or inversely proportional — is wrong twice over, because a constant cannot be proportional to something that varies."
+  },
+  {
+   "id": "force-between-a-ring-and-a-sphere-on-its-axis",
+   "name": "Force between a ring and a sphere on its axis",
+   "approach_note": "Use the axial field of the **ring**, $E=\\dfrac{GM_{\\text{ring}}x}{\\left(x^{2}+R^{2}\\right)^{3/2}}$, and treat the sphere as a point mass at its centre — a uniform sphere attracts exactly as a point mass from outside, and it sits on the ring's axis. Never try to use the sphere's field on the ring; the ring is not a point. The $R^{2}$ in the formula is the **ring's** radius, which is why the sphere's radius never enters."
+  },
+  {
+   "id": "net-force-on-one-corner-of-a-square-of-masses",
+   "name": "Net force on one corner of a square of masses",
+   "approach_note": "The two adjacent masses pull at right angles with equal magnitude $Gm^{2}/a^{2}$, so they combine to $\\sqrt2\\,Gm^{2}/a^{2}$ **along the diagonal** — the same direction as the pull of the far corner, $Gm^{2}/2a^{2}$. So the three forces add as scalars along one line, giving $\\dfrac{Gm^{2}}{a^{2}}\\left(\\sqrt2+\\tfrac12\\right)$. Match that to the printed expression to read off the side."
   }
  ],
  "phy.gravitation.variation-of-g": [
@@ -3176,6 +3191,11 @@
    "id": "combined-depth-and-height-change-in-g",
    "name": "Change in g between a depth and a height",
    "approach_note": "For small distances use the two linear approximations $g_{\\text{depth}} = g(1 - d/R)$ and $g_{\\text{height}} = g(1 - 2h/R)$. The factor of 2 in the second is the whole point of the question: the same distance up costs twice as much as the same distance down."
+  },
+  {
+   "id": "shape-of-the-g-versus-r-graph",
+   "name": "Shape of the g-versus-r graph through the earth",
+   "approach_note": "Two regimes with different physics. Inside, only the mass enclosed by radius $r$ acts, and for uniform density that mass goes as $r^{3}$, giving $g\\propto r$ — a **straight line** from the origin, not a curve. Outside, the whole mass acts from the centre and $g\\propto1/r^{2}$. The two meet at the surface with the maximum value, so the graph is a straight ramp joined to a decaying tail."
   }
  ],
  "phy.kinematics.motion-in-a-straight-line": [

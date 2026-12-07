@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **214** |
+| **Published so far** | **218** |
 | Held (not published) | 13 |
-| Not yet transcribed | 118 |
+| Not yet transcribed | 114 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 62 | 55 | 97 | 214 |
+| Published questions | 66 | 55 | 97 | 218 |
 | Subtopics used | 38 | 33 | 45 | 116 |
-| Patterns used | 57 | 51 | 87 | 195 |
+| Patterns used | 61 | 51 | 87 | 199 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-883 published, 19 held, 118 still to transcribe, of 1020 questions in the two
+887 published, 19 held, 114 still to transcribe, of 1020 questions in the two
 batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
 `dist/`.
@@ -190,6 +190,7 @@ batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Probability | 5 | 3 | 5 |
 | Mathematics | Sequences & Series | 5 | 3 | 5 |
 | Mathematics | Complex Numbers | 5 | 3 | 5 |
+| Physics | Gravitation | 4 | 2 | 4 |
 
 ---
 
@@ -251,7 +252,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 32 |
+| Original SVG figures drawn and published (batch 2 so far) | 37 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as
