@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 863,
+   "count": 868,
    "years": [
     2026,
     2025,
@@ -4063,7 +4063,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 302,
+     "count": 307,
      "units": [
       {
        "name": "Algebra",
@@ -5576,6 +5576,87 @@
          ]
         },
         {
+         "id": "mat.applications-derivatives",
+         "slug": "applications-derivatives",
+         "fullSlug": "mat-applications-derivatives",
+         "name": "Applications of Derivatives",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "mat.applications-derivatives.extrema-and-critical-points",
+           "slug": "extrema-and-critical-points",
+           "name": "Critical points, extrema and maxima",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "counting-critical-points-of-a-modulus-function",
+             "name": "Counting the critical points of a modulus function",
+             "count": 1
+            },
+            {
+             "id": "polynomial-from-extrema-and-a-limit",
+             "name": "Reconstructing a polynomial from its extrema and a limit",
+             "count": 1
+            },
+            {
+             "id": "maximum-of-a-trigonometric-product",
+             "name": "Maximum of a product of sine and cosine powers",
+             "count": 1
+            },
+            {
+             "id": "maximising-the-slope-of-a-curve",
+             "name": "Maximising the slope of a curve",
+             "count": 1
+            },
+            {
+             "id": "extrema-from-the-sign-chart-of-a-product-of-powers",
+             "name": "Extrema from the sign chart of a product of powers",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.applications-derivatives.absolute-extrema-on-an-interval",
+           "slug": "absolute-extrema-on-an-interval",
+           "name": "Absolute extrema on a closed interval",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "absolute-extrema-of-a-modulus-function-on-an-interval",
+             "name": "Absolute extrema of a modulus function on a closed interval",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.applications-derivatives.monotonicity",
+           "slug": "monotonicity",
+           "name": "Increasing and decreasing intervals",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "monotonicity-intervals-of-a-rational-function",
+             "name": "Monotonicity intervals of a rational function",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.applications-derivatives.tangents-and-normals",
+           "slug": "tangents-and-normals",
+           "name": "Tangents and normals",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "tangency-condition-independent-of-a-parameter",
+             "name": "A tangency condition that holds for every value of a parameter",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.definite-integration",
          "slug": "definite-integration",
          "fullSlug": "mat-definite-integration",
@@ -5693,38 +5774,6 @@
             {
              "id": "monotonic-from-the-integrand",
              "name": "Read the shape of f from its integrand",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.applications-derivatives",
-         "slug": "applications-derivatives",
-         "fullSlug": "mat-applications-derivatives",
-         "name": "Applications of Derivatives",
-         "count": 3,
-         "subtopics": [
-          {
-           "id": "mat.applications-derivatives.extrema-and-critical-points",
-           "slug": "extrema-and-critical-points",
-           "name": "Critical points, extrema and maxima",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "counting-critical-points-of-a-modulus-function",
-             "name": "Counting the critical points of a modulus function",
-             "count": 1
-            },
-            {
-             "id": "polynomial-from-extrema-and-a-limit",
-             "name": "Reconstructing a polynomial from its extrema and a limit",
-             "count": 1
-            },
-            {
-             "id": "maximum-of-a-trigonometric-product",
-             "name": "Maximum of a product of sine and cosine powers",
              "count": 1
             }
            ]
@@ -5954,10 +6003,10 @@
   }
  },
  "totals": {
-  "published": 863,
+  "published": 868,
   "held": 19,
-  "notTranscribed": 138,
-  "subtopics": 238,
-  "patterns": 666
+  "notTranscribed": 133,
+  "subtopics": 241,
+  "patterns": 671
  }
 }

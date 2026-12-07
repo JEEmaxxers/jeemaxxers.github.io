@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.applications-derivatives",
+ "chapterSlug": "applications-derivatives",
+ "chapterFullSlug": "mat-applications-derivatives",
+ "chapterName": "Applications of Derivatives",
+ "unit": "Calculus",
+ "subtopic": "mat.applications-derivatives.tangents-and-normals",
+ "subtopicSlug": "tangents-and-normals",
+ "subtopicName": "Tangents and normals",
+ "patterns": [
+  {
+   "id": "tangency-condition-independent-of-a-parameter",
+   "name": "A tangency condition that holds for every value of a parameter",
+   "approach_note": "Test the two requirements separately: the point must lie **on** the curve, and the slopes must match. Differentiate implicitly and substitute the point immediately rather than solving for $y'$ in general. When the parameter cancels out of both checks, the answer is \"all of them\" — and the whole question was a test of whether you would try special cases instead of the general argument.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q09",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.applications-derivatives",
+   "chapter_name": "Applications of Derivatives",
+   "subtopic": "mat.applications-derivatives.tangents-and-normals",
+   "pattern_id": "tangency-condition-independent-of-a-parameter",
+   "format": "single",
+   "question": "Let $S$ be the set of all the natural numbers, for which the line $\\dfrac{x}{a}+\\dfrac{y}{b}=2$ is a tangent to the curve $\\left(\\dfrac{x}{a}\\right)^{n}+\\left(\\dfrac{y}{b}\\right)^{n}=2$ at the point $(a,b)$, $ab\\neq0$. Then:",
+   "options": [
+    "$S=\\phi$",
+    "$n(S)=1$",
+    "$S=\\{2k:k\\in\\mathbb{N}\\}$",
+    "$S=\\mathbb{N}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$S=\\mathbb{N}$"
+   },
+   "answer_source": "official",
+   "solution": "**Tangency at a named point is two conditions.** The point must lie on the curve, and the slopes must agree there. Test each separately, watching what happens to $n$.\n\n**Condition 1 — the point is on the curve.** Substituting $(a,b)$ into the curve gives\n\n$$\\left(\\frac{a}{a}\\right)^{n}+\\left(\\frac{b}{b}\\right)^{n}=1^{n}+1^{n}=2,$$\n\nwhich is satisfied for **every** $n$. The curve was built to pass through $(a,b)$ whatever the exponent. (The point is on the line too: $1+1=2$.)\n\n**Condition 2 — matching slopes.** Differentiate the curve implicitly with respect to $x$:\n\n$$\\frac{n}{a}\\left(\\frac{x}{a}\\right)^{n-1}+\\frac{n}{b}\\left(\\frac{y}{b}\\right)^{n-1}\\frac{dy}{dx}=0.$$\n\nSubstitute $x=a$, $y=b$ **before** solving, so both bracketed ratios become $1$:\n\n$$\\frac{n}{a}+\\frac{n}{b}\\frac{dy}{dx}=0\\ \\Longrightarrow\\ \\frac{dy}{dx}\\bigg|_{(a,b)}=-\\frac{b}{a},$$\n\nwhere $n$ cancels, since $n\\geq1$ is never zero.\n\n**The line's slope.** Rearranging $\\dfrac{x}{a}+\\dfrac{y}{b}=2$ gives $y=b\\left(2-\\dfrac{x}{a}\\right)$, so its slope is $-\\dfrac{b}{a}$ — identical.\n\n**Both conditions hold for every natural $n$,** so\n\n$$S=\\mathbb{N}.$$\n\n**Answer: $S=\\mathbb{N}$, option D.**\n\n**What the question is really testing.** The temptation is to try $n=1,2,3$ and look for a pattern, which is slow and inconclusive. The general argument is shorter *because* substituting the point before rearranging makes every power equal $1$ and kills the dependence on $n$ in a single stroke. Whenever a curve is written as $\\left(\\frac{x}{a}\\right)^{n}+\\left(\\frac{y}{b}\\right)^{n}=2$, the point $(a,b)$ is a universal point of it, and the tangent there is always $\\frac{x}{a}+\\frac{y}{b}=2$.\n\n**A geometric gloss.** For $n=2$ the curve is an ellipse through $(a,b)$; for large even $n$ it approaches a rectangle with rounded corners; for odd $n$ it is unbounded. The family changes shape completely, yet every member passes through $(a,b)$ with the same slope $-b/a$ — which is exactly why $S$ is all of $\\mathbb{N}$ rather than the even numbers of option C.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

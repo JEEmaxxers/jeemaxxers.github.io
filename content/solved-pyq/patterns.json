@@ -1303,6 +1303,13 @@
    "approach_note": "Two-step questions: one condition fixes the unknown, the next asks for an angle. The trap is the direction ratios — an equation written as $(2y+3)/\\alpha$ is $(y+3/2)$ over $\\alpha/2$, so the $y$-component is $\\alpha/2$, not $\\alpha$. Normalise every denominator to a bare $x$, $y$, $z$ before reading directions off."
   }
  ],
+ "mat.applications-derivatives.absolute-extrema-on-an-interval": [
+  {
+   "id": "absolute-extrema-of-a-modulus-function-on-an-interval",
+   "name": "Absolute extrema of a modulus function on a closed interval",
+   "approach_note": "Find where the inside of the modulus changes sign, split the interval there, and write $f$ as an ordinary smooth function on each piece. The candidate list is then: the endpoints, the interior stationary points of each piece, and the breakpoints themselves — the modulus corner is almost always one of the answers, and it is the one differentiation alone will miss."
+  }
+ ],
  "mat.applications-derivatives.extrema-and-critical-points": [
   {
    "id": "counting-critical-points-of-a-modulus-function",
@@ -1318,6 +1325,30 @@
    "id": "maximum-of-a-trigonometric-product",
    "name": "Maximum of a product of sine and cosine powers",
    "approach_note": "Substitute $t$ for the half-angle so the expression is a clean product of powers, differentiate once, and factor. The stationary condition almost always reduces to a simple value of $\\tan t$."
+  },
+  {
+   "id": "maximising-the-slope-of-a-curve",
+   "name": "Maximising the slope of a curve",
+   "approach_note": "The quantity being optimised is $y'$, not $y$ — so differentiate **twice** to find the critical points and a **third** time to classify them. Set $y''=0$, test the sign of $y'''$, and only then substitute back into the original $y$ to get the point's $y$-coordinate. The commonest slip is reporting the maximum slope itself as that coordinate."
+  },
+  {
+   "id": "extrema-from-the-sign-chart-of-a-product-of-powers",
+   "name": "Extrema from the sign chart of a product of powers",
+   "approach_note": "When $f$ is defined as $\\int_{c}^{x}$ of a product of factors raised to powers, the Fundamental Theorem makes $f'$ that product directly — never evaluate the integral. Each factor contributes a root; an **odd** exponent flips the sign there and an **even** one does not. Fix the sign on the far right, walk leftwards flipping only at odd-power roots, and read maxima off $+\\to-$ and minima off $-\\to+$."
+  }
+ ],
+ "mat.applications-derivatives.monotonicity": [
+  {
+   "id": "monotonicity-intervals-of-a-rational-function",
+   "name": "Monotonicity intervals of a rational function",
+   "approach_note": "Put $f'$ over a common denominator so its sign is decided by the numerator and by the excluded points together. A point where the function is *undefined* still breaks the interval, even though $f'$ never vanishes there — that break is usually the quiet extra endpoint such questions count on you to forget."
+  }
+ ],
+ "mat.applications-derivatives.tangents-and-normals": [
+  {
+   "id": "tangency-condition-independent-of-a-parameter",
+   "name": "A tangency condition that holds for every value of a parameter",
+   "approach_note": "Test the two requirements separately: the point must lie **on** the curve, and the slopes must match. Differentiate implicitly and substitute the point immediately rather than solving for $y'$ in general. When the parameter cancels out of both checks, the answer is \"all of them\" — and the whole question was a test of whether you would try special cases instead of the general argument."
   }
  ],
  "mat.binomial.general-term-and-coefficients": [

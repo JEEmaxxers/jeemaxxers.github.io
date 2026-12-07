@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **194** |
+| **Published so far** | **199** |
 | Held (not published) | 13 |
-| Not yet transcribed | 138 |
+| Not yet transcribed | 133 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 62 | 55 | 77 | 194 |
-| Subtopics used | 38 | 33 | 38 | 109 |
-| Patterns used | 57 | 51 | 67 | 175 |
+| Published questions | 62 | 55 | 82 | 199 |
+| Subtopics used | 38 | 33 | 42 | 113 |
+| Patterns used | 57 | 51 | 72 | 180 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-863 published, 19 held, 138 still to transcribe, of 1020 questions in the two
-batches. Built site: 638 pages. `node scripts/audit.mjs --dist` passes.
+868 published, 19 held, 133 still to transcribe, of 1020 questions in the two
+batches. Built site: 641 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
 `dist/`.
 
@@ -186,6 +186,7 @@ batches. Built site: 638 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Sets, Relations & Functions | 7 | 4 | 6 |
 | Mathematics | Vectors | 5 | 3 | 5 |
 | Mathematics | Straight Lines | 4 | 2 | 4 |
+| Mathematics | Applications of Derivatives | 5 | 4 | 5 |
 
 ---
 

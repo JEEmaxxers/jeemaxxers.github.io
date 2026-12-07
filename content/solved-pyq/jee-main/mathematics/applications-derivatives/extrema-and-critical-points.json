@@ -30,15 +30,30 @@
    "name": "Maximum of a product of sine and cosine powers",
    "approach_note": "Substitute $t$ for the half-angle so the expression is a clean product of powers, differentiate once, and factor. The stationary condition almost always reduces to a simple value of $\\tan t$.",
    "count": 1
+  },
+  {
+   "id": "maximising-the-slope-of-a-curve",
+   "name": "Maximising the slope of a curve",
+   "approach_note": "The quantity being optimised is $y'$, not $y$ — so differentiate **twice** to find the critical points and a **third** time to classify them. Set $y''=0$, test the sign of $y'''$, and only then substitute back into the original $y$ to get the point's $y$-coordinate. The commonest slip is reporting the maximum slope itself as that coordinate.",
+   "count": 1
+  },
+  {
+   "id": "extrema-from-the-sign-chart-of-a-product-of-powers",
+   "name": "Extrema from the sign chart of a product of powers",
+   "approach_note": "When $f$ is defined as $\\int_{c}^{x}$ of a product of factors raised to powers, the Fundamental Theorem makes $f'$ that product directly — never evaluate the integral. Each factor contributes a root; an **odd** exponent flips the sign there and an **even** one does not. Fix the sign on the far right, walk leftwards flipping only at odd-power roots, and read maxima off $+\\to-$ and minima off $-\\to+$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q18",
@@ -138,6 +153,67 @@
    "svg": null,
    "status": "published",
    "notes": "The text of option 3 is blank in the source scan and could not be read; it is shown here as a placeholder. The answer is option 2, so the gap does not affect the question."
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q25",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 25,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.applications-derivatives",
+   "chapter_name": "Applications of Derivatives",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "extrema-from-the-sign-chart-of-a-product-of-powers",
+   "format": "numerical",
+   "question": "Let $S=(-1,\\infty)$ and $f:S\\to\\mathbb{R}$ be defined as\n\n$$f(x)=\\int_{-1}^{x}\\left(e^{t}-1\\right)^{11}(2t-1)^{5}(t-2)^{7}(t-3)^{12}(2t-10)^{61}\\,dt.$$\n\nLet $p=$ Sum of squares of the values of $x$, where $f(x)$ attains local maxima on $S$, and $q=$ Sum of the values of $x$, where $f(x)$ attains local minima on $S$. Then the value of $p^{2}+2q$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 27,
+    "text": "27"
+   },
+   "answer_source": "official",
+   "solution": "**Never evaluate the integral.** By the Fundamental Theorem of Calculus, the integrand *is* the derivative:\n\n$$f'(x)=\\left(e^{x}-1\\right)^{11}(2x-1)^{5}(x-2)^{7}(x-3)^{12}(2x-10)^{61}.$$\n\nEverything we need is a sign chart of this product on $(-1,\\infty)$.\n\n**Locate the roots and note the parity of each exponent.**\n\n| factor | root | exponent | sign change there? |\n| --- | --- | --- | --- |\n| $(e^{x}-1)^{11}$ | $x=0$ | $11$, odd | yes |\n| $(2x-1)^{5}$ | $x=\\tfrac12$ | $5$, odd | yes |\n| $(x-2)^{7}$ | $x=2$ | $7$, odd | yes |\n| $(x-3)^{12}$ | $x=3$ | $12$, **even** | **no** |\n| $(2x-10)^{61}$ | $x=5$ | $61$, odd | yes |\n\nThe factor $e^{x}-1$ behaves exactly like $x$: negative for $x<0$, positive for $x>0$.\n\n**Anchor the sign on the right and walk left.** For $x>5$ every factor is positive, so $f'>0$. Crossing a root with an odd exponent flips the sign; crossing $x=3$ does not.\n\n$$\\underbrace{(-1,0)}_{+}\\ \\ 0\\ \\ \\underbrace{\\left(0,\\tfrac12\\right)}_{-}\\ \\ \\tfrac12\\ \\ \\underbrace{\\left(\\tfrac12,2\\right)}_{+}\\ \\ 2\\ \\ \\underbrace{(2,3)}_{-}\\ \\ 3\\ \\ \\underbrace{(3,5)}_{-}\\ \\ 5\\ \\ \\underbrace{(5,\\infty)}_{+}$$\n\n(As a check on the left end: for $-1<x<0$ the four odd-power factors $e^{x}-1$, $2x-1$, $x-2$ and $2x-10$ are all negative, and four negatives multiply to a positive.)\n\n**Read off the extrema.**\n\n- $+\\to-$ gives a local **maximum**: at $x=0$ and at $x=2$.\n- $-\\to+$ gives a local **minimum**: at $x=\\tfrac12$ and at $x=5$.\n- At $x=3$ the sign stays negative, so $f$ is merely flat there — a stationary point of inflection, not an extremum. That even exponent $12$ is the whole point of the question.\n\n**Assemble the answer.**\n\n$$p=0^{2}+2^{2}=4,\\qquad q=\\frac12+5=\\frac{11}{2},$$\n\n$$p^{2}+2q=16+2\\cdot\\frac{11}{2}=16+11=27.$$\n\n**Answer: 27**\n\n**The two definitions are deliberately asymmetric** — $p$ sums *squares* of the maxima points, $q$ sums the minima points themselves. Mixing them up gives $p=2.5$ or $q=25.25$ and a wrong total, so re-read those two lines before combining.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q68",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 68,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.applications-derivatives",
+   "chapter_name": "Applications of Derivatives",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "maximising-the-slope-of-a-curve",
+   "format": "single",
+   "question": "The maximum slope of the curve $y=\\dfrac12 x^{4}-5x^{3}+18x^{2}-19x$ occurs at the point:",
+   "options": [
+    "$(0,0)$",
+    "$(2,2)$",
+    "$\\left(3,\\dfrac{21}{2}\\right)$",
+    "$(2,9)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$(2,2)$"
+   },
+   "answer_source": "official",
+   "solution": "**Read what is being maximised.** Not $y$ — the *slope*. So the function to optimise is\n\n$$m(x)=\\frac{dy}{dx}=2x^{3}-15x^{2}+36x-19.$$\n\nEverything that follows is ordinary optimisation applied to $m$, which means one more derivative than usual.\n\n**Stationary points of the slope.**\n\n$$m'(x)=6x^{2}-30x+36=6\\left(x^{2}-5x+6\\right)=6(x-2)(x-3),$$\n\nso $m'(x)=0$ at $x=2$ and $x=3$.\n\n**Classify them.**\n\n$$m''(x)=12x-30:\\qquad m''(2)=-6<0,\\qquad m''(3)=6>0.$$\n\nSo the slope has a local **maximum** at $x=2$ and a local minimum at $x=3$. (Since $m(x)\\to+\\infty$ as $x\\to\\infty$, the slope has no global maximum; \"maximum slope\" here means the local one, the only turning point of that kind.)\n\n**Now find the point on the curve.** This is the step that decides the question. We need the point $(x,y)$, so substitute $x=2$ into the **original** $y$, not into $m$:\n\n$$y(2)=\\frac12(16)-5(8)+18(4)-19(2)=8-40+72-38=2.$$\n\nThe point is $(2,2)$.\n\n**Answer: $(2,2)$, option (2).**\n\n**The trap, laid bare.** The maximum slope itself is\n\n$$m(2)=2(8)-15(4)+36(2)-19=16-60+72-19=9,$$\n\nand option (4) is $(2,9)$ — the right $x$ paired with the slope rather than the $y$-coordinate. The question asks where the maximum slope *occurs*, i.e. the point on the curve, so the second coordinate must come from $y$. Option (3) takes $x=3$, the point where the slope is at a local **minimum**: $m(3)=54-135+108-19=8<9$, confirming it is the wrong turning point.\n\n**A check on the shape.** $m'(x)=6(x-2)(x-3)$ is positive before $x=2$, negative between $2$ and $3$, positive after. So the slope rises to $9$ at $x=2$, dips to $8$ at $x=3$, then climbs without bound — exactly the single local maximum we identified.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
   }
  ]
 }

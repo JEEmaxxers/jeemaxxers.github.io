@@ -793,11 +793,11 @@
    "unit": "Calculus",
    "chapter": "mat.applications-derivatives",
    "chapter_name": "Applications of Derivatives",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "extrema-from-the-sign-chart-of-a-product-of-powers",
    "format": "numerical",
-   "question": "",
+   "question": "Let $S=(-1,\\infty)$ and $f:S\\to\\mathbb{R}$ be defined as\n\n$$f(x)=\\int_{-1}^{x}\\left(e^{t}-1\\right)^{11}(2t-1)^{5}(t-2)^{7}(t-3)^{12}(2t-10)^{61}\\,dt.$$\n\nLet $p=$ Sum of squares of the values of $x$, where $f(x)$ attains local maxima on $S$, and $q=$ Sum of the values of $x$, where $f(x)$ attains local minima on $S$. Then the value of $p^{2}+2q$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -805,10 +805,10 @@
     "text": "27"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Never evaluate the integral.** By the Fundamental Theorem of Calculus, the integrand *is* the derivative:\n\n$$f'(x)=\\left(e^{x}-1\\right)^{11}(2x-1)^{5}(x-2)^{7}(x-3)^{12}(2x-10)^{61}.$$\n\nEverything we need is a sign chart of this product on $(-1,\\infty)$.\n\n**Locate the roots and note the parity of each exponent.**\n\n| factor | root | exponent | sign change there? |\n| --- | --- | --- | --- |\n| $(e^{x}-1)^{11}$ | $x=0$ | $11$, odd | yes |\n| $(2x-1)^{5}$ | $x=\\tfrac12$ | $5$, odd | yes |\n| $(x-2)^{7}$ | $x=2$ | $7$, odd | yes |\n| $(x-3)^{12}$ | $x=3$ | $12$, **even** | **no** |\n| $(2x-10)^{61}$ | $x=5$ | $61$, odd | yes |\n\nThe factor $e^{x}-1$ behaves exactly like $x$: negative for $x<0$, positive for $x>0$.\n\n**Anchor the sign on the right and walk left.** For $x>5$ every factor is positive, so $f'>0$. Crossing a root with an odd exponent flips the sign; crossing $x=3$ does not.\n\n$$\\underbrace{(-1,0)}_{+}\\ \\ 0\\ \\ \\underbrace{\\left(0,\\tfrac12\\right)}_{-}\\ \\ \\tfrac12\\ \\ \\underbrace{\\left(\\tfrac12,2\\right)}_{+}\\ \\ 2\\ \\ \\underbrace{(2,3)}_{-}\\ \\ 3\\ \\ \\underbrace{(3,5)}_{-}\\ \\ 5\\ \\ \\underbrace{(5,\\infty)}_{+}$$\n\n(As a check on the left end: for $-1<x<0$ the four odd-power factors $e^{x}-1$, $2x-1$, $x-2$ and $2x-10$ are all negative, and four negatives multiply to a positive.)\n\n**Read off the extrema.**\n\n- $+\\to-$ gives a local **maximum**: at $x=0$ and at $x=2$.\n- $-\\to+$ gives a local **minimum**: at $x=\\tfrac12$ and at $x=5$.\n- At $x=3$ the sign stays negative, so $f$ is merely flat there — a stationary point of inflection, not an extremum. That even exponent $12$ is the whole point of the question.\n\n**Assemble the answer.**\n\n$$p=0^{2}+2^{2}=4,\\qquad q=\\frac12+5=\\frac{11}{2},$$\n\n$$p^{2}+2q=16+2\\cdot\\frac{11}{2}=16+11=27.$$\n\n**Answer: 27**\n\n**The two definitions are deliberately asymmetric** — $p$ sums *squares* of the maxima points, $q$ sums the minima points themselves. Mixing them up gives $p=2.5$ or $q=25.25$ and a wrong total, so re-read those two lines before combining.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q26",
