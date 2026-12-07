@@ -1491,22 +1491,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "electron-and-photon-with-the-same-wavelength",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An electron with speed $v$ and a photon with speed $c$ have the same de-Broglie wavelength. If the kinetic energy and momentum of electron are $E_{e}$ and $p_{e}$ and that of photon are $E_{ph}$ and $p_{ph}$ respectively. Which of the following is correct?",
+   "options": [
+    "$\\dfrac{E_{e}}{E_{ph}}=\\dfrac{2c}{v}$",
+    "$\\dfrac{E_{e}}{E_{ph}}=\\dfrac{v}{2c}$",
+    "$\\dfrac{p_{e}}{p_{ph}}=\\dfrac{2c}{v}$",
+    "$\\dfrac{p_{e}}{p_{ph}}=\\dfrac{v}{2c}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{E_{e}}{E_{ph}}=\\dfrac{v}{2c}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Equal wavelength means equal momentum.** The de Broglie relation $p=h/\\lambda$ holds for both the electron and the photon, so\n\n$$\\lambda_{e}=\\lambda_{ph}\\ \\Longrightarrow\\ p_{e}=p_{ph}\\ \\Longrightarrow\\ \\frac{p_{e}}{p_{ph}}=1.$$\n\nThat immediately eliminates options C and D, neither of which equals $1$ (they would require $v=2c$, impossible). Half the question is settled before any energy is computed.\n\n**Now the energies, which are genuinely different.** The two particles obey different energy–momentum relations:\n\n- **Photon** (massless, moving at $c$): $E_{ph}=p_{ph}c$.\n- **Electron** (non-relativistic, speed $v$): $E_{e}=\\tfrac12m v^{2}$. Since $p_{e}=mv$, this can be rewritten as\n\n$$E_{e}=\\frac12\\left(mv\\right)v=\\frac12p_{e}v.$$\n\nWriting the kinetic energy as $\\tfrac12pv$ rather than $\\tfrac12mv^{2}$ is the trick — it puts both energies in terms of momentum, which we know is shared.\n\n**Take the ratio.**\n\n$$\\frac{E_{e}}{E_{ph}}=\\frac{\\tfrac12p_{e}v}{p_{ph}c}=\\frac{\\tfrac12v}{c}=\\frac{v}{2c}.$$\n\n**Answer: $\\dfrac{E_{e}}{E_{ph}}=\\dfrac{v}{2c}$ — option B.**\n\n**Does the size make sense?** For a non-relativistic electron $v\\ll c$, so $v/2c\\ll1$: the electron carries far *less* energy than a photon of the same wavelength. That is reasonable — the photon spends all of its momentum at the speed of light, while the electron carries the same momentum at a crawl, and energy is momentum times a characteristic speed.\n\n**A concrete check.** Take $\\lambda=1$ nm. The photon's energy is $hc/\\lambda\\approx1240$ eV. The electron's is $h^{2}/2m\\lambda^{2}\\approx1.5$ eV, and its speed is about $7.3\\times10^{5}$ m/s. Then $v/2c\\approx1.2\\times10^{-3}$, and $1.5/1240\\approx1.2\\times10^{-3}$. The two agree.\n\n**Where option A comes from.** Inverting the ratio. Note that the question defines $E_{e}$ first and $E_{ph}$ second, matching the order in the fraction — read the subscripts carefully before choosing.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q48",

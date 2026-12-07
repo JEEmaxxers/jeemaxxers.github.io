@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 895,
+   "count": 899,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 296,
+     "count": 300,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1917,6 +1917,84 @@
        "name": "Modern Physics",
        "chapters": [
         {
+         "id": "phy.dual-nature",
+         "slug": "dual-nature",
+         "fullSlug": "phy-dual-nature",
+         "name": "Dual Nature of Radiation & Matter",
+         "count": 13,
+         "subtopics": [
+          {
+           "id": "phy.dual-nature.de-broglie-wavelength",
+           "slug": "de-broglie-wavelength",
+           "name": "de Broglie wavelength",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "de-broglie-wavelength-after-acceleration",
+             "name": "de Broglie wavelength after acceleration through a potential",
+             "count": 2
+            },
+            {
+             "id": "de-broglie-wavelength-and-a-change-in-speed",
+             "name": "de Broglie wavelength when the speed changes",
+             "count": 1
+            },
+            {
+             "id": "de-broglie-wavelength-of-an-accelerating-particle",
+             "name": "de Broglie wavelength as a function of time under a constant force",
+             "count": 2
+            },
+            {
+             "id": "resolving-power-and-the-electron-wavelength",
+             "name": "Resolving power and the electron's wavelength",
+             "count": 1
+            },
+            {
+             "id": "electron-and-photon-with-the-same-wavelength",
+             "name": "An electron and a photon with the same wavelength",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.dual-nature.photoelectric-effect",
+           "slug": "photoelectric-effect",
+           "name": "Photoelectric effect",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "two-wavelengths-and-the-work-function",
+             "name": "Two wavelengths fixing the work function or threshold",
+             "count": 3
+            },
+            {
+             "id": "work-function-from-a-stopping-potential",
+             "name": "Work function from a single stopping potential",
+             "count": 1
+            },
+            {
+             "id": "stopping-potential-frequency-graph",
+             "name": "Reading a stopping potential versus frequency graph",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.dual-nature.photons-and-radiation",
+           "slug": "photons-and-radiation",
+           "name": "Photons and radiation",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "photon-energy-from-source-power-and-rate",
+             "name": "Photon energy from source power and emission rate",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.atoms-nuclei",
          "slug": "atoms-nuclei",
          "fullSlug": "phy-atoms-nuclei",
@@ -2162,74 +2240,6 @@
             {
              "id": "sign-of-a-vernier-zero-error",
              "name": "Sign and size of a vernier zero error",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.dual-nature",
-         "slug": "dual-nature",
-         "fullSlug": "phy-dual-nature",
-         "name": "Dual Nature of Radiation & Matter",
-         "count": 9,
-         "subtopics": [
-          {
-           "id": "phy.dual-nature.de-broglie-wavelength",
-           "slug": "de-broglie-wavelength",
-           "name": "de Broglie wavelength",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "de-broglie-wavelength-after-acceleration",
-             "name": "de Broglie wavelength after acceleration through a potential",
-             "count": 2
-            },
-            {
-             "id": "de-broglie-wavelength-and-a-change-in-speed",
-             "name": "de Broglie wavelength when the speed changes",
-             "count": 1
-            },
-            {
-             "id": "de-broglie-wavelength-of-an-accelerating-particle",
-             "name": "de Broglie wavelength as a function of time under a constant force",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.dual-nature.photoelectric-effect",
-           "slug": "photoelectric-effect",
-           "name": "Photoelectric effect",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "two-wavelengths-and-the-work-function",
-             "name": "Two wavelengths fixing the work function or threshold",
-             "count": 2
-            },
-            {
-             "id": "work-function-from-a-stopping-potential",
-             "name": "Work function from a single stopping potential",
-             "count": 1
-            },
-            {
-             "id": "stopping-potential-frequency-graph",
-             "name": "Reading a stopping potential versus frequency graph",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.dual-nature.photons-and-radiation",
-           "slug": "photons-and-radiation",
-           "name": "Photons and radiation",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "photon-energy-from-source-power-and-rate",
-             "name": "Photon energy from source power and emission rate",
              "count": 1
             }
            ]
@@ -6154,10 +6164,10 @@
   }
  },
  "totals": {
-  "published": 895,
+  "published": 899,
   "held": 19,
-  "notTranscribed": 106,
+  "notTranscribed": 102,
   "subtopics": 243,
-  "patterns": 698
+  "patterns": 700
  }
 }

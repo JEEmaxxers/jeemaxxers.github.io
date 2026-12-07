@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **226** |
+| **Published so far** | **230** |
 | Held (not published) | 13 |
-| Not yet transcribed | 106 |
+| Not yet transcribed | 102 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 74 | 55 | 97 | 226 |
+| Published questions | 78 | 55 | 97 | 230 |
 | Subtopics used | 38 | 33 | 45 | 116 |
-| Patterns used | 69 | 51 | 87 | 207 |
+| Patterns used | 73 | 51 | 87 | 211 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-895 published, 19 held, 106 still to transcribe, of 1020 questions in the two
+899 published, 19 held, 102 still to transcribe, of 1020 questions in the two
 batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
 `dist/`.
@@ -193,6 +193,7 @@ batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Gravitation | 4 | 2 | 4 |
 | Physics | Mechanical Properties of Fluids | 4 | 4 | 4 |
 | Physics | Wave Optics | 4 | 3 | 4 |
+| Physics | Dual Nature of Matter & Radiation | 4 | 2 | 4 |
 
 ---
 

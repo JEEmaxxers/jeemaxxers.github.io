@@ -584,22 +584,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.dual-nature",
    "chapter_name": "Dual Nature of Radiation & Matter",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "resolving-power-and-the-electron-wavelength",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\n\n**Assertion A:** An electron microscope can achieve better resolving power than an optical microscope.\n\n**Reason R:** The de Broglie's wavelength of the electrons emitted from an electron gun is much less than wavelength of visible light.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A.",
+    "Both A and R are true but R is NOT the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both A and R are true and R is the correct explanation of A."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Test A.** Electron microscopes routinely resolve structures a fraction of a nanometre across — individual columns of atoms — whereas the best optical microscope is limited to roughly $200$ nm. **A is true.**\n\n**Test R.** An electron accelerated through a potential $V$ has\n\n$$\\lambda=\\frac{h}{\\sqrt{2m_{e}eV}}\\approx\\frac{1.227}{\\sqrt{V(\\text{volts})}}\\ \\text{nm}.$$\n\nFor a typical electron gun at $V=100$ V this gives $\\lambda\\approx0.12$ nm, and at $10$ kV about $0.012$ nm. Visible light spans $400$–$700$ nm. The electron wavelength is thus thousands of times shorter. **R is true.**\n\n**Does R explain A?** This is the step that decides between options (1) and (2). The resolving limit of any microscope is set by diffraction:\n\n$$d_{\\min}\\approx\\frac{\\lambda}{2n\\sin\\theta},$$\n\nso the smallest resolvable separation is proportional to the wavelength of whatever is doing the imaging. A shorter wavelength is *precisely* the reason the electron microscope resolves more finely — not a coincidental fact that happens to be true alongside it.\n\n**Answer: Both A and R are true and R is the correct explanation of A — option (1).**\n\n**Why the numbers work out as they do.** The gain is not quite the full factor of $10^{4}$ that the wavelengths alone suggest, because electron lenses suffer large aberrations and so must use very small apertures ($\\sin\\theta$ of order $10^{-2}$ rather than the $\\approx1$ of an oil-immersion objective). That costs two orders of magnitude, leaving a practical improvement of around $10^{3}$ — still decisive, and still entirely attributable to the wavelength.\n\n**The habit for assertion-reason questions.** Establish the truth of each statement separately and *only then* ask whether the second is the mechanism behind the first. Here both are textbook facts, and the diffraction limit is the bridge that makes R the explanation rather than a bystander.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q19",

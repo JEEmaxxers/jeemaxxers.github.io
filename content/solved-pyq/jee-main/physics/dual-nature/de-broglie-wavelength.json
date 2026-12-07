@@ -29,17 +29,32 @@
    "id": "de-broglie-wavelength-of-an-accelerating-particle",
    "name": "de Broglie wavelength as a function of time under a constant force",
    "approach_note": "Find the acceleration from the force, write $v(t)=v_0+at$, and put it into $\\lambda=\\dfrac{h}{mv(t)}$. Factor $v_0$ out of the bracket so the answer comes out as $\\dfrac{\\lambda_0\\text{-like constant}}{1+at/v_0}$, which is the shape every option is written in. Watch the sign of the charge — for an electron the force is opposite to $\\vec E$.",
+   "count": 2
+  },
+  {
+   "id": "resolving-power-and-the-electron-wavelength",
+   "name": "Resolving power and the electron's wavelength",
+   "approach_note": "Resolving power is governed by $\\lambda$ alone: the smallest resolvable detail is of order $\\lambda$, so a shorter wavelength resolves finer structure. Electrons accelerated through even a modest potential have de Broglie wavelengths thousands of times shorter than visible light, which is the single fact that answers every assertion-reason question on electron microscopes.",
+   "count": 1
+  },
+  {
+   "id": "electron-and-photon-with-the-same-wavelength",
+   "name": "An electron and a photon with the same wavelength",
+   "approach_note": "Equal wavelength means **equal momentum**, since $p=h/\\lambda$ for both — so any ratio of momenta is $1$ and those options can be struck out at once. The energies differ because the energy–momentum relations differ: $E=pc$ for the photon but $E=\\tfrac12pv$ for a slow electron. Write the electron's kinetic energy as $\\tfrac12pv$ rather than $\\tfrac12mv^{2}$ and the ratio falls out in one line.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q44",
@@ -164,6 +179,100 @@
    },
    "answer_source": "official",
    "solution": "**Wavelength after acceleration.**\n\n$$\\lambda=\\frac{h}{\\sqrt{2meV}}\\quad\\Longrightarrow\\quad\\lambda\\propto\\frac{1}{\\sqrt V}.$$\n\n**Use the $50\\%$ increase.**\n\n$$\\lambda_2=1.5\\,\\lambda_1\\quad\\Longrightarrow\\quad\\frac{\\lambda_2}{\\lambda_1}=\\sqrt{\\frac{V_1}{V_2}}=\\frac32.$$\n\n**Square it.**\n\n$$\\frac{V_1}{V_2}=\\left(\\frac32\\right)^{2}=\\frac94.$$\n\nComparing with $\\dfrac{V_1}{V_2}=\\dfrac{9}{a}$:\n\n$$a=4.$$\n\nThe wavelength grew, so the accelerating voltage must have fallen — and indeed $V_1>V_2$, which is a useful check before committing to the answer.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q50",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 50,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "de-broglie-wavelength-of-an-accelerating-particle",
+   "format": "numerical",
+   "question": "An electron is released from rest near an infinite non-conducting sheet of uniform charge density '$-\\sigma$'. The rate of change of de-Broglie wave length associated with the electron varies inversely as $n^{\\text{th}}$ power of time. The numerical value of $n$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**The field of an infinite sheet is uniform.** For a non-conducting sheet of surface charge density $\\sigma$,\n\n$$E=\\frac{\\sigma}{2\\varepsilon_{0}},$$\n\nindependent of distance. That is the key structural fact: the force on the electron never changes, so the acceleration is constant. (The sheet is negative and the electron is negative, so the electron is pushed away — the direction does not affect the magnitudes below.)\n\n**Constant acceleration.**\n\n$$a=\\frac{eE}{m}=\\frac{e\\sigma}{2m\\varepsilon_{0}}=\\text{constant}.$$\n\n**Momentum grows linearly with time.** Starting from rest, $v=at$, so\n\n$$p=mv=mat.$$\n\n**The de Broglie wavelength therefore falls as $1/t$.**\n\n$$\\lambda=\\frac{h}{p}=\\frac{h}{mat}.$$\n\n**Differentiate to get the rate of change.**\n\n$$\\frac{d\\lambda}{dt}=-\\frac{h}{ma}\\cdot\\frac{1}{t^{2}}\\ \\propto\\ \\frac{1}{t^{2}}.$$\n\nSo the rate of change varies inversely as the **second** power of time.\n\n$$n=2.$$\n\n**Answer: 2**\n\n**The trap is answering 1.** The wavelength *itself* goes as $1/t$; it is the **rate of change** that goes as $1/t^{2}$. Read which quantity the question asks about — differentiating raises the inverse power by one each time.\n\n**Why none of $\\sigma$, $\\varepsilon_{0}$, $e$ or $m$ appears in the answer.** They all live inside the constant $a$, which sets the *size* of $d\\lambda/dt$ but not its dependence on $t$. The question asks only for the exponent, so the whole physics content is \"the field is uniform, therefore $a$ is constant\". Had the sheet been replaced by a point charge, $a$ would vary with position and the clean power law would be lost.\n\n**The negative sign.** $d\\lambda/dt<0$: the electron speeds up, its momentum grows, and its wavelength shrinks. The question asks for the power, so the magnitude is what matters.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q47",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 47,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "electron-and-photon-with-the-same-wavelength",
+   "format": "single",
+   "question": "An electron with speed $v$ and a photon with speed $c$ have the same de-Broglie wavelength. If the kinetic energy and momentum of electron are $E_{e}$ and $p_{e}$ and that of photon are $E_{ph}$ and $p_{ph}$ respectively. Which of the following is correct?",
+   "options": [
+    "$\\dfrac{E_{e}}{E_{ph}}=\\dfrac{2c}{v}$",
+    "$\\dfrac{E_{e}}{E_{ph}}=\\dfrac{v}{2c}$",
+    "$\\dfrac{p_{e}}{p_{ph}}=\\dfrac{2c}{v}$",
+    "$\\dfrac{p_{e}}{p_{ph}}=\\dfrac{v}{2c}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{E_{e}}{E_{ph}}=\\dfrac{v}{2c}$"
+   },
+   "answer_source": "official",
+   "solution": "**Equal wavelength means equal momentum.** The de Broglie relation $p=h/\\lambda$ holds for both the electron and the photon, so\n\n$$\\lambda_{e}=\\lambda_{ph}\\ \\Longrightarrow\\ p_{e}=p_{ph}\\ \\Longrightarrow\\ \\frac{p_{e}}{p_{ph}}=1.$$\n\nThat immediately eliminates options C and D, neither of which equals $1$ (they would require $v=2c$, impossible). Half the question is settled before any energy is computed.\n\n**Now the energies, which are genuinely different.** The two particles obey different energy–momentum relations:\n\n- **Photon** (massless, moving at $c$): $E_{ph}=p_{ph}c$.\n- **Electron** (non-relativistic, speed $v$): $E_{e}=\\tfrac12m v^{2}$. Since $p_{e}=mv$, this can be rewritten as\n\n$$E_{e}=\\frac12\\left(mv\\right)v=\\frac12p_{e}v.$$\n\nWriting the kinetic energy as $\\tfrac12pv$ rather than $\\tfrac12mv^{2}$ is the trick — it puts both energies in terms of momentum, which we know is shared.\n\n**Take the ratio.**\n\n$$\\frac{E_{e}}{E_{ph}}=\\frac{\\tfrac12p_{e}v}{p_{ph}c}=\\frac{\\tfrac12v}{c}=\\frac{v}{2c}.$$\n\n**Answer: $\\dfrac{E_{e}}{E_{ph}}=\\dfrac{v}{2c}$ — option B.**\n\n**Does the size make sense?** For a non-relativistic electron $v\\ll c$, so $v/2c\\ll1$: the electron carries far *less* energy than a photon of the same wavelength. That is reasonable — the photon spends all of its momentum at the speed of light, while the electron carries the same momentum at a crawl, and energy is momentum times a characteristic speed.\n\n**A concrete check.** Take $\\lambda=1$ nm. The photon's energy is $hc/\\lambda\\approx1240$ eV. The electron's is $h^{2}/2m\\lambda^{2}\\approx1.5$ eV, and its speed is about $7.3\\times10^{5}$ m/s. Then $v/2c\\approx1.2\\times10^{-3}$, and $1.5/1240\\approx1.2\\times10^{-3}$. The two agree.\n\n**Where option A comes from.** Inverting the ratio. Note that the question defines $E_{e}$ first and $E_{ph}$ second, matching the order in the fraction — read the subscripts carefully before choosing.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q18",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 18,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.de-broglie-wavelength",
+   "pattern_id": "resolving-power-and-the-electron-wavelength",
+   "format": "single",
+   "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\n\n**Assertion A:** An electron microscope can achieve better resolving power than an optical microscope.\n\n**Reason R:** The de Broglie's wavelength of the electrons emitted from an electron gun is much less than wavelength of visible light.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A.",
+    "Both A and R are true but R is NOT the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both A and R are true and R is the correct explanation of A."
+   },
+   "answer_source": "official",
+   "solution": "**Test A.** Electron microscopes routinely resolve structures a fraction of a nanometre across — individual columns of atoms — whereas the best optical microscope is limited to roughly $200$ nm. **A is true.**\n\n**Test R.** An electron accelerated through a potential $V$ has\n\n$$\\lambda=\\frac{h}{\\sqrt{2m_{e}eV}}\\approx\\frac{1.227}{\\sqrt{V(\\text{volts})}}\\ \\text{nm}.$$\n\nFor a typical electron gun at $V=100$ V this gives $\\lambda\\approx0.12$ nm, and at $10$ kV about $0.012$ nm. Visible light spans $400$–$700$ nm. The electron wavelength is thus thousands of times shorter. **R is true.**\n\n**Does R explain A?** This is the step that decides between options (1) and (2). The resolving limit of any microscope is set by diffraction:\n\n$$d_{\\min}\\approx\\frac{\\lambda}{2n\\sin\\theta},$$\n\nso the smallest resolvable separation is proportional to the wavelength of whatever is doing the imaging. A shorter wavelength is *precisely* the reason the electron microscope resolves more finely — not a coincidental fact that happens to be true alongside it.\n\n**Answer: Both A and R are true and R is the correct explanation of A — option (1).**\n\n**Why the numbers work out as they do.** The gain is not quite the full factor of $10^{4}$ that the wavelengths alone suggest, because electron lenses suffer large aberrations and so must use very small apertures ($\\sin\\theta$ of order $10^{-2}$ rather than the $\\approx1$ of an oil-immersion objective). That costs two orders of magnitude, leaving a practical improvement of around $10^{3}$ — still decisive, and still entirely attributable to the wavelength.\n\n**The habit for assertion-reason questions.** Establish the truth of each statement separately and *only then* ask whether the second is the mechanism behind the first. Here both are textbook facts, and the diffraction limit is the bridge that makes R the explanation rather than a bystander.",
    "svg": null,
    "status": "published",
    "notes": ""

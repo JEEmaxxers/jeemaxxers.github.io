@@ -2815,6 +2815,16 @@
    "id": "de-broglie-wavelength-of-an-accelerating-particle",
    "name": "de Broglie wavelength as a function of time under a constant force",
    "approach_note": "Find the acceleration from the force, write $v(t)=v_0+at$, and put it into $\\lambda=\\dfrac{h}{mv(t)}$. Factor $v_0$ out of the bracket so the answer comes out as $\\dfrac{\\lambda_0\\text{-like constant}}{1+at/v_0}$, which is the shape every option is written in. Watch the sign of the charge — for an electron the force is opposite to $\\vec E$."
+  },
+  {
+   "id": "resolving-power-and-the-electron-wavelength",
+   "name": "Resolving power and the electron's wavelength",
+   "approach_note": "Resolving power is governed by $\\lambda$ alone: the smallest resolvable detail is of order $\\lambda$, so a shorter wavelength resolves finer structure. Electrons accelerated through even a modest potential have de Broglie wavelengths thousands of times shorter than visible light, which is the single fact that answers every assertion-reason question on electron microscopes."
+  },
+  {
+   "id": "electron-and-photon-with-the-same-wavelength",
+   "name": "An electron and a photon with the same wavelength",
+   "approach_note": "Equal wavelength means **equal momentum**, since $p=h/\\lambda$ for both — so any ratio of momenta is $1$ and those options can be struck out at once. The energies differ because the energy–momentum relations differ: $E=pc$ for the photon but $E=\\tfrac12pv$ for a slow electron. Write the electron's kinetic energy as $\\tfrac12pv$ rather than $\\tfrac12mv^{2}$ and the ratio falls out in one line."
   }
  ],
  "phy.dual-nature.photoelectric-effect": [

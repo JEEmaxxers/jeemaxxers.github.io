@@ -17,7 +17,7 @@
    "id": "two-wavelengths-and-the-work-function",
    "name": "Two wavelengths fixing the work function or threshold",
    "approach_note": "Write Einstein's equation twice, $\\dfrac{hc}{\\lambda}=\\phi+K$, once for each wavelength, then eliminate whichever quantity you do not want. Subtracting the two kills $\\phi$ and gives the photon-energy difference; substituting one into the other gives $\\phi$ in terms of the two kinetic energies. Nothing beyond that is needed.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "work-function-from-a-stopping-potential",
@@ -33,12 +33,13 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q42",
@@ -168,6 +169,39 @@
    },
    "answer_source": "official",
    "solution": "**Einstein's equation twice.**\n\n$$\\frac{hc}{\\lambda_1}=\\phi+K_1,\\qquad\\frac{hc}{\\lambda_2}=\\phi+K_2.$$\n\n**Use the relation between the wavelengths.**\n\nSince $\\lambda_1=2\\lambda_2$, the shorter wavelength carries exactly twice the photon energy:\n\n$$\\frac{hc}{\\lambda_2}=\\frac{2hc}{\\lambda_1}.$$\n\n**Substitute.**\n\n$$\\phi+K_2=2\\left(\\frac{hc}{\\lambda_1}\\right)=2\\left(\\phi+K_1\\right)=2\\phi+2K_1.$$\n\n**Solve for $\\phi$.**\n\n$$K_2-2K_1=\\phi.$$\n\n$$\\boxed{\\phi=K_2-2K_1}$$\n\nSince $\\phi>0$, this also tells you $K_2>2K_1$: halving the wavelength more than doubles the kinetic energy, because the work function is subtracted only once each time.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q46",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 46,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.dual-nature",
+   "chapter_name": "Dual Nature of Radiation & Matter",
+   "subtopic": "phy.dual-nature.photoelectric-effect",
+   "pattern_id": "two-wavelengths-and-the-work-function",
+   "format": "single",
+   "question": "When a metal surface is illuminated by light of wavelength $\\lambda$, the stopping potential is 8V. When the same surface is illuminated by light of wavelength $3\\lambda$, stopping potential is 2V. The threshold wavelength for this surface is:",
+   "options": [
+    "$4.5\\lambda$",
+    "$3\\lambda$",
+    "$5\\lambda$",
+    "$9\\lambda$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$9\\lambda$"
+   },
+   "answer_source": "official",
+   "solution": "**Write Einstein's equation for each illumination.** With $\\phi$ the work function and $V_{s}$ the stopping potential,\n\n$$\\frac{hc}{\\lambda}=\\phi+eV_{s}.$$\n\nThe two experiments give\n\n$$\\frac{hc}{\\lambda}=\\phi+8e\\qquad(1)$$\n$$\\frac{hc}{3\\lambda}=\\phi+2e\\qquad(2)$$\n\nwhere $e$ stands for one electron-volt of energy, so every term can be carried in eV.\n\n**Subtract to eliminate $\\phi$.** This is the move the question is built around — two equations, two unknowns, and $\\phi$ is the one we do not yet want:\n\n$$\\frac{hc}{\\lambda}-\\frac{hc}{3\\lambda}=6e\\ \\Longrightarrow\\ \\frac{2}{3}\\cdot\\frac{hc}{\\lambda}=6e\\ \\Longrightarrow\\ \\frac{hc}{\\lambda}=9e.$$\n\n**Recover the work function** from (1):\n\n$$\\phi=9e-8e=e\\quad(\\text{that is, }1\\ \\text{eV}).$$\n\nCheck against (2): $\\dfrac{hc}{3\\lambda}=\\dfrac{9e}{3}=3e=\\phi+2e=e+2e$. ✓\n\n**The threshold wavelength** is the one whose photon energy is exactly the work function, with no energy left over:\n\n$$\\frac{hc}{\\lambda_{0}}=\\phi=e.$$\n\nDividing this into $\\dfrac{hc}{\\lambda}=9e$ gives\n\n$$\\frac{\\lambda_{0}}{\\lambda}=9\\ \\Longrightarrow\\ \\lambda_{0}=9\\lambda.$$\n\n**Answer: $9\\lambda$, option (4).**\n\n**Why the answer is a clean ratio.** Neither $h$, $c$ nor the actual value of $\\lambda$ is ever needed: both the first equation and the threshold condition carry $hc$, and it cancels in the ratio. Every photoelectric question phrased purely in terms of $\\lambda$ and $3\\lambda$ can be done this way.\n\n**A consistency check.** The threshold is $9\\lambda$, so light of wavelength $3\\lambda$ is well inside the photoelectric range — as it must be, since it produced a stopping potential of 2 V. Option (2), $3\\lambda$, would make that very illumination sit exactly at threshold and give zero stopping potential, contradicting the question. Option (1), $4.5\\lambda$, is what you get from the slip $\\phi=2e$.",
    "svg": null,
    "status": "published",
    "notes": ""
