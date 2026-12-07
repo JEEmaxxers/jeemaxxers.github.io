@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 967,
+   "count": 969,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 319,
+     "count": 321,
      "units": [
       {
        "name": "General & Mechanics",
@@ -112,6 +112,56 @@
              "id": "fractional-error-from-the-exponents",
              "name": "Fractional error from the exponents",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "phy.com-collisions",
+         "slug": "com-collisions",
+         "fullSlug": "phy-com-collisions",
+         "name": "Centre of Mass, Momentum & Collisions",
+         "count": 5,
+         "subtopics": [
+          {
+           "id": "phy.com-collisions.centre-of-mass",
+           "slug": "centre-of-mass",
+           "name": "Locating and moving the centre of mass",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "centre-of-mass-of-point-masses",
+             "name": "Centre of mass of point masses in a plane",
+             "count": 1
+            },
+            {
+             "id": "motion-of-the-centre-of-mass-of-a-connected-system",
+             "name": "Motion of the centre of mass of a connected system",
+             "count": 1
+            },
+            {
+             "id": "path-of-the-centre-of-mass",
+             "name": "Shape of the path traced by the centre of mass",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.com-collisions.collisions-and-momentum",
+           "slug": "collisions-and-momentum",
+           "name": "Collisions and the sharing of momentum",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "assertion-reason-on-an-elastic-collision",
+             "name": "Assertion and reason about an elastic collision",
+             "count": 1
+            },
+            {
+             "id": "kinetic-energy-split-from-equal-momenta",
+             "name": "Splitting kinetic energy between bodies of equal momentum",
+             "count": 1
             }
            ]
           }
@@ -832,38 +882,6 @@
             {
              "id": "relative-velocity-along-a-line",
              "name": "Relative velocity along a straight line",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.com-collisions",
-         "slug": "com-collisions",
-         "fullSlug": "phy-com-collisions",
-         "name": "Centre of Mass, Momentum & Collisions",
-         "count": 3,
-         "subtopics": [
-          {
-           "id": "phy.com-collisions.centre-of-mass",
-           "slug": "centre-of-mass",
-           "name": "Locating and moving the centre of mass",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "centre-of-mass-of-point-masses",
-             "name": "Centre of mass of point masses in a plane",
-             "count": 1
-            },
-            {
-             "id": "motion-of-the-centre-of-mass-of-a-connected-system",
-             "name": "Motion of the centre of mass of a connected system",
-             "count": 1
-            },
-            {
-             "id": "path-of-the-centre-of-mass",
-             "name": "Shape of the path traced by the centre of mass",
              "count": 1
             }
            ]
@@ -6510,10 +6528,10 @@
   }
  },
  "totals": {
-  "published": 967,
+  "published": 969,
   "held": 25,
-  "notTranscribed": 28,
-  "subtopics": 256,
-  "patterns": 755
+  "notTranscribed": 26,
+  "subtopics": 257,
+  "patterns": 757
  }
 }

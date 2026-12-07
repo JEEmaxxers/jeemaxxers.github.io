@@ -56,22 +56,27 @@
    "unit": "General & Mechanics",
    "chapter": "phy.com-collisions",
    "chapter_name": "Centre of Mass, Momentum & Collisions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.com-collisions.collisions-and-momentum",
+   "pattern_id": "assertion-reason-on-an-elastic-collision",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\n\n**Assertion A:** Body 'P' having mass M moving with speed '$u$' has head-on collision elastically with another body 'Q' having mass '$m$' initially at rest. If $m \\ll M$, body 'Q' will have a maximum speed equal to '$2u$' after collision.\n\n**Reason R:** During elastic collision, the momentum and kinetic energy are both conserved.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "options": [
+    "Both A and R are correct and R is the correct explanation of A.",
+    "Both A and R are correct but R is NOT the correct explanation of A.",
+    "A is correct but R is not correct.",
+    "A is not correct but R is correct."
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both A and R are correct and R is the correct explanation of A."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The standard result.** For a head-on elastic collision of a mass $M$ moving at $u$ with a mass $m$ at rest, conserving momentum and kinetic energy gives the target's velocity as\n\n$$v_m = \\frac{2M}{M+m}\\,u.$$\n\n**Take the limit.** When $m \\ll M$ the denominator is essentially $M$:\n\n$$v_m = \\frac{2M}{M+m}u \\ \\longrightarrow \\ 2u.$$\n\nThis is the largest speed the light body can get: the factor $\\dfrac{2M}{M+m}$ is always less than 2 and approaches 2 only as $m/M \\to 0$. So **A is correct**, and \"maximum\" is the right word for it.\n\n(The quickest check is in the frame of the heavy body, which barely moves: the small body approaches at $u$, bounces back at $u$ relative to it, and so moves at $u + u = 2u$ in the ground frame.)\n\n**Is R correct?** Yes — an elastic collision is by definition one in which kinetic energy is conserved, and momentum is conserved in every collision.\n\n**Does R explain A?** Yes. The formula for $v_m$ is derived from exactly those two conservation laws and nothing else; the limit $m \\ll M$ is then read off it. R is not a separate true fact standing beside A, it is what produces A.\n\n**The answer is: Both A and R are correct and R is the correct explanation of A.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The speed $2u$ is a limit that is approached, not reached — a lighter target always does better, but never exceeds $2u$. The other half of the same formula, $v_M = \\dfrac{M-m}{M+m}u \\to u$, says the heavy body hardly notices the collision, which is why energy is nearly all left with it."
   },
   {
    "id": "jee-main-2021-02-26-s1-q03",

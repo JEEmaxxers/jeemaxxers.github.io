@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **298** |
+| **Published so far** | **300** |
 | Held (not published) | 19 |
-| Not yet transcribed | 28 |
+| Not yet transcribed | 26 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 97 | 92 | 109 | 298 |
-| Subtopics used | 61 | 57 | 60 | 178 |
-| Patterns used | 92 | 86 | 99 | 277 |
+| Published questions | 99 | 92 | 109 | 300 |
+| Subtopics used | 62 | 57 | 60 | 179 |
+| Patterns used | 94 | 86 | 99 | 279 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-967 published, 25 held, 28 still to transcribe, of 1020 questions in the two
-batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
+969 published, 25 held, 26 still to transcribe, of 1020 questions in the two
+batches. Built site: 656 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -214,6 +214,7 @@ batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Hydrocarbons | 3 | 2 | 3 |
 | Mathematics | Circles | 2 | 2 | 2 |
 | Mathematics | Trigonometry | 3 | 3 | 3 |
+| Physics | Centre of Mass & Collisions | 2 | 1 | 2 |
 
 ---
 

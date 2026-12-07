@@ -1,0 +1,105 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.com-collisions",
+ "chapterSlug": "com-collisions",
+ "chapterFullSlug": "phy-com-collisions",
+ "chapterName": "Centre of Mass, Momentum & Collisions",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.com-collisions.collisions-and-momentum",
+ "subtopicSlug": "collisions-and-momentum",
+ "subtopicName": "Collisions and the sharing of momentum",
+ "patterns": [
+  {
+   "id": "assertion-reason-on-an-elastic-collision",
+   "name": "Assertion and reason about an elastic collision",
+   "approach_note": "Check the assertion by taking the limiting case in the standard elastic-collision formulas rather than by intuition, then ask separately whether the reason is true and whether it is what produces the assertion.",
+   "count": 1
+  },
+  {
+   "id": "kinetic-energy-split-from-equal-momenta",
+   "name": "Splitting kinetic energy between bodies of equal momentum",
+   "approach_note": "When two bodies separate from rest their momenta are equal in size, so write the energy as $p^2/2m$: the kinetic energies then go inversely as the masses, and nothing else about the event matters.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024,
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q35",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.com-collisions",
+   "chapter_name": "Centre of Mass, Momentum & Collisions",
+   "subtopic": "phy.com-collisions.collisions-and-momentum",
+   "pattern_id": "kinetic-energy-split-from-equal-momenta",
+   "format": "single",
+   "question": "An artillery piece of mass $M_1$ fires a shell of mass $M_2$ horizontally. Instantaneously after the firing, the ratio of kinetic energy of the artillery and that of the shell is:",
+   "options": [
+    "$\\dfrac{M_1}{M_2}$",
+    "$\\dfrac{M_2}{M_1}$",
+    "$M_1/(M_1+M_2)$",
+    "$M_2/(M_1+M_2)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{M_2}{M_1}$"
+   },
+   "answer_source": "official",
+   "solution": "**Momentum first.** Gun and shell start at rest, and the firing is internal to the pair, so the total horizontal momentum stays zero:\n\n$$M_1 v_1 + M_2 v_2 = 0 \\quad\\Longrightarrow\\quad |M_1 v_1| = |M_2 v_2| = p.$$\n\nThe two carry momenta equal in size and opposite in direction — the recoil.\n\n**Energy in terms of momentum.** Write the kinetic energy as\n\n$$K = \\tfrac{1}{2}Mv^2 = \\frac{(Mv)^2}{2M} = \\frac{p^2}{2M}.$$\n\nSince $p$ is the same for both,\n\n$$\\frac{K_{\\text{artillery}}}{K_{\\text{shell}}} = \\frac{p^2/2M_1}{p^2/2M_2} = \\frac{M_2}{M_1}.$$\n\n**The answer is $\\dfrac{M_2}{M_1}$.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The ratio is inverted relative to the masses, which is the whole point of a heavy gun: with $M_1 \\gg M_2$ the artillery takes only a tiny share of the energy released and almost all of it goes into the shell. Writing $K = p^2/2M$ instead of $\\tfrac{1}{2}Mv^2$ is what makes that visible in one line."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q02",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 2,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.com-collisions",
+   "chapter_name": "Centre of Mass, Momentum & Collisions",
+   "subtopic": "phy.com-collisions.collisions-and-momentum",
+   "pattern_id": "assertion-reason-on-an-elastic-collision",
+   "format": "single",
+   "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\n\n**Assertion A:** Body 'P' having mass M moving with speed '$u$' has head-on collision elastically with another body 'Q' having mass '$m$' initially at rest. If $m \\ll M$, body 'Q' will have a maximum speed equal to '$2u$' after collision.\n\n**Reason R:** During elastic collision, the momentum and kinetic energy are both conserved.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "options": [
+    "Both A and R are correct and R is the correct explanation of A.",
+    "Both A and R are correct but R is NOT the correct explanation of A.",
+    "A is correct but R is not correct.",
+    "A is not correct but R is correct."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both A and R are correct and R is the correct explanation of A."
+   },
+   "answer_source": "official",
+   "solution": "**The standard result.** For a head-on elastic collision of a mass $M$ moving at $u$ with a mass $m$ at rest, conserving momentum and kinetic energy gives the target's velocity as\n\n$$v_m = \\frac{2M}{M+m}\\,u.$$\n\n**Take the limit.** When $m \\ll M$ the denominator is essentially $M$:\n\n$$v_m = \\frac{2M}{M+m}u \\ \\longrightarrow \\ 2u.$$\n\nThis is the largest speed the light body can get: the factor $\\dfrac{2M}{M+m}$ is always less than 2 and approaches 2 only as $m/M \\to 0$. So **A is correct**, and \"maximum\" is the right word for it.\n\n(The quickest check is in the frame of the heavy body, which barely moves: the small body approaches at $u$, bounces back at $u$ relative to it, and so moves at $u + u = 2u$ in the ground frame.)\n\n**Is R correct?** Yes — an elastic collision is by definition one in which kinetic energy is conserved, and momentum is conserved in every collision.\n\n**Does R explain A?** Yes. The formula for $v_m$ is derived from exactly those two conservation laws and nothing else; the limit $m \\ll M$ is then read off it. R is not a separate true fact standing beside A, it is what produces A.\n\n**The answer is: Both A and R are correct and R is the correct explanation of A.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The speed $2u$ is a limit that is approached, not reached — a lighter target always does better, but never exceeds $2u$. The other half of the same formula, $v_M = \\dfrac{M-m}{M+m}u \\to u$, says the heavy body hardly notices the collision, which is why energy is nearly all left with it."
+  }
+ ]
+}
