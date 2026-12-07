@@ -2,17 +2,18 @@
 import Base from "../layouts/Base.astro";
 import { SITE } from "../lib/site.mjs";
 import { EXAMS, pyq, conceptIndex, extractReport } from "../lib/content.mjs";
+import { solvedTotal } from "../lib/solved.mjs";
 const questions = EXAMS.reduce((a, e) => a + pyq[e.slug].questionCount, 0);
 const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
 ---
-<Base title="About" description="What JEE MAXXERS is, how the formula sheets and weightage numbers were produced, and what is deliberately not published here." path="/about">
+<Base title="About" description="What JEE MAXXERS is, how the formula sheets, weightage numbers and solved PYQs were produced, and what is deliberately not published here." path="/about">
   <h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">About this site</h1>
   <div class="prose-page mt-6 max-w-3xl">
     <p>
       {SITE.name} is a free, open study reference for <strong>JEE Main</strong>, <strong>JEE Advanced</strong> and
-      <strong>MHT-CET</strong>. It holds three things: formula sheets scoped to each exam's syllabus, short concept
-      pages, and a chapter-by-chapter analysis of what past papers have actually asked. There is no sign-up, no
-      paywall and no advertising.
+      <strong>MHT-CET</strong>. It holds four things: formula sheets scoped to each exam's syllabus, short concept
+      pages, a chapter-by-chapter analysis of what past papers have actually asked, and a growing set of solved
+      past questions. There is no sign-up, no paywall and no advertising.
     </p>
 
     <h2>How the numbers were produced</h2>
@@ -43,18 +44,34 @@ const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
       excluded for your exam, that note is why — and a correction is welcome.
     </p>
 
+    <h2>How the solved PYQs are made</h2>
+    <p>
+      {solvedTotal().toLocaleString("en-IN")} past questions are published as <strong>typed text</strong>. Each one is
+      retyped by hand from the paper it came from — never scanned, cropped or shown as a PDF page — and any figure is
+      redrawn from scratch as an original vector diagram. Questions are grouped by the <strong>problem pattern</strong>
+      they belong to, with a line on how to recognise that pattern and what to try first.
+    </p>
+    <p>
+      Every solution is <strong>written here</strong>, step by step. No solution is taken from a coaching sheet, a
+      book or another website. Every answer is worked out independently first, and only then checked against the
+      official key: an answer that matches is badged <strong>"Official key"</strong>, one from a paper with no
+      published key is badged <strong>"Derived — verify"</strong>, and one where our working disagrees with the key
+      is <strong>held back rather than published</strong>, because a confidently wrong answer is worse than no
+      answer. The source paper and session is cited on every card.
+    </p>
+
     <h2>What is not published here</h2>
     <p>
-      Deliberately: no question papers, no question text or images, no official answer keys, no worked
-      solutions and no PDFs. Those belong to the examining bodies, and reproducing them is not the point of this
-      site. What is published is the analysis layer — counts, trends and my own explanations — which is the part
-      that is actually useful when you are deciding how to spend a week of revision.
+      Deliberately: no question papers, no scans, crops or images from any paper, no PDFs, and no reproduction of
+      anyone else's solutions. Those belong to the examining bodies and to their authors. What is published is our
+      own layer on top — counts, trends, explanations, and questions retyped with solutions written here.
     </p>
 
     <h2>Accuracy and corrections</h2>
     <p>
       This is a one-person project and it will contain mistakes: a wrong constant, a chapter tagged oddly, a
-      formula that needs a condition attached. Nothing here is officially endorsed, and it is not affiliated
+      formula that needs a condition attached, a solution that takes a longer road than it had to. Nothing here is
+      officially endorsed, and it is not affiliated
       with the NTA, the IITs or the Maharashtra CET Cell. Always check anything decisive against your official
       syllabus and NCERT.
     </p>
