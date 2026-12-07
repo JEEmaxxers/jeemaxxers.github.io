@@ -1907,6 +1907,11 @@
    "id": "sign-and-interval-conditions",
    "name": "Both roots positive, or roots either side of a value",
    "approach_note": "Three things control where the roots sit: the discriminant, the sign of $a\\,f(k)$ at the value $k$ you care about, and the position of the vertex $-b/2a$. For *both roots greater than $k$* you need all three; for *one root on each side of $k$* you need only $a\\,f(k) < 0$, which is much quicker."
+  },
+  {
+   "id": "always-negative-or-always-positive-condition",
+   "name": "A quadratic of one sign for every real x",
+   "approach_note": "A quadratic keeps one sign on all of $\\mathbb{R}$ exactly when its graph never crosses the axis: $a > 0$ with $D < 0$ for always positive, $a < 0$ with $D < 0$ for always negative. When the expression is a *fraction*, settle the denominator first — if its discriminant is negative it has a fixed sign and can simply be cancelled from the inequality. Check the sign condition on the leading coefficient before computing any discriminant; if it already contradicts a restriction imposed on the parameter, the answer is an empty set and there is nothing left to do."
   }
  ],
  "mat.quadratic.modulus-and-log-equations": [
@@ -1919,6 +1924,16 @@
    "id": "log-equation-by-substitution",
    "name": "A logarithmic equation reduced to a quadratic",
    "approach_note": "Factor the arguments first: they are usually built from the two bases. Then set $a = \\log_{\\text{base 1}}(\\text{base 2})$, so the other logarithm becomes $1/a$ by the change-of-base rule, and the equation turns into a quadratic in $a$. **Always test each solution against the domain** — a base must be positive and not 1, and that is what rejects most of the roots here."
+  },
+  {
+   "id": "extraneous-roots-from-the-log-domain",
+   "name": "Extraneous roots from the logarithm's domain",
+   "approach_note": "Write the domain down *before* solving: every argument of a logarithm must be strictly positive, and the binding condition is the strictest of them. Then bring the logarithms to a common base — $\\log_{b^2}N = \\tfrac12\\log_b N$ — and drop them. Squaring or clearing a half-power is what manufactures extra roots, so the count at the end is never the number of roots of the polynomial but the number that survive the domain test."
+  },
+  {
+   "id": "substitute-or-split-cases-for-a-modulus",
+   "name": "Substitute for the modulus, or split into cases",
+   "approach_note": "Two routes, and the shape of the equation picks one. If the modulus appears *only* as $|f|$ and $|f|^2$, set $u = |f| \\ge 0$, solve the quadratic in $u$ and throw away any negative $u$ — this is faster and never produces spurious roots. If the modulus sits beside a bare $x$ or $x^2$, no substitution is available: split at the point where the inside changes sign, solve each branch, and **check every root against the branch it came from**, because a root that strays outside its own interval is not a solution."
   }
  ],
  "mat.quadratic.quadratic-as-a-function": [
@@ -1943,6 +1958,16 @@
    "id": "extremes-of-sum-and-product",
    "name": "Largest or smallest value of the sum or product of the roots",
    "approach_note": "Write the sum and product in terms of the parameter, then find the parameter's own range — usually by completing the square on an expression such as $n^2 - 2n + 2 = (n-1)^2 + 1$. The extremes of the sum and product follow from the extremes of that single quantity."
+  },
+  {
+   "id": "power-sums-from-the-factorisation",
+   "name": "Power sums of the roots, after factorising",
+   "approach_note": "Before reaching for Newton's identities, test $x = \\pm 1$ (and any small divisor of the constant term) — a competition quartic usually hands over one or two of these, and what remains is a quadratic whose power sums are elementary: $\\sum \\alpha^2 = s^2 - 2p$ and $\\sum \\alpha^3 = s^3 - 3ps$ for sum $s$ and product $p$. If nothing factors, fall back on Newton's identities, $p_1 = e_1$, $p_2 = e_1p_1 - 2e_2$, $p_3 = e_1p_2 - e_2p_1 + 3e_3$, reading the $e_i$ off the coefficients with alternating signs."
+  },
+  {
+   "id": "coefficients-summing-to-zero-give-root-one",
+   "name": "Coefficients that add to zero give the root 1",
+   "approach_note": "If the coefficients of a polynomial sum to zero then $x = 1$ is a root, because that sum *is* $p(1)$. In questions built from three symbols with coefficients like $(a+b-2c)$, $(b+c-2a)$, $(c+a-2b)$, check this first: it hands over one root for free, and the second then comes from the product of the roots. Conditions on that second root translate into inequalities between $a$, $b$ and $c$, which are usually settled by AM–GM — remember that $b$ being the geometric mean forces $b \\le \\frac{a+c}{2}$, with equality only when $a = c$."
   }
  ],
  "mat.sequences.ap-and-gp-together": [

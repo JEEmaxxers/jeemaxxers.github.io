@@ -24,16 +24,30 @@
    "name": "A logarithmic equation reduced to a quadratic",
    "approach_note": "Factor the arguments first: they are usually built from the two bases. Then set $a = \\log_{\\text{base 1}}(\\text{base 2})$, so the other logarithm becomes $1/a$ by the change-of-base rule, and the equation turns into a quadratic in $a$. **Always test each solution against the domain** — a base must be positive and not 1, and that is what rejects most of the roots here.",
    "count": 1
+  },
+  {
+   "id": "extraneous-roots-from-the-log-domain",
+   "name": "Extraneous roots from the logarithm's domain",
+   "approach_note": "Write the domain down *before* solving: every argument of a logarithm must be strictly positive, and the binding condition is the strictest of them. Then bring the logarithms to a common base — $\\log_{b^2}N = \\tfrac12\\log_b N$ — and drop them. Squaring or clearing a half-power is what manufactures extra roots, so the count at the end is never the number of roots of the polynomial but the number that survive the domain test.",
+   "count": 1
+  },
+  {
+   "id": "substitute-or-split-cases-for-a-modulus",
+   "name": "Substitute for the modulus, or split into cases",
+   "approach_note": "Two routes, and the shape of the equation picks one. If the modulus appears *only* as $|f|$ and $|f|^2$, set $u = |f| \\ge 0$, solve the quadratic in $u$ and throw away any negative $u$ — this is faster and never produces spurious roots. If the modulus sits beside a bare $x$ or $x^2$, no substitution is available: split at the point where the inside changes sign, solve each branch, and **check every root against the branch it came from**, because a root that strays outside its own interval is not a solution.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q02",
@@ -92,6 +106,67 @@
    },
    "answer_source": "official",
    "solution": "**Factor both arguments.** They are built from the two bases:\n\n$$ 2x^{2} + 5x + 3 = (2x+3)(x+1), \\qquad x^{2} + 2x + 1 = (x+1)^{2} $$\n\n**Introduce one variable.** Put\n\n$$ a = \\log_{(x+1)}(2x+3) $$\n\nThen the left side splits:\n\n$$ \\log_{(x+1)}\\left[(2x+3)(x+1)\\right] = \\log_{(x+1)}(2x+3) + 1 = a + 1 $$\n\nand the right-hand logarithm becomes, using the change-of-base rule $\\log_{(2x+3)}(x+1) = \\dfrac1a$,\n\n$$ \\log_{(2x+3)}(x+1)^{2} = 2\\log_{(2x+3)}(x+1) = \\frac{2}{a} $$\n\n**Solve the resulting quadratic.**\n\n$$ a + 1 = 4 - \\frac{2}{a} \\quad\\Longrightarrow\\quad a^{2} - 3a + 2 = 0 \\quad\\Longrightarrow\\quad a = 1 \\ \\text{ or } \\ a = 2 $$\n\n**Case $a = 1$:** $2x + 3 = x + 1 \\Rightarrow x = -2$. But then the base $x+1 = -1$, which is not allowed. **Rejected.**\n\n**Case $a = 2$:** $2x + 3 = (x+1)^{2} = x^{2} + 2x + 1 \\Rightarrow x^{2} = 2 \\Rightarrow x = \\pm\\sqrt{2}$.\n\n**Apply the domain conditions.** Both bases must be positive and different from 1:\n\n$$ x + 1 > 0,\\ x+1 \\ne 1 \\quad\\Longrightarrow\\quad x > -1,\\ x \\ne 0 $$\n\n- $x = \\sqrt{2} \\approx 1.414$ satisfies everything. **Accepted.**\n- $x = -\\sqrt{2} \\approx -1.414$ makes $x + 1 < 0$. **Rejected.**\n\n**So the only real solution is $x = \\sqrt{2}$**, and the sum of squares of the solutions is\n\n$$ \\left(\\sqrt{2}\\right)^{2} = 2 $$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q02",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "substitute-or-split-cases-for-a-modulus",
+   "format": "single",
+   "question": "The sum of the squares of the roots of $|x-2|^2 + |x-2| - 2 = 0$ and the squares of the roots of $x^2 - 2|x-3| - 5 = 0$, is",
+   "options": [
+    "24",
+    "26",
+    "30",
+    "36"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "36"
+   },
+   "answer_source": "official",
+   "solution": "The two equations need different handling, and recognising which is which is the whole trick.\n\n**First equation — substitute.** The modulus appears only as $|x-2|$ and its square, so put $u = |x-2| \\ge 0$:\n\n$$u^2 + u - 2 = 0 \\quad\\Longrightarrow\\quad (u+2)(u-1) = 0 \\quad\\Longrightarrow\\quad u = 1 \\ \\text{or}\\ u = -2.$$\n\nA modulus cannot be negative, so $u = -2$ is discarded and\n\n$$|x - 2| = 1 \\quad\\Longrightarrow\\quad x = 1 \\ \\text{or}\\ x = 3.$$\n\nSum of their squares: $1 + 9 = 10$.\n\n**Second equation — split into cases.** Here $x^2$ sits beside $|x-3|$, so no substitution is available. Break at $x = 3$.\n\n*Case $x \\ge 3$*, where $|x-3| = x - 3$:\n\n$$x^2 - 2(x-3) - 5 = x^2 - 2x + 1 = (x-1)^2 = 0 \\quad\\Longrightarrow\\quad x = 1.$$\n\nBut $1 \\ge 3$ is false, so this branch gives nothing. (This is exactly the check that is easy to skip.)\n\n*Case $x < 3$*, where $|x-3| = 3 - x$:\n\n$$x^2 - 2(3-x) - 5 = x^2 + 2x - 11 = 0 \\quad\\Longrightarrow\\quad x = -1 \\pm 2\\sqrt{3}.$$\n\nBoth values are genuinely less than 3, since $2\\sqrt{3} \\approx 3.46$ gives $x \\approx 2.46$ and $x \\approx -4.46$. So both are roots.\n\n**Sum of their squares, without computing the roots.** With $s = -2$ and $p = -11$,\n\n$$x_1^2 + x_2^2 = s^2 - 2p = 4 + 22 = 26.$$\n\n**Add the two contributions.**\n\n$$10 + 26 = 36.$$\n\n**Answer: 36**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q85",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 85,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "extraneous-roots-from-the-log-domain",
+   "format": "numerical",
+   "question": "The number of solutions of the equation $\\log_4(x-1) = \\log_2(x-3)$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Write the domain down first.** Both arguments must be positive:\n\n$$x - 1 > 0 \\ \\text{and}\\ x - 3 > 0 \\quad\\Longrightarrow\\quad x > 3.$$\n\nThis is the condition the whole question turns on, so it is worth fixing before any algebra.\n\n**Bring both logarithms to base 2.** Since $4 = 2^2$,\n\n$$\\log_4(x-1) = \\frac{\\log_2(x-1)}{\\log_2 4} = \\frac{1}{2}\\log_2(x-1).$$\n\nThe equation becomes\n\n$$\\frac{1}{2}\\log_2(x-1) = \\log_2(x-3) \\quad\\Longrightarrow\\quad \\log_2(x-1) = 2\\log_2(x-3) = \\log_2(x-3)^2.$$\n\n**Drop the logarithms and solve.**\n\n$$x - 1 = (x-3)^2 = x^2 - 6x + 9 \\quad\\Longrightarrow\\quad x^2 - 7x + 10 = 0 \\quad\\Longrightarrow\\quad (x-2)(x-5) = 0.$$\n\nSo the polynomial offers $x = 2$ and $x = 5$.\n\n**Test them against the domain.**\n\n- $x = 2$: here $x - 3 = -1 < 0$, so $\\log_2(x-3)$ does not exist. **Rejected.** It appeared only because squaring $(x-3)$ destroyed the sign information.\n- $x = 5$: $\\log_4 4 = 1$ and $\\log_2 2 = 1$. **Valid.**\n\nExactly one value survives.\n\n**Answer: 1**",
    "svg": null,
    "status": "published",
    "notes": ""

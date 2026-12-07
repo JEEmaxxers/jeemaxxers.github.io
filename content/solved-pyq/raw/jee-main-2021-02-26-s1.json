@@ -2567,11 +2567,11 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "extraneous-roots-from-the-log-domain",
    "format": "numerical",
-   "question": "",
+   "question": "The number of solutions of the equation $\\log_4(x-1) = \\log_2(x-3)$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2579,10 +2579,10 @@
     "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the domain down first.** Both arguments must be positive:\n\n$$x - 1 > 0 \\ \\text{and}\\ x - 3 > 0 \\quad\\Longrightarrow\\quad x > 3.$$\n\nThis is the condition the whole question turns on, so it is worth fixing before any algebra.\n\n**Bring both logarithms to base 2.** Since $4 = 2^2$,\n\n$$\\log_4(x-1) = \\frac{\\log_2(x-1)}{\\log_2 4} = \\frac{1}{2}\\log_2(x-1).$$\n\nThe equation becomes\n\n$$\\frac{1}{2}\\log_2(x-1) = \\log_2(x-3) \\quad\\Longrightarrow\\quad \\log_2(x-1) = 2\\log_2(x-3) = \\log_2(x-3)^2.$$\n\n**Drop the logarithms and solve.**\n\n$$x - 1 = (x-3)^2 = x^2 - 6x + 9 \\quad\\Longrightarrow\\quad x^2 - 7x + 10 = 0 \\quad\\Longrightarrow\\quad (x-2)(x-5) = 0.$$\n\nSo the polynomial offers $x = 2$ and $x = 5$.\n\n**Test them against the domain.**\n\n- $x = 2$: here $x - 3 = -1 < 0$, so $\\log_2(x-3)$ does not exist. **Rejected.** It appeared only because squaring $(x-3)$ destroyed the sign information.\n- $x = 5$: $\\log_4 4 = 1$ and $\\log_2 2 = 1$. **Valid.**\n\nExactly one value survives.\n\n**Answer: 1**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q86",

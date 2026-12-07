@@ -56,22 +56,27 @@
    "unit": "Algebra",
    "chapter": "mat.quadratic",
    "chapter_name": "Quadratic Equations & Theory of Equations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.quadratic.modulus-and-log-equations",
+   "pattern_id": "substitute-or-split-cases-for-a-modulus",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The sum of the squares of the roots of $|x-2|^2 + |x-2| - 2 = 0$ and the squares of the roots of $x^2 - 2|x-3| - 5 = 0$, is",
+   "options": [
+    "24",
+    "26",
+    "30",
+    "36"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "36"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The two equations need different handling, and recognising which is which is the whole trick.\n\n**First equation — substitute.** The modulus appears only as $|x-2|$ and its square, so put $u = |x-2| \\ge 0$:\n\n$$u^2 + u - 2 = 0 \\quad\\Longrightarrow\\quad (u+2)(u-1) = 0 \\quad\\Longrightarrow\\quad u = 1 \\ \\text{or}\\ u = -2.$$\n\nA modulus cannot be negative, so $u = -2$ is discarded and\n\n$$|x - 2| = 1 \\quad\\Longrightarrow\\quad x = 1 \\ \\text{or}\\ x = 3.$$\n\nSum of their squares: $1 + 9 = 10$.\n\n**Second equation — split into cases.** Here $x^2$ sits beside $|x-3|$, so no substitution is available. Break at $x = 3$.\n\n*Case $x \\ge 3$*, where $|x-3| = x - 3$:\n\n$$x^2 - 2(x-3) - 5 = x^2 - 2x + 1 = (x-1)^2 = 0 \\quad\\Longrightarrow\\quad x = 1.$$\n\nBut $1 \\ge 3$ is false, so this branch gives nothing. (This is exactly the check that is easy to skip.)\n\n*Case $x < 3$*, where $|x-3| = 3 - x$:\n\n$$x^2 - 2(3-x) - 5 = x^2 + 2x - 11 = 0 \\quad\\Longrightarrow\\quad x = -1 \\pm 2\\sqrt{3}.$$\n\nBoth values are genuinely less than 3, since $2\\sqrt{3} \\approx 3.46$ gives $x \\approx 2.46$ and $x \\approx -4.46$. So both are roots.\n\n**Sum of their squares, without computing the roots.** With $s = -2$ and $p = -11$,\n\n$$x_1^2 + x_2^2 = s^2 - 2p = 4 + 22 = 26.$$\n\n**Add the two contributions.**\n\n$$10 + 26 = 36.$$\n\n**Answer: 36**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q03",

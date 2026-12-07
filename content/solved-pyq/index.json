@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 786,
+   "count": 791,
    "years": [
     2026,
     2025,
@@ -3777,7 +3777,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 282,
+     "count": 287,
      "units": [
       {
        "name": "Algebra",
@@ -4118,13 +4118,13 @@
          "slug": "quadratic",
          "fullSlug": "mat-quadratic",
          "name": "Quadratic Equations & Theory of Equations",
-         "count": 10,
+         "count": 15,
          "subtopics": [
           {
            "id": "mat.quadratic.roots-and-coefficients",
            "slug": "roots-and-coefficients",
            "name": "Relations between roots and coefficients",
-           "count": 5,
+           "count": 7,
            "patterns": [
             {
              "id": "sum-and-product-with-a-relation",
@@ -4140,6 +4140,16 @@
              "id": "extremes-of-sum-and-product",
              "name": "Largest or smallest value of the sum or product of the roots",
              "count": 1
+            },
+            {
+             "id": "power-sums-from-the-factorisation",
+             "name": "Power sums of the roots, after factorising",
+             "count": 1
+            },
+            {
+             "id": "coefficients-summing-to-zero-give-root-one",
+             "name": "Coefficients that add to zero give the root 1",
+             "count": 1
             }
            ]
           },
@@ -4147,7 +4157,7 @@
            "id": "mat.quadratic.modulus-and-log-equations",
            "slug": "modulus-and-log-equations",
            "name": "Equations with modulus and logarithms",
-           "count": 2,
+           "count": 4,
            "patterns": [
             {
              "id": "modulus-equation-to-a-sign-condition",
@@ -4158,6 +4168,16 @@
              "id": "log-equation-by-substitution",
              "name": "A logarithmic equation reduced to a quadratic",
              "count": 1
+            },
+            {
+             "id": "extraneous-roots-from-the-log-domain",
+             "name": "Extraneous roots from the logarithm's domain",
+             "count": 1
+            },
+            {
+             "id": "substitute-or-split-cases-for-a-modulus",
+             "name": "Substitute for the modulus, or split into cases",
+             "count": 1
             }
            ]
           },
@@ -4165,12 +4185,17 @@
            "id": "mat.quadratic.location-of-roots",
            "slug": "location-of-roots",
            "name": "Sign, nature and location of the roots",
-           "count": 2,
+           "count": 3,
            "patterns": [
             {
              "id": "sign-and-interval-conditions",
              "name": "Both roots positive, or roots either side of a value",
              "count": 2
+            },
+            {
+             "id": "always-negative-or-always-positive-condition",
+             "name": "A quadratic of one sign for every real x",
+             "count": 1
             }
            ]
           },
@@ -5554,10 +5579,10 @@
   }
  },
  "totals": {
-  "published": 786,
-  "held": 13,
-  "notTranscribed": 221,
+  "published": 791,
+  "held": 14,
+  "notTranscribed": 215,
   "subtopics": 228,
-  "patterns": 600
+  "patterns": 605
  }
 }

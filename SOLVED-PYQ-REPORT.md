@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **117** |
-| Held (not published) | 7 |
-| Not yet transcribed | 221 |
+| **Published so far** | **122** |
+| Held (not published) | 8 |
+| Not yet transcribed | 215 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 24 | 36 | 57 | 117 |
-| Subtopics used | 14 | 22 | 26 | 62 |
-| Patterns used | 22 | 33 | 47 | 102 |
+| Published questions | 24 | 36 | 62 | 122 |
+| Subtopics used | 14 | 22 | 29 | 65 |
+| Patterns used | 22 | 33 | 52 | 107 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,9 +51,9 @@ adds.
 
 ### Combined
 
-786 published, 13 held, 221 still to transcribe, of 1020 questions in the two
+791 published, 14 held, 215 still to transcribe, of 1020 questions in the two
 batches. Built site: 628 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 13 held questions confirmed absent from
+0 KaTeX render errors in `dist/`. All 14 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -165,6 +165,7 @@ batches. Built site: 628 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Alcohols, Phenols & Ethers | 6 | 2 | 6 |
 | Mathematics | Definite Integration & Area Under Curves | 13 | 4 | 8 |
 | Mathematics | Binomial Theorem | 6 | 3 | 6 |
+| Mathematics | Quadratic Equations & Theory of Equations | 5 | 3 | 5 |
 | Mathematics | Three-Dimensional Geometry (Lines & Planes) | 9 | 5 | 9 |
 | Mathematics | Differential Equations | 8 | 4 | 7 |
 | Mathematics | Limits, Continuity & Differentiability | 7 | 2 | 6 |
@@ -197,21 +198,22 @@ confirms.
 
 ### Batch 2
 
-Seven more are held. Only one is a disagreement with the official key; the other
-six are source defects — the paper itself does not print something we would
+Eight more are held. Only one is a disagreement with the official key; the other
+seven are source defects — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
 | --- | --- | --- |
 | `jee-main-2022-06-26-s1-q71` | `che.p-block.groups-15-and-16` | The key gives red P₄ for "A + alkali → an oxoacid with no P–H bond", and no option reproduces that chemistry: white P₄ gives H₃PO₂ (two P–H), P₂O₃/H₃PO₃ gives H₃PO₃ (one P–H), and red phosphorus is not attacked by alkali at all. |
 | `jee-main-2022-06-26-s1-q77` | `che.goc.electronic-effects` | Four stereochemically drawn enamines that we could neither redraw faithfully nor derive with confidence. |
+| `jee-main-2024-01-31-s1-q07` | `mat.quadratic.roots-and-coefficients` | Option (1) is printed as ": 1 : 4", its first number missing. Our ratio 1 : 1 : 4 agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q36` | `phy.electrostatics.gauss-law-and-conductors` | Option (3) is a broken image in the source paper. Our derivation agrees with the key. |
 | `jee-main-2025-04-08-s2-q45` | `phy.semiconductors.diode-circuits` | Option (2) prints only the unit "V", its numeral having dropped out. Our derivation (0 V) agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q55` | `che.coordination.bonding-theories-and-metal-carbonyls` | Option (3) is a broken image. The key also records two accepted answers here, reflecting the real sp³d² / d²sp³ disagreement over [CrF₆]³⁻. |
 | `jee-main-2025-04-08-s2-q58` | `che.d-f-block.colour-and-magnetic-behaviour` | Option (4) is a broken image. Our ordering (Cr²⁺ > Cr³⁺ > Cu²⁺ > Cu⁺) agrees with the key. |
 | `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3) is a broken image. Our chemistry agrees with the key. |
 
-Five of these seven come from the same paper, `jee-main-2025-04-08-s2`, whose
+Five of these eight come from the same paper, `jee-main-2025-04-08-s2`, whose
 source crops carry a recurring rendering failure in one option. **Open
 decision:** we have held them for faithfulness. The alternative is to publish
 with a "(option text missing in the source)" placeholder — the answer is never

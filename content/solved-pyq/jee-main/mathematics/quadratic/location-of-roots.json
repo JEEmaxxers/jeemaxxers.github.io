@@ -18,15 +18,22 @@
    "name": "Both roots positive, or roots either side of a value",
    "approach_note": "Three things control where the roots sit: the discriminant, the sign of $a\\,f(k)$ at the value $k$ you care about, and the position of the vertex $-b/2a$. For *both roots greater than $k$* you need all three; for *one root on each side of $k$* you need only $a\\,f(k) < 0$, which is much quicker.",
    "count": 2
+  },
+  {
+   "id": "always-negative-or-always-positive-condition",
+   "name": "A quadratic of one sign for every real x",
+   "approach_note": "A quadratic keeps one sign on all of $\\mathbb{R}$ exactly when its graph never crosses the axis: $a > 0$ with $D < 0$ for always positive, $a < 0$ with $D < 0$ for always negative. When the expression is a *fraction*, settle the denominator first — if its discriminant is negative it has a fixed sign and can simply be cancelled from the inequality. Check the sign condition on the leading coefficient before computing any discriminant; if it already contradicts a restriction imposed on the parameter, the answer is an empty set and there is nothing left to do.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q05",
@@ -90,6 +97,39 @@
    },
    "answer_source": "official",
    "solution": "**Set up.** Write $f(x) = x^{2} - ax + 2$, so the roots satisfy $e_1 e_2 = 2$ and $e_1 + e_2 = a$. Since the product is positive, the two roots always have the same sign.\n\nFor *distinct real* roots we need\n\n$$ D = a^{2} - 8 > 0 $$\n\nRecall that a hyperbola has eccentricity $e > 1$ and an ellipse has $0 < e < 1$.\n\n**First set: both roots greater than 1.** Three conditions:\n\n- $D > 0$: $a > 2\\sqrt{2}$ (the roots are positive here, so take the positive branch);\n- $f(1) > 0$: $1 - a + 2 > 0 \\Rightarrow a < 3$;\n- vertex to the right of 1: $\\dfrac{a}{2} > 1 \\Rightarrow a > 2$.\n\nThe binding ones are the first two, giving\n\n$$ 2\\sqrt{2} < a < 3 \\quad\\Longrightarrow\\quad (\\alpha, \\beta) = \\left(2\\sqrt{2},\\, 3\\right) $$\n\n**Second set: one root below 1, one above 1.** For a value to lie strictly between the roots it is enough that\n\n$$ f(1) < 0 \\quad\\Longrightarrow\\quad 3 - a < 0 \\quad\\Longrightarrow\\quad a > 3 $$\n\n(This automatically forces $D > 0$, and the roots stay positive because their product is $2$, so the smaller one really is in $(0,1)$.)\n\n$$ (\\gamma, \\infty) = (3, \\infty) \\quad\\Longrightarrow\\quad \\gamma = 3 $$\n\n**Add the squares.**\n\n$$ \\alpha^{2} + \\beta^{2} + \\gamma^{2} = \\left(2\\sqrt{2}\\right)^{2} + 3^{2} + 3^{2} = 8 + 9 + 9 = 26 $$\n\n*Why both intervals are open:* at $a = 2\\sqrt{2}$ the roots coincide, which the question forbids, and at $a = 3$ one root is exactly 1 — neither an ellipse nor a hyperbola.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q02",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.location-of-roots",
+   "pattern_id": "always-negative-or-always-positive-condition",
+   "format": "single",
+   "question": "Let $S$ be the set of positive integral values of $a$ for which $\\dfrac{ax^2 + 2(a+1)x + 9a + 4}{x^2 - 8x + 32} < 0$, $\\forall\\, x \\in \\mathbb{R}$. Then, the number of elements in $S$ is:",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "$\\infty$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "0"
+   },
+   "answer_source": "official",
+   "solution": "**Deal with the denominator first.** For $x^2 - 8x + 32$,\n\n$$D = (-8)^2 - 4(1)(32) = 64 - 128 = -64 < 0,$$\n\nand its leading coefficient is $+1$, so it is **positive for every real $x$**. (Equivalently, $x^2 - 8x + 32 = (x-4)^2 + 16 \\ge 16$.) A strictly positive denominator can be multiplied out without flipping the inequality, so the condition becomes\n\n$$ax^2 + 2(a+1)x + 9a + 4 < 0 \\quad \\forall\\, x \\in \\mathbb{R}.$$\n\n**What makes a quadratic negative everywhere?** Its graph must lie entirely below the axis, which needs both\n\n$$a < 0 \\qquad \\text{and} \\qquad D < 0.$$\n\n**Look at the first condition against the question.** We are told $a$ is a **positive** integer, so $a > 0$. That is flatly incompatible with $a < 0$.\n\nThere is no need to compute the discriminant at all: with $a > 0$ the parabola opens upwards, so it runs off to $+\\infty$ in both directions and cannot stay negative for every $x$. (And $a = 0$ is excluded twice over — it is not positive, and it would leave the linear function $2x + 4$, which changes sign.)\n\nSo no positive integer $a$ works and $S = \\varnothing$.\n\n**Answer: 0**",
    "svg": null,
    "status": "published",
    "notes": ""
