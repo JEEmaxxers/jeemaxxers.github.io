@@ -2569,22 +2569,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.qualitative",
    "chapter_name": "Qualitative Analysis & Salt Identification",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "colours-of-common-precipitates-and-salts",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The compound that is white in color is",
+   "options": [
+    "ammonium arsinomolybdate",
+    "lead iodide",
+    "lead sulphate",
+    "ammonium sulphide"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "lead sulphate"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Go through the four, each with the test it belongs to.**\n\n| Compound | Colour | Where it is met |\n| --- | --- | --- |\n| Ammonium arseno­molybdate | **yellow** | confirms arsenate with ammonium molybdate and $\\mathrm{HNO_3}$ |\n| Lead iodide, $\\mathrm{PbI_2}$ | **bright yellow** | the golden-spangles test for $\\mathrm{Pb^{2+}}$ or $\\mathrm{I^-}$ |\n| Lead sulphate, $\\mathrm{PbSO_4}$ | **white** | confirms $\\mathrm{Pb^{2+}}$ with dilute $\\mathrm{H_2SO_4}$ |\n| Ammonium sulphide, $(\\mathrm{NH_4})_2\\mathrm{S}$ | **yellow** solution | the group IV reagent |\n\n**Answer: lead sulphate, option (3).**\n\n**The useful way to hold this.** Lead's colour is set by the **anion**, not by the lead:\n\n$$\\underbrace{\\mathrm{PbCl_2},\\ \\mathrm{PbSO_4},\\ \\mathrm{Pb(OH)_2}}_{\\text{white}}\\qquad \\underbrace{\\mathrm{PbI_2},\\ \\mathrm{PbCrO_4}}_{\\text{yellow}}\\qquad \\underbrace{\\mathrm{PbS}}_{\\text{black}}$$\n\nSo \"which lead salt is white\" reduces to \"which anion is itself colourless\" — chloride, sulphate and hydroxide are, while iodide and chromate carry colour through charge transfer, and sulphide carries it furthest of all.\n\n**On the molybdate reagent.** Ammonium molybdate gives a yellow precipitate with **phosphate** (ammonium phosphomolybdate) and with **arsenate** (the arsenomolybdate named here). Both are yellow, and the yellow is the point of the test — a white precipitate would signal nothing.\n\n**On ammonium sulphide.** Pure $(\\mathrm{NH_4})_2\\mathrm{S}$ is colourless, but the laboratory reagent is always yellow, because air oxidation builds up polysulphides in it. It is the reagent used, not the precipitate looked for, so it is the odd one out here in more ways than colour.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q81",
@@ -2859,11 +2864,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.qualitative",
    "chapter_name": "Qualitative Analysis & Salt Identification",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "coloured-vapours-with-concentrated-sulphuric-acid",
    "format": "numerical",
-   "question": "",
+   "question": "Molar mass of the salt from $\\mathrm{NaBr}$, $\\mathrm{NaNO_3}$, $\\mathrm{KI}$ and $\\mathrm{CaF_2}$ which does not evolve coloured vapours on heating with concentrated $\\mathrm{H_2SO_4}$ is ______ g mol$^{-1}$.\n\n(Molar mass in g mol$^{-1}$ : Na : 23, N : 14, K : 39, O : 16, Br : 80, I : 127, F : 19, Ca : 40)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2871,10 +2876,10 @@
     "text": "78"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What concentrated sulphuric acid does to a salt.** Two things, in order. First it is a strong, non-volatile acid, so it displaces the volatile acid from the salt. Then, if that acid is easy to oxidise, the same concentrated $\\mathrm{H_2SO_4}$ oxidises it and a **coloured** element or oxide comes off.\n\n**Take the four salts.**\n\n- **KI.** $\\mathrm{HI}$ is the most easily oxidised of the hydrogen halides, so almost none of it survives: $$2\\,\\mathrm{HI}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{I_2}+\\mathrm{SO_2}+2\\,\\mathrm{H_2O}.$$ **Violet** vapours of iodine.\n- **NaBr.** $\\mathrm{HBr}$ is oxidised too, though less completely: $$2\\,\\mathrm{HBr}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{Br_2}+\\mathrm{SO_2}+2\\,\\mathrm{H_2O}.$$ **Reddish-brown** vapours of bromine.\n- **$\\mathrm{NaNO_3}$.** The nitric acid released decomposes on heating: $$4\\,\\mathrm{HNO_3}\\ \\longrightarrow\\ 4\\,\\mathrm{NO_2}+\\mathrm{O_2}+2\\,\\mathrm{H_2O}.$$ **Brown** fumes of nitrogen dioxide.\n- **$\\mathrm{CaF_2}$.** Here the acid only displaces: $$\\mathrm{CaF_2}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{CaSO_4}+2\\,\\mathrm{HF}\\uparrow$$ and the story stops. $\\mathrm{HF}$ is **not** oxidised — fluorine is the hardest halogen to liberate, with by far the most positive oxidation potential to overcome — so the fumes are **colourless**.\n\n**So the salt is $\\mathrm{CaF_2}$.**\n\n$$M=40+2(19)=40+38=78\\ \\text{g mol}^{-1}.$$\n\n**Answer: 78**\n\n**The trap in the arithmetic.** The subscript matters: a *single* fluoride such as $\\mathrm{NaF}$ would give $23+19=42$, and taking $\\mathrm{CaF_2}$ as $40+19=59$ is the common slip. Calcium is divalent, so two fluorides, and 78 it is.\n\n**The pattern in one line.** Going up the halide series $\\mathrm{F^-}<\\mathrm{Cl^-}<\\mathrm{Br^-}<\\mathrm{I^-}$, reducing power increases, so concentrated $\\mathrm{H_2SO_4}$ oxidises more and more of the hydrogen halide. Fluoride and chloride give colourless fumes of $\\mathrm{HF}$ and $\\mathrm{HCl}$; bromide and iodide give coloured $\\mathrm{Br_2}$ and $\\mathrm{I_2}$. A fluoride in a list like this is almost always the answer being looked for — and separately, the $\\mathrm{HF}$ it gives is the gas that etches glass, which is the usual follow-up question.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

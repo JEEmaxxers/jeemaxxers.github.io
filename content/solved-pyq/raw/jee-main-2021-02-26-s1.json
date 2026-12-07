@@ -1594,22 +1594,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.qualitative",
    "chapter_name": "Qualitative Analysis & Salt Identification",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "colour-change-identifies-the-reagent",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "On treating a compound with warm dil. $\\mathrm{H_2SO_4}$, gas X is evolved which turns $\\mathrm{K_2Cr_2O_7}$ paper acidified with dil. $\\mathrm{H_2SO_4}$ to a green compound Y. X and Y respectively are:",
+   "options": [
+    "X = $\\mathrm{SO_3}$, Y = $\\mathrm{Cr_2(SO_4)_3}$",
+    "X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2O_3}$",
+    "X = $\\mathrm{SO_3}$, Y = $\\mathrm{Cr_2O_3}$",
+    "X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2(SO_4)_3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2(SO_4)_3}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Identify the gas X.** A salt that releases a gas with *warm dilute* sulphuric acid, and whose gas is a **reducing** agent, is a sulphite (or hydrogen sulphite):\n\n$$\\mathrm{Na_2SO_3}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{Na_2SO_4}+\\mathrm{H_2O}+\\mathrm{SO_2}\\uparrow$$\n\nSo $X=\\mathrm{SO_2}$. **$\\mathrm{SO_3}$ can be ruled out on two separate grounds**: dilute acid displaces the weaker acid from its salt and cannot oxidise sulphur from $+4$ to $+6$; and $\\mathrm{SO_3}$ is already in sulphur's highest oxidation state, so it could not reduce anything, which is exactly what the paper test requires.\n\n**Read the colour change.** Dichromate paper is **orange**; the test turns it **green**. Orange to green is the signature of\n\n$$\\mathrm{Cr^{+6}}\\ (\\mathrm{Cr_2O_7^{2-}},\\ \\text{orange})\\ \\longrightarrow\\ \\mathrm{Cr^{+3}}\\ (\\text{green}),$$\n\nso the dichromate has been **reduced**, confirming that X is a reducing gas. Sulphur goes the other way, from $+4$ in $\\mathrm{SO_2}$ to $+6$ in sulphate:\n\n$$\\mathrm{Cr_2O_7^{2-}}+3\\,\\mathrm{SO_2}+2\\,\\mathrm{H^+}\\ \\longrightarrow\\ 2\\,\\mathrm{Cr^{3+}}+3\\,\\mathrm{SO_4^{2-}}+\\mathrm{H_2O}$$\n\n**Identify Y from the medium.** The paper is acidified with **dilute $\\mathrm{H_2SO_4}$**, so the only anion available to pair with $\\mathrm{Cr^{3+}}$ is sulphate. The green compound is chromium(III) sulphate:\n\n$$\\mathrm{K_2Cr_2O_7}+\\mathrm{H_2SO_4}+3\\,\\mathrm{SO_2}\\ \\longrightarrow\\ \\mathrm{Cr_2(SO_4)_3}+\\mathrm{K_2SO_4}+\\mathrm{H_2O}$$\n\n**Answer: X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2(SO_4)_3}$ — option (4).**\n\n**Why Y is not $\\mathrm{Cr_2O_3}$.** Chromium(III) oxide is indeed green, which is what makes it a tempting distractor. But it is an insoluble oxide made by heating — from ammonium dichromate, or by reducing the dichromate at high temperature. In a wet, acidic medium the $\\mathrm{Cr^{3+}}$ produced stays in solution as the hydrated ion and is isolated as the sulphate; an oxide would simply dissolve in the acid present.\n\n**The general reading.** Treat a colour as a report on an **oxidation state**. Orange or yellow $\\to$ green means dichromate or chromate has become $\\mathrm{Cr^{3+}}$; purple fading to colourless would mean permanganate has become $\\mathrm{Mn^{2+}}$. Then let the acid in the medium decide which salt of that ion the question wants named.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q51",

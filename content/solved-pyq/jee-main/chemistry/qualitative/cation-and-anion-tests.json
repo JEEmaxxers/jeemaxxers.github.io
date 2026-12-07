@@ -29,22 +29,38 @@
    "id": "colour-change-identifies-the-reagent",
    "name": "Identifying a reagent from the colour it turns",
    "approach_note": "Read the colour as the signature of an oxidation state. A reagent turning green in acid on meeting a reducing gas has almost certainly been reduced to $\\mathrm{Cr^{3+}}$; purple fading to colourless would point to permanganate instead.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "brown-ring-test",
    "name": "The brown ring test",
    "approach_note": "The brown ring is the nitrosyl complex of iron(II). Work backwards from it: the gas absorbed must be nitric oxide, and the ring is $[\\mathrm{Fe(H_2O)_5NO}]^{2+}$, usually written in options with one NO ligand and a sulphate counter-ion.",
+   "count": 2
+  },
+  {
+   "id": "colours-of-common-precipitates-and-salts",
+   "name": "Colours of the common precipitates and salts",
+   "approach_note": "Keep the lab's colour list by **anion family**, since that is what fixes the colour: lead gives white with chloride and sulphate but **yellow** with iodide and chromate and **black** with sulphide; molybdate reagents give yellow with phosphate and arsenate. When a question asks which is white, look for the colourless anion — sulphate or chloride — not for the familiar metal.",
+   "count": 1
+  },
+  {
+   "id": "coloured-vapours-with-concentrated-sulphuric-acid",
+   "name": "Which halide or nitrate gives coloured vapours with concentrated sulphuric acid",
+   "approach_note": "Concentrated $\\mathrm{H_2SO_4}$ is an oxidant as well as an acid. It liberates the hydrogen halide first, then oxidises it if it can: $\\mathrm{HI}$ goes to violet $\\mathrm{I_2}$ most easily, $\\mathrm{HBr}$ to reddish-brown $\\mathrm{Br_2}$, and a nitrate gives brown $\\mathrm{NO_2}$. **Fluoride is the exception** — $\\mathrm{HF}$ resists oxidation, so a fluoride gives colourless fumes. That makes the fluoride the odd one out in every question of this shape.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 4,
+ "count": 8,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q70",
@@ -174,6 +190,133 @@
    },
    "answer_source": "official",
    "solution": "This is the **brown ring test**, the confirmatory test for the nitrate ion.\n\n**How the gas arises.** Freshly prepared $\\mathrm{FeSO_4}$ is added to the nitrate solution and conc. $\\mathrm{H_2SO_4}$ is poured carefully down the side of the tube. At the junction of the two layers the $\\mathrm{Fe^{2+}}$ reduces nitrate to **nitric oxide**:\n\n$$\\mathrm{NO_3^-} + 3\\mathrm{Fe^{2+}} + 4\\mathrm{H^+} \\longrightarrow \\mathrm{NO} + 3\\mathrm{Fe^{3+}} + 2\\mathrm{H_2O}$$\n\nSo $\\mathrm{X} = \\mathbf{NO}$.\n\n**How the ring forms.** The nitric oxide is immediately taken up by the excess ferrous sulphate, displacing one water molecule from the hydrated ion:\n\n$$\\left[\\mathrm{Fe(H_2O)_6}\\right]^{2+} + \\mathrm{NO} \\longrightarrow \\left[\\mathrm{Fe(H_2O)_5(NO)}\\right]^{2+} + \\mathrm{H_2O}$$\n\nThis nitrosyl complex is intensely brown and, because it forms only where the two layers meet, it appears as a ring. Written with its sulphate counter-ion and without the aqua ligands, it is $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$.\n\nSo X is NO and Y is $[\\mathrm{Fe(NO)}]\\mathrm{SO_4}$ - the first option.\n\n*Worth knowing:* in the complex the ligand is best described as $\\mathrm{NO^+}$ and the iron as $\\mathrm{Fe(I)}$, $3d^7$, which is why the species is brown and paramagnetic with three unpaired electrons. The ring disappears on warming, since the complex is only stable in the cold.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q80",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 80,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "colours-of-common-precipitates-and-salts",
+   "format": "single",
+   "question": "The compound that is white in color is",
+   "options": [
+    "ammonium arsinomolybdate",
+    "lead iodide",
+    "lead sulphate",
+    "ammonium sulphide"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "lead sulphate"
+   },
+   "answer_source": "official",
+   "solution": "**Go through the four, each with the test it belongs to.**\n\n| Compound | Colour | Where it is met |\n| --- | --- | --- |\n| Ammonium arseno­molybdate | **yellow** | confirms arsenate with ammonium molybdate and $\\mathrm{HNO_3}$ |\n| Lead iodide, $\\mathrm{PbI_2}$ | **bright yellow** | the golden-spangles test for $\\mathrm{Pb^{2+}}$ or $\\mathrm{I^-}$ |\n| Lead sulphate, $\\mathrm{PbSO_4}$ | **white** | confirms $\\mathrm{Pb^{2+}}$ with dilute $\\mathrm{H_2SO_4}$ |\n| Ammonium sulphide, $(\\mathrm{NH_4})_2\\mathrm{S}$ | **yellow** solution | the group IV reagent |\n\n**Answer: lead sulphate, option (3).**\n\n**The useful way to hold this.** Lead's colour is set by the **anion**, not by the lead:\n\n$$\\underbrace{\\mathrm{PbCl_2},\\ \\mathrm{PbSO_4},\\ \\mathrm{Pb(OH)_2}}_{\\text{white}}\\qquad \\underbrace{\\mathrm{PbI_2},\\ \\mathrm{PbCrO_4}}_{\\text{yellow}}\\qquad \\underbrace{\\mathrm{PbS}}_{\\text{black}}$$\n\nSo \"which lead salt is white\" reduces to \"which anion is itself colourless\" — chloride, sulphate and hydroxide are, while iodide and chromate carry colour through charge transfer, and sulphide carries it furthest of all.\n\n**On the molybdate reagent.** Ammonium molybdate gives a yellow precipitate with **phosphate** (ammonium phosphomolybdate) and with **arsenate** (the arsenomolybdate named here). Both are yellow, and the yellow is the point of the test — a white precipitate would signal nothing.\n\n**On ammonium sulphide.** Pure $(\\mathrm{NH_4})_2\\mathrm{S}$ is colourless, but the laboratory reagent is always yellow, because air oxidation builds up polysulphides in it. It is the reagent used, not the precipitate looked for, so it is the odd one out here in more ways than colour.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q90",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 90,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "coloured-vapours-with-concentrated-sulphuric-acid",
+   "format": "numerical",
+   "question": "Molar mass of the salt from $\\mathrm{NaBr}$, $\\mathrm{NaNO_3}$, $\\mathrm{KI}$ and $\\mathrm{CaF_2}$ which does not evolve coloured vapours on heating with concentrated $\\mathrm{H_2SO_4}$ is ______ g mol$^{-1}$.\n\n(Molar mass in g mol$^{-1}$ : Na : 23, N : 14, K : 39, O : 16, Br : 80, I : 127, F : 19, Ca : 40)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 78,
+    "text": "78"
+   },
+   "answer_source": "official",
+   "solution": "**What concentrated sulphuric acid does to a salt.** Two things, in order. First it is a strong, non-volatile acid, so it displaces the volatile acid from the salt. Then, if that acid is easy to oxidise, the same concentrated $\\mathrm{H_2SO_4}$ oxidises it and a **coloured** element or oxide comes off.\n\n**Take the four salts.**\n\n- **KI.** $\\mathrm{HI}$ is the most easily oxidised of the hydrogen halides, so almost none of it survives: $$2\\,\\mathrm{HI}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{I_2}+\\mathrm{SO_2}+2\\,\\mathrm{H_2O}.$$ **Violet** vapours of iodine.\n- **NaBr.** $\\mathrm{HBr}$ is oxidised too, though less completely: $$2\\,\\mathrm{HBr}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{Br_2}+\\mathrm{SO_2}+2\\,\\mathrm{H_2O}.$$ **Reddish-brown** vapours of bromine.\n- **$\\mathrm{NaNO_3}$.** The nitric acid released decomposes on heating: $$4\\,\\mathrm{HNO_3}\\ \\longrightarrow\\ 4\\,\\mathrm{NO_2}+\\mathrm{O_2}+2\\,\\mathrm{H_2O}.$$ **Brown** fumes of nitrogen dioxide.\n- **$\\mathrm{CaF_2}$.** Here the acid only displaces: $$\\mathrm{CaF_2}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{CaSO_4}+2\\,\\mathrm{HF}\\uparrow$$ and the story stops. $\\mathrm{HF}$ is **not** oxidised — fluorine is the hardest halogen to liberate, with by far the most positive oxidation potential to overcome — so the fumes are **colourless**.\n\n**So the salt is $\\mathrm{CaF_2}$.**\n\n$$M=40+2(19)=40+38=78\\ \\text{g mol}^{-1}.$$\n\n**Answer: 78**\n\n**The trap in the arithmetic.** The subscript matters: a *single* fluoride such as $\\mathrm{NaF}$ would give $23+19=42$, and taking $\\mathrm{CaF_2}$ as $40+19=59$ is the common slip. Calcium is divalent, so two fluorides, and 78 it is.\n\n**The pattern in one line.** Going up the halide series $\\mathrm{F^-}<\\mathrm{Cl^-}<\\mathrm{Br^-}<\\mathrm{I^-}$, reducing power increases, so concentrated $\\mathrm{H_2SO_4}$ oxidises more and more of the hydrogen halide. Fluoride and chloride give colourless fumes of $\\mathrm{HF}$ and $\\mathrm{HCl}$; bromide and iodide give coloured $\\mathrm{Br_2}$ and $\\mathrm{I_2}$. A fluoride in a list like this is almost always the answer being looked for — and separately, the $\\mathrm{HF}$ it gives is the gas that etches glass, which is the usual follow-up question.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q80",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 80,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "brown-ring-test",
+   "format": "single",
+   "question": "Which statement is **not** true with respect to nitrate ion test?",
+   "options": [
+    "A dark brown ring is formed at the junction of two solutions.",
+    "Ring is formed due to nitroferrous sulphate complex.",
+    "The brown complex is $[\\mathrm{Fe(H_2O)_5(NO)}]\\mathrm{SO_4}$.",
+    "Heating the nitrate salt with conc. $\\mathrm{H_2SO_4}$, light brown fumes are evolved."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "Ring is formed due to nitroferrous sulphate complex."
+   },
+   "answer_source": "official",
+   "solution": "**The test, step by step.** To a solution of the nitrate, freshly prepared $\\mathrm{FeSO_4}$ is added, and concentrated $\\mathrm{H_2SO_4}$ is then poured **slowly down the side of the tube** so that it forms a separate layer underneath. At the boundary the concentrated acid reduces nitrate to nitric oxide,\n\n$$\\mathrm{NO_3^-}+3\\,\\mathrm{Fe^{2+}}+4\\,\\mathrm{H^+}\\ \\longrightarrow\\ 3\\,\\mathrm{Fe^{3+}}+\\mathrm{NO}+2\\,\\mathrm{H_2O},$$\n\nand the $\\mathrm{NO}$ is picked up by the remaining $\\mathrm{Fe^{2+}}$:\n\n$$[\\mathrm{Fe(H_2O)_6}]^{2+}+\\mathrm{NO}\\ \\longrightarrow\\ [\\mathrm{Fe(H_2O)_5(NO)}]^{2+}+\\mathrm{H_2O}.$$\n\n**Now take the four statements one at a time.**\n\n- **(A) is true.** The brown colour appears exactly at the junction of the two layers, because that is the only place where both the concentrated acid and the iron(II) are present. Mixing the tube destroys the ring, which is why the acid is added down the side.\n- **(C) is true.** $[\\mathrm{Fe(H_2O)_5(NO)}]\\mathrm{SO_4}$ is the standard formula: five water ligands, one $\\mathrm{NO}$ ligand and a sulphate counter-ion.\n- **(D) is true.** A nitrate warmed with concentrated $\\mathrm{H_2SO_4}$ gives nitric acid, which decomposes to $\\mathrm{NO_2}$. The light brown fumes darken when copper turnings are added and the tube is heated further — this is the preliminary test done before the ring test.\n- **(B) is the false one.** The ligand in the ring is **nitrosyl, $\\mathrm{NO}$**, so the complex is the *nitroso*ferrous sulphate. \"Nitro\" names a different ligand entirely — $\\mathrm{NO_2^-}$ bonded through nitrogen — which is not what forms here. The name is also misleading about the metal: the $\\mathrm{NO}$ is best described as $\\mathrm{NO^+}$, which leaves the iron in the $+1$ state rather than the ferrous $+2$ the name claims.\n\n**Answer: statement B — option (2).**\n\n**Why B and C are not saying the same thing.** C gives the **formula** and is correct; B gives a **name** for that formula and gets the ligand wrong. A question can perfectly well pair a right formula with a wrong name for it, and this one does.\n\n**The magnetic footnote.** The brown complex has three unpaired electrons, giving $\\mu\\approx3.87$ BM — the value expected for $\\mathrm{Fe(I)}$, $d^7$, with $\\mathrm{NO^+}$ as the ligand. That measurement is the evidence behind the oxidation-state assignment, and it is the reason \"nitrosyl\" and not \"nitro\" is the right word.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q50",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 50,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.qualitative",
+   "chapter_name": "Qualitative Analysis & Salt Identification",
+   "subtopic": "che.qualitative.cation-and-anion-tests",
+   "pattern_id": "colour-change-identifies-the-reagent",
+   "format": "single",
+   "question": "On treating a compound with warm dil. $\\mathrm{H_2SO_4}$, gas X is evolved which turns $\\mathrm{K_2Cr_2O_7}$ paper acidified with dil. $\\mathrm{H_2SO_4}$ to a green compound Y. X and Y respectively are:",
+   "options": [
+    "X = $\\mathrm{SO_3}$, Y = $\\mathrm{Cr_2(SO_4)_3}$",
+    "X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2O_3}$",
+    "X = $\\mathrm{SO_3}$, Y = $\\mathrm{Cr_2O_3}$",
+    "X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2(SO_4)_3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2(SO_4)_3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Identify the gas X.** A salt that releases a gas with *warm dilute* sulphuric acid, and whose gas is a **reducing** agent, is a sulphite (or hydrogen sulphite):\n\n$$\\mathrm{Na_2SO_3}+\\mathrm{H_2SO_4}\\ \\longrightarrow\\ \\mathrm{Na_2SO_4}+\\mathrm{H_2O}+\\mathrm{SO_2}\\uparrow$$\n\nSo $X=\\mathrm{SO_2}$. **$\\mathrm{SO_3}$ can be ruled out on two separate grounds**: dilute acid displaces the weaker acid from its salt and cannot oxidise sulphur from $+4$ to $+6$; and $\\mathrm{SO_3}$ is already in sulphur's highest oxidation state, so it could not reduce anything, which is exactly what the paper test requires.\n\n**Read the colour change.** Dichromate paper is **orange**; the test turns it **green**. Orange to green is the signature of\n\n$$\\mathrm{Cr^{+6}}\\ (\\mathrm{Cr_2O_7^{2-}},\\ \\text{orange})\\ \\longrightarrow\\ \\mathrm{Cr^{+3}}\\ (\\text{green}),$$\n\nso the dichromate has been **reduced**, confirming that X is a reducing gas. Sulphur goes the other way, from $+4$ in $\\mathrm{SO_2}$ to $+6$ in sulphate:\n\n$$\\mathrm{Cr_2O_7^{2-}}+3\\,\\mathrm{SO_2}+2\\,\\mathrm{H^+}\\ \\longrightarrow\\ 2\\,\\mathrm{Cr^{3+}}+3\\,\\mathrm{SO_4^{2-}}+\\mathrm{H_2O}$$\n\n**Identify Y from the medium.** The paper is acidified with **dilute $\\mathrm{H_2SO_4}$**, so the only anion available to pair with $\\mathrm{Cr^{3+}}$ is sulphate. The green compound is chromium(III) sulphate:\n\n$$\\mathrm{K_2Cr_2O_7}+\\mathrm{H_2SO_4}+3\\,\\mathrm{SO_2}\\ \\longrightarrow\\ \\mathrm{Cr_2(SO_4)_3}+\\mathrm{K_2SO_4}+\\mathrm{H_2O}$$\n\n**Answer: X = $\\mathrm{SO_2}$, Y = $\\mathrm{Cr_2(SO_4)_3}$ — option (4).**\n\n**Why Y is not $\\mathrm{Cr_2O_3}$.** Chromium(III) oxide is indeed green, which is what makes it a tempting distractor. But it is an insoluble oxide made by heating — from ammonium dichromate, or by reducing the dichromate at high temperature. In a wet, acidic medium the $\\mathrm{Cr^{3+}}$ produced stays in solution as the hydrated ion and is isolated as the sulphate; an oxide would simply dissolve in the acid present.\n\n**The general reading.** Treat a colour as a report on an **oxidation state**. Orange or yellow $\\to$ green means dichromate or chromate has become $\\mathrm{Cr^{3+}}$; purple fading to colourless would mean permanganate has become $\\mathrm{Mn^{2+}}$. Then let the acid in the medium decide which salt of that ion the question wants named.",
    "svg": null,
    "status": "published",
    "notes": ""

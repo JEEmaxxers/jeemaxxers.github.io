@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 916,
+   "count": 920,
    "years": [
     2026,
     2025,
@@ -2300,7 +2300,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 288,
+     "count": 292,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3255,6 +3255,53 @@
          ]
         },
         {
+         "id": "che.qualitative",
+         "slug": "qualitative",
+         "fullSlug": "che-qualitative",
+         "name": "Qualitative Analysis & Salt Identification",
+         "count": 8,
+         "subtopics": [
+          {
+           "id": "che.qualitative.cation-and-anion-tests",
+           "slug": "cation-and-anion-tests",
+           "name": "Identifying cations and anions by their tests",
+           "count": 8,
+           "patterns": [
+            {
+             "id": "salt-identified-from-a-chain-of-tests",
+             "name": "Identifying a salt from a chain of tests",
+             "count": 1
+            },
+            {
+             "id": "group-reagent-decides-the-cation",
+             "name": "Which cation the group reagent precipitates",
+             "count": 1
+            },
+            {
+             "id": "colour-change-identifies-the-reagent",
+             "name": "Identifying a reagent from the colour it turns",
+             "count": 2
+            },
+            {
+             "id": "brown-ring-test",
+             "name": "The brown ring test",
+             "count": 2
+            },
+            {
+             "id": "colours-of-common-precipitates-and-salts",
+             "name": "Colours of the common precipitates and salts",
+             "count": 1
+            },
+            {
+             "id": "coloured-vapours-with-concentrated-sulphuric-acid",
+             "name": "Which halide or nitrate gives coloured vapours with concentrated sulphuric acid",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.coordination",
          "slug": "coordination",
          "fullSlug": "che-coordination",
@@ -3422,43 +3469,6 @@
             {
              "id": "locating-an-element-from-ion-particle-counts",
              "name": "Locating an element from the particle counts of its ion",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.qualitative",
-         "slug": "qualitative",
-         "fullSlug": "che-qualitative",
-         "name": "Qualitative Analysis & Salt Identification",
-         "count": 4,
-         "subtopics": [
-          {
-           "id": "che.qualitative.cation-and-anion-tests",
-           "slug": "cation-and-anion-tests",
-           "name": "Identifying cations and anions by their tests",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "salt-identified-from-a-chain-of-tests",
-             "name": "Identifying a salt from a chain of tests",
-             "count": 1
-            },
-            {
-             "id": "group-reagent-decides-the-cation",
-             "name": "Which cation the group reagent precipitates",
-             "count": 1
-            },
-            {
-             "id": "colour-change-identifies-the-reagent",
-             "name": "Identifying a reagent from the colour it turns",
-             "count": 1
-            },
-            {
-             "id": "brown-ring-test",
-             "name": "The brown ring test",
              "count": 1
             }
            ]
@@ -6282,10 +6292,10 @@
   }
  },
  "totals": {
-  "published": 916,
+  "published": 920,
   "held": 22,
-  "notTranscribed": 82,
+  "notTranscribed": 78,
   "subtopics": 250,
-  "patterns": 717
+  "patterns": 719
  }
 }
