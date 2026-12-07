@@ -1263,6 +1263,16 @@
    "id": "sum-of-two-coefficients-vanishing",
    "name": "Two coefficients that cancel",
    "approach_note": "Find the two values of $r$ from the two exponent conditions; because the exponents differ by one step of the general term, the $r$ values differ by one and the signs $(-1)^r$ are opposite. The sum then vanishes when the two binomial coefficients are **equal**, which by symmetry means their lower indices add to $n$."
+  },
+  {
+   "id": "simplify-the-product-before-expanding",
+   "name": "Simplify the product before expanding",
+   "approach_note": "Look at the bracket before reaching for $T_{r+1}$. Sums like $1 + \\frac{3}{x} + \\frac{3}{x^2} + \\frac{1}{x^3}$ are perfect cubes in disguise, and the factors in front usually cancel against them, so a frightening product can collapse to a single power of $(1+x)$ times a power of $x$. Once it is in the form $x^{-k}(1 \\pm x)(1+x)^n$, the coefficient of $x^m$ is read off as a difference of two binomial coefficients, and coefficients of *negative* powers come out of the same formula with no extra work."
+  },
+  {
+   "id": "counting-integral-terms",
+   "name": "Counting the integral terms",
+   "approach_note": "Write the general term with both fractional exponents showing, then demand that each one be a whole number. Each condition is a congruence on $r$; solve the stricter one first and check whether it already forces the other (it usually does). What is left is an arithmetic progression of admissible $r$ inside $0 \\le r \\le n$, and the count is $\\frac{\\text{last} - \\text{first}}{\\text{step}} + 1$ — the $+1$ for the $r = 0$ term being the step most often dropped."
   }
  ],
  "mat.binomial.identities-and-sums-of-coefficients": [
@@ -1290,6 +1300,18 @@
    "id": "re-expanding-around-a-different-base",
    "name": "Re-expanding around a different base",
    "approach_note": "When an expansion is demanded in powers of $x$ **and** $(1-x)$, factorise so the second base appears: here $1-x^3=(1-x)(1+x+x^2)$ and $1+x+x^2=(1-x)^2+3x$. Expanding the second bracket by the binomial theorem then reads the coefficients straight off."
+  },
+  {
+   "id": "sums-weighted-by-k-and-by-a-constant",
+   "name": "A sum weighted by a linear function of k",
+   "approach_note": "Split a weight like $(n-k)$ into its constant and its $k$ part and handle each with a standard sum: $\\sum \\binom{n}{k} = 2^n$ and $\\sum k\\binom{n}{k} = n\\,2^{n-1}$. Mind the limits — a sum that stops one short of $n$ needs the missing term subtracted from each standard total, which is where most of these go wrong. When the answer has to be matched to a form such as $n \\cdot 2^m$ with $n$ odd, finish by pulling every factor of 2 out of the coefficient."
+  }
+ ],
+ "mat.binomial.remainders-and-divisibility": [
+  {
+   "id": "write-the-base-near-a-multiple",
+   "name": "Write the base next to a multiple of the divisor",
+   "approach_note": "Rewrite the base as $(m \\pm a)$ where $m$ is a multiple of the modulus and $a$ is tiny, then expand. Every term carrying $m^2$ or a higher power is divisible by the modulus (and by $100$ when $m = 20$ or $10$), so only the last one or two terms survive and the whole expansion collapses to something you can evaluate by hand. The same trick in congruence language is to replace the base by its least residue — often choosing the *negative* residue, so that $5 \\equiv -2 \\pmod 7$ turns an awkward power into a sign — and then use the short cycle of that residue."
   }
  ],
  "mat.circles.chords-and-points": [

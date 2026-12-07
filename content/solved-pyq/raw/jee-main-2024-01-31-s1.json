@@ -734,11 +734,11 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.general-term-and-coefficients",
+   "pattern_id": "simplify-the-product-before-expanding",
    "format": "numerical",
-   "question": "",
+   "question": "In the expansion of $(1+x)(1-x^2)\\left(1 + \\dfrac{3}{x} + \\dfrac{3}{x^2} + \\dfrac{1}{x^3}\\right)^{5}$, $x \\neq 0$, the sum of the coefficients of $x^{3}$ and $x^{-13}$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -746,10 +746,10 @@
     "text": "118"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Recognise the cube.** The long bracket is a binomial cube in $\\tfrac1x$:\n\n$$1 + \\frac{3}{x} + \\frac{3}{x^2} + \\frac{1}{x^3} = \\left(1 + \\frac{1}{x}\\right)^{3}.$$\n\nSo its fifth power is\n\n$$\\left(1 + \\frac{1}{x}\\right)^{15} = \\left(\\frac{x+1}{x}\\right)^{15} = \\frac{(1+x)^{15}}{x^{15}}.$$\n\n**Collapse the whole product.** With $1 - x^2 = (1-x)(1+x)$,\n\n$$(1+x)(1-x^2)\\cdot\\frac{(1+x)^{15}}{x^{15}} = (1+x)(1-x)(1+x)\\cdot\\frac{(1+x)^{15}}{x^{15}} = \\frac{(1-x)(1+x)^{17}}{x^{15}}.$$\n\nWhat looked like a 20-term mess is one binomial expansion shifted by $x^{-15}$.\n\n**Read off a coefficient.** The coefficient of $x^{n}$ in the whole expression is the coefficient of $x^{\\,n+15}$ in $(1-x)(1+x)^{17}$, and\n\n$$[x^{j}]\\,(1-x)(1+x)^{17} = \\binom{17}{j} - \\binom{17}{j-1}.$$\n\n**Coefficient of $x^{3}$** — take $j = 18$:\n\n$$\\binom{17}{18} - \\binom{17}{17} = 0 - 1 = -1.$$\n\n(The first term is zero because $(1+x)^{17}$ stops at $x^{17}$.)\n\n**Coefficient of $x^{-13}$** — take $j = 2$:\n\n$$\\binom{17}{2} - \\binom{17}{1} = 136 - 17 = 119.$$\n\n**Add them.**\n\n$$-1 + 119 = 118.$$\n\n**Answer: 118**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q25",

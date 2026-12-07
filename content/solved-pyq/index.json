@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 780,
+   "count": 786,
    "years": [
     2026,
     2025,
@@ -3777,7 +3777,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 276,
+     "count": 282,
      "units": [
       {
        "name": "Algebra",
@@ -3908,6 +3908,104 @@
             {
              "id": "columns-from-basis-vectors",
              "name": "Read columns off Ae and rows off A-transpose e",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.binomial",
+         "slug": "binomial",
+         "fullSlug": "mat-binomial",
+         "name": "Binomial Theorem",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "mat.binomial.general-term-and-coefficients",
+           "slug": "general-term-and-coefficients",
+           "name": "General term and particular coefficients",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "term-independent-of-x",
+             "name": "Term independent of x",
+             "count": 2
+            },
+            {
+             "id": "coefficient-of-a-given-power",
+             "name": "Coefficient of a given power of x",
+             "count": 1
+            },
+            {
+             "id": "coefficients-of-middle-terms",
+             "name": "Coefficients of middle terms",
+             "count": 1
+            },
+            {
+             "id": "sum-of-two-coefficients-vanishing",
+             "name": "Two coefficients that cancel",
+             "count": 1
+            },
+            {
+             "id": "simplify-the-product-before-expanding",
+             "name": "Simplify the product before expanding",
+             "count": 1
+            },
+            {
+             "id": "counting-integral-terms",
+             "name": "Counting the integral terms",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.binomial.identities-and-sums-of-coefficients",
+           "slug": "identities-and-sums-of-coefficients",
+           "name": "Binomial identities and sums of coefficients",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "ratio-identity-between-consecutive-binomials",
+             "name": "Ratio identity between consecutive binomial coefficients",
+             "count": 1
+            },
+            {
+             "id": "pascal-telescoping-of-a-weighted-sum",
+             "name": "Pascal telescoping of a weighted sum",
+             "count": 1
+            },
+            {
+             "id": "hockey-stick-sum-of-coefficients",
+             "name": "Summing a column of binomial coefficients",
+             "count": 1
+            },
+            {
+             "id": "dividing-a-binomial-coefficient-by-r-plus-one",
+             "name": "Sums with a 1/(r+1) weight",
+             "count": 1
+            },
+            {
+             "id": "re-expanding-around-a-different-base",
+             "name": "Re-expanding around a different base",
+             "count": 1
+            },
+            {
+             "id": "sums-weighted-by-k-and-by-a-constant",
+             "name": "A sum weighted by a linear function of k",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.binomial.remainders-and-divisibility",
+           "slug": "remainders-and-divisibility",
+           "name": "Remainders and last digits from a binomial expansion",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "write-the-base-near-a-multiple",
+             "name": "Write the base next to a multiple of the divisor",
              "count": 2
             }
            ]
@@ -4341,76 +4439,6 @@
             {
              "id": "triangles-and-diagonals-from-vertices",
              "name": "Triangles and diagonals from the vertices",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.binomial",
-         "slug": "binomial",
-         "fullSlug": "mat-binomial",
-         "name": "Binomial Theorem",
-         "count": 9,
-         "subtopics": [
-          {
-           "id": "mat.binomial.identities-and-sums-of-coefficients",
-           "slug": "identities-and-sums-of-coefficients",
-           "name": "Binomial identities and sums of coefficients",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "ratio-identity-between-consecutive-binomials",
-             "name": "Ratio identity between consecutive binomial coefficients",
-             "count": 1
-            },
-            {
-             "id": "pascal-telescoping-of-a-weighted-sum",
-             "name": "Pascal telescoping of a weighted sum",
-             "count": 1
-            },
-            {
-             "id": "hockey-stick-sum-of-coefficients",
-             "name": "Summing a column of binomial coefficients",
-             "count": 1
-            },
-            {
-             "id": "dividing-a-binomial-coefficient-by-r-plus-one",
-             "name": "Sums with a 1/(r+1) weight",
-             "count": 1
-            },
-            {
-             "id": "re-expanding-around-a-different-base",
-             "name": "Re-expanding around a different base",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.binomial.general-term-and-coefficients",
-           "slug": "general-term-and-coefficients",
-           "name": "General term and particular coefficients",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "term-independent-of-x",
-             "name": "Term independent of x",
-             "count": 1
-            },
-            {
-             "id": "coefficient-of-a-given-power",
-             "name": "Coefficient of a given power of x",
-             "count": 1
-            },
-            {
-             "id": "coefficients-of-middle-terms",
-             "name": "Coefficients of middle terms",
-             "count": 1
-            },
-            {
-             "id": "sum-of-two-coefficients-vanishing",
-             "name": "Two coefficients that cancel",
              "count": 1
             }
            ]
@@ -5526,10 +5554,10 @@
   }
  },
  "totals": {
-  "published": 780,
+  "published": 786,
   "held": 13,
-  "notTranscribed": 227,
-  "subtopics": 227,
-  "patterns": 596
+  "notTranscribed": 221,
+  "subtopics": 228,
+  "patterns": 600
  }
 }

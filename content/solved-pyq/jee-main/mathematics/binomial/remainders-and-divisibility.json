@@ -1,0 +1,95 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.binomial",
+ "chapterSlug": "binomial",
+ "chapterFullSlug": "mat-binomial",
+ "chapterName": "Binomial Theorem",
+ "unit": "Algebra",
+ "subtopic": "mat.binomial.remainders-and-divisibility",
+ "subtopicSlug": "remainders-and-divisibility",
+ "subtopicName": "Remainders and last digits from a binomial expansion",
+ "patterns": [
+  {
+   "id": "write-the-base-near-a-multiple",
+   "name": "Write the base next to a multiple of the divisor",
+   "approach_note": "Rewrite the base as $(m \\pm a)$ where $m$ is a multiple of the modulus and $a$ is tiny, then expand. Every term carrying $m^2$ or a higher power is divisible by the modulus (and by $100$ when $m = 20$ or $10$), so only the last one or two terms survive and the whole expansion collapses to something you can evaluate by hand. The same trick in congruence language is to replace the base by its least residue — often choosing the *negative* residue, so that $5 \\equiv -2 \\pmod 7$ turns an awkward power into a sign — and then use the short cycle of that residue.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2025,
+  2022
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q22",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 22,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.remainders-and-divisibility",
+   "pattern_id": "write-the-base-near-a-multiple",
+   "format": "numerical",
+   "question": "The product of the last two digits of $(1919)^{1919}$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 63,
+    "text": "63"
+   },
+   "answer_source": "official",
+   "solution": "**The last two digits mean the value modulo 100.** Only the last two digits of the base can matter, so\n\n$$1919 \\equiv 19 \\pmod{100} \\quad\\Longrightarrow\\quad (1919)^{1919} \\equiv 19^{1919} \\pmod{100}.$$\n\n**Put the base next to a round number.** Write $19 = 20 - 1$ and expand:\n\n$$19^{1919} = (20-1)^{1919} = \\sum_{k=0}^{1919}\\binom{1919}{k}\\,20^{k}\\,(-1)^{1919-k}.$$\n\nEvery term with $k \\ge 2$ carries a factor $20^2 = 400$, which is divisible by 100, so modulo 100 only the last two terms survive:\n\n$$19^{1919} \\equiv \\binom{1919}{1}\\cdot 20 \\cdot (-1)^{1918} + \\binom{1919}{0}\\cdot(-1)^{1919} \\pmod{100}$$\n\n$$\\equiv 1919 \\times 20 - 1 = 38380 - 1 = 38379 \\equiv 79 \\pmod{100}.$$\n\n**Check it another way.** Powers of 19 modulo 100 close up quickly: $19^2 \\equiv 61$, $19^4 \\equiv 61^2 = 3721 \\equiv 21$, and $19^5 \\equiv 21 \\times 19 = 399 \\equiv -1$. Hence $19^{10} \\equiv 1$, and since $1919 \\equiv 9 \\pmod{10}$,\n\n$$19^{1919} \\equiv 19^{9} = 19^{5}\\cdot 19^{4} \\equiv (-1)(21) = -21 \\equiv 79 \\pmod{100}.$$\n\n**Finish.** The last two digits are 7 and 9, so their product is\n\n$$7 \\times 9 = 63.$$\n\n**Answer: 63**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q05",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.binomial",
+   "chapter_name": "Binomial Theorem",
+   "subtopic": "mat.binomial.remainders-and-divisibility",
+   "pattern_id": "write-the-base-near-a-multiple",
+   "format": "single",
+   "question": "The remainder when $(2021)^{2023}$ is divided by 7 is:",
+   "options": [
+    "1",
+    "2",
+    "5",
+    "6"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Replace the base by a small residue.** Divide once:\n\n$$2021 = 7 \\times 288 + 5 \\quad\\Longrightarrow\\quad 2021 \\equiv 5 \\equiv -2 \\pmod 7.$$\n\nTaking the *negative* residue is the whole trick: a power of 2 is far easier to handle than a power of 5.\n\n$$(2021)^{2023} \\equiv (-2)^{2023} = -\\,2^{2023} \\pmod 7,$$\n\nsince 2023 is odd.\n\n**Use the short cycle of 2 modulo 7.** Because $2^3 = 8 \\equiv 1 \\pmod 7$, powers of 2 repeat every three steps. Write\n\n$$2023 = 3 \\times 674 + 1 \\quad\\Longrightarrow\\quad 2^{2023} = \\left(2^{3}\\right)^{674}\\cdot 2 \\equiv 1^{674}\\cdot 2 = 2 \\pmod 7.$$\n\n**Finish.**\n\n$$(2021)^{2023} \\equiv -2 \\equiv 5 \\pmod 7.$$\n\nA remainder must be taken in $\\{0,1,\\ldots,6\\}$, so the $-2$ has to be shifted up by 7 — forgetting that last step, and answering 2, is the trap here.\n\n**Answer: 5**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

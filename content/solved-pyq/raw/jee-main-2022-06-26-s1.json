@@ -153,22 +153,27 @@
    "unit": "Algebra",
    "chapter": "mat.binomial",
    "chapter_name": "Binomial Theorem",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.binomial.remainders-and-divisibility",
+   "pattern_id": "write-the-base-near-a-multiple",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The remainder when $(2021)^{2023}$ is divided by 7 is:",
+   "options": [
+    "1",
+    "2",
+    "5",
+    "6"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Replace the base by a small residue.** Divide once:\n\n$$2021 = 7 \\times 288 + 5 \\quad\\Longrightarrow\\quad 2021 \\equiv 5 \\equiv -2 \\pmod 7.$$\n\nTaking the *negative* residue is the whole trick: a power of 2 is far easier to handle than a power of 5.\n\n$$(2021)^{2023} \\equiv (-2)^{2023} = -\\,2^{2023} \\pmod 7,$$\n\nsince 2023 is odd.\n\n**Use the short cycle of 2 modulo 7.** Because $2^3 = 8 \\equiv 1 \\pmod 7$, powers of 2 repeat every three steps. Write\n\n$$2023 = 3 \\times 674 + 1 \\quad\\Longrightarrow\\quad 2^{2023} = \\left(2^{3}\\right)^{674}\\cdot 2 \\equiv 1^{674}\\cdot 2 = 2 \\pmod 7.$$\n\n**Finish.**\n\n$$(2021)^{2023} \\equiv -2 \\equiv 5 \\pmod 7.$$\n\nA remainder must be taken in $\\{0,1,\\ldots,6\\}$, so the $-2$ has to be shifted up by 7 — forgetting that last step, and answering 2, is the trap here.\n\n**Answer: 5**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q06",
