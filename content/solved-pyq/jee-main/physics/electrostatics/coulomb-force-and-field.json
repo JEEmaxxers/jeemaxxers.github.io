@@ -24,15 +24,29 @@
    "name": "Field at the centre of a charged arc or ring",
    "approach_note": "Split the arc into elements $dq=\\lambda R\\,d\\theta$, each giving $dE=\\dfrac{k\\,dq}{R^2}$ at the centre. The components along the axis of symmetry add and the perpendicular ones cancel, so you only ever integrate $\\cos\\theta$ over the arc. For a half ring this gives the standard result $E=\\dfrac{2k\\lambda}{R}$.",
    "count": 1
+  },
+  {
+   "id": "field-of-a-finite-rod-on-its-bisector",
+   "name": "Field of a finite rod on its perpendicular bisector",
+   "approach_note": "On the bisector the components along the rod cancel in pairs, so only the perpendicular component survives and $E = \\dfrac{\\lambda}{4\\pi\\varepsilon_0 a}\\,(2\\sin\\theta)$, where $\\theta$ is the half-angle the rod subtends at the point. With $\\lambda = Q/L$ and $\\sin\\theta = \\dfrac{L/2}{\\sqrt{a^2 + L^2/4}}$ this becomes $E = \\dfrac{Q}{4\\pi\\varepsilon_0\\,a\\sqrt{a^2+L^2/4}}$ — one formula that covers every question of this shape.",
+   "count": 1
+  },
+  {
+   "id": "null-point-between-two-charges",
+   "name": "Where the field of two charges cancels",
+   "approach_note": "Set the magnitudes equal, $\\dfrac{kq_1}{x^2} = \\dfrac{kq_2}{(r-x)^2}$, and take square roots rather than expanding: $\\dfrac{r-x}{x} = \\sqrt{q_2/q_1}$ gives $x$ in one line. For two **like** charges the null point lies between them; for unlike charges it lies outside, beyond the smaller one.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-06-s1-q38",
@@ -97,6 +111,72 @@
    "answer_source": "official",
    "solution": "**Separation vector, pointing from $q_1$ towards $q_2$.**\n\n$$\\vec r=(\\hat i+\\hat j+\\hat k)-(2\\hat i+3\\hat j+3\\hat k)=-\\hat i-2\\hat j-2\\hat k,$$\n\n$$r=\\sqrt{1+4+4}=3,\\qquad \\hat r=\\frac{-\\hat i-2\\hat j-2\\hat k}{3}.$$\n\n**Apply Coulomb's law with signs kept in.**\n\n$$\\vec F_{2}=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r^{2}}\\,\\hat r.$$\n\nThe scalar part:\n\n$$\\frac{9\\times10^{9}\\times(3\\times10^{-6})\\times(-4\\times10^{-6})}{3^{2}}=\\frac{-108\\times10^{-3}}{9}=-12\\times10^{-3}.$$\n\n**Multiply by the unit vector.**\n\n$$\\vec F_2=-12\\times10^{-3}\\cdot\\frac{-\\hat i-2\\hat j-2\\hat k}{3}=-4\\times10^{-3}(-\\hat i-2\\hat j-2\\hat k),$$\n\n$$\\vec F_2=(4\\hat i+8\\hat j+8\\hat k)\\times10^{-3}\\ \\mathrm N.$$\n\nThe sign works out as it should: the charges are opposite, so $q_2$ is pulled **towards** $q_1$, i.e. along $+\\hat r$ reversed — back up the vector from $q_1$ to $q_2$.",
    "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q40",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "null-point-between-two-charges",
+   "format": "single",
+   "question": "Two charges $q$ and $3q$ are separated by a distance '$r$' in air. At a distance $x$ from charge $q$, the resultant electric field is zero. The value of $x$ is :",
+   "options": [
+    "$r\\left(1+\\sqrt{3}\\right)$",
+    "$\\dfrac{\\left(1+\\sqrt{3}\\right)}{r}$",
+    "$\\dfrac{r}{\\left(1+\\sqrt{3}\\right)}$",
+    "$\\dfrac{r}{3\\left(1+\\sqrt{3}\\right)}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{r}{\\left(1+\\sqrt{3}\\right)}$"
+   },
+   "answer_source": "official",
+   "solution": "**Where can the null point be?**\n\nBoth charges have the same sign, so their fields point in opposite directions only at points **between** them. Outside the pair both fields point the same way and can never cancel. So $0 < x < r$, with the point a distance $x$ from $q$ and $r-x$ from $3q$.\n\n**Set the magnitudes equal.**\n\n$$\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^{2}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{3q}{(r-x)^{2}} \\quad\\Longrightarrow\\quad (r-x)^{2} = 3x^{2}.$$\n\n**Take the square root rather than expanding.**\n\nSince both $x$ and $r-x$ are positive,\n\n$$r - x = \\sqrt{3}\\,x \\quad\\Longrightarrow\\quad r = x\\left(1 + \\sqrt{3}\\right) \\quad\\Longrightarrow\\quad x = \\frac{r}{1+\\sqrt{3}}.$$\n\nSo the answer is option (3).\n\n**Sanity check.** $\\dfrac{r}{1+\\sqrt3} \\approx 0.37\\,r$, so the null point sits closer to the **smaller** charge $q$ — as it must, since you have to be nearer to the weaker charge for its field to match the stronger one. Option (1) is larger than $r$ and so lies outside the pair, where no null point exists; option (2) does not even have the units of length.\n\n*A general form worth remembering:* for two like charges $q_1$ and $q_2$ a distance $r$ apart, the null point is at $x = \\dfrac{r}{1 + \\sqrt{q_2/q_1}}$ from $q_1$.",
+   "svg": null,
+   "status": "published",
+   "notes": "In the source crop the text of option (3) is printed flush with the left margin instead of beside its label; it is the expression shown here."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q12",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 12,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "field-of-a-finite-rod-on-its-bisector",
+   "format": "single",
+   "question": "Find the electric field at point P (as shown in figure) on the perpendicular bisector of a uniformly charged thin wire of length L carrying a charge Q. The distance of the point P from the centre of the rod is $a = \\dfrac{\\sqrt{3}}{2}L$.",
+   "options": [
+    "$\\dfrac{Q}{3\\pi\\varepsilon_0 L^2}$",
+    "$\\dfrac{Q}{4\\pi\\varepsilon_0 L^2}$",
+    "$\\dfrac{\\sqrt{3}\\,Q}{4\\pi\\varepsilon_0 L^2}$",
+    "$\\dfrac{Q}{2\\sqrt{3}\\,\\pi\\varepsilon_0 L^2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$\\dfrac{Q}{2\\sqrt{3}\\,\\pi\\varepsilon_0 L^2}$"
+   },
+   "answer_source": "official",
+   "solution": "**The standard result for a finite rod.**\n\nOn the perpendicular bisector the components of $d\\vec{E}$ along the rod cancel between symmetric pairs of elements, so only the component along $OP$ survives. Integrating gives\n\n$$E = \\frac{\\lambda}{4\\pi\\varepsilon_0 a}\\,\\big(2\\sin\\theta\\big),$$\n\nwhere $\\theta$ is the half-angle the rod subtends at $P$, so that\n\n$$\\sin\\theta = \\frac{L/2}{\\sqrt{a^2 + L^2/4}}.$$\n\nWith $\\lambda = Q/L$ this tidies to\n\n$$E = \\frac{Q}{4\\pi\\varepsilon_0\\,a\\,\\sqrt{a^2 + \\dfrac{L^2}{4}}}.$$\n\n**Put in $a = \\dfrac{\\sqrt3}{2}L$.**\n\n$$a^2 = \\frac{3L^2}{4}, \\qquad a^2 + \\frac{L^2}{4} = \\frac{3L^2}{4} + \\frac{L^2}{4} = L^2,$$\n\nso the square root is simply $L$ — which is the reason for that particular distance.\n\n$$E = \\frac{Q}{4\\pi\\varepsilon_0 \\cdot \\dfrac{\\sqrt3}{2}L \\cdot L} = \\frac{2Q}{4\\sqrt3\\,\\pi\\varepsilon_0 L^2} = \\frac{Q}{2\\sqrt3\\,\\pi\\varepsilon_0 L^2}.$$\n\nSo the answer is option (4).\n\n**Check the two limits of the formula.** For $a \\gg L$ the square root tends to $a$ and $E \\to \\dfrac{Q}{4\\pi\\varepsilon_0 a^2}$, the point-charge field. For $a \\ll L$ it tends to $\\dfrac{\\lambda}{2\\pi\\varepsilon_0 a}$, the infinite-line field. Any candidate formula that fails either limit is wrong.\n\n*The near miss:* option (2) is what you get by treating the rod as a point charge at $O$ and then writing $a^2 = L^2$ instead of $\\frac34 L^2$. The geometry here is deliberately chosen so that several wrong routes land on clean-looking answers.",
+   "svg": "<svg viewBox=\"0 0 300 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 90 40 L 90 180\"/><circle cx=\"90\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"210\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><path d=\"M 55 110 L 55 40\"/><path d=\"M 55 40 L 58.6 47 L 51.4 47 Z\" fill=\"currentColor\"/><path d=\"M 55 110 L 55 180\"/><path d=\"M 55 180 L 51.4 173 L 58.6 173 Z\" fill=\"currentColor\"/><path d=\"M 150 86 L 97 86\"/><path d=\"M 97 86 L 104 82.4 L 104 89.6 Z\" fill=\"currentColor\"/><path d=\"M 150 86 L 208 86\"/><path d=\"M 208 86 L 201 89.6 L 201 82.4 Z\" fill=\"currentColor\"/><path d=\"M 90 110 L 208 110\" stroke-dasharray=\"4 3\"/><text x=\"42\" y=\"110\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">L</text><text x=\"98\" y=\"122\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"210\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"150\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">a</text><text x=\"219\" y=\"80\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"98\" y=\"188\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text></svg>",
    "status": "published",
    "notes": ""
   }

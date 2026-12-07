@@ -1208,22 +1208,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "null-point-between-two-charges",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Two charges $q$ and $3q$ are separated by a distance '$r$' in air. At a distance $x$ from charge $q$, the resultant electric field is zero. The value of $x$ is :",
+   "options": [
+    "$r\\left(1+\\sqrt{3}\\right)$",
+    "$\\dfrac{\\left(1+\\sqrt{3}\\right)}{r}$",
+    "$\\dfrac{r}{\\left(1+\\sqrt{3}\\right)}$",
+    "$\\dfrac{r}{3\\left(1+\\sqrt{3}\\right)}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{r}{\\left(1+\\sqrt{3}\\right)}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Where can the null point be?**\n\nBoth charges have the same sign, so their fields point in opposite directions only at points **between** them. Outside the pair both fields point the same way and can never cancel. So $0 < x < r$, with the point a distance $x$ from $q$ and $r-x$ from $3q$.\n\n**Set the magnitudes equal.**\n\n$$\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^{2}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{3q}{(r-x)^{2}} \\quad\\Longrightarrow\\quad (r-x)^{2} = 3x^{2}.$$\n\n**Take the square root rather than expanding.**\n\nSince both $x$ and $r-x$ are positive,\n\n$$r - x = \\sqrt{3}\\,x \\quad\\Longrightarrow\\quad r = x\\left(1 + \\sqrt{3}\\right) \\quad\\Longrightarrow\\quad x = \\frac{r}{1+\\sqrt{3}}.$$\n\nSo the answer is option (3).\n\n**Sanity check.** $\\dfrac{r}{1+\\sqrt3} \\approx 0.37\\,r$, so the null point sits closer to the **smaller** charge $q$ — as it must, since you have to be nearer to the weaker charge for its field to match the stronger one. Option (1) is larger than $r$ and so lies outside the pair, where no null point exists; option (2) does not even have the units of length.\n\n*A general form worth remembering:* for two like charges $q_1$ and $q_2$ a distance $r$ apart, the null point is at $x = \\dfrac{r}{1 + \\sqrt{q_2/q_1}}$ from $q_1$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "In the source crop the text of option (3) is printed flush with the left margin instead of beside its label; it is the expression shown here."
   },
   {
    "id": "jee-main-2024-01-31-s1-q41",

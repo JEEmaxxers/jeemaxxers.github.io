@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 759,
+   "count": 764,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 236,
+     "count": 241,
      "units": [
       {
        "name": "General & Mechanics",
@@ -939,6 +939,112 @@
        "name": "Electricity & Magnetism",
        "chapters": [
         {
+         "id": "phy.electrostatics",
+         "slug": "electrostatics",
+         "fullSlug": "phy-electrostatics",
+         "name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "phy.electrostatics.gauss-law-and-conductors",
+           "slug": "gauss-law-and-conductors",
+           "name": "Gauss's law and conductors",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "flux-from-enclosed-charge",
+             "name": "Flux through a closed surface from the charge it encloses",
+             "count": 1
+            },
+            {
+             "id": "two-conductors-joined-by-a-wire",
+             "name": "Two charged conductors joined by a wire",
+             "count": 2
+            },
+            {
+             "id": "assertion-reason-on-conductors",
+             "name": "Assertion-Reason on conductors and fields",
+             "count": 2
+            },
+            {
+             "id": "charge-density-and-curvature",
+             "name": "Surface charge density follows the curvature",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.electrostatics.coulomb-force-and-field",
+           "slug": "coulomb-force-and-field",
+           "name": "Coulomb force and electric field",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "coulomb-force-in-vector-form",
+             "name": "Coulomb force between two point charges in vector form",
+             "count": 1
+            },
+            {
+             "id": "field-of-a-charged-arc-at-its-centre",
+             "name": "Field at the centre of a charged arc or ring",
+             "count": 1
+            },
+            {
+             "id": "field-of-a-finite-rod-on-its-bisector",
+             "name": "Field of a finite rod on its perpendicular bisector",
+             "count": 1
+            },
+            {
+             "id": "null-point-between-two-charges",
+             "name": "Where the field of two charges cancels",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.electrostatics.potential-energy-and-work",
+           "slug": "potential-energy-and-work",
+           "name": "Potential, energy and work",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "field-from-a-potential-function",
+             "name": "Getting the field from a potential function",
+             "count": 1
+            },
+            {
+             "id": "work-done-in-a-non-uniform-field",
+             "name": "Work done moving a charge through a non-uniform field",
+             "count": 1
+            },
+            {
+             "id": "charged-drop-balanced-between-plates",
+             "name": "Charged drop held up between parallel plates",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.electrostatics.electric-dipole",
+           "slug": "electric-dipole",
+           "name": "Electric dipole",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "resultant-field-of-two-dipoles",
+             "name": "Resultant field of two perpendicular dipoles",
+             "count": 1
+            },
+            {
+             "id": "dipole-oscillating-in-a-uniform-field",
+             "name": "Dipole oscillating in a uniform field",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.capacitance",
          "slug": "capacitance",
          "fullSlug": "phy-capacitance",
@@ -1000,97 +1106,6 @@
             {
              "id": "energy-lost-when-two-conductors-share-charge",
              "name": "Energy change when two conductors share charge",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.electrostatics",
-         "slug": "electrostatics",
-         "fullSlug": "phy-electrostatics",
-         "name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "phy.electrostatics.gauss-law-and-conductors",
-           "slug": "gauss-law-and-conductors",
-           "name": "Gauss's law and conductors",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "flux-from-enclosed-charge",
-             "name": "Flux through a closed surface from the charge it encloses",
-             "count": 1
-            },
-            {
-             "id": "two-conductors-joined-by-a-wire",
-             "name": "Two charged conductors joined by a wire",
-             "count": 1
-            },
-            {
-             "id": "assertion-reason-on-conductors",
-             "name": "Assertion-Reason on conductors and fields",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.electrostatics.potential-energy-and-work",
-           "slug": "potential-energy-and-work",
-           "name": "Potential, energy and work",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "field-from-a-potential-function",
-             "name": "Getting the field from a potential function",
-             "count": 1
-            },
-            {
-             "id": "work-done-in-a-non-uniform-field",
-             "name": "Work done moving a charge through a non-uniform field",
-             "count": 1
-            },
-            {
-             "id": "charged-drop-balanced-between-plates",
-             "name": "Charged drop held up between parallel plates",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.electrostatics.coulomb-force-and-field",
-           "slug": "coulomb-force-and-field",
-           "name": "Coulomb force and electric field",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "coulomb-force-in-vector-form",
-             "name": "Coulomb force between two point charges in vector form",
-             "count": 1
-            },
-            {
-             "id": "field-of-a-charged-arc-at-its-centre",
-             "name": "Field at the centre of a charged arc or ring",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.electrostatics.electric-dipole",
-           "slug": "electric-dipole",
-           "name": "Electric dipole",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "resultant-field-of-two-dipoles",
-             "name": "Resultant field of two perpendicular dipoles",
-             "count": 1
-            },
-            {
-             "id": "dipole-oscillating-in-a-uniform-field",
-             "name": "Dipole oscillating in a uniform field",
              "count": 1
             }
            ]
@@ -5461,10 +5476,10 @@
   }
  },
  "totals": {
-  "published": 759,
-  "held": 10,
-  "notTranscribed": 251,
+  "published": 764,
+  "held": 11,
+  "notTranscribed": 245,
   "subtopics": 227,
-  "patterns": 583
+  "patterns": 586
  }
 }

@@ -23,22 +23,29 @@
    "id": "two-conductors-joined-by-a-wire",
    "name": "Two charged conductors joined by a wire",
    "approach_note": "Joining them makes the potential common, $V=\\dfrac{kQ}{R}$ equal for both. Since the surface field is $E=\\dfrac{kQ}{R^2}=\\dfrac{V}{R}$, the field at the surface goes as $1/R$: the smaller sphere ends up with the larger field even though it carries the smaller charge.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "assertion-reason-on-conductors",
    "name": "Assertion-Reason on conductors and fields",
    "approach_note": "Judge the two statements separately before you compare them. Only then ask whether the Reason is the mechanism behind the Assertion — two true statements about the same topic are very often unrelated, which is exactly what the second option is for.",
+   "count": 2
+  },
+  {
+   "id": "charge-density-and-curvature",
+   "name": "Surface charge density follows the curvature",
+   "approach_note": "On an isolated charged conductor the whole surface is at one potential, and charge piles up where the surface curves most sharply: $\\sigma \\propto 1/R_{\\text{curv}}$, so sharp points carry the highest density and flat or gently curved regions the lowest. Points related by the figure's symmetry carry equal density, and that pairing is usually what the options turn on.",
    "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q34",
@@ -135,6 +142,105 @@
    },
    "answer_source": "official",
    "solution": "**Check the Assertion.**\n\nIn electrostatic equilibrium the field inside the body of a conductor is zero. Apply Gauss's law to any closed surface drawn entirely inside the metal: $\\oint\\vec E\\cdot d\\vec A=0$, so $q_{\\text{enc}}=0$. Any excess charge therefore sits on the outer surface and none is stored in the interior. **A is true.**\n\n**Check the Reason.**\n\nBetween the plates of a charged capacitor with vacuum in between there *is* a field $E=\\sigma/\\varepsilon_0$. A free charge carrier placed there feels a force $qE$ and drifts across the gap. **R is true.**\n\n**Are they connected?**\n\nR describes free charges in the empty gap *between* the plates — a region where the field is deliberately non-zero. A says there is no net charge *inside the material* of a conductor, which follows from the field being zero there. One is about the gap, the other about the metal, and R gives no reason why the interior of a conductor must be neutral.\n\nSo both statements are true, but R is **not** the explanation of A.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q35",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 35,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "assertion-reason-on-conductors",
+   "format": "single",
+   "question": "Given below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A :** Work done in moving a test charge between two points inside a uniformly charged spherical shell is zero, no matter which path is chosen.\n\n**Reason R :** Electrostatic potential inside a uniformly charged spherical shell is constant and is same as that on the surface of the shell.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both **A** and **R** are true and **R** is the correct explanation of **A**",
+    "Both **A** and **R** are true but **R** is **NOT** the correct explanation of **A**",
+    "**A** is true but **R** is false",
+    "**A** is false but **R** is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both **A** and **R** are true and **R** is the correct explanation of **A**"
+   },
+   "answer_source": "official",
+   "solution": "**Reason R.**\n\nBy Gauss's law the field inside a uniformly charged spherical shell is zero everywhere:\n\n$$\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0} = 0 \\quad (r < R) \\;\\Longrightarrow\\; E = 0.$$\n\nSince $\\vec{E} = -\\nabla V$, a zero field means the potential does not change anywhere inside. It therefore keeps the value it has at the surface,\n\n$$V_{\\text{inside}} = V_{\\text{surface}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R},$$\n\nwhich is a constant, not zero. **R is true.**\n\n**Assertion A.**\n\nThe work done by the external agent in carrying a charge $q_0$ from $P_1$ to $P_2$ is\n\n$$W = q_0\\left(V_2 - V_1\\right).$$\n\nIf the potential has the same value at every interior point then $V_2 - V_1 = 0$ and $W = 0$. And because the electrostatic field is conservative, $W$ depends only on the endpoints, so the path is irrelevant. **A is true.**\n\n**Is R the explanation of A?**\n\nYes, and directly: A is the statement $W = q_0\\Delta V = 0$, and R is precisely the statement $\\Delta V = 0$ inside the shell. R supplies the exact fact that makes A true.\n\n**So both are true and R is the correct explanation of A — option (1).**\n\n*A distinction worth keeping:* \"potential is constant inside\" is not \"potential is zero inside\". The potential inside equals the surface value $\\dfrac{kQ}{R}$, which is nonzero; what vanishes is the **field**, and hence every potential *difference*.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q37",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "charge-density-and-curvature",
+   "format": "single",
+   "question": "Electric charge is transferred to an irregular metallic disk as shown in figure. If $\\sigma_1$, $\\sigma_2$, $\\sigma_3$ and $\\sigma_4$ are charge densities at given points then, choose the correct answer from the options given below:\n\nA. $\\sigma_1 > \\sigma_3$ ; $\\sigma_2 = \\sigma_4$\n\nB. $\\sigma_1 > \\sigma_2$ ; $\\sigma_3 > \\sigma_4$\n\nC. $\\sigma_1 > \\sigma_3 > \\sigma_2 = \\sigma_4$\n\nD. $\\sigma_1 < \\sigma_3 < \\sigma_2 = \\sigma_4$\n\nE. $\\sigma_1 = \\sigma_2 = \\sigma_3 = \\sigma_4$",
+   "options": [
+    "D and E Only",
+    "B and C Only",
+    "A, B and C Only",
+    "A and C Only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A, B and C Only"
+   },
+   "answer_source": "official",
+   "solution": "**The governing rule.**\n\nOn an isolated charged conductor the whole surface sits at one potential, and the charge arranges itself so that the surface density is largest where the surface curves most sharply:\n\n$$\\sigma \\;\\propto\\; \\frac{1}{R_{\\text{curv}}}.$$\n\nA sharp point has a tiny radius of curvature and so a large $\\sigma$; a gently curved region has a large radius and a small $\\sigma$. (This is why lightning conductors are pointed.)\n\n**Read the four points off the shape.**\n\n- $\\sigma_1$ sits at the **sharp apex** at the top, the most strongly curved point of the whole disk. It is the largest.\n- $\\sigma_3$ sits at the bottom, which is also drawn as a point but a distinctly **blunter** one. So $\\sigma_3$ is large, but less than $\\sigma_1$.\n- $\\sigma_2$ and $\\sigma_4$ sit on the left and right of the circular part. They are the flattest regions, so they carry the smallest density — and the figure is left-right symmetric about the vertical axis, so they are **equal**.\n\n$$\\sigma_1 > \\sigma_3 > \\sigma_2 = \\sigma_4.$$\n\n**Test the five statements against that ordering.**\n\n| | Statement | Verdict |\n| --- | --- | --- |\n| A | $\\sigma_1 > \\sigma_3$ ; $\\sigma_2 = \\sigma_4$ | **true** - both halves hold |\n| B | $\\sigma_1 > \\sigma_2$ ; $\\sigma_3 > \\sigma_4$ | **true** - both follow from the chain |\n| C | $\\sigma_1 > \\sigma_3 > \\sigma_2 = \\sigma_4$ | **true** - it *is* the chain |\n| D | $\\sigma_1 < \\sigma_3 < \\sigma_2 = \\sigma_4$ | false - the ordering reversed |\n| E | all four equal | false - that holds only for a sphere |\n\n**So A, B and C are correct — option (3).**\n\n*Why A, B and C are all true at once:* they are not three different claims but three partial readings of the same chain. A states its ends, B two of its links, C the whole of it. A question like this is testing whether you check each statement against your own ordering rather than hunting for the single \"best\" one.",
+   "svg": "<svg viewBox=\"0 0 300 265\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"130\" cy=\"52\" r=\"3\" fill=\"currentColor\"/><circle cx=\"185\" cy=\"150\" r=\"3\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"214\" r=\"3\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"150\" r=\"3\" fill=\"currentColor\"/><path d=\"M 75 150 A 55 55 0 1 0 185 150 A 55 55 0 1 0 75 150\" stroke-dasharray=\"4 3\"/><path d=\"M 130 52 L 75 150 Q 80 202 130 214 Q 180 202 185 150 Z\"/><text x=\"130\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">σ<tspan font-size=\"10\" dy=\"3.64\">1</tspan><tspan dy=\"-3.64\"> </tspan></text><text x=\"196\" y=\"146\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">σ<tspan font-size=\"10\" dy=\"3.64\">2</tspan><tspan dy=\"-3.64\"> </tspan></text><text x=\"130\" y=\"236\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">σ<tspan font-size=\"10\" dy=\"3.64\">3</tspan><tspan dy=\"-3.64\"> </tspan></text><text x=\"64\" y=\"146\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">σ<tspan font-size=\"10\" dy=\"3.64\">4</tspan><tspan dy=\"-3.64\"> </tspan></text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q38",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "two-conductors-joined-by-a-wire",
+   "format": "single",
+   "question": "Two metal spheres of radius R and 3R have same surface charge density $\\sigma$. If they are brought in contact and then separated, the surface charge density on smaller and bigger sphere becomes $\\sigma_1$ and $\\sigma_2$, respectively. The ratio $\\dfrac{\\sigma_1}{\\sigma_2}$ is",
+   "options": [
+    "$9$",
+    "$\\dfrac{1}{3}$",
+    "$3$",
+    "$\\dfrac{1}{9}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$3$"
+   },
+   "answer_source": "official",
+   "solution": "**What contact enforces.**\n\nTouching the spheres makes them one conductor, so afterwards they share a common potential:\n\n$$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q_1'}{R} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q_2'}{3R} \\quad\\Longrightarrow\\quad Q_2' = 3Q_1'.$$\n\n**Turn that into densities.**\n\n$$\\sigma_1 = \\frac{Q_1'}{4\\pi R^2}, \\qquad \\sigma_2 = \\frac{Q_2'}{4\\pi (3R)^2} = \\frac{3Q_1'}{36\\pi R^2}.$$\n\n$$\\frac{\\sigma_1}{\\sigma_2} = \\frac{Q_1'}{4\\pi R^2}\\cdot\\frac{36\\pi R^2}{3Q_1'} = \\frac{36}{12} = 3.$$\n\nSo the answer is option (3).\n\n**The shortcut.** Equal potential means $\\dfrac{Q}{R}$ is the same for both, and $\\sigma = \\dfrac{Q}{4\\pi R^2} = \\dfrac{1}{4\\pi R}\\cdot\\dfrac{Q}{R}$, so after contact\n\n$$\\sigma \\propto \\frac{1}{R} \\quad\\Longrightarrow\\quad \\frac{\\sigma_1}{\\sigma_2} = \\frac{R_2}{R_1} = \\frac{3R}{R} = 3.$$\n\n*The detail that is easy to miss:* the initial condition \"same surface charge density $\\sigma$\" fixes how much charge each sphere starts with, but it plays **no part** in the answer. Once the spheres touch, the final distribution is set entirely by the common-potential condition, so the ratio would be 3 whatever the starting charges were. The number 9 in option (1) is the ratio of the **areas**, and $\\frac13$ the ratio of the radii the wrong way up.",
    "svg": null,
    "status": "published",
    "notes": ""

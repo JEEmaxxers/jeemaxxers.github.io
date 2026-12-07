@@ -351,22 +351,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "field-of-a-finite-rod-on-its-bisector",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Find the electric field at point P (as shown in figure) on the perpendicular bisector of a uniformly charged thin wire of length L carrying a charge Q. The distance of the point P from the centre of the rod is $a = \\dfrac{\\sqrt{3}}{2}L$.",
+   "options": [
+    "$\\dfrac{Q}{3\\pi\\varepsilon_0 L^2}$",
+    "$\\dfrac{Q}{4\\pi\\varepsilon_0 L^2}$",
+    "$\\dfrac{\\sqrt{3}\\,Q}{4\\pi\\varepsilon_0 L^2}$",
+    "$\\dfrac{Q}{2\\sqrt{3}\\,\\pi\\varepsilon_0 L^2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$\\dfrac{Q}{2\\sqrt{3}\\,\\pi\\varepsilon_0 L^2}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The standard result for a finite rod.**\n\nOn the perpendicular bisector the components of $d\\vec{E}$ along the rod cancel between symmetric pairs of elements, so only the component along $OP$ survives. Integrating gives\n\n$$E = \\frac{\\lambda}{4\\pi\\varepsilon_0 a}\\,\\big(2\\sin\\theta\\big),$$\n\nwhere $\\theta$ is the half-angle the rod subtends at $P$, so that\n\n$$\\sin\\theta = \\frac{L/2}{\\sqrt{a^2 + L^2/4}}.$$\n\nWith $\\lambda = Q/L$ this tidies to\n\n$$E = \\frac{Q}{4\\pi\\varepsilon_0\\,a\\,\\sqrt{a^2 + \\dfrac{L^2}{4}}}.$$\n\n**Put in $a = \\dfrac{\\sqrt3}{2}L$.**\n\n$$a^2 = \\frac{3L^2}{4}, \\qquad a^2 + \\frac{L^2}{4} = \\frac{3L^2}{4} + \\frac{L^2}{4} = L^2,$$\n\nso the square root is simply $L$ — which is the reason for that particular distance.\n\n$$E = \\frac{Q}{4\\pi\\varepsilon_0 \\cdot \\dfrac{\\sqrt3}{2}L \\cdot L} = \\frac{2Q}{4\\sqrt3\\,\\pi\\varepsilon_0 L^2} = \\frac{Q}{2\\sqrt3\\,\\pi\\varepsilon_0 L^2}.$$\n\nSo the answer is option (4).\n\n**Check the two limits of the formula.** For $a \\gg L$ the square root tends to $a$ and $E \\to \\dfrac{Q}{4\\pi\\varepsilon_0 a^2}$, the point-charge field. For $a \\ll L$ it tends to $\\dfrac{\\lambda}{2\\pi\\varepsilon_0 a}$, the infinite-line field. Any candidate formula that fails either limit is wrong.\n\n*The near miss:* option (2) is what you get by treating the rod as a point charge at $O$ and then writing $a^2 = L^2$ instead of $\\frac34 L^2$. The geometry here is deliberately chosen so that several wrong routes land on clean-looking answers.",
+   "svg": "<svg viewBox=\"0 0 300 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 90 40 L 90 180\"/><circle cx=\"90\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><circle cx=\"210\" cy=\"110\" r=\"3\" fill=\"currentColor\"/><path d=\"M 55 110 L 55 40\"/><path d=\"M 55 40 L 58.6 47 L 51.4 47 Z\" fill=\"currentColor\"/><path d=\"M 55 110 L 55 180\"/><path d=\"M 55 180 L 51.4 173 L 58.6 173 Z\" fill=\"currentColor\"/><path d=\"M 150 86 L 97 86\"/><path d=\"M 97 86 L 104 82.4 L 104 89.6 Z\" fill=\"currentColor\"/><path d=\"M 150 86 L 208 86\"/><path d=\"M 208 86 L 201 89.6 L 201 82.4 Z\" fill=\"currentColor\"/><path d=\"M 90 110 L 208 110\" stroke-dasharray=\"4 3\"/><text x=\"42\" y=\"110\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">L</text><text x=\"98\" y=\"122\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"210\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"150\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">a</text><text x=\"219\" y=\"80\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"98\" y=\"188\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q13",

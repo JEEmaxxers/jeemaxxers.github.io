@@ -2488,6 +2488,16 @@
    "id": "field-of-a-charged-arc-at-its-centre",
    "name": "Field at the centre of a charged arc or ring",
    "approach_note": "Split the arc into elements $dq=\\lambda R\\,d\\theta$, each giving $dE=\\dfrac{k\\,dq}{R^2}$ at the centre. The components along the axis of symmetry add and the perpendicular ones cancel, so you only ever integrate $\\cos\\theta$ over the arc. For a half ring this gives the standard result $E=\\dfrac{2k\\lambda}{R}$."
+  },
+  {
+   "id": "field-of-a-finite-rod-on-its-bisector",
+   "name": "Field of a finite rod on its perpendicular bisector",
+   "approach_note": "On the bisector the components along the rod cancel in pairs, so only the perpendicular component survives and $E = \\dfrac{\\lambda}{4\\pi\\varepsilon_0 a}\\,(2\\sin\\theta)$, where $\\theta$ is the half-angle the rod subtends at the point. With $\\lambda = Q/L$ and $\\sin\\theta = \\dfrac{L/2}{\\sqrt{a^2 + L^2/4}}$ this becomes $E = \\dfrac{Q}{4\\pi\\varepsilon_0\\,a\\sqrt{a^2+L^2/4}}$ — one formula that covers every question of this shape."
+  },
+  {
+   "id": "null-point-between-two-charges",
+   "name": "Where the field of two charges cancels",
+   "approach_note": "Set the magnitudes equal, $\\dfrac{kq_1}{x^2} = \\dfrac{kq_2}{(r-x)^2}$, and take square roots rather than expanding: $\\dfrac{r-x}{x} = \\sqrt{q_2/q_1}$ gives $x$ in one line. For two **like** charges the null point lies between them; for unlike charges it lies outside, beyond the smaller one."
   }
  ],
  "phy.electrostatics.electric-dipole": [
@@ -2517,6 +2527,11 @@
    "id": "assertion-reason-on-conductors",
    "name": "Assertion-Reason on conductors and fields",
    "approach_note": "Judge the two statements separately before you compare them. Only then ask whether the Reason is the mechanism behind the Assertion — two true statements about the same topic are very often unrelated, which is exactly what the second option is for."
+  },
+  {
+   "id": "charge-density-and-curvature",
+   "name": "Surface charge density follows the curvature",
+   "approach_note": "On an isolated charged conductor the whole surface is at one potential, and charge piles up where the surface curves most sharply: $\\sigma \\propto 1/R_{\\text{curv}}$, so sharp points carry the highest density and flat or gently curved regions the lowest. Points related by the figure's symmetry carry equal density, and that pairing is usually what the options turn on."
   }
  ],
  "phy.electrostatics.potential-energy-and-work": [
