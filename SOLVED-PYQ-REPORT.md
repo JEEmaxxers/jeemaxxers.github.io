@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **218** |
+| **Published so far** | **222** |
 | Held (not published) | 13 |
-| Not yet transcribed | 114 |
+| Not yet transcribed | 110 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 66 | 55 | 97 | 218 |
+| Published questions | 70 | 55 | 97 | 222 |
 | Subtopics used | 38 | 33 | 45 | 116 |
-| Patterns used | 61 | 51 | 87 | 199 |
+| Patterns used | 65 | 51 | 87 | 203 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-887 published, 19 held, 114 still to transcribe, of 1020 questions in the two
+891 published, 19 held, 110 still to transcribe, of 1020 questions in the two
 batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 19 held questions confirmed absent from
 `dist/`.
@@ -191,6 +191,7 @@ batches. Built site: 643 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Sequences & Series | 5 | 3 | 5 |
 | Mathematics | Complex Numbers | 5 | 3 | 5 |
 | Physics | Gravitation | 4 | 2 | 4 |
+| Physics | Mechanical Properties of Fluids | 4 | 4 | 4 |
 
 ---
 
@@ -252,7 +253,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 37 |
+| Original SVG figures drawn and published (batch 2 so far) | 42 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

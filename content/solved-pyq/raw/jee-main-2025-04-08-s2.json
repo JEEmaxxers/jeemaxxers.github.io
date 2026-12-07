@@ -1487,11 +1487,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.fluids",
    "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.fluids.buoyancy-and-pressure",
+   "pattern_id": "balancing-a-lever-with-a-partly-submerged-mass",
    "format": "numerical",
-   "question": "",
+   "question": "A cube having a side of 10 cm with unknown mass and 200 gm mass were hung at two ends of an uniform rigid rod of 27 cm long. The rod along with masses was placed on a wedge keeping the distance between wedge point and 200 gm weight as 25 cm. Initially the masses were not at balance. A beaker is placed beneath the unknown mass and water is added slowly to it. At given point the masses were in balance and half volume of the unknown mass was inside the water. (Take the density of unknown mass is more than that of the water, the mass did not absorb water and water density is $1\\ \\text{gm/cm}^{3}$.) The unknown mass is ______ kg.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1499,10 +1499,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Lay out the lever.** The rod is 27 cm long with a mass hung at each end. The wedge (the pivot) is 25 cm from the 200 g mass, so the two arms are\n\n$$\\ell_{200}=25\\ \\text{cm},\\qquad \\ell_{M}=27-25=2\\ \\text{cm}.$$\n\nThe unknown mass sits on the **short** arm, which is why it has to be much heavier than 200 g — a useful expectation to carry into the arithmetic.\n\n**What the water does.** Buoyancy does not remove mass; it removes *force*. With half the cube submerged, the displaced volume is\n\n$$V_{\\text{sub}}=\\frac12(10\\ \\text{cm})^{3}=\\frac12(1000)=500\\ \\text{cm}^{3},$$\n\nand with water of density $1\\ \\text{g cm}^{-3}$ that displaces $500$ g of water. So the downward force at that end corresponds to an **apparent mass** of $M-500$ grams.\n\n**Torque balance about the wedge.** Working throughout in gram-force lets $g$ cancel before it is ever written:\n\n$$(M-500)\\times2=200\\times25.$$\n\n**Solve.**\n\n$$2M-1000=5000\\ \\Longrightarrow\\ 2M=6000\\ \\Longrightarrow\\ M=3000\\ \\text{g}=3\\ \\text{kg}.$$\n\n**Answer: 3**\n\n**Check it against the statement.** The cube's volume is $1000\\ \\text{cm}^{3}$ and its mass $3000$ g, so its density is $3\\ \\text{g cm}^{-3}$ — comfortably more than water's, exactly as the question stipulates. And before the water was added the unknown side carried $3000\\times2=6000$ units of torque against the other side's $5000$: out of balance, tipping towards the cube, which is why water had to be added. Both stated conditions check out.\n\n**The two slips to avoid.** First, using the arm $25$ cm for the cube and $2$ cm for the $200$ g mass gives $M=524$ g, which contradicts the density condition. Second, forgetting buoyancy altogether gives $2M=5000$, $M=2.5$ kg — the whole point of adding the water is that $500$ g of upthrust is what brings the lever into balance.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q47",

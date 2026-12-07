@@ -1873,11 +1873,11 @@
    "unit": "General & Mechanics",
    "chapter": "phy.fluids",
    "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.fluids.flow-continuity-and-bernoulli",
+   "pattern_id": "bernoulli-across-a-height-drop-and-a-taper",
    "format": "numerical",
-   "question": "",
+   "question": "An ideal fluid of density $800\\ \\text{kg m}^{-3}$, flows smoothly through a bent pipe (as shown in figure) that tapers in cross-sectional area from $a$ to $\\dfrac{a}{2}$. The pressure difference between the wide and narrow sections of pipe is $4100$ Pa. At wider section, the velocity of fluid is $\\dfrac{\\sqrt x}{6}\\ \\text{ms}^{-1}$ for $x=$ ______. (Given $g=10\\ \\text{ms}^{-2}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1885,10 +1885,10 @@
     "text": "363"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Continuity first — it removes one unknown.** The same volume per second passes every section, so\n\n$$a\\,v_{1}=\\frac a2\\,v_{2}\\ \\Longrightarrow\\ v_{2}=2v_{1}.$$\n\nHalving the area doubles the speed. Hence\n\n$$v_{2}^{2}-v_{1}^{2}=4v_{1}^{2}-v_{1}^{2}=3v_{1}^{2}.$$\n\n**Bernoulli between the two sections.** Take the wide section (subscript 1) a height $h=1$ m above the narrow one (subscript 2):\n\n$$p_{1}+\\frac12\\rho v_{1}^{2}+\\rho gh=p_{2}+\\frac12\\rho v_{2}^{2}+0.$$\n\nRearranging for the pressure difference,\n\n$$p_{1}-p_{2}=\\frac12\\rho\\left(v_{2}^{2}-v_{1}^{2}\\right)-\\rho gh=\\frac32\\rho v_{1}^{2}-\\rho gh.$$\n\n**Two competing effects, which is the point of the question.** The fluid speeds up on the way down, which *lowers* the downstream pressure; but it also descends a metre, which *raises* it. The two terms have opposite signs, and the net $4100$ Pa is what is left.\n\n**Put the numbers in.** With $\\rho=800$, $g=10$, $h=1$:\n\n$$4100=\\frac32(800)v_{1}^{2}-800(10)(1)=1200\\,v_{1}^{2}-8000,$$\n\n$$1200\\,v_{1}^{2}=12100\\ \\Longrightarrow\\ v_{1}^{2}=\\frac{121}{12}.$$\n\n**Extract $x$.** We are told $v_{1}=\\dfrac{\\sqrt x}{6}$, so $v_{1}^{2}=\\dfrac{x}{36}$:\n\n$$\\frac{x}{36}=\\frac{121}{12}\\ \\Longrightarrow\\ x=36\\cdot\\frac{121}{12}=3\\times121=363.$$\n\n**Answer: 363**\n\n**Sanity check.** $v_{1}=\\sqrt{121/12}\\approx3.18\\ \\text{m s}^{-1}$ and $v_{2}\\approx6.35\\ \\text{m s}^{-1}$ — ordinary pipe speeds. The dynamic pressure change is $\\tfrac32(800)(10.08)\\approx12100$ Pa and the hydrostatic gain is $8000$ Pa; their difference is $4100$ Pa, as required.\n\n**If you drop the height term**, you get $1200v_{1}^{2}=4100$, $v_{1}^{2}=41/12$ and $x=123$ — a plausible-looking but wrong answer. The odd form $\\sqrt x/6$ is the question's own check: only the correct treatment makes $v_{1}^{2}$ come out as a twelfth, so that $x=3\\times121$ is a whole number.",
+   "svg": "<svg viewBox=\"0 0 340 205\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 46 45 L 70 45\" stroke-dasharray=\"4 3\"/><path d=\"M 46 150 L 248 150\" stroke-dasharray=\"4 3\"/><path d=\"M 60 45 L 60 150\"/><path d=\"M 60 45 L 56.4 52 L 63.6 52 Z\" fill=\"currentColor\"/><path d=\"M 60 150 L 56.4 143 L 63.6 143 Z\" fill=\"currentColor\"/><text x=\"52\" y=\"101\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">h = 1 m</text><path d=\"M 76 31 L 130 31\"/><path d=\"M 76 59 L 130 59\"/><path d=\"M 76 45 m 0 -14 a 6 14 0 1 0 0 28 a 6 14 0 1 0 0 -28\"/><path d=\"M 130 31 C 190 31 190 143 250 143\"/><path d=\"M 130 59 C 190 59 190 157 250 157\"/><path d=\"M 250 143 L 250 157\"/><text x=\"92\" y=\"41\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a</text><path d=\"M 102 45 L 128 45\"/><path d=\"M 128 45 L 121 41.4 L 121 48.6 Z\" fill=\"currentColor\"/><text x=\"146\" y=\"50\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"154\" y=\"54\" font-size=\"10\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M 256 150 L 288 150\"/><path d=\"M 288 150 L 281 146.4 L 281 153.6 Z\" fill=\"currentColor\"/><text x=\"300\" y=\"155\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"308\" y=\"159\" font-size=\"10\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"250\" y=\"182\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a/2</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q61",

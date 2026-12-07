@@ -3106,6 +3106,11 @@
    "id": "extra-load-on-a-floating-body",
    "name": "Extra load on a floating body",
    "approach_note": "A floating body displaces its own weight. Adding a load sinks it further, and the **extra** displaced volume alone supports the **extra** weight: $m_{\\text{load}}=\\rho_{\\text{liquid}}\\,A\\,\\Delta h$. The density of the body and how deep it floated to begin with never enter the calculation."
+  },
+  {
+   "id": "balancing-a-lever-with-a-partly-submerged-mass",
+   "name": "Balancing a lever with a partly submerged mass",
+   "approach_note": "Buoyancy does not change the mass — it changes the **force** the lever feels, reducing it by the weight of fluid displaced. So write the torque balance with the *apparent* weight on the submerged side, $(M-\\rho V_{\\text{sub}})g$, and the true weight on the other. Working in gram-force keeps $g$ out of the arithmetic entirely."
   }
  ],
  "phy.fluids.flow-continuity-and-bernoulli": [
@@ -3123,6 +3128,11 @@
    "id": "range-of-a-jet-from-a-hole",
    "name": "Range of a jet from a hole in a tank",
    "approach_note": "Torricelli gives the efflux speed $v=\\sqrt{2gh_1}$ with $h_1$ the depth of the hole below the free surface. The jet is then a horizontal projectile falling a height $h_2$ to the ground, so $R=v\\sqrt{\\dfrac{2h_2}{g}}=2\\sqrt{h_1h_2}$. The two heights are different things — read carefully which is measured from where."
+  },
+  {
+   "id": "bernoulli-across-a-height-drop-and-a-taper",
+   "name": "Bernoulli across a height drop and a taper together",
+   "approach_note": "Continuity first: halving the area doubles the speed, so $v_{2}^{2}-v_{1}^{2}=3v_{1}^{2}$ — one unknown, not two. Then apply Bernoulli with **both** the speed term and the height term, which here pull in opposite directions: the drop in height raises the pressure downstream while the speed-up lowers it. Keeping the sign of $\\rho g h$ straight is the whole difficulty."
   }
  ],
  "phy.fluids.surface-tension-and-energy": [
@@ -3135,6 +3145,11 @@
    "id": "work-to-blow-up-a-soap-bubble",
    "name": "Work done in expanding a soap bubble",
    "approach_note": "A soap bubble has **two** surfaces, inner and outer, so its area is $2\\times4\\pi r^2$ and the work is $W=8\\pi T\\left(r_2^2-r_1^2\\right)$. Forgetting the factor of $2$, or using diameters where the formula wants radii, accounts for most of the wrong options."
+  },
+  {
+   "id": "heat-released-per-unit-volume-when-drops-merge",
+   "name": "Heat released per unit volume when drops merge",
+   "approach_note": "Volume is conserved, $nr^{3}=R^{3}$, so use it to eliminate $n$ rather than carrying it: $nr^{2}=R^{3}/r$. The energy released is $T\\Delta A=4\\pi T R^{3}\\left(\\tfrac1r-\\tfrac1R\\right)$. Then divide by $J$ for heat and by the final volume $\\tfrac43\\pi R^{3}$ — and notice that $R^{3}$ cancels, which is why the answer carries no $R^{3}$ and a factor of $3$ rather than $4$."
   }
  ],
  "phy.fluids.viscosity-and-terminal-velocity": [
@@ -3147,6 +3162,11 @@
    "id": "terminal-velocity-when-a-drop-splits",
    "name": "Terminal velocity when a drop splits",
    "approach_note": "Terminal velocity goes as the square of the radius, $v_t=\\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$, so $v_t\\propto r^2$. Combine with volume conservation, $r=\\dfrac{R}{n^{1/3}}$, to get $\\dfrac{v_{\\text{big}}}{v_{\\text{small}}}=n^{2/3}$ — everything else cancels."
+  },
+  {
+   "id": "shape-of-the-v-t-graph-approaching-terminal-velocity",
+   "name": "Shape of the v–t graph approaching terminal velocity",
+   "approach_note": "The drag grows with speed, so the net force — and therefore the slope of the $v$–$t$ graph — shrinks as the ball speeds up, reaching zero when drag balances the net weight. That makes the graph start steep and flatten towards a horizontal asymptote. It never turns over and never decreases: a body released from rest cannot overshoot its terminal speed."
   }
  ],
  "phy.gravitation.orbits-and-gravitational-energy": [

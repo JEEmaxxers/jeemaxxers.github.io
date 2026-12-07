@@ -1181,22 +1181,33 @@
    "unit": "General & Mechanics",
    "chapter": "phy.fluids",
    "chapter_name": "Fluids: Pressure, Flow, Viscosity, Surface Tension",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.fluids.viscosity-and-terminal-velocity",
+   "pattern_id": "shape-of-the-v-t-graph-approaching-terminal-velocity",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A small steel ball is dropped into a long cylinder containing glycerine. Which one of the following is the correct representation of the velocity time graph for the transit of the ball?",
+   "options": [
+    "a straight line rising from the origin without limit",
+    "a rise to a peak, then a fall back to zero",
+    "a curve rising steeply at first and flattening towards a constant value",
+    "a constant value at first, then a fall"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "a curve rising steeply at first and flattening towards a constant value"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write down the forces.** Three act on the ball once it is in the glycerine: its weight $mg$ down, the buoyant force $F_{B}$ up, and the viscous drag, which for a small sphere is Stokes' drag\n\n$$F_{\\text{drag}}=6\\pi\\eta Rv,$$\n\nacting upwards and — crucially — **growing with the speed**. Newton's second law gives\n\n$$m\\frac{dv}{dt}=mg-F_{B}-6\\pi\\eta Rv.$$\n\n**Read the shape straight off that equation.** At release, $v=0$, so there is no drag and the acceleration is at its largest: the graph starts steep. As $v$ grows the drag term grows, the right-hand side shrinks, and the slope of the graph decreases. The slope reaches zero when\n\n$$6\\pi\\eta Rv_{T}=mg-F_{B},$$\n\nwhich defines the terminal velocity $v_{T}$. After that nothing changes, so the graph levels off at $v_{T}$ and stays there.\n\nSo the curve is **increasing, concave down, and asymptotic to a horizontal line** — graph (3).\n\n**Answer: graph (3), option (3).**\n\n**Why each of the others is impossible.**\n\n- **(1)** A straight line means constant acceleration, i.e. no drag at all. That is free fall in vacuum, not motion through glycerine.\n- **(2)** A rise and fall back to zero would need the ball to decelerate to rest. But deceleration requires $6\\pi\\eta Rv>mg-F_{B}$, i.e. $v>v_{T}$, and a ball released from rest never exceeds $v_{T}$ — it only approaches it. (A ball *thrown down* faster than $v_{T}$ would slow, but towards $v_{T}$, not to zero.)\n- **(4)** A constant value at the start would require the drag to balance the weight from the very first instant, when $v=0$ and there is no drag at all.\n\n**The one check that settles it.** Look at the slope at $t=0$. It must be the largest slope on the graph, and positive. Only graph (3) has that and then flattens.\n\n**The solution of the equation, for completeness.** Integrating gives\n\n$$v(t)=v_{T}\\left(1-e^{-t/\\tau}\\right),\\qquad \\tau=\\frac{m}{6\\pi\\eta R},$$\n\nwhich is exactly the saturating exponential drawn in (3).",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 175 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 104 L 152 104\"/><path d=\"M 152 104 L 145 100.4 L 145 107.6 Z\" fill=\"currentColor\"/><path d=\"M 32 104 L 32 20\"/><path d=\"M 32 20 L 28.4 27 L 35.6 27 Z\" fill=\"currentColor\"/><text x=\"20\" y=\"27\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"162\" y=\"108\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">t</text><path d=\"M 32 104 L 122 36\"/></svg>",
+    "<svg viewBox=\"0 0 175 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 104 L 152 104\"/><path d=\"M 152 104 L 145 100.4 L 145 107.6 Z\" fill=\"currentColor\"/><path d=\"M 32 104 L 32 20\"/><path d=\"M 32 20 L 28.4 27 L 35.6 27 Z\" fill=\"currentColor\"/><text x=\"20\" y=\"27\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"162\" y=\"108\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">t</text><path d=\"M 32 104 L 76 52 L 130 104\"/></svg>",
+    "<svg viewBox=\"0 0 175 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 104 L 152 104\"/><path d=\"M 152 104 L 145 100.4 L 145 107.6 Z\" fill=\"currentColor\"/><path d=\"M 32 104 L 32 20\"/><path d=\"M 32 20 L 28.4 27 L 35.6 27 Z\" fill=\"currentColor\"/><text x=\"20\" y=\"27\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"162\" y=\"108\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">t</text><path d=\"M 32.0 104.0 L 34.0 101.6 L 36.0 99.2 L 38.0 97.0 L 40.0 94.8 L 42.0 92.8 L 44.0 90.8 L 46.0 88.9 L 48.0 87.0 L 50.0 85.3 L 52.0 83.6 L 54.0 81.9 L 56.0 80.4 L 58.0 78.9 L 60.0 77.4 L 62.0 76.0 L 64.0 74.7 L 66.0 73.4 L 68.0 72.2 L 70.0 71.0 L 72.0 69.9 L 74.0 68.8 L 76.0 67.7 L 78.0 66.7 L 80.0 65.7 L 82.0 64.8 L 84.0 63.9 L 86.0 63.1 L 88.0 62.2 L 90.0 61.4 L 92.0 60.7 L 94.0 59.9 L 96.0 59.2 L 98.0 58.6 L 100.0 57.9 L 102.0 57.3 L 104.0 56.7 L 106.0 56.1 L 108.0 55.6 L 110.0 55.0 L 112.0 54.5 L 114.0 54.0 L 116.0 53.6 L 118.0 53.1 L 120.0 52.7 L 122.0 52.2 L 124.0 51.8 L 126.0 51.5 L 128.0 51.1 L 130.0 50.7 L 132.0 50.4 L 134.0 50.1\"/></svg>",
+    "<svg viewBox=\"0 0 175 120\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 32 104 L 152 104\"/><path d=\"M 152 104 L 145 100.4 L 145 107.6 Z\" fill=\"currentColor\"/><path d=\"M 32 104 L 32 20\"/><path d=\"M 32 20 L 28.4 27 L 35.6 27 Z\" fill=\"currentColor\"/><text x=\"20\" y=\"27\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"162\" y=\"108\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">t</text><path d=\"M 32 42 L 92 42 L 132 78\"/></svg>"
+   ]
   },
   {
    "id": "jee-main-2024-01-31-s1-q38",
