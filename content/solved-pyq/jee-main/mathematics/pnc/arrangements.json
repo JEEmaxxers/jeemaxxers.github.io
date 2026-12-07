@@ -30,15 +30,30 @@
    "name": "Select the letters, then permute them",
    "approach_note": "When a word must contain a fixed number of vowels and consonants with no letter repeated, do it in two stages: choose which **distinct** letters to use with $\\binom{\\cdot}{\\cdot}$, then arrange the chosen ones with a factorial. Repeated letters in the source word are irrelevant once repetition is banned — only the number of *distinct* vowels and consonants matters.",
    "count": 1
+  },
+  {
+   "id": "digit-strings-with-a-fixed-digit-sum",
+   "name": "Digit strings with a fixed digit sum",
+   "approach_note": "Turn the words into two equations. If the digits available are used $a,b,c,\\dots$ times, then the **length** fixes $a+b+c+\\dots$ and the **digit sum** fixes $1a+2b+3c+\\dots$; subtracting one from the other collapses them to a single small equation with only a handful of non-negative solutions. List those multisets, then count the arrangements of each with $\\dfrac{n!}{a!\\,b!\\,c!}$ and add.",
+   "count": 1
+  },
+  {
+   "id": "words-of-fixed-length-from-a-word-with-repeated-letters",
+   "name": "Words of fixed length from a source word with repeated letters",
+   "approach_note": "With repetition allowed only as far as the source word permits, split by the **repeat pattern** of the four letters chosen — all distinct, one pair, two pairs, a triple — and handle each separately. Each case is (choose which letters) $\\times\\ \\dfrac{4!}{\\prod(\\text{repeats})!}$. Check first which repeats the source word can even supply: a letter appearing twice can give a pair but not a triple.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 3,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q06",
@@ -135,6 +150,67 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — sort the letters of INCONSEQUENTIAL.** The fifteen letters are\n\n$$\\mathrm{I,\\ N,\\ C,\\ O,\\ N,\\ S,\\ E,\\ Q,\\ U,\\ E,\\ N,\\ T,\\ I,\\ A,\\ L}$$\n\n| | letters | repeats |\n|---|---|---|\n| **Vowels** | I, O, E, U, A | I twice, E twice |\n| **Consonants** | N, C, S, Q, T, L | N three times |\n\n**Step 2 — note what \"without repeating any letter\" does.** Since no letter may appear twice in a word, the multiplicities are irrelevant: what matters is that there are **5 distinct vowels** and **6 distinct consonants** available.\n\n**Step 3 — choose the letters.**\n\n$$\\binom{5}{2} \\times \\binom{6}{2} = 10 \\times 15 = 150 \\ \\text{sets of four letters}$$\n\n**Step 4 — arrange each set.** The four chosen letters are all different, so\n\n$$4! = 24$$\n\n**Step 5 — multiply.**\n\n$$150 \\times 24 = \\boxed{3600}$$\n\noption **(4)**.\n\n**The trap the repeats set.** Seeing three N's and two each of I and E invites a case analysis on repeated letters. The phrase \"without repeating any letter\" removes all of that at a stroke — but only if it is read before the counting starts.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q23",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 23,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "words-of-fixed-length-from-a-word-with-repeated-letters",
+   "format": "numerical",
+   "question": "The total number of words (with or without meaning) that can be formed out of the letters of the word 'DISTRIBUTION' taken four at a time, is equal to ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3734,
+    "text": "3734"
+   },
+   "answer_source": "official",
+   "solution": "**Inventory the source word.** DISTRIBUTION has 12 letters:\n\n$$\\mathrm{D},\\ \\mathrm{I}\\times3,\\ \\mathrm{S},\\ \\mathrm{T}\\times2,\\ \\mathrm{R},\\ \\mathrm{B},\\ \\mathrm{U},\\ \\mathrm{O},\\ \\mathrm{N}$$\n\nso there are **9 distinct letters**, of which I is available three times and T twice. Those two facts control every case below — no letter can be used four times, and only I can be used three times.\n\n**Split by the repeat pattern of the four letters chosen.**\n\n**Case 1 — all four distinct.** Choose 4 of the 9 distinct letters and arrange them:\n\n$$\\binom{9}{4}\\times4!=126\\times24=3024$$\n\n**Case 2 — one pair and two other distinct letters.** The pair must be II or TT, so 2 ways; the other two letters come from the remaining 8 distinct letters; the arrangement of $XXYZ$ is $4!/2!$:\n\n$$2\\times\\binom{8}{2}\\times\\frac{4!}{2!}=2\\times28\\times12=672$$\n\n**Case 3 — two pairs.** The only two letters with duplicates are I and T, so the multiset is forced to be $\\{I,I,T,T\\}$:\n\n$$1\\times\\frac{4!}{2!\\,2!}=6$$\n\n**Case 4 — three alike and one different.** Only I occurs three times; the fourth letter is any of the other 8 distinct letters:\n\n$$8\\times\\frac{4!}{3!}=8\\times4=32$$\n\n**Case 5 — all four alike.** Impossible: no letter occurs four times. Count 0.\n\n**Add the cases.**\n\n| Pattern | Count |\n| --- | ---: |\n| all distinct | 3024 |\n| one pair + 2 distinct | 672 |\n| two pairs | 6 |\n| a triple + 1 | 32 |\n| **total** | **3734** |\n\n**Answer: 3734**\n\n**Why the cases cannot be merged.** The division by the repeats differs in each one — $4!$, $4!/2!$, $4!/2!2!$, $4!/3!$ — so a single formula cannot cover them. The usual lost marks come from forgetting the two smallest cases: the two-pair word (6) and the triple (32), worth 38 between them.\n\n**A check on the dominant term.** Case 1 alone is 3024, about 81 % of the answer, which is what you would expect — the repeated letters are only two of nine, so most four-letter selections use distinct letters. An answer anywhere near 3024 but not above it would signal that a repeat case had been dropped.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q70",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 70,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "digit-strings-with-a-fixed-digit-sum",
+   "format": "single",
+   "question": "The number of seven digit integers with sum of the digits equal to 10 and formed by using the digits 1, 2 and 3 only is:",
+   "options": [
+    "42",
+    "35",
+    "77",
+    "82"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "77"
+   },
+   "answer_source": "official",
+   "solution": "**Turn the two conditions into two equations.** Suppose the integer uses the digit 1 exactly $a$ times, the digit 2 exactly $b$ times and the digit 3 exactly $c$ times. Then\n\n$$\\underbrace{a+b+c=7}_{\\text{seven digits}},\\qquad \\underbrace{a+2b+3c=10}_{\\text{digit sum is }10}.$$\n\n**Subtract the first from the second.** This is the step that makes the problem finite and small:\n\n$$b+2c=3.$$\n\n**List the non-negative solutions.** Only two exist, since $c\\le1$:\n\n| $c$ | $b$ | $a=7-b-c$ | multiset of digits |\n| :-: | :-: | :-: | --- |\n| 0 | 3 | 4 | $1,1,1,1,2,2,2$ |\n| 1 | 1 | 5 | $1,1,1,1,1,2,3$ |\n\n($c=2$ would force $b=-1$, so the list is complete.)\n\n**Count the arrangements of each multiset.**\n\n$$\\text{Case }c=0:\\quad\\frac{7!}{4!\\,3!}=\\frac{5040}{24\\times6}=35$$\n\n$$\\text{Case }c=1:\\quad\\frac{7!}{5!\\,1!\\,1!}=\\frac{5040}{120}=42$$\n\n**Add.**\n\n$$35+42=77$$\n\n**Answer: 77, option (3).**\n\n**Why no leading-digit condition is needed.** A seven-digit integer must not start with 0, but 0 is not among the digits allowed here, so every arrangement is a genuine seven-digit number and nothing has to be discarded.\n\n**Where the two wrong options come from.** They are the two cases taken separately: **35** is the answer if you find only the $1,1,1,1,2,2,2$ family, and **42** if you find only $1,1,1,1,1,2,3$. Both are the right count of the wrong set, which is why solving $b+2c=3$ exhaustively — rather than spotting one solution — is the part worth being careful about.\n\n**A sanity bound.** With no sum condition there would be $3^7=2187$ strings, and the smallest possible digit sum is 7 (all ones) with the largest 21 (all threes). A sum of 10 is near the bottom of that range, so only a small count is plausible; 77 sits comfortably there while anything in the hundreds would not.",
    "svg": null,
    "status": "published",
    "notes": ""

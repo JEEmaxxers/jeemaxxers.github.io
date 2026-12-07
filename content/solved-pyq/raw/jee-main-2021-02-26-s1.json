@@ -2219,22 +2219,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "digit-strings-with-a-fixed-digit-sum",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The number of seven digit integers with sum of the digits equal to 10 and formed by using the digits 1, 2 and 3 only is:",
+   "options": [
+    "42",
+    "35",
+    "77",
+    "82"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "77"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Turn the two conditions into two equations.** Suppose the integer uses the digit 1 exactly $a$ times, the digit 2 exactly $b$ times and the digit 3 exactly $c$ times. Then\n\n$$\\underbrace{a+b+c=7}_{\\text{seven digits}},\\qquad \\underbrace{a+2b+3c=10}_{\\text{digit sum is }10}.$$\n\n**Subtract the first from the second.** This is the step that makes the problem finite and small:\n\n$$b+2c=3.$$\n\n**List the non-negative solutions.** Only two exist, since $c\\le1$:\n\n| $c$ | $b$ | $a=7-b-c$ | multiset of digits |\n| :-: | :-: | :-: | --- |\n| 0 | 3 | 4 | $1,1,1,1,2,2,2$ |\n| 1 | 1 | 5 | $1,1,1,1,1,2,3$ |\n\n($c=2$ would force $b=-1$, so the list is complete.)\n\n**Count the arrangements of each multiset.**\n\n$$\\text{Case }c=0:\\quad\\frac{7!}{4!\\,3!}=\\frac{5040}{24\\times6}=35$$\n\n$$\\text{Case }c=1:\\quad\\frac{7!}{5!\\,1!\\,1!}=\\frac{5040}{120}=42$$\n\n**Add.**\n\n$$35+42=77$$\n\n**Answer: 77, option (3).**\n\n**Why no leading-digit condition is needed.** A seven-digit integer must not start with 0, but 0 is not among the digits allowed here, so every arrangement is a genuine seven-digit number and nothing has to be discarded.\n\n**Where the two wrong options come from.** They are the two cases taken separately: **35** is the answer if you find only the $1,1,1,1,2,2,2$ family, and **42** if you find only $1,1,1,1,1,2,3$. Both are the right count of the wrong set, which is why solving $b+2c=3$ exhaustively — rather than spotting one solution — is the part worth being careful about.\n\n**A sanity bound.** With no sum condition there would be $3^7=2187$ strings, and the smallest possible digit sum is 7 (all ones) with the largest 21 (all threes). A sum of 10 is near the bottom of that range, so only a small count is plausible; 77 sits comfortably there while anything in the hundreds would not.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q71",

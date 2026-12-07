@@ -2073,6 +2073,16 @@
    "id": "select-the-letters-then-permute",
    "name": "Select the letters, then permute them",
    "approach_note": "When a word must contain a fixed number of vowels and consonants with no letter repeated, do it in two stages: choose which **distinct** letters to use with $\\binom{\\cdot}{\\cdot}$, then arrange the chosen ones with a factorial. Repeated letters in the source word are irrelevant once repetition is banned — only the number of *distinct* vowels and consonants matters."
+  },
+  {
+   "id": "digit-strings-with-a-fixed-digit-sum",
+   "name": "Digit strings with a fixed digit sum",
+   "approach_note": "Turn the words into two equations. If the digits available are used $a,b,c,\\dots$ times, then the **length** fixes $a+b+c+\\dots$ and the **digit sum** fixes $1a+2b+3c+\\dots$; subtracting one from the other collapses them to a single small equation with only a handful of non-negative solutions. List those multisets, then count the arrangements of each with $\\dfrac{n!}{a!\\,b!\\,c!}$ and add."
+  },
+  {
+   "id": "words-of-fixed-length-from-a-word-with-repeated-letters",
+   "name": "Words of fixed length from a source word with repeated letters",
+   "approach_note": "With repetition allowed only as far as the source word permits, split by the **repeat pattern** of the four letters chosen — all distinct, one pair, two pairs, a triple — and handle each separately. Each case is (choose which letters) $\\times\\ \\dfrac{4!}{\\prod(\\text{repeats})!}$. Check first which repeats the source word can even supply: a letter appearing twice can give a pair but not a triple."
   }
  ],
  "mat.pnc.counting-functions": [
@@ -2114,6 +2124,16 @@
    "id": "first-to-n-wins-a-series",
    "name": "A series won by the first to n wins",
    "approach_note": "Condition on the game at which the winner's $n$-th win arrives. If the series ends at game $n+k$, the winner must take the last game and exactly $n-1$ of the first $n+k-1$, giving $\\binom{n+k-1}{n-1}$ sequences. Sum over $k = 0, 1, \\dots, n-1$."
+  },
+  {
+   "id": "selection-excluding-a-forbidden-pair",
+   "name": "Selections that must not contain a given pair together",
+   "approach_note": "\"X and Y not both in\" is counted backwards: **all** selections minus those containing both. Putting both in uses up two of the places, so the subtraction is a smaller binomial on the remaining people and places. Only the constrained side of the problem is adjusted — the unconstrained factor multiplies at the end, untouched."
+  },
+  {
+   "id": "triangles-from-points-with-some-collinear",
+   "name": "Triangles from points when some are collinear",
+   "approach_note": "Count every selection of three points, then remove the degenerate ones: $\\binom{n}{3}-\\binom{m}{3}$ for a set of $m$ collinear points among $n$. Three points fail to make a triangle exactly when they are collinear, so one subtraction per collinear set is all that is needed."
   }
  ],
  "mat.probability.conditional-and-independent-events": [

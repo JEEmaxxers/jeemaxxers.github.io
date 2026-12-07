@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 936,
+   "count": 939,
    "years": [
     2026,
     2025,
@@ -4317,7 +4317,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 322,
+     "count": 325,
      "units": [
       {
        "name": "Algebra",
@@ -4449,6 +4449,112 @@
              "id": "columns-from-basis-vectors",
              "name": "Read columns off Ae and rows off A-transpose e",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.pnc",
+         "slug": "pnc",
+         "fullSlug": "mat-pnc",
+         "name": "Permutations & Combinations",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "mat.pnc.arrangements",
+           "slug": "arrangements",
+           "name": "Arrangements of letters and digits",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "every-symbol-used-at-least-once",
+             "name": "Every symbol used at least once",
+             "count": 1
+            },
+            {
+             "id": "arrangements-with-a-forbidden-grouping",
+             "name": "Arrangements with a forbidden grouping",
+             "count": 1
+            },
+            {
+             "id": "select-the-letters-then-permute",
+             "name": "Select the letters, then permute them",
+             "count": 1
+            },
+            {
+             "id": "digit-strings-with-a-fixed-digit-sum",
+             "name": "Digit strings with a fixed digit sum",
+             "count": 1
+            },
+            {
+             "id": "words-of-fixed-length-from-a-word-with-repeated-letters",
+             "name": "Words of fixed length from a source word with repeated letters",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.pnc.selections",
+           "slug": "selections",
+           "name": "Selections, distributions and integer solutions",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "selection-with-a-minimum-from-each-group",
+             "name": "Selection with a minimum from each group",
+             "count": 1
+            },
+            {
+             "id": "split-a-group-across-labelled-places",
+             "name": "Splitting a group across labelled places",
+             "count": 1
+            },
+            {
+             "id": "non-negative-integer-solutions",
+             "name": "Non-negative integer solutions of a linear equation",
+             "count": 1
+            },
+            {
+             "id": "first-to-n-wins-a-series",
+             "name": "A series won by the first to n wins",
+             "count": 1
+            },
+            {
+             "id": "selection-excluding-a-forbidden-pair",
+             "name": "Selections that must not contain a given pair together",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.pnc.counting-functions",
+           "slug": "counting-functions",
+           "name": "Counting functions between finite sets",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "onto-functions-by-inclusion-exclusion",
+             "name": "Onto functions by inclusion–exclusion",
+             "count": 2
+            },
+            {
+             "id": "one-one-functions-with-constraints",
+             "name": "One-one functions under constraints",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.pnc.polygon-counting",
+           "slug": "polygon-counting",
+           "name": "Counting with the vertices of a polygon",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "triangles-and-diagonals-from-vertices",
+             "name": "Triangles and diagonals from the vertices",
+             "count": 1
             }
            ]
           }
@@ -4963,97 +5069,6 @@
             {
              "id": "vertex-and-extremum",
              "name": "Vertex of a parabola with an extremum condition",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "mat.pnc",
-         "slug": "pnc",
-         "fullSlug": "mat-pnc",
-         "name": "Permutations & Combinations",
-         "count": 11,
-         "subtopics": [
-          {
-           "id": "mat.pnc.selections",
-           "slug": "selections",
-           "name": "Selections, distributions and integer solutions",
-           "count": 4,
-           "patterns": [
-            {
-             "id": "selection-with-a-minimum-from-each-group",
-             "name": "Selection with a minimum from each group",
-             "count": 1
-            },
-            {
-             "id": "split-a-group-across-labelled-places",
-             "name": "Splitting a group across labelled places",
-             "count": 1
-            },
-            {
-             "id": "non-negative-integer-solutions",
-             "name": "Non-negative integer solutions of a linear equation",
-             "count": 1
-            },
-            {
-             "id": "first-to-n-wins-a-series",
-             "name": "A series won by the first to n wins",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.pnc.arrangements",
-           "slug": "arrangements",
-           "name": "Arrangements of letters and digits",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "every-symbol-used-at-least-once",
-             "name": "Every symbol used at least once",
-             "count": 1
-            },
-            {
-             "id": "arrangements-with-a-forbidden-grouping",
-             "name": "Arrangements with a forbidden grouping",
-             "count": 1
-            },
-            {
-             "id": "select-the-letters-then-permute",
-             "name": "Select the letters, then permute them",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.pnc.counting-functions",
-           "slug": "counting-functions",
-           "name": "Counting functions between finite sets",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "onto-functions-by-inclusion-exclusion",
-             "name": "Onto functions by inclusion–exclusion",
-             "count": 2
-            },
-            {
-             "id": "one-one-functions-with-constraints",
-             "name": "One-one functions under constraints",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.pnc.polygon-counting",
-           "slug": "polygon-counting",
-           "name": "Counting with the vertices of a polygon",
-           "count": 1,
-           "patterns": [
-            {
-             "id": "triangles-and-diagonals-from-vertices",
-             "name": "Triangles and diagonals from the vertices",
              "count": 1
             }
            ]
@@ -6348,10 +6363,10 @@
   }
  },
  "totals": {
-  "published": 936,
-  "held": 22,
-  "notTranscribed": 62,
+  "published": 939,
+  "held": 23,
+  "notTranscribed": 58,
   "subtopics": 252,
-  "patterns": 727
+  "patterns": 731
  }
 }

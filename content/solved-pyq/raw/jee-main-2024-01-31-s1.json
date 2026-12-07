@@ -750,11 +750,11 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.arrangements",
+   "pattern_id": "words-of-fixed-length-from-a-word-with-repeated-letters",
    "format": "numerical",
-   "question": "",
+   "question": "The total number of words (with or without meaning) that can be formed out of the letters of the word 'DISTRIBUTION' taken four at a time, is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -762,10 +762,10 @@
     "text": "3734"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Inventory the source word.** DISTRIBUTION has 12 letters:\n\n$$\\mathrm{D},\\ \\mathrm{I}\\times3,\\ \\mathrm{S},\\ \\mathrm{T}\\times2,\\ \\mathrm{R},\\ \\mathrm{B},\\ \\mathrm{U},\\ \\mathrm{O},\\ \\mathrm{N}$$\n\nso there are **9 distinct letters**, of which I is available three times and T twice. Those two facts control every case below — no letter can be used four times, and only I can be used three times.\n\n**Split by the repeat pattern of the four letters chosen.**\n\n**Case 1 — all four distinct.** Choose 4 of the 9 distinct letters and arrange them:\n\n$$\\binom{9}{4}\\times4!=126\\times24=3024$$\n\n**Case 2 — one pair and two other distinct letters.** The pair must be II or TT, so 2 ways; the other two letters come from the remaining 8 distinct letters; the arrangement of $XXYZ$ is $4!/2!$:\n\n$$2\\times\\binom{8}{2}\\times\\frac{4!}{2!}=2\\times28\\times12=672$$\n\n**Case 3 — two pairs.** The only two letters with duplicates are I and T, so the multiset is forced to be $\\{I,I,T,T\\}$:\n\n$$1\\times\\frac{4!}{2!\\,2!}=6$$\n\n**Case 4 — three alike and one different.** Only I occurs three times; the fourth letter is any of the other 8 distinct letters:\n\n$$8\\times\\frac{4!}{3!}=8\\times4=32$$\n\n**Case 5 — all four alike.** Impossible: no letter occurs four times. Count 0.\n\n**Add the cases.**\n\n| Pattern | Count |\n| --- | ---: |\n| all distinct | 3024 |\n| one pair + 2 distinct | 672 |\n| two pairs | 6 |\n| a triple + 1 | 32 |\n| **total** | **3734** |\n\n**Answer: 3734**\n\n**Why the cases cannot be merged.** The division by the repeats differs in each one — $4!$, $4!/2!$, $4!/2!2!$, $4!/3!$ — so a single formula cannot cover them. The usual lost marks come from forgetting the two smallest cases: the two-pair word (6) and the triple (32), worth 38 between them.\n\n**A check on the dominant term.** Case 1 alone is 3024, about 81 % of the answer, which is what you would expect — the repeated letters are only two of nine, so most four-letter selections use distinct letters. An answer anywhere near 3024 but not above it would signal that a repeat case had been dropped.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q24",

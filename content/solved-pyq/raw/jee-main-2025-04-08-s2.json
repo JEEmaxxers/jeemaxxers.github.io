@@ -226,22 +226,27 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "triangles-from-points-with-some-collinear",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "There are 12 points in a plane, no three of which are in the same straight line, except 5 points which are collinear. Then the total number of triangles that can be formed with the vertices at any three of these 12 points is",
+   "options": [
+    "210",
+    "220",
+    "(option not legible in the source)",
+    "230"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "210"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (3) did not print in the source paper; the slot shows a broken-image placeholder, so the option list cannot be transcribed faithfully. Our derivation gives 210, which is option (1), and the official key agrees: C(12,3) = 220 selections of three points, less the C(5,3) = 10 that are collinear and so degenerate, leaving 210. Held only because one option is missing, not because of any disagreement over the answer."
   },
   {
    "id": "jee-main-2025-04-08-s2-q08",

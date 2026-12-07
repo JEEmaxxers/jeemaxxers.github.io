@@ -710,11 +710,11 @@
    "unit": "Algebra",
    "chapter": "mat.pnc",
    "chapter_name": "Permutations & Combinations",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "selection-excluding-a-forbidden-pair",
    "format": "numerical",
-   "question": "",
+   "question": "There are ten boys $B_1, B_2, \\ldots, B_{10}$ and five girls $G_1, G_2, \\ldots, G_5$ in a class. Then the number of ways of forming a group consisting of three boys and three girls, if both $B_1$ and $B_2$ together should not be the members of a group, is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -722,10 +722,10 @@
     "text": "1120"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Separate the two halves of the problem.** The condition involves only boys, so the girls can be chosen freely and multiplied in at the end:\n\n$$\\text{girls}:\\ \\binom{5}{3}=10.$$\n\n**Count the boys by subtraction.** \"Not both $B_1$ and $B_2$\" is awkward to count directly, because it allows one of them, or neither. Counting the complement is easy:\n\n$$\\text{all choices of 3 boys}=\\binom{10}{3}=120.$$\n\nIf both $B_1$ and $B_2$ **are** in the group, they fill two of the three places, and the third is any of the remaining eight boys:\n\n$$\\text{choices containing both}=\\binom{8}{1}=8.$$\n\nTherefore\n\n$$\\text{allowed boy-groups}=120-8=112.$$\n\n**Multiply.**\n\n$$112\\times10=1120$$\n\n**Answer: 1120**\n\n**Check by counting forwards.** Split on how many of $B_1,B_2$ are included:\n\n| Case | Count |\n| --- | ---: |\n| neither: 3 from the other 8 | $\\binom{8}{3}=56$ |\n| exactly one: $2\\times$ (2 from the other 8) | $2\\binom{8}{2}=2(28)=56$ |\n| **total** | $112$ |\n\nThe two routes agree, which is the useful check on a subtraction argument — the forward count also makes clear that \"not both\" is a much weaker condition than \"neither\", a distinction the subtraction can hide.\n\n**The slip to avoid.** Subtracting 8 from the **final** answer rather than from the boys' count gives $1200-8=1192$. The restriction applies to the boy selection only, so the subtraction must happen before the girls' factor multiplies it — which is 10 times as large an error as it looks.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q23",
