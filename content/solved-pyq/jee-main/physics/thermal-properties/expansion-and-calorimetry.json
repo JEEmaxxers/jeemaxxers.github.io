@@ -24,16 +24,23 @@
    "name": "Balancing sensible heat against latent heat",
    "approach_note": "Write the heat given out by one portion and the heat absorbed by the other, and equate. Check whether the portion being vaporised must first be *heated* to the boiling point - that extra $mc\\Delta T$ is usually the step that decides the answer.",
    "count": 1
+  },
+  {
+   "id": "mechanical-energy-converted-into-heat",
+   "name": "Mechanical energy converted into heat",
+   "approach_note": "Equate the energy lost per unit mass to $c\\,\\Delta T$; the mass cancels, so no amount of water is needed. For a fall of height $h$ the rise is simply $gh/c$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q34",
@@ -95,6 +102,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q32",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermal-properties",
+   "chapter_name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
+   "subtopic": "phy.thermal-properties.expansion-and-calorimetry",
+   "pattern_id": "mechanical-energy-converted-into-heat",
+   "format": "single",
+   "question": "Water falls from a height of 200 m into a pool. Calculate the rise in temperature of the water assuming no heat dissipation from the water in the pool. (Take $g = 10$ m/s$^2$, specific heat of water $= 4200$ J/(kg K))",
+   "options": [
+    "0.23 K",
+    "0.48 K",
+    "0.14 K",
+    "0.36 K"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "0.48 K"
+   },
+   "answer_source": "official",
+   "solution": "**Where the energy goes.** Take a mass $m$ of water falling through $h = 200$ m. It arrives with kinetic energy $mgh$, and on striking the pool that organised motion is churned up and ends as internal energy. With no heat escaping, all of it warms the water:\n\n$$mgh = mc\\,\\Delta T.$$\n\n**The mass cancels.**\n\n$$\\Delta T = \\frac{gh}{c} = \\frac{10 \\times 200}{4200} = \\frac{2000}{4200} = 0.476\\ \\text{K}.$$\n\n**The answer is 0.48 K.**",
+   "svg": null,
+   "status": "published",
+   "notes": "That the mass drops out is why the question can be answered without being told how much water falls. The number is small — a 200 m waterfall warms its water by about half a degree — which is why temperature differences at the foot of real falls are swamped by evaporation and mixing with the surroundings."
   }
  ]
 }

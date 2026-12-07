@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 969,
+   "count": 971,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 321,
+     "count": 323,
      "units": [
       {
        "name": "General & Mechanics",
@@ -954,6 +954,51 @@
        "name": "Thermal Physics",
        "chapters": [
         {
+         "id": "phy.thermal-properties",
+         "slug": "thermal-properties",
+         "fullSlug": "phy-thermal-properties",
+         "name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
+         "count": 4,
+         "subtopics": [
+          {
+           "id": "phy.thermal-properties.expansion-and-calorimetry",
+           "slug": "expansion-and-calorimetry",
+           "name": "Thermal expansion and calorimetry",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "successive-expansions-over-equal-temperature-steps",
+             "name": "Two successive expansions over equal temperature steps",
+             "count": 1
+            },
+            {
+             "id": "balancing-sensible-heat-against-latent-heat",
+             "name": "Balancing sensible heat against latent heat",
+             "count": 1
+            },
+            {
+             "id": "mechanical-energy-converted-into-heat",
+             "name": "Mechanical energy converted into heat",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.thermal-properties.conduction",
+           "slug": "conduction",
+           "name": "Conduction through slabs and rods",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "junction-temperature-of-two-slabs-in-series",
+             "name": "Junction temperature of two slabs in series",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.kinetic-theory",
          "slug": "kinetic-theory",
          "fullSlug": "phy-kinetic-theory",
@@ -1095,33 +1140,6 @@
             {
              "id": "temperature-from-a-given-P-V-relation",
              "name": "Temperature from a prescribed P–V relation",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.thermal-properties",
-         "slug": "thermal-properties",
-         "fullSlug": "phy-thermal-properties",
-         "name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
-         "count": 2,
-         "subtopics": [
-          {
-           "id": "phy.thermal-properties.expansion-and-calorimetry",
-           "slug": "expansion-and-calorimetry",
-           "name": "Thermal expansion and calorimetry",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "successive-expansions-over-equal-temperature-steps",
-             "name": "Two successive expansions over equal temperature steps",
-             "count": 1
-            },
-            {
-             "id": "balancing-sensible-heat-against-latent-heat",
-             "name": "Balancing sensible heat against latent heat",
              "count": 1
             }
            ]
@@ -6528,10 +6546,10 @@
   }
  },
  "totals": {
-  "published": 969,
+  "published": 971,
   "held": 25,
-  "notTranscribed": 26,
-  "subtopics": 257,
-  "patterns": 757
+  "notTranscribed": 24,
+  "subtopics": 258,
+  "patterns": 759
  }
 }

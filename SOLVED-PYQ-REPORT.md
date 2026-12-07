@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **300** |
+| **Published so far** | **302** |
 | Held (not published) | 19 |
-| Not yet transcribed | 26 |
+| Not yet transcribed | 24 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 99 | 92 | 109 | 300 |
-| Subtopics used | 62 | 57 | 60 | 179 |
-| Patterns used | 94 | 86 | 99 | 279 |
+| Published questions | 101 | 92 | 109 | 302 |
+| Subtopics used | 64 | 57 | 60 | 181 |
+| Patterns used | 96 | 86 | 99 | 281 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-969 published, 25 held, 26 still to transcribe, of 1020 questions in the two
-batches. Built site: 656 pages. `node scripts/audit.mjs --dist` passes.
+971 published, 25 held, 24 still to transcribe, of 1020 questions in the two
+batches. Built site: 657 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -215,6 +215,7 @@ batches. Built site: 656 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Circles | 2 | 2 | 2 |
 | Mathematics | Trigonometry | 3 | 3 | 3 |
 | Physics | Centre of Mass & Collisions | 2 | 1 | 2 |
+| Physics | Thermal Properties of Matter | 2 | 2 | 2 |
 
 ---
 
@@ -282,7 +283,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 58 |
+| Original SVG figures drawn and published (batch 2 so far) | 59 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

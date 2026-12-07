@@ -294,22 +294,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermal-properties",
    "chapter_name": "Thermal Properties: Expansion, Calorimetry, Heat Transfer",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermal-properties.conduction",
+   "pattern_id": "junction-temperature-of-two-slabs-in-series",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The temperature $\\theta$ at the junction of two insulating sheets, having thermal resistances $R_1$ and $R_2$ as well as top and bottom temperatures $\\theta_1$ and $\\theta_2$ (as shown in figure) is given by:",
+   "options": [
+    "$\\dfrac{\\theta_1 R_2 + \\theta_2 R_1}{R_1 + R_2}$",
+    "$\\dfrac{\\theta_1 R_1 + \\theta_2 R_2}{R_1 + R_2}$",
+    "$\\dfrac{\\theta_1 R_2 - \\theta_2 R_1}{R_2 - R_1}$",
+    "$\\dfrac{\\theta_2 R_2 - \\theta_1 R_1}{R_2 - R_1}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\dfrac{\\theta_1 R_2 + \\theta_2 R_1}{R_1 + R_2}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The steady state.** The two sheets are stacked, so all the heat that crosses one must cross the other — there is nowhere else for it to go and nothing is accumulating. The heat current is the same in both:\n\n$$H = \\frac{\\Delta\\theta}{R}.$$\n\nTaking $\\theta_1$ as the hotter face (the direction only changes the sign throughout, not the answer),\n\n$$\\frac{\\theta_1 - \\theta}{R_1} = \\frac{\\theta - \\theta_2}{R_2}.$$\n\n**Solve for $\\theta$.** Cross-multiplying,\n\n$$R_2(\\theta_1 - \\theta) = R_1(\\theta - \\theta_2)$$\n\n$$\\theta_1 R_2 + \\theta_2 R_1 = \\theta(R_1 + R_2)$$\n\n$$\\theta = \\frac{\\theta_1 R_2 + \\theta_2 R_1}{R_1 + R_2}.$$\n\n**The answer is $\\dfrac{\\theta_1 R_2 + \\theta_2 R_1}{R_1 + R_2}$.**",
+   "svg": "<svg viewBox=\"0 0 285 195\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two insulating sheets stacked one on the other, the upper of thermal resistance R2 and the lower of thermal resistance R1, with the top face at temperature theta 2, the junction at theta and the bottom face at theta 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Two insulating sheets in series, with the junction temperature theta between the face temperatures theta 1 and theta 2</title><rect x=\"30\" y=\"55\" width=\"200\" height=\"110\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"110\" x2=\"230\" y2=\"110\" stroke-width=\"1.8\"/><line x1=\"37\" y1=\"59\" x2=\"37\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"59\" x2=\"46\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"55\" y1=\"59\" x2=\"55\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"64\" y1=\"59\" x2=\"64\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"73\" y1=\"59\" x2=\"73\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"82\" y1=\"59\" x2=\"82\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"91\" y1=\"59\" x2=\"91\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"100\" y1=\"59\" x2=\"100\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"109\" y1=\"59\" x2=\"109\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"154\" y1=\"59\" x2=\"154\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"163\" y1=\"59\" x2=\"163\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"172\" y1=\"59\" x2=\"172\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"181\" y1=\"59\" x2=\"181\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"190\" y1=\"59\" x2=\"190\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"199\" y1=\"59\" x2=\"199\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"208\" y1=\"59\" x2=\"208\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"217\" y1=\"59\" x2=\"217\" y2=\"106\" stroke-width=\"0.9\"/><line x1=\"32\" y1=\"161\" x2=\"46\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"43\" y1=\"161\" x2=\"57\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"54\" y1=\"161\" x2=\"68\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"65\" y1=\"161\" x2=\"79\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"76\" y1=\"161\" x2=\"90\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"87\" y1=\"161\" x2=\"101\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"98\" y1=\"161\" x2=\"112\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"153\" y1=\"161\" x2=\"167\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"164\" y1=\"161\" x2=\"178\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"175\" y1=\"161\" x2=\"189\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"186\" y1=\"161\" x2=\"200\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"197\" y1=\"161\" x2=\"211\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"208\" y1=\"161\" x2=\"222\" y2=\"114\" stroke-width=\"0.9\"/><line x1=\"219\" y1=\"161\" x2=\"227\" y2=\"114\" stroke-width=\"0.9\"/><text x=\"131\" y=\"87.5\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R<tspan font-size=\"11\" dy=\"4\">2</tspan></text><text x=\"131\" y=\"142.5\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R<tspan font-size=\"11\" dy=\"4\">1</tspan></text><line x1=\"230\" y1=\"55\" x2=\"238\" y2=\"55\" stroke-width=\"1\"/><line x1=\"230\" y1=\"110\" x2=\"238\" y2=\"110\" stroke-width=\"1\"/><line x1=\"230\" y1=\"165\" x2=\"238\" y2=\"165\" stroke-width=\"1\"/><text x=\"242\" y=\"60\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">θ<tspan font-size=\"11\" dy=\"4\">2</tspan></text><text x=\"242\" y=\"115\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"242\" y=\"170\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">θ<tspan font-size=\"11\" dy=\"4\">1</tspan></text></svg>",
+   "status": "published",
+   "notes": "Each face temperature is weighted by the *other* sheet's resistance — the cross-pairing is the thing to get right, and option 2 is the same expression with the weights swapped. Two checks: if $R_1 = R_2$ the junction sits exactly halfway, and if $R_1 \\to 0$ then $\\theta \\to \\theta_1$, the junction taking the temperature of the face it is barely separated from."
   },
   {
    "id": "jee-main-2021-02-26-s1-q10",

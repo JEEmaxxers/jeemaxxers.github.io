@@ -4035,6 +4035,13 @@
    "approach_note": "An LED glows when the gate driving it outputs 1, so turn the question into a condition on the gate outputs and work *backwards* through the network. When two indicators must glow at once, take the conditions together — usually one of them forces most of the inputs."
   }
  ],
+ "phy.thermal-properties.conduction": [
+  {
+   "id": "junction-temperature-of-two-slabs-in-series",
+   "name": "Junction temperature of two slabs in series",
+   "approach_note": "In the steady state the same heat current passes through both slabs, so set $(\\theta_1-\\theta)/R_1 = (\\theta-\\theta_2)/R_2$ and solve. The result is the weighted mean in which each face temperature is weighted by the *other* slab's resistance."
+  }
+ ],
  "phy.thermal-properties.expansion-and-calorimetry": [
   {
    "id": "successive-expansions-over-equal-temperature-steps",
@@ -4045,6 +4052,11 @@
    "id": "balancing-sensible-heat-against-latent-heat",
    "name": "Balancing sensible heat against latent heat",
    "approach_note": "Write the heat given out by one portion and the heat absorbed by the other, and equate. Check whether the portion being vaporised must first be *heated* to the boiling point - that extra $mc\\Delta T$ is usually the step that decides the answer."
+  },
+  {
+   "id": "mechanical-energy-converted-into-heat",
+   "name": "Mechanical energy converted into heat",
+   "approach_note": "Equate the energy lost per unit mass to $c\\,\\Delta T$; the mass cancels, so no amount of water is needed. For a fall of height $h$ the rise is simply $gh/c$."
   }
  ],
  "phy.thermodynamics.adiabatic-processes": [
