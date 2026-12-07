@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 901,
+   "count": 905,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 302,
+     "count": 306,
      "units": [
       {
        "name": "General & Mechanics",
@@ -936,6 +936,81 @@
        "name": "Thermal Physics",
        "chapters": [
         {
+         "id": "phy.kinetic-theory",
+         "slug": "kinetic-theory",
+         "fullSlug": "phy-kinetic-theory",
+         "name": "Kinetic Theory of Gases & Radiation",
+         "count": 11,
+         "subtopics": [
+          {
+           "id": "phy.kinetic-theory.ideal-gas-and-mixtures",
+           "slug": "ideal-gas-and-mixtures",
+           "name": "Ideal gas equation, mixtures and connected vessels",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "moles-of-each-component-in-a-gas-mixture",
+             "name": "Splitting a gas mixture into its two components",
+             "count": 1
+            },
+            {
+             "id": "temperature-of-a-mixture-of-two-gas-samples",
+             "name": "Temperature when two gas samples are mixed",
+             "count": 2
+            },
+            {
+             "id": "two-connected-vessels-at-different-temperatures",
+             "name": "Two joined vessels held at different temperatures",
+             "count": 1
+            },
+            {
+             "id": "expansion-coefficient-from-a-polytropic-relation",
+             "name": "Volume expansion coefficient from a P-T relation",
+             "count": 1
+            },
+            {
+             "id": "equilibrium-pressure-when-a-partition-is-removed",
+             "name": "Equilibrium pressure when a partition is removed",
+             "count": 1
+            },
+            {
+             "id": "reading-pressure-from-the-slope-of-a-v-t-line",
+             "name": "Reading the pressure off the slope of a V–T line",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.kinetic-theory.molecular-energy-and-speeds",
+           "slug": "molecular-energy-and-speeds",
+           "name": "Molecular energy, speeds and degrees of freedom",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "kinetic-energy-versus-rms-speed-assertion",
+             "name": "Average kinetic energy against r.m.s. speed",
+             "count": 1
+            },
+            {
+             "id": "internal-energy-and-gamma-relations",
+             "name": "Internal energy, Cv and the gamma-f relation",
+             "count": 1
+            },
+            {
+             "id": "kinetic-energy-of-a-moving-vessel-becoming-internal-energy",
+             "name": "The bulk kinetic energy of a vessel becoming internal energy",
+             "count": 1
+            },
+            {
+             "id": "which-molecular-parameter-is-temperature-only",
+             "name": "Which molecular parameter depends on temperature alone",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "phy.thermodynamics",
          "slug": "thermodynamics",
          "fullSlug": "phy-thermodynamics",
@@ -1002,61 +1077,6 @@
             {
              "id": "temperature-from-a-given-P-V-relation",
              "name": "Temperature from a prescribed P–V relation",
-             "count": 1
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "phy.kinetic-theory",
-         "slug": "kinetic-theory",
-         "fullSlug": "phy-kinetic-theory",
-         "name": "Kinetic Theory of Gases & Radiation",
-         "count": 7,
-         "subtopics": [
-          {
-           "id": "phy.kinetic-theory.ideal-gas-and-mixtures",
-           "slug": "ideal-gas-and-mixtures",
-           "name": "Ideal gas equation, mixtures and connected vessels",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "moles-of-each-component-in-a-gas-mixture",
-             "name": "Splitting a gas mixture into its two components",
-             "count": 1
-            },
-            {
-             "id": "temperature-of-a-mixture-of-two-gas-samples",
-             "name": "Temperature when two gas samples are mixed",
-             "count": 2
-            },
-            {
-             "id": "two-connected-vessels-at-different-temperatures",
-             "name": "Two joined vessels held at different temperatures",
-             "count": 1
-            },
-            {
-             "id": "expansion-coefficient-from-a-polytropic-relation",
-             "name": "Volume expansion coefficient from a P-T relation",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.kinetic-theory.molecular-energy-and-speeds",
-           "slug": "molecular-energy-and-speeds",
-           "name": "Molecular energy, speeds and degrees of freedom",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "kinetic-energy-versus-rms-speed-assertion",
-             "name": "Average kinetic energy against r.m.s. speed",
-             "count": 1
-            },
-            {
-             "id": "internal-energy-and-gamma-relations",
-             "name": "Internal energy, Cv and the gamma-f relation",
              "count": 1
             }
            ]
@@ -6190,10 +6210,10 @@
   }
  },
  "totals": {
-  "published": 901,
+  "published": 905,
   "held": 21,
-  "notTranscribed": 98,
+  "notTranscribed": 94,
   "subtopics": 246,
-  "patterns": 704
+  "patterns": 708
  }
 }

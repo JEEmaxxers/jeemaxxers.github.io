@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **232** |
+| **Published so far** | **236** |
 | Held (not published) | 15 |
-| Not yet transcribed | 98 |
+| Not yet transcribed | 94 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 80 | 55 | 97 | 232 |
+| Published questions | 84 | 55 | 97 | 236 |
 | Subtopics used | 40 | 33 | 45 | 118 |
-| Patterns used | 75 | 51 | 87 | 213 |
+| Patterns used | 79 | 51 | 87 | 217 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-901 published, 21 held, 98 still to transcribe, of 1020 questions in the two
+905 published, 21 held, 94 still to transcribe, of 1020 questions in the two
 batches. Built site: 645 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -195,6 +195,7 @@ batches. Built site: 645 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Wave Optics | 4 | 3 | 4 |
 | Physics | Dual Nature of Matter & Radiation | 4 | 2 | 4 |
 | Physics | Waves | 2 | 2 | 2 |
+| Physics | Kinetic Theory of Gases | 4 | 2 | 4 |
 
 ---
 
@@ -258,7 +259,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 42 |
+| Original SVG figures drawn and published (batch 2 so far) | 43 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

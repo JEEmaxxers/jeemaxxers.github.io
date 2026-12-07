@@ -36,15 +36,30 @@
    "name": "Volume expansion coefficient from a P-T relation",
    "approach_note": "Use $PV = nRT$ to turn the given relation between $P$ and $T$ into one between $V$ and $T$ alone. If it comes out as $V \\propto T^{\\,k}$, then $\\gamma_V = (1/V)(dV/dT) = k/T$ immediately.",
    "count": 1
+  },
+  {
+   "id": "equilibrium-pressure-when-a-partition-is-removed",
+   "name": "Equilibrium pressure when a partition is removed",
+   "approach_note": "The container is rigid and insulated, so no work is done and no heat escapes: the total internal energy, and hence $\\sum n_{i}T_{i}$, is unchanged. Since $nRT=PV$ for each side, that conserved quantity is just $\\sum P_{i}V_{i}$ — so $P_{f}V_{\\text{total}}=P_{1}V_{1}+P_{2}V_{2}$ directly, with no need to find a single temperature or mole count.",
+   "count": 1
+  },
+  {
+   "id": "reading-pressure-from-the-slope-of-a-v-t-line",
+   "name": "Reading the pressure off the slope of a V–T line",
+   "approach_note": "An isobar on a $V$–$T$ diagram is a straight line through the origin of slope $nR/P$. Pressure is therefore **inversely** proportional to the slope: the steeper line is the *lower* pressure. Always write $V=(nR/P)T$ out before comparing — reading the graph by eye reverses the inequality as often as not.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 5,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q34",
@@ -210,6 +225,67 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q38",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 38,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "reading-pressure-from-the-slope-of-a-v-t-line",
+   "format": "single",
+   "question": "The given figure represents two isobaric processes for the same mass of an ideal gas, then",
+   "options": [
+    "$P_{1}>P_{2}$",
+    "$P_{2}>P_{1}$",
+    "$P_{1}=P_{2}$",
+    "$P_{2}\\geq P_{1}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$P_{1}>P_{2}$"
+   },
+   "answer_source": "official",
+   "solution": "**Put the isobar in slope-intercept form.** For a fixed mass of ideal gas at constant pressure,\n\n$$PV=nRT\\ \\Longrightarrow\\ V=\\left(\\frac{nR}{P}\\right)T.$$\n\nOn a $V$ against $T$ plot this is a straight line through the origin — which is exactly what the figure shows — with\n\n$$\\text{slope}=\\frac{nR}{P}.$$\n\n**The crucial inversion.** Since $n$ and $R$ are the same for both processes (same mass of the same gas), the slope is **inversely** proportional to the pressure:\n\n$$\\text{steeper line}\\ \\Longleftrightarrow\\ \\text{smaller }P.$$\n\n**Read the figure.** The line labelled $P_{2}$ is the steeper of the two, so it corresponds to the *lower* pressure:\n\n$$\\frac{nR}{P_{2}}>\\frac{nR}{P_{1}}\\ \\Longrightarrow\\ P_{2}<P_{1}\\ \\Longrightarrow\\ P_{1}>P_{2}.$$\n\n**Answer: $P_{1}>P_{2}$, option (1).**\n\n**A concrete way to see it.** Pick any single temperature $T_{0}$ and read off the two volumes. The steeper line gives the larger volume there. Same gas, same temperature, more volume — by $P=nRT/V$ that must be the lower pressure. Reasoning from one vertical slice like this is more reliable than trying to picture the inverse relation in the abstract.\n\n**Why (3) and (4) are out.** The two lines have visibly different slopes, so the pressures are different: $P_{1}=P_{2}$ is wrong, and $P_{2}\\geq P_{1}$ is wrong twice over — it has the inequality the wrong way round *and* admits equality.\n\n**The companion fact.** On a $P$–$V$ diagram the isotherms behave the opposite way: a hyperbola further from the origin is the *higher* temperature. The lesson is to write the equation of the line or curve before comparing anything, rather than relying on which looks bigger.",
+   "svg": "<svg viewBox=\"0 0 230 160\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 35 125 L 190 125\"/><path d=\"M 190 125 L 183 121.4 L 183 128.6 Z\" fill=\"currentColor\"/><path d=\"M 35 125 L 35 25\"/><path d=\"M 35 25 L 31.4 32 L 38.6 32 Z\" fill=\"currentColor\"/><path d=\"M 35 125 L 104 40\"/><path d=\"M 35 125 L 132 64\"/><text x=\"28\" y=\"30\" font-size=\"13\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"27\" y=\"139\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"202\" y=\"130\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">T</text><text x=\"110\" y=\"36\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"119\" y=\"40\" font-size=\"10\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"138\" y=\"60\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"147\" y=\"64\" font-size=\"10\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">1</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q25",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 25,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "equilibrium-pressure-when-a-partition-is-removed",
+   "format": "numerical",
+   "question": "A container is divided into two chambers by a partition. The volume of first chamber is 4.5 litre and second chamber is 5.5 litre. The first chamber contain 3.0 moles of gas at pressure 2.0 atm and second chamber contain 4.0 moles of gas at pressure 3.0 atm. After the partition is removed and the mixture attains equilibrium, then, the common equilibrium pressure existing in the mixture is $x\\times10^{-1}$ atm. Value of $x$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 26,
+    "text": "26"
+   },
+   "answer_source": "official",
+   "solution": "**What is conserved.** The container is rigid, so the gas does no work on anything outside, and nothing suggests heat is exchanged with the surroundings. The total internal energy is therefore unchanged. For an ideal gas $U=nC_{V}T$, so with the same gas throughout,\n\n$$n_{1}T_{1}+n_{2}T_{2}=\\left(n_{1}+n_{2}\\right)T_{f}.$$\n\n**Turn that into pressures.** Each term $nT$ equals $PV/R$ by the ideal gas law, so multiplying through by $R$:\n\n$$P_{1}V_{1}+P_{2}V_{2}=P_{f}V_{\\text{total}}.$$\n\nThis is the whole solution. Neither the temperatures nor $C_{V}$ nor even the mole numbers are needed — they cancel out.\n\n**Substitute.**\n\n$$P_{f}=\\frac{P_{1}V_{1}+P_{2}V_{2}}{V_{1}+V_{2}}=\\frac{(2.0)(4.5)+(3.0)(5.5)}{4.5+5.5}=\\frac{9.0+16.5}{10.0}=\\frac{25.5}{10}=2.55\\ \\text{atm}.$$\n\n**Match the requested form.**\n\n$$2.55\\ \\text{atm}=25.5\\times10^{-1}\\ \\text{atm}\\ \\Longrightarrow\\ x=25.5.$$\n\n**Entering the answer.** The numerical-answer boxes in this paper take integers, so $25.5$ must be rounded, and the official answer is **26**. The physics gives $25.5$ exactly; only the entry format turns it into $26$. Worth noticing that the value falls on a half, so round-half-up is what the key applies.\n\n**Answer: 26** (from an exact $x=25.5$)\n\n**A check on the size.** The final pressure must lie between $2.0$ and $3.0$ atm, and closer to $3.0$ since the higher-pressure chamber is the larger one. $2.55$ sits just over halfway, exactly as the volume weighting predicts: the answer is the volume-weighted mean of the two pressures.\n\n**What the mole numbers are for.** They let you confirm the two chambers really were at different temperatures — $T_{1}=P_{1}V_{1}/n_{1}R=3.0/R$ and $T_{2}=P_{2}V_{2}/n_{2}R=4.125/R$ — so this is a genuine mixing problem and not two samples already in equilibrium. The final temperature is $T_{f}=25.5/(7R)\\approx3.64/R$, between the two, as it must be. But none of that is needed to answer the question.\n\n**The slip to avoid.** Averaging the pressures without weighting by volume gives $2.5$ atm and $x=25$. The volumes differ, so the weighting matters.",
+   "svg": null,
+   "status": "published",
+   "notes": "The exact arithmetic gives x = 25.5. The paper's numerical-answer boxes take integers, and the official key records 26, so the solution carries the exact value through and states the rounding explicitly rather than silently presenting 26 as the computed result."
   }
  ]
 }

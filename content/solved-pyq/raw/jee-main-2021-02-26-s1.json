@@ -802,11 +802,11 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "equilibrium-pressure-when-a-partition-is-removed",
    "format": "numerical",
-   "question": "",
+   "question": "A container is divided into two chambers by a partition. The volume of first chamber is 4.5 litre and second chamber is 5.5 litre. The first chamber contain 3.0 moles of gas at pressure 2.0 atm and second chamber contain 4.0 moles of gas at pressure 3.0 atm. After the partition is removed and the mixture attains equilibrium, then, the common equilibrium pressure existing in the mixture is $x\\times10^{-1}$ atm. Value of $x$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -814,10 +814,10 @@
     "text": "26"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What is conserved.** The container is rigid, so the gas does no work on anything outside, and nothing suggests heat is exchanged with the surroundings. The total internal energy is therefore unchanged. For an ideal gas $U=nC_{V}T$, so with the same gas throughout,\n\n$$n_{1}T_{1}+n_{2}T_{2}=\\left(n_{1}+n_{2}\\right)T_{f}.$$\n\n**Turn that into pressures.** Each term $nT$ equals $PV/R$ by the ideal gas law, so multiplying through by $R$:\n\n$$P_{1}V_{1}+P_{2}V_{2}=P_{f}V_{\\text{total}}.$$\n\nThis is the whole solution. Neither the temperatures nor $C_{V}$ nor even the mole numbers are needed — they cancel out.\n\n**Substitute.**\n\n$$P_{f}=\\frac{P_{1}V_{1}+P_{2}V_{2}}{V_{1}+V_{2}}=\\frac{(2.0)(4.5)+(3.0)(5.5)}{4.5+5.5}=\\frac{9.0+16.5}{10.0}=\\frac{25.5}{10}=2.55\\ \\text{atm}.$$\n\n**Match the requested form.**\n\n$$2.55\\ \\text{atm}=25.5\\times10^{-1}\\ \\text{atm}\\ \\Longrightarrow\\ x=25.5.$$\n\n**Entering the answer.** The numerical-answer boxes in this paper take integers, so $25.5$ must be rounded, and the official answer is **26**. The physics gives $25.5$ exactly; only the entry format turns it into $26$. Worth noticing that the value falls on a half, so round-half-up is what the key applies.\n\n**Answer: 26** (from an exact $x=25.5$)\n\n**A check on the size.** The final pressure must lie between $2.0$ and $3.0$ atm, and closer to $3.0$ since the higher-pressure chamber is the larger one. $2.55$ sits just over halfway, exactly as the volume weighting predicts: the answer is the volume-weighted mean of the two pressures.\n\n**What the mole numbers are for.** They let you confirm the two chambers really were at different temperatures — $T_{1}=P_{1}V_{1}/n_{1}R=3.0/R$ and $T_{2}=P_{2}V_{2}/n_{2}R=4.125/R$ — so this is a genuine mixing problem and not two samples already in equilibrium. The final temperature is $T_{f}=25.5/(7R)\\approx3.64/R$, between the two, as it must be. But none of that is needed to answer the question.\n\n**The slip to avoid.** Averaging the pressures without weighting by volume gives $2.5$ atm and $x=25$. The volumes differ, so the weighting matters.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The exact arithmetic gives x = 25.5. The paper's numerical-answer boxes take integers, and the official key records 26, so the solution carries the exact value through and states the rounding explicitly rather than silently presenting 26 as the computed result."
   },
   {
    "id": "jee-main-2021-02-26-s1-q26",

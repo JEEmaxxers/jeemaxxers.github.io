@@ -3314,6 +3314,16 @@
    "id": "expansion-coefficient-from-a-polytropic-relation",
    "name": "Volume expansion coefficient from a P-T relation",
    "approach_note": "Use $PV = nRT$ to turn the given relation between $P$ and $T$ into one between $V$ and $T$ alone. If it comes out as $V \\propto T^{\\,k}$, then $\\gamma_V = (1/V)(dV/dT) = k/T$ immediately."
+  },
+  {
+   "id": "equilibrium-pressure-when-a-partition-is-removed",
+   "name": "Equilibrium pressure when a partition is removed",
+   "approach_note": "The container is rigid and insulated, so no work is done and no heat escapes: the total internal energy, and hence $\\sum n_{i}T_{i}$, is unchanged. Since $nRT=PV$ for each side, that conserved quantity is just $\\sum P_{i}V_{i}$ — so $P_{f}V_{\\text{total}}=P_{1}V_{1}+P_{2}V_{2}$ directly, with no need to find a single temperature or mole count."
+  },
+  {
+   "id": "reading-pressure-from-the-slope-of-a-v-t-line",
+   "name": "Reading the pressure off the slope of a V–T line",
+   "approach_note": "An isobar on a $V$–$T$ diagram is a straight line through the origin of slope $nR/P$. Pressure is therefore **inversely** proportional to the slope: the steeper line is the *lower* pressure. Always write $V=(nR/P)T$ out before comparing — reading the graph by eye reverses the inequality as often as not."
   }
  ],
  "phy.kinetic-theory.molecular-energy-and-speeds": [
@@ -3326,6 +3336,16 @@
    "id": "internal-energy-and-gamma-relations",
    "name": "Internal energy, Cv and the gamma-f relation",
    "approach_note": "Check each standard formula separately: $\\Delta U = nC_V\\Delta T$ with $C_V = R/(\\gamma-1)$, and $\\gamma = 1 + 2/f$. Both can be true while one is not the *reason* for the other - $C_V = R/(\\gamma-1)$ comes from Mayer's relation, not from counting degrees of freedom."
+  },
+  {
+   "id": "kinetic-energy-of-a-moving-vessel-becoming-internal-energy",
+   "name": "The bulk kinetic energy of a vessel becoming internal energy",
+   "approach_note": "Stopping the vessel converts the gas's ordered kinetic energy $\\tfrac12mv^{2}$ into disordered internal energy $nC_{V}\\Delta T$, with $n=m/M$. The mass cancels, leaving $\\Delta T=\\dfrac{Mv^{2}}{2C_{V}}$. Get $C_{V}$ from $\\gamma$ via $C_{V}=\\dfrac{R}{\\gamma-1}$ rather than guessing the atomicity — here $\\gamma=1.4$ gives $C_{V}=\\tfrac52R$."
+  },
+  {
+   "id": "which-molecular-parameter-is-temperature-only",
+   "name": "Which molecular parameter depends on temperature alone",
+   "approach_note": "Temperature is *defined* by the average translational kinetic energy, $\\overline{E}=\\tfrac32k_{B}T$, with no reference to the gas. Everything else carries the molecular mass: $v_{\\text{rms}}=\\sqrt{3k_{B}T/m}$ and $p_{\\text{rms}}=\\sqrt{3mk_{B}T}$ move in *opposite* directions with $m$, which is the quickest way to see that neither can be gas-independent."
   }
  ],
  "phy.laws-of-motion.apparent-weight-in-a-lift": [

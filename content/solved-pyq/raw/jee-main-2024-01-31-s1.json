@@ -1221,22 +1221,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.ideal-gas-and-mixtures",
+   "pattern_id": "reading-pressure-from-the-slope-of-a-v-t-line",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The given figure represents two isobaric processes for the same mass of an ideal gas, then",
+   "options": [
+    "$P_{1}>P_{2}$",
+    "$P_{2}>P_{1}$",
+    "$P_{1}=P_{2}$",
+    "$P_{2}\\geq P_{1}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$P_{1}>P_{2}$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Put the isobar in slope-intercept form.** For a fixed mass of ideal gas at constant pressure,\n\n$$PV=nRT\\ \\Longrightarrow\\ V=\\left(\\frac{nR}{P}\\right)T.$$\n\nOn a $V$ against $T$ plot this is a straight line through the origin — which is exactly what the figure shows — with\n\n$$\\text{slope}=\\frac{nR}{P}.$$\n\n**The crucial inversion.** Since $n$ and $R$ are the same for both processes (same mass of the same gas), the slope is **inversely** proportional to the pressure:\n\n$$\\text{steeper line}\\ \\Longleftrightarrow\\ \\text{smaller }P.$$\n\n**Read the figure.** The line labelled $P_{2}$ is the steeper of the two, so it corresponds to the *lower* pressure:\n\n$$\\frac{nR}{P_{2}}>\\frac{nR}{P_{1}}\\ \\Longrightarrow\\ P_{2}<P_{1}\\ \\Longrightarrow\\ P_{1}>P_{2}.$$\n\n**Answer: $P_{1}>P_{2}$, option (1).**\n\n**A concrete way to see it.** Pick any single temperature $T_{0}$ and read off the two volumes. The steeper line gives the larger volume there. Same gas, same temperature, more volume — by $P=nRT/V$ that must be the lower pressure. Reasoning from one vertical slice like this is more reliable than trying to picture the inverse relation in the abstract.\n\n**Why (3) and (4) are out.** The two lines have visibly different slopes, so the pressures are different: $P_{1}=P_{2}$ is wrong, and $P_{2}\\geq P_{1}$ is wrong twice over — it has the inequality the wrong way round *and* admits equality.\n\n**The companion fact.** On a $P$–$V$ diagram the isotherms behave the opposite way: a hyperbola further from the origin is the *higher* temperature. The lesson is to write the equation of the line or curve before comparing anything, rather than relying on which looks bigger.",
+   "svg": "<svg viewBox=\"0 0 230 160\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 35 125 L 190 125\"/><path d=\"M 190 125 L 183 121.4 L 183 128.6 Z\" fill=\"currentColor\"/><path d=\"M 35 125 L 35 25\"/><path d=\"M 35 25 L 31.4 32 L 38.6 32 Z\" fill=\"currentColor\"/><path d=\"M 35 125 L 104 40\"/><path d=\"M 35 125 L 132 64\"/><text x=\"28\" y=\"30\" font-size=\"13\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"27\" y=\"139\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"202\" y=\"130\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">T</text><text x=\"110\" y=\"36\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"119\" y=\"40\" font-size=\"10\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"138\" y=\"60\" font-size=\"13\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"147\" y=\"64\" font-size=\"10\" font-style=\"italic\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">1</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q39",
@@ -1250,22 +1255,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.kinetic-theory",
    "chapter_name": "Kinetic Theory of Gases & Radiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+   "pattern_id": "which-molecular-parameter-is-temperature-only",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The parameter that remains the same for molecules of all gases at a given temperature is:",
+   "options": [
+    "mass",
+    "speed",
+    "momentum",
+    "kinetic energy"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "kinetic energy"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Start from what temperature actually means.** In kinetic theory, the absolute temperature is *defined* through the average translational kinetic energy of a molecule:\n\n$$\\overline{E}=\\frac32k_{B}T.$$\n\nNothing on the right refers to the gas — no molecular mass, no molecular size, no atomicity. So at a given $T$, a helium molecule and a xenon molecule have **the same** average translational kinetic energy.\n\n**Answer: kinetic energy, option (4).**\n\n**Check each of the others against the same relation.**\n\n- **Mass.** Plainly gas-dependent: $4$ u for helium, $32$ u for oxygen, $131$ u for xenon. Nothing about temperature could make these equal.\n- **Speed.** From $\\tfrac12m\\overline{v^{2}}=\\tfrac32k_{B}T$,\n\n$$v_{\\text{rms}}=\\sqrt{\\frac{3k_{B}T}{m}},$$\n\nwhich *falls* as $m$ rises. At room temperature hydrogen molecules average about $1920$ m s$^{-1}$ and oxygen about $480$ — a factor of four apart, because $\\sqrt{32/2}=4$.\n- **Momentum.** From the same relation,\n\n$$p_{\\text{rms}}=mv_{\\text{rms}}=\\sqrt{3mk_{B}T},$$\n\nwhich *rises* as $m$ rises. This is the neatest way to dispose of options (2) and (3) at once: speed and momentum depend on $m$ in **opposite** directions, so they cannot both be gas-independent, and in fact neither is. The heavier molecule moves more slowly but carries more momentum, and the two effects cancel precisely in the energy $\\tfrac12pv$.\n\n**The deeper reason.** Equipartition assigns $\\tfrac12k_{B}T$ to each quadratic degree of freedom, independent of the particle. That is why energy — and only energy — is the quantity shared by all gases at a common temperature, and why gases in thermal contact equalise their molecular energies rather than their speeds.\n\n**One caveat worth knowing.** The statement concerns *translational* kinetic energy. The total internal energy per molecule is $\\tfrac f2k_{B}T$, which does depend on the gas through its number of degrees of freedom $f$ — $3$ for a monatomic gas, $5$ for a diatomic one at ordinary temperatures.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q40",

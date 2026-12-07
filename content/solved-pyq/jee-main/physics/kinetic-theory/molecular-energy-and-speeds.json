@@ -24,15 +24,29 @@
    "name": "Internal energy, Cv and the gamma-f relation",
    "approach_note": "Check each standard formula separately: $\\Delta U = nC_V\\Delta T$ with $C_V = R/(\\gamma-1)$, and $\\gamma = 1 + 2/f$. Both can be true while one is not the *reason* for the other - $C_V = R/(\\gamma-1)$ comes from Mayer's relation, not from counting degrees of freedom.",
    "count": 1
+  },
+  {
+   "id": "kinetic-energy-of-a-moving-vessel-becoming-internal-energy",
+   "name": "The bulk kinetic energy of a vessel becoming internal energy",
+   "approach_note": "Stopping the vessel converts the gas's ordered kinetic energy $\\tfrac12mv^{2}$ into disordered internal energy $nC_{V}\\Delta T$, with $n=m/M$. The mass cancels, leaving $\\Delta T=\\dfrac{Mv^{2}}{2C_{V}}$. Get $C_{V}$ from $\\gamma$ via $C_{V}=\\dfrac{R}{\\gamma-1}$ rather than guessing the atomicity — here $\\gamma=1.4$ gives $C_{V}=\\tfrac52R$.",
+   "count": 1
+  },
+  {
+   "id": "which-molecular-parameter-is-temperature-only",
+   "name": "Which molecular parameter depends on temperature alone",
+   "approach_note": "Temperature is *defined* by the average translational kinetic energy, $\\overline{E}=\\tfrac32k_{B}T$, with no reference to the gas. Everything else carries the molecular mass: $v_{\\text{rms}}=\\sqrt{3k_{B}T/m}$ and $p_{\\text{rms}}=\\sqrt{3mk_{B}T}$ move in *opposite* directions with $m$, which is the quickest way to see that neither can be gas-independent.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q33",
@@ -96,6 +110,72 @@
    },
    "answer_source": "official",
    "solution": "**Statement I.** For an ideal gas the internal energy depends on temperature alone, so whatever the path,\n\n$$\\Delta U = nC_V(T_f - T_i)$$\n\nThe second form follows from Mayer's relation $C_p - C_V = R$. Dividing it by $C_V$,\n\n$$\\frac{C_p}{C_V} - 1 = \\frac{R}{C_V} \\;\\Longrightarrow\\; \\gamma - 1 = \\frac{R}{C_V} \\;\\Longrightarrow\\; C_V = \\frac{R}{\\gamma - 1}$$\n\nso $\\Delta U = \\dfrac{nR}{\\gamma-1}(T_f - T_i)$ as printed. **Statement I is true.**\n\n**Statement II.** By equipartition each degree of freedom carries $\\tfrac12 RT$ per mole, so\n\n$$C_V = \\frac{f}{2}R, \\qquad C_p = C_V + R = \\left(\\frac{f}{2} + 1\\right)R$$\n\n$$\\gamma = \\frac{C_p}{C_V} = \\frac{(f/2) + 1}{f/2} = 1 + \\frac{2}{f}$$\n\nwhich is exactly what is written. **Statement II is true.** (Quick check: monatomic $f = 3$ gives $\\gamma = 5/3$; diatomic $f = 5$ gives $\\gamma = 7/5$.)\n\n**Is II the explanation of I?** No. Statement I rests on two things: that $U$ of an ideal gas is a function of $T$ only, and that $C_V = R/(\\gamma - 1)$, which comes from Mayer's relation. Neither step needs to know how many degrees of freedom the molecule has - $\\gamma$ enters only as the measured ratio $C_p/C_V$. Statement II tells you how to *compute* $\\gamma$ from a molecular model, which is an extra piece of information, not the reason Statement I holds.\n\nBoth true, but II is not the correct explanation - the second option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q39",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 39,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+   "pattern_id": "which-molecular-parameter-is-temperature-only",
+   "format": "single",
+   "question": "The parameter that remains the same for molecules of all gases at a given temperature is:",
+   "options": [
+    "mass",
+    "speed",
+    "momentum",
+    "kinetic energy"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "kinetic energy"
+   },
+   "answer_source": "official",
+   "solution": "**Start from what temperature actually means.** In kinetic theory, the absolute temperature is *defined* through the average translational kinetic energy of a molecule:\n\n$$\\overline{E}=\\frac32k_{B}T.$$\n\nNothing on the right refers to the gas — no molecular mass, no molecular size, no atomicity. So at a given $T$, a helium molecule and a xenon molecule have **the same** average translational kinetic energy.\n\n**Answer: kinetic energy, option (4).**\n\n**Check each of the others against the same relation.**\n\n- **Mass.** Plainly gas-dependent: $4$ u for helium, $32$ u for oxygen, $131$ u for xenon. Nothing about temperature could make these equal.\n- **Speed.** From $\\tfrac12m\\overline{v^{2}}=\\tfrac32k_{B}T$,\n\n$$v_{\\text{rms}}=\\sqrt{\\frac{3k_{B}T}{m}},$$\n\nwhich *falls* as $m$ rises. At room temperature hydrogen molecules average about $1920$ m s$^{-1}$ and oxygen about $480$ — a factor of four apart, because $\\sqrt{32/2}=4$.\n- **Momentum.** From the same relation,\n\n$$p_{\\text{rms}}=mv_{\\text{rms}}=\\sqrt{3mk_{B}T},$$\n\nwhich *rises* as $m$ rises. This is the neatest way to dispose of options (2) and (3) at once: speed and momentum depend on $m$ in **opposite** directions, so they cannot both be gas-independent, and in fact neither is. The heavier molecule moves more slowly but carries more momentum, and the two effects cancel precisely in the energy $\\tfrac12pv$.\n\n**The deeper reason.** Equipartition assigns $\\tfrac12k_{B}T$ to each quadratic degree of freedom, independent of the particle. That is why energy — and only energy — is the quantity shared by all gases at a common temperature, and why gases in thermal contact equalise their molecular energies rather than their speeds.\n\n**One caveat worth knowing.** The statement concerns *translational* kinetic energy. The total internal energy per molecule is $\\tfrac f2k_{B}T$, which does depend on the gas through its number of degrees of freedom $f$ — $3$ for a monatomic gas, $5$ for a diatomic one at ordinary temperatures.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q39",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 39,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.kinetic-theory",
+   "chapter_name": "Kinetic Theory of Gases & Radiation",
+   "subtopic": "phy.kinetic-theory.molecular-energy-and-speeds",
+   "pattern_id": "kinetic-energy-of-a-moving-vessel-becoming-internal-energy",
+   "format": "single",
+   "question": "A thermally insulated vessel contains an ideal gas of molecular mass $M$ and ratio of specific heats 1.4. Vessel is moving with speed $v$ and is suddenly brought to rest. Assuming no heat is lost to the surrounding and vessel temperature of the gas increases by: ($R=$ universal gas constant)",
+   "options": [
+    "$\\dfrac{Mv^{2}}{7R}$",
+    "$\\dfrac{Mv^{2}}{5R}$",
+    "$2\\dfrac{Mv^{2}}{7R}$",
+    "$7\\dfrac{Mv^{2}}{5R}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{Mv^{2}}{5R}$"
+   },
+   "answer_source": "official",
+   "solution": "**The energy bookkeeping.** While the vessel moves, every molecule carries, on top of its random thermal motion, the ordered drift velocity $v$ of the vessel. Stopping the vessel suddenly destroys that ordered motion; since the vessel is insulated and rigid, the energy has nowhere to go but into the gas's internal energy:\n\n$$\\frac12mv^{2}=nC_{V}\\Delta T,$$\n\nwhere $m$ is the mass of gas and $n=m/M$ the number of moles.\n\n**Get $C_{V}$ from $\\gamma$, not from guesswork.** With $\\gamma=C_{P}/C_{V}=1.4$ and $C_{P}-C_{V}=R$,\n\n$$C_{V}=\\frac{R}{\\gamma-1}=\\frac{R}{0.4}=\\frac{5R}{2}.$$\n\n(That $\\gamma=1.4$ corresponds to a diatomic gas with five degrees of freedom is a useful check, but the formula gets there without needing to know it.)\n\n**Substitute and cancel the mass.**\n\n$$\\frac12mv^{2}=\\frac{m}{M}\\cdot\\frac{5R}{2}\\cdot\\Delta T.$$\n\nThe $m$ on both sides cancels — the answer cannot depend on how much gas there is, only on what gas it is:\n\n$$\\frac{v^{2}}{2}=\\frac{5R}{2M}\\Delta T\\ \\Longrightarrow\\ \\Delta T=\\frac{Mv^{2}}{5R}.$$\n\n**Answer: $\\dfrac{Mv^{2}}{5R}$ — option B.**\n\n**Check the dimensions.** $M$ is in kg mol$^{-1}$, so $Mv^{2}$ has units of J mol$^{-1}$, and dividing by $R$ in J mol$^{-1}$ K$^{-1}$ leaves kelvin. ✓\n\n**A feel for the size.** For nitrogen ($M=0.028$ kg mol$^{-1}$) in a vessel moving at $100$ m s$^{-1}$,\n\n$$\\Delta T=\\frac{0.028\\times10^{4}}{5\\times8.314}\\approx6.7\\ \\text{K}.$$\n\nA real but modest warming — which is why this effect matters for fast-moving gas but not for everyday speeds.\n\n**Where the distractors come from.** Using $C_{V}=\\tfrac72R$ (that is, $C_{P}$ for a diatomic gas instead of $C_{V}$) gives the $7R$ of option A. Option C doubles it, as if the whole $mv^{2}$ rather than $\\tfrac12mv^{2}$ were converted. The two safeguards are $C_{V}=R/(\\gamma-1)$ and the factor of $\\tfrac12$ in the kinetic energy.",
    "svg": null,
    "status": "published",
    "notes": ""
