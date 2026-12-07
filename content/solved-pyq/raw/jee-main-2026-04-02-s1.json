@@ -600,22 +600,27 @@
    "unit": "Calculus",
    "chapter": "mat.applications-derivatives",
    "chapter_name": "Applications of Derivatives",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "counting-critical-points-of-a-modulus-function",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The number of critical points of the function $f(x) = \\begin{cases}\\left|\\dfrac{\\sin x}{x}\\right|, & x \\neq 0\\\\[4pt] 1, & x = 0\\end{cases}$ in the interval $(-2\\pi, 2\\pi)$ is equal to:",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Write $g(x) = \\dfrac{\\sin x}{x}$ (with $g(0) = 1$), so that $f = |g|$. A critical point is one where $f'$ vanishes **or** fails to exist, so there are two families to count.\n\n**Family 1 - corners where $g$ changes sign.** $|g|$ has a sharp corner at each zero of $g$ at which $g$ changes sign. Now $g(x) = 0$ exactly when $\\sin x = 0$ and $x \\neq 0$, i.e. $x = \\pm\\pi, \\pm2\\pi, \\dots$ Inside the open interval $(-2\\pi, 2\\pi)$ that leaves\n\n$$x = -\\pi, \\qquad x = \\pi$$\n\n(the points $\\pm2\\pi$ are excluded). That is **2** critical points.\n\n**Family 2 - stationary points of $g$.**\n\n$$g'(x) = \\frac{x\\cos x - \\sin x}{x^2} = 0 \\;\\Longleftrightarrow\\; \\tan x = x$$\n\nSolve $\\tan x = x$ on $(-2\\pi, 2\\pi)$ branch by branch:\n\n| branch of $\\tan$ | intersection with $y = x$ |\n| --- | --- |\n| $\\left(-\\tfrac\\pi2, \\tfrac\\pi2\\right)$ | $x = 0$ |\n| $\\left(\\tfrac\\pi2, \\tfrac{3\\pi}2\\right)$ | one root, $x \\approx 4.493$ |\n| $\\left(-\\tfrac{3\\pi}2, -\\tfrac\\pi2\\right)$ | one root, $x \\approx -4.493$ |\n| $\\left(\\tfrac{3\\pi}2, \\tfrac{5\\pi}2\\right)$ | next root is $\\approx 7.725 > 2\\pi$, outside |\n\nThat is **3** more points: $x = 0$ and $x \\approx \\pm 4.493$.\n\nAt $x = 0$, $g$ is smooth and positive, with $g'(0) = 0$, so $f$ has a genuine stationary point (the maximum $f(0)=1$). At $x \\approx \\pm4.493$, $g$ is non-zero there ($g \\approx -0.217$), so locally $f = -g$ and $f' = -g' = 0$ - stationary points too.\n\n**Total.**\n\n$$2 + 3 = \\mathbf{5}$$\n\nwhich is the third option.\n\n*The trap:* counting only the zeros of $f'$ gives $3$, and counting only the corners gives $2$. The definition of a critical point covers both.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-02-s1-q19",

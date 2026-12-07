@@ -532,22 +532,27 @@
    "unit": "Calculus",
    "chapter": "mat.differentiation",
    "chapter_name": "Differentiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differentiation.derivatives-and-functional-equations",
+   "pattern_id": "simplify-an-inverse-trig-expression-before-differentiating",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "If $y = \\tan^{-1}\\!\\left(\\dfrac{3\\cos x - 4\\sin x}{4\\cos x + 3\\sin x}\\right) + 2\\tan^{-1}\\!\\left(\\dfrac{x}{1+\\sqrt{1-x^2}}\\right)$, then $\\dfrac{dy}{dx}$ at $x = \\dfrac{\\sqrt3}{2}$ is equal to:",
+   "options": [
+    "3",
+    "$-1$",
+    "1",
+    "2"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Simplify each term before differentiating anything.\n\n**First term.** Divide numerator and denominator by $4\\cos x$:\n\n$$\\frac{3\\cos x - 4\\sin x}{4\\cos x + 3\\sin x} = \\frac{\\tfrac34 - \\tan x}{1 + \\tfrac34\\tan x}$$\n\nwhich is exactly the pattern $\\dfrac{A - B}{1+AB}$ with $A = \\tfrac34$ and $B = \\tan x$. Hence\n\n$$\\tan^{-1}\\!\\left(\\frac{3\\cos x - 4\\sin x}{4\\cos x + 3\\sin x}\\right) = \\tan^{-1}\\frac{3}{4} - x$$\n\nup to an additive constant, so its derivative is simply $-1$.\n\n**Second term.** Substitute $x = \\sin\\theta$, so $\\sqrt{1-x^2} = \\cos\\theta$ and $\\theta = \\sin^{-1}x$:\n\n$$\\frac{x}{1+\\sqrt{1-x^2}} = \\frac{\\sin\\theta}{1+\\cos\\theta} = \\frac{2\\sin\\tfrac\\theta2\\cos\\tfrac\\theta2}{2\\cos^2\\tfrac\\theta2} = \\tan\\frac{\\theta}{2}$$\n\nTherefore\n\n$$2\\tan^{-1}\\!\\left(\\frac{x}{1+\\sqrt{1-x^2}}\\right) = 2\\cdot\\frac{\\theta}{2} = \\theta = \\sin^{-1}x$$\n\nwhose derivative is $\\dfrac{1}{\\sqrt{1-x^2}}$.\n\n**Put the pieces together.**\n\n$$\\frac{dy}{dx} = -1 + \\frac{1}{\\sqrt{1-x^2}}$$\n\n**Evaluate at $x = \\dfrac{\\sqrt3}{2}$.**\n\n$$\\sqrt{1-x^2} = \\sqrt{1-\\frac34} = \\frac12 \\;\\Longrightarrow\\; \\frac{dy}{dx} = -1 + 2 = 1$$\n\nSo the answer is $1$, the third option.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q17",
@@ -561,22 +566,27 @@
    "unit": "Calculus",
    "chapter": "mat.differentiation",
    "chapter_name": "Differentiation",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.differentiation.derivatives-and-functional-equations",
+   "pattern_id": "polynomial-fixed-by-a-differential-identity",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $f$ be a real polynomial of degree $n$ such that $f(x) = f'(x)\\,f''(x)$, for all $x \\in \\mathbb{R}$. If $f(0) = 0$, then $36\\left(f'(2) + f''(2) + \\displaystyle\\int_0^2 f(x)\\,dx\\right)$ is equal to:",
+   "options": [
+    "42",
+    "46",
+    "56",
+    "66"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "56"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 - find the degree.** Comparing degrees on the two sides of $f = f'f''$:\n\n$$n = (n-1) + (n-2) = 2n - 3 \\;\\Longrightarrow\\; n = 3$$\n\n**Step 2 - match coefficients.** Write $f(x) = ax^3 + bx^2 + cx + d$, so\n\n$$f'(x) = 3ax^2 + 2bx + c, \\qquad f''(x) = 6ax + 2b$$\n\nExpanding the product:\n\n$$f'f'' = 18a^2x^3 + 18ab\\,x^2 + \\left(4b^2 + 6ac\\right)x + 2bc$$\n\nMatching with $ax^3+bx^2+cx+d$ term by term:\n\n| power | equation | consequence |\n| --- | --- | --- |\n| $x^3$ | $a = 18a^2$ | $a = \\dfrac{1}{18}$ (as $a \\neq 0$) |\n| $x^2$ | $b = 18ab = b$ | no information |\n| $x^1$ | $c = 4b^2 + \\dfrac{c}{3}$ | $c = 6b^2$ |\n| $x^0$ | $d = 2bc$ | $d = 12b^3$ |\n\n**Step 3 - use $f(0) = 0$.** That says $d = 0$, so $12b^3 = 0$, giving $b = 0$, and then $c = 0$ as well. Hence\n\n$$f(x) = \\frac{x^3}{18}$$\n\n(Check: $f' = \\tfrac{x^2}{6}$, $f'' = \\tfrac{x}{3}$, and $f'f'' = \\tfrac{x^3}{18} = f$. ✓)\n\n**Step 4 - evaluate the three pieces at $x = 2$.**\n\n$$f'(2) = \\frac{4}{6} = \\frac{2}{3}, \\qquad f''(2) = \\frac{2}{3}$$\n\n$$\\int_0^2 \\frac{x^3}{18}\\,dx = \\left[\\frac{x^4}{72}\\right]_0^2 = \\frac{16}{72} = \\frac{2}{9}$$\n\n**Step 5 - combine.**\n\n$$f'(2)+f''(2)+\\int_0^2 f = \\frac{2}{3}+\\frac{2}{3}+\\frac{2}{9} = \\frac{6+6+2}{9} = \\frac{14}{9}$$\n\n$$36\\times\\frac{14}{9} = 4\\times14 = \\mathbf{56}$$\n\nwhich is the third option.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-04-s1-q18",

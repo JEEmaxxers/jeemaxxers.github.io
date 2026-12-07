@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 649,
+   "count": 660,
    "years": [
     2026
    ],
@@ -3427,7 +3427,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 214,
+     "count": 225,
      "units": [
       {
        "name": "Algebra",
@@ -4101,6 +4101,43 @@
            ]
           }
          ]
+        },
+        {
+         "id": "mat.inverse-trig",
+         "slug": "inverse-trig",
+         "fullSlug": "mat-inverse-trig",
+         "name": "Inverse Trigonometric Functions",
+         "count": 4,
+         "subtopics": [
+          {
+           "id": "mat.inverse-trig.identities-and-equations",
+           "slug": "identities-and-equations",
+           "name": "Identities, telescoping sums and equations",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "telescoping-sum-of-arctangents",
+             "name": "Telescoping a sum of arctangents",
+             "count": 1
+            },
+            {
+             "id": "solving-an-arctangent-equation",
+             "name": "Solving an equation in two arctangents",
+             "count": 1
+            },
+            {
+             "id": "equation-mixing-inverse-trig-functions",
+             "name": "An equation mixing different inverse trig functions",
+             "count": 1
+            },
+            {
+             "id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
+             "name": "Sign of a trig value from a multiple of an inverse function",
+             "count": 1
+            }
+           ]
+          }
+         ]
         }
        ]
       },
@@ -4627,6 +4664,38 @@
          ]
         },
         {
+         "id": "mat.applications-derivatives",
+         "slug": "applications-derivatives",
+         "fullSlug": "mat-applications-derivatives",
+         "name": "Applications of Derivatives",
+         "count": 3,
+         "subtopics": [
+          {
+           "id": "mat.applications-derivatives.extrema-and-critical-points",
+           "slug": "extrema-and-critical-points",
+           "name": "Critical points, extrema and maxima",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "counting-critical-points-of-a-modulus-function",
+             "name": "Counting the critical points of a modulus function",
+             "count": 1
+            },
+            {
+             "id": "polynomial-from-extrema-and-a-limit",
+             "name": "Reconstructing a polynomial from its extrema and a limit",
+             "count": 1
+            },
+            {
+             "id": "maximum-of-a-trigonometric-product",
+             "name": "Maximum of a product of sine and cosine powers",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "mat.definite-integration",
          "slug": "definite-integration",
          "fullSlug": "mat-definite-integration",
@@ -4719,6 +4788,60 @@
             {
              "id": "monotonic-from-the-integrand",
              "name": "Read the shape of f from its integrand",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.indefinite-integration",
+         "slug": "indefinite-integration",
+         "fullSlug": "mat-indefinite-integration",
+         "name": "Indefinite Integration",
+         "count": 1,
+         "subtopics": [
+          {
+           "id": "mat.indefinite-integration.rational-functions",
+           "slug": "rational-functions",
+           "name": "Integrating rational functions",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "partial-fractions-then-fix-the-constant",
+             "name": "Partial fractions, then fixing the constant of integration",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "mat.differentiation",
+         "slug": "differentiation",
+         "fullSlug": "mat-differentiation",
+         "name": "Differentiation",
+         "count": 3,
+         "subtopics": [
+          {
+           "id": "mat.differentiation.derivatives-and-functional-equations",
+           "slug": "derivatives-and-functional-equations",
+           "name": "Derivatives, substitutions and functional equations",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "simplify-an-inverse-trig-expression-before-differentiating",
+             "name": "Simplify an inverse trig expression before differentiating",
+             "count": 1
+            },
+            {
+             "id": "polynomial-fixed-by-a-differential-identity",
+             "name": "Polynomial fixed by a differential identity",
+             "count": 1
+            },
+            {
+             "id": "functional-equation-to-an-explicit-function",
+             "name": "From a functional equation to an explicit function",
              "count": 1
             }
            ]
@@ -4894,10 +5017,10 @@
   }
  },
  "totals": {
-  "published": 649,
+  "published": 660,
   "held": 6,
-  "notTranscribed": 20,
-  "subtopics": 209,
-  "patterns": 511
+  "notTranscribed": 9,
+  "subtopics": 213,
+  "patterns": 522
  }
 }

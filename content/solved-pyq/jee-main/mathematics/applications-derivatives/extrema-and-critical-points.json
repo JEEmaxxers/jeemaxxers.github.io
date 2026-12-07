@@ -1,0 +1,143 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.applications-derivatives",
+ "chapterSlug": "applications-derivatives",
+ "chapterFullSlug": "mat-applications-derivatives",
+ "chapterName": "Applications of Derivatives",
+ "unit": "Calculus",
+ "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+ "subtopicSlug": "extrema-and-critical-points",
+ "subtopicName": "Critical points, extrema and maxima",
+ "patterns": [
+  {
+   "id": "counting-critical-points-of-a-modulus-function",
+   "name": "Counting the critical points of a modulus function",
+   "approach_note": "A critical point is one where the derivative vanishes *or* fails to exist. For $|g(x)|$ that means the stationary points of $g$ **plus** the zeros of $g$ at which it changes sign, so count both families and stay inside the stated interval.",
+   "count": 1
+  },
+  {
+   "id": "polynomial-from-extrema-and-a-limit",
+   "name": "Reconstructing a polynomial from its extrema and a limit",
+   "approach_note": "A finite non-zero limit of $f(x)/x^k$ as $x\\to0$ says that the lowest power present is exactly $x^k$, and gives its coefficient. The stated extrema then give equations $f'=0$, which is usually enough to fix the rest.",
+   "count": 1
+  },
+  {
+   "id": "maximum-of-a-trigonometric-product",
+   "name": "Maximum of a product of sine and cosine powers",
+   "approach_note": "Substitute $t$ for the half-angle so the expression is a clean product of powers, differentiate once, and factor. The stationary condition almost always reduces to a simple value of $\\tan t$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-02-s1-q18",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 1",
+   "date": "2026-04-02",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.applications-derivatives",
+   "chapter_name": "Applications of Derivatives",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "counting-critical-points-of-a-modulus-function",
+   "format": "single",
+   "question": "The number of critical points of the function $f(x) = \\begin{cases}\\left|\\dfrac{\\sin x}{x}\\right|, & x \\neq 0\\\\[4pt] 1, & x = 0\\end{cases}$ in the interval $(-2\\pi, 2\\pi)$ is equal to:",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "Write $g(x) = \\dfrac{\\sin x}{x}$ (with $g(0) = 1$), so that $f = |g|$. A critical point is one where $f'$ vanishes **or** fails to exist, so there are two families to count.\n\n**Family 1 - corners where $g$ changes sign.** $|g|$ has a sharp corner at each zero of $g$ at which $g$ changes sign. Now $g(x) = 0$ exactly when $\\sin x = 0$ and $x \\neq 0$, i.e. $x = \\pm\\pi, \\pm2\\pi, \\dots$ Inside the open interval $(-2\\pi, 2\\pi)$ that leaves\n\n$$x = -\\pi, \\qquad x = \\pi$$\n\n(the points $\\pm2\\pi$ are excluded). That is **2** critical points.\n\n**Family 2 - stationary points of $g$.**\n\n$$g'(x) = \\frac{x\\cos x - \\sin x}{x^2} = 0 \\;\\Longleftrightarrow\\; \\tan x = x$$\n\nSolve $\\tan x = x$ on $(-2\\pi, 2\\pi)$ branch by branch:\n\n| branch of $\\tan$ | intersection with $y = x$ |\n| --- | --- |\n| $\\left(-\\tfrac\\pi2, \\tfrac\\pi2\\right)$ | $x = 0$ |\n| $\\left(\\tfrac\\pi2, \\tfrac{3\\pi}2\\right)$ | one root, $x \\approx 4.493$ |\n| $\\left(-\\tfrac{3\\pi}2, -\\tfrac\\pi2\\right)$ | one root, $x \\approx -4.493$ |\n| $\\left(\\tfrac{3\\pi}2, \\tfrac{5\\pi}2\\right)$ | next root is $\\approx 7.725 > 2\\pi$, outside |\n\nThat is **3** more points: $x = 0$ and $x \\approx \\pm 4.493$.\n\nAt $x = 0$, $g$ is smooth and positive, with $g'(0) = 0$, so $f$ has a genuine stationary point (the maximum $f(0)=1$). At $x \\approx \\pm4.493$, $g$ is non-zero there ($g \\approx -0.217$), so locally $f = -g$ and $f' = -g' = 0$ - stationary points too.\n\n**Total.**\n\n$$2 + 3 = \\mathbf{5}$$\n\nwhich is the third option.\n\n*The trap:* counting only the zeros of $f'$ gives $3$, and counting only the corners gives $2$. The definition of a critical point covers both.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-02-s2-q18",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "2 Apr Shift 2",
+   "date": "2026-04-02",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.applications-derivatives",
+   "chapter_name": "Applications of Derivatives",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "polynomial-from-extrema-and-a-limit",
+   "format": "single",
+   "question": "Let $f(x)$ be a polynomial of degree 5, and have extrema at $x = 1$ and $x = -1$. If $\\displaystyle\\lim_{x\\to0}\\left(\\frac{f(x)}{x^3}\\right) = -5$, then $f(2) - f(-2)$ is equal to:",
+   "options": [
+    "0",
+    "50",
+    "92",
+    "112"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "112"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - read the limit.** For $\\dfrac{f(x)}{x^3}$ to tend to a **finite, non-zero** value as $x \\to 0$, the polynomial must have no constant, linear or quadratic term, and its $x^3$ coefficient must be exactly $-5$. So\n\n$$f(x) = ax^5 + bx^4 - 5x^3$$\n\n**Step 2 - use the extrema.**\n\n$$f'(x) = 5ax^4 + 4bx^3 - 15x^2$$\n\n$$f'(1) = 5a + 4b - 15 = 0$$\n$$f'(-1) = 5a - 4b - 15 = 0$$\n\nSubtracting the two gives $8b = 0$, so $b = 0$; adding them gives $10a = 30$, so $a = 3$. Hence\n\n$$f(x) = 3x^5 - 5x^3$$\n\n(Check: $f'(x) = 15x^4 - 15x^2 = 15x^2\\left(x^2-1\\right)$, which indeed vanishes - and changes sign - at $x = \\pm1$. ✓)\n\n**Step 3 - evaluate.** $f$ is an **odd** function, so $f(-2) = -f(2)$ and\n\n$$f(2) - f(-2) = 2f(2) = 2\\left(3\\cdot32 - 5\\cdot8\\right) = 2(96-40) = 2(56) = \\mathbf{112}$$\n\nwhich is the fourth option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-04-s2-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "4 Apr Shift 2",
+   "date": "2026-04-04",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.applications-derivatives",
+   "chapter_name": "Applications of Derivatives",
+   "subtopic": "mat.applications-derivatives.extrema-and-critical-points",
+   "pattern_id": "maximum-of-a-trigonometric-product",
+   "format": "single",
+   "question": "$\\displaystyle\\max_{0\\le x\\le\\pi}\\left(16\\sin\\!\\left(\\frac{x}{2}\\right)\\cos^3\\!\\left(\\frac{x}{2}\\right)\\right)$ is equal to:",
+   "options": [
+    "$\\dfrac{3\\sqrt3}{2}$",
+    "$3\\sqrt3$",
+    "[option not legible in the source scan]",
+    "$6\\sqrt3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$3\\sqrt3$"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - substitute the half-angle.** Let $t = \\dfrac{x}{2}$. As $x$ runs over $[0,\\pi]$, $t$ runs over $\\left[0,\\tfrac\\pi2\\right]$, and the expression becomes\n\n$$h(t) = 16\\sin t\\,\\cos^3 t$$\n\n**Step 2 - differentiate.**\n\n$$h'(t) = 16\\left[\\cos t\\cdot\\cos^3 t + \\sin t\\cdot 3\\cos^2 t\\,(-\\sin t)\\right] = 16\\cos^2 t\\left(\\cos^2 t - 3\\sin^2 t\\right)$$\n\n**Step 3 - locate the maximum.** On $\\left(0,\\tfrac\\pi2\\right)$ the factor $\\cos^2 t$ is positive, so\n\n$$h'(t) = 0 \\;\\Longleftrightarrow\\; \\cos^2 t = 3\\sin^2 t \\;\\Longleftrightarrow\\; \\tan^2 t = \\frac13 \\;\\Longleftrightarrow\\; t = \\frac{\\pi}{6}$$\n\nFor $t < \\pi/6$ we have $\\tan^2 t < \\tfrac13$ so $h' > 0$, and for $t > \\pi/6$ we have $h' < 0$ - a maximum. The endpoints give $h(0) = 0$ and $h\\!\\left(\\tfrac\\pi2\\right) = 0$, so the interior point wins.\n\n**Step 4 - evaluate.**\n\n$$h\\!\\left(\\frac{\\pi}{6}\\right) = 16\\cdot\\frac12\\cdot\\left(\\frac{\\sqrt3}{2}\\right)^3 = 16\\cdot\\frac12\\cdot\\frac{3\\sqrt3}{8} = \\frac{16\\cdot3\\sqrt3}{16} = 3\\sqrt3$$\n\nSo the maximum value is $3\\sqrt3 \\approx 5.196$, the second option (reached at $x = \\pi/3$).",
+   "svg": null,
+   "status": "published",
+   "notes": "The text of option 3 is blank in the source scan and could not be read; it is shown here as a placeholder. The answer is option 2, so the gap does not affect the question."
+  }
+ ]
+}

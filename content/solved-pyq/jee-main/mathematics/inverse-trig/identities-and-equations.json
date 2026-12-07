@@ -1,0 +1,178 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.inverse-trig",
+ "chapterSlug": "inverse-trig",
+ "chapterFullSlug": "mat-inverse-trig",
+ "chapterName": "Inverse Trigonometric Functions",
+ "unit": "Trigonometry",
+ "subtopic": "mat.inverse-trig.identities-and-equations",
+ "subtopicSlug": "identities-and-equations",
+ "subtopicName": "Identities, telescoping sums and equations",
+ "patterns": [
+  {
+   "id": "telescoping-sum-of-arctangents",
+   "name": "Telescoping a sum of arctangents",
+   "approach_note": "A general term of the shape $\\tan^{-1}\\dfrac{u-v}{1+uv}$ is $\\tan^{-1}u - \\tan^{-1}v$. Force the numerator into a difference of two consecutive terms of the product in the denominator, and almost everything cancels.",
+   "count": 1
+  },
+  {
+   "id": "solving-an-arctangent-equation",
+   "name": "Solving an equation in two arctangents",
+   "approach_note": "Apply $\\tan^{-1}a + \\tan^{-1}b = \\tan^{-1}\\dfrac{a+b}{1-ab}$ (valid while $ab<1$) and take the tangent of both sides. That turns the equation into a polynomial one; check at the end that the roots respect the stated range.",
+   "count": 1
+  },
+  {
+   "id": "equation-mixing-inverse-trig-functions",
+   "name": "An equation mixing different inverse trig functions",
+   "approach_note": "Name the angle behind each inverse function and read off the side ratios of a right triangle, so every term becomes an algebraic expression in $x$. The given interval fixes the signs of the square roots.",
+   "count": 1
+  },
+  {
+   "id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
+   "name": "Sign of a trig value from a multiple of an inverse function",
+   "approach_note": "Exact values are not needed - only the quadrant. Bracket each inverse function between two standard angles, multiply the bracket through, and read the sign of the cosine from the interval you land in.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-main-2026-04-05-s1-q24",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "5 Apr Shift 1",
+   "date": "2026-04-05",
+   "qno": 24,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.inverse-trig",
+   "chapter_name": "Inverse Trigonometric Functions",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "telescoping-sum-of-arctangents",
+   "format": "numerical",
+   "question": "If $\\dfrac{\\pi}{4} + \\displaystyle\\sum_{p=1}^{11}\\tan^{-1}\\!\\left(\\frac{2^{\\,p-1}}{1 + 2^{\\,2p-1}}\\right) = \\alpha$, then $\\tan\\alpha$ is equal to ________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2048,
+    "text": "2048"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - recognise the telescoping shape.** The identity to aim for is\n\n$$\\tan^{-1}u - \\tan^{-1}v = \\tan^{-1}\\!\\left(\\frac{u-v}{1+uv}\\right)$$\n\nso we want the general term written with the denominator as $1 + uv$. Note that\n\n$$2^{\\,2p-1} = 2^{\\,p}\\cdot 2^{\\,p-1}$$\n\nso the denominator is already $1 + uv$ with $u = 2^{\\,p}$ and $v = 2^{\\,p-1}$. And the numerator obliges:\n\n$$u - v = 2^{\\,p} - 2^{\\,p-1} = 2^{\\,p-1}\\left(2 - 1\\right) = 2^{\\,p-1}$$\n\nwhich is exactly what is printed. Therefore\n\n$$\\tan^{-1}\\!\\left(\\frac{2^{\\,p-1}}{1+2^{\\,2p-1}}\\right) = \\tan^{-1}\\!\\left(2^{\\,p}\\right) - \\tan^{-1}\\!\\left(2^{\\,p-1}\\right)$$\n\n**Step 2 - sum it.** Every interior term cancels:\n\n$$\\sum_{p=1}^{11}\\left[\\tan^{-1}\\!\\left(2^{\\,p}\\right) - \\tan^{-1}\\!\\left(2^{\\,p-1}\\right)\\right] = \\tan^{-1}\\!\\left(2^{11}\\right) - \\tan^{-1}\\!\\left(2^{0}\\right)$$\n\n$$= \\tan^{-1}(2048) - \\tan^{-1}(1) = \\tan^{-1}(2048) - \\frac{\\pi}{4}$$\n\n**Step 3 - add the leading $\\pi/4$.**\n\n$$\\alpha = \\frac{\\pi}{4} + \\tan^{-1}(2048) - \\frac{\\pi}{4} = \\tan^{-1}(2048)$$\n\nThe $\\pi/4$ at the front was put there precisely to cancel the $-\\tan^{-1}(1)$ left over by the telescoping. Hence\n\n$$\\tan\\alpha = \\mathbf{2048}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s1-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 1",
+   "date": "2026-04-06",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.inverse-trig",
+   "chapter_name": "Inverse Trigonometric Functions",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "solving-an-arctangent-equation",
+   "format": "single",
+   "question": "Let $0 < \\alpha < 1$, $\\beta = \\dfrac{1}{3\\alpha}$ and $\\tan^{-1}(1-\\alpha) + \\tan^{-1}(1-\\beta) = \\dfrac{\\pi}{4}$. Then $6(\\alpha+\\beta)$ is equal to:",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "7"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 - take the tangent of both sides.** Write $a = 1-\\alpha$ and $b = 1-\\beta$. Then\n\n$$\\tan^{-1}a + \\tan^{-1}b = \\frac{\\pi}{4} \\;\\Longrightarrow\\; \\frac{a+b}{1-ab} = 1 \\;\\Longrightarrow\\; a + b + ab = 1$$\n\n**Step 2 - put $a$ and $b$ back.**\n\n$$(1-\\alpha) + (1-\\beta) + (1-\\alpha)(1-\\beta) = 1$$\n\n$$2 - \\alpha - \\beta + \\left(1 - \\alpha - \\beta + \\alpha\\beta\\right) = 1$$\n\n$$3 - 2\\alpha - 2\\beta + \\alpha\\beta = 1 \\;\\Longrightarrow\\; 2(\\alpha+\\beta) - \\alpha\\beta = 2$$\n\n**Step 3 - use $\\beta = \\dfrac{1}{3\\alpha}$.** This fixes the product immediately:\n\n$$\\alpha\\beta = \\alpha\\cdot\\frac{1}{3\\alpha} = \\frac{1}{3}$$\n\nSubstituting,\n\n$$2(\\alpha+\\beta) = 2 + \\frac{1}{3} = \\frac{7}{3} \\;\\Longrightarrow\\; \\alpha+\\beta = \\frac{7}{6}$$\n\n$$6(\\alpha+\\beta) = \\mathbf{7}$$\n\nwhich is the second option.\n\n**Step 4 - check that such an $\\alpha$ exists.** With $\\alpha + \\beta = 7/6$ and $\\alpha\\beta = 1/3$, the pair are the roots of $6t^2 - 7t + 2 = 0$, i.e. $t = \\tfrac12$ and $t = \\tfrac23$. Both lie in $(0,1)$, and the two assignments $(\\alpha,\\beta) = \\left(\\tfrac12,\\tfrac23\\right)$ and $\\left(\\tfrac23,\\tfrac12\\right)$ both satisfy $\\beta = 1/(3\\alpha)$ - and give the same sum either way. The condition $ab < 1$ used in Step 1 also holds: $a b = \\left(1-\\tfrac12\\right)\\left(1-\\tfrac23\\right) = \\tfrac16 < 1$. ✓",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-06-s2-q13",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "6 Apr Shift 2",
+   "date": "2026-04-06",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.inverse-trig",
+   "chapter_name": "Inverse Trigonometric Functions",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "equation-mixing-inverse-trig-functions",
+   "format": "single",
+   "question": "If $\\sin\\!\\left(\\tan^{-1}\\!\\left(x\\sqrt{2}\\right)\\right) = \\cot\\!\\left(\\sin^{-1}\\sqrt{1-x^2}\\right)$, $x \\in (0,1)$, then the value of $x$ is:",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{5}{8}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{1}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "Turn each side into an algebraic expression in $x$ by naming the angle inside.\n\n**Left-hand side.** Put $\\theta = \\tan^{-1}\\!\\left(x\\sqrt2\\right)$, so $\\tan\\theta = x\\sqrt2$ with $\\theta \\in \\left(0,\\tfrac\\pi2\\right)$ because $x > 0$. In a right triangle with opposite side $x\\sqrt2$ and adjacent side $1$, the hypotenuse is $\\sqrt{1+2x^2}$:\n\n$$\\sin\\!\\left(\\tan^{-1}\\!\\left(x\\sqrt2\\right)\\right) = \\frac{x\\sqrt2}{\\sqrt{1+2x^2}}$$\n\n**Right-hand side.** Put $\\varphi = \\sin^{-1}\\sqrt{1-x^2}$, so $\\sin\\varphi = \\sqrt{1-x^2}$. Since $x \\in (0,1)$ the argument lies in $(0,1)$, so $\\varphi \\in \\left(0,\\tfrac\\pi2\\right)$ and the cosine is **positive**:\n\n$$\\cos\\varphi = \\sqrt{1-\\left(1-x^2\\right)} = \\sqrt{x^2} = x$$\n\n$$\\cot\\!\\left(\\sin^{-1}\\sqrt{1-x^2}\\right) = \\frac{\\cos\\varphi}{\\sin\\varphi} = \\frac{x}{\\sqrt{1-x^2}}$$\n\n**Equate and solve.**\n\n$$\\frac{x\\sqrt2}{\\sqrt{1+2x^2}} = \\frac{x}{\\sqrt{1-x^2}}$$\n\nSince $x \\neq 0$ on $(0,1)$, cancel $x$ and cross-multiply:\n\n$$\\sqrt2\\,\\sqrt{1-x^2} = \\sqrt{1+2x^2}$$\n\nSquaring (both sides are positive):\n\n$$2\\left(1-x^2\\right) = 1 + 2x^2 \\;\\Longrightarrow\\; 2 - 2x^2 = 1 + 2x^2 \\;\\Longrightarrow\\; 4x^2 = 1$$\n\n$$x = \\frac{1}{2}$$\n\ntaking the positive root because $x \\in (0,1)$. So $x = \\tfrac12$, the first option.\n\n**Check.** $\\sin\\!\\left(\\tan^{-1}\\!\\left(\\tfrac{\\sqrt2}{2}\\right)\\right) = \\dfrac{0.7071}{\\sqrt{1.5}} = 0.5774$, and $\\cot\\!\\left(\\sin^{-1}\\!\\sqrt{0.75}\\right) = \\dfrac{0.5}{0.8660} = 0.5774$. ✓",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2026-04-08-s2-q12",
+   "exam": "jee-main",
+   "year": 2026,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2026-04-08",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Trigonometry",
+   "chapter": "mat.inverse-trig",
+   "chapter_name": "Inverse Trigonometric Functions",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
+   "format": "single",
+   "question": "Let $\\alpha = 3\\sin^{-1}\\!\\left(\\dfrac{6}{11}\\right)$ and $\\beta = 3\\cos^{-1}\\!\\left(\\dfrac{4}{9}\\right)$, where inverse trigonometric functions take only the principal values.\n\nGiven below are two statements:\n\n**Statement I:** $\\cos(\\alpha+\\beta) > 0$.\n\n**Statement II:** $\\cos(\\alpha) < 0$.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Both Statement I and Statement II are true"
+   },
+   "answer_source": "official",
+   "solution": "Exact values are not needed - only the quadrant each angle lands in. Bracket the two inverse functions between standard angles.\n\n**Bracketing $\\alpha$.** Since $\\sin^{-1}$ is increasing and\n\n$$\\frac{1}{2} = 0.500 < \\frac{6}{11} = 0.5454 < \\frac{1}{\\sqrt2} = 0.7071$$\n\nwe get $\\dfrac{\\pi}{6} < \\sin^{-1}\\!\\dfrac{6}{11} < \\dfrac{\\pi}{4}$, and tripling,\n\n$$\\frac{\\pi}{2} < \\alpha < \\frac{3\\pi}{4}$$\n\n**Statement II.** $\\alpha$ lies strictly in the second quadrant, where the cosine is negative. So $\\cos\\alpha < 0$ - **true**. (Numerically $\\alpha \\approx 1.730\\ \\mathrm{rad}$ and $\\cos\\alpha \\approx -0.159$.)\n\n**Bracketing $\\beta$.** $\\cos^{-1}$ is *decreasing*, and\n\n$$\\cos\\frac{2\\pi}{5} = 0.309 < \\frac{4}{9} = 0.4444 < \\frac{1}{2} = \\cos\\frac{\\pi}{3}$$\n\nso $\\dfrac{\\pi}{3} < \\cos^{-1}\\!\\dfrac{4}{9} < \\dfrac{2\\pi}{5}$, and tripling,\n\n$$\\pi < \\beta < \\frac{6\\pi}{5}$$\n\n**Statement I.** Adding the two brackets,\n\n$$\\frac{\\pi}{2} + \\pi < \\alpha+\\beta < \\frac{3\\pi}{4} + \\frac{6\\pi}{5}$$\n\n$$\\frac{3\\pi}{2} < \\alpha+\\beta < \\frac{39\\pi}{20} < 2\\pi$$\n\nSo $\\alpha+\\beta$ lies strictly in the **fourth** quadrant, where the cosine is positive. Hence $\\cos(\\alpha+\\beta) > 0$ - **true**. (Numerically $\\alpha+\\beta \\approx 5.061\\ \\mathrm{rad}$ and $\\cos(\\alpha+\\beta) \\approx 0.339$.)\n\nBoth statements are true, so the answer is the first option.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

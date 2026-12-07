@@ -1066,6 +1066,23 @@
    "approach_note": "A line described only as *perpendicular to both* has the cross product of the two directions as its own direction — simplify it to its smallest integer form. Then the angle with a third line comes from the dot product, and tan is got from cos via sin = sqrt(1 - cos squared)."
   }
  ],
+ "mat.applications-derivatives.extrema-and-critical-points": [
+  {
+   "id": "counting-critical-points-of-a-modulus-function",
+   "name": "Counting the critical points of a modulus function",
+   "approach_note": "A critical point is one where the derivative vanishes *or* fails to exist. For $|g(x)|$ that means the stationary points of $g$ **plus** the zeros of $g$ at which it changes sign, so count both families and stay inside the stated interval."
+  },
+  {
+   "id": "polynomial-from-extrema-and-a-limit",
+   "name": "Reconstructing a polynomial from its extrema and a limit",
+   "approach_note": "A finite non-zero limit of $f(x)/x^k$ as $x\\to0$ says that the lowest power present is exactly $x^k$, and gives its coefficient. The stated extrema then give equations $f'=0$, which is usually enough to fix the rest."
+  },
+  {
+   "id": "maximum-of-a-trigonometric-product",
+   "name": "Maximum of a product of sine and cosine powers",
+   "approach_note": "Substitute $t$ for the half-angle so the expression is a clean product of powers, differentiate once, and factor. The stationary condition almost always reduces to a simple value of $\\tan t$."
+  }
+ ],
  "mat.binomial.general-term-and-coefficients": [
   {
    "id": "term-independent-of-x",
@@ -1353,6 +1370,52 @@
    "id": "separate-integrate-and-fix-the-constant",
    "name": "Separate, integrate, then fix the constant",
    "approach_note": "Get every $y$ (with $dy$) on one side and every $x$ (with $dx$) on the other, integrate both sides once, and only then substitute the given point to pin down $C$. Keep an eye out for the two integrals that recur: $\\int \\ln x\\,dx = x\\ln x - x$, and $\\int \\dfrac{dy}{(y-a)^2+b^2} = \\dfrac{1}{b}\\tan^{-1}\\dfrac{y-a}{b}$ after completing the square."
+  }
+ ],
+ "mat.differentiation.derivatives-and-functional-equations": [
+  {
+   "id": "simplify-an-inverse-trig-expression-before-differentiating",
+   "name": "Simplify an inverse trig expression before differentiating",
+   "approach_note": "Never differentiate these as they stand. Divide through to expose a $\\dfrac{A-B}{1+AB}$ pattern, or substitute $x = \\sin\\theta$ to collapse a half-angle; each term usually reduces to something linear in $x$ or to a single inverse function."
+  },
+  {
+   "id": "polynomial-fixed-by-a-differential-identity",
+   "name": "Polynomial fixed by a differential identity",
+   "approach_note": "Compare degrees on the two sides first - that pins down $n$ - then write the general polynomial of that degree, expand, and match coefficients. The given value at a point kills the remaining freedom."
+  },
+  {
+   "id": "functional-equation-to-an-explicit-function",
+   "name": "From a functional equation to an explicit function",
+   "approach_note": "Substitute convenient values ($x = y = 0$, then $y = 0$) to find $f(0)$ and to reduce the relation to Cauchy's equation $f(x+y) = f(x)+f(y)$. With differentiability assumed, the only solution is $f(x) = f'(0)\\,x$."
+  }
+ ],
+ "mat.indefinite-integration.rational-functions": [
+  {
+   "id": "partial-fractions-then-fix-the-constant",
+   "name": "Partial fractions, then fixing the constant of integration",
+   "approach_note": "Factor the denominator, split into partial fractions and integrate to a sum of logarithms. One given value of the integral pins down the constant, after which the second value can be collected into a single logarithm."
+  }
+ ],
+ "mat.inverse-trig.identities-and-equations": [
+  {
+   "id": "telescoping-sum-of-arctangents",
+   "name": "Telescoping a sum of arctangents",
+   "approach_note": "A general term of the shape $\\tan^{-1}\\dfrac{u-v}{1+uv}$ is $\\tan^{-1}u - \\tan^{-1}v$. Force the numerator into a difference of two consecutive terms of the product in the denominator, and almost everything cancels."
+  },
+  {
+   "id": "solving-an-arctangent-equation",
+   "name": "Solving an equation in two arctangents",
+   "approach_note": "Apply $\\tan^{-1}a + \\tan^{-1}b = \\tan^{-1}\\dfrac{a+b}{1-ab}$ (valid while $ab<1$) and take the tangent of both sides. That turns the equation into a polynomial one; check at the end that the roots respect the stated range."
+  },
+  {
+   "id": "equation-mixing-inverse-trig-functions",
+   "name": "An equation mixing different inverse trig functions",
+   "approach_note": "Name the angle behind each inverse function and read off the side ratios of a right triangle, so every term becomes an algebraic expression in $x$. The given interval fixes the signs of the square roots."
+  },
+  {
+   "id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
+   "name": "Sign of a trig value from a multiple of an inverse function",
+   "approach_note": "Exact values are not needed - only the quadrant. Bracket each inverse function between two standard angles, multiply the bracket through, and read the sign of the cosine from the interval you land in."
   }
  ],
  "mat.limits-continuity.continuity-and-differentiability": [

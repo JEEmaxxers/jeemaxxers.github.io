@@ -396,22 +396,27 @@
    "unit": "Trigonometry",
    "chapter": "mat.inverse-trig",
    "chapter_name": "Inverse Trigonometric Functions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.inverse-trig.identities-and-equations",
+   "pattern_id": "sign-of-a-trig-value-from-a-multiple-of-an-inverse-function",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\alpha = 3\\sin^{-1}\\!\\left(\\dfrac{6}{11}\\right)$ and $\\beta = 3\\cos^{-1}\\!\\left(\\dfrac{4}{9}\\right)$, where inverse trigonometric functions take only the principal values.\n\nGiven below are two statements:\n\n**Statement I:** $\\cos(\\alpha+\\beta) > 0$.\n\n**Statement II:** $\\cos(\\alpha) < 0$.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Both Statement I and Statement II are true"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Exact values are not needed - only the quadrant each angle lands in. Bracket the two inverse functions between standard angles.\n\n**Bracketing $\\alpha$.** Since $\\sin^{-1}$ is increasing and\n\n$$\\frac{1}{2} = 0.500 < \\frac{6}{11} = 0.5454 < \\frac{1}{\\sqrt2} = 0.7071$$\n\nwe get $\\dfrac{\\pi}{6} < \\sin^{-1}\\!\\dfrac{6}{11} < \\dfrac{\\pi}{4}$, and tripling,\n\n$$\\frac{\\pi}{2} < \\alpha < \\frac{3\\pi}{4}$$\n\n**Statement II.** $\\alpha$ lies strictly in the second quadrant, where the cosine is negative. So $\\cos\\alpha < 0$ - **true**. (Numerically $\\alpha \\approx 1.730\\ \\mathrm{rad}$ and $\\cos\\alpha \\approx -0.159$.)\n\n**Bracketing $\\beta$.** $\\cos^{-1}$ is *decreasing*, and\n\n$$\\cos\\frac{2\\pi}{5} = 0.309 < \\frac{4}{9} = 0.4444 < \\frac{1}{2} = \\cos\\frac{\\pi}{3}$$\n\nso $\\dfrac{\\pi}{3} < \\cos^{-1}\\!\\dfrac{4}{9} < \\dfrac{2\\pi}{5}$, and tripling,\n\n$$\\pi < \\beta < \\frac{6\\pi}{5}$$\n\n**Statement I.** Adding the two brackets,\n\n$$\\frac{\\pi}{2} + \\pi < \\alpha+\\beta < \\frac{3\\pi}{4} + \\frac{6\\pi}{5}$$\n\n$$\\frac{3\\pi}{2} < \\alpha+\\beta < \\frac{39\\pi}{20} < 2\\pi$$\n\nSo $\\alpha+\\beta$ lies strictly in the **fourth** quadrant, where the cosine is positive. Hence $\\cos(\\alpha+\\beta) > 0$ - **true**. (Numerically $\\alpha+\\beta \\approx 5.061\\ \\mathrm{rad}$ and $\\cos(\\alpha+\\beta) \\approx 0.339$.)\n\nBoth statements are true, so the answer is the first option.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2026-04-08-s2-q13",
