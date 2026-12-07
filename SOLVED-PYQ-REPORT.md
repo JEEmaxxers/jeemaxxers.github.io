@@ -1,6 +1,9 @@
 # Solved PYQs — batch report
 
-**Batch 1: JEE Main 2026 — 9 papers, 675 questions.**
+**Batch 1: JEE Main 2026 — 9 papers, 675 questions. Complete.**
+
+**Batch 2: JEE Main 2021, 2022, 2024, 2025 — 4 papers, 345 questions. In
+progress, chapter by chapter; each chapter is deployed as it is finished.**
 
 Everything under `content/solved-pyq/` is typed from scratch. Question text and
 options are retyped, every answer is derived here independently *before* the
@@ -11,6 +14,8 @@ is used anywhere, and no third-party solution was consulted.
 ---
 
 ## 1. Counts
+
+### Batch 1
 
 | | Questions |
 | --- | ---: |
@@ -25,14 +30,37 @@ is used anywhere, and no third-party solution was consulted.
 | Subtopics used | 77 | 72 | 68 | 217 |
 | Patterns used | 194 | 175 | 163 | 532 |
 
-Built site: 618 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 6 held questions confirmed absent from `dist/`.
+### Batch 2 (in progress)
+
+| | Questions |
+| --- | ---: |
+| In the batch | 345 |
+| **Published so far** | **100** |
+| Held (not published) | 6 |
+| Not yet transcribed | 239 |
+
+| | Physics | Chemistry | Mathematics | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Published questions | 24 | 25 | 51 | 100 |
+| Subtopics used | 14 | 16 | 23 | 53 |
+| Patterns used | 22 | 23 | 42 | 87 |
+
+Most batch-2 questions reuse subtopics and patterns that batch 1 already
+created; the figures above count what batch 2 actually touches, not what it
+adds.
+
+### Combined
+
+769 published, 12 held, 239 still to transcribe, of 1020 questions in the two
+batches. Built site: 627 pages. `node scripts/audit.mjs --dist` passes.
+0 KaTeX render errors in `dist/`. All 12 held questions confirmed absent from
+`dist/`.
 
 ---
 
 ## 2. Per-chapter breakdown
 
-### Physics — 222 questions, 77 subtopics, 194 patterns
+### Batch 1 — Physics — 222 questions, 77 subtopics, 194 patterns
 
 | Chapter | Questions | Subtopics | Patterns |
 | --- | ---: | ---: | ---: |
@@ -65,7 +93,7 @@ Built site: 618 pages. `node scripts/audit.mjs --dist` passes.
 | Thermal Properties: Expansion, Calorimetry, Heat Transfer | 2 | 1 | 2 |
 | Waves & Sound | 2 | 1 | 2 |
 
-### Chemistry — 222 questions, 72 subtopics, 175 patterns
+### Batch 1 — Chemistry — 222 questions, 72 subtopics, 175 patterns
 
 | Chapter | Questions | Subtopics | Patterns |
 | --- | ---: | ---: | ---: |
@@ -92,7 +120,7 @@ Built site: 618 pages. `node scripts/audit.mjs --dist` passes.
 | Qualitative Analysis & Salt Identification | 4 | 1 | 4 |
 | Isomerism & Stereochemistry | 2 | 1 | 2 |
 
-### Mathematics — 225 questions, 68 subtopics, 163 patterns
+### Batch 1 — Mathematics — 225 questions, 68 subtopics, 163 patterns
 
 | Chapter | Questions | Subtopics | Patterns |
 | --- | ---: | ---: | ---: |
@@ -121,7 +149,30 @@ Built site: 618 pages. `node scripts/audit.mjs --dist` passes.
 
 ---
 
+### Batch 2 — chapters finished so far
+
+| Subject | Chapter | Questions | Subtopics | Patterns |
+| --- | --- | ---: | ---: | ---: |
+| Physics | Laws of Motion & Friction | 8 | 6 | 8 |
+| Physics | Mechanical Properties of Solids (Elasticity) | 6 | 3 | 5 |
+| Physics | Electrostatics: Charges, Field, Gauss's Law, Potential | 5 | 2 | 5 |
+| Physics | Semiconductor Electronics | 5 | 3 | 4 |
+| Chemistry | Purification, Estimation & Tests of Organic Compounds | 8 | 4 | 7 |
+| Chemistry | General Organic Chemistry | 6 | 4 | 5 |
+| Chemistry | p-Block Elements (Groups 13–18) | 6 | 4 | 6 |
+| Chemistry | Coordination Compounds | 5 | 4 | 5 |
+| Mathematics | Definite Integration & Area Under Curves | 13 | 4 | 8 |
+| Mathematics | Three-Dimensional Geometry (Lines & Planes) | 9 | 5 | 9 |
+| Mathematics | Differential Equations | 8 | 4 | 7 |
+| Mathematics | Limits, Continuity & Differentiability | 7 | 2 | 6 |
+| Mathematics | Matrices & Determinants | 7 | 4 | 6 |
+| Mathematics | Sets, Relations & Functions | 7 | 4 | 6 |
+
+---
+
 ## 3. Held questions and key mismatches
+
+### Batch 1
 
 Six questions are held. In every case the published answer would have had to be
 one we do not believe, so under the batch rule ("on mismatch mark HELD and log,
@@ -141,13 +192,36 @@ with the official key, not transcription gaps.
 question in it; `build.mjs` emits no file and no page for it, which the audit
 confirms.
 
+### Batch 2
+
+Six more are held. Only one is a disagreement with the official key; the other
+five are source defects — the paper itself does not print something we would
+have to invent in order to publish the question faithfully.
+
+| Id | Subtopic | Why we held it |
+| --- | --- | --- |
+| `jee-main-2022-06-26-s1-q71` | `che.p-block.groups-15-and-16` | The key gives red P₄ for "A + alkali → an oxoacid with no P–H bond", and no option reproduces that chemistry: white P₄ gives H₃PO₂ (two P–H), P₂O₃/H₃PO₃ gives H₃PO₃ (one P–H), and red phosphorus is not attacked by alkali at all. |
+| `jee-main-2022-06-26-s1-q77` | `che.goc.electronic-effects` | Four stereochemically drawn enamines that we could neither redraw faithfully nor derive with confidence. |
+| `jee-main-2025-04-08-s2-q36` | `phy.electrostatics.gauss-law-and-conductors` | Option (3) is a broken image in the source paper. Our derivation agrees with the key. |
+| `jee-main-2025-04-08-s2-q45` | `phy.semiconductors.diode-circuits` | Option (2) prints only the unit "V", its numeral having dropped out. Our derivation (0 V) agrees with the key, which selects option (2). |
+| `jee-main-2025-04-08-s2-q55` | `che.coordination.bonding-theories-and-metal-carbonyls` | Option (3) is a broken image. The key also records two accepted answers here, reflecting the real sp³d² / d²sp³ disagreement over [CrF₆]³⁻. |
+| `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3) is a broken image. Our chemistry agrees with the key. |
+
+Four of these six come from the same paper, `jee-main-2025-04-08-s2`, whose
+source crops carry a recurring rendering failure in option (3). **Open
+decision:** we have held them for faithfulness. The alternative is to publish
+with a "(option text missing in the source)" placeholder — the answer is never
+the missing option except in q45, and our derivation matches the key in all
+four. Flagged for a call rather than switched silently.
+
 ---
 
 ## 4. Figures
 
 | | Count |
 | --- | ---: |
-| Original SVG figures drawn and published | 59 |
+| Original SVG figures drawn and published (batch 1) | 59 |
+| Original SVG figures drawn and published (batch 2 so far) | 10 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 Every figure is generated by `scripts/solved-pyq/circuit-svg.mjs` from a JSON
@@ -210,6 +284,8 @@ Subtopic sizes, for reference: 16 subtopics with 1 question, 69 with 2, 54 with
 
 ## 6. Source-quality notes on published questions
 
+### Batch 1
+
 Eleven published questions carry a `notes` line recording a defect or oddity in
 the source paper. The answer is unaffected in every case; the note is shown on
 the card so a student is not left wondering.
@@ -227,6 +303,22 @@ the card so a student is not left wondering.
 | `jee-main-2026-04-05-s2-q60` | Retagged to d-block / coordination. |
 | `jee-main-2026-04-06-s1-q71` | Unit slip in the printed question; solved in the intended units. |
 | `jee-main-2026-04-06-s2-q45` | Two options are defensible; the key's choice is marked and the other is explained. |
+
+### Batch 2
+
+| Id | Note |
+| --- | --- |
+| `jee-main-2021-02-26-s1-q21` | The key records 3; the exact critical force is 10 N, so x = 3.33 and 3 is its nearest integer. |
+| `jee-main-2021-02-26-s1-q41` | Option 4 is loosely worded: the magnesia mixture precipitates MgNH₄PO₄, ignited and weighed as Mg₂P₂O₇. |
+| `jee-main-2021-02-26-s1-q64` | Stray OCR list numbering printed before options (1)–(3). |
+| `jee-main-2021-02-26-s1-q65` | Stray OCR list numbering printed before options (2) and (3). |
+| `jee-main-2021-02-26-s1-q83` | Dropped by NTA; the second boundary of the region is never stated. |
+| `jee-main-2022-06-26-s1-q10` | Dropped by NTA; the line cuts the graph four times and the question does not say which region it means. |
+| `jee-main-2022-06-26-s1-q74` | Options drawn as structures in the source; transcribed here in condensed form. |
+| `jee-main-2022-06-26-s1-q76` | Options given only as skeletal structures with no names; redrawn here and named. |
+| `jee-main-2024-01-31-s1-q01` | A stray number is printed in front of the text of option (4). |
+| `jee-main-2024-01-31-s1-q09`, `-q12`, `-q40` | One option is printed flush with the left margin instead of beside its label. |
+| `jee-main-2021-02-26-s1-q28`, `jee-main-2022-06-26-s1-q49`, `-q58`, `jee-main-2024-01-31-s1-q48` | Figure redrawn here as original SVG; the private source image is not reproduced. |
 
 ---
 

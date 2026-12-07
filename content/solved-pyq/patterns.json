@@ -3147,6 +3147,11 @@
    "id": "clipper-from-waveforms",
    "name": "Clipping network identified from the waveforms",
    "approach_note": "Read the *levels* at which the output stops following the input: those are the clipping voltages, and each one needs a branch that starts conducting exactly there. A diode in series with a Zener of voltage $V_Z$ clips one polarity at $V_Z$; to clip both polarities you need a second such pair facing the opposite way. A plain resistor cannot clip at all, and a bare diode clips near zero."
+  },
+  {
+   "id": "dynamic-resistance-from-the-i-v-curve",
+   "name": "Dynamic resistance read off an I–V curve",
+   "approach_note": "Dynamic (a.c.) resistance is the *slope* of the characteristic turned upside down, $r_d = \\Delta V/\\Delta I$, not the static ratio $V/I$. The graph is always drawn with a small step marked on either side of the working point, so take the two marked readings, subtract, and divide — keeping the currents in amperes. For a ratio at two working points the two $r_d$ values are computed separately and only then compared."
   }
  ],
  "phy.semiconductors.junction-and-carriers": [
@@ -3154,6 +3159,11 @@
    "id": "depletion-and-bias-reasoning",
    "name": "Depletion width and bias, from carrier reasoning",
    "approach_note": "No formula to plug into — the question is settled by asking *which carriers are moving and where the uncovered charge sits*. Two facts do almost all of the work: the depletion layer holds equal and opposite charge on the two sides, so $N_A x_p = N_D x_n$ and it spreads further into the **lightly** doped side; and the small reverse current is carried by **minority** carriers, which is why it saturates instead of growing with voltage."
+  },
+  {
+   "id": "photon-energy-and-the-band-gap",
+   "name": "Photon wavelength from the band gap",
+   "approach_note": "An electron falling across the junction of an LED gives up very nearly the band-gap energy as one photon, so $E_g = hc/\\lambda$. Convert the gap to joules first ($1\\ \\text{eV} = 1.6\\times10^{-19}\\ \\text{J}$), then $\\lambda = hc/E_g$; with $hc \\approx 1.99\\times10^{-25}\\ \\text{J m}$ the arithmetic is one division. Finish by placing $\\lambda$ on the visible scale — roughly 400–450 nm violet, 500–560 nm green, 590–620 nm orange, 620–750 nm red — because the question almost always asks for the colour as well as the number."
   }
  ],
  "phy.semiconductors.logic-gates": [

@@ -18,15 +18,22 @@
    "name": "Depletion width and bias, from carrier reasoning",
    "approach_note": "No formula to plug into — the question is settled by asking *which carriers are moving and where the uncovered charge sits*. Two facts do almost all of the work: the depletion layer holds equal and opposite charge on the two sides, so $N_A x_p = N_D x_n$ and it spreads further into the **lightly** doped side; and the small reverse current is carried by **minority** carriers, which is why it saturates instead of growing with voltage.",
    "count": 2
+  },
+  {
+   "id": "photon-energy-and-the-band-gap",
+   "name": "Photon wavelength from the band gap",
+   "approach_note": "An electron falling across the junction of an LED gives up very nearly the band-gap energy as one photon, so $E_g = hc/\\lambda$. Convert the gap to joules first ($1\\ \\text{eV} = 1.6\\times10^{-19}\\ \\text{J}$), then $\\lambda = hc/E_g$; with $hc \\approx 1.99\\times10^{-25}\\ \\text{J m}$ the arithmetic is one division. Finish by placing $\\lambda$ on the visible scale — roughly 400–450 nm violet, 500–560 nm green, 590–620 nm orange, 620–750 nm red — because the question almost always asks for the colour as well as the number.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q45",
@@ -90,6 +97,39 @@
    },
    "answer_source": "official",
    "solution": "**What makes the depletion layer.** Near the junction, electrons from the n-side and holes from the p-side diffuse across and recombine. That leaves behind the *fixed* dopant ions they came from: negative acceptor ions on the p-side, positive donor ions on the n-side. These uncovered ions are the depletion layer.\n\n**The layer must be electrically neutral overall.** The field of the junction comes from this pair of charge sheets, and outside the layer there is no field. For that to happen the total negative charge on the p-side must equal the total positive charge on the n-side. Per unit area of junction,\n\n$$ e\\,N_A\\,x_p = e\\,N_D\\,x_n \\quad\\Longrightarrow\\quad \\frac{x_p}{x_n} = \\frac{N_D}{N_A} $$\n\nwhere $x_p$ and $x_n$ are how far the layer reaches into each side.\n\n**Put the numbers in.**\n\n$$ \\frac{x_p}{x_n} = \\frac{10^{18}}{10^{15}} = 10^{3} $$\n\nSo the depletion region reaches about a thousand times further into the p-side than into the n-side.\n\n**Why that makes sense.** The lightly doped side has few ions per unit volume, so to uncover the same amount of charge the layer has to eat much further into it. The heavily doped n-side supplies the same charge from a very thin sliver. The depletion layer always spreads mainly into the lightly doped side — here the p-side.\n\nThe depletion region width is more on the p-side.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q20",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 20,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.semiconductors",
+   "chapter_name": "Semiconductor Electronics",
+   "subtopic": "phy.semiconductors.junction-and-carriers",
+   "pattern_id": "photon-energy-and-the-band-gap",
+   "format": "single",
+   "question": "LED is constructed from Ga–As–P semiconducting material. The energy gap of this LED is 1.9 eV. Calculate the wavelength of light emitted and its colour.\n\n$[h = 6.63\\times10^{-34}\\ \\text{J s}$ and $c = 3\\times10^{8}\\ \\text{m s}^{-1}]$",
+   "options": [
+    "654 nm and red colour",
+    "654 nm and orange colour",
+    "1046 nm and blue colour",
+    "1046 nm and red colour"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "654 nm and red colour"
+   },
+   "answer_source": "official",
+   "solution": "**The photon carries away the band-gap energy.** In an LED an electron injected across the junction recombines with a hole and the energy it loses — essentially the gap $E_g$ — leaves as a single photon:\n\n$$E_g = \\frac{hc}{\\lambda} \\quad\\Longrightarrow\\quad \\lambda = \\frac{hc}{E_g}.$$\n\n**Put the gap in joules.**\n\n$$E_g = 1.9\\ \\text{eV} = 1.9 \\times 1.6\\times10^{-19}\\ \\text{J} = 3.04\\times10^{-19}\\ \\text{J}.$$\n\n**Divide.**\n\n$$\\lambda = \\frac{(6.63\\times10^{-34})(3\\times10^{8})}{3.04\\times10^{-19}} = \\frac{1.989\\times10^{-25}}{3.04\\times10^{-19}}\\ \\text{m} = 6.54\\times10^{-7}\\ \\text{m}.$$\n\nSo $\\lambda = 654\\ \\text{nm}$.\n\n**Name the colour.** 654 nm sits in the 620–750 nm band of the visible spectrum, which is red. (Orange would need roughly 590–620 nm, so the second option fails on colour even though its number is right; the two 1046 nm options are not even visible light.)\n\n**Answer: 654 nm and red colour.**",
    "svg": null,
    "status": "published",
    "notes": ""

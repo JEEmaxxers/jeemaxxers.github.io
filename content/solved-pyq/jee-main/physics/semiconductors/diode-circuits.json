@@ -17,7 +17,7 @@
    "id": "diode-as-a-resistance",
    "name": "Diode replaced by its forward resistance",
    "approach_note": "Decide for each diode whether it is forward or reverse biased, then redraw the circuit with the forward ones replaced by the stated forward resistance and the reverse ones replaced by a break. What is left is an ordinary resistor network, so the usual series–parallel rules (or $\\tau = RC$) finish the job.",
-   "count": 1
+   "count": 3
   },
   {
    "id": "series-resistor-from-a-rating",
@@ -30,16 +30,24 @@
    "name": "Clipping network identified from the waveforms",
    "approach_note": "Read the *levels* at which the output stops following the input: those are the clipping voltages, and each one needs a branch that starts conducting exactly there. A diode in series with a Zener of voltage $V_Z$ clips one polarity at $V_Z$; to clip both polarities you need a second such pair facing the opposite way. A plain resistor cannot clip at all, and a bare diode clips near zero.",
    "count": 1
+  },
+  {
+   "id": "dynamic-resistance-from-the-i-v-curve",
+   "name": "Dynamic resistance read off an I–V curve",
+   "approach_note": "Dynamic (a.c.) resistance is the *slope* of the characteristic turned upside down, $r_d = \\Delta V/\\Delta I$, not the static ratio $V/I$. The graph is always drawn with a small step marked on either side of the working point, so take the two marked readings, subtract, and divide — keeping the currents in amperes. For a ratio at two working points the two $r_d$ values are computed separately and only then compared.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q37",
@@ -173,6 +181,95 @@
    "svg": "<svg viewBox=\"0 0 340 224\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 5 V cell driving an LED through a series resistor, with a reverse-biased diode branch alongside\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 5 V cell driving an LED through a series resistor, with a reverse-biased diode branch alongside</title><path d=\"M 50 60 L 110 60\"/><path d=\"M 150 60 L 270 60\"/><path d=\"M 50 60 L 50 112\"/><path d=\"M 50 148 L 50 200\"/><path d=\"M 185 60 L 185 80\"/><path d=\"M 185 120 L 185 138\"/><path d=\"M 185 172 L 185 200\"/><path d=\"M 270 60 L 270 122\"/><path d=\"M 270 158 L 270 200\"/><path d=\"M 50 200 L 270 200\"/><g transform=\"translate(50,130) rotate(90)\"><path d=\"M -18 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 18 0\"/></g><text x=\"34\" y=\"130\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">5 V</text><g transform=\"translate(130,60) rotate(0)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"130\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R<tspan font-size=\"10\" dy=\"3.38\">S</tspan><tspan dy=\"-3.38\"> </tspan></text><g transform=\"translate(185,100) rotate(90)\"><path d=\"M -20 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 20 0\"/></g><text x=\"198\" y=\"100\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">R = 1 kΩ</text><g transform=\"translate(185,155) rotate(270)\"><path d=\"M -17 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 17 0\"/></g><g transform=\"translate(270,140) rotate(90)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/><path d=\"M -4 -10 L 2 -17 M -1 -17 L 2 -17 L 2 -14\"/><path d=\"M 2 -10 L 8 -17 M 5 -17 L 8 -17 L 8 -14\"/></g><path d=\"M 72 44 L 98 44\"/><path d=\"M 98 44 L 91 47.6 L 91 40.4 Z\" fill=\"currentColor\"/><text x=\"85\" y=\"30\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">0.5 mA</text><text x=\"286\" y=\"128\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2 mW</text><text x=\"286\" y=\"148\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">LED</text></svg>",
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q49",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 49,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.semiconductors",
+   "chapter_name": "Semiconductor Electronics",
+   "subtopic": "phy.semiconductors.diode-circuits",
+   "pattern_id": "dynamic-resistance-from-the-i-v-curve",
+   "format": "single",
+   "question": "The I–V characteristics of a p–n junction diode in forward bias is shown in the figure. The ratio of dynamic resistance, corresponding to forward bias voltage of 2 V and 4 V respectively, is:",
+   "options": [
+    "1 : 2",
+    "5 : 1",
+    "1 : 40",
+    "20 : 1"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "5 : 1"
+   },
+   "answer_source": "official",
+   "solution": "**Dynamic resistance is a slope, not a ratio of readings.** At a working point\n\n$$r_d = \\frac{\\Delta V}{\\Delta I},$$\n\nwhich is why the graph marks a *second* reading a little beyond each of the two voltages asked about. Using $V/I$ instead would be the static resistance and gives a different (wrong) answer.\n\n**At 2 V.** The curve passes through $(2\\ \\text{V},\\ 5\\ \\text{mA})$ and $(2.1\\ \\text{V},\\ 10\\ \\text{mA})$:\n\n$$r_1 = \\frac{2.1 - 2}{(10 - 5)\\times10^{-3}} = \\frac{0.1}{5\\times10^{-3}} = 20\\ \\Omega.$$\n\n**At 4 V.** The curve passes through $(4\\ \\text{V},\\ 200\\ \\text{mA})$ and $(4.2\\ \\text{V},\\ 250\\ \\text{mA})$:\n\n$$r_2 = \\frac{4.2 - 4}{(250 - 200)\\times10^{-3}} = \\frac{0.2}{50\\times10^{-3}} = 4\\ \\Omega.$$\n\n**Take the ratio in the order asked** (2 V first, then 4 V):\n\n$$\\frac{r_1}{r_2} = \\frac{20}{4} = \\frac{5}{1}.$$\n\nThe fall from 20 Ω to 4 Ω is the whole point of the curve: the characteristic steepens as the diode is driven harder, so the harder it conducts the smaller its dynamic resistance.\n\n**Answer: 5 : 1**",
+   "svg": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Forward-bias I–V characteristic of a diode, with readings marked at 2 V, 2.1 V, 4 V and 4.2 V\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Forward-bias I–V characteristic of a diode, with readings marked at 2 V, 2.1 V, 4 V and 4.2 V</title><path d=\"M 90 240 L 370 240\"/><path d=\"M 370 240 L 363 243.6 L 363 236.4 Z\" fill=\"currentColor\"/><path d=\"M 90 240 L 90 30\"/><path d=\"M 90 30 L 93.6 37 L 86.4 37 Z\" fill=\"currentColor\"/><path d=\"M 95 238 Q 190 234 250 206 Q 300 180 320 120 Q 330 80 334 40\"/><path d=\"M 90 206 L 250 206 L 250 240\" stroke-dasharray=\"4 4\"/><path d=\"M 90 216 L 212 216 L 212 240\" stroke-dasharray=\"4 4\"/><path d=\"M 90 120 L 320 120 L 320 240\" stroke-dasharray=\"4 4\"/><path d=\"M 90 70 L 331 70 L 331 240\" stroke-dasharray=\"4 4\"/><text x=\"80\" y=\"70\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">250</text><text x=\"80\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">200</text><text x=\"80\" y=\"206\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">10</text><text x=\"80\" y=\"220\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"44\" y=\"160\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">I (mA)</text><text x=\"82\" y=\"254\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"212\" y=\"256\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"252\" y=\"256\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">2.1</text><text x=\"316\" y=\"256\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"344\" y=\"256\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">4.2</text><text x=\"230\" y=\"283\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">V (volt)</text></svg>",
+   "status": "published",
+   "notes": "The graph is our own redrawing of the characteristic in the paper, carrying the same four marked readings; the private source image is not reproduced."
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q58",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 58,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.semiconductors",
+   "chapter_name": "Semiconductor Electronics",
+   "subtopic": "phy.semiconductors.diode-circuits",
+   "pattern_id": "diode-as-a-resistance",
+   "format": "numerical",
+   "question": "As per the given circuit, the value of current through the battery will be ______ A.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Which way does the current want to go?** The long plate of the cell is the positive terminal and it faces the *bottom* rail. So conventional current leaves the cell at the bottom, crosses the 2 Ω to the bottom-right node, and must climb back to the top-left node through the three middle branches — that is, travelling **right to left**.\n\nCall the top-left node $A$ and the bottom-right node $B$.\n\n**Test each diode against that direction.**\n\n| Diode | Arrow points | Verdict |\n| --- | --- | --- |\n| $D_1$ | right → left | forward, conducts |\n| $D_2$ | left → right | reverse, branch dead |\n| $D_3$ | up and to the left | forward, conducts |\n\nThe ideal diodes that survive become plain wires, and the $D_2$ branch (with its 6 Ω) drops out of the circuit entirely.\n\n**Two live paths from $B$ to $A$.**\n\n- Up the right-hand 10 Ω to the top-right node, then left through the 6 Ω and $D_1$: $10 + 6 = 16\\ \\Omega$. (The top-right node leads nowhere else, because the $D_2$ branch is dead.)\n- Along the slanting branch: 6 Ω, then $D_3$, then 10 Ω: $6 + 10 = 16\\ \\Omega$.\n\nThey share the same pair of ends, so they are in parallel:\n\n$$R_{AB} = \\frac{16 \\times 16}{16 + 16} = 8\\ \\Omega.$$\n\n**Add the series 2 Ω** that every bit of the current passes through:\n\n$$R = 8 + 2 = 10\\ \\Omega.$$\n\n**Ohm's law for the cell.**\n\n$$I = \\frac{10}{10} = 1\\ \\text{A}.$$\n\n**Answer: 1**",
+   "svg": "<svg viewBox=\"0 0 462 364\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A 10 V cell driving three diode branches and a 2 ohm series resistor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A 10 V cell driving three diode branches and a 2 ohm series resistor</title><path d=\"M 70 55 L 70 250\"/><path d=\"M 70 280 L 70 320\"/><path d=\"M 70 55 L 122 55\"/><path d=\"M 158 55 L 238 55\"/><path d=\"M 282 55 L 400 55\"/><path d=\"M 70 120 L 122 120\"/><path d=\"M 158 120 L 238 120\"/><path d=\"M 282 120 L 400 120\"/><path d=\"M 400 55 L 400 193\"/><path d=\"M 400 237 L 400 320\"/><path d=\"M 70 195 L 108 195\"/><path d=\"M 152 195 L 192 195\"/><path d=\"M 228 195 L 278 195\"/><path d=\"M 322 195 L 360 195 L 360 320\"/><path d=\"M 70 320 L 198 320\"/><path d=\"M 242 320 L 400 320\"/><g transform=\"translate(140,55) rotate(180)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/></g><g transform=\"translate(260,55) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(140,120) rotate(0)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/></g><g transform=\"translate(260,120) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(130,195) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(210,195) rotate(180)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/></g><g transform=\"translate(300,195) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(400,215) rotate(90)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(70,265) rotate(270)\"><path d=\"M -15 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 15 0\"/></g><g transform=\"translate(220,320) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><circle cx=\"70\" cy=\"120\" r=\"3\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"195\" r=\"3\" fill=\"currentColor\"/><circle cx=\"400\" cy=\"120\" r=\"3\" fill=\"currentColor\"/><circle cx=\"360\" cy=\"320\" r=\"3\" fill=\"currentColor\"/><text x=\"140\" y=\"31\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"260\" y=\"29\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 Ω</text><text x=\"140\" y=\"96\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"260\" y=\"94\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 Ω</text><text x=\"130\" y=\"171\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 Ω</text><text x=\"210\" y=\"171\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3.38\">3</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"300\" y=\"171\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 Ω</text><text x=\"418\" y=\"215\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 Ω</text><text x=\"220\" y=\"346\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2 Ω</text><text x=\"50\" y=\"265\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">10 V</text></svg>",
+   "status": "published",
+   "notes": "The figure is our own redrawing of the circuit in the paper; the slanting branch is drawn straight here, which changes nothing about how the components are connected. The private source image is not reproduced."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q28",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.semiconductors",
+   "chapter_name": "Semiconductor Electronics",
+   "subtopic": "phy.semiconductors.diode-circuits",
+   "pattern_id": "diode-as-a-resistance",
+   "format": "numerical",
+   "question": "The circuit contains two diodes each with a forward resistance of 50 Ω and with infinite reverse resistance. If the battery voltage is 6 V, the current through the 120 Ω resistance is ______ mA.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 20,
+    "text": "20"
+   },
+   "answer_source": "official",
+   "solution": "**Fix the direction the current wants to go.** The long plate of the cell is the positive terminal, and it faces the left-hand rail. So conventional current leaves the cell at the left, runs up the left rail and tries to cross the two upper branches from **left to right**, returning through the 120 Ω.\n\n**Test each diode against that direction.**\n\n| Diode | Arrow points | Verdict | Replaced by |\n| --- | --- | --- | --- |\n| $D_1$ | left → right | forward biased | 50 Ω |\n| $D_2$ | right → left | reverse biased | an open gap |\n\nWith $D_2$ open, the whole 100 Ω branch is dead and carries no current at all — the 100 Ω is a decoy.\n\n**What is left is a single series loop.**\n\n$$R = 120 + 50 + 130 = 300\\ \\Omega.$$\n\n**Ohm's law.**\n\n$$I = \\frac{6}{300} = 0.02\\ \\text{A} = 20\\ \\text{mA}.$$\n\nEvery bit of the current must pass through the 120 Ω, since it is the only path back to the cell.\n\n**Answer: 20**",
+   "svg": "<svg viewBox=\"0 0 400 292\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two diode branches and a battery branch in parallel across the same two nodes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Two diode branches and a battery branch in parallel across the same two nodes</title><path d=\"M 60 60 L 60 240\"/><path d=\"M 330 60 L 330 240\"/><path d=\"M 60 60 L 102 60\"/><path d=\"M 138 60 L 208 60\"/><path d=\"M 252 60 L 330 60\"/><path d=\"M 60 140 L 102 140\"/><path d=\"M 138 140 L 208 140\"/><path d=\"M 252 140 L 330 140\"/><path d=\"M 60 240 L 97 240\"/><path d=\"M 127 240 L 208 240\"/><path d=\"M 252 240 L 330 240\"/><g transform=\"translate(120,60) rotate(0)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/></g><g transform=\"translate(230,60) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(120,140) rotate(180)\"><path d=\"M -18 0 L -5 0\"/><path d=\"M -5 -7 L -5 7 L 5 0 Z\" fill=\"currentColor\"/><path d=\"M 5 -7 L 5 7\"/><path d=\"M 5 0 L 18 0\"/></g><g transform=\"translate(230,140) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><g transform=\"translate(112,240) rotate(0)\"><path d=\"M -15 0 L -3 0\"/><path d=\"M -3 -11 L -3 11\"/><path d=\"M 3 -6 L 3 6\"/><path d=\"M 3 0 L 15 0\"/></g><g transform=\"translate(230,240) rotate(0)\"><path d=\"M -22 0 L -11 0\"/><path d=\"M -11 0 L -9.17 -6 L -5.5 6 L -1.83 -6 L 1.83 6 L 5.5 -6 L 9.17 6 L 11 0\"/><path d=\"M 11 0 L 22 0\"/></g><circle cx=\"60\" cy=\"140\" r=\"3\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"140\" r=\"3\" fill=\"currentColor\"/><text x=\"120\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3.38\">1</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"230\" y=\"34\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">130 Ω</text><text x=\"120\" y=\"116\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3.38\">2</tspan><tspan dy=\"-3.38\"> </tspan></text><text x=\"230\" y=\"114\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">100 Ω</text><text x=\"230\" y=\"214\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">120 Ω</text><text x=\"112\" y=\"270\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6 V</text></svg>",
+   "status": "published",
+   "notes": "The figure is our own redrawing of the circuit described in the paper; the private source image is not reproduced."
   }
  ]
 }

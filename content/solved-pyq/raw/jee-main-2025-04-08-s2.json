@@ -1363,22 +1363,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.diode-circuits",
+   "pattern_id": "diode-as-a-resistance",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The output voltage in the following circuit is (Consider ideal diode case). A resistor runs from a +5 V rail down to the output node. D1 joins the output node to a +5 V input (anode at the output node), and D2 joins the output node to ground (anode at the output node).",
+   "options": [
+    "+ 5 V",
+    "(option text missing in the source: only the unit 'V' printed)",
+    "-5 V",
+    "10 V"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "(option text missing in the source: only the unit 'V' printed)"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (2) prints only 'V' in the source paper, the numeral in front of it having dropped out, so the option cannot be transcribed faithfully. The physics is unambiguous: both diodes have their anodes at the output node, so this is a diode AND gate. D2's cathode sits at 0 V, so it conducts, clamping the output to 0 V, and D1 is then reverse biased (0 V < 5 V). The answer is 0 V, which is almost certainly what option (2) read. Same defect class as q36, q55 and q60 of this paper."
   },
   {
    "id": "jee-main-2025-04-08-s2-q46",

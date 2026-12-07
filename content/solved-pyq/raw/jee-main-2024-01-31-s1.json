@@ -1445,22 +1445,27 @@
    "unit": "Modern Physics",
    "chapter": "phy.semiconductors",
    "chapter_name": "Semiconductor Electronics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.semiconductors.logic-gates",
+   "pattern_id": "network-to-single-gate",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Identify the logic operation performed by the given circuit.",
+   "options": [
+    "AND",
+    "OR",
+    "NAND",
+    "NOR"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "OR"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Label every wire.** Each input meets an inverter first, so the two wires reaching the NAND carry $\\bar{A}$ and $\\bar{B}$. The NAND then gives\n\n$$Y = \\overline{\\bar{A}\\cdot\\bar{B}}.$$\n\n**Apply De Morgan's law,** $\\overline{X\\cdot Y} = \\bar{X} + \\bar{Y}$, with $X = \\bar{A}$ and $Y = \\bar{B}$:\n\n$$Y = \\bar{\\bar{A}} + \\bar{\\bar{B}} = A + B.$$\n\nThat is the OR operation.\n\n**Check it on the truth table** — $Y$ is 0 only when both inverted inputs are 1, i.e. only when $A = B = 0$:\n\n| $A$ | $B$ | $\\bar{A}$ | $\\bar{B}$ | $\\bar{A}\\cdot\\bar{B}$ | $Y$ |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 1 | 1 | 1 | 0 |\n| 0 | 1 | 1 | 0 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 | 1 |\n| 1 | 1 | 0 | 0 | 0 | 1 |\n\nThe last column is exactly $A + B$.\n\n**Answer: OR**\n\nThis pairing is worth remembering in both directions: inverting both inputs of a NAND turns it into an OR, and inverting both inputs of a NOR turns it into an AND.",
+   "svg": "<svg viewBox=\"0 0 300 162\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Inputs A and B each pass through a NOT gate before entering a NAND gate whose output is Y\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Inputs A and B each pass through a NOT gate before entering a NAND gate whose output is Y</title><path d=\"M 22 44 L 60 44\"/><path d=\"M 98 44 L 130 44 L 130 67.72 L 175 67.72\"/><path d=\"M 22 134 L 60 134\"/><path d=\"M 98 134 L 130 134 L 130 84.28 L 175 84.28\"/><path d=\"M 223 76 L 268 76\"/><path d=\"M 60 30 L 90 44 L 60 58 Z\"/><circle cx=\"94\" cy=\"44\" r=\"4\"/><path d=\"M 60 120 L 90 134 L 60 148 Z\"/><circle cx=\"94\" cy=\"134\" r=\"4\"/><path d=\"M 175 58 H 197 A 18 18 0 0 1 197 94 H 175 Z\"/><circle cx=\"219\" cy=\"76\" r=\"4\"/><text x=\"14\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"14\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"278\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Y</text></svg>",
+   "status": "published",
+   "notes": "The gate diagram is our own redrawing of the circuit in the paper; the private source image is not reproduced."
   },
   {
    "id": "jee-main-2024-01-31-s1-q49",
