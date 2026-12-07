@@ -1,0 +1,105 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.current-electricity",
+ "chapterSlug": "current-electricity",
+ "chapterFullSlug": "phy-current-electricity",
+ "chapterName": "Current Electricity",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.current-electricity.resistivity-and-conductor-geometry",
+ "subtopicSlug": "resistivity-and-conductor-geometry",
+ "subtopicName": "Resistivity, conductor geometry and temperature",
+ "patterns": [
+  {
+   "id": "wire-stretched-at-constant-volume",
+   "name": "A wire stretched at constant volume",
+   "approach_note": "Drawing a wire out conserves its **volume**, so $A = V/L$ and\n\n$$R = \\frac{\\rho L}{A} = \\frac{\\rho L^2}{V} \\propto L^2.$$\n\nFor a small stretch the percentage changes then obey $\\dfrac{\\Delta R}{R} = 2\\dfrac{\\Delta L}{L}$ — the factor 2 is the whole question. Half of it comes from the extra length, the other half from the thinning cross-section, which is why answering $0.4\\%$ to a $0.4\\%$ stretch is the standard mistake.",
+   "count": 1
+  },
+  {
+   "id": "temperature-coefficient-of-a-combination",
+   "name": "Temperature coefficient of a combination",
+   "approach_note": "Write each resistance as $R_i(1+\\alpha_i t)$, combine them in the usual way, and then force the result into the same form $R_{\\text{eq}}(1 + \\alpha_{\\text{eq}}t)$, keeping only terms of first order in $t$ (the coefficients are of order $10^{-3}$, so $\\alpha^2t^2$ is genuinely negligible). For **series** the algebra is exact and gives the resistance-weighted mean. For **parallel** expand $(1+x)^{-1}\\approx 1-x$; with two *equal* $R_0$ the answer collapses to the same plain mean $\\tfrac12(\\alpha_1+\\alpha_2)$, which is worth knowing because it makes the two combinations behave alike.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024,
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q41",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 41,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.resistivity-and-conductor-geometry",
+   "pattern_id": "temperature-coefficient-of-a-combination",
+   "format": "single",
+   "question": "Two conductors have the same resistances at 0°C but their temperature coefficients of resistance are $\\alpha_1$ and $\\alpha_2$. The respective temperature coefficients for their series and parallel combinations are :",
+   "options": [
+    "$\\dfrac{\\alpha_1+\\alpha_2}{2},\\ \\dfrac{\\alpha_1+\\alpha_2}{2}$",
+    "$\\dfrac{\\alpha_1+\\alpha_2}{2},\\ \\alpha_1+\\alpha_2$",
+    "$\\alpha_1+\\alpha_2,\\ \\dfrac{\\alpha_1+\\alpha_2}{2}$",
+    "$\\alpha_1+\\alpha_2,\\ \\dfrac{\\alpha_1\\alpha_2}{\\alpha_1+\\alpha_2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{\\alpha_1+\\alpha_2}{2},\\ \\dfrac{\\alpha_1+\\alpha_2}{2}$"
+   },
+   "answer_source": "official",
+   "solution": "Let each conductor have resistance $R$ at $0^\\circ$C, so at temperature $t$\n\n$$R_1 = R(1+\\alpha_1 t), \\qquad R_2 = R(1+\\alpha_2 t).$$\n\n**Series.** Resistances simply add:\n\n$$R_s = R(1+\\alpha_1t) + R(1+\\alpha_2t) = 2R\\left[1 + \\left(\\frac{\\alpha_1+\\alpha_2}{2}\\right)t\\right].$$\n\nSince $R_s$ at $0^\\circ$C is $2R$, comparison with $R_s = R_{s0}(1+\\alpha_st)$ gives\n\n$$\\alpha_s = \\frac{\\alpha_1+\\alpha_2}{2},$$\n\nand this part is **exact**.\n\n**Parallel.**\n\n$$R_p = \\frac{R_1R_2}{R_1+R_2} = \\frac{R^2(1+\\alpha_1t)(1+\\alpha_2t)}{R\\left[2 + (\\alpha_1+\\alpha_2)t\\right]}.$$\n\nWork to first order in $t$, which is amply justified since the $\\alpha$'s are of order $10^{-3}\\ ^\\circ\\text{C}^{-1}$. The numerator is $R^2\\left[1+(\\alpha_1+\\alpha_2)t\\right]$ and the denominator is $2R\\left[1+\\frac{\\alpha_1+\\alpha_2}{2}t\\right]$, so\n\n$$R_p \\approx \\frac{R}{2}\\left[1+(\\alpha_1+\\alpha_2)t\\right]\\left[1-\\frac{\\alpha_1+\\alpha_2}{2}t\\right] \\approx \\frac{R}{2}\\left[1 + \\left(\\frac{\\alpha_1+\\alpha_2}{2}\\right)t\\right].$$\n\nSince $R_p$ at $0^\\circ$C is $R/2$,\n\n$$\\alpha_p = \\frac{\\alpha_1+\\alpha_2}{2}.$$\n\n**The two agree.** This is special to the two conductors having **equal** resistance at $0^\\circ$C; with unequal $R_1$ and $R_2$ the series coefficient is weighted by the resistances and the parallel one by the conductances, and the two part company.\n\n**Answer: $\\dfrac{\\alpha_1+\\alpha_2}{2},\\ \\dfrac{\\alpha_1+\\alpha_2}{2}$**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q43",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 43,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.resistivity-and-conductor-geometry",
+   "pattern_id": "wire-stretched-at-constant-volume",
+   "format": "single",
+   "question": "An aluminium wire is stretched to make its length, 0.4% larger. The percentage change in resistance is :",
+   "options": [
+    "0.4%",
+    "0.2%",
+    "0.8%",
+    "0.6%"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "0.8%"
+   },
+   "answer_source": "official",
+   "solution": "**Stretching conserves volume.** Drawing a wire out does not add or remove metal, so\n\n$$V = AL = \\text{constant} \\quad\\Longrightarrow\\quad A = \\frac{V}{L}.$$\n\nThe wire gets longer *and* thinner, and both changes raise the resistance.\n\n**Express $R$ in terms of $L$ alone.**\n\n$$R = \\frac{\\rho L}{A} = \\frac{\\rho L}{V/L} = \\frac{\\rho}{V}L^2 \\quad\\Longrightarrow\\quad R \\propto L^2.$$\n\n**Convert to percentages.** For a power law $R \\propto L^n$ the fractional changes are related by $\\dfrac{\\Delta R}{R} = n\\dfrac{\\Delta L}{L}$, so with $n = 2$:\n\n$$\\frac{\\Delta R}{R}\\times 100 = 2 \\times 0.4\\% = 0.8\\%.$$\n\n**Where the factor 2 comes from.** Half of it is the extra length and half is the reduced area: a $0.4\\%$ longer wire is $0.4\\%$ thinner in cross-section, and the two effects push the resistance the same way. Answering $0.4\\%$ means forgetting that the wire also thinned. Note too that the metal being aluminium is irrelevant — $\\rho$ cancels out of the ratio.\n\n**Answer: 0.8%**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

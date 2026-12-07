@@ -2477,6 +2477,11 @@
    "id": "cells-in-parallel-with-one-reversed",
    "name": "Two unequal cells in parallel, one of them reversed",
    "approach_note": "Replace the pair by a single cell: $\\varepsilon_{\\text{eq}} = (\\varepsilon_1 r_2 + \\varepsilon_2 r_1)/(r_1+r_2)$ and $r_{\\text{eq}} = r_1 r_2/(r_1+r_2)$. Reversing a cell only flips the sign of its $\\varepsilon$ in the numerator — $r_{\\text{eq}}$ is untouched."
+  },
+  {
+   "id": "work-done-by-a-battery-moving-charge",
+   "name": "Work done by a battery in moving charge",
+   "approach_note": "A battery that carries charge $q$ across a potential difference $V$ does work\n\n$$W = qV,$$\n\nand that is the whole calculation — no current, time or resistance is needed, because the charge already contains the product of the two. The relation is the definition of potential difference, energy per unit charge, read backwards."
   }
  ],
  "phy.current-electricity.meters-and-instruments": [
@@ -2511,6 +2516,28 @@
    "id": "heat-in-one-branch-of-a-two-loop-circuit",
    "name": "Heat produced in one branch of a two-loop circuit",
    "approach_note": "Get the potential difference across the parallel section, then the current in the branch you care about, and only then use $Q = I^2Rt$. A cell inside one of the parallel branches shifts that branch's current but not the other's."
+  },
+  {
+   "id": "symmetry-kills-a-bridging-resistor",
+   "name": "Symmetry puts zero current through a bridging resistor",
+   "approach_note": "If two nodes are at the same potential by symmetry — they connect to the input through identical paths and to the output through identical paths — the resistor joining them carries **no current** and may be deleted. Removing it usually turns a tangle into two simple series paths in parallel. The test is a mirror symmetry of the *network* that swaps those two nodes while leaving the input and output terminals where they are; a figure that merely looks symmetric is not enough."
+  },
+  {
+   "id": "a-resistor-shorted-by-a-plain-wire",
+   "name": "A resistor shorted out by a plain wire",
+   "approach_note": "Label the nodes before computing anything. Every stretch of plain wire is a single node, so follow each wire to its end and give the whole run one name. A resistor whose two ends carry the **same** node name is short-circuited: no potential difference, no current, and it can be erased however large its value. Redrawing a ladder with its nodes named is almost always faster than trying to spot series and parallel groups in the printed figure, and it is the only reliable way to catch a decorative branch that the drawing dangles off a closed loop."
+  }
+ ],
+ "phy.current-electricity.resistivity-and-conductor-geometry": [
+  {
+   "id": "wire-stretched-at-constant-volume",
+   "name": "A wire stretched at constant volume",
+   "approach_note": "Drawing a wire out conserves its **volume**, so $A = V/L$ and\n\n$$R = \\frac{\\rho L}{A} = \\frac{\\rho L^2}{V} \\propto L^2.$$\n\nFor a small stretch the percentage changes then obey $\\dfrac{\\Delta R}{R} = 2\\dfrac{\\Delta L}{L}$ — the factor 2 is the whole question. Half of it comes from the extra length, the other half from the thinning cross-section, which is why answering $0.4\\%$ to a $0.4\\%$ stretch is the standard mistake."
+  },
+  {
+   "id": "temperature-coefficient-of-a-combination",
+   "name": "Temperature coefficient of a combination",
+   "approach_note": "Write each resistance as $R_i(1+\\alpha_i t)$, combine them in the usual way, and then force the result into the same form $R_{\\text{eq}}(1 + \\alpha_{\\text{eq}}t)$, keeping only terms of first order in $t$ (the coefficients are of order $10^{-3}$, so $\\alpha^2t^2$ is genuinely negligible). For **series** the algebra is exact and gives the resistance-weighted mean. For **parallel** expand $(1+x)^{-1}\\approx 1-x$; with two *equal* $R_0$ the answer collapses to the same plain mean $\\tfrac12(\\alpha_1+\\alpha_2)$, which is worth knowing because it makes the two combinations behave alike."
   }
  ],
  "phy.dual-nature.de-broglie-wavelength": [

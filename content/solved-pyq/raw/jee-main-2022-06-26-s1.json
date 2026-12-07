@@ -1324,22 +1324,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.resistivity-and-conductor-geometry",
+   "pattern_id": "wire-stretched-at-constant-volume",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An aluminium wire is stretched to make its length, 0.4% larger. The percentage change in resistance is :",
+   "options": [
+    "0.4%",
+    "0.2%",
+    "0.8%",
+    "0.6%"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "0.8%"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Stretching conserves volume.** Drawing a wire out does not add or remove metal, so\n\n$$V = AL = \\text{constant} \\quad\\Longrightarrow\\quad A = \\frac{V}{L}.$$\n\nThe wire gets longer *and* thinner, and both changes raise the resistance.\n\n**Express $R$ in terms of $L$ alone.**\n\n$$R = \\frac{\\rho L}{A} = \\frac{\\rho L}{V/L} = \\frac{\\rho}{V}L^2 \\quad\\Longrightarrow\\quad R \\propto L^2.$$\n\n**Convert to percentages.** For a power law $R \\propto L^n$ the fractional changes are related by $\\dfrac{\\Delta R}{R} = n\\dfrac{\\Delta L}{L}$, so with $n = 2$:\n\n$$\\frac{\\Delta R}{R}\\times 100 = 2 \\times 0.4\\% = 0.8\\%.$$\n\n**Where the factor 2 comes from.** Half of it is the extra length and half is the reduced area: a $0.4\\%$ longer wire is $0.4\\%$ thinner in cross-section, and the two effects push the resistance the same way. Answering $0.4\\%$ means forgetting that the wire also thinned. Note too that the metal being aluminium is irrelevant — $\\rho$ cancels out of the ratio.\n\n**Answer: 0.8%**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q44",

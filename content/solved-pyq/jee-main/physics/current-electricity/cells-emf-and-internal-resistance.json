@@ -24,15 +24,22 @@
    "name": "Two unequal cells in parallel, one of them reversed",
    "approach_note": "Replace the pair by a single cell: $\\varepsilon_{\\text{eq}} = (\\varepsilon_1 r_2 + \\varepsilon_2 r_1)/(r_1+r_2)$ and $r_{\\text{eq}} = r_1 r_2/(r_1+r_2)$. Reversing a cell only flips the sign of its $\\varepsilon$ in the numerator — $r_{\\text{eq}}$ is untouched.",
    "count": 1
+  },
+  {
+   "id": "work-done-by-a-battery-moving-charge",
+   "name": "Work done by a battery in moving charge",
+   "approach_note": "A battery that carries charge $q$ across a potential difference $V$ does work\n\n$$W = qV,$$\n\nand that is the whole calculation — no current, time or resistance is needed, because the charge already contains the product of the two. The relation is the definition of potential difference, energy per unit charge, read backwards.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2021
  ],
  "formats": [
   "numerical"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s2-q49",
@@ -86,6 +93,34 @@
    },
    "answer_source": "official",
    "solution": "**Replace the pair by one cell.** For two cells in parallel, both driving the same way,\n\n$$\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2}, \\qquad r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2}$$\n\nWith $\\varepsilon_1 = 1$ V, $r_1 = 2\\ \\Omega$, $\\varepsilon_2 = 2$ V, $r_2 = 1\\ \\Omega$:\n\n$$\\varepsilon_{\\text{eq}} = \\frac{(1)(1) + (2)(2)}{3} = \\frac{5}{3}\\ \\mathrm{V}, \\qquad r_{\\text{eq}} = \\frac{2 \\times 1}{3} = \\frac{2}{3}\\ \\Omega$$\n\n**Find the external resistance from the given current.**\n\n$$I = \\frac{\\varepsilon_{\\text{eq}}}{r_{\\text{eq}} + R} = 1 \\;\\Longrightarrow\\; \\frac{5/3}{2/3 + R} = 1 \\;\\Longrightarrow\\; \\frac{5}{3} = \\frac{2}{3} + R \\;\\Longrightarrow\\; R = 1\\ \\Omega$$\n\n**Reverse one cell.** Reversing a cell flips the sign of its emf in the numerator; the internal resistances are unchanged, so $r_{\\text{eq}}$ stays at $2/3\\ \\Omega$. Reversing the 1 V cell:\n\n$$\\varepsilon_{\\text{eq}}' = \\frac{(-1)(1) + (2)(2)}{3} = \\frac{3}{3} = 1\\ \\mathrm{V}$$\n\n$$I' = \\frac{1}{\\tfrac23 + 1} = \\frac{1}{\\tfrac53} = \\frac{3}{5}\\ \\mathrm{A}$$\n\nSince $I' = \\alpha/5$,\n\n$$\\alpha = 3$$\n\n(Reversing the 2 V cell instead gives $\\varepsilon_{\\text{eq}}' = (1 - 4)/3 = -1$ V, i.e. the same $3/5$ A flowing the other way, so $\\alpha = 3$ either way.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q27",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.current-electricity",
+   "chapter_name": "Current Electricity",
+   "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+   "pattern_id": "work-done-by-a-battery-moving-charge",
+   "format": "numerical",
+   "question": "In an electrical circuit, a battery is connected to pass 20 C of charge through it in a certain given time. The potential difference between two plates of the battery is maintained at 15 V. The workdone by the battery is ______ J.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 300,
+    "text": "300"
+   },
+   "answer_source": "official",
+   "solution": "**What potential difference means.** The potential difference between two points is the work done per unit charge in moving charge between them:\n\n$$V = \\frac{W}{q}.$$\n\nRead backwards, this is the whole problem.\n\n**Substitute.**\n\n$$W = qV = (20\\ \\text{C})(15\\ \\text{V}) = 300\\ \\text{J}.$$\n\n**What is deliberately missing.** No current, time or resistance is given, and none is needed: the charge $q$ already contains the product $It$, and the work depends only on how much charge was moved and through what potential difference — not on how quickly, nor on what the circuit did with the energy afterwards.\n\n**Answer: 300**",
    "svg": null,
    "status": "published",
    "notes": ""

@@ -467,22 +467,27 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.networks-and-kirchhoffs-laws",
+   "pattern_id": "symmetry-kills-a-bridging-resistor",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Five equal resistances are connected in a network as shown in figure. The net resistance between the points A and B is :",
+   "options": [
+    "$2R$",
+    "$\\dfrac{R}{2}$",
+    "$R$",
+    "$\\dfrac{3R}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$R$"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Name the nodes.** The outer triangle has corners $D$ (top), $E$ (bottom left) and $C$ (bottom right), joined pairwise by three resistors $R$. Two more resistors run inward from $D$ and from $E$ and meet at $A$. From $B$ a **plain wire** runs to $C$, so\n\n$$B \\equiv C.$$\n\nThe question is therefore asking for the resistance between $A$ and $C$.\n\n**The five resistors, listed by their endpoints.**\n\n| Resistor | Between |\n| --- | --- |\n| $R$ | $D$ and $E$ |\n| $R$ | $D$ and $C$ |\n| $R$ | $E$ and $C$ |\n| $R$ | $A$ and $D$ |\n| $R$ | $A$ and $E$ |\n\n**Use the symmetry.** Look at $D$ and $E$. Each is joined to $A$ by a single $R$ and to $C$ by a single $R$. Interchanging the labels $D$ and $E$ leaves the network — and the terminals $A$ and $C$ — completely unchanged. So with current driven from $A$ to $C$,\n\n$$V_D = V_E.$$\n\nThe resistor joining $D$ and $E$ therefore has no potential difference across it and carries **no current**. Delete it.\n\n**What is left is easy.** Two paths remain from $A$ to $C$:\n\n$$A \\to D \\to C = R + R = 2R, \\qquad A \\to E \\to C = R + R = 2R,$$\n\nand they are in parallel:\n\n$$R_{AB} = \\frac{2R \\times 2R}{2R + 2R} = \\frac{4R^2}{4R} = R.$$\n\n**Answer: $R$**",
+   "svg": "<svg viewBox=\"0 0 330 268\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"165\" cy=\"150\" r=\"3\" fill=\"currentColor\"/><circle cx=\"184\" cy=\"163\" r=\"3\" fill=\"currentColor\"/><path d=\"M 165.0 45.0 L 116.8 123.9 L 111.4 123.1 L 117.7 132.1 L 106.9 130.5 L 113.1 139.5 L 102.3 137.9 L 108.6 146.9 L 103.2 146.1 L 55.0 225.0\"/><path d=\"M 165.0 45.0 L 213.2 123.9 L 210.1 128.4 L 220.9 126.8 L 214.6 135.8 L 225.4 134.2 L 219.1 143.2 L 229.9 141.6 L 226.8 146.1 L 275.0 225.0\"/><path d=\"M 55.0 225.0 L 152.0 225.0 L 154.2 230.0 L 158.5 220.0 L 162.8 230.0 L 167.2 220.0 L 171.5 230.0 L 175.8 220.0 L 178.0 225.0 L 275.0 225.0\"/><path d=\"M 165.0 45.0 L 165.0 84.5 L 160.0 86.7 L 170.0 91.0 L 160.0 95.3 L 170.0 99.7 L 160.0 104.0 L 170.0 108.3 L 165.0 110.5 L 165.0 150.0\"/><path d=\"M 165.0 150.0 L 120.7 180.2 L 116.1 177.3 L 118.2 188.0 L 109.0 182.1 L 111.0 192.9 L 101.8 187.0 L 103.9 197.7 L 99.3 194.8 L 55.0 225.0\"/><path d=\"M 184 163 L 275 225\"/><text x=\"165\" y=\"34\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"44\" y=\"232\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"288\" y=\"232\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"155\" y=\"143\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"192\" y=\"177\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"96\" y=\"124\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"238\" y=\"124\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"165\" y=\"248\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"152\" y=\"100\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"130\" y=\"180\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text></svg>",
+   "status": "published",
+   "notes": "The network is redrawn here as original SVG, keeping the triangular arrangement of the source: the outer triangle D–E–C, the two inward resistors meeting at A, and the plain wire from B to C."
   },
   {
    "id": "jee-main-2021-02-26-s1-q16",
@@ -820,11 +825,11 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.current-electricity",
    "chapter_name": "Current Electricity",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.current-electricity.cells-emf-and-internal-resistance",
+   "pattern_id": "work-done-by-a-battery-moving-charge",
    "format": "numerical",
-   "question": "",
+   "question": "In an electrical circuit, a battery is connected to pass 20 C of charge through it in a certain given time. The potential difference between two plates of the battery is maintained at 15 V. The workdone by the battery is ______ J.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -832,10 +837,10 @@
     "text": "300"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What potential difference means.** The potential difference between two points is the work done per unit charge in moving charge between them:\n\n$$V = \\frac{W}{q}.$$\n\nRead backwards, this is the whole problem.\n\n**Substitute.**\n\n$$W = qV = (20\\ \\text{C})(15\\ \\text{V}) = 300\\ \\text{J}.$$\n\n**What is deliberately missing.** No current, time or resistance is given, and none is needed: the charge $q$ already contains the product $It$, and the work depends only on how much charge was moved and through what potential difference — not on how quickly, nor on what the circuit did with the energy afterwards.\n\n**Answer: 300**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q28",
