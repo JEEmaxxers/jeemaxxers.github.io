@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **180** |
+| **Published so far** | **185** |
 | Held (not published) | 12 |
-| Not yet transcribed | 153 |
+| Not yet transcribed | 148 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 62 | 50 | 68 | 180 |
-| Subtopics used | 38 | 30 | 33 | 101 |
-| Patterns used | 57 | 47 | 58 | 162 |
+| Published questions | 62 | 55 | 68 | 185 |
+| Subtopics used | 38 | 33 | 33 | 104 |
+| Patterns used | 57 | 51 | 58 | 166 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-849 published, 18 held, 153 still to transcribe, of 1020 questions in the two
-batches. Built site: 634 pages. `node scripts/audit.mjs --dist` passes.
+854 published, 18 held, 148 still to transcribe, of 1020 questions in the two
+batches. Built site: 635 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 18 held questions confirmed absent from
 `dist/`.
 
@@ -174,6 +174,7 @@ batches. Built site: 634 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Atomic Structure | 5 | 3 | 5 |
 | Chemistry | Aldehydes, Ketones & Carboxylic Acids | 4 | 3 | 5 |
 | Chemistry | Solutions | 5 | 2 | 5 |
+| Chemistry | Redox Reactions & Electrochemistry | 5 | 3 | 5 |
 | Mathematics | Definite Integration & Area Under Curves | 13 | 4 | 8 |
 | Mathematics | Binomial Theorem | 6 | 3 | 6 |
 | Mathematics | Quadratic Equations & Theory of Equations | 5 | 3 | 5 |

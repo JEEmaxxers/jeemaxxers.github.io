@@ -1722,11 +1722,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.faradays-laws-of-electrolysis",
+   "pattern_id": "charge-from-electrons-per-mole",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following reaction\n\n$$\\ce{MnO4- + 8H+ + 5e^- -> Mn^2+ + 4H2O}, \\qquad E^\\circ = 1.51\\ \\text{V}.$$\n\nThe quantity of electricity required in Faraday to reduce five moles of $\\ce{MnO4-}$ is ______. (Integer answer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1734,10 +1734,10 @@
     "text": "25"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the electron count off the equation.** The half-reaction as written consumes **5 electrons** per permanganate ion:\n\n$$\\ce{MnO4- + 8H+ + 5e^- -> Mn^2+ + 4H2O}$$\n\nThis is the oxidation state falling from $+7$ in $\\ce{MnO4-}$ to $+2$ in $\\ce{Mn^2+}$, a change of 5 — a useful independent check on the coefficient.\n\n**One faraday is one mole of electrons.** So reducing one mole of $\\ce{MnO4-}$ takes 5 faradays, and\n\n$$\\text{charge} = 5\\ \\text{mol} \\times 5\\ \\frac{\\text{F}}{\\text{mol}} = 25\\ \\text{F}.$$\n\n**Why $E^\\circ$ is irrelevant.** The 1.51 V tells us the reduction is strongly favourable — permanganate is a powerful oxidant — but says nothing about *how much* charge is needed. The potential is energy per unit charge; the quantity asked for is the charge itself, and that follows from stoichiometry alone.\n\n**Answer: 25**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q57",

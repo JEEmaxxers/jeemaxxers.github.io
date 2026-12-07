@@ -1,0 +1,89 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.redox-electrochem",
+ "chapterSlug": "redox-electrochem",
+ "chapterFullSlug": "che-redox-electrochem",
+ "chapterName": "Redox Reactions & Electrochemistry",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.redox-electrochem.faradays-laws-of-electrolysis",
+ "subtopicSlug": "faradays-laws-of-electrolysis",
+ "subtopicName": "Faraday's laws: charge, electrons and amount deposited",
+ "patterns": [
+  {
+   "id": "charge-from-electrons-per-mole",
+   "name": "Charge from the electrons per mole",
+   "approach_note": "One faraday is one mole of electrons, so every question of this kind reduces to counting electrons in the balanced half-reaction. Read $n$ straight off it — 5 for $\\ce{MnO4- -> Mn^2+}$, 2 for $\\ce{Cu^2+ -> Cu}$ — and then\n\n$$\\text{faradays} = n \\times (\\text{moles of substance}), \\qquad \\text{moles of substance} = \\frac{\\text{faradays}}{n}.$$\n\nThe standard potential, if quoted, is a distractor: it says whether the change is spontaneous, never how much charge it takes. Watch the direction of the division — \"charge needed for a given amount\" multiplies by $n$, \"amount liberated by a given charge\" divides by it.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2024,
+  2021
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2024-01-31-s1-q85",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 85,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.faradays-laws-of-electrolysis",
+   "pattern_id": "charge-from-electrons-per-mole",
+   "format": "numerical",
+   "question": "One Faraday of electricity liberates $x \\times 10^{-1}$ gram atom of copper from copper sulphate. $x$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**The deposition half-reaction.** Copper sulphate supplies $\\ce{Cu^2+}$, and depositing the metal takes **two** electrons per atom:\n\n$$\\ce{Cu^2+ + 2e^- -> Cu}$$\n\n**One faraday is one mole of electrons.** Since each copper atom needs two of them,\n\n$$n(\\ce{Cu}) = \\frac{1\\ \\text{mol e}^-}{2\\ \\text{mol e}^-/\\text{mol Cu}} = 0.5\\ \\text{mol}.$$\n\nA \"gram atom\" is simply a mole of atoms, so one faraday liberates **0.5 gram atom** of copper.\n\n**Match the stated form.**\n\n$$0.5 = 5 \\times 10^{-1} \\quad\\Longrightarrow\\quad x = 5.$$\n\n**A check by mass.** $0.5\\ \\text{mol} \\times 63.5\\ \\text{g mol}^{-1} \\approx 31.75$ g, which is the equivalent mass of copper $\\left(63.5/2\\right)$ — and one faraday always deposits exactly one gram equivalent. Consistent.\n\nHad the salt been a copper(I) salt instead, each atom would need only one electron and a faraday would liberate a full gram atom; the $+2$ oxidation state is doing the work here.\n\n**Answer: 5**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q56",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 56,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.faradays-laws-of-electrolysis",
+   "pattern_id": "charge-from-electrons-per-mole",
+   "format": "numerical",
+   "question": "Consider the following reaction\n\n$$\\ce{MnO4- + 8H+ + 5e^- -> Mn^2+ + 4H2O}, \\qquad E^\\circ = 1.51\\ \\text{V}.$$\n\nThe quantity of electricity required in Faraday to reduce five moles of $\\ce{MnO4-}$ is ______. (Integer answer)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 25,
+    "text": "25"
+   },
+   "answer_source": "official",
+   "solution": "**Read the electron count off the equation.** The half-reaction as written consumes **5 electrons** per permanganate ion:\n\n$$\\ce{MnO4- + 8H+ + 5e^- -> Mn^2+ + 4H2O}$$\n\nThis is the oxidation state falling from $+7$ in $\\ce{MnO4-}$ to $+2$ in $\\ce{Mn^2+}$, a change of 5 — a useful independent check on the coefficient.\n\n**One faraday is one mole of electrons.** So reducing one mole of $\\ce{MnO4-}$ takes 5 faradays, and\n\n$$\\text{charge} = 5\\ \\text{mol} \\times 5\\ \\frac{\\text{F}}{\\text{mol}} = 25\\ \\text{F}.$$\n\n**Why $E^\\circ$ is irrelevant.** The 1.51 V tells us the reduction is strongly favourable — permanganate is a powerful oxidant — but says nothing about *how much* charge is needed. The potential is energy per unit charge; the quantity asked for is the charge itself, and that follows from stoichiometry alone.\n\n**Answer: 25**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

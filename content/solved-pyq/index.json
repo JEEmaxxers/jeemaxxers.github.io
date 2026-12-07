@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 849,
+   "count": 854,
    "years": [
     2026,
     2025,
@@ -2184,7 +2184,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 272,
+     "count": 277,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2370,6 +2370,112 @@
              "id": "comparing-tonicity-across-a-membrane",
              "name": "Comparing tonicity across a membrane",
              "count": 2
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.redox-electrochem",
+         "slug": "redox-electrochem",
+         "fullSlug": "che-redox-electrochem",
+         "name": "Redox Reactions & Electrochemistry",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "che.redox-electrochem.cell-potential-and-nernst",
+           "slug": "cell-potential-and-nernst",
+           "name": "Cell potential and the Nernst equation",
+           "count": 8,
+           "patterns": [
+            {
+             "id": "identifying-the-spontaneous-cell-reaction",
+             "name": "Identifying the spontaneous cell reaction",
+             "count": 1
+            },
+            {
+             "id": "nernst-equation-for-an-unknown-concentration",
+             "name": "Nernst equation for an unknown concentration",
+             "count": 2
+            },
+            {
+             "id": "combining-half-cell-potentials-through-free-energy",
+             "name": "Combining half-cell potentials through free energy",
+             "count": 1
+            },
+            {
+             "id": "electrical-work-from-a-cell",
+             "name": "Electrical work from a cell",
+             "count": 1
+            },
+            {
+             "id": "reading-nernst-statements-and-graphs",
+             "name": "Reading Nernst statements and graphs",
+             "count": 1
+            },
+            {
+             "id": "choosing-a-reference-electrode",
+             "name": "Choosing a reference electrode",
+             "count": 1
+            },
+            {
+             "id": "ph-at-which-the-emf-vanishes",
+             "name": "The pH at which a half-cell EMF vanishes",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.redox-electrochem.conductance-and-kohlrausch",
+           "slug": "conductance-and-kohlrausch",
+           "name": "Conductance and Kohlrausch's law",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "concentration-from-conductance-measurements",
+             "name": "Concentration from conductance measurements",
+             "count": 1
+            },
+            {
+             "id": "solubility-product-from-limiting-conductivity",
+             "name": "Solubility product from limiting conductivity",
+             "count": 1
+            },
+            {
+             "id": "what-affects-the-conductance-of-a-solution",
+             "name": "What affects the conductance of a solution",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.redox-electrochem.faradays-laws-of-electrolysis",
+           "slug": "faradays-laws-of-electrolysis",
+           "name": "Faraday's laws: charge, electrons and amount deposited",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "charge-from-electrons-per-mole",
+             "name": "Charge from the electrons per mole",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.redox-electrochem.redox-titrations-and-equivalents",
+           "slug": "redox-titrations-and-equivalents",
+           "name": "Redox titrations and electron balance",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "electrons-needed-to-oxidise-a-mixture",
+             "name": "Electrons needed to oxidise a mixture",
+             "count": 1
+            },
+            {
+             "id": "two-stage-redox-titration",
+             "name": "Two-stage redox titration",
+             "count": 1
             }
            ]
           }
@@ -2602,84 +2708,6 @@
              "id": "solve-the-dissociation-constant-expression",
              "name": "Solve the dissociation expression for the unknown",
              "count": 2
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.redox-electrochem",
-         "slug": "redox-electrochem",
-         "fullSlug": "che-redox-electrochem",
-         "name": "Redox Reactions & Electrochemistry",
-         "count": 10,
-         "subtopics": [
-          {
-           "id": "che.redox-electrochem.cell-potential-and-nernst",
-           "slug": "cell-potential-and-nernst",
-           "name": "Cell potential and the Nernst equation",
-           "count": 6,
-           "patterns": [
-            {
-             "id": "identifying-the-spontaneous-cell-reaction",
-             "name": "Identifying the spontaneous cell reaction",
-             "count": 1
-            },
-            {
-             "id": "nernst-equation-for-an-unknown-concentration",
-             "name": "Nernst equation for an unknown concentration",
-             "count": 2
-            },
-            {
-             "id": "combining-half-cell-potentials-through-free-energy",
-             "name": "Combining half-cell potentials through free energy",
-             "count": 1
-            },
-            {
-             "id": "electrical-work-from-a-cell",
-             "name": "Electrical work from a cell",
-             "count": 1
-            },
-            {
-             "id": "reading-nernst-statements-and-graphs",
-             "name": "Reading Nernst statements and graphs",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.redox-electrochem.conductance-and-kohlrausch",
-           "slug": "conductance-and-kohlrausch",
-           "name": "Conductance and Kohlrausch's law",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "concentration-from-conductance-measurements",
-             "name": "Concentration from conductance measurements",
-             "count": 1
-            },
-            {
-             "id": "solubility-product-from-limiting-conductivity",
-             "name": "Solubility product from limiting conductivity",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.redox-electrochem.redox-titrations-and-equivalents",
-           "slug": "redox-titrations-and-equivalents",
-           "name": "Redox titrations and electron balance",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "electrons-needed-to-oxidise-a-mixture",
-             "name": "Electrons needed to oxidise a mixture",
-             "count": 1
-            },
-            {
-             "id": "two-stage-redox-titration",
-             "name": "Two-stage redox titration",
-             "count": 1
             }
            ]
           }
@@ -5862,10 +5890,10 @@
   }
  },
  "totals": {
-  "published": 849,
+  "published": 854,
   "held": 18,
-  "notTranscribed": 153,
-  "subtopics": 234,
-  "patterns": 653
+  "notTranscribed": 148,
+  "subtopics": 235,
+  "patterns": 657
  }
 }

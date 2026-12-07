@@ -1982,22 +1982,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "choosing-a-reference-electrode",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The $\\left(\\dfrac{\\partial E}{\\partial T}\\right)_P$ of different types of half cells are as follows :\n\n| A | B | C | D |\n| --- | --- | --- | --- |\n| $1 \\times 10^{-4}$ | $2 \\times 10^{-4}$ | $0.1 \\times 10^{-4}$ | $0.2 \\times 10^{-4}$ |\n\n(Where E is the electromotive force)\n\nWhich of the above half cells would be preferred to be used as reference electrode ?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "C"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What a reference electrode is for.** It supplies a **constant, reproducible** potential against which another half-cell is measured. Anything that makes its own potential drift makes every measurement taken against it wrong, and the most unavoidable laboratory variable is **temperature**.\n\n**So the figure of merit is the temperature coefficient.** The quantity $\\left(\\partial E/\\partial T\\right)_P$ is precisely the rate at which the EMF changes as the temperature changes, and the best reference electrode is the one for which it is **smallest in magnitude**.\n\n**Compare them.**\n\n| Half cell | $\\left(\\partial E/\\partial T\\right)_P$ / V K$^{-1}$ |\n| --- | --- |\n| A | $1 \\times 10^{-4}$ |\n| B | $2 \\times 10^{-4}$ |\n| **C** | $\\mathbf{0.1 \\times 10^{-4}}$ ← smallest |\n| D | $0.2 \\times 10^{-4}$ |\n\nC is ten times steadier than A and twenty times steadier than B.\n\n**A physical remark.** Thermodynamics gives $\\left(\\partial E/\\partial T\\right)_P = \\dfrac{\\Delta S}{nF}$, so a very small temperature coefficient means the cell reaction involves almost no entropy change. That is exactly the property one wants in a reference: a reaction that the surroundings barely notice.\n\n**Answer: C**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q66",

@@ -1068,6 +1068,16 @@
    "id": "reading-nernst-statements-and-graphs",
    "name": "Reading Nernst statements and graphs",
    "approach_note": "Rearranged, the Nernst equation reads $\\dfrac{E-E^\\circ}{RT/F}=-\\dfrac{2.303}{n}\\log_{10}Q$, a straight line through the origin whose slope is proportional to $1/n$. Statements about such plots are usually fine; the one to watch is any claim about work, which is charge **times** potential, never a ratio."
+  },
+  {
+   "id": "choosing-a-reference-electrode",
+   "name": "Choosing a reference electrode",
+   "approach_note": "A reference electrode's whole job is to hold a **fixed, reproducible** potential while the other half-cell is varied, so the quality that matters is insensitivity to the laboratory's conditions — above all to temperature. Compare the magnitudes of $\\left(\\partial E/\\partial T\\right)_P$ and pick the **smallest**, sign ignored: a cell whose EMF drifts least as the room warms is the one you can trust. Note that this derivative is also $\\Delta S/nF$, so a small value means the cell reaction involves almost no entropy change."
+  },
+  {
+   "id": "ph-at-which-the-emf-vanishes",
+   "name": "The pH at which a half-cell EMF vanishes",
+   "approach_note": "Write the Nernst equation with **every** species that appears in the half-reaction, hydrogen ion included, and keep its stoichiometric coefficient as the power:\n\n$$E = E^\\circ - \\frac{0.059}{n}\\log\\frac{[\\text{products}]}{[\\text{reactants}][\\ce{H+}]^{m}}.$$\n\nSplit the logarithm so the given concentration ratio and the $\\ce{H+}$ term separate, then replace $\\log[\\ce{H+}]$ by $-\\mathrm{pH}$. Setting $E = 0$ leaves one linear equation in pH. The large coefficient on $\\ce{H+}$ (14 for dichromate) is what makes these cells so strongly pH-dependent, and it is the commonest thing to drop."
   }
  ],
  "che.redox-electrochem.conductance-and-kohlrausch": [
@@ -1080,6 +1090,18 @@
    "id": "solubility-product-from-limiting-conductivity",
    "name": "Solubility product from limiting conductivity",
    "approach_note": "Build $\\Lambda^\\circ_m$ of the sparingly soluble salt from Kohlrausch's law using salts you do have data for, cancelling the spectator ions. Then the saturated solution's concentration is $S=\\dfrac{1000\\,\\kappa}{\\Lambda_m}$, and $K_{sp}$ follows from the ion product — $S^2$ for a 1:1 salt."
+  },
+  {
+   "id": "what-affects-the-conductance-of-a-solution",
+   "name": "What affects the conductance of a solution",
+   "approach_note": "Conductance is a property of the **solution**, not of the apparatus. It depends on how many ions there are and how freely they move: the nature of the electrolyte (strong or weak, and the ions' own mobilities), its concentration, the solvent (its viscosity and dielectric constant) and the temperature. The **material the electrodes are made of** does not enter — platinum, platinised platinum or anything else measures the same solution conductance. Electrode *geometry* does affect the measured resistance, but that is divided out by the cell constant, which is exactly why the cell constant exists."
+  }
+ ],
+ "che.redox-electrochem.faradays-laws-of-electrolysis": [
+  {
+   "id": "charge-from-electrons-per-mole",
+   "name": "Charge from the electrons per mole",
+   "approach_note": "One faraday is one mole of electrons, so every question of this kind reduces to counting electrons in the balanced half-reaction. Read $n$ straight off it — 5 for $\\ce{MnO4- -> Mn^2+}$, 2 for $\\ce{Cu^2+ -> Cu}$ — and then\n\n$$\\text{faradays} = n \\times (\\text{moles of substance}), \\qquad \\text{moles of substance} = \\frac{\\text{faradays}}{n}.$$\n\nThe standard potential, if quoted, is a distractor: it says whether the change is spontaneous, never how much charge it takes. Watch the direction of the division — \"charge needed for a given amount\" multiplies by $n$, \"amount liberated by a given charge\" divides by it."
   }
  ],
  "che.redox-electrochem.redox-titrations-and-equivalents": [

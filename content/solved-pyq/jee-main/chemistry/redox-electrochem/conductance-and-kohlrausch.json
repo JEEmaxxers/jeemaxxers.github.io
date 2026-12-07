@@ -24,16 +24,23 @@
    "name": "Solubility product from limiting conductivity",
    "approach_note": "Build $\\Lambda^\\circ_m$ of the sparingly soluble salt from Kohlrausch's law using salts you do have data for, cancelling the spectator ions. Then the saturated solution's concentration is $S=\\dfrac{1000\\,\\kappa}{\\Lambda_m}$, and $K_{sp}$ follows from the ion product — $S^2$ for a 1:1 salt.",
    "count": 1
+  },
+  {
+   "id": "what-affects-the-conductance-of-a-solution",
+   "name": "What affects the conductance of a solution",
+   "approach_note": "Conductance is a property of the **solution**, not of the apparatus. It depends on how many ions there are and how freely they move: the nature of the electrolyte (strong or weak, and the ions' own mobilities), its concentration, the solvent (its viscosity and dielectric constant) and the temperature. The **material the electrodes are made of** does not enter — platinum, platinised platinum or anything else measures the same solution conductance. Electrode *geometry* does affect the measured resistance, but that is divided out by the cell constant, which is exactly why the cell constant exists.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s2-q74",
@@ -92,6 +99,39 @@
    },
    "answer_source": "official",
    "solution": "**Build $\\Lambda^\\circ_m(\\mathrm{BaSO_4})$ by Kohlrausch's law.**\n\nLimiting molar conductivities are sums of independent ion contributions, so combine the three given salts to cancel the ions we do not want:\n\n$$\\Lambda^\\circ(\\mathrm{BaCl_2})+\\Lambda^\\circ(\\mathrm{H_2SO_4})-2\\Lambda^\\circ(\\mathrm{HCl})$$\n\n$$=\\left[\\lambda_{\\mathrm{Ba^{2+}}}+2\\lambda_{\\mathrm{Cl^-}}\\right]+\\left[2\\lambda_{\\mathrm{H^+}}+\\lambda_{\\mathrm{SO_4^{2-}}}\\right]-2\\left[\\lambda_{\\mathrm{H^+}}+\\lambda_{\\mathrm{Cl^-}}\\right]$$\n\n$$=\\lambda_{\\mathrm{Ba^{2+}}}+\\lambda_{\\mathrm{SO_4^{2-}}}=\\Lambda^\\circ_m(\\mathrm{BaSO_4})=x_1+x_2-2x_3.$$\n\n**Solubility from the conductivity.**\n\nIn general $\\Lambda_m=\\alpha\\Lambda^\\circ_m$, and\n\n$$\\Lambda_m=\\frac{1000\\,\\kappa}{S}\\quad\\Longrightarrow\\quad S=\\frac{1000\\,x}{\\alpha\\left(x_1+x_2-2x_3\\right)}\\ \\mathrm{mol\\,L^{-1}}.$$\n\nThe factor $1000$ is the usual $\\mathrm{cm^3\\to L}$ conversion; squaring it is where the $10^{6}$ in the answer comes from.\n\n**Solubility product.**\n\n$\\mathrm{BaSO_4}$ is a $1{:}1$ salt, so $[\\mathrm{Ba^{2+}}]=[\\mathrm{SO_4^{2-}}]=S$ and\n\n$$K_{sp}=S^{2}=\\frac{10^{6}x^{2}}{\\alpha^{2}\\left(x_1+x_2-2x_3\\right)^{2}}.$$\n\nThe question's note that $\\Lambda_m=\\Lambda^\\circ_m$ means $\\alpha=1$ for this saturated solution, so the factor is harmless — but the option is written in the general form, and the $10^{6}$ is what separates it from option 2.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q64",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 64,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.conductance-and-kohlrausch",
+   "pattern_id": "what-affects-the-conductance-of-a-solution",
+   "format": "single",
+   "question": "Identify the factor from the following that *does not* affect electrolytic conductance of a solution.",
+   "options": [
+    "The nature of the electrolyte added.",
+    "The nature of the electrode used.",
+    "The nature of solvent used.",
+    "Concentration of the electrolyte."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "The nature of the electrode used."
+   },
+   "answer_source": "official",
+   "solution": "**Conductance is a property of the solution.** It measures how readily ions carry current through the liquid, so it depends on two things only: **how many** ions are present and **how freely** they move.\n\n**Check each option against that.**\n\n| Factor | Does it matter? | Why |\n| --- | --- | --- |\n| Nature of the electrolyte | **Yes** | a strong electrolyte gives far more ions than a weak one, and different ions have different mobilities |\n| **Nature of the electrode** | **No** ✓ | the electrode merely makes contact; it does not change the ions in the solution or how fast they move |\n| Nature of the solvent | **Yes** | its dielectric constant governs how far the salt dissociates, its viscosity how fast ions move |\n| Concentration | **Yes** | more electrolyte means more charge carriers (though *molar* conductivity falls with concentration) |\n\n**The one subtlety.** The *geometry* of the electrodes — their area and separation — does affect the **resistance** that the meter reads. But that is precisely why the measurement is divided by the **cell constant** $\\left(l/A\\right)$: doing so removes the apparatus and leaves the conductivity of the solution itself. The **material** the electrodes are made of never enters at all; platinum and platinised platinum report the same conductance for the same solution.\n\n(Temperature is also a genuine factor, raising conductance by roughly 2% per kelvin, but it is not among the options.)\n\n**Answer: The nature of the electrode used.**",
    "svg": null,
    "status": "published",
    "notes": ""

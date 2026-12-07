@@ -42,16 +42,30 @@
    "name": "Reading Nernst statements and graphs",
    "approach_note": "Rearranged, the Nernst equation reads $\\dfrac{E-E^\\circ}{RT/F}=-\\dfrac{2.303}{n}\\log_{10}Q$, a straight line through the origin whose slope is proportional to $1/n$. Statements about such plots are usually fine; the one to watch is any claim about work, which is charge **times** potential, never a ratio.",
    "count": 1
+  },
+  {
+   "id": "choosing-a-reference-electrode",
+   "name": "Choosing a reference electrode",
+   "approach_note": "A reference electrode's whole job is to hold a **fixed, reproducible** potential while the other half-cell is varied, so the quality that matters is insensitivity to the laboratory's conditions — above all to temperature. Compare the magnitudes of $\\left(\\partial E/\\partial T\\right)_P$ and pick the **smallest**, sign ignored: a cell whose EMF drifts least as the room warms is the one you can trust. Note that this derivative is also $\\Delta S/nF$, so a small value means the cell reaction involves almost no entropy change.",
+   "count": 1
+  },
+  {
+   "id": "ph-at-which-the-emf-vanishes",
+   "name": "The pH at which a half-cell EMF vanishes",
+   "approach_note": "Write the Nernst equation with **every** species that appears in the half-reaction, hydrogen ion included, and keep its stoichiometric coefficient as the power:\n\n$$E = E^\\circ - \\frac{0.059}{n}\\log\\frac{[\\text{products}]}{[\\text{reactants}][\\ce{H+}]^{m}}.$$\n\nSplit the logarithm so the given concentration ratio and the $\\ce{H+}$ term separate, then replace $\\log[\\ce{H+}]$ by $-\\mathrm{pH}$. Setting $E = 0$ leaves one linear equation in pH. The large coefficient on $\\ce{H+}$ (14 for dichromate) is what makes these cells so strongly pH-dependent, and it is the commonest thing to drop.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 6,
+ "count": 8,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q57",
@@ -243,6 +257,67 @@
    },
    "answer_source": "official",
    "solution": "**Potentials do not add — free energies do.**\n\nWrite each half reaction with its $\\Delta G^\\circ=-nFE^\\circ$.\n\n$$\\text{(i)}\\quad\\mathrm{Fe^{2+}+2e^-\\rightarrow Fe}:\\qquad\\Delta G_1^\\circ=-2FX$$\n\n$$\\text{(ii)}\\quad\\mathrm{Fe^{3+}+3e^-\\rightarrow Fe}:\\qquad\\Delta G_2^\\circ=-3FY$$\n\n**Target reaction.**\n\n$$\\mathrm{Fe^{3+}+e^-\\rightarrow Fe^{2+}}$$\n\nis (ii) minus (i): subtracting the first from the second leaves $\\mathrm{Fe^{3+}+e^-\\rightarrow Fe^{2+}}$, with the metallic iron cancelling.\n\n$$\\Delta G_3^\\circ=\\Delta G_2^\\circ-\\Delta G_1^\\circ=-3FY+2FX.$$\n\n**Convert back, with $n=1$.**\n\n$$\\Delta G_3^\\circ=-1\\cdot F\\cdot E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}\\quad\\Longrightarrow\\quad -FE^\\circ=-3FY+2FX,$$\n\n$$E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}=3Y-2X.$$\n\nSimply writing $Y-X$ (option 4 is even worse, $Y+X$) is the standard mistake: the electron counts $3$ and $2$ must be carried along, because only $nE^\\circ$ is additive.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q75",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 75,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "ph-at-which-the-emf-vanishes",
+   "format": "numerical",
+   "question": "Consider the following half cell reaction\n\n$$\\ce{Cr2O7^2- (aq) + 6e^- + 14H+ (aq) -> 2Cr^3+ (aq) + 7H2O (l)}$$\n\nThe reaction was conducted with the ratio of $\\dfrac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}]} = 10^{-6}$. The pH value at which the EMF of the half cell will become zero is ______. (nearest integer value)\n\n[Given : standard half cell reduction potential $E^\\circ_{\\ce{Cr2O7^2-},\\,\\ce{H+}/\\ce{Cr^3+}} = 1.33$ V, $\\dfrac{2.303RT}{F} = 0.059$ V.]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 10,
+    "text": "10"
+   },
+   "answer_source": "official",
+   "solution": "**Write the Nernst equation in full.** With $n = 6$ and every species included — the hydrogen ion with its coefficient **14** as a power:\n\n$$E = E^\\circ - \\frac{0.059}{6}\\log\\frac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}][\\ce{H+}]^{14}}.$$\n\n**Split the logarithm** so the given ratio and the acidity separate:\n\n$$\\log\\frac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}][\\ce{H+}]^{14}} = \\log\\frac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}]} - 14\\log[\\ce{H+}] = \\log(10^{-6}) + 14\\,\\mathrm{pH}$$\n\n$$= -6 + 14\\,\\mathrm{pH}.$$\n\n**Set $E = 0$.**\n\n$$0 = 1.33 - \\frac{0.059}{6}\\left(-6 + 14\\,\\mathrm{pH}\\right)$$\n\n$$\\frac{0.059}{6} = 0.009833, \\qquad \\frac{1.33}{0.009833} = 135.25$$\n\n$$-6 + 14\\,\\mathrm{pH} = 135.25 \\quad\\Longrightarrow\\quad 14\\,\\mathrm{pH} = 141.25 \\quad\\Longrightarrow\\quad \\mathrm{pH} = 10.09.$$\n\n**To the nearest integer, $\\mathrm{pH} = 10$.**\n\n**Why the answer is so far from neutral.** The coefficient 14 on $\\ce{H+}$ makes this half-cell extraordinarily sensitive to acidity: each pH unit shifts $E$ by $14 \\times 0.059/6 \\approx 0.138$ V. Dichromate is a powerful oxidant in acid and a feeble one in base, and the 1.33 V of standard potential is exhausted by the time the solution has become distinctly alkaline. Dropping the $\\ce{H+}$ term entirely — a common slip — would leave no pH in the equation at all.\n\n**Answer: 10**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q65",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 65,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.redox-electrochem",
+   "chapter_name": "Redox Reactions & Electrochemistry",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "choosing-a-reference-electrode",
+   "format": "single",
+   "question": "The $\\left(\\dfrac{\\partial E}{\\partial T}\\right)_P$ of different types of half cells are as follows :\n\n| A | B | C | D |\n| --- | --- | --- | --- |\n| $1 \\times 10^{-4}$ | $2 \\times 10^{-4}$ | $0.1 \\times 10^{-4}$ | $0.2 \\times 10^{-4}$ |\n\n(Where E is the electromotive force)\n\nWhich of the above half cells would be preferred to be used as reference electrode ?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "C"
+   },
+   "answer_source": "official",
+   "solution": "**What a reference electrode is for.** It supplies a **constant, reproducible** potential against which another half-cell is measured. Anything that makes its own potential drift makes every measurement taken against it wrong, and the most unavoidable laboratory variable is **temperature**.\n\n**So the figure of merit is the temperature coefficient.** The quantity $\\left(\\partial E/\\partial T\\right)_P$ is precisely the rate at which the EMF changes as the temperature changes, and the best reference electrode is the one for which it is **smallest in magnitude**.\n\n**Compare them.**\n\n| Half cell | $\\left(\\partial E/\\partial T\\right)_P$ / V K$^{-1}$ |\n| --- | --- |\n| A | $1 \\times 10^{-4}$ |\n| B | $2 \\times 10^{-4}$ |\n| **C** | $\\mathbf{0.1 \\times 10^{-4}}$ ← smallest |\n| D | $0.2 \\times 10^{-4}$ |\n\nC is ten times steadier than A and twenty times steadier than B.\n\n**A physical remark.** Thermodynamics gives $\\left(\\partial E/\\partial T\\right)_P = \\dfrac{\\Delta S}{nF}$, so a very small temperature coefficient means the cell reaction involves almost no entropy change. That is exactly the property one wants in a reference: a reaction that the surroundings barely notice.\n\n**Answer: C**",
    "svg": null,
    "status": "published",
    "notes": ""

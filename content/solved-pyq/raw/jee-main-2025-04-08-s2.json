@@ -2372,11 +2372,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.redox-electrochem",
    "chapter_name": "Redox Reactions & Electrochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.redox-electrochem.cell-potential-and-nernst",
+   "pattern_id": "ph-at-which-the-emf-vanishes",
    "format": "numerical",
-   "question": "",
+   "question": "Consider the following half cell reaction\n\n$$\\ce{Cr2O7^2- (aq) + 6e^- + 14H+ (aq) -> 2Cr^3+ (aq) + 7H2O (l)}$$\n\nThe reaction was conducted with the ratio of $\\dfrac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}]} = 10^{-6}$. The pH value at which the EMF of the half cell will become zero is ______. (nearest integer value)\n\n[Given : standard half cell reduction potential $E^\\circ_{\\ce{Cr2O7^2-},\\,\\ce{H+}/\\ce{Cr^3+}} = 1.33$ V, $\\dfrac{2.303RT}{F} = 0.059$ V.]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2384,10 +2384,10 @@
     "text": "10"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the Nernst equation in full.** With $n = 6$ and every species included — the hydrogen ion with its coefficient **14** as a power:\n\n$$E = E^\\circ - \\frac{0.059}{6}\\log\\frac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}][\\ce{H+}]^{14}}.$$\n\n**Split the logarithm** so the given ratio and the acidity separate:\n\n$$\\log\\frac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}][\\ce{H+}]^{14}} = \\log\\frac{[\\ce{Cr^3+}]^2}{[\\ce{Cr2O7^2-}]} - 14\\log[\\ce{H+}] = \\log(10^{-6}) + 14\\,\\mathrm{pH}$$\n\n$$= -6 + 14\\,\\mathrm{pH}.$$\n\n**Set $E = 0$.**\n\n$$0 = 1.33 - \\frac{0.059}{6}\\left(-6 + 14\\,\\mathrm{pH}\\right)$$\n\n$$\\frac{0.059}{6} = 0.009833, \\qquad \\frac{1.33}{0.009833} = 135.25$$\n\n$$-6 + 14\\,\\mathrm{pH} = 135.25 \\quad\\Longrightarrow\\quad 14\\,\\mathrm{pH} = 141.25 \\quad\\Longrightarrow\\quad \\mathrm{pH} = 10.09.$$\n\n**To the nearest integer, $\\mathrm{pH} = 10$.**\n\n**Why the answer is so far from neutral.** The coefficient 14 on $\\ce{H+}$ makes this half-cell extraordinarily sensitive to acidity: each pH unit shifts $E$ by $14 \\times 0.059/6 \\approx 0.138$ V. Dichromate is a powerful oxidant in acid and a feeble one in base, and the 1.33 V of standard potential is exhausted by the time the solution has become distinctly alkaline. Dropping the $\\ce{H+}$ term entirely — a common slip — would leave no pH in the equation at all.\n\n**Answer: 10**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }
