@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **290** |
+| **Published so far** | **293** |
 | Held (not published) | 18 |
-| Not yet transcribed | 37 |
+| Not yet transcribed | 34 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 97 | 89 | 104 | 290 |
-| Subtopics used | 61 | 55 | 55 | 171 |
-| Patterns used | 92 | 83 | 94 | 269 |
+| Published questions | 97 | 92 | 104 | 293 |
+| Subtopics used | 61 | 57 | 55 | 173 |
+| Patterns used | 92 | 86 | 94 | 272 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-959 published, 24 held, 37 still to transcribe, of 1020 questions in the two
+962 published, 24 held, 34 still to transcribe, of 1020 questions in the two
 batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -211,6 +211,7 @@ batches. Built site: 655 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Alternating Current | 3 | 2 | 3 |
 | Physics | Electromagnetic Waves | 3 | 2 | 3 |
 | Chemistry | Classification of Elements & Periodicity | 3 | 2 | 3 |
+| Chemistry | Hydrocarbons | 3 | 2 | 3 |
 
 ---
 
@@ -277,7 +278,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 51 |
+| Original SVG figures drawn and published (batch 2 so far) | 57 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

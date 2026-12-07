@@ -36,16 +36,23 @@
    "name": "Which preparation actually gives the alkane",
    "approach_note": "Check the carbon count of each route. Wurtz coupling doubles the carbons, Kolbe electrolysis couples two alkyl fragments, and hydrogenation of an alkene or alkyne keeps them — so none of these can ever produce methane. Decarboxylation and Grignard hydrolysis lose a carbon or keep one.",
    "count": 1
+  },
+  {
+   "id": "kolbe-electrolysis-of-a-mixture-of-salts",
+   "name": "Kolbe electrolysis of a mixture of two salts",
+   "approach_note": "Strip each carboxylate to its alkyl radical, then pair the radicals in every way. Two different radicals R and R' give three alkanes — R–R, R–R' and R'–R' — and n different radicals give $n(n+1)/2$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q64",
@@ -196,6 +203,34 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q87",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 87,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.hydrocarbons",
+   "chapter_name": "Hydrocarbons",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "kolbe-electrolysis-of-a-mixture-of-salts",
+   "format": "numerical",
+   "question": "Number of alkanes obtained on electrolysis of a mixture of $\\mathrm{CH_3COONa}$ and $\\mathrm{C_2H_5COONa}$ is _____ .",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "answer_source": "official",
+   "solution": "**What Kolbe electrolysis does.** At the anode the carboxylate ion loses an electron and then loses $\\mathrm{CO_2}$, leaving an alkyl radical:\n\n$$\\mathrm{RCOO^-} \\xrightarrow{-e^-} \\mathrm{RCOO^{\\bullet}} \\xrightarrow{-\\mathrm{CO_2}} \\mathrm{R^{\\bullet}}.$$\n\nTwo radicals then combine to give an alkane.\n\n**The two radicals here.**\n\n- $\\mathrm{CH_3COO^-}$ gives $\\mathrm{CH_3^{\\bullet}}$ (methyl)\n- $\\mathrm{C_2H_5COO^-}$ gives $\\mathrm{C_2H_5^{\\bullet}}$ (ethyl)\n\n**Pairing them.** Both radicals are present in the same solution at the anode, so every combination occurs:\n\n| pairing | alkane |\n| --- | --- |\n| $\\mathrm{CH_3^{\\bullet} + CH_3^{\\bullet}}$ | $\\mathrm{CH_3-CH_3}$ — ethane |\n| $\\mathrm{CH_3^{\\bullet} + C_2H_5^{\\bullet}}$ | $\\mathrm{CH_3-CH_2CH_3}$ — propane |\n| $\\mathrm{C_2H_5^{\\bullet} + C_2H_5^{\\bullet}}$ | $\\mathrm{CH_3CH_2-CH_2CH_3}$ — butane |\n\nThe cross-pairing $\\mathrm{C_2H_5^{\\bullet} + CH_3^{\\bullet}}$ is the same molecule as the third row above, so it is not a fourth product.\n\n**Three alkanes: ethane, propane and butane.**\n\n**The answer is 3.**",
+   "svg": null,
+   "status": "published",
+   "notes": "This is why Kolbe electrolysis of a mixture is useless preparatively — the wanted unsymmetrical alkane comes mixed with both symmetrical ones. In general $n$ different carboxylates give $n(n+1)/2$ alkanes."
   }
  ]
 }

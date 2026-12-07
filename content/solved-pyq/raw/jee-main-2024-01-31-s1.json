@@ -2812,11 +2812,11 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkanes",
+   "pattern_id": "kolbe-electrolysis-of-a-mixture-of-salts",
    "format": "numerical",
-   "question": "",
+   "question": "Number of alkanes obtained on electrolysis of a mixture of $\\mathrm{CH_3COONa}$ and $\\mathrm{C_2H_5COONa}$ is _____ .",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2824,10 +2824,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What Kolbe electrolysis does.** At the anode the carboxylate ion loses an electron and then loses $\\mathrm{CO_2}$, leaving an alkyl radical:\n\n$$\\mathrm{RCOO^-} \\xrightarrow{-e^-} \\mathrm{RCOO^{\\bullet}} \\xrightarrow{-\\mathrm{CO_2}} \\mathrm{R^{\\bullet}}.$$\n\nTwo radicals then combine to give an alkane.\n\n**The two radicals here.**\n\n- $\\mathrm{CH_3COO^-}$ gives $\\mathrm{CH_3^{\\bullet}}$ (methyl)\n- $\\mathrm{C_2H_5COO^-}$ gives $\\mathrm{C_2H_5^{\\bullet}}$ (ethyl)\n\n**Pairing them.** Both radicals are present in the same solution at the anode, so every combination occurs:\n\n| pairing | alkane |\n| --- | --- |\n| $\\mathrm{CH_3^{\\bullet} + CH_3^{\\bullet}}$ | $\\mathrm{CH_3-CH_3}$ — ethane |\n| $\\mathrm{CH_3^{\\bullet} + C_2H_5^{\\bullet}}$ | $\\mathrm{CH_3-CH_2CH_3}$ — propane |\n| $\\mathrm{C_2H_5^{\\bullet} + C_2H_5^{\\bullet}}$ | $\\mathrm{CH_3CH_2-CH_2CH_3}$ — butane |\n\nThe cross-pairing $\\mathrm{C_2H_5^{\\bullet} + CH_3^{\\bullet}}$ is the same molecule as the third row above, so it is not a fourth product.\n\n**Three alkanes: ethane, propane and butane.**\n\n**The answer is 3.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "This is why Kolbe electrolysis of a mixture is useless preparatively — the wanted unsymmetrical alkane comes mixed with both symmetrical ones. In general $n$ different carboxylates give $n(n+1)/2$ alkanes."
   },
   {
    "id": "jee-main-2024-01-31-s1-q88",

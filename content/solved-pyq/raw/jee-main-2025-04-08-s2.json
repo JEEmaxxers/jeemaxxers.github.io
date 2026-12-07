@@ -2141,22 +2141,33 @@
    "unit": "Organic Chemistry",
    "chapter": "che.hydrocarbons",
    "chapter_name": "Hydrocarbons",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.hydrocarbons.alkenes-and-alkynes",
+   "pattern_id": "reaction-sequence-to-product",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "1,2-dibromocyclooctane $\\ \\xrightarrow{\\ \\text{(i) KOH (alc.); (ii) NaNH}_2\\text{; (iii) Hg}^{2+}/\\mathrm{H^+}\\text{; (iv) Zn–Hg}/\\mathrm{H^+}\\ } \\ \\mathrm{P}$ (major product)\n\n'P' is:",
+   "options": [
+    "Cyclooctanone",
+    "Cyclooctanol",
+    "Cyclooctane",
+    "Cyclooctyne"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Cyclooctane"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**(i) KOH (alcoholic) — first elimination.** Alcoholic KOH removes HBr from the vicinal dihalide. One bromine goes, leaving a double bond:\n\n$$\\text{1,2-dibromocyclooctane} \\ \\to \\ \\text{1-bromocyclooct-1-ene}.$$\n\n**(ii) NaNH₂ — second elimination.** Sodamide is the stronger base and takes out the second HBr, converting the vinyl bromide into the triple bond:\n\n$$\\text{1-bromocyclooct-1-ene} \\ \\to \\ \\text{cyclooctyne}.$$\n\nThis two-base sequence — alcoholic KOH then NaNH₂ — is the standard route from a vicinal dihalide to an alkyne.\n\n**(iii) Hg²⁺/H⁺ — hydration.** Dilute acid with a mercury(II) salt adds water across the triple bond. The enol first formed tautomerises at once to the carbonyl compound:\n\n$$\\text{cyclooctyne} \\ \\to \\ \\text{(enol)} \\ \\to \\ \\text{cyclooctanone}.$$\n\nFor an internal alkyne in a symmetric ring both carbons are equivalent, so there is only one ketone to make.\n\n**(iv) Zn–Hg/H⁺ — Clemmensen reduction.** Zinc amalgam in acid strips the carbonyl oxygen away completely, replacing $\\mathrm{C{=}O}$ by $\\mathrm{CH_2}$:\n\n$$\\text{cyclooctanone} \\ \\to \\ \\text{cyclooctane}.$$\n\n**The answer is cyclooctane.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Each of the three wrong options is the product of stopping one step early — cyclooctyne after (ii), cyclooctanone after (iii). Cyclooctanol would need a hydride reduction such as $\\mathrm{NaBH_4}$ or $\\mathrm{LiAlH_4}$ instead of Clemmensen; Zn–Hg/H⁺ takes the oxygen off altogether rather than reducing it to an alcohol.",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 170 155\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclooctanone\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclooctanone</title><line x1=\"55.93\" y1=\"39.2\" x2=\"88.07\" y2=\"39.2\"/><line x1=\"88.07\" y1=\"39.2\" x2=\"110.8\" y2=\"61.93\"/><line x1=\"110.8\" y1=\"61.93\" x2=\"110.8\" y2=\"94.07\"/><line x1=\"110.8\" y1=\"94.07\" x2=\"88.07\" y2=\"116.8\"/><line x1=\"88.07\" y1=\"116.8\" x2=\"55.93\" y2=\"116.8\"/><line x1=\"55.93\" y1=\"116.8\" x2=\"33.2\" y2=\"94.07\"/><line x1=\"33.2\" y1=\"94.07\" x2=\"33.2\" y2=\"61.93\"/><line x1=\"33.2\" y1=\"61.93\" x2=\"55.93\" y2=\"39.2\"/><line x1=\"111.81\" y1=\"63.17\" x2=\"139\" y2=\"41.25\"/><line x1=\"137\" y1=\"38.75\" x2=\"109.8\" y2=\"60.68\"/><text x=\"142\" y=\"34\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 180 155\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclooctanol\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclooctanol</title><line x1=\"55.93\" y1=\"39.2\" x2=\"88.07\" y2=\"39.2\"/><line x1=\"88.07\" y1=\"39.2\" x2=\"110.8\" y2=\"61.93\"/><line x1=\"110.8\" y1=\"61.93\" x2=\"110.8\" y2=\"94.07\"/><line x1=\"110.8\" y1=\"94.07\" x2=\"88.07\" y2=\"116.8\"/><line x1=\"88.07\" y1=\"116.8\" x2=\"55.93\" y2=\"116.8\"/><line x1=\"55.93\" y1=\"116.8\" x2=\"33.2\" y2=\"94.07\"/><line x1=\"33.2\" y1=\"94.07\" x2=\"33.2\" y2=\"61.93\"/><line x1=\"33.2\" y1=\"61.93\" x2=\"55.93\" y2=\"39.2\"/><line x1=\"110.8\" y1=\"61.93\" x2=\"138\" y2=\"40\"/><text x=\"142\" y=\"34\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text></svg>",
+    "<svg viewBox=\"0 0 150 155\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclooctane\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclooctane</title><line x1=\"55.93\" y1=\"39.2\" x2=\"88.07\" y2=\"39.2\"/><line x1=\"88.07\" y1=\"39.2\" x2=\"110.8\" y2=\"61.93\"/><line x1=\"110.8\" y1=\"61.93\" x2=\"110.8\" y2=\"94.07\"/><line x1=\"110.8\" y1=\"94.07\" x2=\"88.07\" y2=\"116.8\"/><line x1=\"88.07\" y1=\"116.8\" x2=\"55.93\" y2=\"116.8\"/><line x1=\"55.93\" y1=\"116.8\" x2=\"33.2\" y2=\"94.07\"/><line x1=\"33.2\" y1=\"94.07\" x2=\"33.2\" y2=\"61.93\"/><line x1=\"33.2\" y1=\"61.93\" x2=\"55.93\" y2=\"39.2\"/></svg>",
+    "<svg viewBox=\"0 0 150 155\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cyclooctyne\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Cyclooctyne</title><line x1=\"55.9\" y1=\"39.2\" x2=\"88.1\" y2=\"39.2\"/><line x1=\"88.1\" y1=\"39.2\" x2=\"110.8\" y2=\"61.9\"/><line x1=\"110.8\" y1=\"61.9\" x2=\"110.8\" y2=\"94.1\"/><line x1=\"107.6\" y1=\"61.9\" x2=\"107.6\" y2=\"94.1\"/><line x1=\"114\" y1=\"94.1\" x2=\"114\" y2=\"61.9\"/><line x1=\"110.8\" y1=\"94.1\" x2=\"88.1\" y2=\"116.8\"/><line x1=\"88.1\" y1=\"116.8\" x2=\"55.9\" y2=\"116.8\"/><line x1=\"55.9\" y1=\"116.8\" x2=\"33.2\" y2=\"94.1\"/><line x1=\"33.2\" y1=\"94.1\" x2=\"33.2\" y2=\"61.9\"/><line x1=\"33.2\" y1=\"61.9\" x2=\"55.9\" y2=\"39.2\"/></svg>"
+   ]
   },
   {
    "id": "jee-main-2025-04-08-s2-q66",
