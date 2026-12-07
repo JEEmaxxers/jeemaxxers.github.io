@@ -2408,11 +2408,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
    "format": "numerical",
-   "question": "",
+   "question": "The equilibrium constant for decomposition of $\\mathrm{H_2O}$ (g)\n\n$$\\mathrm{H_2O(g)}\\rightleftharpoons\\mathrm{H_2(g)}+\\tfrac{1}{2}\\mathrm{O_2(g)}\\qquad(\\Delta G^\\circ=92.34\\ \\text{kJ mol}^{-1})$$\n\nis $8.0\\times10^{-3}$ at 2300 K and total pressure at equilibrium is 1 bar. Under this condition, the degree of dissociation ($\\alpha$) of water is ______ $\\times10^{-2}$ (nearest integer value).\n\n[Assume $\\alpha$ is negligible with respect to 1]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2420,10 +2420,10 @@
     "text": "5"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up the ICE table for one mole of water.**\n\n| | $\\mathrm{H_2O}$ | $\\mathrm{H_2}$ | $\\mathrm{O_2}$ | total |\n| --- | :-: | :-: | :-: | :-: |\n| Initial | 1 | 0 | 0 | 1 |\n| Equilibrium | $1-\\alpha$ | $\\alpha$ | $\\alpha/2$ | $1+\\alpha/2$ |\n\n**Use the approximation the question grants.** With $\\alpha\\ll1$, the total moles stay essentially 1, so each mole fraction is just the entry above it. With the total pressure also equal to 1 bar, every partial pressure equals its mole fraction:\n\n$$P_{\\mathrm{H_2O}}\\approx1,\\qquad P_{\\mathrm{H_2}}=\\alpha,\\qquad P_{\\mathrm{O_2}}=\\frac{\\alpha}{2}.$$\n\n**Write $K_P$ with the half-coefficient as a square root.**\n\n$$K_P=\\frac{P_{\\mathrm{H_2}}\\,P_{\\mathrm{O_2}}^{1/2}}{P_{\\mathrm{H_2O}}}=\\frac{\\alpha\\sqrt{\\alpha/2}}{1}=\\frac{\\alpha^{3/2}}{\\sqrt2}$$\n\nThe fractional exponent is the step worth slowing down for: the $\\tfrac12$ in front of $\\mathrm{O_2}$ becomes a $\\tfrac12$ power, not a factor of a half.\n\n**Solve for $\\alpha$.**\n\n$$\\alpha^{3/2}=\\sqrt2\\,K_P=1.41421\\times8.0\\times10^{-3}=1.1314\\times10^{-2}$$\n\n$$\\alpha=\\left(1.1314\\times10^{-2}\\right)^{2/3}$$\n\nTaking logarithms, $\\log\\alpha=\\tfrac{2}{3}(-1.9464)=-1.2976$, so\n\n$$\\alpha=10^{-1.2976}=0.0504=5.04\\times10^{-2}.$$\n\n**Answer: 5**\n\n**Check it back.** $\\alpha^{3/2}=0.0504\\times\\sqrt{0.0504}=0.0504\\times0.2245=0.01132$, and dividing by $\\sqrt2$ returns $8.0\\times10^{-3}$ — the given $K_P$. The approximation is also justified after the fact: $\\alpha\\approx0.05$, so the total moles are $1.025$ rather than $1$, a 2.5 % effect that cannot move the nearest integer.\n\n**What $\\Delta G^\\circ$ is doing in the question.** It is consistent data, not a second route: $\\Delta G^\\circ=-RT\\ln K=-(8.314)(2300)\\ln\\!\\left(8.0\\times10^{-3}\\right)=92.3$ kJ mol$^{-1}$, which is the value quoted. It confirms the $K$ given rather than adding anything — and the large positive $\\Delta G^\\circ$ is the reason water is only 5 % dissociated even at 2300 K.\n\n**The physical reading.** Steam does not fall apart easily. At a temperature well above anything a furnace reaches, barely one water molecule in twenty has broken up, which is exactly why thermal splitting of water has never been a practical route to hydrogen.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q75",

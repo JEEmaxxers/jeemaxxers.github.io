@@ -2006,22 +2006,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "writing-the-equilibrium-constant-expression",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "For the given reaction, choose the correct expression of $K_C$ from the following:\n\n$$\\mathrm{Fe^{3+}_{(aq)}}+\\mathrm{SCN^-_{(aq)}}\\rightleftharpoons(\\mathrm{FeSCN})^{2+}_{(aq)}$$",
+   "options": [
+    "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]^2}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$",
+    "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]^2\\left[\\mathrm{SCN^-}\\right]^2}$",
+    "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$",
+    "$K_C=\\dfrac{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}{\\left[\\mathrm{FeSCN^{2+}}\\right]}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The law of mass action.** For a general equilibrium $a\\mathrm{A}+b\\mathrm{B}\\rightleftharpoons c\\mathrm{C}+d\\mathrm{D}$,\n\n$$K_C=\\frac{[\\mathrm{C}]^{c}[\\mathrm{D}]^{d}}{[\\mathrm{A}]^{a}[\\mathrm{B}]^{b}}$$\n\n— **products on top**, each concentration raised to its **stoichiometric coefficient**.\n\n**Read the coefficients off the equation.**\n\n$$\\mathrm{Fe^{3+}}+\\mathrm{SCN^-}\\rightleftharpoons\\mathrm{FeSCN^{2+}}$$\n\nEvery coefficient is 1. There is one iron(III) ion, one thiocyanate ion and one complex ion, so every exponent in the expression is 1:\n\n$$K_C=\\frac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$$\n\n**Answer: option (3).**\n\n**What each wrong option mistakes.**\n\n| Option | What it assumes |\n| --- | --- |\n| (1) | the product's charge, $2+$, is its coefficient |\n| (2) | the reactants' charges, $3+$ and $-$… read as 2s, are their coefficients |\n| (4) | reactants over products — the expression for the **reverse** reaction, which is $1/K_C$ |\n\nThe first two are the same error: **charge is not stoichiometry**. A superscript on an ion says how many electrons it is short of, and has nothing to do with how many of that ion appear in the balanced equation. The coefficient is the number written *in front* of the formula, and when nothing is written it is 1.\n\n**All four species are aqueous**, so none is omitted — the \"leave out pure solids and liquids\" rule simply does not bite here. That makes this a clean test of the two things that do matter: which side goes on top, and where the exponents come from.\n\n**Why this particular equilibrium.** The blood-red $\\mathrm{FeSCN^{2+}}$ ion is the standard classroom demonstration of Le Chatelier's principle, because adding $\\mathrm{Fe^{3+}}$ or $\\mathrm{SCN^-}$ deepens the colour visibly. Its $K_C$ is large, so the equilibrium lies well to the right — which is also why the complex is sensitive enough to serve as a test for iron(III).",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q64",

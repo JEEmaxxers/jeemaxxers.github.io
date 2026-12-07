@@ -1744,11 +1744,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
    "format": "numerical",
-   "question": "",
+   "question": "A homogeneous ideal gaseous reaction $\\mathrm{AB_{2(g)}}\\rightleftharpoons\\mathrm{A_{(g)}}+2\\mathrm{B_{(g)}}$ is carried out in a 25 litre flask at 27 °C. The initial amount of $\\mathrm{AB_2}$ was 1 mole and the equilibrium pressure was 1.9 atm. The value of $K_P$ is $x\\times10^{-2}$. The value of $x$ is ______. (Integer answer)\n\n[R = 0.08206 dm$^3$ atm K$^{-1}$ mol$^{-1}$]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1756,10 +1756,10 @@
     "text": "73"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the pressure the $\\mathrm{AB_2}$ would have exerted alone.** One mole in 25 L at 300 K:\n\n$$P_0=\\frac{nRT}{V}=\\frac{(1)(0.08206)(300)}{25}=\\frac{24.618}{25}=0.98472\\ \\text{atm}.$$\n\n**Set up the ICE table in terms of the degree of dissociation $\\alpha$.** Pressure is proportional to moles at fixed $V$ and $T$, so the table can be written directly in pressures:\n\n| | $\\mathrm{AB_2}$ | $\\mathrm{A}$ | $\\mathrm{B}$ | total |\n| --- | :-: | :-: | :-: | :-: |\n| Initial | $P_0$ | 0 | 0 | $P_0$ |\n| Change | $-P_0\\alpha$ | $+P_0\\alpha$ | $+2P_0\\alpha$ | $+2P_0\\alpha$ |\n| Equilibrium | $P_0(1-\\alpha)$ | $P_0\\alpha$ | $2P_0\\alpha$ | $P_0(1+2\\alpha)$ |\n\nNote the total: each $\\mathrm{AB_2}$ that dissociates is replaced by **three** particles, so the moles rise by $2\\alpha$ per mole started with. That increase is what the measured pressure reveals.\n\n**Use the measured equilibrium pressure to get $\\alpha$.**\n\n$$P_0(1+2\\alpha)=1.9\\ \\Longrightarrow\\ 1+2\\alpha=\\frac{1.9}{0.98472}=1.92949\\ \\Longrightarrow\\ \\alpha=0.46475.$$\n\n**Write the partial pressures.**\n\n$$P_{\\mathrm{AB_2}}=0.98472(0.53525)=0.5271,\\quad P_{\\mathrm{A}}=0.98472(0.46475)=0.4576,\\quad P_{\\mathrm{B}}=2(0.4576)=0.9153\\ \\text{atm}$$\n\nAs a check, these add to $1.900$ atm.\n\n**Evaluate $K_P$.**\n\n$$K_P=\\frac{P_{\\mathrm{A}}\\,P_{\\mathrm{B}}^{2}}{P_{\\mathrm{AB_2}}}=\\frac{(0.4576)(0.9153)^{2}}{0.5271}=\\frac{(0.4576)(0.8378)}{0.5271}=\\frac{0.3834}{0.5271}=0.7274\\ \\text{atm}^{2}.$$\n\n**Match the requested form.**\n\n$$0.7274=72.74\\times10^{-2}\\ \\Longrightarrow\\ x\\approx73.$$\n\n**Answer: 73**\n\n**The same thing in one line.** Substituting the table into $K_P$ and simplifying gives a formula worth knowing for any $\\mathrm{AB_2}\\rightleftharpoons\\mathrm{A}+2\\mathrm{B}$ run at fixed volume:\n\n$$K_P=\\frac{4P_0^{2}\\alpha^{3}}{1-\\alpha}=\\frac{4(0.98472)^{2}(0.46475)^{3}}{0.53525}=0.7275,$$\n\nwhich agrees.\n\n**Why the volume and $R$ are both needed.** The flask is at fixed volume, so the equilibrium pressure alone cannot give $\\alpha$ — you need to know what pressure the starting material would have had, and that is what $nRT/V$ supplies. Had the question instead fixed the total pressure, $P_0$ would have been irrelevant and $\\alpha$ would have come from the total pressure directly.\n\n**A check on the size.** $\\alpha\\approx0.46$ means the reaction is close to half dissociated, so $K_P$ should be of order 1 in these units — and $0.73$ is. An answer far from 1 would mean $\\alpha$ had been read wrongly from the pressure rise.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q56",

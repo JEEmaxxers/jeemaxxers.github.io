@@ -2632,11 +2632,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.equilibrium",
    "chapter_name": "Chemical & Ionic Equilibrium",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.equilibrium.acid-base-mixtures-and-buffers",
+   "pattern_id": "half-neutralisation-gives-ph-equals-pka",
    "format": "numerical",
-   "question": "",
+   "question": "50 mL of 0.1 M $\\mathrm{CH_3COOH}$ is being titrated against 0.1 M NaOH. When 25 mL of NaOH has been added, the pH of the solution will be ______ $\\times10^{-2}$. (Nearest integer)\n\n(Given : $\\mathrm{p}K_a$ ($\\mathrm{CH_3COOH}$) = 4.76; $\\log 2=0.30$, $\\log 3=0.48$, $\\log 5=0.69$, $\\log 7=0.84$, $\\log 11=1.04$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2644,10 +2644,10 @@
     "text": "476"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count millimoles.** Working in millimoles avoids every volume conversion:\n\n$$\\text{acid}=50\\times0.1=5.0\\ \\text{mmol},\\qquad \\text{base}=25\\times0.1=2.5\\ \\text{mmol}.$$\n\n**Recognise the point of the titration.** The base added is **exactly half** the acid present. The neutralisation goes to completion,\n\n$$\\mathrm{CH_3COOH}+\\mathrm{OH^-}\\ \\longrightarrow\\ \\mathrm{CH_3COO^-}+\\mathrm{H_2O},$$\n\nleaving\n\n$$\\text{acid left}=5.0-2.5=2.5\\ \\text{mmol},\\qquad \\text{salt formed}=2.5\\ \\text{mmol}.$$\n\nEqual amounts of a weak acid and its conjugate base — the **half-equivalence point**.\n\n**Apply the Henderson–Hasselbalch equation.**\n\n$$\\mathrm{pH}=\\mathrm{p}K_a+\\log\\frac{[\\text{salt}]}{[\\text{acid}]}=4.76+\\log\\frac{2.5}{2.5}=4.76+\\log 1=4.76+0=4.76$$\n\n**Match the requested form.**\n\n$$4.76=476\\times10^{-2}\\ \\Longrightarrow\\ \\textbf{476}.$$\n\n**Answer: 476**\n\n**Why no volume appears anywhere.** The ratio in the logarithm is a ratio of **two species in the same solution**, so whatever volume they share cancels. Diluting this buffer would not change its pH — the hallmark of buffer action, and the reason millimoles are enough.\n\n**What the five logarithms are doing in the question.** Nothing. They are supplied so that the paper's numerical answers can be computed without tables, and here the ratio is exactly 1, so $\\log 1=0$ and none of them is needed. Reaching for $\\log 2$ because it is on the page is the trap; the arithmetic that matters is $5.0-2.5=2.5$.\n\n**The fact worth carrying.** At half-neutralisation of a weak acid, $\\mathrm{pH}=\\mathrm{p}K_a$ exactly. It is both the quickest way to answer questions like this one and the standard laboratory method for *measuring* a $\\mathrm{p}K_a$: titrate, and read the pH at half the equivalence volume.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q84",

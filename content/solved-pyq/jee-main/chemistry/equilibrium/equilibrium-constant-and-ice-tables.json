@@ -23,23 +23,32 @@
    "id": "ice-table-to-partial-pressures",
    "name": "ICE table, then convert to partial pressures",
    "approach_note": "A single gaseous equilibrium with a stated extent of reaction, degree of dissociation or $K_c$. Build the ICE table in moles, divide by the total moles to get mole fractions, multiply by the total pressure, and only then write $K_p$. An inert gas changes the total pressure but never the equilibrium itself.",
-   "count": 2
+   "count": 4
   },
   {
    "id": "coupled-heterogeneous-equilibria",
    "name": "Two heterogeneous equilibria sharing a gas",
    "approach_note": "Solids are left out of $K_p$, so each equilibrium pins down one gas pressure. Solve the simpler one first, then feed that pressure into the second. Recognise it by two solid–gas equilibria that have one gas in common.",
    "count": 1
+  },
+  {
+   "id": "writing-the-equilibrium-constant-expression",
+   "name": "Writing the equilibrium constant expression",
+   "approach_note": "$K_c$ is **products over reactants**, each concentration raised to its **stoichiometric coefficient** — the coefficient in the balanced equation, never the ionic charge. Pure solids, pure liquids and the solvent are left out. Reading the charges as exponents is the single mistake these questions are built to catch.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2024,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 8,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q55",
@@ -197,6 +206,95 @@
    },
    "answer_source": "official",
    "solution": "**Step 1 — The first equilibrium fixes $p_{\\mathrm{CO_2}}$.** Pure solids do not appear in $K_p$, so the expression has a single term:\n\n$$K_{p_1}=p_{\\mathrm{CO_2}}=0.08\\ \\mathrm{atm}$$\n\nThis holds no matter what else is in the flask, as long as both $\\mathrm{CaCO_3}$ and $\\mathrm{CaO}$ are still present.\n\n**Step 2 — Feed that into the second equilibrium.**\n\n$$K_{p_2}=\\frac{p_{\\mathrm{CO}}^{2}}{p_{\\mathrm{CO_2}}}=2\\;\\Rightarrow\\;p_{\\mathrm{CO}}^{2}=2\\times0.08=0.16$$\n\n**Step 3 — Take the square root.**\n\n$$p_{\\mathrm{CO}}=0.4\\ \\mathrm{atm}=4\\times10^{-1}\\ \\mathrm{atm}$$\n\n**Answer: $4$.**\n\nThe point of the question is that the two equilibria are coupled through the shared gas $\\mathrm{CO_2}$, and that the solid-only $K_{p_1}$ hands you its pressure directly.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q74",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 74,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
+   "format": "numerical",
+   "question": "The equilibrium constant for decomposition of $\\mathrm{H_2O}$ (g)\n\n$$\\mathrm{H_2O(g)}\\rightleftharpoons\\mathrm{H_2(g)}+\\tfrac{1}{2}\\mathrm{O_2(g)}\\qquad(\\Delta G^\\circ=92.34\\ \\text{kJ mol}^{-1})$$\n\nis $8.0\\times10^{-3}$ at 2300 K and total pressure at equilibrium is 1 bar. Under this condition, the degree of dissociation ($\\alpha$) of water is ______ $\\times10^{-2}$ (nearest integer value).\n\n[Assume $\\alpha$ is negligible with respect to 1]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**Set up the ICE table for one mole of water.**\n\n| | $\\mathrm{H_2O}$ | $\\mathrm{H_2}$ | $\\mathrm{O_2}$ | total |\n| --- | :-: | :-: | :-: | :-: |\n| Initial | 1 | 0 | 0 | 1 |\n| Equilibrium | $1-\\alpha$ | $\\alpha$ | $\\alpha/2$ | $1+\\alpha/2$ |\n\n**Use the approximation the question grants.** With $\\alpha\\ll1$, the total moles stay essentially 1, so each mole fraction is just the entry above it. With the total pressure also equal to 1 bar, every partial pressure equals its mole fraction:\n\n$$P_{\\mathrm{H_2O}}\\approx1,\\qquad P_{\\mathrm{H_2}}=\\alpha,\\qquad P_{\\mathrm{O_2}}=\\frac{\\alpha}{2}.$$\n\n**Write $K_P$ with the half-coefficient as a square root.**\n\n$$K_P=\\frac{P_{\\mathrm{H_2}}\\,P_{\\mathrm{O_2}}^{1/2}}{P_{\\mathrm{H_2O}}}=\\frac{\\alpha\\sqrt{\\alpha/2}}{1}=\\frac{\\alpha^{3/2}}{\\sqrt2}$$\n\nThe fractional exponent is the step worth slowing down for: the $\\tfrac12$ in front of $\\mathrm{O_2}$ becomes a $\\tfrac12$ power, not a factor of a half.\n\n**Solve for $\\alpha$.**\n\n$$\\alpha^{3/2}=\\sqrt2\\,K_P=1.41421\\times8.0\\times10^{-3}=1.1314\\times10^{-2}$$\n\n$$\\alpha=\\left(1.1314\\times10^{-2}\\right)^{2/3}$$\n\nTaking logarithms, $\\log\\alpha=\\tfrac{2}{3}(-1.9464)=-1.2976$, so\n\n$$\\alpha=10^{-1.2976}=0.0504=5.04\\times10^{-2}.$$\n\n**Answer: 5**\n\n**Check it back.** $\\alpha^{3/2}=0.0504\\times\\sqrt{0.0504}=0.0504\\times0.2245=0.01132$, and dividing by $\\sqrt2$ returns $8.0\\times10^{-3}$ — the given $K_P$. The approximation is also justified after the fact: $\\alpha\\approx0.05$, so the total moles are $1.025$ rather than $1$, a 2.5 % effect that cannot move the nearest integer.\n\n**What $\\Delta G^\\circ$ is doing in the question.** It is consistent data, not a second route: $\\Delta G^\\circ=-RT\\ln K=-(8.314)(2300)\\ln\\!\\left(8.0\\times10^{-3}\\right)=92.3$ kJ mol$^{-1}$, which is the value quoted. It confirms the $K$ given rather than adding anything — and the large positive $\\Delta G^\\circ$ is the reason water is only 5 % dissociated even at 2300 K.\n\n**The physical reading.** Steam does not fall apart easily. At a temperature well above anything a furnace reaches, barely one water molecule in twenty has broken up, which is exactly why thermal splitting of water has never been a practical route to hydrogen.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q63",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 63,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "writing-the-equilibrium-constant-expression",
+   "format": "single",
+   "question": "For the given reaction, choose the correct expression of $K_C$ from the following:\n\n$$\\mathrm{Fe^{3+}_{(aq)}}+\\mathrm{SCN^-_{(aq)}}\\rightleftharpoons(\\mathrm{FeSCN})^{2+}_{(aq)}$$",
+   "options": [
+    "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]^2}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$",
+    "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]^2\\left[\\mathrm{SCN^-}\\right]^2}$",
+    "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$",
+    "$K_C=\\dfrac{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}{\\left[\\mathrm{FeSCN^{2+}}\\right]}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$K_C=\\dfrac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$"
+   },
+   "answer_source": "official",
+   "solution": "**The law of mass action.** For a general equilibrium $a\\mathrm{A}+b\\mathrm{B}\\rightleftharpoons c\\mathrm{C}+d\\mathrm{D}$,\n\n$$K_C=\\frac{[\\mathrm{C}]^{c}[\\mathrm{D}]^{d}}{[\\mathrm{A}]^{a}[\\mathrm{B}]^{b}}$$\n\n— **products on top**, each concentration raised to its **stoichiometric coefficient**.\n\n**Read the coefficients off the equation.**\n\n$$\\mathrm{Fe^{3+}}+\\mathrm{SCN^-}\\rightleftharpoons\\mathrm{FeSCN^{2+}}$$\n\nEvery coefficient is 1. There is one iron(III) ion, one thiocyanate ion and one complex ion, so every exponent in the expression is 1:\n\n$$K_C=\\frac{\\left[\\mathrm{FeSCN^{2+}}\\right]}{\\left[\\mathrm{Fe^{3+}}\\right]\\left[\\mathrm{SCN^-}\\right]}$$\n\n**Answer: option (3).**\n\n**What each wrong option mistakes.**\n\n| Option | What it assumes |\n| --- | --- |\n| (1) | the product's charge, $2+$, is its coefficient |\n| (2) | the reactants' charges, $3+$ and $-$… read as 2s, are their coefficients |\n| (4) | reactants over products — the expression for the **reverse** reaction, which is $1/K_C$ |\n\nThe first two are the same error: **charge is not stoichiometry**. A superscript on an ion says how many electrons it is short of, and has nothing to do with how many of that ion appear in the balanced equation. The coefficient is the number written *in front* of the formula, and when nothing is written it is 1.\n\n**All four species are aqueous**, so none is omitted — the \"leave out pure solids and liquids\" rule simply does not bite here. That makes this a clean test of the two things that do matter: which side goes on top, and where the exponents come from.\n\n**Why this particular equilibrium.** The blood-red $\\mathrm{FeSCN^{2+}}$ ion is the standard classroom demonstration of Le Chatelier's principle, because adding $\\mathrm{Fe^{3+}}$ or $\\mathrm{SCN^-}$ deepens the colour visibly. Its $K_C$ is large, so the equilibrium lies well to the right — which is also why the complex is sensitive enough to serve as a test for iron(III).",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q55",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 55,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.equilibrium",
+   "chapter_name": "Chemical & Ionic Equilibrium",
+   "subtopic": "che.equilibrium.equilibrium-constant-and-ice-tables",
+   "pattern_id": "ice-table-to-partial-pressures",
+   "format": "numerical",
+   "question": "A homogeneous ideal gaseous reaction $\\mathrm{AB_{2(g)}}\\rightleftharpoons\\mathrm{A_{(g)}}+2\\mathrm{B_{(g)}}$ is carried out in a 25 litre flask at 27 °C. The initial amount of $\\mathrm{AB_2}$ was 1 mole and the equilibrium pressure was 1.9 atm. The value of $K_P$ is $x\\times10^{-2}$. The value of $x$ is ______. (Integer answer)\n\n[R = 0.08206 dm$^3$ atm K$^{-1}$ mol$^{-1}$]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 73,
+    "text": "73"
+   },
+   "answer_source": "official",
+   "solution": "**Find the pressure the $\\mathrm{AB_2}$ would have exerted alone.** One mole in 25 L at 300 K:\n\n$$P_0=\\frac{nRT}{V}=\\frac{(1)(0.08206)(300)}{25}=\\frac{24.618}{25}=0.98472\\ \\text{atm}.$$\n\n**Set up the ICE table in terms of the degree of dissociation $\\alpha$.** Pressure is proportional to moles at fixed $V$ and $T$, so the table can be written directly in pressures:\n\n| | $\\mathrm{AB_2}$ | $\\mathrm{A}$ | $\\mathrm{B}$ | total |\n| --- | :-: | :-: | :-: | :-: |\n| Initial | $P_0$ | 0 | 0 | $P_0$ |\n| Change | $-P_0\\alpha$ | $+P_0\\alpha$ | $+2P_0\\alpha$ | $+2P_0\\alpha$ |\n| Equilibrium | $P_0(1-\\alpha)$ | $P_0\\alpha$ | $2P_0\\alpha$ | $P_0(1+2\\alpha)$ |\n\nNote the total: each $\\mathrm{AB_2}$ that dissociates is replaced by **three** particles, so the moles rise by $2\\alpha$ per mole started with. That increase is what the measured pressure reveals.\n\n**Use the measured equilibrium pressure to get $\\alpha$.**\n\n$$P_0(1+2\\alpha)=1.9\\ \\Longrightarrow\\ 1+2\\alpha=\\frac{1.9}{0.98472}=1.92949\\ \\Longrightarrow\\ \\alpha=0.46475.$$\n\n**Write the partial pressures.**\n\n$$P_{\\mathrm{AB_2}}=0.98472(0.53525)=0.5271,\\quad P_{\\mathrm{A}}=0.98472(0.46475)=0.4576,\\quad P_{\\mathrm{B}}=2(0.4576)=0.9153\\ \\text{atm}$$\n\nAs a check, these add to $1.900$ atm.\n\n**Evaluate $K_P$.**\n\n$$K_P=\\frac{P_{\\mathrm{A}}\\,P_{\\mathrm{B}}^{2}}{P_{\\mathrm{AB_2}}}=\\frac{(0.4576)(0.9153)^{2}}{0.5271}=\\frac{(0.4576)(0.8378)}{0.5271}=\\frac{0.3834}{0.5271}=0.7274\\ \\text{atm}^{2}.$$\n\n**Match the requested form.**\n\n$$0.7274=72.74\\times10^{-2}\\ \\Longrightarrow\\ x\\approx73.$$\n\n**Answer: 73**\n\n**The same thing in one line.** Substituting the table into $K_P$ and simplifying gives a formula worth knowing for any $\\mathrm{AB_2}\\rightleftharpoons\\mathrm{A}+2\\mathrm{B}$ run at fixed volume:\n\n$$K_P=\\frac{4P_0^{2}\\alpha^{3}}{1-\\alpha}=\\frac{4(0.98472)^{2}(0.46475)^{3}}{0.53525}=0.7275,$$\n\nwhich agrees.\n\n**Why the volume and $R$ are both needed.** The flask is at fixed volume, so the equilibrium pressure alone cannot give $\\alpha$ — you need to know what pressure the starting material would have had, and that is what $nRT/V$ supplies. Had the question instead fixed the total pressure, $P_0$ would have been irrelevant and $\\alpha$ would have come from the total pressure directly.\n\n**A check on the size.** $\\alpha\\approx0.46$ means the reaction is close to half dissociated, so $K_P$ should be of order 1 in these units — and $0.73$ is. An answer far from 1 would mean $\\alpha$ had been read wrongly from the pressure rise.",
    "svg": null,
    "status": "published",
    "notes": ""
