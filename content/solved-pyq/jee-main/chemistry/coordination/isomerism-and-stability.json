@@ -18,15 +18,22 @@
    "name": "Which isomerism, and which complex is more stable",
    "approach_note": "Coordination isomerism needs **both** ions to be complex *and* the swap to give a genuinely different compound — same metal in the same oxidation state on both sides just reproduces the original. Linkage isomerism needs an ambidentate ligand ($\\mathrm{NO_2^-}$, $\\mathrm{SCN^-}$, $\\mathrm{CN^-}$). For stability, a chelating ligand (en, oxalate) always beats the equivalent number of monodentate donors.",
    "count": 2
+  },
+  {
+   "id": "homoleptic-heteroleptic-and-named-complexes",
+   "name": "Homoleptic, heteroleptic and the named complexes",
+   "approach_note": "Homoleptic means every ligand is the same, heteroleptic means more than one kind. A homoleptic $\\mathrm{ML_6}$ with monodentate ligands has every vertex identical, so there is nothing to arrange differently and no stereoisomerism. Keep the named complexes exact: cisplatin and transplatin are square planar complexes of **platinum**, $\\mathrm{[Pt(NH_3)_2Cl_2]}$ - the metal is the detail these questions turn on.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q61",
@@ -90,6 +97,39 @@
    },
    "answer_source": "official",
    "solution": "**A — true.** Of the three ligands, only oxalate is **bidentate**. Three oxalates form three five-membered chelate rings, and the chelate effect makes that complex much more stable than one built from six monodentate $\\mathrm{OH^-}$ or $\\mathrm{SCN^-}$ donors.\n\n**B — false.** The same rule applied the other way: $\\mathrm{en}$ is a chelating bidentate ligand and $\\mathrm{NH_3}$ is monodentate, so $[\\mathrm{Cu(en)_2}]^{2+}$ is the **more** stable of the two. Statements A and B are the same idea stated in opposite directions, which is a useful cross-check.\n\n**C — true.** In $\\mathrm{K_4[Fe(CN)_6]}$ the metal is $\\mathrm{Fe^{2+}}$, which is $3d^6$. Cyanide is a strong-field ligand, so the six $d$ electrons pair into three $3d$ orbitals and leave two inner $d$ orbitals free:\n\n$$d^2sp^3\\ \\Rightarrow\\ \\text{octahedral, inner-orbital, diamagnetic}$$\n\n**D — true.** $\\mathrm{NO_2^-}$ is ambidentate: it can bind through nitrogen (nitro, $\\mathrm{\\text{–}NO_2}$) or through oxygen (nitrito, $\\mathrm{\\text{–}ONO}$). A complex containing it therefore has linkage isomers.\n\n**E — false.** It contradicts D directly — both $\\mathrm{NO_2^-}$ and $\\mathrm{SCN^-}$ **are** ambidentate ($\\mathrm{SCN^-}$ binds through S as thiocyanato or through N as isothiocyanato).\n\n**A, C and D only.** Statements D and E cannot both be true, so one of them is wrong whatever else you decide — that alone narrows the options to two.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q59",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 59,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.isomerism-and-stability",
+   "pattern_id": "homoleptic-heteroleptic-and-named-complexes",
+   "format": "single",
+   "question": "Given below are two statements:\n\n**Statement I :** A homoleptic octahedral complex, formed using monodentate ligands, will not show stereoisomerism\n\n**Statement II :** cis- and trans-platin are heteroleptic complexes of Pd.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "Statement I is true but Statement II is false"
+   },
+   "answer_source": "official",
+   "solution": "**Statement I.**\n\n*Homoleptic* means every ligand is of the same kind, as in $[\\mathrm{Co(NH_3)_6}]^{3+}$ or $[\\mathrm{Ni(CN)_4}]^{2-}$. In an octahedron all six vertices are equivalent, so if all six ligands are identical and monodentate there is only one way to arrange them: no *cis*/*trans* pair, and the ion is superimposable on its mirror image, so no optical isomers either.\n\nStereoisomerism in an octahedral complex needs either two different ligands ($\\mathrm{MA_4B_2}$, $\\mathrm{MA_3B_3}$) or a chelating ligand ($[\\mathrm{M(en)_3}]^{n+}$ is optically active). Neither is allowed here. **Statement I is true.**\n\n**Statement II.**\n\nCisplatin and transplatin are $\\mathrm{[Pt(NH_3)_2Cl_2]}$ — square planar complexes of **platinum**, not palladium. The \"platin\" in the name is the metal. They *are* heteroleptic, since they carry two kinds of ligand, but the metal is stated wrongly, so the claim as a whole is false. **Statement II is false.**\n\n**Hence Statement I is true but Statement II is false — option (3).**\n\n*How the question is set:* Statement II is correct in every respect except one word. Cisplatin is also worth remembering for its use as an anti-cancer drug, where it is the *cis* isomer that is active — the trans isomer is not.",
    "svg": null,
    "status": "published",
    "notes": ""

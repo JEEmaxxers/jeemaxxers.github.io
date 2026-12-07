@@ -1613,25 +1613,30 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "hybridisation-geometry-and-spin-from-vbt",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The number of species from the following that are involved in sp3d2 hybridization is [Co(NH3)6]3+, SF6, [CrF6]3-, [CoF6]3-, [Mn(CN)6]3- and [MnCl6]3-",
+   "options": [
+    "4",
+    "6",
+    "(option text missing in the source)",
+    "3"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
      0,
      3
     ],
-    "text": ""
+    "text": "(1), (4)"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (3) did not render in the source paper (a broken image in place of the text), so the question cannot be transcribed faithfully. Worth noting for when a clean source turns up: the official key accepts BOTH option (1) and option (4), i.e. both 4 and 3, which reflects the genuine disagreement over whether [CrF6]3- is treated as outer-orbital sp3d2 or as inner-orbital d2sp3."
   },
   {
    "id": "jee-main-2025-04-08-s2-q56",
@@ -1737,22 +1742,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.isomerism-and-stability",
+   "pattern_id": "homoleptic-heteroleptic-and-named-complexes",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I :** A homoleptic octahedral complex, formed using monodentate ligands, will not show stereoisomerism\n\n**Statement II :** cis- and trans-platin are heteroleptic complexes of Pd.\n\nIn the light of the above statements, choose the **correct** answer from the options given below",
+   "options": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Statement I is true but Statement II is false"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Statement I.**\n\n*Homoleptic* means every ligand is of the same kind, as in $[\\mathrm{Co(NH_3)_6}]^{3+}$ or $[\\mathrm{Ni(CN)_4}]^{2-}$. In an octahedron all six vertices are equivalent, so if all six ligands are identical and monodentate there is only one way to arrange them: no *cis*/*trans* pair, and the ion is superimposable on its mirror image, so no optical isomers either.\n\nStereoisomerism in an octahedral complex needs either two different ligands ($\\mathrm{MA_4B_2}$, $\\mathrm{MA_3B_3}$) or a chelating ligand ($[\\mathrm{M(en)_3}]^{n+}$ is optically active). Neither is allowed here. **Statement I is true.**\n\n**Statement II.**\n\nCisplatin and transplatin are $\\mathrm{[Pt(NH_3)_2Cl_2]}$ — square planar complexes of **platinum**, not palladium. The \"platin\" in the name is the metal. They *are* heteroleptic, since they carry two kinds of ligand, but the metal is stated wrongly, so the claim as a whole is false. **Statement II is false.**\n\n**Hence Statement I is true but Statement II is false — option (3).**\n\n*How the question is set:* Statement II is correct in every respect except one word. Cisplatin is also worth remembering for its use as an anti-cancer drug, where it is the *cis* isomer that is active — the trans isomer is not.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2025-04-08-s2-q60",
@@ -1766,22 +1776,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match the LIST-I (Complex/Species) with LIST-II (Shape & magnetic moment)",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-III, B-II, C-I, D-IV",
+    "(option text missing in the source)",
+    "A-III, B-IV, C-II, D-I"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "A-III, B-II, C-I, D-IV"
    },
    "answer_source": "official",
    "solution": "",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "HELD - option (3) did not render in the source paper (a broken image in place of the text), so the question cannot be transcribed faithfully. The chemistry itself is unambiguous and agrees with the official key: Ni(CO)4 tetrahedral 0 BM, [Ni(CN)4]2- square planar 0 BM, [NiCl4]2- tetrahedral 2.8 BM, [MnBr4]2- tetrahedral 5.9 BM."
   },
   {
    "id": "jee-main-2025-04-08-s2-q61",

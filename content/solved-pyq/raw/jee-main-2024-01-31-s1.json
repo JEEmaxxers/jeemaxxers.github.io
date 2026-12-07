@@ -2058,22 +2058,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "limitations-of-cft-and-vbt",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The correct statements from following are:\n\nA. The strength of anionic ligands can be explained by crystal field theory.\n\nB. Valence bond theory does not give a quantitative interpretation of kinetic stability of coordination compounds.\n\nC. The hybridization involved in formation of $[\\mathrm{Ni(CN)_4}]^{2-}$ complex is $dsp^2$.\n\nD. The number of possible isomer(s) of cis-$[\\mathrm{PtCl_2(en)_2}]^{2+}$ is one\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, C only",
+    "A, D only",
+    "B, D only",
+    "B, C only"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "B, C only"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "Take the four statements one at a time.\n\n**A — false.**\n\nCrystal field theory models the ligands as point negative charges, so on its own logic an **anionic** ligand should produce the largest splitting. The spectrochemical series says the opposite: $\\mathrm{I^- < Br^- < Cl^- < F^- < OH^-}$ all sit below the neutral ligands $\\mathrm{NH_3}$, and far below $\\mathrm{CN^-}$ and $\\mathrm{CO}$. This failure to account for the strength of anionic ligands is one of the standard **limitations** of CFT, not something it explains.\n\n**B — true.**\n\nValence bond theory predicts geometry and the number of unpaired electrons, but it is entirely qualitative beyond that. It offers no quantitative account of spectra, of the relative size of $\\Delta$, or of the thermodynamic and **kinetic** stability of complexes — exactly what statement B says.\n\n**C — true.**\n\nNickel in $[\\mathrm{Ni(CN)_4}]^{2-}$ is $\\mathrm{Ni^{2+}}$, which is $3d^8$. Cyanide is a strong-field ligand, so the eight $d$ electrons pair up into four orbitals and leave one $3d$ orbital empty:\n\n$$3d \\;\\text{(one vacant)} + 4s + 4p^2 \\;\\longrightarrow\\; dsp^2,$$\n\na square planar, diamagnetic ion.\n\n**D — false.**\n\nIn cis-$[\\mathrm{PtCl_2(en)_2}]^{2+}$ the two chlorides are adjacent, and the ion has no plane of symmetry. It is therefore chiral and exists as a pair of non-superimposable mirror images — **two** optical isomers, not one. (The trans isomer is the one that is achiral and single.)\n\n**Conclusion.**\n\nThe correct statements are **B and C**, which is option (4).\n\n*Where the marks are lost:* statement A reads like a plausible description of CFT, because CFT **is** an electrostatic theory. The point is that the electrostatic picture gets this particular ordering wrong, which is precisely why it is listed as a limitation.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q71",
@@ -2537,11 +2542,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
    "format": "numerical",
-   "question": "",
+   "question": "The 'Spin only' Magnetic moment for $[\\mathrm{Ni(NH_3)_6}]^{2+}$ is __________ $\\times\\,10^{-1}$ BM. (given = Atomic number of Ni : 28)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2549,10 +2554,10 @@
     "text": "28"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Oxidation state and configuration.**\n\nAmmonia is neutral, so the charge on the ion is the charge on the metal: nickel is $+2$. With $Z = 28$, neutral $\\mathrm{Ni}$ is $[\\mathrm{Ar}]\\,3d^8\\,4s^2$, and removing the two $4s$ electrons leaves\n\n$$\\mathrm{Ni^{2+}} : [\\mathrm{Ar}]\\,3d^8.$$\n\n**Fill the octahedral splitting.**\n\n$$t_{2g}^{6}\\;e_g^{2}.$$\n\nThe first six electrons fill $t_{2g}$ in pairs; the remaining two go one each into $d_{z^2}$ and $d_{x^2-y^2}$. So $n = 2$ unpaired electrons.\n\nNotice that this does not depend on whether $\\mathrm{NH_3}$ is a strong or a weak field ligand: $e_g$ holds only two orbitals, so a $d^8$ octahedral ion has two unpaired electrons in **either** case. (For the record, $\\mathrm{NH_3}$ is a moderately strong field ligand, and $[\\mathrm{Ni(NH_3)_6}]^{2+}$ is the familiar blue-violet ion.)\n\n**Spin-only formula.**\n\n$$\\mu = \\sqrt{n(n+2)}\\ \\text{B.M.} = \\sqrt{2(2+2)} = \\sqrt{8} = 2.828\\ \\text{B.M.}$$\n\n**Match the units the question asks for.**\n\n$$2.828\\ \\text{B.M.} = 28.28 \\times 10^{-1}\\ \\text{B.M.},$$\n\nso the number to enter is $\\boxed{28}$.\n\n*Read the units before answering.* The chemistry here ends at $2.83$ B.M.; the $\\times\\,10^{-1}$ in the blank is there to convert a decimal answer into an integer one, and entering $3$ — the right moment rounded the wrong way — is the error the question is fishing for.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2024-01-31-s1-q87",

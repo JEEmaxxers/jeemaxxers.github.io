@@ -24,15 +24,30 @@
    "name": "Synergic bonding in metal carbonyls",
    "approach_note": "Two donations running in opposite directions: carbon's lone pair goes into an empty metal orbital ($\\sigma$), and a filled metal $d$ orbital pushes electron density back into the $\\pi^*$ of $\\mathrm{CO}$ ($\\pi$ back-bonding). Each reinforces the other, so the metal–carbon bond gets **stronger** while the $\\mathrm{C\\equiv O}$ bond gets weaker — any statement claiming the reverse is the wrong one.",
    "count": 1
+  },
+  {
+   "id": "bridging-versus-terminal-co",
+   "name": "Bridging versus terminal CO in a polynuclear carbonyl",
+   "approach_note": "Count the terminal CO groups the metals need to reach the 18-electron count before assuming any bridge. In a dinuclear carbonyl the metal-metal bond supplies one electron to each metal; if that already completes both shells, every CO is terminal and the number of bridging ligands is zero. Bridges appear only when the electron count demands them, as in $\\mathrm{Co_2(CO)_8}$ in the solid, or $\\mathrm{Fe_2(CO)_9}$.",
+   "count": 1
+  },
+  {
+   "id": "limitations-of-cft-and-vbt",
+   "name": "What crystal field theory and valence bond theory cannot explain",
+   "approach_note": "Each theory has a fixed list of failures worth memorising. CFT treats the metal-ligand interaction as purely electrostatic, so it cannot explain why **anionic** ligands sit at the weak-field end of the spectrochemical series while neutral $\\mathrm{CO}$ and $\\mathrm{CN^-}$ are strongest. VBT predicts geometry and spin but gives no quantitative account of spectra, of relative $\\Delta$ values, or of thermodynamic and kinetic stability.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024,
+  2021
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 2,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-05-s1-q61",
@@ -96,6 +111,67 @@
    },
    "answer_source": "official",
    "solution": "Start by fixing the oxidation state in each complex, because that decides the $d$ count before the ligand does anything.\n\n**A. $[\\mathrm{NiCl_4}]^{2-}$ — true.** $\\mathrm{Ni^{2+}}$ is $3d^8$; chloride is weak-field and cannot force pairing, so the four $sp^3$ hybrids give a tetrahedron with two unpaired electrons. **Paramagnetic.**\n\n**B. $[\\mathrm{Ni(NH_3)_6}]^{2+}$ — true.** Again $3d^8$. Ammonia is not strong enough to empty an inner $d$ orbital here, so the metal uses outer orbitals, $4s\\,4p^3\\,4d^2 \\Rightarrow sp^3d^2$, giving an octahedral outer-orbital complex with two unpaired electrons. **Paramagnetic.**\n\n**C. $[\\mathrm{Ni(CO)_4}]$ — false.** Carbonyl is neutral, so nickel here is in the **zero** oxidation state. Carbon monoxide is a very strong field ligand and drives the rearrangement\n\n$$\\mathrm{Ni}(3d^{8}4s^{2})\\longrightarrow 3d^{10}4s^{0}$$\n\nThe $sp^3$ and tetrahedral parts are right, but with a filled $3d^{10}$ shell there are no unpaired electrons at all — $[\\mathrm{Ni(CO)_4}]$ is **diamagnetic**.\n\n**D. $[\\mathrm{Ni(CN)_4}]^{2-}$ — true.** $\\mathrm{Ni^{2+}}$ is $3d^8$ and cyanide *is* strong enough to pair the electrons into four orbitals, freeing one $3d$ orbital for $dsp^2$ hybridisation. Square planar, no unpaired electrons, **diamagnetic**.\n\n**A, B and D only.** The three nickel(II) complexes differ only in the ligand; it is the neutral carbonyl, with its different oxidation state, that breaks the pattern.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q70",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 70,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "limitations-of-cft-and-vbt",
+   "format": "single",
+   "question": "The correct statements from following are:\n\nA. The strength of anionic ligands can be explained by crystal field theory.\n\nB. Valence bond theory does not give a quantitative interpretation of kinetic stability of coordination compounds.\n\nC. The hybridization involved in formation of $[\\mathrm{Ni(CN)_4}]^{2-}$ complex is $dsp^2$.\n\nD. The number of possible isomer(s) of cis-$[\\mathrm{PtCl_2(en)_2}]^{2+}$ is one\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, C only",
+    "A, D only",
+    "B, D only",
+    "B, C only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "B, C only"
+   },
+   "answer_source": "official",
+   "solution": "Take the four statements one at a time.\n\n**A — false.**\n\nCrystal field theory models the ligands as point negative charges, so on its own logic an **anionic** ligand should produce the largest splitting. The spectrochemical series says the opposite: $\\mathrm{I^- < Br^- < Cl^- < F^- < OH^-}$ all sit below the neutral ligands $\\mathrm{NH_3}$, and far below $\\mathrm{CN^-}$ and $\\mathrm{CO}$. This failure to account for the strength of anionic ligands is one of the standard **limitations** of CFT, not something it explains.\n\n**B — true.**\n\nValence bond theory predicts geometry and the number of unpaired electrons, but it is entirely qualitative beyond that. It offers no quantitative account of spectra, of the relative size of $\\Delta$, or of the thermodynamic and **kinetic** stability of complexes — exactly what statement B says.\n\n**C — true.**\n\nNickel in $[\\mathrm{Ni(CN)_4}]^{2-}$ is $\\mathrm{Ni^{2+}}$, which is $3d^8$. Cyanide is a strong-field ligand, so the eight $d$ electrons pair up into four orbitals and leave one $3d$ orbital empty:\n\n$$3d \\;\\text{(one vacant)} + 4s + 4p^2 \\;\\longrightarrow\\; dsp^2,$$\n\na square planar, diamagnetic ion.\n\n**D — false.**\n\nIn cis-$[\\mathrm{PtCl_2(en)_2}]^{2+}$ the two chlorides are adjacent, and the ion has no plane of symmetry. It is therefore chiral and exists as a pair of non-superimposable mirror images — **two** optical isomers, not one. (The trans isomer is the one that is achiral and single.)\n\n**Conclusion.**\n\nThe correct statements are **B and C**, which is option (4).\n\n*Where the marks are lost:* statement A reads like a plausible description of CFT, because CFT **is** an electrostatic theory. The point is that the electrostatic picture gets this particular ordering wrong, which is precisely why it is listed as a limitation.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q60",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "bridging-versus-terminal-co",
+   "format": "numerical",
+   "question": "Number of bridging CO ligands in $[\\mathrm{Mn_2(CO)_{10}}]$ is __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0,
+    "text": "0"
+   },
+   "answer_source": "official",
+   "solution": "**Count the electrons.**\n\nManganese is in group 7, so a neutral $\\mathrm{Mn}$ atom brings 7 valence electrons. In $\\mathrm{Mn_2(CO)_{10}}$ the ten carbonyls are shared equally, five per metal, and each terminal $\\mathrm{CO}$ donates a lone pair — 2 electrons. For one manganese:\n\n$$\\underbrace{7}_{\\mathrm{Mn}} + \\underbrace{5\\times 2}_{\\text{five terminal CO}} + \\underbrace{1}_{\\mathrm{Mn\\text{-}Mn\\ bond}} = 18.$$\n\n**Read the result.**\n\nThe 18-electron shell is already complete with five **terminal** carbonyls on each metal plus a single $\\mathrm{Mn\\text{-}Mn}$ bond. Nothing is left over that needs a bridge, so\n\n$$\\text{number of bridging CO} = \\boxed{0}.$$\n\nStructurally this is two square-pyramidal $\\mathrm{Mn(CO)_5}$ units joined back to back by a metal-metal bond, with the two sets of equatorial carbonyls staggered.\n\n**Compare with a carbonyl that does bridge.**\n\n| Carbonyl | Terminal CO | Bridging CO |\n| --- | ---: | ---: |\n| $\\mathrm{Mn_2(CO)_{10}}$ | 10 | 0 |\n| $\\mathrm{Co_2(CO)_8}$ (solid) | 6 | 2 |\n| $\\mathrm{Fe_2(CO)_9}$ | 6 | 3 |\n\n*The giveaway:* the formula itself. Ten carbonyls split evenly as $5 + 5$ with nothing left in the middle; a bridged structure would need an odd split or a carbonyl count that does not divide cleanly between the two metals.",
    "svg": null,
    "status": "published",
    "notes": ""

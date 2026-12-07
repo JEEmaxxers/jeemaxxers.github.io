@@ -1752,11 +1752,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.bonding-theories-and-metal-carbonyls",
+   "pattern_id": "bridging-versus-terminal-co",
    "format": "numerical",
-   "question": "",
+   "question": "Number of bridging CO ligands in $[\\mathrm{Mn_2(CO)_{10}}]$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1764,10 +1764,10 @@
     "text": "0"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Count the electrons.**\n\nManganese is in group 7, so a neutral $\\mathrm{Mn}$ atom brings 7 valence electrons. In $\\mathrm{Mn_2(CO)_{10}}$ the ten carbonyls are shared equally, five per metal, and each terminal $\\mathrm{CO}$ donates a lone pair — 2 electrons. For one manganese:\n\n$$\\underbrace{7}_{\\mathrm{Mn}} + \\underbrace{5\\times 2}_{\\text{five terminal CO}} + \\underbrace{1}_{\\mathrm{Mn\\text{-}Mn\\ bond}} = 18.$$\n\n**Read the result.**\n\nThe 18-electron shell is already complete with five **terminal** carbonyls on each metal plus a single $\\mathrm{Mn\\text{-}Mn}$ bond. Nothing is left over that needs a bridge, so\n\n$$\\text{number of bridging CO} = \\boxed{0}.$$\n\nStructurally this is two square-pyramidal $\\mathrm{Mn(CO)_5}$ units joined back to back by a metal-metal bond, with the two sets of equatorial carbonyls staggered.\n\n**Compare with a carbonyl that does bridge.**\n\n| Carbonyl | Terminal CO | Bridging CO |\n| --- | ---: | ---: |\n| $\\mathrm{Mn_2(CO)_{10}}$ | 10 | 0 |\n| $\\mathrm{Co_2(CO)_8}$ (solid) | 6 | 2 |\n| $\\mathrm{Fe_2(CO)_9}$ | 6 | 3 |\n\n*The giveaway:* the formula itself. Ten carbonyls split evenly as $5 + 5$ with nothing left in the middle; a bridged structure would need an odd split or a carbonyl count that does not divide cleanly between the two metals.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2021-02-26-s1-q61",

@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 721,
+   "count": 726,
    "years": [
     2026,
     2025,
@@ -1946,7 +1946,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 236,
+     "count": 241,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -2633,6 +2633,110 @@
          ]
         },
         {
+         "id": "che.coordination",
+         "slug": "coordination",
+         "fullSlug": "che-coordination",
+         "name": "Coordination Compounds",
+         "count": 20,
+         "subtopics": [
+          {
+           "id": "che.coordination.crystal-field-theory-and-cfse",
+           "slug": "crystal-field-theory-and-cfse",
+           "name": "Crystal field theory and CFSE",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "order-complexes-by-delta",
+             "name": "Ordering complexes by the splitting energy",
+             "count": 2
+            },
+            {
+             "id": "energy-order-within-the-split-d-set",
+             "name": "Which orbitals sit where after splitting",
+             "count": 3
+            },
+            {
+             "id": "compute-cfse-from-the-electron-occupancy",
+             "name": "Adding up the CFSE",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.coordination.magnetic-behaviour-of-complexes",
+           "slug": "magnetic-behaviour-of-complexes",
+           "name": "Magnetic behaviour of complexes",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "spin-only-moment-and-unpaired-electrons",
+             "name": "Unpaired electrons and the spin-only moment",
+             "count": 4
+            }
+           ]
+          },
+          {
+           "id": "che.coordination.bonding-theories-and-metal-carbonyls",
+           "slug": "bonding-theories-and-metal-carbonyls",
+           "name": "Valence bond theory and metal carbonyls",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "hybridisation-geometry-and-spin-from-vbt",
+             "name": "Hybridisation, geometry and spin together",
+             "count": 1
+            },
+            {
+             "id": "synergic-bonding-in-metal-carbonyls",
+             "name": "Synergic bonding in metal carbonyls",
+             "count": 1
+            },
+            {
+             "id": "bridging-versus-terminal-co",
+             "name": "Bridging versus terminal CO in a polynuclear carbonyl",
+             "count": 1
+            },
+            {
+             "id": "limitations-of-cft-and-vbt",
+             "name": "What crystal field theory and valence bond theory cannot explain",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.coordination.ionisation-of-complexes",
+           "slug": "ionisation-of-complexes",
+           "name": "Ionisable ions and the formula of a complex",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "ionisable-chloride-and-agcl-precipitation",
+             "name": "Counting the ionisable ions",
+             "count": 3
+            }
+           ]
+          },
+          {
+           "id": "che.coordination.isomerism-and-stability",
+           "slug": "isomerism-and-stability",
+           "name": "Isomerism and stability of complexes",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "isomerism-type-and-the-chelate-rule",
+             "name": "Which isomerism, and which complex is more stable",
+             "count": 2
+            },
+            {
+             "id": "homoleptic-heteroleptic-and-named-complexes",
+             "name": "Homoleptic, heteroleptic and the named complexes",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
          "id": "che.bonding",
          "slug": "bonding",
          "fullSlug": "che-bonding",
@@ -2869,95 +2973,6 @@
              "id": "f-block-configurations-and-contraction-trends",
              "name": "f-block configurations and contraction trends",
              "count": 2
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "che.coordination",
-         "slug": "coordination",
-         "fullSlug": "che-coordination",
-         "name": "Coordination Compounds",
-         "count": 15,
-         "subtopics": [
-          {
-           "id": "che.coordination.crystal-field-theory-and-cfse",
-           "slug": "crystal-field-theory-and-cfse",
-           "name": "Crystal field theory and CFSE",
-           "count": 6,
-           "patterns": [
-            {
-             "id": "order-complexes-by-delta",
-             "name": "Ordering complexes by the splitting energy",
-             "count": 2
-            },
-            {
-             "id": "energy-order-within-the-split-d-set",
-             "name": "Which orbitals sit where after splitting",
-             "count": 3
-            },
-            {
-             "id": "compute-cfse-from-the-electron-occupancy",
-             "name": "Adding up the CFSE",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.coordination.magnetic-behaviour-of-complexes",
-           "slug": "magnetic-behaviour-of-complexes",
-           "name": "Magnetic behaviour of complexes",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "spin-only-moment-and-unpaired-electrons",
-             "name": "Unpaired electrons and the spin-only moment",
-             "count": 3
-            }
-           ]
-          },
-          {
-           "id": "che.coordination.ionisation-of-complexes",
-           "slug": "ionisation-of-complexes",
-           "name": "Ionisable ions and the formula of a complex",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "ionisable-chloride-and-agcl-precipitation",
-             "name": "Counting the ionisable ions",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.coordination.isomerism-and-stability",
-           "slug": "isomerism-and-stability",
-           "name": "Isomerism and stability of complexes",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "isomerism-type-and-the-chelate-rule",
-             "name": "Which isomerism, and which complex is more stable",
-             "count": 2
-            }
-           ]
-          },
-          {
-           "id": "che.coordination.bonding-theories-and-metal-carbonyls",
-           "slug": "bonding-theories-and-metal-carbonyls",
-           "name": "Valence bond theory and metal carbonyls",
-           "count": 2,
-           "patterns": [
-            {
-             "id": "hybridisation-geometry-and-spin-from-vbt",
-             "name": "Hybridisation, geometry and spin together",
-             "count": 1
-            },
-            {
-             "id": "synergic-bonding-in-metal-carbonyls",
-             "name": "Synergic bonding in metal carbonyls",
-             "count": 1
             }
            ]
           }
@@ -5332,10 +5347,10 @@
   }
  },
  "totals": {
-  "published": 721,
-  "held": 7,
-  "notTranscribed": 292,
+  "published": 726,
+  "held": 9,
+  "notTranscribed": 285,
   "subtopics": 224,
-  "patterns": 562
+  "patterns": 565
  }
 }

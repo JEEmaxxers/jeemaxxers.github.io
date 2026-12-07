@@ -17,17 +17,18 @@
    "id": "spin-only-moment-and-unpaired-electrons",
    "name": "Unpaired electrons and the spin-only moment",
    "approach_note": "Three steps every time: find the metal's $d^n$ count from its oxidation state, decide high or low spin from the ligand's place in the spectrochemical series and the geometry, then count unpaired electrons $n$ and use $\\mu=\\sqrt{n(n+2)}$ BM. Useful anchors: $n=1,2,3,4,5$ give $1.73$, $2.83$, $3.87$, $4.90$ and $5.92$ BM.",
-   "count": 3
+   "count": 4
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q62",
@@ -114,6 +115,34 @@
    },
    "answer_source": "official",
    "solution": "For each complex: find the oxidation state, write $d^n$, then decide the spin state from the ligand and the geometry.\n\n| Complex | Metal | $d^n$ | Field / geometry | Unpaired |\n|---|---|---|---|---|\n| $[\\mathrm{MnBr_4}]^{2-}$ | $\\mathrm{Mn^{2+}}$ | $d^5$ | weak, tetrahedral | **5** |\n| $[\\mathrm{NiCl_4}]^{2-}$ | $\\mathrm{Ni^{2+}}$ | $d^8$ | weak, tetrahedral | **2** |\n| $[\\mathrm{Ni(CN)_4}]^{2-}$ | $\\mathrm{Ni^{2+}}$ | $d^8$ | strong, square planar | 0 |\n| $[\\mathrm{Ni(CO)_4}]$ | $\\mathrm{Ni^{0}}$ | $d^{10}$ | tetrahedral | 0 |\n| $[\\mathrm{CoF_6}]^{3-}$ | $\\mathrm{Co^{3+}}$ | $d^6$ | weak, high spin | **4** |\n| $[\\mathrm{Fe(CN)_6}]^{4-}$ | $\\mathrm{Fe^{2+}}$ | $d^6$ | strong, low spin $t_{2g}^{6}$ | 0 |\n| $[\\mathrm{Mn(CN)_6}]^{3-}$ | $\\mathrm{Mn^{3+}}$ | $d^4$ | strong, low spin $t_{2g}^{4}$ | **2** |\n| $[\\mathrm{Ti(CN)_6}]^{3-}$ | $\\mathrm{Ti^{3+}}$ | $d^1$ | any | **1** |\n| $[\\mathrm{Cu(H_2O)_6}]^{2+}$ | $\\mathrm{Cu^{2+}}$ | $d^9$ | any | **1** |\n| $[\\mathrm{Co(C_2O_4)_3}]^{3-}$ | $\\mathrm{Co^{3+}}$ | $d^6$ | strong chelate, low spin | 0 |\n\nSix complexes have at least one unpaired electron.\n\n**Answer: $6$.**\n\nThe two worth pausing over are $[\\mathrm{Ni(CO)_4}]$, where the neutral ligand leaves nickel at oxidation state zero and a filled $3d^{10}$ shell, and $[\\mathrm{Mn(CN)_6}]^{3-}$, where even a strong field cannot pair *all* of a $d^4$ set — $t_{2g}^4$ still leaves two electrons unpaired.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q86",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 86,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
+   "format": "numerical",
+   "question": "The 'Spin only' Magnetic moment for $[\\mathrm{Ni(NH_3)_6}]^{2+}$ is __________ $\\times\\,10^{-1}$ BM. (given = Atomic number of Ni : 28)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 28,
+    "text": "28"
+   },
+   "answer_source": "official",
+   "solution": "**Oxidation state and configuration.**\n\nAmmonia is neutral, so the charge on the ion is the charge on the metal: nickel is $+2$. With $Z = 28$, neutral $\\mathrm{Ni}$ is $[\\mathrm{Ar}]\\,3d^8\\,4s^2$, and removing the two $4s$ electrons leaves\n\n$$\\mathrm{Ni^{2+}} : [\\mathrm{Ar}]\\,3d^8.$$\n\n**Fill the octahedral splitting.**\n\n$$t_{2g}^{6}\\;e_g^{2}.$$\n\nThe first six electrons fill $t_{2g}$ in pairs; the remaining two go one each into $d_{z^2}$ and $d_{x^2-y^2}$. So $n = 2$ unpaired electrons.\n\nNotice that this does not depend on whether $\\mathrm{NH_3}$ is a strong or a weak field ligand: $e_g$ holds only two orbitals, so a $d^8$ octahedral ion has two unpaired electrons in **either** case. (For the record, $\\mathrm{NH_3}$ is a moderately strong field ligand, and $[\\mathrm{Ni(NH_3)_6}]^{2+}$ is the familiar blue-violet ion.)\n\n**Spin-only formula.**\n\n$$\\mu = \\sqrt{n(n+2)}\\ \\text{B.M.} = \\sqrt{2(2+2)} = \\sqrt{8} = 2.828\\ \\text{B.M.}$$\n\n**Match the units the question asks for.**\n\n$$2.828\\ \\text{B.M.} = 28.28 \\times 10^{-1}\\ \\text{B.M.},$$\n\nso the number to enter is $\\boxed{28}$.\n\n*Read the units before answering.* The chemistry here ends at $2.83$ B.M.; the $\\times\\,10^{-1}$ in the blank is there to convert a decimal answer into an integer one, and entering $3$ — the right moment rounded the wrong way — is the error the question is fishing for.",
    "svg": null,
    "status": "published",
    "notes": ""

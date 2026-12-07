@@ -2555,11 +2555,11 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.coordination",
    "chapter_name": "Coordination Compounds",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.coordination.ionisation-of-complexes",
+   "pattern_id": "ionisable-chloride-and-agcl-precipitation",
    "format": "numerical",
-   "question": "",
+   "question": "The spin-only magnetic moment value of an octahedral complex among $\\mathrm{CoCl_3\\cdot 4NH_3}$, $\\mathrm{NiCl_2\\cdot 6H_2O}$ and $\\mathrm{PtCl_4\\cdot 2HCl}$, which upon reaction with excess of $\\mathrm{AgNO_3}$ gives 2 moles of $\\mathrm{AgCl}$ is __________ B.M. (Nearest Integer)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2567,10 +2567,10 @@
     "text": "3"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — work out which chlorides are ionisable.**\n\nOnly chloride **outside** the coordination sphere is free in solution and precipitates with $\\mathrm{AgNO_3}$.\n\n| Formula | Coordination formula | Free $\\mathrm{Cl^-}$ | mol $\\mathrm{AgCl}$ |\n| --- | --- | ---: | ---: |\n| $\\mathrm{CoCl_3\\cdot 4NH_3}$ | $[\\mathrm{Co(NH_3)_4Cl_2}]\\mathrm{Cl}$ | 1 | 1 |\n| $\\mathrm{NiCl_2\\cdot 6H_2O}$ | $[\\mathrm{Ni(H_2O)_6}]\\mathrm{Cl_2}$ | 2 | **2** |\n| $\\mathrm{PtCl_4\\cdot 2HCl}$ | $\\mathrm{H_2}[\\mathrm{PtCl_6}]$ | 0 | 0 |\n\nIn each case the coordination number is 6, which is what fixes how many ligands go inside: cobalt takes four $\\mathrm{NH_3}$ and two $\\mathrm{Cl^-}$, nickel takes six water molecules, and platinum takes all six chlorides, leaving $\\mathrm{H^+}$ outside.\n\nSo the complex in question is $[\\mathrm{Ni(H_2O)_6}]\\mathrm{Cl_2}$ — and it is octahedral, as the question requires.\n\n**Step 2 — count the unpaired electrons.**\n\nThe cation is $[\\mathrm{Ni(H_2O)_6}]^{2+}$. Nickel is $Z = 28$, so $\\mathrm{Ni^{2+}}$ is $3d^8$. In an octahedral field:\n\n$$t_{2g}^6\\,e_g^2,$$\n\nand the two $e_g$ electrons occupy $d_{x^2-y^2}$ and $d_{z^2}$ singly by Hund's rule. That is true whether the field is strong or weak — a $d^8$ octahedral ion has **two** unpaired electrons either way, so no spectrochemical argument is needed.\n\n**Step 3 — spin-only moment.**\n\n$$\\mu = \\sqrt{n(n+2)} = \\sqrt{2\\times 4} = \\sqrt{8} = 2.83\\ \\text{B.M.}$$\n\nTo the nearest integer, $\\boxed{3}$ B.M.\n\n*Two traps in one question:* $\\mathrm{PtCl_4\\cdot 2HCl}$ looks as though it should give chloride, but every $\\mathrm{Cl}$ is coordinated and what ionises is $\\mathrm{H^+}$. And $\\mathrm{CoCl_3\\cdot 4NH_3}$ gives only one mole of $\\mathrm{AgCl}$, not three, because two of the chlorides are ligands.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q88",
