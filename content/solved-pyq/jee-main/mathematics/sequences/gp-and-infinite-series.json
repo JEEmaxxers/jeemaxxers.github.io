@@ -24,16 +24,36 @@
    "name": "Pin down a and r, then take the n-term sum",
    "approach_note": "The first term and ratio are given indirectly, often through a condition on something else entirely. Extract them, then apply a(1-r^n)/(1-r). When the answer is a fraction in lowest terms, the numerator usually carries a 2^n - 1 shape, which is the sign you have it right.",
    "count": 1
+  },
+  {
+   "id": "gp-from-a-sum-and-a-product-of-terms",
+   "name": "GP from a sum of two terms and a product of two others",
+   "approach_note": "In a GP, any two terms whose indices add to the same total have the same product: $t_{p}t_{q}=t_{r}t_{s}$ whenever $p+q=r+s$. So a given product of one pair hands you the product of the pair whose sum is given — and sum plus product make those two terms the roots of a quadratic. Solve it, let \"increasing\" pick which root is which, and read off $r$.",
+   "count": 1
+  },
+  {
+   "id": "infinite-arithmetico-geometric-series",
+   "name": "Infinite arithmetico-geometric series",
+   "approach_note": "Check the numerators for an AP and the denominators for a GP, but check the **first** term separately — these questions often bolt a stray leading term onto an otherwise regular pattern. Then use the two standard sums $\\sum_{n\\ge1}x^{n}=\\frac{x}{1-x}$ and $\\sum_{n\\ge1}nx^{n}=\\frac{x}{(1-x)^{2}}$ rather than the shift-and-subtract ritual; it is faster and harder to misalign.",
+   "count": 1
+  },
+  {
+   "id": "splitting-a-p-series-into-odd-and-even-parts",
+   "name": "Splitting a p-series into its odd and even parts",
+   "approach_note": "The even part factors out completely: $\\sum(2n)^{-p}=2^{-p}\\sum n^{-p}$. So the even part is a fixed fraction $2^{-p}$ of the whole and the odd part is the remaining $1-2^{-p}$, giving a **ratio that is a plain rational number** — the $\\pi^{4}/90$ never needs to be used at all. Spotting that saves the entire computation.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025,
+  2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 3,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q07",
@@ -120,6 +140,105 @@
    },
    "answer_source": "official",
    "solution": "**Collapse the infinite GP.** Inside the first logarithm,\n\n$$2+\\frac23+\\frac29+\\cdots=\\frac{2}{1-\\frac13}=3.$$\n\nSo the right-hand side is $\\log_23\\cdot\\log_3(\\cdots)$, and the change-of-base chain $\\log_23\\cdot\\log_3u=\\log_2u$ makes the logarithms vanish entirely:\n\n$$\\log_2 f(x)=\\log_2\\left(1+\\frac{f(x)}{f(1/x)}\\right)\\ \\Longrightarrow\\ f(x)=1+\\frac{f(x)}{f(1/x)}.$$\n\n**Recognise the functional equation.** Multiplying through by $f(1/x)$:\n\n$$f(x)\\,f(1/x)=f(1/x)+f(x).$$\n\nThis is the standard relation satisfied by $f(x)=1\\pm x^n$ — check it directly with $f(x)=1+x^n$:\n\n$$(1+x^n)\\left(1+x^{-n}\\right)=2+x^n+x^{-n}=\\big(1+x^n\\big)+\\big(1+x^{-n}\\big).\\ \\checkmark$$\n\n**Use the given value.** $f(6)=37=1+36$, so $x^n=x^2$ and the sign is positive:\n\n$$f(x)=1+x^2.$$\n\n**Finish.**\n\n$$\\sum_{n=1}^{10}\\big(1+n^2\\big)=10+\\frac{10\\cdot11\\cdot21}{6}=10+385=\\mathbf{395}.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q06",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "splitting-a-p-series-into-odd-and-even-parts",
+   "format": "single",
+   "question": "If $\\dfrac{1}{1^{4}}+\\dfrac{1}{2^{4}}+\\dfrac{1}{3^{4}}+\\ldots\\infty=\\dfrac{\\pi^{4}}{90}$, $\\dfrac{1}{1^{4}}+\\dfrac{1}{3^{4}}+\\dfrac{1}{5^{4}}+\\ldots\\infty=\\alpha$, $\\dfrac{1}{2^{4}}+\\dfrac{1}{4^{4}}+\\dfrac{1}{6^{4}}+\\ldots\\infty=\\beta$, then $\\dfrac{\\alpha}{\\beta}$ is equal to",
+   "options": [
+    "$14$",
+    "$15$",
+    "$18$",
+    "$23$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$15$"
+   },
+   "answer_source": "official",
+   "solution": "**Name the whole sum.** Let $S=\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{n^{4}}=\\frac{\\pi^{4}}{90}$. The odd and even terms partition it, so\n\n$$\\alpha+\\beta=S.$$\n\n**The even part is a scaled copy of the whole.** Every even denominator is $2n$, and the fourth power pulls the $2$ right out:\n\n$$\\beta=\\sum_{n=1}^{\\infty}\\frac{1}{(2n)^{4}}=\\frac{1}{2^{4}}\\sum_{n=1}^{\\infty}\\frac{1}{n^{4}}=\\frac{S}{16}.$$\n\nThis is the one idea in the question: the even-indexed sub-series is *the same series again*, just multiplied by $2^{-4}$.\n\n**The odd part is the remainder.**\n\n$$\\alpha=S-\\beta=S-\\frac{S}{16}=\\frac{15S}{16}.$$\n\n**Take the ratio.**\n\n$$\\frac{\\alpha}{\\beta}=\\frac{15S/16}{S/16}=15.$$\n\n**Answer: 15, option (2).**\n\n**The value $\\pi^{4}/90$ is never used.** It cancels, as it must — the ratio of two sub-series of the same series is a pure number. Recognising that in advance turns a frightening-looking question into one line. (For the record, $\\alpha=\\tfrac{15}{16}\\cdot\\tfrac{\\pi^{4}}{90}=\\tfrac{\\pi^{4}}{96}$ and $\\beta=\\tfrac{\\pi^{4}}{1440}$.)\n\n**The general rule, worth carrying.** For any convergent $p$-series,\n\n$$\\frac{\\text{odd part}}{\\text{even part}}=\\frac{1-2^{-p}}{2^{-p}}=2^{p}-1.$$\n\nHere $p=4$, giving $2^{4}-1=15$ immediately. The distractors correspond to other exponents — $p=3$ would give $7$, and the wrong readings $2^{4}-2=14$ or $2^{4}+2$ account for options (1) and (3). Deriving the rule rather than recalling it keeps you on the right one.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q77",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 77,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "gp-from-a-sum-and-a-product-of-terms",
+   "format": "single",
+   "question": "In an increasing geometric series, the sum of the second and the sixth term is $\\dfrac{25}{2}$ and the product of the third and fifth term is 25. Then, the sum of $4^{\\text{th}}$, $6^{\\text{th}}$ and $8^{\\text{th}}$ terms is equal to:",
+   "options": [
+    "$26$",
+    "$30$",
+    "$32$",
+    "$35$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$35$"
+   },
+   "answer_source": "official",
+   "solution": "**The key identity.** With $t_{n}=ar^{n-1}$,\n\n$$t_{p}t_{q}=a^{2}r^{p+q-2},$$\n\nso the product depends only on $p+q$. Since $3+5=2+6=8$,\n\n$$t_{2}t_{6}=t_{3}t_{5}=25.$$\n\nThe product given for one pair is therefore handed to us for the pair whose *sum* we also know.\n\n**Turn $t_{2}$ and $t_{6}$ into roots of a quadratic.** They satisfy\n\n$$t_{2}+t_{6}=\\frac{25}{2},\\qquad t_{2}t_{6}=25,$$\n\nso they are the roots of $x^{2}-\\dfrac{25}{2}x+25=0$, i.e. $2x^{2}-25x+50=0$. Hence\n\n$$x=\\frac{25\\pm\\sqrt{625-400}}{4}=\\frac{25\\pm15}{4}=10\\ \\text{or}\\ \\frac52.$$\n\n**\"Increasing\" decides which is which.** A later term must be the larger, so\n\n$$t_{2}=\\frac52,\\qquad t_{6}=10.$$\n\n**Find the ratio.** $\\dfrac{t_{6}}{t_{2}}=r^{4}=\\dfrac{10}{5/2}=4$, so $r^{2}=2$ (and $r=\\sqrt2$, positive, as an increasing series of positive terms requires).\n\n**Now walk along the terms, multiplying by $r^{2}=2$ each time.** Since $t_{4}^{2}=t_{3}t_{5}=25$ and the terms are positive, $t_{4}=5$. Then\n\n$$t_{6}=2t_{4}=10\\ \\checkmark,\\qquad t_{8}=2t_{6}=20.$$\n\nThe check that $t_{6}$ comes out as $10$ both ways confirms the whole set-up.\n\n**Add them.**\n\n$$t_{4}+t_{6}+t_{8}=5+10+20=35.$$\n\n**Answer: 35, option (4).**\n\n**Why we never needed $a$.** Every quantity asked for is a term with an even index gap from a term we already know, and stepping two indices just multiplies by $r^{2}=2$. For the record $a=t_{2}/r=\\dfrac{5}{2\\sqrt2}$, and the series is $\\tfrac{5}{2\\sqrt2},\\tfrac52,\\tfrac{5}{\\sqrt2},5,\\dots$ — increasing, as promised.\n\n**The trap.** Taking $t_{2}=10$ and $t_{6}=\\tfrac52$ gives $r^{4}=\\tfrac14$, a *decreasing* series, and leads to $t_{4}+t_{6}+t_{8}=5+2.5+1.25=8.75$, which is not among the options. The word \"increasing\" is doing real work.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q78",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 78,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.gp-and-infinite-series",
+   "pattern_id": "infinite-arithmetico-geometric-series",
+   "format": "single",
+   "question": "The sum of the infinite series $1+\\dfrac{2}{3}+\\dfrac{7}{3^{2}}+\\dfrac{12}{3^{3}}+\\dfrac{17}{3^{4}}+\\dfrac{22}{3^{5}}+\\ldots$ is equal to:",
+   "options": [
+    "$\\dfrac94$",
+    "$\\dfrac{11}{4}$",
+    "$\\dfrac{13}{4}$",
+    "$\\dfrac{15}{4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{13}{4}$"
+   },
+   "answer_source": "official",
+   "solution": "**Look hard at the numerators.** They run $1,\\ 2,\\ 7,\\ 12,\\ 17,\\ 22,\\dots$ — the differences are $1,5,5,5,5,\\dots$. So the leading $1$ is **not** part of the pattern; from the second term onwards the numerators form an AP with first term $2$ and common difference $5$:\n\n$$a_{n}=5n-3\\quad(n=1,2,3,\\dots),$$\n\nwhich gives $2,7,12,17,22,\\dots$ as required. Peel the stray $1$ off and sum the rest:\n\n$$S=1+\\sum_{n=1}^{\\infty}\\frac{5n-3}{3^{n}}.$$\n\n**Use the two standard sums with $x=\\tfrac13$.**\n\n$$\\sum_{n\\geq1}x^{n}=\\frac{x}{1-x}=\\frac{1/3}{2/3}=\\frac12,$$\n\n$$\\sum_{n\\geq1}nx^{n}=\\frac{x}{(1-x)^{2}}=\\frac{1/3}{(2/3)^{2}}=\\frac{1/3}{4/9}=\\frac34.$$\n\n**Combine.**\n\n$$\\sum_{n\\geq1}\\frac{5n-3}{3^{n}}=5\\cdot\\frac34-3\\cdot\\frac12=\\frac{15}{4}-\\frac32=\\frac{15-6}{4}=\\frac94,$$\n\n$$S=1+\\frac94=\\frac{13}{4}.$$\n\n**Answer: $\\dfrac{13}{4}$, option (3).**\n\n**Numerical check.** Adding the printed terms: $1+0.6667+0.7778+0.4444+0.2099+0.0905=3.189$, and the next few ($\\tfrac{27}{3^{6}},\\tfrac{32}{3^{7}},\\tfrac{37}{3^{8}}$) contribute $0.0370+0.0146+0.0056$, bringing the running total to $3.247$ with a tail of about $0.003$ left. That is $3.25=\\tfrac{13}{4}$, not $\\tfrac{9}{4}=2.25$ or $\\tfrac{15}{4}=3.75$.\n\n**The trap is option (1).** $\\tfrac94$ is exactly the sum *without* the leading $1$ — the answer you get by assuming the whole series is one tidy arithmetico-geometric progression and starting the AP at the first printed term. Whenever the first difference of the numerators disagrees with the rest, the opening term stands alone.",
    "svg": null,
    "status": "published",
    "notes": ""

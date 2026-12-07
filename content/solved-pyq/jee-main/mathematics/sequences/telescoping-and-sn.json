@@ -24,16 +24,23 @@
    "name": "Split the term into a difference so the sum telescopes",
    "approach_note": "A product of consecutive integers in a denominator, or a quartic that factors into two quadratics, means the term is a difference of two similar pieces. Write it that way and almost everything cancels: only the first piece and the last survive, so the sum of ten terms costs no more than the sum of two.",
    "count": 2
+  },
+  {
+   "id": "telescoping-after-factorising-a-quartic-denominator",
+   "name": "Telescoping after factorising a quartic denominator",
+   "approach_note": "A denominator of the form $n^{4}+bn^{2}+1$ factors by completing a square and taking a difference of squares: $n^{4}-3n^{2}+1=(n^{2}+n-1)(n^{2}-n-1)$. Then notice the two factors differ by $2n$, which is twice the numerator — so the term is half a difference of reciprocals. The decisive check is that one factor at $n$ equals the other at $n+1$; that is what makes the sum telescope.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2024
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q22",
@@ -158,6 +165,39 @@
    },
    "answer_source": "official",
    "solution": "**Factor the denominator.** The $n$-th term is $\\dfrac{n}{1+4n^4}$, and $1+4n^4$ is the Sophie Germain identity:\n\n$$1+4n^4=\\big(2n^2-2n+1\\big)\\big(2n^2+2n+1\\big).$$\n\nNotice the two factors differ only in the sign of $2n$ — and that replacing $n$ by $n+1$ turns the *second* into the next term's *first*: $2(n+1)^2-2(n+1)+1=2n^2+2n+1$. That is exactly what makes it telescope.\n\n**Split into a difference.** Since the two factors differ by $4n$,\n\n$$\\frac{n}{(2n^2-2n+1)(2n^2+2n+1)}=\\frac14\\left[\\frac{1}{2n^2-2n+1}-\\frac{1}{2n^2+2n+1}\\right].$$\n\n**Sum ten terms.** Only the ends survive: at $n=1$ the first piece is $\\dfrac{1}{1}$, and at $n=10$ the second is $\\dfrac{1}{200+20+1}$:\n\n$$S=\\frac14\\left[1-\\frac{1}{221}\\right]=\\frac14\\cdot\\frac{220}{221}=\\frac{55}{221}.$$\n\n**Finish.** $221=13\\times17$ shares no factor with $55=5\\times11$, so the fraction is already in lowest terms:\n\n$$m+n=55+221=276.$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q05",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.sequences",
+   "chapter_name": "Sequences & Series",
+   "subtopic": "mat.sequences.telescoping-and-sn",
+   "pattern_id": "telescoping-after-factorising-a-quartic-denominator",
+   "format": "single",
+   "question": "The sum of the series $\\dfrac{1}{1-3\\cdot1^{2}+1^{4}}+\\dfrac{2}{1-3\\cdot2^{2}+2^{4}}+\\dfrac{3}{1-3\\cdot3^{2}+3^{4}}+\\ldots$ up to 10-terms is",
+   "options": [
+    "$\\dfrac{45}{109}$",
+    "$\\dfrac{55}{109}$",
+    "$-\\dfrac{55}{109}$",
+    "$-\\dfrac{45}{109}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$-\\dfrac{55}{109}$"
+   },
+   "answer_source": "official",
+   "solution": "**Write the general term.**\n\n$$T_{n}=\\frac{n}{n^{4}-3n^{2}+1}.$$\n\n**Factorise the denominator.** Add and subtract a square so that a difference of squares appears:\n\n$$n^{4}-3n^{2}+1=\\left(n^{4}-2n^{2}+1\\right)-n^{2}=\\left(n^{2}-1\\right)^{2}-n^{2}=\\left(n^{2}+n-1\\right)\\left(n^{2}-n-1\\right).$$\n\n**Spot why this helps.** The two factors differ by exactly $2n$:\n\n$$\\left(n^{2}+n-1\\right)-\\left(n^{2}-n-1\\right)=2n,$$\n\nand $2n$ is twice the numerator. So splitting the fraction gives\n\n$$T_{n}=\\frac{1}{2}\\left[\\frac{1}{n^{2}-n-1}-\\frac{1}{n^{2}+n-1}\\right].$$\n\n**The telescoping check.** Put $f(n)=n^{2}-n-1$. Then\n\n$$f(n+1)=(n+1)^{2}-(n+1)-1=n^{2}+n-1,$$\n\nwhich is precisely the second denominator. So $T_{n}=\\tfrac12\\left[\\dfrac{1}{f(n)}-\\dfrac{1}{f(n+1)}\\right]$ and consecutive terms cancel.\n\n**Sum the ten terms.** Everything collapses to the first and last:\n\n$$\\sum_{n=1}^{10}T_{n}=\\frac12\\left[\\frac{1}{f(1)}-\\frac{1}{f(11)}\\right].$$\n\nWith $f(1)=1-1-1=-1$ and $f(11)=121-11-1=109$,\n\n$$\\sum_{n=1}^{10}T_{n}=\\frac12\\left[-1-\\frac{1}{109}\\right]=\\frac12\\cdot\\left(-\\frac{110}{109}\\right)=-\\frac{55}{109}.$$\n\n**Answer: $-\\dfrac{55}{109}$, option (3).**\n\n**The sign is the whole point.** The very first denominator is $1-3+1=-1$, so the first term is $-1$ — a large negative number that the rest of the (positive, rapidly shrinking) series never cancels. A quick numerical check: $T_{1}=-1$, $T_{2}=\\tfrac{2}{16-12+1}=\\tfrac25=0.4$, $T_{3}=\\tfrac{3}{81-27+1}=\\tfrac{3}{55}\\approx0.055$, $T_{4}=\\tfrac{4}{256-48+1}\\approx0.019$, and the tail is tiny; the running total is about $-0.505$, matching $-55/109\\approx-0.5046$.\n\n**Where $109$ comes from.** It is $f(11)$ — the \"$n+1$\" value one past the last term. Options (1) and (4) use $45$, which is what you get by mis-telescoping to $f(10)=89$ or by dropping the factor $\\tfrac12$ somewhere; neither survives the numerical check above.",
    "svg": null,
    "status": "published",
    "notes": ""

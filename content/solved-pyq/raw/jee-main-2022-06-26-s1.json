@@ -908,11 +908,11 @@
    "unit": "Algebra",
    "chapter": "mat.sequences",
    "chapter_name": "Sequences & Series",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.sequences.sum-of-a-series",
+   "pattern_id": "double-sum-of-min-and-max",
    "format": "numerical",
-   "question": "",
+   "question": "Let $A=\\displaystyle\\sum_{i=1}^{10}\\sum_{j=1}^{10}\\min\\{i,j\\}$ and $B=\\displaystyle\\sum_{i=1}^{10}\\sum_{j=1}^{10}\\max\\{i,j\\}$. Then $A+B$ is equal to ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -920,10 +920,10 @@
     "text": "1100"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Do not compute $A$ and $B$ separately.** Only their sum is wanted, and the two double sums run over exactly the same $100$ pairs $(i,j)$. So add them term by term:\n\n$$A+B=\\sum_{i=1}^{10}\\sum_{j=1}^{10}\\Big(\\min\\{i,j\\}+\\max\\{i,j\\}\\Big).$$\n\n**The identity that collapses it.** For any two numbers, the smaller plus the larger is the total:\n\n$$\\min\\{i,j\\}+\\max\\{i,j\\}=i+j.$$\n\nThis holds on the diagonal too, where $i=j$ and both min and max equal $i$, giving $2i=i+j$. No case split is needed.\n\n**So the problem becomes a standard double sum.**\n\n$$A+B=\\sum_{i=1}^{10}\\sum_{j=1}^{10}(i+j)=\\sum_{i=1}^{10}\\sum_{j=1}^{10}i\\ +\\ \\sum_{i=1}^{10}\\sum_{j=1}^{10}j.$$\n\nIn the first piece $i$ is constant as $j$ runs, so the inner sum is $10i$; in the second, the inner sum is $\\sum_{j=1}^{10}j=55$ regardless of $i$. Hence\n\n$$A+B=10\\sum_{i=1}^{10}i\\ +\\ 10\\times55=10(55)+10(55)=550+550=1100.$$\n\n**Answer: 1100**\n\n**A one-line version.** By symmetry the two pieces are equal, so $A+B=2\\times10\\times\\big(1+2+\\cdots+10\\big)=2\\cdot10\\cdot55=1100$. More generally, for an $n\\times n$ grid, $A+B=n^{2}(n+1)$.\n\n**Worth knowing, for when they are asked separately.** $B-A=\\sum\\sum|i-j|$, and $A$ itself equals $\\sum_{k=1}^{n}k(2(n-k)+1)$ — but notice how much longer that route is. Here $A=385$ and $B=715$, which do indeed add to $1100$; computing either one alone costs several times the work of the identity above.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-main-2022-06-26-s1-q30",

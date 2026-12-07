@@ -2166,6 +2166,21 @@
    "id": "finite-gp-sum",
    "name": "Pin down a and r, then take the n-term sum",
    "approach_note": "The first term and ratio are given indirectly, often through a condition on something else entirely. Extract them, then apply a(1-r^n)/(1-r). When the answer is a fraction in lowest terms, the numerator usually carries a 2^n - 1 shape, which is the sign you have it right."
+  },
+  {
+   "id": "gp-from-a-sum-and-a-product-of-terms",
+   "name": "GP from a sum of two terms and a product of two others",
+   "approach_note": "In a GP, any two terms whose indices add to the same total have the same product: $t_{p}t_{q}=t_{r}t_{s}$ whenever $p+q=r+s$. So a given product of one pair hands you the product of the pair whose sum is given — and sum plus product make those two terms the roots of a quadratic. Solve it, let \"increasing\" pick which root is which, and read off $r$."
+  },
+  {
+   "id": "infinite-arithmetico-geometric-series",
+   "name": "Infinite arithmetico-geometric series",
+   "approach_note": "Check the numerators for an AP and the denominators for a GP, but check the **first** term separately — these questions often bolt a stray leading term onto an otherwise regular pattern. Then use the two standard sums $\\sum_{n\\ge1}x^{n}=\\frac{x}{1-x}$ and $\\sum_{n\\ge1}nx^{n}=\\frac{x}{(1-x)^{2}}$ rather than the shift-and-subtract ritual; it is faster and harder to misalign."
+  },
+  {
+   "id": "splitting-a-p-series-into-odd-and-even-parts",
+   "name": "Splitting a p-series into its odd and even parts",
+   "approach_note": "The even part factors out completely: $\\sum(2n)^{-p}=2^{-p}\\sum n^{-p}$. So the even part is a fixed fraction $2^{-p}$ of the whole and the odd part is the remaining $1-2^{-p}$, giving a **ratio that is a plain rational number** — the $\\pi^{4}/90$ never needs to be used at all. Spotting that saves the entire computation."
   }
  ],
  "mat.sequences.sum-of-a-series": [
@@ -2173,6 +2188,11 @@
    "id": "general-term-then-standard-sums",
    "name": "Write the n-th term, then use the standard sums",
    "approach_note": "Do not add the terms one by one. Find the n-th term in closed form, expand it into powers of n, and finish with the three results for the sum of n, n squared and n cubed. Alternating signs are handled by splitting into odd and even parts rather than by fighting the sign."
+  },
+  {
+   "id": "double-sum-of-min-and-max",
+   "name": "Double sums of min and max, added together",
+   "approach_note": "Never evaluate $\\sum\\sum\\min$ and $\\sum\\sum\\max$ separately when only their **sum** is wanted. For every pair, $\\min\\{i,j\\}+\\max\\{i,j\\}=i+j$ exactly — including the diagonal $i=j$ — so adding the two double sums term by term collapses the whole thing to $\\sum\\sum(i+j)$, which separates into standard sums."
   }
  ],
  "mat.sequences.telescoping-and-sn": [
@@ -2185,6 +2205,11 @@
    "id": "split-into-a-difference",
    "name": "Split the term into a difference so the sum telescopes",
    "approach_note": "A product of consecutive integers in a denominator, or a quartic that factors into two quadratics, means the term is a difference of two similar pieces. Write it that way and almost everything cancels: only the first piece and the last survive, so the sum of ten terms costs no more than the sum of two."
+  },
+  {
+   "id": "telescoping-after-factorising-a-quartic-denominator",
+   "name": "Telescoping after factorising a quartic denominator",
+   "approach_note": "A denominator of the form $n^{4}+bn^{2}+1$ factors by completing a square and taking a difference of squares: $n^{4}-3n^{2}+1=(n^{2}+n-1)(n^{2}-n-1)$. Then notice the two factors differ by $2n$, which is twice the numerator — so the term is half a difference of reciprocals. The decisive check is that one factor at $n$ equals the other at $n+1$; that is what makes the sum telescope."
   }
  ],
  "mat.sets-relations-functions.domain-and-range": [
