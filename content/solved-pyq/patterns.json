@@ -2114,6 +2114,13 @@
    "approach_note": "$\\left(\\text{base}\\right)^{\\text{large}}$ is only an indeterminate form when the base tends to **1**. If the base tends to a number less than 1 the limit is simply $0$, and if it is greater than 1 the limit is $\\infty$ — no logarithm needed. Evaluate the base first; $\\left(\\frac{1+x}{2+x}\\right)^{1/x} \\to \\left(\\frac12\\right)^{\\infty} = 0$ is the standard trap."
   }
  ],
+ "mat.logic.connectives-and-tautologies": [
+  {
+   "id": "fixing-unknown-connectives-from-a-tautology",
+   "name": "Fixing unknown connectives from a tautology condition",
+   "approach_note": "There are only four ways to fill two unknown connectives from $\\{\\wedge, \\vee\\}$, so test all four. To kill a candidate it is enough to find one assignment making the implication false — try the row where the antecedent is true and some letter is false."
+  }
+ ],
  "mat.matrices.adjugate-and-inverse": [
   {
    "id": "adjugate-towers",

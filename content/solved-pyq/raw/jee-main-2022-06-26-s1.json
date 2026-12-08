@@ -667,22 +667,27 @@
    "unit": "Algebra",
    "chapter": "mat.logic",
    "chapter_name": "Mathematical Logic / Reasoning",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.logic.connectives-and-tautologies",
+   "pattern_id": "fixing-unknown-connectives-from-a-tautology",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Let $\\Delta, \\nabla \\in \\{\\wedge, \\vee\\}$ be such that $p \\nabla q \\Rightarrow ((p \\Delta q)\\, \\nabla\\, r)$ is a tautology. Then $(p \\nabla q)\\, \\Delta\\, r$ is logically equivalent to:",
+   "options": [
+    "$(p \\Delta r) \\vee q$",
+    "$(p \\Delta r) \\wedge q$",
+    "$(p \\wedge r) \\Delta q$",
+    "$(p \\nabla r) \\wedge q$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$(p \\Delta r) \\vee q$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Only four cases to try.** Each of $\\Delta$ and $\\nabla$ is $\\wedge$ or $\\vee$.\n\n**$\\nabla = \\wedge$ (either $\\Delta$).** Take $p = q = T$, $r = F$. The antecedent $p \\wedge q$ is true. The consequent is $(p \\Delta q) \\wedge r$, which is false because $r$ is false. So the implication is false — not a tautology, whichever $\\Delta$ is.\n\n**$\\nabla = \\vee$, $\\Delta = \\wedge$.** Take $p = T$, $q = F$, $r = F$. The antecedent $p \\vee q$ is true; the consequent is $(p \\wedge q) \\vee r = F \\vee F = F$. Again not a tautology.\n\n**$\\nabla = \\vee$, $\\Delta = \\vee$.** The statement reads\n\n$$(p \\vee q) \\Rightarrow ((p \\vee q) \\vee r).$$\n\nWhenever the antecedent is true, $p \\vee q$ is true and so is the whole disjunction on the right. The implication never fails. **This is the tautology**, so $\\Delta = \\nabla = \\vee$.\n\n**Evaluate the expression asked about.**\n\n$$(p \\nabla q)\\, \\Delta\\, r = (p \\vee q) \\vee r = p \\vee q \\vee r.$$\n\n**Match it against the options**, replacing $\\Delta$ and $\\nabla$ by $\\vee$ throughout:\n\n- $(p \\Delta r) \\vee q = (p \\vee r) \\vee q = p \\vee q \\vee r$ — **same**, by associativity and commutativity.\n- $(p \\Delta r) \\wedge q = (p \\vee r) \\wedge q$ — fails at $p = T$, $q = F$.\n- $(p \\wedge r) \\Delta q = (p \\wedge r) \\vee q$ — fails at $p = T$, $q = r = F$.\n- $(p \\nabla r) \\wedge q = (p \\vee r) \\wedge q$ — the same as the second.\n\n**The answer is $(p \\Delta r) \\vee q$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Once both connectives turn out to be $\\vee$, the whole question collapses to the associativity of disjunction — the three-letter disjunction can be bracketed and ordered any way at all. The work is entirely in the first half, ruling out the three other fillings."
   },
   {
    "id": "jee-main-2022-06-26-s1-q21",
