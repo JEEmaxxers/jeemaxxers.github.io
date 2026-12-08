@@ -1719,11 +1719,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.states-of-matter",
    "chapter_name": "States of Matter: Gases & Liquids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.states-of-matter.real-gases-and-compressibility",
+   "pattern_id": "differentiating-z-from-an-equation-of-state",
    "format": "numerical",
-   "question": "",
+   "question": "A certain gas obeys $P(V_m - b) = RT$. The value of $\\left(\\dfrac{\\partial Z}{\\partial P}\\right)_T$ is $\\dfrac{xb}{RT}$. The value of $x$ is _____ . (Integer answer) ($Z$: compressibility factor)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1731,10 +1731,10 @@
     "text": "1"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Get $V_m$ on its own.**\n\n$$P(V_m - b) = RT \\quad\\Longrightarrow\\quad V_m = \\frac{RT}{P} + b.$$\n\nThis is the ideal gas with the molecules' own volume $b$ added on — no attraction term, so the correction can only push $V_m$ up.\n\n**Build the compressibility factor.**\n\n$$Z = \\frac{PV_m}{RT} = \\frac{P}{RT}\\left(\\frac{RT}{P} + b\\right) = 1 + \\frac{Pb}{RT}.$$\n\n**Differentiate at constant $T$.** $Z$ is linear in $P$, so the derivative is its slope:\n\n$$\\left(\\frac{\\partial Z}{\\partial P}\\right)_T = \\frac{b}{RT}.$$\n\n**Compare with the given form.**\n\n$$\\frac{b}{RT} = \\frac{xb}{RT} \\quad\\Longrightarrow\\quad x = 1.$$\n\n**The answer is $x = 1$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Because $Z = 1 + Pb/RT$ exceeds 1 at every pressure, such a gas is *less* compressible than an ideal one at all pressures — the behaviour real gases show at high pressure, where repulsion dominates. A van der Waals gas, which also carries the $-a/V_m^2$ term, instead dips below 1 at moderate pressures."
   },
   {
    "id": "jee-main-2021-02-26-s1-q53",

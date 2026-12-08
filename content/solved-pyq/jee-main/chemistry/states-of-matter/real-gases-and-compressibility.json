@@ -1,0 +1,60 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.states-of-matter",
+ "chapterSlug": "states-of-matter",
+ "chapterFullSlug": "che-states-of-matter",
+ "chapterName": "States of Matter: Gases & Liquids",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.states-of-matter.real-gases-and-compressibility",
+ "subtopicSlug": "real-gases-and-compressibility",
+ "subtopicName": "Real gases and the compressibility factor",
+ "patterns": [
+  {
+   "id": "differentiating-z-from-an-equation-of-state",
+   "name": "Differentiating Z from a given equation of state",
+   "approach_note": "Rearrange the equation of state for $V_m$ first, then build $Z = PV_m/RT$; if $Z$ comes out linear in $P$ the derivative is just its slope, with no calculus needed beyond reading it off.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q52",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.states-of-matter",
+   "chapter_name": "States of Matter: Gases & Liquids",
+   "subtopic": "che.states-of-matter.real-gases-and-compressibility",
+   "pattern_id": "differentiating-z-from-an-equation-of-state",
+   "format": "numerical",
+   "question": "A certain gas obeys $P(V_m - b) = RT$. The value of $\\left(\\dfrac{\\partial Z}{\\partial P}\\right)_T$ is $\\dfrac{xb}{RT}$. The value of $x$ is _____ . (Integer answer) ($Z$: compressibility factor)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "answer_source": "official",
+   "solution": "**Get $V_m$ on its own.**\n\n$$P(V_m - b) = RT \\quad\\Longrightarrow\\quad V_m = \\frac{RT}{P} + b.$$\n\nThis is the ideal gas with the molecules' own volume $b$ added on — no attraction term, so the correction can only push $V_m$ up.\n\n**Build the compressibility factor.**\n\n$$Z = \\frac{PV_m}{RT} = \\frac{P}{RT}\\left(\\frac{RT}{P} + b\\right) = 1 + \\frac{Pb}{RT}.$$\n\n**Differentiate at constant $T$.** $Z$ is linear in $P$, so the derivative is its slope:\n\n$$\\left(\\frac{\\partial Z}{\\partial P}\\right)_T = \\frac{b}{RT}.$$\n\n**Compare with the given form.**\n\n$$\\frac{b}{RT} = \\frac{xb}{RT} \\quad\\Longrightarrow\\quad x = 1.$$\n\n**The answer is $x = 1$.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Because $Z = 1 + Pb/RT$ exceeds 1 at every pressure, such a gas is *less* compressible than an ideal one at all pressures — the behaviour real gases show at high pressure, where repulsion dominates. A van der Waals gas, which also carries the $-a/V_m^2$ term, instead dips below 1 at moderate pressures."
+  }
+ ]
+}

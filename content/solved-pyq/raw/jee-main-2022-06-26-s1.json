@@ -1986,22 +1986,27 @@
    "unit": "Physical Chemistry",
    "chapter": "che.states-of-matter",
    "chapter_name": "States of Matter: Gases & Liquids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.states-of-matter.ideal-gas-calculations",
+   "pattern_id": "molar-mass-from-a-weighed-vessel",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "An evacuated glass vessel weighs 40.0 g when empty, 135.0 g when filled with a liquid of density 0.95 g mL$^{-1}$ and 40.5 g when filled with an ideal gas at 0.82 atm at 250 K. The molar mass of the gas in g mol$^{-1}$ is:\n\n(Given: $R = 0.082$ L atm K$^{-1}$ mol$^{-1}$)",
+   "options": [
+    "35",
+    "50",
+    "75",
+    "125"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "125"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The volume, from the liquid.** The liquid alone weighs\n\n$$135.0 - 40.0 = 95.0\\ \\text{g},$$\n\nso the vessel holds\n\n$$V = \\frac{95.0}{0.95} = 100\\ \\text{mL} = 0.1\\ \\text{L}.$$\n\nThe liquid is in the question only to measure the vessel — its identity never matters.\n\n**The mass of gas.**\n\n$$m = 40.5 - 40.0 = 0.5\\ \\text{g}.$$\n\n**Moles, from the gas law.**\n\n$$n = \\frac{PV}{RT} = \\frac{0.82 \\times 0.1}{0.082 \\times 250} = \\frac{0.082}{20.5} = 4.0 \\times 10^{-3}\\ \\text{mol}.$$\n\n**Molar mass.**\n\n$$M = \\frac{m}{n} = \\frac{0.5}{4.0\\times10^{-3}} = 125\\ \\text{g mol}^{-1}.$$\n\n**The answer is 125.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The vessel must be weighed empty *and evacuated*, otherwise the air left inside would be counted as part of the gas. Half a gram of gas in 100 mL is a heavy vapour — 125 g mol$^{-1}$ is in the range of something like a chlorinated hydrocarbon rather than a permanent gas."
   },
   {
    "id": "jee-main-2022-06-26-s1-q63",
