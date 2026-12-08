@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.hydrogen",
+ "chapterSlug": "hydrogen",
+ "chapterFullSlug": "che-hydrogen",
+ "chapterName": "Hydrogen",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.hydrogen.hydrogen-peroxide",
+ "subtopicSlug": "hydrogen-peroxide",
+ "subtopicName": "Hydrogen peroxide",
+ "patterns": [
+  {
+   "id": "structure-of-hydrogen-peroxide-from-a-preparation",
+   "name": "Structure of hydrogen peroxide identified from its preparation",
+   "approach_note": "Identify the product first — electrolysis of hydrogensulphate followed by hydrolysis is the industrial route to $\\mathrm{H_2O_2}$ — then recall that its open-book structure has two dihedral angles to keep apart: about 111.5° in the gas and 90.2° in the solid.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q68",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 68,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.hydrogen",
+   "chapter_name": "Hydrogen",
+   "subtopic": "che.hydrogen.hydrogen-peroxide",
+   "pattern_id": "structure-of-hydrogen-peroxide-from-a-preparation",
+   "format": "single",
+   "question": "Consider the following reaction:\n\n$$2\\mathrm{HSO_4^-}\\,(aq) \\ \\xrightarrow[\\ \\text{(2) Hydrolysis}\\ ]{\\ \\text{(1) Electrolysis}\\ } \\ 2\\mathrm{HSO_4^-} + 2\\mathrm{H^+} + \\mathbf{A}$$\n\nThe dihedral angle in product **A** in its solid phase at 110 K is:",
+   "options": [
+    "104°",
+    "111.5°",
+    "90.2°",
+    "111.0°"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "90.2°"
+   },
+   "answer_source": "official",
+   "solution": "**Identify A.** This is the industrial (Weldon–Walker type) route to hydrogen peroxide. Anodic oxidation of hydrogensulphate couples two ions into the peroxodisulphate ion:\n\n$$2\\mathrm{HSO_4^-} \\ \\xrightarrow{\\ -2e^-\\ } \\ \\mathrm{S_2O_8^{2-}} + 2\\mathrm{H^+},$$\n\nand hydrolysis then cleaves the O–O-bearing chain, regenerating the hydrogensulphate and releasing the peroxide:\n\n$$\\mathrm{S_2O_8^{2-}} + 2\\mathrm{H_2O} \\ \\to \\ 2\\mathrm{HSO_4^-} + \\mathrm{H_2O_2}.$$\n\nThe hydrogensulphate reappearing on the right of the given equation is the clue — it is a carrier, not a reagent consumed. So $\\mathbf{A} = \\mathrm{H_2O_2}$.\n\n**Its shape.** Hydrogen peroxide is not planar. The two O–H bonds lie in different planes, hinged about the O–O bond — the \"open book\" structure — and the angle between those two planes is the dihedral angle.\n\n**The two values to keep apart.**\n\n- Gas phase: dihedral angle $111.5°$, O–O–H angle $94.8°$.\n- Solid phase at 110 K: dihedral angle $90.2°$, O–O–H angle $101.9°$.\n\nHydrogen bonding in the crystal pulls the book more nearly closed, to a right angle.\n\nThe question asks for the solid at 110 K.\n\n**The answer is 90.2°.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Option 2 (111.5°) is the gas-phase value and is the one most often memorised, so the phrase \"in its solid phase at 110 K\" is the whole question. 104° is the bond angle in water, put there to catch a confusion of a different kind."
+  }
+ ]
+}

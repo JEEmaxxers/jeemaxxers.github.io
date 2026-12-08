@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.hydrogen",
+ "chapterSlug": "hydrogen",
+ "chapterFullSlug": "che-hydrogen",
+ "chapterName": "Hydrogen",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.hydrogen.heavy-water",
+ "subtopicSlug": "heavy-water",
+ "subtopicName": "Heavy water",
+ "patterns": [
+  {
+   "id": "statements-about-heavy-water",
+   "name": "Statements about heavy water",
+   "approach_note": "Every physical constant of $\\mathrm{D_2O}$ is larger than water's — boiling point, melting point, density, viscosity — because the heavier deuterium strengthens the hydrogen bonding. A statement that puts $\\mathrm{H_2O}$ above $\\mathrm{D_2O}$ in one of these is the false one.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q35",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 35,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.hydrogen",
+   "chapter_name": "Hydrogen",
+   "subtopic": "che.hydrogen.heavy-water",
+   "pattern_id": "statements-about-heavy-water",
+   "format": "single",
+   "question": "Statements about heavy water are given below.\n\nA. Heavy water is used in exchange reactions for the study of reaction mechanisms.\nB. Heavy water is prepared by exhaustive electrolysis of water.\nC. Heavy water has higher boiling point than ordinary water.\nD. Viscosity of $\\mathrm{H_2O}$ is greater than $\\mathrm{D_2O}$.\n\nChoose the most appropriate answer from the options given below:",
+   "options": [
+    "A and B only",
+    "A and C only",
+    "A and D only",
+    "A, B and C only"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "A, B and C only"
+   },
+   "answer_source": "official",
+   "solution": "**A — correct.** Labelling a compound by exchanging H for D and following where the deuterium goes is a standard mechanistic tool; the kinetic isotope effect also tells us whether an O–H or C–H bond is broken in the rate-determining step.\n\n**B — correct.** $\\mathrm{D_2O}$ is made by prolonged electrolysis of ordinary water. $\\mathrm{H_2O}$ is electrolysed slightly faster than $\\mathrm{D_2O}$, so the residue becomes progressively richer in heavy water; carrying the electrolysis far enough — \"exhaustive\" — leaves nearly pure $\\mathrm{D_2O}$.\n\n**C — correct.** The heavier deuterium makes the hydrogen bonds in $\\mathrm{D_2O}$ a little stronger, so more energy is needed to boil it:\n\n$$\\text{b.p. } \\mathrm{D_2O} = 101.4\\ \\text{°C} \\ > \\ 100.0\\ \\text{°C} = \\text{b.p. } \\mathrm{H_2O}.$$\n\nIts melting point (3.8 °C) and density (1.106 g cm$^{-3}$) are higher too.\n\n**D — incorrect.** The same stronger hydrogen bonding makes heavy water the *more* viscous liquid:\n\n$$\\eta(\\mathrm{D_2O}) = 1.107\\ \\text{cP} \\ > \\ 0.890\\ \\text{cP} = \\eta(\\mathrm{H_2O}) \\ \\text{at } 25\\ \\text{°C}.$$\n\nThe statement has the inequality the wrong way round.\n\n**So A, B and C are correct.**\n\n**The answer is A, B and C only.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The single rule that settles C and D together: every one of $\\mathrm{D_2O}$'s bulk physical constants — melting point, boiling point, density, viscosity, surface tension — exceeds water's. The only properties where $\\mathrm{D_2O}$ comes out lower are its reaction rates, which is the isotope effect that statement A puts to use."
+  }
+ ]
+}
