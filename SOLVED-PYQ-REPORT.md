@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **323** |
+| **Published so far** | **324** |
 | Held (not published) | 20 |
-| Not yet transcribed | 2 |
+| Not yet transcribed | 1 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 106 | 106 | 111 | 323 |
+| Published questions | 107 | 106 | 111 | 324 |
 | Subtopics used | 67 | 69 | 61 | 197 |
-| Patterns used | 101 | 99 | 100 | 300 |
+| Patterns used | 102 | 99 | 100 | 301 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-992 published, 26 held, 2 still to transcribe, of 1020 questions in the two
+993 published, 26 held, 1 still to transcribe, of 1020 questions in the two
 batches. Built site: 681 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -228,6 +228,7 @@ batches. Built site: 681 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Statistics | 1 | 1 | 1 |
 | Mathematics | Mathematical Reasoning | 1 | 1 | 1 |
 | Physics | Work, Energy & Power | 1 | 1 | 1 |
+| Physics | Experimental Skills | 1 | 1 | 1 |
 
 ---
 

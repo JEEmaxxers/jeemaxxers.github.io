@@ -30,15 +30,23 @@
    "name": "Sign and size of a vernier zero error",
    "approach_note": "The size is the coinciding division number times the least count. For the sign, ask which way the vernier zero has moved: to the right of the main-scale zero means the instrument already reads high, i.e. a positive error.",
    "count": 1
+  },
+  {
+   "id": "vernier-constant-from-the-two-scale-divisions",
+   "name": "Vernier constant from the two scale divisions",
+   "approach_note": "Find one main scale division from how the centimetre is split, then read the coincidence statement as $n\\,\\mathrm{VSD} = (n-1)\\,\\mathrm{MSD}$. The vernier constant is $1\\,\\mathrm{MSD} - 1\\,\\mathrm{VSD} = \\mathrm{MSD}/n$.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
-  "single"
+  "single",
+  "numerical"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q32",
@@ -138,6 +146,34 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q57",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 57,
+   "subject": "phy",
+   "unit": "Modern Physics",
+   "chapter": "phy.experimental",
+   "chapter_name": "Experimental Skills & Measuring Instruments",
+   "subtopic": "phy.experimental.screw-gauge-and-vernier",
+   "pattern_id": "vernier-constant-from-the-two-scale-divisions",
+   "format": "numerical",
+   "question": "In a vernier callipers, each cm on the main scale is divided into 20 equal parts. If tenth vernier scale division coincides with nineth main scale division. Then the value of vernier constant will be _____ $\\times 10^{-2}$ mm.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "answer_source": "official",
+   "solution": "**One main scale division.** A centimetre is cut into 20 equal parts, so\n\n$$1\\ \\mathrm{MSD} = \\frac{1\\ \\text{cm}}{20} = 0.05\\ \\text{cm} = 0.5\\ \\text{mm}.$$\n\n**One vernier scale division.** The tenth vernier division falls on the ninth main scale division, which means the first ten vernier divisions span nine main ones:\n\n$$10\\ \\mathrm{VSD} = 9\\ \\mathrm{MSD} \\quad\\Longrightarrow\\quad 1\\ \\mathrm{VSD} = 0.9\\ \\mathrm{MSD} = 0.45\\ \\text{mm}.$$\n\n**The vernier constant.** This is the least count, the difference between the two divisions:\n\n$$\\text{V.C.} = 1\\ \\mathrm{MSD} - 1\\ \\mathrm{VSD} = 0.5 - 0.45 = 0.05\\ \\text{mm}.$$\n\n**In the form asked for.**\n\n$$0.05\\ \\text{mm} = 5 \\times 10^{-2}\\ \\text{mm}.$$\n\n**The answer is 5.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The same thing in one step: with $n\\,\\mathrm{VSD} = (n-1)\\,\\mathrm{MSD}$ the least count is $\\mathrm{MSD}/n$, here $0.5/10 = 0.05$ mm. Making the vernier finer therefore means adding divisions, not shrinking the main scale — ten divisions buy a factor of ten."
   }
  ]
 }
