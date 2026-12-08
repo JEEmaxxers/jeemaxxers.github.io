@@ -2321,22 +2321,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.environmental",
    "chapter_name": "Environmental & Green Chemistry, Nanochemistry",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.environmental.atmospheric-pollution",
+   "pattern_id": "chemistry-on-polar-stratospheric-clouds",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Polar stratospheric clouds facilitate the formation of:",
+   "options": [
+    "$\\mathrm{ClONO_2}$",
+    "$\\mathrm{HOCl}$",
+    "$\\mathrm{ClO}$",
+    "$\\mathrm{CH_4}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\mathrm{HOCl}$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the clouds are.** Through the Antarctic winter the stratosphere falls below about $-80$ °C and ice clouds form. They play no chemical part themselves — they supply a **surface** on which reactions that are hopeless in the gas phase can take place.\n\n**The reservoir species.** Chlorine from CFCs is normally locked up in forms that do not attack ozone, chiefly chlorine nitrate, $\\mathrm{ClONO_2}$, and hydrogen chloride. Note that chlorine nitrate is the *starting* material here, which is why option 1 cannot be what the clouds help form.\n\n**What happens on the ice.**\n\n$$\\mathrm{ClONO_2} + \\mathrm{H_2O} \\ \\xrightarrow{\\ \\text{ice surface}\\ } \\ \\mathrm{HOCl} + \\mathrm{HNO_3}$$\n$$\\mathrm{ClONO_2} + \\mathrm{HCl} \\ \\xrightarrow{\\ \\text{ice surface}\\ } \\ \\mathrm{Cl_2} + \\mathrm{HNO_3}$$\n\nThe hydrolysis of chlorine nitrate to hypochlorous acid is the step NCERT singles out.\n\n**Why it matters.** $\\mathrm{HOCl}$ and $\\mathrm{Cl_2}$ are stable in the dark polar winter but break up as soon as the sun returns in spring:\n\n$$\\mathrm{HOCl} \\ \\xrightarrow{\\ h\\nu\\ } \\ \\mathrm{OH} + \\mathrm{Cl^{\\bullet}},$$\n\nreleasing a flood of chlorine atoms at once — which is why the ozone hole opens abruptly each September rather than gradually.\n\n**The answer is $\\mathrm{HOCl}$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "$\\mathrm{ClO}$ (option 3) is real and is the key intermediate in the destruction cycle $\\mathrm{Cl^{\\bullet}} + \\mathrm{O_3} \\to \\mathrm{ClO} + \\mathrm{O_2}$, but it is made later, by the chlorine atoms, not on the cloud surface. The clouds also strip nitrogen oxides out as $\\mathrm{HNO_3}$, which removes the very species that would otherwise mop the chlorine back up."
   },
   {
    "id": "jee-main-2022-06-26-s1-q73",

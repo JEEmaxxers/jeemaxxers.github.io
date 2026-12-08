@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **312** |
+| **Published so far** | **314** |
 | Held (not published) | 19 |
-| Not yet transcribed | 14 |
+| Not yet transcribed | 12 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 105 | 98 | 109 | 312 |
-| Subtopics used | 67 | 63 | 60 | 190 |
-| Patterns used | 100 | 92 | 99 | 291 |
+| Published questions | 105 | 100 | 109 | 314 |
+| Subtopics used | 67 | 64 | 60 | 191 |
+| Patterns used | 100 | 94 | 99 | 293 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-981 published, 25 held, 14 still to transcribe, of 1020 questions in the two
-batches. Built site: 669 pages. `node scripts/audit.mjs --dist` passes.
+983 published, 25 held, 12 still to transcribe, of 1020 questions in the two
+batches. Built site: 671 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -221,6 +221,7 @@ batches. Built site: 669 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | General Principles of Metallurgy | 2 | 2 | 2 |
 | Chemistry | Hydrogen | 2 | 2 | 2 |
 | Chemistry | The s-Block Elements | 2 | 2 | 2 |
+| Chemistry | Environmental Chemistry | 2 | 1 | 2 |
 
 ---
 

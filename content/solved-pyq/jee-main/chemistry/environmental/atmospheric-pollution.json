@@ -1,0 +1,105 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.environmental",
+ "chapterSlug": "environmental",
+ "chapterFullSlug": "che-environmental",
+ "chapterName": "Environmental & Green Chemistry, Nanochemistry",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.environmental.atmospheric-pollution",
+ "subtopicSlug": "atmospheric-pollution",
+ "subtopicName": "Atmospheric pollution and the ozone layer",
+ "patterns": [
+  {
+   "id": "role-of-ozone-by-the-layer-it-sits-in",
+   "name": "The role of ozone depends on the layer it sits in",
+   "approach_note": "Ozone is protective only in the stratosphere. Down in the troposphere, where we breathe, the same molecule is a pollutant and a marker of photochemical smog — the question is always which layer is named.",
+   "count": 1
+  },
+  {
+   "id": "chemistry-on-polar-stratospheric-clouds",
+   "name": "Chemistry on polar stratospheric clouds",
+   "approach_note": "The ice particles are a surface, not a reagent: they let chlorine nitrate hydrolyse to HOCl (and react with HCl to give Cl₂). Both products photolyse in spring sunlight to give the chlorine atoms that destroy ozone.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q72",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 72,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.environmental",
+   "chapter_name": "Environmental & Green Chemistry, Nanochemistry",
+   "subtopic": "che.environmental.atmospheric-pollution",
+   "pattern_id": "chemistry-on-polar-stratospheric-clouds",
+   "format": "single",
+   "question": "Polar stratospheric clouds facilitate the formation of:",
+   "options": [
+    "$\\mathrm{ClONO_2}$",
+    "$\\mathrm{HOCl}$",
+    "$\\mathrm{ClO}$",
+    "$\\mathrm{CH_4}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\mathrm{HOCl}$"
+   },
+   "answer_source": "official",
+   "solution": "**What the clouds are.** Through the Antarctic winter the stratosphere falls below about $-80$ °C and ice clouds form. They play no chemical part themselves — they supply a **surface** on which reactions that are hopeless in the gas phase can take place.\n\n**The reservoir species.** Chlorine from CFCs is normally locked up in forms that do not attack ozone, chiefly chlorine nitrate, $\\mathrm{ClONO_2}$, and hydrogen chloride. Note that chlorine nitrate is the *starting* material here, which is why option 1 cannot be what the clouds help form.\n\n**What happens on the ice.**\n\n$$\\mathrm{ClONO_2} + \\mathrm{H_2O} \\ \\xrightarrow{\\ \\text{ice surface}\\ } \\ \\mathrm{HOCl} + \\mathrm{HNO_3}$$\n$$\\mathrm{ClONO_2} + \\mathrm{HCl} \\ \\xrightarrow{\\ \\text{ice surface}\\ } \\ \\mathrm{Cl_2} + \\mathrm{HNO_3}$$\n\nThe hydrolysis of chlorine nitrate to hypochlorous acid is the step NCERT singles out.\n\n**Why it matters.** $\\mathrm{HOCl}$ and $\\mathrm{Cl_2}$ are stable in the dark polar winter but break up as soon as the sun returns in spring:\n\n$$\\mathrm{HOCl} \\ \\xrightarrow{\\ h\\nu\\ } \\ \\mathrm{OH} + \\mathrm{Cl^{\\bullet}},$$\n\nreleasing a flood of chlorine atoms at once — which is why the ozone hole opens abruptly each September rather than gradually.\n\n**The answer is $\\mathrm{HOCl}$.**",
+   "svg": null,
+   "status": "published",
+   "notes": "$\\mathrm{ClO}$ (option 3) is real and is the key intermediate in the destruction cycle $\\mathrm{Cl^{\\bullet}} + \\mathrm{O_3} \\to \\mathrm{ClO} + \\mathrm{O_2}$, but it is made later, by the chlorine atoms, not on the cloud surface. The clouds also strip nitrogen oxides out as $\\mathrm{HNO_3}$, which removes the very species that would otherwise mop the chlorine back up."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q39",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 39,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.environmental",
+   "chapter_name": "Environmental & Green Chemistry, Nanochemistry",
+   "subtopic": "che.environmental.atmospheric-pollution",
+   "pattern_id": "role-of-ozone-by-the-layer-it-sits-in",
+   "format": "single",
+   "question": "The presence of ozone in troposphere:",
+   "options": [
+    "protects us from the UV radiation",
+    "protects us from the X-ray radiation",
+    "generates photochemical smog",
+    "protects us from greenhouse effect"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "generates photochemical smog"
+   },
+   "answer_source": "official",
+   "solution": "**Which layer is named.** The troposphere is the lowest 10 km or so of the atmosphere — the air we live in. The protective ozone layer is far above it, in the **stratosphere**. So options 1 and 2, which describe the stratospheric shield, are about the wrong layer.\n\n**How ozone gets into the troposphere.** It is not emitted directly. Sunlight acting on vehicle exhaust makes it:\n\n$$\\mathrm{NO_2} \\ \\xrightarrow{\\ h\\nu\\ } \\ \\mathrm{NO} + \\mathrm{O}, \\qquad \\mathrm{O} + \\mathrm{O_2} \\to \\mathrm{O_3}.$$\n\nThe ozone then goes on to oxidise unburnt hydrocarbons, giving formaldehyde, acrolein and peroxyacetyl nitrate (PAN) — the irritating brown haze of **photochemical smog**.\n\n**The other options.** Ozone does not stop X-rays (the upper atmosphere does that), and far from protecting against the greenhouse effect, tropospheric ozone is itself a greenhouse gas.\n\n**The answer is: generates photochemical smog.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The same molecule, two opposite reputations — \"good up high, bad nearby\". Stratospheric ozone absorbs UV-B that would otherwise reach the ground; tropospheric ozone damages lung tissue and crops, and is one of the components the air quality index actually measures."
+  }
+ ]
+}
