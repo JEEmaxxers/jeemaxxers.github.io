@@ -2597,22 +2597,27 @@
    "unit": "Organic Chemistry",
    "chapter": "che.everyday",
    "chapter_name": "Chemistry in Everyday Life",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.everyday.drugs-and-their-targets",
+   "pattern_id": "the-messenger-against-the-drug-that-blocks-it",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A chemical which stimulates the secretion of pepsin is:",
+   "options": [
+    "Anti histamine",
+    "Cimetidine",
+    "Histamine",
+    "Zantac"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Histamine"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Sort the list.** Three of the four are drugs that act *against* histamine, and one is histamine itself:\n\n- **Anti histamine** — by name, a histamine blocker; the $\\mathrm{H_1}$ type treats allergy.\n- **Cimetidine** — an $\\mathrm{H_2}$ blocker, used to cut stomach acid.\n- **Zantac** — the trade name of ranitidine, also an $\\mathrm{H_2}$ blocker.\n- **Histamine** — the natural messenger those three are designed to oppose.\n\n**What histamine does.** Released in the stomach lining, it binds $\\mathrm{H_2}$ receptors on the parietal cells and stimulates the secretion of hydrochloric acid and of pepsin. It is also the mediator of allergic inflammation, which is why blocking it at the other receptor type relieves hay fever.\n\n**Reading the question.** It asks which chemical *stimulates* the secretion — so it must be the messenger, not any of its antagonists. Cimetidine and ranitidine do the opposite: they were designed precisely to suppress this secretion in the treatment of ulcers.\n\n**The answer is Histamine.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The two $\\mathrm{H_2}$ blockers appear separately, once by generic name (cimetidine) and once by trade name (Zantac, i.e. ranitidine), which disguises how lopsided the list is — three antagonists against one agonist. Ordinary antihistamines act at $\\mathrm{H_1}$ and do not touch acid secretion at all, which is why the $\\mathrm{H_2}$ blockers had to be developed for ulcers."
   },
   {
    "id": "jee-main-2022-06-26-s1-q80",

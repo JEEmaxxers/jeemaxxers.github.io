@@ -30,20 +30,20 @@ is used anywhere, and no third-party solution was consulted.
 | Subtopics used | 77 | 72 | 68 | 217 |
 | Patterns used | 194 | 175 | 163 | 532 |
 
-### Batch 2 (in progress)
+### Batch 2 (complete)
 
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **324** |
+| **Published** | **325** |
 | Held (not published) | 20 |
-| Not yet transcribed | 1 |
+| Not yet transcribed | 0 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 107 | 106 | 111 | 324 |
-| Subtopics used | 67 | 69 | 61 | 197 |
-| Patterns used | 102 | 99 | 100 | 301 |
+| Published questions | 107 | 107 | 111 | 325 |
+| Subtopics used | 67 | 70 | 61 | 198 |
+| Patterns used | 102 | 100 | 100 | 302 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,9 +51,10 @@ adds.
 
 ### Combined
 
-993 published, 26 held, 1 still to transcribe, of 1020 questions in the two
-batches. Built site: 681 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
+994 published, 26 held, nothing left to transcribe, of 1020 questions in the two
+batches. Every JEE Main question in the archive has now been worked through.
+Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
+0 KaTeX render errors in `dist/`. All 26 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -229,6 +230,7 @@ batches. Built site: 681 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Mathematical Reasoning | 1 | 1 | 1 |
 | Physics | Work, Energy & Power | 1 | 1 | 1 |
 | Physics | Experimental Skills | 1 | 1 | 1 |
+| Chemistry | Chemistry in Everyday Life | 1 | 1 | 1 |
 
 ---
 
