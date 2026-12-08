@@ -1,0 +1,89 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.surface",
+ "chapterSlug": "surface",
+ "chapterFullSlug": "che-surface",
+ "chapterName": "Surface Chemistry, Adsorption & Colloids",
+ "unit": "Physical Chemistry",
+ "subtopic": "che.surface.adsorption",
+ "subtopicSlug": "adsorption",
+ "subtopicName": "Adsorption",
+ "patterns": [
+  {
+   "id": "volume-adsorbed-per-gram-of-adsorbent",
+   "name": "Volume of gas adsorbed per gram of adsorbent",
+   "approach_note": "Turn the adsorbed mass into moles, use $V = nRT/P$ for the volume it would occupy at the stated conditions, then divide by the mass of adsorbent. Match $R$ to the pressure unit — atm with 0.0821, bar with 0.083 — and check whether litres or millilitres are asked for.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2022,
+  2021
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q85",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 85,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.surface",
+   "chapter_name": "Surface Chemistry, Adsorption & Colloids",
+   "subtopic": "che.surface.adsorption",
+   "pattern_id": "volume-adsorbed-per-gram-of-adsorbent",
+   "format": "numerical",
+   "question": "2.0 g of $\\mathrm{H_2}$ gas is adsorbed on 2.5 g of platinum powder at 300 K and 1 bar pressure. The volume of the gas adsorbed per gram of the adsorbent is _____ mL.\n\n(Given: $R = 0.083$ L bar K$^{-1}$ mol$^{-1}$)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 9960,
+    "text": "9960"
+   },
+   "answer_source": "official",
+   "solution": "**Moles of hydrogen.** $\\mathrm{H_2}$ has molar mass 2 g mol$^{-1}$:\n\n$$n = \\frac{2.0}{2} = 1\\ \\text{mol}.$$\n\n**Volume at 300 K and 1 bar.** The pressure is in bar, so use $R = 0.083$ L bar K$^{-1}$ mol$^{-1}$:\n\n$$V = \\frac{nRT}{P} = \\frac{1 \\times 0.083 \\times 300}{1} = 24.9\\ \\text{L}.$$\n\n**Per gram of adsorbent.**\n\n$$\\frac{V}{m} = \\frac{24.9}{2.5} = 9.96\\ \\text{L g}^{-1}.$$\n\n**Convert to millilitres**, as the question asks:\n\n$$9.96\\ \\text{L} = 9960\\ \\text{mL}.$$\n\n**The answer is 9960 mL.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Two unit traps in one question: $R = 0.083$ goes with bar (0.0821 is for atm), and the answer is wanted in millilitres, so the litre figure 9.96 has to be multiplied by 1000. The molar volume here, 24.9 L, is the 300 K and 1 bar value — not 22.4 L, which belongs to 273 K and 1 atm."
+  },
+  {
+   "id": "jee-main-2021-02-26-s1-q58",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Physical Chemistry",
+   "chapter": "che.surface",
+   "chapter_name": "Surface Chemistry, Adsorption & Colloids",
+   "subtopic": "che.surface.adsorption",
+   "pattern_id": "volume-adsorbed-per-gram-of-adsorbent",
+   "format": "numerical",
+   "question": "3.12 g of oxygen is adsorbed on 1.2 g of platinum metal. The volume of oxygen adsorbed per gram of the adsorbent at 1 atm and 300 K in L is _____ .\n\n[$R = 0.0821$ L atm K$^{-1}$ mol$^{-1}$]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "answer_source": "official",
+   "solution": "**Moles of oxygen.** Oxygen is $\\mathrm{O_2}$, molar mass 32 g mol$^{-1}$:\n\n$$n = \\frac{3.12}{32} = 0.0975\\ \\text{mol}.$$\n\n**Volume it would occupy.**\n\n$$V = \\frac{nRT}{P} = \\frac{0.0975 \\times 0.0821 \\times 300}{1} = 0.0975 \\times 24.63 = 2.401\\ \\text{L}.$$\n\n**Per gram of adsorbent.** The platinum is the adsorbent, 1.2 g of it:\n\n$$\\frac{V}{m} = \\frac{2.401}{1.2} = 2.001\\ \\text{L g}^{-1}.$$\n\n**The answer is 2 L per gram.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The quantity asked for is the standard way of reporting adsorption, because it is the adsorbent's surface area that limits how much gas is taken up, and that scales with mass. Note that the gas is counted as if it were free at 1 atm and 300 K — the volume is a bookkeeping measure of amount, not the space the adsorbed layer actually occupies."
+  }
+ ]
+}

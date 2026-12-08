@@ -2755,11 +2755,11 @@
    "unit": "Physical Chemistry",
    "chapter": "che.surface",
    "chapter_name": "Surface Chemistry, Adsorption & Colloids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.surface.adsorption",
+   "pattern_id": "volume-adsorbed-per-gram-of-adsorbent",
    "format": "numerical",
-   "question": "",
+   "question": "2.0 g of $\\mathrm{H_2}$ gas is adsorbed on 2.5 g of platinum powder at 300 K and 1 bar pressure. The volume of the gas adsorbed per gram of the adsorbent is _____ mL.\n\n(Given: $R = 0.083$ L bar K$^{-1}$ mol$^{-1}$)",
    "options": [],
    "answer": {
     "kind": "value",
@@ -2767,10 +2767,10 @@
     "text": "9960"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Moles of hydrogen.** $\\mathrm{H_2}$ has molar mass 2 g mol$^{-1}$:\n\n$$n = \\frac{2.0}{2} = 1\\ \\text{mol}.$$\n\n**Volume at 300 K and 1 bar.** The pressure is in bar, so use $R = 0.083$ L bar K$^{-1}$ mol$^{-1}$:\n\n$$V = \\frac{nRT}{P} = \\frac{1 \\times 0.083 \\times 300}{1} = 24.9\\ \\text{L}.$$\n\n**Per gram of adsorbent.**\n\n$$\\frac{V}{m} = \\frac{24.9}{2.5} = 9.96\\ \\text{L g}^{-1}.$$\n\n**Convert to millilitres**, as the question asks:\n\n$$9.96\\ \\text{L} = 9960\\ \\text{mL}.$$\n\n**The answer is 9960 mL.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Two unit traps in one question: $R = 0.083$ goes with bar (0.0821 is for atm), and the answer is wanted in millilitres, so the litre figure 9.96 has to be multiplied by 1000. The molar volume here, 24.9 L, is the 300 K and 1 bar value — not 22.4 L, which belongs to 273 K and 1 atm."
   },
   {
    "id": "jee-main-2022-06-26-s1-q86",

@@ -1383,6 +1383,13 @@
    "approach_note": "Rearrange the equation of state for $V_m$ first, then build $Z = PV_m/RT$; if $Z$ comes out linear in $P$ the derivative is just its slope, with no calculus needed beyond reading it off."
   }
  ],
+ "che.surface.adsorption": [
+  {
+   "id": "volume-adsorbed-per-gram-of-adsorbent",
+   "name": "Volume of gas adsorbed per gram of adsorbent",
+   "approach_note": "Turn the adsorbed mass into moles, use $V = nRT/P$ for the volume it would occupy at the stated conditions, then divide by the mass of adsorbent. Match $R$ to the pressure unit — atm with 0.0821, bar with 0.083 — and check whether litres or millilitres are asked for."
+  }
+ ],
  "che.thermodynamics.first-law-and-work": [
   {
    "id": "first-law-around-a-cycle",
