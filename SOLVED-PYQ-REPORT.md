@@ -36,8 +36,8 @@ is used anywhere, and no third-party solution was consulted.
 | --- | ---: |
 | In the batch | 345 |
 | **Published so far** | **320** |
-| Held (not published) | 19 |
-| Not yet transcribed | 6 |
+| Held (not published) | 20 |
+| Not yet transcribed | 5 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-989 published, 25 held, 6 still to transcribe, of 1020 questions in the two
+989 published, 26 held, 5 still to transcribe, of 1020 questions in the two
 batches. Built site: 679 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -252,8 +252,8 @@ confirms.
 
 ### Batch 2
 
-Nineteen more are held. Three are disagreements with the official key; the other
-sixteen are questions the source itself does not state usably — the paper itself does not print something we would
+Twenty more are held. Three are disagreements with the official key; the other
+seventeen are questions the source itself does not state usably — the paper itself does not print something we would
 have to invent in order to publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
@@ -277,8 +277,9 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2025-04-08-s2-q34` | `phy.waves.waves-on-a-string` | Option (3) is a broken image. Our ratio 2 agrees with the key, which selects option (2). |
 | `jee-main-2025-04-08-s2-q40` | `phy.waves.superposition-of-harmonic-waves` | Option (2) is a broken image. Our pair [2 sqrt(3), pi/6] agrees with the key, which selects option (1). |
 | `jee-main-2024-01-31-s1-q13` | `mat.circles` | Option (3) is a broken image. Our radius 6 agrees with the key, which selects option (2). The first broken-option case outside the 2025-04-08-s2 paper. |
+| `jee-main-2021-02-26-s1-q47` | `che.amines` | The two clues cannot both be met by any printed option. The Hinsberg result demands a secondary amine; ammonolysis of ethyl chloride demands diethylamine; diethylamine is not offered. The key's option (2) carries one CH₂ more than diethylamine, confirmed by enlarging the crop. |
 
-Twelve of these sixteen come from the same paper, `jee-main-2025-04-08-s2`, whose
+Twelve of these seventeen come from the same paper, `jee-main-2025-04-08-s2`, whose
 source crops carry a recurring rendering failure in one option. **Open
 decision:** we have held them for faithfulness. The alternative is to publish
 with a "(option text missing in the source)" placeholder — the answer is never
