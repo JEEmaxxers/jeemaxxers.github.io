@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **314** |
+| **Published so far** | **316** |
 | Held (not published) | 19 |
-| Not yet transcribed | 12 |
+| Not yet transcribed | 10 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 105 | 100 | 109 | 314 |
-| Subtopics used | 67 | 64 | 60 | 191 |
-| Patterns used | 100 | 94 | 99 | 293 |
+| Published questions | 105 | 102 | 109 | 316 |
+| Subtopics used | 67 | 66 | 60 | 193 |
+| Patterns used | 100 | 96 | 99 | 295 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-983 published, 25 held, 12 still to transcribe, of 1020 questions in the two
-batches. Built site: 671 pages. `node scripts/audit.mjs --dist` passes.
+985 published, 25 held, 10 still to transcribe, of 1020 questions in the two
+batches. Built site: 674 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -222,6 +222,7 @@ batches. Built site: 671 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Hydrogen | 2 | 2 | 2 |
 | Chemistry | The s-Block Elements | 2 | 2 | 2 |
 | Chemistry | Environmental Chemistry | 2 | 1 | 2 |
+| Chemistry | Polymers | 2 | 2 | 2 |
 
 ---
 
@@ -289,7 +290,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 59 |
+| Original SVG figures drawn and published (batch 2 so far) | 60 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as

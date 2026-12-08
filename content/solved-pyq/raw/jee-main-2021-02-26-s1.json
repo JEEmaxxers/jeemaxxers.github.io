@@ -1582,22 +1582,33 @@
    "unit": "Organic Chemistry",
    "chapter": "che.polymers",
    "chapter_name": "Polymers",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.polymers.structures-of-named-polymers",
+   "pattern_id": "identifying-a-polymer-from-its-repeat-unit",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "The structure of Neoprene is:",
+   "options": [
+    "$-\\mathrm{[CH_2-CH{=}CH-CH_2-CH_2-CH(CN)]}_n-$",
+    "$-\\mathrm{[CH_2-C(Cl){=}CH-CH_2]}_n-$",
+    "A triazine repeat unit, $-\\mathrm{[HN-C_3N_3(NH)-NHCH_2]}_n-$",
+    "$-\\mathrm{[CH_2-CH(CN)]}_n-$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$-\\mathrm{[CH_2-C(Cl){=}CH-CH_2]}_n-$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What neoprene is made from.** Neoprene is polychloroprene. Its monomer is chloroprene, 2-chlorobuta-1,3-diene:\n\n$$\\mathrm{CH_2{=}C(Cl)-CH{=}CH_2}.$$\n\n**Polymerising a diene.** A conjugated diene adds 1,4: the two end carbons join to the neighbouring chains and the two inner carbons are left holding a double bond. So each repeat unit keeps **one** double bond, and the chlorine stays on the carbon it started on, C-2:\n\n$$-\\!\\left[\\mathrm{CH_2 - \\underset{\\textstyle |}{C}(Cl) {=} CH - CH_2}\\right]_n\\!-$$\n\nFour carbons per unit, one double bond, one chlorine on the second carbon.\n\n**The other options.**\n\n- The first is Buna-N (nitrile rubber) — a copolymer of butadiene and acrylonitrile, so it has both the diene double bond and a $\\mathrm{-CN}$ group.\n- The third is a melamine–formaldehyde resin, built on a triazine ring; no rubber at all.\n- The fourth is polyacrylonitrile, from $\\mathrm{CH_2{=}CH{-}CN}$; a fibre (Orlon), with no double bond left in the chain.\n\nOnly the second carries a chlorine, and neoprene is the only chlorine-containing polymer among the common named ones.\n\n**The answer is $-\\mathrm{[CH_2-C(Cl){=}CH-CH_2]}_n-$.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The retained double bond is what makes neoprene a rubber — it keeps the chain kinked and lets it be vulcanised. The chlorine is what makes it unusually resistant to oil and to burning, which is why it is used for gaskets, hoses and wetsuits rather than tyres.",
+   "option_svgs": [
+    "",
+    "",
+    "<svg viewBox=\"0 0 230 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A melamine-type triazine repeat unit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>A melamine-type triazine repeat unit</title><line x1=\"122.79\" y1=\"73.5\" x2=\"146.18\" y2=\"87\"/><line x1=\"125.4\" y1=\"78.7\" x2=\"140.37\" y2=\"87.34\"/><line x1=\"146.18\" y1=\"87\" x2=\"146.18\" y2=\"114\"/><line x1=\"138.38\" y1=\"127.5\" x2=\"115\" y2=\"141\"/><line x1=\"132.57\" y1=\"127.16\" x2=\"117.61\" y2=\"135.8\"/><line x1=\"115\" y1=\"141\" x2=\"91.62\" y2=\"127.5\"/><line x1=\"83.82\" y1=\"114\" x2=\"83.82\" y2=\"87\"/><line x1=\"87.02\" y1=\"109.14\" x2=\"87.02\" y2=\"91.86\"/><line x1=\"83.82\" y1=\"87\" x2=\"107.21\" y2=\"73.5\"/><line x1=\"83.82\" y1=\"87\" x2=\"52\" y2=\"62\"/><line x1=\"146.18\" y1=\"87\" x2=\"178\" y2=\"62\"/><line x1=\"115\" y1=\"141\" x2=\"115\" y2=\"168\"/><text x=\"115\" y=\"69\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"146.18\" y=\"123\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"83.82\" y=\"123\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"48\" y=\"58\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HN</text><text x=\"182\" y=\"58\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NHCH₂</text><text x=\"115\" y=\"186\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">NH</text></svg>",
+    ""
+   ]
   },
   {
    "id": "jee-main-2021-02-26-s1-q49",
