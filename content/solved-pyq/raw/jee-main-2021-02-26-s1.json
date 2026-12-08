@@ -1093,22 +1093,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.metallurgy",
    "chapter_name": "Metallurgy (Isolation of Elements)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.metallurgy.ores-and-their-elements",
+   "pattern_id": "matching-ores-to-the-element-present",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Match List-I with List-II.\n\n| List-I (Ore) | List-II (Element present) |\n| --- | --- |\n| (a) Kernite | (i) Tin |\n| (b) Cassiterite | (ii) Boron |\n| (c) Calamine | (iii) Fluorine |\n| (d) Cryolite | (iv) Zinc |\n\nChoose the most appropriate answer from the options given below:",
+   "options": [
+    "(a) → (ii), (b) → (i), (c) → (iv), (d) → (iii)",
+    "(a) → (iii), (b) → (i), (c) → (ii), (d) → (iv)",
+    "(a) → (ii), (b) → (iv), (c) → (i), (d) → (iii)",
+    "(a) → (i), (b) → (iii), (c) → (iv), (d) → (ii)"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "(a) → (ii), (b) → (i), (c) → (iv), (d) → (iii)"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the formulas.**\n\n| Ore | Formula | Element wanted |\n| --- | --- | --- |\n| Kernite | $\\mathrm{Na_2B_4O_7\\cdot 4H_2O}$ | **Boron** (ii) |\n| Cassiterite | $\\mathrm{SnO_2}$ | **Tin** (i) |\n| Calamine | $\\mathrm{ZnCO_3}$ | **Zinc** (iv) |\n| Cryolite | $\\mathrm{Na_3AlF_6}$ | **Fluorine** (iii) |\n\n**Reading them off.**\n\n- Kernite is one of the two chief borate ores, alongside borax; both are sodium borates.\n- Cassiterite, tin(IV) oxide, is the only ore of tin worked on any scale — the name comes from the Greek for tin.\n- Calamine is zinc carbonate; zinc blende, $\\mathrm{ZnS}$, is the other zinc ore.\n- Cryolite does contain aluminium, but aluminium is not in List-II; of the four elements offered it supplies fluorine. It is used as the molten bath in the Hall–Héroult process rather than as a source of metal.\n\nSo (a) → (ii), (b) → (i), (c) → (iv), (d) → (iii).\n\n**The answer is (a) → (ii), (b) → (i), (c) → (iv), (d) → (iii).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Cryolite is the trap: its best-known role in metallurgy is as the solvent for alumina, so the instinct is to pair it with aluminium. The list offers fluorine instead, and $\\mathrm{Na_3AlF_6}$ is indeed a fluoride — it is also the mineral from which fluorine chemistry is historically bound up with aluminium smelting."
   },
   {
    "id": "jee-main-2021-02-26-s1-q35",

@@ -2151,22 +2151,27 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.metallurgy",
    "chapter_name": "Metallurgy (Isolation of Elements)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.metallurgy.thermodynamics-of-reduction",
+   "pattern_id": "statements-about-the-ellingham-diagram",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "Given below are two statements:\n\n**Statement I:** According to the Ellingham diagram, any metal oxide with higher $\\Delta G°$ is more stable than the one with lower $\\Delta G°$.\n\n**Statement II:** The metal involved in the formation of oxide placed lower in the Ellingham diagram can reduce the oxide of a metal placed higher in the diagram.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "options": [
+    "Both Statement I and Statement II are correct.",
+    "Both Statement I and Statement II are incorrect.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct."
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "Statement I is incorrect but Statement II is correct."
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What the diagram plots.** An Ellingham diagram plots $\\Delta G°$ for the formation of an oxide against temperature. The more negative $\\Delta G°$ is, the further the formation reaction is driven, and so the more stable the oxide.\n\n**Statement I.** It claims that a *higher* $\\Delta G°$ means a *more* stable oxide. That is backwards: a higher (less negative) $\\Delta G°$ means the oxide forms less readily and is the easier one to pull apart. **Statement I is incorrect.**\n\n**Statement II.** Take two metals, M lower on the diagram and N higher. Reducing N's oxide with M,\n\n$$\\mathrm{N_xO} + \\mathrm{M} \\ \\to \\ \\mathrm{M_yO} + \\mathrm{N},$$\n\nhas $\\Delta G° = \\Delta G°(\\mathrm{M_yO}) - \\Delta G°(\\mathrm{N_xO})$, which is negative exactly when M's line lies below N's. So the lower metal reduces the higher one's oxide. **Statement II is correct.**\n\nThis is the working rule behind real extractions: aluminium's line is below iron's, which is why the thermite reaction runs, and carbon's line *slopes downward* and crosses most metal lines, which is why coke reduces so many oxides once the furnace is hot enough.\n\n**The answer is: Statement I is incorrect but Statement II is correct.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "Nearly every Ellingham question reduces to \"lower is more stable, and lower reduces higher\". The one feature that makes the diagram useful is that $\\mathrm{C} \\to \\mathrm{CO}$ has a *negative* slope while metal lines rise, so carbon eventually passes below every metal line — the crossing temperature is what sets the furnace temperature."
   },
   {
    "id": "jee-main-2022-06-26-s1-q68",

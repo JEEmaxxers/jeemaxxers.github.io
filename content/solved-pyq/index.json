@@ -3,7 +3,7 @@
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 975,
+   "count": 977,
    "years": [
     2026,
     2025,
@@ -2457,7 +2457,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 314,
+     "count": 316,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3329,6 +3329,41 @@
             {
              "id": "ordering-elements-by-electron-gain-enthalpy",
              "name": "Ordering elements by electron gain enthalpy",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "che.metallurgy",
+         "slug": "metallurgy",
+         "fullSlug": "che-metallurgy",
+         "name": "Metallurgy (Isolation of Elements)",
+         "count": 2,
+         "subtopics": [
+          {
+           "id": "che.metallurgy.ores-and-their-elements",
+           "slug": "ores-and-their-elements",
+           "name": "Ores and the elements they carry",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "matching-ores-to-the-element-present",
+             "name": "Matching ores to the element present",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.metallurgy.thermodynamics-of-reduction",
+           "slug": "thermodynamics-of-reduction",
+           "name": "Thermodynamics of reduction and the Ellingham diagram",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "statements-about-the-ellingham-diagram",
+             "name": "Statements about the Ellingham diagram",
              "count": 1
             }
            ]
@@ -6591,10 +6626,10 @@
   }
  },
  "totals": {
-  "published": 975,
+  "published": 977,
   "held": 25,
-  "notTranscribed": 20,
-  "subtopics": 260,
-  "patterns": 763
+  "notTranscribed": 18,
+  "subtopics": 262,
+  "patterns": 765
  }
 }
