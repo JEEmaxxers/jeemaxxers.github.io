@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **304** |
+| **Published so far** | **306** |
 | Held (not published) | 19 |
-| Not yet transcribed | 22 |
+| Not yet transcribed | 20 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 103 | 92 | 109 | 304 |
-| Subtopics used | 65 | 57 | 60 | 182 |
-| Patterns used | 98 | 86 | 99 | 283 |
+| Published questions | 105 | 92 | 109 | 306 |
+| Subtopics used | 67 | 57 | 60 | 184 |
+| Patterns used | 100 | 86 | 99 | 285 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,8 +51,8 @@ adds.
 
 ### Combined
 
-973 published, 25 held, 22 still to transcribe, of 1020 questions in the two
-batches. Built site: 659 pages. `node scripts/audit.mjs --dist` passes.
+975 published, 25 held, 20 still to transcribe, of 1020 questions in the two
+batches. Built site: 660 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
 
@@ -217,6 +217,7 @@ batches. Built site: 659 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Centre of Mass & Collisions | 2 | 1 | 2 |
 | Physics | Thermal Properties of Matter | 2 | 2 | 2 |
 | Physics | Communication Systems | 2 | 1 | 2 |
+| Physics | Thermodynamics | 2 | 2 | 2 |
 
 ---
 

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 973,
+   "count": 975,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 325,
+     "count": 327,
      "units": [
       {
        "name": "General & Mechanics",
@@ -1078,13 +1078,13 @@
          "slug": "thermodynamics",
          "fullSlug": "phy-thermodynamics",
          "name": "Thermodynamics",
-         "count": 8,
+         "count": 10,
          "subtopics": [
           {
            "id": "phy.thermodynamics.adiabatic-processes",
            "slug": "adiabatic-processes",
            "name": "Adiabatic processes",
-           "count": 3,
+           "count": 4,
            "patterns": [
             {
              "id": "adiabatic-work-from-pressure-ratio",
@@ -1099,6 +1099,11 @@
             {
              "id": "internal-energy-change-in-adiabatic-expansion",
              "name": "Internal energy change in an adiabatic expansion",
+             "count": 1
+            },
+            {
+             "id": "pressure-ratio-in-a-sudden-compression",
+             "name": "Pressure ratio in a sudden compression",
              "count": 1
             }
            ]
@@ -1140,6 +1145,19 @@
             {
              "id": "temperature-from-a-given-P-V-relation",
              "name": "Temperature from a prescribed P–V relation",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.thermodynamics.heat-engines-and-carnot",
+           "slug": "heat-engines-and-carnot",
+           "name": "Heat engines and the Carnot cycle",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "carnot-efficiency-between-two-fixed-points",
+             "name": "Carnot efficiency between two fixed temperatures",
              "count": 1
             }
            ]
@@ -6573,10 +6591,10 @@
   }
  },
  "totals": {
-  "published": 973,
+  "published": 975,
   "held": 25,
-  "notTranscribed": 22,
-  "subtopics": 259,
-  "patterns": 761
+  "notTranscribed": 20,
+  "subtopics": 260,
+  "patterns": 763
  }
 }

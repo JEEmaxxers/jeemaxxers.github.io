@@ -1085,22 +1085,27 @@
    "unit": "Thermal Physics",
    "chapter": "phy.thermodynamics",
    "chapter_name": "Thermodynamics",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "pressure-ratio-in-a-sudden-compression",
    "format": "single",
-   "question": "",
-   "options": [],
+   "question": "A monoatomic gas having $\\gamma = \\dfrac{5}{3}$ is stored in a thermally insulated container and the gas is suddenly compressed to $\\left(\\dfrac{1}{8}\\right)^{th}$ of its initial volume. The ratio of final pressure and initial pressure is:\n\n($\\gamma$ is the ratio of specific heats of the gas at constant pressure and at constant volume)",
+   "options": [
+    "32",
+    "16",
+    "40",
+    "28"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "32"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Why the process is adiabatic.** The container is thermally insulated, so no heat enters or leaves; the compression is sudden, so there is no time for heat to move even if it could. Both readings point the same way: $Q = 0$, and\n\n$$PV^{\\gamma} = \\text{constant}.$$\n\n**Apply it.**\n\n$$P_1V_1^{\\gamma} = P_2V_2^{\\gamma} \\quad\\Longrightarrow\\quad \\frac{P_2}{P_1} = \\left(\\frac{V_1}{V_2}\\right)^{\\gamma}.$$\n\nWith $V_2 = V_1/8$ the volume ratio is 8, and $\\gamma = 5/3$:\n\n$$\\frac{P_2}{P_1} = 8^{5/3} = \\left(2^3\\right)^{5/3} = 2^5 = 32.$$\n\n**The answer is 32.**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "The factor 8 is chosen so that $8^{5/3}$ is a whole power of 2 — a sign that the intended route is through $8 = 2^3$ rather than a calculator. Had the compression been slow and isothermal instead, the pressure would have risen only eightfold; the extra factor of 4 is the work done against the gas showing up as a temperature rise, $T_2/T_1 = 8^{2/3} = 4$."
   },
   {
    "id": "jee-main-2025-04-08-s2-q34",

@@ -4086,6 +4086,11 @@
    "id": "internal-energy-change-in-adiabatic-expansion",
    "name": "Internal energy change in an adiabatic expansion",
    "approach_note": "Use $TV^{\\gamma-1} = $ constant to get the temperature ratio, then $U = \\tfrac{f}{2}nRT = \\tfrac{f}{2}PV$ at each end. Expansion means the gas does work with no heat in, so $\\Delta U$ must come out **negative** — a sign check that catches most slips."
+  },
+  {
+   "id": "pressure-ratio-in-a-sudden-compression",
+   "name": "Pressure ratio in a sudden compression",
+   "approach_note": "\"Suddenly\" plus \"insulated\" means adiabatic, so $PV^{\\gamma}$ is constant and the pressure ratio is the volume ratio raised to $\\gamma$. Choose the volume ratio so the power works out as a whole number."
   }
  ],
  "phy.thermodynamics.first-law-and-heat-capacities": [
@@ -4103,6 +4108,13 @@
    "id": "true-false-statements-on-the-laws",
    "name": "True-or-false statements on the laws of thermodynamics",
    "approach_note": "Test each statement against one concrete case. For an ideal gas isothermal process $\\Delta U = 0$, so $\\Delta Q = \\Delta W$ exactly. And 'extensive divided by mass' is the definition of a **specific** quantity, which is intensive — these two are the usual planted errors."
+  }
+ ],
+ "phy.thermodynamics.heat-engines-and-carnot": [
+  {
+   "id": "carnot-efficiency-between-two-fixed-points",
+   "name": "Carnot efficiency between two fixed temperatures",
+   "approach_note": "Convert both temperatures to kelvin before anything else — the formula $\\eta = 1 - T_C/T_H$ is meaningless in Celsius. Steam point and ice point mean 373 K and 273 K."
   }
  ],
  "phy.thermodynamics.work-and-special-processes": [

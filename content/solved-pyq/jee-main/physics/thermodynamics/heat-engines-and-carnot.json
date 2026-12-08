@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.thermodynamics",
+ "chapterSlug": "thermodynamics",
+ "chapterFullSlug": "phy-thermodynamics",
+ "chapterName": "Thermodynamics",
+ "unit": "Thermal Physics",
+ "subtopic": "phy.thermodynamics.heat-engines-and-carnot",
+ "subtopicSlug": "heat-engines-and-carnot",
+ "subtopicName": "Heat engines and the Carnot cycle",
+ "patterns": [
+  {
+   "id": "carnot-efficiency-between-two-fixed-points",
+   "name": "Carnot efficiency between two fixed temperatures",
+   "approach_note": "Convert both temperatures to kelvin before anything else — the formula $\\eta = 1 - T_C/T_H$ is meaningless in Celsius. Steam point and ice point mean 373 K and 273 K.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2022-06-26-s1-q37",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 37,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.heat-engines-and-carnot",
+   "pattern_id": "carnot-efficiency-between-two-fixed-points",
+   "format": "single",
+   "question": "The efficiency of a Carnot's engine, working between steam point and ice point, will be:",
+   "options": [
+    "26.81%",
+    "37.81%",
+    "47.81%",
+    "57.81%"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "26.81%"
+   },
+   "answer_source": "official",
+   "solution": "**The two temperatures.** The steam point is the boiling point of water and the ice point its melting point, both at one atmosphere:\n\n$$T_H = 100\\ \\text{°C} = 373\\ \\text{K}, \\qquad T_C = 0\\ \\text{°C} = 273\\ \\text{K}.$$\n\nThey must go into the formula in kelvin — the Carnot expression is a ratio of absolute temperatures, and $0$ °C in the denominator would be nonsense.\n\n**The efficiency.**\n\n$$\\eta = 1 - \\frac{T_C}{T_H} = 1 - \\frac{273}{373} = \\frac{100}{373} = 0.2681.$$\n\n**As a percentage:**\n\n$$\\eta = 26.81\\%.$$\n\n**The answer is 26.81%.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Note how little a 100 K difference buys when the hot reservoir is only 373 K: the Carnot bound depends on the *ratio*, so raising the hot side matters far more than lowering the cold side. This is the ideal ceiling — a real engine between these two points does considerably worse."
+  }
+ ]
+}

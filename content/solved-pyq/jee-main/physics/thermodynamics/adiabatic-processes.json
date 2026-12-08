@@ -30,16 +30,23 @@
    "name": "Internal energy change in an adiabatic expansion",
    "approach_note": "Use $TV^{\\gamma-1} = $ constant to get the temperature ratio, then $U = \\tfrac{f}{2}nRT = \\tfrac{f}{2}PV$ at each end. Expansion means the gas does work with no heat in, so $\\Delta U$ must come out **negative** — a sign check that catches most slips.",
    "count": 1
+  },
+  {
+   "id": "pressure-ratio-in-a-sudden-compression",
+   "name": "Pressure ratio in a sudden compression",
+   "approach_note": "\"Suddenly\" plus \"insulated\" means adiabatic, so $PV^{\\gamma}$ is constant and the pressure ratio is the volume ratio raised to $\\gamma$. Choose the volume ratio so the power works out as a whole number.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2025
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q47",
@@ -134,6 +141,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q33",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 33,
+   "subject": "phy",
+   "unit": "Thermal Physics",
+   "chapter": "phy.thermodynamics",
+   "chapter_name": "Thermodynamics",
+   "subtopic": "phy.thermodynamics.adiabatic-processes",
+   "pattern_id": "pressure-ratio-in-a-sudden-compression",
+   "format": "single",
+   "question": "A monoatomic gas having $\\gamma = \\dfrac{5}{3}$ is stored in a thermally insulated container and the gas is suddenly compressed to $\\left(\\dfrac{1}{8}\\right)^{th}$ of its initial volume. The ratio of final pressure and initial pressure is:\n\n($\\gamma$ is the ratio of specific heats of the gas at constant pressure and at constant volume)",
+   "options": [
+    "32",
+    "16",
+    "40",
+    "28"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "32"
+   },
+   "answer_source": "official",
+   "solution": "**Why the process is adiabatic.** The container is thermally insulated, so no heat enters or leaves; the compression is sudden, so there is no time for heat to move even if it could. Both readings point the same way: $Q = 0$, and\n\n$$PV^{\\gamma} = \\text{constant}.$$\n\n**Apply it.**\n\n$$P_1V_1^{\\gamma} = P_2V_2^{\\gamma} \\quad\\Longrightarrow\\quad \\frac{P_2}{P_1} = \\left(\\frac{V_1}{V_2}\\right)^{\\gamma}.$$\n\nWith $V_2 = V_1/8$ the volume ratio is 8, and $\\gamma = 5/3$:\n\n$$\\frac{P_2}{P_1} = 8^{5/3} = \\left(2^3\\right)^{5/3} = 2^5 = 32.$$\n\n**The answer is 32.**",
+   "svg": null,
+   "status": "published",
+   "notes": "The factor 8 is chosen so that $8^{5/3}$ is a whole power of 2 — a sign that the intended route is through $8 = 2^3$ rather than a calculator. Had the compression been slow and isothermal instead, the pressure would have risen only eightfold; the extra factor of 4 is the work done against the gas showing up as a temperature rise, $T_2/T_1 = 8^{2/3} = 4$."
   }
  ]
 }
