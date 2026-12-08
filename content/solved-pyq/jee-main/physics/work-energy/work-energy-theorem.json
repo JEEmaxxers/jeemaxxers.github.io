@@ -36,15 +36,22 @@
    "name": "Release height for a prescribed force at the top of a loop",
    "approach_note": "Two equations in sequence: Newton's second law at the top, where the normal reaction and the weight together supply $mv^2/R$, gives the speed there; then energy conservation from the release point to the top (height $2R$) gives the height. On a smooth track nothing is lost in between.",
    "count": 1
+  },
+  {
+   "id": "centripetal-force-to-normal-reaction-in-a-bowl",
+   "name": "Ratio of centripetal force to normal reaction inside a bowl",
+   "approach_note": "Get $v^2$ from the drop in height by energy conservation, then write the radial equation at that point. Both the centripetal force and the normal reaction come out proportional to the same trigonometric factor, so their ratio is a pure number.",
+   "count": 1
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q36",
@@ -177,6 +184,45 @@
    "svg": "<svg viewBox=\"0 0 330 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"46\" cy=\"36\" r=\"3\" fill=\"currentColor\"/><circle cx=\"235\" cy=\"145\" r=\"3\" fill=\"currentColor\"/><path d=\"M 30 108 L 30 36\"/><path d=\"M 30 36 L 33.6 43 L 26.4 43 Z\" fill=\"currentColor\"/><path d=\"M 30 108 L 30 180\"/><path d=\"M 30 180 L 26.4 173 L 33.6 173 Z\" fill=\"currentColor\"/><path d=\"M 235 145 L 235 112\"/><path d=\"M 235 112 L 238.6 119 L 231.4 119 Z\" fill=\"currentColor\"/><path d=\"M 20 180 L 312 180\" stroke-dasharray=\"6 5\"/><path d=\"M 46 36 L 200 180\"/><path d=\"M 200 145 A 35 35 0 1 0 270 145 A 35 35 0 1 0 200 145\"/><text x=\"24\" y=\"113\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">h</text><text x=\"243\" y=\"152\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">R</text></svg>",
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q34",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.work-energy",
+   "chapter_name": "Work, Energy & Power",
+   "subtopic": "phy.work-energy.work-energy-theorem",
+   "pattern_id": "centripetal-force-to-normal-reaction-in-a-bowl",
+   "format": "single",
+   "question": "A ball is released from rest from point P of a smooth semi-spherical vessel as shown in figure. The ratio of the centripetal force and normal reaction on the ball at point Q is A while angular position of point Q is $\\alpha$ with respect to point P. Which of the following graphs represent the correct relation between A and $\\alpha$ when ball goes from Q to R?",
+   "options": [
+    "A falls steeply from a large value and flattens towards zero",
+    "A rises from zero and levels off at a constant value",
+    "A is the same constant for every $\\alpha$",
+    "A holds near its starting value, then drops steeply to zero (a quarter circle)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A is the same constant for every $\\alpha$"
+   },
+   "answer_source": "official",
+   "solution": "**Height dropped.** P is on the rim, level with the centre O. Measuring the angle $\\alpha$ at the centre from OP, the point Q lies a vertical distance\n\n$$h = R\\sin\\alpha$$\n\nbelow P, where $R$ is the radius of the vessel.\n\n**Speed at Q.** The surface is smooth, so only gravity does work:\n\n$$\\tfrac{1}{2}mv^2 = mgh = mgR\\sin\\alpha \\quad\\Longrightarrow\\quad v^2 = 2gR\\sin\\alpha.$$\n\n**Centripetal force at Q.**\n\n$$F_c = \\frac{mv^2}{R} = 2mg\\sin\\alpha.$$\n\n**Normal reaction at Q.** Along the radius, the normal reaction points inward (towards O) and the component of gravity along the inward radius points outward, since Q is below the centre. The net inward force is the centripetal one:\n\n$$N - mg\\sin\\alpha = \\frac{mv^2}{R} = 2mg\\sin\\alpha \\quad\\Longrightarrow\\quad N = 3mg\\sin\\alpha.$$\n\n**The ratio.**\n\n$$A = \\frac{F_c}{N} = \\frac{2mg\\sin\\alpha}{3mg\\sin\\alpha} = \\frac{2}{3}.$$\n\nEvery $\\alpha$ gives the same value — the $\\sin\\alpha$ that makes both forces grow as the ball descends cancels in the ratio. The graph of $A$ against $\\alpha$ is a horizontal line.\n\n**The answer is: A is the same constant for every $\\alpha$.**",
+   "svg": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A smooth hemispherical vessel with the ball released from rest at the rim point P, the point Q at angular position alpha from P, and the lowest-region point R further round\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>Ball released at P in a smooth hemispherical vessel, with Q at angle alpha from P</title><line x1=\"105\" y1=\"70\" x2=\"295\" y2=\"70\"/><path d=\"M 105 70 A 95 95 0 0 0 295 70\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"70\" x2=\"122.2\" y2=\"124.5\"/><line x1=\"200\" y1=\"70\" x2=\"180.2\" y2=\"162.9\" stroke-dasharray=\"4 4\"/><path d=\"M 160 70 A 40 40 0 0 0 167.2 92.9\" stroke-width=\"1.1\"/><circle cx=\"105\" cy=\"70\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"122.2\" cy=\"124.5\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"180.2\" cy=\"162.9\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"200\" cy=\"70\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"295\" cy=\"70\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"85\" y=\"72\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >P</text><text x=\"195\" y=\"60\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >O</text><text x=\"102.2\" y=\"134.5\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >Q</text><text x=\"174.2\" y=\"184.9\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >R</text><text x=\"142\" y=\"86\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">α</text></svg>",
+   "status": "published",
+   "notes": "The constant $\\tfrac{2}{3}$ depends on the release point being level with the centre; releasing the ball from some other height would leave a residual term and the ratio would then vary. The same cancellation is why $N = 3mg\\sin\\alpha$ is the familiar \"three times the radial weight component\" result, and why at the lowest point ($\\alpha = 90°$) the reaction is $3mg$.",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 240 185\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A graph in which A falls steeply from a large value and flattens towards zero as alpha grows\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A graph in which A falls steeply from a large value and flattens towards zero as alpha grows</title><line x1=\"45\" y1=\"150\" x2=\"220\" y2=\"150\"/><path d=\"M 230 150 L 221 146 L 221 154 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"40\"/><path d=\"M 45 30 L 41 39 L 49 39 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"17\" y=\"46\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >A</text><text x=\"137.5\" y=\"174\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" text-anchor=\"middle\">α</text><path d=\"M 53.0 49.0 L 55.6 53.9 L 58.2 58.6 L 60.8 63.0 L 63.3 67.3 L 65.9 71.2 L 68.5 75.0 L 71.1 78.6 L 73.7 82.0 L 76.3 85.2 L 78.8 88.3 L 81.4 91.2 L 84.0 93.9 L 86.6 96.5 L 89.2 99.0 L 91.8 101.3 L 94.3 103.5 L 96.9 105.6 L 99.5 107.6 L 102.1 109.5 L 104.7 111.3 L 107.3 113.0 L 109.8 114.6 L 112.4 116.1 L 115.0 117.6 L 117.6 119.0 L 120.2 120.3 L 122.8 121.5 L 125.3 122.7 L 127.9 123.8 L 130.5 124.8 L 133.1 125.8 L 135.7 126.8 L 138.3 127.7 L 140.8 128.5 L 143.4 129.3 L 146.0 130.1 L 148.6 130.8 L 151.2 131.5 L 153.8 132.1 L 156.3 132.7 L 158.9 133.3 L 161.5 133.9 L 164.1 134.4 L 166.7 134.9 L 169.3 135.4 L 171.8 135.8 L 174.4 136.3 L 177.0 136.7 L 179.6 137.0 L 182.2 137.4 L 184.8 137.7 L 187.3 138.1 L 189.9 138.4 L 192.5 138.7 L 195.1 138.9 L 197.7 139.2 L 200.3 139.5 L 202.8 139.7 L 205.4 139.9 L 208.0 140.1\" stroke-width=\"1.8\"/></svg>",
+    "<svg viewBox=\"0 0 240 185\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A graph in which A rises from zero and levels off at a constant value as alpha grows\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A graph in which A rises from zero and levels off at a constant value as alpha grows</title><line x1=\"45\" y1=\"150\" x2=\"220\" y2=\"150\"/><path d=\"M 230 150 L 221 146 L 221 154 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"40\"/><path d=\"M 45 30 L 41 39 L 49 39 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"17\" y=\"46\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >A</text><text x=\"137.5\" y=\"174\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" text-anchor=\"middle\">α</text><path d=\"M 53.0 144.0 L 55.6 139.1 L 58.2 134.4 L 60.8 130.0 L 63.3 125.7 L 65.9 121.8 L 68.5 118.0 L 71.1 114.4 L 73.7 111.0 L 76.3 107.8 L 78.8 104.7 L 81.4 101.8 L 84.0 99.1 L 86.6 96.5 L 89.2 94.0 L 91.8 91.7 L 94.3 89.5 L 96.9 87.4 L 99.5 85.4 L 102.1 83.5 L 104.7 81.7 L 107.3 80.0 L 109.8 78.4 L 112.4 76.9 L 115.0 75.4 L 117.6 74.0 L 120.2 72.7 L 122.8 71.5 L 125.3 70.3 L 127.9 69.2 L 130.5 68.2 L 133.1 67.2 L 135.7 66.2 L 138.3 65.3 L 140.8 64.5 L 143.4 63.7 L 146.0 62.9 L 148.6 62.2 L 151.2 61.5 L 153.8 60.9 L 156.3 60.3 L 158.9 59.7 L 161.5 59.1 L 164.1 58.6 L 166.7 58.1 L 169.3 57.6 L 171.8 57.2 L 174.4 56.7 L 177.0 56.3 L 179.6 56.0 L 182.2 55.6 L 184.8 55.3 L 187.3 54.9 L 189.9 54.6 L 192.5 54.3 L 195.1 54.1 L 197.7 53.8 L 200.3 53.5 L 202.8 53.3 L 205.4 53.1 L 208.0 52.9\" stroke-width=\"1.8\"/></svg>",
+    "<svg viewBox=\"0 0 240 185\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A graph in which A stays at the same constant value for every alpha\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A graph in which A stays at the same constant value for every alpha</title><line x1=\"45\" y1=\"150\" x2=\"220\" y2=\"150\"/><path d=\"M 230 150 L 221 146 L 221 154 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"40\"/><path d=\"M 45 30 L 41 39 L 49 39 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"17\" y=\"46\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >A</text><text x=\"137.5\" y=\"174\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" text-anchor=\"middle\">α</text><path d=\"M 53.0 75.6 L 55.6 75.6 L 58.2 75.6 L 60.8 75.6 L 63.3 75.6 L 65.9 75.6 L 68.5 75.6 L 71.1 75.6 L 73.7 75.6 L 76.3 75.6 L 78.8 75.6 L 81.4 75.6 L 84.0 75.6 L 86.6 75.6 L 89.2 75.6 L 91.8 75.6 L 94.3 75.6 L 96.9 75.6 L 99.5 75.6 L 102.1 75.6 L 104.7 75.6 L 107.3 75.6 L 109.8 75.6 L 112.4 75.6 L 115.0 75.6 L 117.6 75.6 L 120.2 75.6 L 122.8 75.6 L 125.3 75.6 L 127.9 75.6 L 130.5 75.6 L 133.1 75.6 L 135.7 75.6 L 138.3 75.6 L 140.8 75.6 L 143.4 75.6 L 146.0 75.6 L 148.6 75.6 L 151.2 75.6 L 153.8 75.6 L 156.3 75.6 L 158.9 75.6 L 161.5 75.6 L 164.1 75.6 L 166.7 75.6 L 169.3 75.6 L 171.8 75.6 L 174.4 75.6 L 177.0 75.6 L 179.6 75.6 L 182.2 75.6 L 184.8 75.6 L 187.3 75.6 L 189.9 75.6 L 192.5 75.6 L 195.1 75.6 L 197.7 75.6 L 200.3 75.6 L 202.8 75.6 L 205.4 75.6 L 208.0 75.6\" stroke-width=\"1.8\"/></svg>",
+    "<svg viewBox=\"0 0 240 185\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A graph in which A stays near its starting value and then falls steeply to zero, a quarter-circle shape\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><title>A graph in which A stays near its starting value and then falls steeply to zero, a quarter-circle shape</title><line x1=\"45\" y1=\"150\" x2=\"220\" y2=\"150\"/><path d=\"M 230 150 L 221 146 L 221 154 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"40\"/><path d=\"M 45 30 L 41 39 L 49 39 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"17\" y=\"46\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" >A</text><text x=\"137.5\" y=\"174\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" text-anchor=\"middle\">α</text><path d=\"M 53.0 49.0 L 55.6 49.0 L 58.2 49.1 L 60.8 49.1 L 63.3 49.2 L 65.9 49.3 L 68.5 49.5 L 71.1 49.6 L 73.7 49.8 L 76.3 50.1 L 78.8 50.3 L 81.4 50.6 L 84.0 50.9 L 86.6 51.3 L 89.2 51.6 L 91.8 52.0 L 94.3 52.4 L 96.9 52.9 L 99.5 53.4 L 102.1 53.9 L 104.7 54.4 L 107.3 55.0 L 109.8 55.6 L 112.4 56.3 L 115.0 56.9 L 117.6 57.6 L 120.2 58.4 L 122.8 59.2 L 125.3 60.0 L 127.9 60.8 L 130.5 61.7 L 133.1 62.7 L 135.7 63.6 L 138.3 64.7 L 140.8 65.7 L 143.4 66.8 L 146.0 68.0 L 148.6 69.2 L 151.2 70.5 L 153.8 71.8 L 156.3 73.2 L 158.9 74.6 L 161.5 76.2 L 164.1 77.7 L 166.7 79.4 L 169.3 81.2 L 171.8 83.0 L 174.4 84.9 L 177.0 87.0 L 179.6 89.2 L 182.2 91.5 L 184.8 94.0 L 187.3 96.6 L 189.9 99.5 L 192.5 102.6 L 195.1 106.0 L 197.7 109.9 L 200.3 114.3 L 202.8 119.7 L 205.4 126.7 L 208.0 144.0\" stroke-width=\"1.8\"/></svg>"
+   ]
   }
  ]
 }

@@ -35,15 +35,15 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **322** |
+| **Published so far** | **323** |
 | Held (not published) | 20 |
-| Not yet transcribed | 3 |
+| Not yet transcribed | 2 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 105 | 106 | 111 | 322 |
+| Published questions | 106 | 106 | 111 | 323 |
 | Subtopics used | 67 | 69 | 61 | 197 |
-| Patterns used | 100 | 99 | 100 | 299 |
+| Patterns used | 101 | 99 | 100 | 300 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-991 published, 26 held, 3 still to transcribe, of 1020 questions in the two
+992 published, 26 held, 2 still to transcribe, of 1020 questions in the two
 batches. Built site: 681 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -227,6 +227,7 @@ batches. Built site: 681 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Surface Chemistry | 2 | 1 | 1 |
 | Mathematics | Statistics | 1 | 1 | 1 |
 | Mathematics | Mathematical Reasoning | 1 | 1 | 1 |
+| Physics | Work, Energy & Power | 1 | 1 | 1 |
 
 ---
 
@@ -295,7 +296,7 @@ one of them. Flagged for a call rather than switched silently.
 | | Count |
 | --- | ---: |
 | Original SVG figures drawn and published (batch 1) | 88 |
-| Original SVG figures drawn and published (batch 2 so far) | 60 |
+| Original SVG figures drawn and published (batch 2 so far) | 65 |
 | Questions held because a figure could not be redrawn faithfully | **0** |
 
 These counts are of individual drawings: a question offering four structures as
