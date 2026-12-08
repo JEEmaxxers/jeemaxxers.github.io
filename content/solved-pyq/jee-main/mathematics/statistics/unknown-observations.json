@@ -23,7 +23,7 @@
    "id": "two-unknown-observations",
    "name": "Two unknown observations from mean and variance",
    "approach_note": "With two unknowns $\\alpha,\\beta$ in the list, the mean gives $\\alpha+\\beta$ and the variance gives $\\alpha^2+\\beta^2$. From those, $2\\alpha\\beta=(\\alpha+\\beta)^2-(\\alpha^2+\\beta^2)$, so $\\alpha,\\beta$ are the roots of a quadratic you can write down immediately. The ordering condition $\\alpha<\\beta$ then fixes which is which.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "variance-of-combined-data-sets",
@@ -33,12 +33,13 @@
   }
  ],
  "years": [
-  2026
+  2026,
+  2022
  ],
  "formats": [
   "single"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q09",
@@ -138,6 +139,39 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2022-06-26-s1-q18",
+   "exam": "jee-main",
+   "year": 2022,
+   "session": "jun",
+   "sitting": "26 Jun Shift 1",
+   "date": "2022-06-26",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.statistics",
+   "chapter_name": "Statistics (Mean, Variance, Dispersion)",
+   "subtopic": "mat.statistics.unknown-observations",
+   "pattern_id": "two-unknown-observations",
+   "format": "single",
+   "question": "The mean of the numbers $a$, $b$, 8, 5, 10 is 6 and their variance is 6.8. If M is the mean deviation of the numbers about the mean, then 25 M is equal to:",
+   "options": [
+    "60",
+    "55",
+    "50",
+    "45"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "60"
+   },
+   "answer_source": "official",
+   "solution": "**Use the mean.**\n\n$$\\frac{a + b + 8 + 5 + 10}{5} = 6 \\quad\\Longrightarrow\\quad a + b = 30 - 23 = 7.$$\n\n**Use the variance.** With the mean known to be 6, work with the deviations from 6:\n\n$$\\frac{1}{5}\\sum (x_i - 6)^2 = 6.8 \\quad\\Longrightarrow\\quad \\sum (x_i - 6)^2 = 34.$$\n\nThe three known numbers contribute\n\n$$(8-6)^2 + (5-6)^2 + (10-6)^2 = 4 + 1 + 16 = 21,$$\n\nso\n\n$$(a-6)^2 + (b-6)^2 = 34 - 21 = 13.$$\n\n**Solve for $a$ and $b$.** Put $u = a-6$, $v = b-6$. From the mean, $u + v = 7 - 12 = -5$; from the variance, $u^2 + v^2 = 13$. Then\n\n$$uv = \\frac{(u+v)^2 - (u^2+v^2)}{2} = \\frac{25 - 13}{2} = 6,$$\n\nso $u$ and $v$ are the roots of $t^2 + 5t + 6 = 0$, namely $-2$ and $-3$. Hence\n\n$$\\{a, b\\} = \\{4, 3\\}.$$\n\n**Mean deviation about the mean.** The five numbers are 3, 4, 5, 8, 10 and the mean is 6:\n\n$$\\sum |x_i - 6| = |3-6| + |4-6| + |5-6| + |8-6| + |10-6| = 3 + 2 + 1 + 2 + 4 = 12,$$\n\n$$M = \\frac{12}{5} = 2.4.$$\n\n**Finish.**\n\n$$25M = 25 \\times 2.4 = 60.$$\n\n**The answer is 60.**",
+   "svg": null,
+   "status": "published",
+   "notes": "Which of $a$, $b$ is 3 and which is 4 never matters — both the variance and the mean deviation are symmetric in the two. The factor 25 in the question is there to clear the fifth: $25M = 5\\sum|x_i - \\bar{x}|$, so the answer is always a multiple of 5."
   }
  ]
 }

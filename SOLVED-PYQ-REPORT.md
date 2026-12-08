@@ -35,13 +35,13 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published so far** | **320** |
+| **Published so far** | **321** |
 | Held (not published) | 20 |
-| Not yet transcribed | 5 |
+| Not yet transcribed | 4 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 105 | 106 | 109 | 320 |
+| Published questions | 105 | 106 | 110 | 321 |
 | Subtopics used | 67 | 69 | 60 | 196 |
 | Patterns used | 100 | 99 | 99 | 298 |
 
@@ -51,7 +51,7 @@ adds.
 
 ### Combined
 
-989 published, 26 held, 5 still to transcribe, of 1020 questions in the two
+990 published, 26 held, 4 still to transcribe, of 1020 questions in the two
 batches. Built site: 679 pages. `node scripts/audit.mjs --dist` passes.
 0 KaTeX render errors in `dist/`. All 21 held questions confirmed absent from
 `dist/`.
@@ -225,6 +225,7 @@ batches. Built site: 679 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Polymers | 2 | 2 | 2 |
 | Chemistry | States of Matter | 2 | 2 | 2 |
 | Chemistry | Surface Chemistry | 2 | 1 | 1 |
+| Mathematics | Statistics | 1 | 1 | 1 |
 
 ---
 
