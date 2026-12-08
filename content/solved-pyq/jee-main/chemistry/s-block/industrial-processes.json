@@ -1,0 +1,65 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.s-block",
+ "chapterSlug": "s-block",
+ "chapterFullSlug": "che-s-block",
+ "chapterName": "s-Block Elements (Groups 1 & 2)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.s-block.industrial-processes",
+ "subtopicSlug": "industrial-processes",
+ "subtopicName": "Industrial processes of the s-block",
+ "patterns": [
+  {
+   "id": "identifying-species-in-the-solvay-process",
+   "name": "Identifying the species in the Solvay process",
+   "approach_note": "Balance each step as you read it — the missing species is usually whatever the equation needs to make the atoms tally. In the Solvay process ammonia and carbon dioxide are recycled, and the solid that leaves the tower is the sparingly soluble bicarbonate.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2021
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2021-02-26-s1-q36",
+   "exam": "jee-main",
+   "year": 2021,
+   "session": "feb",
+   "sitting": "26 Feb Shift 1",
+   "date": "2021-02-26",
+   "qno": 36,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.s-block",
+   "chapter_name": "s-Block Elements (Groups 1 & 2)",
+   "subtopic": "che.s-block.industrial-processes",
+   "pattern_id": "identifying-species-in-the-solvay-process",
+   "format": "single",
+   "question": "Find A, B and C in the following reactions:\n\n$$\\mathrm{NH_3} + \\mathrm{A} + \\mathrm{CO_2} \\to (\\mathrm{NH_4})_2\\mathrm{CO_3}$$\n$$(\\mathrm{NH_4})_2\\mathrm{CO_3} + \\mathrm{H_2O} + \\mathrm{B} \\to \\mathrm{NH_4HCO_3}$$\n$$\\mathrm{NH_4HCO_3} + \\mathrm{NaCl} \\to \\mathrm{NH_4Cl} + \\mathrm{C}$$",
+   "options": [
+    "A – $\\mathrm{H_2O}$ ; B – $\\mathrm{O_2}$ ; C – $\\mathrm{Na_2CO_3}$",
+    "A – $\\mathrm{H_2O}$ ; B – $\\mathrm{O_2}$ ; C – $\\mathrm{NaHCO_3}$",
+    "A – $\\mathrm{H_2O}$ ; B – $\\mathrm{CO_2}$ ; C – $\\mathrm{NaHCO_3}$",
+    "A – $\\mathrm{O_2}$ ; B – $\\mathrm{CO_2}$ ; C – $\\mathrm{Na_2CO_3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "A – $\\mathrm{H_2O}$ ; B – $\\mathrm{CO_2}$ ; C – $\\mathrm{NaHCO_3}$"
+   },
+   "answer_source": "official",
+   "solution": "**Recognise the process.** Ammonia, carbon dioxide and brine making ammonium chloride and a sodium carbonate salt — this is the Solvay (ammonia-soda) process for making washing soda.\n\n**A — by balancing the first step.** Counting atoms on the right of\n\n$$2\\mathrm{NH_3} + \\mathrm{A} + \\mathrm{CO_2} \\to (\\mathrm{NH_4})_2\\mathrm{CO_3},$$\n\nthe product has 8 hydrogens while two ammonias supply only 6, and it has 3 oxygens while $\\mathrm{CO_2}$ supplies 2. The shortfall is exactly $\\mathrm{H_2O}$.\n\n$$\\mathrm{A} = \\mathrm{H_2O}.$$\n\n**B — by balancing the second step.** Ammonium carbonate takes up more carbon dioxide to give the bicarbonate:\n\n$$(\\mathrm{NH_4})_2\\mathrm{CO_3} + \\mathrm{H_2O} + \\mathrm{CO_2} \\to 2\\,\\mathrm{NH_4HCO_3}.$$\n\nOxygen would be an oxidant, and nothing here is being oxidised; the step is simply the carbonate–bicarbonate equilibrium pushed by excess $\\mathrm{CO_2}$.\n\n$$\\mathrm{B} = \\mathrm{CO_2}.$$\n\n**C — by exchanging ions.** In saturated brine the sodium and ammonium salts swap partners:\n\n$$\\mathrm{NH_4HCO_3} + \\mathrm{NaCl} \\to \\mathrm{NH_4Cl} + \\mathrm{NaHCO_3}.$$\n\nSodium bicarbonate is the least soluble of the four and precipitates out, which is what drives the exchange. The equation as printed also forces it: one sodium, one hydrogen and one carbonate group are left over.\n\n$$\\mathrm{C} = \\mathrm{NaHCO_3}.$$\n\n**The answer is A – $\\mathrm{H_2O}$ ; B – $\\mathrm{CO_2}$ ; C – $\\mathrm{NaHCO_3}$.**",
+   "svg": null,
+   "status": "published",
+   "notes": "$\\mathrm{Na_2CO_3}$ is the end product of the process, but only after a further step — the bicarbonate is filtered off and calcined, $2\\mathrm{NaHCO_3} \\to \\mathrm{Na_2CO_3} + \\mathrm{H_2O} + \\mathrm{CO_2}$, which also returns the carbon dioxide to the tower. The question stops one step short of it, which is what makes options 1 and 4 tempting."
+  }
+ ]
+}
