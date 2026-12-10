@@ -72,6 +72,23 @@ for (const q of published) {
   if (q.option_svgs && q.option_svgs.length !== (q.options?.length || 0))
     problems.push(`${where}: option_svgs does not line up with the options`);
 
+  /* Marking scheme. Every JEE Advanced paper marks its sections differently — the negative on a
+   * multi-correct question is −2 in 2022–2025 and −1 in 2026, and a numerical section runs +3 or +4
+   * with or without a negative — so a published Advanced question that can be partially or
+   * negatively marked must carry its own paper's scheme. */
+  if (q.exam === "jee-advanced" && ["multi", "numerical"].includes(q.format)) {
+    const ms = q.marking_scheme;
+    if (!ms) problems.push(`${where}: Advanced ${q.format} question with no marking scheme attached`);
+    else {
+      if (typeof ms.full !== "number") problems.push(`${where}: marking scheme has no full marks`);
+      if (typeof ms.wrong !== "number") problems.push(`${where}: marking scheme has no negative marks`);
+      if (q.format === "multi" && (ms.partial ?? []).length !== 3)
+        problems.push(`${where}: multi-correct question whose scheme lists ${(ms.partial ?? []).length} partial-credit tiers`);
+      for (const t of ms.partial ?? [])
+        if (typeof t.marks !== "number") problems.push(`${where}: a partial-credit tier has no marks`);
+    }
+  }
+
   /* Source defects. A question whose source paper failed to print one option may still be published,
    * but only as an honest placeholder, and only when that option is not the answer: otherwise the
    * reader would be asked to pick an option whose text nobody can read. Both directions are checked,

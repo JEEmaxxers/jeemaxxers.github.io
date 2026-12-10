@@ -26,16 +26,36 @@ let attempts = load();
 
 /* ---------- marking ---------------------------------------------------------------------------- */
 
-/** JEE Advanced partial marking for a multiple-correct question. */
-function partialMarks(chosen, correct) {
+/* Each JEE Advanced paper marks its own sections, so the scheme travels with the card in
+ * data-marking: { f: full, w: negative, p: [[tier, marks], ...] }. Where a card carries none — an
+ * older record, or a Main question — these are the values the cards assumed before. */
+const DEFAULT_MARKING = { f: 4, w: -2, p: [[3, 3], [2, 2], [1, 1]] };
+
+function readMarking(card) {
+  const raw = card.dataset.marking;
+  if (!raw) return DEFAULT_MARKING;
+  try {
+    const m = JSON.parse(raw);
+    if (typeof m.f !== "number" || typeof m.w !== "number") return DEFAULT_MARKING;
+    return { f: m.f, w: m.w, p: Array.isArray(m.p) ? m.p : [] };
+  } catch { return DEFAULT_MARKING; }
+}
+
+const signed = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : "0");
+
+/** Partial marking for a multiple-correct question, under its own paper's scheme. */
+function partialMarks(chosen, correct, scheme) {
+  const s = scheme || DEFAULT_MARKING;
+  const tier = (t) => (s.p.find((x) => x[0] === t) || [])[1];
   const wrong = chosen.filter((i) => !correct.includes(i)).length;
   const hit = chosen.filter((i) => correct.includes(i)).length;
-  if (wrong > 0) return { marks: -2, label: "−2" };
+  if (wrong > 0) return { marks: s.w, label: signed(s.w) };
   if (chosen.length === 0) return { marks: 0, label: "0" };
-  if (hit === correct.length) return { marks: 4, label: "+4" };
-  if (correct.length === 4 && hit === 3) return { marks: 3, label: "+3" };
-  if (correct.length >= 3 && hit === 2) return { marks: 2, label: "+2" };
-  if (correct.length >= 2 && hit === 1) return { marks: 1, label: "+1" };
+  if (hit === correct.length) return { marks: s.f, label: signed(s.f) };
+  // The tiers are the paper's own; one it does not offer simply scores nothing.
+  if (correct.length === 4 && hit === 3 && tier(3) !== undefined) return { marks: tier(3), label: signed(tier(3)) };
+  if (correct.length >= 3 && hit === 2 && tier(2) !== undefined) return { marks: tier(2), label: signed(tier(2)) };
+  if (correct.length >= 2 && hit === 1 && tier(1) !== undefined) return { marks: tier(1), label: signed(tier(1)) };
   return { marks: 0, label: "0" };
 }
 
@@ -67,6 +87,9 @@ function setUpCard(card, page) {
   // Every option must carry its own index; one that does not would read as NaN and poison the
   // comparison for the whole card, so it is dropped rather than silently mismarked.
   const opts = [...card.querySelectorAll(".opt")].filter((o) => Number.isInteger(Number(o.dataset.i)));
+  const marking = readMarking(card);
+  // A card that brought its own scheme is scored by that paper; one that did not falls back.
+  const schemeLabel = card.dataset.marking ? "This paper's marking" : "JEE Advanced marking";
 
   if (!reveal || !disclose) return null;
 
@@ -141,6 +164,7 @@ function setUpCard(card, page) {
     markOption(optionAt(chosen), right ? "chosen-right" : "chosen-wrong");
     if (!right) markOption(optionAt(correctOne), "missed");
     setState(right ? "Correct" : "Incorrect", right ? "text-emerald-700 dark:text-emerald-400" : "text-rose-700 dark:text-rose-400");
+    if (card.dataset.marking) scoreOut.textContent = `${schemeLabel}: ${signed(right ? marking.f : marking.w)}`;
     say(right ? "Correct." : `Incorrect. The correct answer is option ${correctOne + 1}.`);
     record(right ? "correct" : "wrong", [chosen]);
     lock();
@@ -163,16 +187,16 @@ function setUpCard(card, page) {
       else if (picked && !isRight) markOption(o, "chosen-wrong");
       else if (!picked && isRight) markOption(o, "missed");
     }
-    const { marks, label } = partialMarks(chosen, correctSet);
-    const all = marks === 4;
+    const { marks, label } = partialMarks(chosen, correctSet, marking);
+    const all = marks === marking.f;
     const verdict = all ? "correct" : marks > 0 ? "partial" : "wrong";
     setState(all ? "Correct" : marks > 0 ? "Partly correct" : "Incorrect",
              all ? "text-emerald-700 dark:text-emerald-400"
                  : marks > 0 ? "text-amber-700 dark:text-amber-400"
                  : "text-rose-700 dark:text-rose-400");
-    scoreOut.textContent = `JEE Advanced marking: ${label}`;
+    scoreOut.textContent = `${schemeLabel}: ${label}`;
     say(`${all ? "All correct" : marks > 0 ? "Partly correct" : "Incorrect"}. ` +
-        `Correct options: ${correctSet.map((i) => i + 1).join(", ")}. Marks under JEE Advanced partial marking: ${label}.`);
+        `Correct options: ${correctSet.map((i) => i + 1).join(", ")}. Marks under ${schemeLabel.toLowerCase()}: ${label}.`);
     record(verdict, chosen);
     lock();
   }
@@ -185,6 +209,7 @@ function setUpCard(card, page) {
     if (ok === null) { input.focus(); say("That is not a number."); return; }
     input.dataset.mark = ok ? "chosen-right" : "chosen-wrong";
     setState(ok ? "Correct" : "Incorrect", ok ? "text-emerald-700 dark:text-emerald-400" : "text-rose-700 dark:text-rose-400");
+    if (card.dataset.marking) scoreOut.textContent = `${schemeLabel}: ${signed(ok ? marking.f : marking.w)}`;
     const shown = Number.isFinite(tol) && tol > 0 ? `${card.dataset.correct} (± ${tol})` : card.dataset.correct;
     say(ok ? "Correct." : `Incorrect. The correct answer is ${shown}.`);
     record(ok ? "correct" : "wrong", typed.trim());

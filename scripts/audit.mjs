@@ -222,6 +222,18 @@ if (existsSync(SOLVED_ROOT)) {
         if (q.svg && /<image\b|base64|xlink:href/i.test(q.svg))
           fail(r, "raster inside an svg", `${q.id} embeds an image rather than drawn vector shapes`);
 
+        /* Every JEE Advanced paper marks its own sections, so a published Advanced question that can
+         * be partially or negatively marked must carry that paper's scheme, with every figure in it. */
+        if (q.exam === "jee-advanced" && ["multi", "numerical"].includes(q.format)) {
+          const ms = q.marking_scheme;
+          if (!ms) fail(r, "no marking scheme", `${q.id} is an Advanced ${q.format} question with no marking scheme`);
+          else if (typeof ms.full !== "number" || typeof ms.wrong !== "number")
+            fail(r, "incomplete marking scheme", `${q.id} has a marking scheme without full or negative marks`);
+          else if (q.format === "multi" &&
+                   ((ms.partial ?? []).length !== 3 || (ms.partial ?? []).some((t) => typeof t.marks !== "number")))
+            fail(r, "incomplete marking scheme", `${q.id} is multi-correct without three complete partial-credit tiers`);
+        }
+
         /* A placeholder stands where the source paper failed to print an option. It must be declared,
          * it must be the only one, and it must never be the option the key selects. */
         const ph = (q.options ?? [])
