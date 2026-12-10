@@ -17,7 +17,7 @@
    "id": "range-and-angle-relations",
    "name": "Range, angle and time of flight",
    "approach_note": "Everything follows from $R = \\dfrac{u^{2}\\sin 2\\theta}{g}$ and $T = \\dfrac{2u\\sin\\theta}{g}$. Complementary angles give the same range, and for that pair the handy identity is $R = \\dfrac{g\\,T_1T_2}{2}$, which removes $u$ and $\\theta$ in one step.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "velocity-from-parametric-coordinates",
@@ -46,6 +46,7 @@
  ],
  "years": [
   2026,
+  2025,
   2024,
   2022
  ],
@@ -53,7 +54,7 @@
   "single",
   "numerical"
  ],
- "count": 6,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q29",
@@ -181,6 +182,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q30",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.kinematics",
+   "chapter_name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
+   "subtopic": "phy.kinematics.projectile-motion",
+   "pattern_id": "range-and-angle-relations",
+   "format": "single",
+   "question": "Two balls with the same mass and the same initial speed are projected at different angles, in such a way that the maximum height reached by the first ball is 8 times that of the second ball. If $T_{1}$ and $T_{2}$ are the total times of flight of the first and the second ball respectively, then the ratio $T_{1}:T_{2}$ is",
+   "options": [
+    "$\\sqrt2:1$",
+    "$2:1$",
+    "$2\\sqrt2:1$",
+    "Option (4) is unreadable in the official question paper."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$2\\sqrt2:1$"
+   },
+   "answer_source": "official",
+   "solution": "Both the height and the time of flight are set by the *vertical* component of the velocity alone, $u_{y}=u\\sin\\theta$:\n\n$$H=\\frac{u_{y}^{2}}{2g},\\qquad T=\\frac{2u_{y}}{g}.$$\n\nEliminating $u_{y}$ between them,\n\n$$u_{y}=\\sqrt{2gH}\\quad\\Longrightarrow\\quad T=\\frac{2\\sqrt{2gH}}{g}\\ \\propto\\ \\sqrt{H}.$$\n\nSo the time of flight goes as the square root of the maximum height, whatever the angles are. With $H_{1}=8H_{2}$,\n\n$$\\frac{T_{1}}{T_{2}}=\\sqrt{\\frac{H_{1}}{H_{2}}}=\\sqrt{8}=2\\sqrt2 .$$\n\nThe equal speeds and equal masses are not needed for the ratio; they only guarantee that such a pair of angles exists ($\\sin\\theta_{1}=2\\sqrt2\\,\\sin\\theta_{2}$).",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 4
   },
   {
    "id": "jee-main-2024-01-31-s1-q51",

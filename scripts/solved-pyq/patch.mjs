@@ -82,6 +82,10 @@ for (const [id, p] of Object.entries(patch)) {
   if (p.svg_spec !== undefined) q.svg = renderSpec(p.svg_spec);
   if (p.option_svg_specs !== undefined) q.option_svgs = p.option_svg_specs.map((s) => (s ? renderSpec(s) : ""));
   if (p.notes !== undefined) q.notes = p.notes;
+  // One option did not print in the source paper. The slot carries the fixed placeholder sentence and
+  // this field names it (1-based), so the build and the audit can both insist that the placeholder is
+  // never the keyed answer.
+  if (p.source_defect !== undefined) q.source_defect = p.source_defect;
   if (p.format !== undefined) q.format = p.format;
   if (p.chapter !== undefined) {
     q.chapter = p.chapter;

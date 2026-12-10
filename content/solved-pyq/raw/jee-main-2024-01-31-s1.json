@@ -230,23 +230,24 @@
    "subtopic": "mat.quadratic.roots-and-coefficients",
    "pattern_id": "two-equations-linked-by-their-roots",
    "format": "single",
-   "question": "Let a be the sum of all coefficients in the expansion of (1-2x+2x^2)^2023 (3-4x^2+2x^3)^2024 and b = lim(x->0) [ integral from 0 to x of log(1+t)/(t^2024 + 1) dt ] / x^2. If the equations c x^2 + d x + e = 0 and 2b x^2 + a x + 4 = 0 have a common root, where c, d, e are real, then d : c : e equals",
+   "question": "Let $a$ be the sum of all coefficients in the expansion of $(1-2x+2x^{2})^{2023}\\,(3-4x^{2}+2x^{3})^{2024}$ and\n\n$$b=\\lim_{x\\to 0}\\frac{\\displaystyle\\int_{0}^{x}\\frac{\\log(1+t)}{t^{2024}+1}\\,dt}{x^{2}}.$$\n\nIf the equations $cx^{2}+dx+e=0$ and $2bx^{2}+ax+4=0$ have a common root, where $c,d,e\\in\\mathbb{R}$, then $d:c:e$ equals",
    "options": [
-    "(option text missing in the source: printed as ': 1 : 4', the first number having dropped out)",
-    "1 : 1 : 4",
-    "4 : 1 : 4",
-    "1 : 2 : 4"
+    "Option (1) is unreadable in the official question paper.",
+    "$1:1:4$",
+    "$4:1:4$",
+    "$1:2:4$"
    ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": "1 : 1 : 4"
+    "text": "$1:1:4$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The sum of the coefficients is the value at $x=1$.** Writing the expansion as $\\sum a_k x^k$, the sum $\\sum a_k$ is what you get by substituting $x=1$:\n\n$$a=(1-2+2)^{2023}(3-4+2)^{2024}=1^{2023}\\cdot 1^{2024}=1 .$$\n\n**The limit.** Both the numerator and the denominator vanish at $x=0$, so L'Hopital applies, and the numerator differentiates by the fundamental theorem of calculus:\n\n$$b=\\lim_{x\\to 0}\\frac{\\dfrac{\\log(1+x)}{x^{2024}+1}}{2x}=\\lim_{x\\to 0}\\frac{\\log(1+x)}{2x\\,(x^{2024}+1)} .$$\n\nAs $x\\to 0$, $\\log(1+x)\\sim x$ and $x^{2024}+1\\to 1$, so $b=\\tfrac12$ and $2b=1$.\n\n**The second equation is therefore** $x^{2}+x+4=0$, whose discriminant is $1-16=-15<0$. Its two roots are a conjugate pair of non-real numbers.\n\n**Forcing the first equation.** $c,d,e$ are real, and a real quadratic cannot have exactly one non-real root: non-real roots of a real polynomial come in conjugate pairs. So if $cx^{2}+dx+e=0$ shares one root with $x^{2}+x+4=0$, it shares the other one too, and the two quadratics have the same root pair. Two quadratics with the same roots are proportional, so\n\n$$c:d:e=1:1:4 .$$\n\nThe first two entries are equal, so swapping them changes nothing: $d:c:e=1:1:4$.\n\n(Note that $c\\ne 0$ is forced here — a linear equation with real coefficients could not have a non-real root at all.)",
    "svg": null,
-   "status": "held",
-   "notes": "HELD - option (1) is printed in the source as ': 1 : 4' with the first number missing, so the option cannot be transcribed faithfully. The mathematics is unambiguous and agrees with the official key, which selects option (2). Putting x = 1 gives a = (1-2+2)^2023 (3-4+2)^2024 = 1. L'Hopital on b gives log(1+x)/(x^2024+1) over 2x, which tends to 1/2, so 2b = 1 and the second equation is x^2 + x + 4 = 0, whose discriminant is -15 < 0. A real-coefficient quadratic sharing one complex root must share the conjugate too, so c x^2 + d x + e is proportional to x^2 + x + 4 and c : d : e = 1 : 1 : 4, giving d : c : e = 1 : 1 : 4. Second question held from the 2024-01-31-s1 paper for an option that did not print; the three earlier defects in that paper left the text readable at the left margin, but this one is genuinely absent."
+   "status": "published",
+   "notes": "",
+   "source_defect": 1
   },
   {
    "id": "jee-main-2024-01-31-s1-q08",
@@ -431,21 +432,27 @@
    "chapter": "mat.circles",
    "chapter_name": "Circles",
    "chapter_source": "verified",
-   "subtopic": null,
-   "pattern_id": null,
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "a-diameter-of-one-circle-as-a-chord-of-another",
    "format": "single",
-   "question": "If one of the diameters of the circle $x^2 + y^2 - 10x + 4y + 13 = 0$ is a chord of another circle C, whose center is the point of intersection of the lines $2x + 3y = 12$ and $3x - 2y = 5$, then the radius of the circle C is:",
-   "options": [],
+   "question": "If one of the diameters of the circle $x^{2}+y^{2}-10x+4y+13=0$ is a chord of another circle $C$, whose centre is the point of intersection of the lines $2x+3y=12$ and $3x-2y=5$, then the radius of the circle $C$ is",
+   "options": [
+    "$\\sqrt{20}$",
+    "$6$",
+    "Option (3) is unreadable in the official question paper.",
+    "$4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$6$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The small circle.** $x^{2}+y^{2}-10x+4y+13=0$ has centre $(5,-2)$ and radius\n\n$$r=\\sqrt{5^{2}+(-2)^{2}-13}=\\sqrt{25+4-13}=4 .$$\n\n**The centre of $C$.** Solve the two lines together. From $2x+3y=12$ and $3x-2y=5$, take $2\\times$ the first plus $3\\times$ the second: $13x=39$, so $x=3$, and then $y=2$. The centre of $C$ is $(3,2)$.\n\n**Why the perpendicular distance is forced.** The chord in question is a *diameter* of the small circle, so its midpoint is $(5,-2)$. For any chord of $C$, the perpendicular dropped from the centre of $C$ meets the chord exactly at its midpoint. So the foot of that perpendicular is $(5,-2)$, and the perpendicular distance from $(3,2)$ to the chord is simply the distance between the two centres:\n\n$$d=\\sqrt{(5-3)^{2}+(-2-2)^{2}}=\\sqrt{4+16}=\\sqrt{20}.$$\n\nNothing has to be assumed about *which* diameter it is: the midpoint condition picks out the one perpendicular to the line of centres by itself.\n\n**Half-chord, distance, radius.** The chord has length $2r=8$, so its half-length is $4$, and\n\n$$R^{2}=d^{2}+4^{2}=20+16=36,\\qquad R=6 .$$",
    "svg": null,
-   "status": "held",
-   "notes": "HELD - the source does not state the question usably. Option (3) is a broken image in the source paper, so the four options cannot be transcribed in full. Our own working gives radius 6: the circle x^2 + y^2 - 10x + 4y + 13 = 0 has centre (5, -2) and radius 4, the two lines meet at (3, 2), the distance between those centres is sqrt(20), and sqrt(20 + 16) = 6, which matches the legible option (2). Published only once the missing option can be read."
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
   },
   {
    "id": "jee-main-2024-01-31-s1-q14",

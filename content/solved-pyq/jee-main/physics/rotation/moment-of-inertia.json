@@ -23,7 +23,7 @@
    "id": "redistributing-mass-into-new-shapes",
    "name": "Mass redistributed into new shapes at constant density",
    "approach_note": "The material is the same, so the density is unchanged: equate $m/V$ to find the new dimensions before touching any moment of inertia. Then apply the standard formula for each shape, taking care that a disc about its **diameter** is $\\tfrac14 ma^2$, not $\\tfrac12 ma^2$.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "parallel-axis-over-a-group-of-bodies",
@@ -34,13 +34,14 @@
  ],
  "years": [
   2026,
+  2025,
   2021
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 3,
+ "count": 4,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q50",
@@ -102,6 +103,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q28",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 28,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.moment-of-inertia",
+   "pattern_id": "redistributing-mass-into-new-shapes",
+   "format": "single",
+   "question": "A rod of linear mass density $\\lambda$ and length $L$ is bent to form a ring of radius $R$. The moment of inertia of the ring about any of its diameters is",
+   "options": [
+    "Option (1) is unreadable in the official question paper.",
+    "$\\dfrac{\\lambda L^{3}}{8\\pi^{2}}$",
+    "$\\dfrac{\\lambda L^{3}}{4\\pi^{2}}$",
+    "$\\dfrac{\\lambda L^{3}}{16\\pi^{2}}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{\\lambda L^{3}}{8\\pi^{2}}$"
+   },
+   "answer_source": "official",
+   "solution": "Bending the rod changes neither its mass nor its length, so both carry straight over to the ring.\n\n**Mass.** $M=\\lambda L$.\n\n**Radius.** The length becomes the circumference: $L=2\\pi R$, so $R=\\dfrac{L}{2\\pi}$.\n\n**The diameter axis.** About an axis through the centre and perpendicular to its plane a ring has $I_{\\perp}=MR^{2}$. The two diameters in the plane are equivalent, so by the perpendicular-axis theorem $I_{\\perp}=I_{d}+I_{d}$, giving\n\n$$I_{d}=\\frac{MR^{2}}{2}.$$\n\n**Substitute.**\n\n$$I_{d}=\\frac{1}{2}(\\lambda L)\\left(\\frac{L}{2\\pi}\\right)^{2}=\\frac{\\lambda L^{3}}{8\\pi^{2}} .$$",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 1
   },
   {
    "id": "jee-main-2021-02-26-s1-q05",

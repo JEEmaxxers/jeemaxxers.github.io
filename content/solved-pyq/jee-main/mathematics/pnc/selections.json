@@ -42,17 +42,24 @@
    "name": "Selections that must not contain a given pair together",
    "approach_note": "\"X and Y not both in\" is counted backwards: **all** selections minus those containing both. Putting both in uses up two of the places, so the subtraction is a smaller binomial on the remaining people and places. Only the constrained side of the problem is adjusted — the unconstrained factor multiplies at the end, untouched.",
    "count": 1
+  },
+  {
+   "id": "triangles-from-points-with-some-collinear",
+   "name": "Triangles from points when some are collinear",
+   "approach_note": "Count every selection of three points, then remove the degenerate ones: $\\binom{n}{3}-\\binom{m}{3}$ for a set of $m$ collinear points among $n$. Three points fail to make a triangle exactly when they are collinear, so one subtraction per collinear set is all that is needed.",
+   "count": 1
   }
  ],
  "years": [
   2026,
+  2025,
   2022
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s2-q17",
@@ -180,6 +187,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q07",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.pnc",
+   "chapter_name": "Permutations & Combinations",
+   "subtopic": "mat.pnc.selections",
+   "pattern_id": "triangles-from-points-with-some-collinear",
+   "format": "single",
+   "question": "There are 12 points in a plane, no three of which are in the same straight line, except 5 points which are collinear. Then the total number of triangles that can be formed with the vertices at any three of these 12 points is",
+   "options": [
+    "$210$",
+    "$220$",
+    "Option (3) is unreadable in the official question paper.",
+    "$230$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$210$"
+   },
+   "answer_source": "official",
+   "solution": "Count every choice of three points first, then strike out the choices that fail to be a triangle.\n\n**All selections.**\n\n$$\\binom{12}{3}=\\frac{12\\cdot 11\\cdot 10}{6}=220 .$$\n\n**The degenerate ones.** Three points make a triangle unless they are collinear. The only collinear triples available are three of the five points on the special line, since no other three points are collinear:\n\n$$\\binom{5}{3}=10 .$$\n\n**Triangles.**\n\n$$220-10=210 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
   },
   {
    "id": "jee-main-2022-06-26-s1-q22",

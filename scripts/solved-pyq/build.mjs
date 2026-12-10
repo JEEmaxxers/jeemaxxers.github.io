@@ -36,6 +36,9 @@ for (const s of taxonomy.subjects)
 const subtopicNames = JSON.parse(readFileSync(join(ROOT, "subtopics.json"), "utf8"));
 const patterns = JSON.parse(readFileSync(join(ROOT, "patterns.json"), "utf8"));
 
+// The one wording allowed to stand in for an option the source paper did not print.
+const PLACEHOLDER = (n) => `Option (${n}) is unreadable in the official question paper.`;
+
 const problems = [];
 const all = [];
 for (const f of readdirSync(RAW).filter((x) => x.endsWith(".json")).sort()) {
@@ -68,6 +71,25 @@ for (const q of published) {
     if (g && /<image\b|base64/i.test(g)) problems.push(`${where}: svg embeds a raster image`);
   if (q.option_svgs && q.option_svgs.length !== (q.options?.length || 0))
     problems.push(`${where}: option_svgs does not line up with the options`);
+
+  /* Source defects. A question whose source paper failed to print one option may still be published,
+   * but only as an honest placeholder, and only when that option is not the answer: otherwise the
+   * reader would be asked to pick an option whose text nobody can read. Both directions are checked,
+   * so neither the placeholder nor the flag can be left behind on its own. */
+  const ph = (q.options ?? []).map((o, i) => (o === PLACEHOLDER(i + 1) ? i : -1)).filter((i) => i >= 0);
+  if (q.source_defect !== undefined && !ph.includes(q.source_defect - 1))
+    problems.push(`${where}: source_defect names option ${q.source_defect}, which does not carry the placeholder sentence`);
+  if (ph.length > 1) problems.push(`${where}: more than one option is a placeholder`);
+  for (const i of ph) {
+    if (q.source_defect !== i + 1)
+      problems.push(`${where}: option ${i + 1} is a placeholder but source_defect does not name it`);
+    if (q.answer?.kind === "option" && q.answer.index === i)
+      problems.push(`${where}: the keyed answer is the placeholder option ${i + 1}`);
+    if (q.answer?.kind === "options" && q.answer.indices.includes(i))
+      problems.push(`${where}: the keyed answer includes the placeholder option ${i + 1}`);
+  }
+  if (/unreadable in the official question paper/.test(q.options?.join(" ") ?? "") && !ph.length)
+    problems.push(`${where}: an option claims a source defect but does not use the exact placeholder sentence`);
 }
 if (problems.length) {
   console.error(`solved-pyq build failed — ${problems.length} problem(s):`);

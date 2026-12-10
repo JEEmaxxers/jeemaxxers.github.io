@@ -17,7 +17,7 @@
    "id": "count-unpaired-electrons-from-the-configuration",
    "name": "Counting unpaired electrons",
    "approach_note": "Write the ion's configuration by removing $ns$ electrons **before** $(n-1)d$ ones, then fill the $d$ (or $f$) set by Hund's rule and count the singly occupied orbitals. Zero unpaired means diamagnetic; everything else is paramagnetic.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "coloured-or-diamagnetic-from-partially-filled-shells",
@@ -28,13 +28,14 @@
  ],
  "years": [
   2026,
+  2025,
   2022
  ],
  "formats": [
   "numerical",
   "single"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s2-q74",
@@ -129,6 +130,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q58",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 58,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.d-f-block",
+   "chapter_name": "d- and f-Block Elements",
+   "subtopic": "che.d-f-block.colour-and-magnetic-behaviour",
+   "pattern_id": "count-unpaired-electrons-from-the-configuration",
+   "format": "single",
+   "question": "The correct decreasing order of the spin-only magnetic moments (in BM) of the ions $\\mathrm{Cu^{+}}$, $\\mathrm{Cu^{2+}}$, $\\mathrm{Cr^{2+}}$ and $\\mathrm{Cr^{3+}}$ is",
+   "options": [
+    "$\\mathrm{Cr^{3+}>Cr^{2+}>Cu^{+}>Cu^{2+}}$",
+    "$\\mathrm{Cu^{+}>Cu^{2+}>Cr^{3+}>Cr^{2+}}$",
+    "$\\mathrm{Cr^{2+}>Cr^{3+}>Cu^{2+}>Cu^{+}}$",
+    "Option (4) is unreadable in the official question paper."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\mathrm{Cr^{2+}>Cr^{3+}>Cu^{2+}>Cu^{+}}$"
+   },
+   "answer_source": "official",
+   "solution": "The spin-only moment $\\mu=\\sqrt{n(n+2)}$ BM rises with $n$, the number of unpaired electrons, so the whole question is a count of unpaired $d$ electrons.\n\n**Configurations.** Copper is $[\\mathrm{Ar}]3d^{10}4s^{1}$ and chromium is $[\\mathrm{Ar}]3d^{5}4s^{1}$; the $4s$ electrons go first on ionisation.\n\n| Ion | $d$ configuration | $n$ | $\\mu=\\sqrt{n(n+2)}$ |\n| --- | --- | --- | --- |\n| $\\mathrm{Cr^{2+}}$ | $3d^{4}$ | 4 | $\\sqrt{24}=4.90$ |\n| $\\mathrm{Cr^{3+}}$ | $3d^{3}$ | 3 | $\\sqrt{15}=3.87$ |\n| $\\mathrm{Cu^{2+}}$ | $3d^{9}$ | 1 | $\\sqrt{3}=1.73$ |\n| $\\mathrm{Cu^{+}}$ | $3d^{10}$ | 0 | $0$ |\n\n($3d^{4}$ and $3d^{3}$ are counted as free ions, where the five $d$ orbitals are degenerate and Hund's rule keeps every electron unpaired.)\n\n**Order.**\n\n$$\\mathrm{Cr^{2+}}>\\mathrm{Cr^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{Cu^{+}} .$$",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 4
   },
   {
    "id": "jee-main-2022-06-26-s1-q86",

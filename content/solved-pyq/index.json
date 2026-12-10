@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "exams": {
   "jee-main": {
    "name": "JEE Main",
-   "count": 994,
+   "count": 1005,
    "years": [
     2026,
     2025,
@@ -16,7 +16,7 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 329,
+     "count": 334,
      "units": [
       {
        "name": "General & Mechanics",
@@ -242,7 +242,7 @@
          "slug": "rotation",
          "fullSlug": "phy-rotation",
          "name": "Rotational Motion",
-         "count": 12,
+         "count": 13,
          "subtopics": [
           {
            "id": "phy.rotation.kinematics-torque-and-angular-momentum",
@@ -278,6 +278,29 @@
            ]
           },
           {
+           "id": "phy.rotation.moment-of-inertia",
+           "slug": "moment-of-inertia",
+           "name": "Moment of inertia",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "equating-two-moments-of-inertia",
+             "name": "Equating the moments of inertia of two bodies",
+             "count": 1
+            },
+            {
+             "id": "redistributing-mass-into-new-shapes",
+             "name": "Mass redistributed into new shapes at constant density",
+             "count": 2
+            },
+            {
+             "id": "parallel-axis-over-a-group-of-bodies",
+             "name": "Parallel axis applied body by body",
+             "count": 1
+            }
+           ]
+          },
+          {
            "id": "phy.rotation.rolling-motion",
            "slug": "rolling-motion",
            "name": "Rolling motion",
@@ -301,29 +324,6 @@
             {
              "id": "kinetic-energy-of-a-rolling-body",
              "name": "Kinetic energy of a rolling body",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "phy.rotation.moment-of-inertia",
-           "slug": "moment-of-inertia",
-           "name": "Moment of inertia",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "equating-two-moments-of-inertia",
-             "name": "Equating the moments of inertia of two bodies",
-             "count": 1
-            },
-            {
-             "id": "redistributing-mass-into-new-shapes",
-             "name": "Mass redistributed into new shapes at constant density",
-             "count": 1
-            },
-            {
-             "id": "parallel-axis-over-a-group-of-bodies",
-             "name": "Parallel axis applied body by body",
              "count": 1
             }
            ]
@@ -747,7 +747,7 @@
          "slug": "waves",
          "fullSlug": "phy-waves",
          "name": "Waves & Sound",
-         "count": 4,
+         "count": 6,
          "subtopics": [
           {
            "id": "phy.waves.reading-a-wave-equation",
@@ -768,6 +768,24 @@
            ]
           },
           {
+           "id": "phy.waves.waves-on-a-string",
+           "slug": "waves-on-a-string",
+           "name": "Waves on a stretched string",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "tension-from-a-wave-equation-and-linear-density",
+             "name": "Tension from a wave equation and the linear density",
+             "count": 1
+            },
+            {
+             "id": "wave-speed-and-the-radius-of-the-string",
+             "name": "Wave speed and the radius of the string",
+             "count": 1
+            }
+           ]
+          },
+          {
            "id": "phy.waves.organ-pipes-and-resonance",
            "slug": "organ-pipes-and-resonance",
            "name": "Organ pipes and resonance",
@@ -781,14 +799,14 @@
            ]
           },
           {
-           "id": "phy.waves.waves-on-a-string",
-           "slug": "waves-on-a-string",
-           "name": "Waves on a stretched string",
+           "id": "phy.waves.superposition-of-harmonic-waves",
+           "slug": "superposition-of-harmonic-waves",
+           "name": "Superposition of harmonic waves",
            "count": 1,
            "patterns": [
             {
-             "id": "tension-from-a-wave-equation-and-linear-density",
-             "name": "Tension from a wave equation and the linear density",
+             "id": "resultant-amplitude-and-phase-from-two-waves",
+             "name": "Resultant amplitude and phase from two harmonic waves",
              "count": 1
             }
            ]
@@ -800,7 +818,7 @@
          "slug": "kinematics",
          "fullSlug": "phy-kinematics",
          "name": "Kinematics (1D, 2D, Projectile, Relative Motion)",
-         "count": 15,
+         "count": 16,
          "subtopics": [
           {
            "id": "phy.kinematics.motion-in-a-straight-line",
@@ -839,12 +857,12 @@
            "id": "phy.kinematics.projectile-motion",
            "slug": "projectile-motion",
            "name": "Projectile motion",
-           "count": 6,
+           "count": 7,
            "patterns": [
             {
              "id": "range-and-angle-relations",
              "name": "Range, angle and time of flight",
-             "count": 2
+             "count": 3
             },
             {
              "id": "velocity-from-parametric-coordinates",
@@ -1179,18 +1197,18 @@
          "slug": "electrostatics",
          "fullSlug": "phy-electrostatics",
          "name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-         "count": 15,
+         "count": 16,
          "subtopics": [
           {
            "id": "phy.electrostatics.gauss-law-and-conductors",
            "slug": "gauss-law-and-conductors",
            "name": "Gauss's law and conductors",
-           "count": 6,
+           "count": 7,
            "patterns": [
             {
              "id": "flux-from-enclosed-charge",
              "name": "Flux through a closed surface from the charge it encloses",
-             "count": 1
+             "count": 2
             },
             {
              "id": "two-conductors-joined-by-a-wire",
@@ -2467,7 +2485,7 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 329,
+     "count": 331,
      "units": [
       {
        "name": "Physical Chemistry",
@@ -3623,18 +3641,18 @@
          "slug": "d-f-block",
          "fullSlug": "che-d-f-block",
          "name": "d- and f-Block Elements",
-         "count": 18,
+         "count": 19,
          "subtopics": [
           {
            "id": "che.d-f-block.colour-and-magnetic-behaviour",
            "slug": "colour-and-magnetic-behaviour",
            "name": "Colour and magnetic behaviour",
-           "count": 4,
+           "count": 5,
            "patterns": [
             {
              "id": "count-unpaired-electrons-from-the-configuration",
              "name": "Counting unpaired electrons",
-             "count": 3
+             "count": 4
             },
             {
              "id": "coloured-or-diamagnetic-from-partially-filled-shells",
@@ -3806,7 +3824,7 @@
          "slug": "coordination",
          "fullSlug": "che-coordination",
          "name": "Coordination Compounds",
-         "count": 20,
+         "count": 21,
          "subtopics": [
           {
            "id": "che.coordination.crystal-field-theory-and-cfse",
@@ -3835,12 +3853,12 @@
            "id": "che.coordination.magnetic-behaviour-of-complexes",
            "slug": "magnetic-behaviour-of-complexes",
            "name": "Magnetic behaviour of complexes",
-           "count": 4,
+           "count": 5,
            "patterns": [
             {
              "id": "spin-only-moment-and-unpaired-electrons",
              "name": "Unpaired electrons and the spin-only moment",
-             "count": 4
+             "count": 5
             }
            ]
           },
@@ -4758,7 +4776,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 336,
+     "count": 340,
      "units": [
       {
        "name": "Algebra",
@@ -4900,8 +4918,46 @@
          "slug": "pnc",
          "fullSlug": "mat-pnc",
          "name": "Permutations & Combinations",
-         "count": 14,
+         "count": 15,
          "subtopics": [
+          {
+           "id": "mat.pnc.selections",
+           "slug": "selections",
+           "name": "Selections, distributions and integer solutions",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "selection-with-a-minimum-from-each-group",
+             "name": "Selection with a minimum from each group",
+             "count": 1
+            },
+            {
+             "id": "split-a-group-across-labelled-places",
+             "name": "Splitting a group across labelled places",
+             "count": 1
+            },
+            {
+             "id": "non-negative-integer-solutions",
+             "name": "Non-negative integer solutions of a linear equation",
+             "count": 1
+            },
+            {
+             "id": "first-to-n-wins-a-series",
+             "name": "A series won by the first to n wins",
+             "count": 1
+            },
+            {
+             "id": "selection-excluding-a-forbidden-pair",
+             "name": "Selections that must not contain a given pair together",
+             "count": 1
+            },
+            {
+             "id": "triangles-from-points-with-some-collinear",
+             "name": "Triangles from points when some are collinear",
+             "count": 1
+            }
+           ]
+          },
           {
            "id": "mat.pnc.arrangements",
            "slug": "arrangements",
@@ -4931,39 +4987,6 @@
             {
              "id": "words-of-fixed-length-from-a-word-with-repeated-letters",
              "name": "Words of fixed length from a source word with repeated letters",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "mat.pnc.selections",
-           "slug": "selections",
-           "name": "Selections, distributions and integer solutions",
-           "count": 5,
-           "patterns": [
-            {
-             "id": "selection-with-a-minimum-from-each-group",
-             "name": "Selection with a minimum from each group",
-             "count": 1
-            },
-            {
-             "id": "split-a-group-across-labelled-places",
-             "name": "Splitting a group across labelled places",
-             "count": 1
-            },
-            {
-             "id": "non-negative-integer-solutions",
-             "name": "Non-negative integer solutions of a linear equation",
-             "count": 1
-            },
-            {
-             "id": "first-to-n-wins-a-series",
-             "name": "A series won by the first to n wins",
-             "count": 1
-            },
-            {
-             "id": "selection-excluding-a-forbidden-pair",
-             "name": "Selections that must not contain a given pair together",
              "count": 1
             }
            ]
@@ -5420,13 +5443,13 @@
          "slug": "quadratic",
          "fullSlug": "mat-quadratic",
          "name": "Quadratic Equations & Theory of Equations",
-         "count": 15,
+         "count": 16,
          "subtopics": [
           {
            "id": "mat.quadratic.roots-and-coefficients",
            "slug": "roots-and-coefficients",
            "name": "Relations between roots and coefficients",
-           "count": 7,
+           "count": 8,
            "patterns": [
             {
              "id": "sum-and-product-with-a-relation",
@@ -5436,7 +5459,7 @@
             {
              "id": "two-equations-linked-by-their-roots",
              "name": "Two equations linked by their roots",
-             "count": 2
+             "count": 3
             },
             {
              "id": "extremes-of-sum-and-product",
@@ -5926,7 +5949,7 @@
          "slug": "straight-lines",
          "fullSlug": "mat-straight-lines",
          "name": "Straight Lines & Pair of Lines",
-         "count": 11,
+         "count": 12,
          "subtopics": [
           {
            "id": "mat.straight-lines.triangle-centres-and-loci",
@@ -5983,7 +6006,7 @@
            "id": "mat.straight-lines.distances-angles-and-triangles",
            "slug": "distances-angles-and-triangles",
            "name": "Distances, angles and the triangles lines form",
-           "count": 2,
+           "count": 3,
            "patterns": [
             {
              "id": "classifying-the-triangle-formed-by-three-lines",
@@ -5993,6 +6016,11 @@
             {
              "id": "equilateral-triangle-with-a-side-on-a-given-line",
              "name": "Equilateral triangle with one side on a given line",
+             "count": 1
+            },
+            {
+             "id": "rotating-a-line-about-a-point-on-it",
+             "name": "Rotating a line about a point on it",
              "count": 1
             }
            ]
@@ -6022,13 +6050,13 @@
          "slug": "circles",
          "fullSlug": "mat-circles",
          "name": "Circles",
-         "count": 12,
+         "count": 13,
          "subtopics": [
           {
            "id": "mat.circles.chords-and-points",
            "slug": "chords-and-points",
            "name": "Chords, midpoints and loci",
-           "count": 5,
+           "count": 6,
            "patterns": [
             {
              "id": "chord-with-a-given-midpoint",
@@ -6053,6 +6081,11 @@
             {
              "id": "area-of-a-triangle-on-a-perpendicular-chord",
              "name": "Area of a triangle built on a perpendicular chord",
+             "count": 1
+            },
+            {
+             "id": "a-diameter-of-one-circle-as-a-chord-of-another",
+             "name": "A diameter of one circle as a chord of another",
              "count": 1
             }
            ]
@@ -6869,10 +6902,10 @@
   }
  },
  "totals": {
-  "published": 994,
-  "held": 26,
+  "published": 1005,
+  "held": 15,
   "notTranscribed": 0,
   "subtopics": 274,
-  "patterns": 780
+  "patterns": 781
  }
 }

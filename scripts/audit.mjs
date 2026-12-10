@@ -221,6 +221,23 @@ if (existsSync(SOLVED_ROOT)) {
         if (heldIds.has(q.id)) fail(r, "held question published", `${q.id} is held in the raw file but appears here`);
         if (q.svg && /<image\b|base64|xlink:href/i.test(q.svg))
           fail(r, "raster inside an svg", `${q.id} embeds an image rather than drawn vector shapes`);
+
+        /* A placeholder stands where the source paper failed to print an option. It must be declared,
+         * it must be the only one, and it must never be the option the key selects. */
+        const ph = (q.options ?? [])
+          .map((o, i) => (o === `Option (${i + 1}) is unreadable in the official question paper.` ? i : -1))
+          .filter((i) => i >= 0);
+        if (ph.length > 1) fail(r, "placeholder option", `${q.id} has more than one placeholder option`);
+        if (q.source_defect !== undefined && !ph.includes(q.source_defect - 1))
+          fail(r, "placeholder option", `${q.id} declares source_defect ${q.source_defect} with no placeholder there`);
+        for (const i of ph) {
+          if (q.source_defect !== i + 1)
+            fail(r, "placeholder option", `${q.id} has an undeclared placeholder at option ${i + 1}`);
+          const keyed = q.answer?.kind === "option" ? [q.answer.index]
+                      : q.answer?.kind === "options" ? q.answer.indices : [];
+          if (keyed.includes(i))
+            fail(r, "placeholder is the answer", `${q.id} keys option ${i + 1}, which is the unreadable one`);
+        }
         used.add(q.pattern_id);
       }
       for (const p2 of doc.patterns || [])
@@ -295,6 +312,16 @@ for (const p of answerPages) {
       const n = (part.match(/class="opt"/g) || []).length;
       if (idxs.length !== n) fail(r, "unanswerable card", `${id} has ${n} options but ${idxs.length} indices`);
       if (new Set(idxs).size !== idxs.length) fail(r, "unanswerable card", `${id} repeats an option index`);
+    }
+
+    // The same rule again, this time against the served HTML: whatever the data says, the option the
+    // checker accepts must not be the one the source paper failed to print.
+    const keyedIdx = new Set(correct.split(",").map((x) => x.trim()).filter(Boolean));
+    for (const chunk of part.split(/class="opt" data-i="/).slice(1)) {
+      const i = /^(\d+)/.exec(chunk)?.[1];
+      const body = chunk.split(/<\/(?:button|label)>/)[0];
+      if (i && keyedIdx.has(i) && /is unreadable in the official question paper/.test(body))
+        fail(r, "placeholder is the answer", `${id} accepts option ${Number(i) + 1}, which is marked unreadable`);
     }
 
     // A tooltip would hand the answer over without an attempt.

@@ -35,26 +35,33 @@ is used anywhere, and no third-party solution was consulted.
 | | Questions |
 | --- | ---: |
 | In the batch | 345 |
-| **Published** | **325** |
-| Held (not published) | 20 |
+| **Published** | **336** |
+| Held (not published) | 9 |
 | Not yet transcribed | 0 |
 
 | | Physics | Chemistry | Mathematics | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Published questions | 107 | 107 | 111 | 325 |
-| Subtopics used | 67 | 70 | 61 | 198 |
-| Patterns used | 102 | 100 | 100 | 302 |
+| Published questions | 112 | 109 | 115 | 336 |
+| Subtopics used | 70 | 70 | 62 | 202 |
+| Patterns used | 107 | 100 | 105 | 312 |
 
 Most batch-2 questions reuse subtopics and patterns that batch 1 already
 created; the figures above count what batch 2 actually touches, not what it
 adds.
 
+Every per-chapter row in section 2 was recomputed from the records themselves in
+this pass rather than carried forward. Five rows had drifted: Alcohols, Phenols &
+Ethers, Aldehydes, Ketones & Carboxylic Acids, Redox Reactions & Electrochemistry
+and Binomial Theorem each listed one pattern more than the records use, and
+Haloalkanes & Haloarenes listed one subtopic and one pattern more. The question
+counts were right throughout; only the taxonomy columns had gone stale.
+
 ### Combined
 
-994 published, 26 held, nothing left to transcribe, of 1020 questions in the two
-batches. Every JEE Main question in the archive has now been worked through.
-Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 26 held questions confirmed absent from
+1005 published, 15 held, nothing left to transcribe, of 1020 questions in the
+two batches. Every JEE Main question in the archive has now been worked through.
+Built site: 684 pages. `node scripts/audit.mjs --dist` passes.
+0 KaTeX render errors in `dist/`. All 15 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -156,11 +163,11 @@ Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
 | --- | --- | ---: | ---: | ---: |
 | Physics | Laws of Motion & Friction | 8 | 6 | 8 |
 | Physics | Mechanical Properties of Solids (Elasticity) | 6 | 3 | 5 |
-| Physics | Electrostatics: Charges, Field, Gauss's Law, Potential | 5 | 2 | 5 |
+| Physics | Electrostatics: Charges, Field, Gauss's Law, Potential | 6 | 2 | 6 |
 | Physics | Semiconductor Electronics | 5 | 3 | 4 |
-| Physics | Kinematics (1D, 2D, Projectile, Relative Motion) | 5 | 2 | 5 |
+| Physics | Kinematics (1D, 2D, Projectile, Relative Motion) | 6 | 2 | 6 |
 | Physics | Units, Dimensions & Errors | 5 | 2 | 3 |
-| Physics | Rotational Motion | 4 | 3 | 4 |
+| Physics | Rotational Motion | 5 | 3 | 5 |
 | Physics | Oscillations (SHM) | 5 | 3 | 5 |
 | Physics | Capacitance & Capacitors | 4 | 3 | 4 |
 | Physics | Current Electricity | 5 | 3 | 5 |
@@ -169,16 +176,16 @@ Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
 | Chemistry | Purification, Estimation & Tests of Organic Compounds | 8 | 4 | 7 |
 | Chemistry | General Organic Chemistry | 6 | 4 | 5 |
 | Chemistry | p-Block Elements (Groups 13–18) | 6 | 4 | 6 |
-| Chemistry | Coordination Compounds | 5 | 4 | 5 |
-| Chemistry | d- and f-Block Elements | 5 | 4 | 5 |
-| Chemistry | Alcohols, Phenols & Ethers | 6 | 2 | 6 |
+| Chemistry | Coordination Compounds | 6 | 4 | 5 |
+| Chemistry | d- and f-Block Elements | 6 | 4 | 5 |
+| Chemistry | Alcohols, Phenols & Ethers | 6 | 2 | 5 |
 | Chemistry | Atomic Structure | 5 | 3 | 5 |
-| Chemistry | Aldehydes, Ketones & Carboxylic Acids | 4 | 3 | 5 |
+| Chemistry | Aldehydes, Ketones & Carboxylic Acids | 4 | 3 | 4 |
 | Chemistry | Solutions | 5 | 2 | 5 |
-| Chemistry | Redox Reactions & Electrochemistry | 5 | 3 | 5 |
+| Chemistry | Redox Reactions & Electrochemistry | 5 | 3 | 4 |
 | Mathematics | Definite Integration & Area Under Curves | 13 | 4 | 8 |
-| Mathematics | Binomial Theorem | 6 | 3 | 6 |
-| Mathematics | Quadratic Equations & Theory of Equations | 5 | 3 | 5 |
+| Mathematics | Binomial Theorem | 6 | 3 | 5 |
+| Mathematics | Quadratic Equations & Theory of Equations | 6 | 3 | 6 |
 | Mathematics | Conic Sections (Parabola, Ellipse, Hyperbola) | 6 | 4 | 6 |
 | Mathematics | Three-Dimensional Geometry (Lines & Planes) | 9 | 5 | 9 |
 | Mathematics | Differential Equations | 8 | 4 | 7 |
@@ -186,7 +193,7 @@ Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
 | Mathematics | Matrices & Determinants | 7 | 4 | 6 |
 | Mathematics | Sets, Relations & Functions | 7 | 4 | 6 |
 | Mathematics | Vectors | 5 | 3 | 5 |
-| Mathematics | Straight Lines | 4 | 2 | 4 |
+| Mathematics | Straight Lines | 5 | 2 | 5 |
 | Mathematics | Applications of Derivatives | 5 | 4 | 5 |
 | Mathematics | Probability | 5 | 3 | 5 |
 | Mathematics | Sequences & Series | 5 | 3 | 5 |
@@ -195,17 +202,17 @@ Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Mechanical Properties of Fluids | 4 | 4 | 4 |
 | Physics | Wave Optics | 4 | 3 | 4 |
 | Physics | Dual Nature of Matter & Radiation | 4 | 2 | 4 |
-| Physics | Waves | 2 | 2 | 2 |
+| Physics | Waves | 4 | 3 | 4 |
 | Physics | Kinetic Theory of Gases | 4 | 2 | 4 |
 | Chemistry | Chemical Bonding & Molecular Structure | 4 | 3 | 4 |
-| Chemistry | Haloalkanes & Haloarenes | 4 | 3 | 4 |
+| Chemistry | Haloalkanes & Haloarenes | 4 | 2 | 3 |
 | Chemistry | Biomolecules | 3 | 3 | 3 |
 | Chemistry | Qualitative & Quantitative Analysis | 4 | 1 | 4 |
 | Chemistry | Some Basic Concepts of Chemistry (Mole Concept) | 4 | 3 | 4 |
 | Chemistry | Chemical Thermodynamics | 4 | 2 | 4 |
 | Chemistry | Equilibrium | 4 | 2 | 3 |
 | Chemistry | Chemical Kinetics | 4 | 4 | 4 |
-| Mathematics | Permutations & Combinations | 3 | 2 | 3 |
+| Mathematics | Permutations & Combinations | 4 | 2 | 4 |
 | Mathematics | Inverse Trigonometric Functions | 4 | 2 | 4 |
 | Physics | Electromagnetic Induction | 4 | 2 | 4 |
 | Physics | Magnetic Effects of Current | 3 | 2 | 3 |
@@ -213,7 +220,7 @@ Built site: 683 pages. `node scripts/audit.mjs --dist` passes.
 | Physics | Electromagnetic Waves | 3 | 2 | 3 |
 | Chemistry | Classification of Elements & Periodicity | 3 | 2 | 3 |
 | Chemistry | Hydrocarbons | 3 | 2 | 3 |
-| Mathematics | Circles | 2 | 2 | 2 |
+| Mathematics | Circles | 3 | 2 | 3 |
 | Mathematics | Trigonometry | 3 | 3 | 3 |
 | Physics | Centre of Mass & Collisions | 2 | 1 | 2 |
 | Physics | Thermal Properties of Matter | 2 | 2 | 2 |
@@ -258,9 +265,14 @@ confirms.
 
 ### Batch 2
 
-Twenty more are held. Three are disagreements with the official key; the other
-seventeen are questions the source itself does not state usably — the paper itself does not print something we would
-have to invent in order to publish the question faithfully.
+Nine are held. Eleven further questions whose source paper failed to print one
+option are now published under the source-defect policy set out at the end of
+this section; they were held in the earlier passes of this batch.
+
+Of the nine, three are disagreements with the official key or questions whose
+key we cannot reconstruct, and six are questions the source itself does not state
+usably — the paper does not print something we would have to invent in order to
+publish the question faithfully.
 
 | Id | Subtopic | Why we held it |
 | --- | --- | --- |
@@ -269,28 +281,60 @@ have to invent in order to publish the question faithfully.
 | `jee-main-2021-02-26-s1-q13` | `phy.capacitance.networks-and-steady-state` | The printed condition has no real solution: parallel capacitance is always at least 4 times series capacitance (AM–GM), and the question asks for the case 15/4 = 3.75. The official key independently drops the question as a bonus. |
 | `jee-main-2022-06-26-s1-q71` | `che.p-block.groups-15-and-16` | The key gives red P₄ for "A + alkali → an oxoacid with no P–H bond", and no option reproduces that chemistry: white P₄ gives H₃PO₂ (two P–H), P₂O₃/H₃PO₃ gives H₃PO₃ (one P–H), and red phosphorus is not attacked by alkali at all. |
 | `jee-main-2022-06-26-s1-q77` | `che.goc.electronic-effects` | Four stereochemically drawn enamines that we could neither redraw faithfully nor derive with confidence. |
-| `jee-main-2024-01-31-s1-q07` | `mat.quadratic.roots-and-coefficients` | Option (1) is printed as ": 1 : 4", its first number missing. Our ratio 1 : 1 : 4 agrees with the key, which selects option (2). |
-| `jee-main-2025-04-08-s2-q07` | `mat.pnc.selections` | Option (3) is a broken image in the source paper. Our count, C(12,3) − C(5,3) = 220 − 10 = 210, agrees with the key, which selects option (1). |
-| `jee-main-2025-04-08-s2-q39` | `phy.magnetic-effects.field-produced-by-currents` | Option (1) is a broken image in the source paper, and unusually it is the one our derivation points to: the branches carry 2I/3 and I/3 in opposite senses about the centre, giving √2 μ₀I/(3πa), which none of the three legible options matches. |
-| `jee-main-2025-04-08-s2-q28` | `phy.rotation.moment-of-inertia` | Option (1) is a broken image. Our λL³/8π² agrees with the key, which selects option (2). |
-| `jee-main-2025-04-08-s2-q30` | `phy.kinematics.projectile-motion` | Option (4) is a broken image. Our ratio 2√2 : 1 agrees with the key, which selects option (3). |
-| `jee-main-2025-04-08-s2-q36` | `phy.electrostatics.gauss-law-and-conductors` | Option (3) is a broken image in the source paper. Our derivation agrees with the key. |
-| `jee-main-2025-04-08-s2-q45` | `phy.semiconductors.diode-circuits` | Option (2) prints only the unit "V", its numeral having dropped out. Our derivation (0 V) agrees with the key, which selects option (2). |
-| `jee-main-2025-04-08-s2-q55` | `che.coordination.bonding-theories-and-metal-carbonyls` | Option (3) is a broken image. The key also records two accepted answers here, reflecting the real sp³d² / d²sp³ disagreement over [CrF₆]³⁻. |
-| `jee-main-2025-04-08-s2-q58` | `che.d-f-block.colour-and-magnetic-behaviour` | Option (4) is a broken image. Our ordering (Cr²⁺ > Cr³⁺ > Cu²⁺ > Cu⁺) agrees with the key. |
-| `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3) is a broken image. Our chemistry agrees with the key. |
-| `jee-main-2025-04-08-s2-q10` | `mat.straight-lines.distances-angles-and-triangles` | Option (3) is a broken image. Our value (4) agrees with the key, which selects option (4). |
-| `jee-main-2025-04-08-s2-q34` | `phy.waves.waves-on-a-string` | Option (3) is a broken image. Our ratio 2 agrees with the key, which selects option (2). |
-| `jee-main-2025-04-08-s2-q40` | `phy.waves.superposition-of-harmonic-waves` | Option (2) is a broken image. Our pair [2 sqrt(3), pi/6] agrees with the key, which selects option (1). |
-| `jee-main-2024-01-31-s1-q13` | `mat.circles` | Option (3) is a broken image. Our radius 6 agrees with the key, which selects option (2). The first broken-option case outside the 2025-04-08-s2 paper. |
+| `jee-main-2025-04-08-s2-q39` | `phy.magnetic-effects.field-produced-by-currents` | **The unreadable option is the answer.** Option (1) is a broken image in the source paper, and it is the one our derivation points to: the branches carry 2I/3 and I/3 in opposite senses about the centre, giving √2 μ₀I/(3πa), which none of the three legible options matches. Publishing it would ask the reader to pick an option whose text nobody can read. |
+| `jee-main-2025-04-08-s2-q45` | `phy.semiconductors.diode-circuits` | **The unreadable option is the answer.** Option (2) prints only the unit "V", its numeral having dropped out, and that option is the one the key selects. Our derivation gives 0 V, which is almost certainly what it read, but "almost certainly" is not a transcription. |
+| `jee-main-2025-04-08-s2-q55` | `che.coordination.bonding-theories-and-metal-carbonyls` | Option (3) is a broken image, and here the key itself records **two** accepted answers, 4 and 3, reflecting the real sp³d² / d²sp³ disagreement over [CrF₆]³⁻. With the key split between two mutually exclusive values there is no single derivation to match, so the source-defect policy does not apply. |
 | `jee-main-2021-02-26-s1-q47` | `che.amines` | The two clues cannot both be met by any printed option. The Hinsberg result demands a secondary amine; ammonolysis of ethyl chloride demands diethylamine; diethylamine is not offered. The key's option (2) carries one CH₂ more than diethylamine, confirmed by enlarging the crop. |
 
-Twelve of these seventeen come from the same paper, `jee-main-2025-04-08-s2`, whose
-source crops carry a recurring rendering failure in one option. **Open
-decision:** we have held them for faithfulness. The alternative is to publish
-with a "(option text missing in the source)" placeholder — the answer is never
-the missing option except in q45, and our derivation matches the key in every
-one of them. Flagged for a call rather than switched silently.
+### Source defects: published with a declared placeholder
+
+The open decision logged here in the previous pass has been settled. A question
+whose source paper failed to print one option may now be published, but only
+when **both** of these hold:
+
+1. our own derivation, made before the key was consulted, agrees with the
+   official key; and
+2. the option that did not print is **not** the one the key selects.
+
+The missing option is then shown in its own slot as the single fixed sentence
+*"Option (n) is unreadable in the official question paper."* — never guessed at,
+never filled in from what it probably said. The record carries a `source_defect`
+field naming that option; the card shows a **Source defect** badge and a short
+line explaining what is missing; and the placeholder stays a perfectly ordinary
+selectable option, so the checker marks it wrong like any other wrong choice.
+
+Two checks keep the rule honest, and both were negative-tested by forcing a key
+onto a placeholder and watching them fire:
+
+- `scripts/solved-pyq/build.mjs` refuses to build if a placeholder is the keyed
+  answer, if a placeholder is undeclared, if `source_defect` names an option that
+  carries no placeholder, if a question has more than one, or if an option claims
+  a defect in any other wording.
+- `scripts/audit.mjs` repeats the rule against the generated page data **and**
+  against the served HTML, where it compares the rendered placeholder against the
+  `data-correct` the checker actually uses.
+
+Eleven questions are published this way. Nine of them come from the same paper,
+`jee-main-2025-04-08-s2`, whose source crops carry a recurring rendering failure
+in one option.
+
+| Id | Subtopic | The option that did not print |
+| --- | --- | --- |
+| `jee-main-2024-01-31-s1-q07` | `mat.quadratic.roots-and-coefficients` | Option (1), printed as ": 1 : 4" with its first number dropped out. |
+| `jee-main-2024-01-31-s1-q13` | `mat.circles.chords-and-points` | Option (3), a broken image. |
+| `jee-main-2025-04-08-s2-q07` | `mat.pnc.selections` | Option (3), a broken image. |
+| `jee-main-2025-04-08-s2-q10` | `mat.straight-lines.distances-angles-and-triangles` | Option (3), a broken image. |
+| `jee-main-2025-04-08-s2-q28` | `phy.rotation.moment-of-inertia` | Option (1), a broken image. |
+| `jee-main-2025-04-08-s2-q30` | `phy.kinematics.projectile-motion` | Option (4), a broken image. |
+| `jee-main-2025-04-08-s2-q34` | `phy.waves.waves-on-a-string` | Option (3), a broken image. |
+| `jee-main-2025-04-08-s2-q36` | `phy.electrostatics.gauss-law-and-conductors` | Option (3), a broken image. |
+| `jee-main-2025-04-08-s2-q40` | `phy.waves.superposition-of-harmonic-waves` | Option (2), a broken image. |
+| `jee-main-2025-04-08-s2-q58` | `che.d-f-block.colour-and-magnetic-behaviour` | Option (4), a broken image. |
+| `jee-main-2025-04-08-s2-q60` | `che.coordination.magnetic-behaviour-of-complexes` | Option (3), a broken image. |
+
+Two questions from the same paper stay held because the unreadable option is the
+one the key selects (q39, q45), and a third because the key records two accepted
+answers for it (q55). Those three are in the table above this one.
 
 ---
 
@@ -326,8 +370,8 @@ as a drawing, and were retyped rather than redrawn:
 
 | | Count |
 | --- | ---: |
-| Subtopics added to `subtopics.json` | 218 |
-| Patterns added to `patterns.json` | 532 |
+| Subtopics in `subtopics.json` | 274 |
+| Patterns in `patterns.json` | 781 |
 
 Two questions were retagged away from the chapter the private platform's
 metadata gave them, because the chemistry in them belongs elsewhere:

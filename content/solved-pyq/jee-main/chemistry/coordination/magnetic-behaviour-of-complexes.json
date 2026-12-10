@@ -17,18 +17,19 @@
    "id": "spin-only-moment-and-unpaired-electrons",
    "name": "Unpaired electrons and the spin-only moment",
    "approach_note": "Three steps every time: find the metal's $d^n$ count from its oxidation state, decide high or low spin from the ligand's place in the spectrochemical series and the geometry, then count unpaired electrons $n$ and use $\\mu=\\sqrt{n(n+2)}$ BM. Useful anchors: $n=1,2,3,4,5$ give $1.73$, $2.83$, $3.87$, $4.90$ and $5.92$ BM.",
-   "count": 4
+   "count": 5
   }
  ],
  "years": [
   2026,
+  2025,
   2024
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 4,
+ "count": 5,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q62",
@@ -118,6 +119,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q60",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 60,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.coordination",
+   "chapter_name": "Coordination Compounds",
+   "subtopic": "che.coordination.magnetic-behaviour-of-complexes",
+   "pattern_id": "spin-only-moment-and-unpaired-electrons",
+   "format": "single",
+   "question": "Match LIST-I with LIST-II.\n\n| LIST-I (Complex / species) | LIST-II (Shape and magnetic moment) |\n| --- | --- |\n| A. $[\\mathrm{Ni(CO)_4}]$ | I. Tetrahedral, 2.8 BM |\n| B. $[\\mathrm{Ni(CN)_4}]^{2-}$ | II. Square planar, 0 BM |\n| C. $[\\mathrm{NiCl_4}]^{2-}$ | III. Tetrahedral, 0 BM |\n| D. $[\\mathrm{MnBr_4}]^{2-}$ | IV. Tetrahedral, 5.9 BM |\n\nChoose the correct answer from the options given below.",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-III, B-II, C-I, D-IV",
+    "Option (3) is unreadable in the official question paper.",
+    "A-III, B-IV, C-II, D-I"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "A-III, B-II, C-I, D-IV"
+   },
+   "answer_source": "official",
+   "solution": "Work out the oxidation state, then the $d$ count, then let the ligand's field strength decide whether the electrons pair up.\n\n**A. $[\\mathrm{Ni(CO)_4}]$.** CO is neutral, so nickel is in the zero oxidation state: $3d^{8}4s^{2}$. CO is a very strong field ligand, and it drives the configuration to $3d^{10}4s^{0}$, leaving the $4s$ and three $4p$ orbitals for $sp^{3}$ hybridisation. **Tetrahedral, no unpaired electrons, 0 BM — III.**\n\n**B. $[\\mathrm{Ni(CN)_4}]^{2-}$.** Four $\\mathrm{CN^{-}}$ give $\\mathrm{Ni^{2+}}$, which is $3d^{8}$. $\\mathrm{CN^{-}}$ is a strong field ligand, so the two unpaired $d$ electrons pair up, one $3d$ orbital is freed, and the hybridisation is $dsp^{2}$. **Square planar, 0 BM — II.**\n\n**C. $[\\mathrm{NiCl_4}]^{2-}$.** Again $\\mathrm{Ni^{2+}}$, $3d^{8}$, but $\\mathrm{Cl^{-}}$ is a weak field ligand and cannot force pairing. The two unpaired electrons stay, and the hybridisation is $sp^{3}$: $\\mu=\\sqrt{2\\cdot 4}=2.83$ BM. **Tetrahedral, 2.8 BM — I.**\n\n**D. $[\\mathrm{MnBr_4}]^{2-}$.** Four $\\mathrm{Br^{-}}$ give $\\mathrm{Mn^{2+}}$, which is $3d^{5}$. $\\mathrm{Br^{-}}$ is weak field, so the ion is high spin with all five electrons unpaired: $\\mu=\\sqrt{5\\cdot 7}=5.92$ BM, $sp^{3}$. **Tetrahedral, 5.9 BM — IV.**\n\nSo A-III, B-II, C-I, D-IV.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
   },
   {
    "id": "jee-main-2024-01-31-s1-q86",

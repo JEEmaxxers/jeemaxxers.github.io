@@ -17,7 +17,7 @@
    "id": "flux-from-enclosed-charge",
    "name": "Flux through a closed surface from the charge it encloses",
    "approach_note": "Gauss's law only cares about the charge inside: $\\phi=\\dfrac{q_{\\text{enc}}}{\\varepsilon_0}$. So the work is geometric — for each surface check which charges fall inside it, add those with their signs, and ignore everything outside however close it sits.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "two-conductors-joined-by-a-wire",
@@ -45,7 +45,7 @@
  "formats": [
   "single"
  ],
- "count": 6,
+ "count": 7,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q34",
@@ -178,6 +178,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2025-04-08-s2-q36",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 36,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-from-enclosed-charge",
+   "format": "single",
+   "question": "An infinitely long wire has a uniform linear charge density of $2\\ \\mathrm{nC\\,m^{-1}}$. The net flux through a Gaussian cube of side $\\sqrt3$ cm, when the wire passes through the two corners of the cube that are furthest apart, is $x\\ \\mathrm{N\\,m^{2}\\,C^{-1}}$, where $x$ is",
+   "options": [
+    "$0.72\\pi$",
+    "$6.48\\pi$",
+    "Option (3) is unreadable in the official question paper.",
+    "$2.16\\pi$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$2.16\\pi$"
+   },
+   "answer_source": "official",
+   "solution": "Gauss's law needs only the charge *inside* the cube, so the whole question is: how much of the wire does the cube contain?\n\n**The length inside.** The two corners furthest apart are the ends of a body diagonal, so the wire runs along the body diagonal. For a cube of side $s$ that length is $s\\sqrt3$:\n\n$$\\ell=\\sqrt3\\ \\mathrm{cm}\\times\\sqrt3=3\\ \\mathrm{cm}=3\\times10^{-2}\\ \\mathrm{m}.$$\n\n**Charge enclosed.**\n\n$$q=\\lambda\\ell=(2\\times10^{-9})(3\\times10^{-2})=6\\times10^{-11}\\ \\mathrm{C}.$$\n\n**Flux.** Using $\\dfrac{1}{\\varepsilon_{0}}=4\\pi k=4\\pi\\times 9\\times10^{9}$,\n\n$$\\Phi=\\frac{q}{\\varepsilon_{0}}=6\\times10^{-11}\\times 4\\pi\\times 9\\times10^{9}=2.16\\pi\\ \\mathrm{N\\,m^{2}\\,C^{-1}} .$$\n\nSo $x=2.16\\pi$. The field of the wire is not uniform over the faces and the flux is shared unevenly between them, but none of that matters: the total is fixed by the enclosed charge alone.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
   },
   {
    "id": "jee-main-2025-04-08-s2-q37",

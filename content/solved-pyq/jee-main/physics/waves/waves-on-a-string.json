@@ -18,16 +18,58 @@
    "name": "Tension from a wave equation and the linear density",
    "approach_note": "Read $\\omega$ and $k$ straight off the argument of the sine — the amplitude and its sign are irrelevant to the speed — then $v=\\omega/k$ and $T=\\mu v^{2}$. Convert $\\mu$ to kg m$^{-1}$ first: g cm$^{-1}$ multiplies by $10^{-1}$, not $10^{-3}$ or $10^{-5}$, because the gram and the centimetre both have to be converted.",
    "count": 1
+  },
+  {
+   "id": "wave-speed-and-the-radius-of-the-string",
+   "name": "Wave speed and the radius of the string",
+   "approach_note": "For a wire of circular cross-section, $\\mu=\\rho\\pi r^{2}$, so at fixed tension and material $v=\\sqrt{T/\\mu}\\propto1/r$ — **inversely as the radius, not as its square**. Halving the radius quarters the linear density and therefore doubles the speed. Writing $\\mu$ in terms of $\\rho$ and $r$ before taking the ratio keeps the power straight.",
+   "count": 1
   }
  ],
  "years": [
+  2025,
   2021
  ],
  "formats": [
+  "single",
   "numerical"
  ],
- "count": 1,
+ "count": 2,
  "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q34",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 34,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.waves",
+   "chapter_name": "Waves & Sound",
+   "subtopic": "phy.waves.waves-on-a-string",
+   "pattern_id": "wave-speed-and-the-radius-of-the-string",
+   "format": "single",
+   "question": "Two strings with circular cross-section, made of the same material, are stretched to the same tension. A transverse wave is then sent through each string. The speed of the wave in the first string, of radius $R$, is $v_{1}$, and that in the other string, of radius $R/2$, is $v_{2}$. Then $\\dfrac{v_{2}}{v_{1}}$ is",
+   "options": [
+    "$4$",
+    "$2$",
+    "Option (3) is unreadable in the official question paper.",
+    "$\\sqrt2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "answer_source": "official",
+   "solution": "**Speed on a string.** $v=\\sqrt{\\dfrac{T}{\\mu}}$, where $\\mu$ is the mass per unit length.\n\n**Write $\\mu$ in terms of the radius.** A length $\\ell$ of a string of radius $r$ and density $\\rho$ has mass $\\rho\\,(\\pi r^{2})\\,\\ell$, so\n\n$$\\mu=\\rho\\pi r^{2}.$$\n\n**Hence the dependence on $r$.** The material is the same ($\\rho$ fixed) and the tension is the same, so\n\n$$v=\\sqrt{\\frac{T}{\\rho\\pi r^{2}}}=\\frac{1}{r}\\sqrt{\\frac{T}{\\rho\\pi}}\\ \\propto\\ \\frac{1}{r}.$$\n\n**Ratio.** Halving the radius doubles the speed:\n\n$$\\frac{v_{2}}{v_{1}}=\\frac{r_{1}}{r_{2}}=\\frac{R}{R/2}=2 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
+  },
   {
    "id": "jee-main-2021-02-26-s1-q24",
    "exam": "jee-main",

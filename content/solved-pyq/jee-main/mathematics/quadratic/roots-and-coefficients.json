@@ -23,7 +23,7 @@
    "id": "two-equations-linked-by-their-roots",
    "name": "Two equations linked by their roots",
    "approach_note": "Write Vieta's two relations for **each** equation, which gives four equations. Then solve for the individual roots rather than trying to juggle the symmetric functions — once you know $\\alpha$ and $\\beta$ numerically, any expression built from them is just arithmetic.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "extremes-of-sum-and-product",
@@ -53,7 +53,7 @@
   "single",
   "numerical"
  ],
- "count": 7,
+ "count": 8,
  "questions": [
   {
    "id": "jee-main-2026-04-02-s1-q01",
@@ -219,6 +219,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q07",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.quadratic",
+   "chapter_name": "Quadratic Equations & Theory of Equations",
+   "subtopic": "mat.quadratic.roots-and-coefficients",
+   "pattern_id": "two-equations-linked-by-their-roots",
+   "format": "single",
+   "question": "Let $a$ be the sum of all coefficients in the expansion of $(1-2x+2x^{2})^{2023}\\,(3-4x^{2}+2x^{3})^{2024}$ and\n\n$$b=\\lim_{x\\to 0}\\frac{\\displaystyle\\int_{0}^{x}\\frac{\\log(1+t)}{t^{2024}+1}\\,dt}{x^{2}}.$$\n\nIf the equations $cx^{2}+dx+e=0$ and $2bx^{2}+ax+4=0$ have a common root, where $c,d,e\\in\\mathbb{R}$, then $d:c:e$ equals",
+   "options": [
+    "Option (1) is unreadable in the official question paper.",
+    "$1:1:4$",
+    "$4:1:4$",
+    "$1:2:4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$1:1:4$"
+   },
+   "answer_source": "official",
+   "solution": "**The sum of the coefficients is the value at $x=1$.** Writing the expansion as $\\sum a_k x^k$, the sum $\\sum a_k$ is what you get by substituting $x=1$:\n\n$$a=(1-2+2)^{2023}(3-4+2)^{2024}=1^{2023}\\cdot 1^{2024}=1 .$$\n\n**The limit.** Both the numerator and the denominator vanish at $x=0$, so L'Hopital applies, and the numerator differentiates by the fundamental theorem of calculus:\n\n$$b=\\lim_{x\\to 0}\\frac{\\dfrac{\\log(1+x)}{x^{2024}+1}}{2x}=\\lim_{x\\to 0}\\frac{\\log(1+x)}{2x\\,(x^{2024}+1)} .$$\n\nAs $x\\to 0$, $\\log(1+x)\\sim x$ and $x^{2024}+1\\to 1$, so $b=\\tfrac12$ and $2b=1$.\n\n**The second equation is therefore** $x^{2}+x+4=0$, whose discriminant is $1-16=-15<0$. Its two roots are a conjugate pair of non-real numbers.\n\n**Forcing the first equation.** $c,d,e$ are real, and a real quadratic cannot have exactly one non-real root: non-real roots of a real polynomial come in conjugate pairs. So if $cx^{2}+dx+e=0$ shares one root with $x^{2}+x+4=0$, it shares the other one too, and the two quadratics have the same root pair. Two quadratics with the same roots are proportional, so\n\n$$c:d:e=1:1:4 .$$\n\nThe first two entries are equal, so swapping them changes nothing: $d:c:e=1:1:4$.\n\n(Note that $c\\ne 0$ is forced here — a linear equation with real coefficients could not have a non-real root at all.)",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 1
   },
   {
    "id": "jee-main-2024-01-31-s1-q08",

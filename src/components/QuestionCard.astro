@@ -64,6 +64,11 @@ const badgeClass = q.answer_source === "official"
         {FORMAT_LABEL[q.format]}
       </span>
     )}
+    {q.source_defect && (
+      <span class="rounded bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+        Source defect
+      </span>
+    )}
     {kind === "bonus" && (
       <span class="rounded bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
         Dropped by NTA / bonus
@@ -121,6 +126,14 @@ const badgeClass = q.answer_source === "official"
         </li>
       ))}
     </ol>
+  )}
+
+  {q.source_defect && (
+    <p class="mt-2 text-xs text-amber-700 dark:text-amber-400">
+      Source defect: option ({q.source_defect}) did not print legibly in the official question paper, so its
+      text cannot be transcribed. Everything else here is the paper's own; the keyed answer is one of the
+      options that did print.
+    </p>
   )}
 
   {mode === "value" && (

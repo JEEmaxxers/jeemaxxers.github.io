@@ -1,0 +1,66 @@
+{
+ "exam": "jee-main",
+ "examName": "JEE Main",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.waves",
+ "chapterSlug": "waves",
+ "chapterFullSlug": "phy-waves",
+ "chapterName": "Waves & Sound",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.waves.superposition-of-harmonic-waves",
+ "subtopicSlug": "superposition-of-harmonic-waves",
+ "subtopicName": "Superposition of harmonic waves",
+ "patterns": [
+  {
+   "id": "resultant-amplitude-and-phase-from-two-waves",
+   "name": "Resultant amplitude and phase from two harmonic waves",
+   "approach_note": "Treat the two waves as phasors of lengths $A_{1},A_{2}$ separated by the phase difference $\\delta$. Then $A=\\sqrt{A_{1}^{2}+A_{2}^{2}+2A_{1}A_{2}\\cos\\delta}$ and $\\tan\\phi=\\dfrac{A_{2}\\sin\\delta}{A_{1}+A_{2}\\cos\\delta}$, the phase being measured from the **first** wave. Check the answer against the bounds $|A_{1}-A_{2}|\\le A\\le A_{1}+A_{2}$ before choosing.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q40",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 40,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.waves",
+   "chapter_name": "Waves & Sound",
+   "subtopic": "phy.waves.superposition-of-harmonic-waves",
+   "pattern_id": "resultant-amplitude-and-phase-from-two-waves",
+   "format": "single",
+   "question": "The amplitude and phase of the wave formed by the superposition of the two harmonic travelling waves $y_{1}(x,t)=4\\sin(kx-\\omega t)$ and $y_{2}(x,t)=2\\sin\\!\\left(kx-\\omega t+\\dfrac{2\\pi}{3}\\right)$ are (take the angular frequency of the resultant to be the same $\\omega$)",
+   "options": [
+    "$\\left[2\\sqrt3,\\ \\pi/6\\right]$",
+    "Option (2) is unreadable in the official question paper.",
+    "$\\left[\\sqrt3,\\ \\pi/6\\right]$",
+    "$\\left[6,\\ 2\\pi/3\\right]$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\left[2\\sqrt3,\\ \\pi/6\\right]$"
+   },
+   "answer_source": "official",
+   "solution": "Two waves of the same frequency add like two vectors (phasors) of lengths $a_{1}=4$ and $a_{2}=2$ with the angle $\\delta=\\dfrac{2\\pi}{3}$ between them.\n\n**Amplitude.**\n\n$$A=\\sqrt{a_{1}^{2}+a_{2}^{2}+2a_{1}a_{2}\\cos\\delta}=\\sqrt{16+4+2(4)(2)\\left(-\\tfrac12\\right)}=\\sqrt{20-8}=\\sqrt{12}=2\\sqrt3 .$$\n\n**Phase of the resultant, measured from the first wave.**\n\n$$\\tan\\phi=\\frac{a_{2}\\sin\\delta}{a_{1}+a_{2}\\cos\\delta}=\\frac{2\\cdot\\frac{\\sqrt3}{2}}{4+2\\left(-\\frac12\\right)}=\\frac{\\sqrt3}{3}=\\frac{1}{\\sqrt3},$$\n\nso $\\phi=\\dfrac{\\pi}{6}$ (the resultant phasor lies in the first quadrant, since both its components are positive).\n\nThe resultant is therefore $y=2\\sqrt3\\,\\sin\\!\\left(kx-\\omega t+\\dfrac{\\pi}{6}\\right)$: amplitude $2\\sqrt3$, phase $\\pi/6$.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 2
+  }
+ ]
+}

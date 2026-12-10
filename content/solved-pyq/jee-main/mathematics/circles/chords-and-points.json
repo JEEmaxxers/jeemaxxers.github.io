@@ -42,17 +42,24 @@
    "name": "Area of a triangle built on a perpendicular chord",
    "approach_note": "The chord perpendicular to a diameter is bisected by it, and the two pieces of the diameter multiply to give the square of the half-chord. Then the triangle's base is the whole chord and its height is the remaining piece of the diameter.",
    "count": 1
+  },
+  {
+   "id": "a-diameter-of-one-circle-as-a-chord-of-another",
+   "name": "A diameter of one circle as a chord of another",
+   "approach_note": "The midpoint of a chord is the foot of the perpendicular from the centre, so saying that a **diameter** of the small circle is a chord of the big one pins that foot at the small circle's centre. The distance between the two centres is then the perpendicular distance $d$, the half-chord is the small radius $r$, and $R^{2}=d^{2}+r^{2}$.",
+   "count": 1
   }
  ],
  "years": [
   2026,
+  2024,
   2021
  ],
  "formats": [
   "single",
   "numerical"
  ],
- "count": 5,
+ "count": 6,
  "questions": [
   {
    "id": "jee-main-2026-04-04-s1-q13",
@@ -175,6 +182,40 @@
    "svg": null,
    "status": "published",
    "notes": ""
+  },
+  {
+   "id": "jee-main-2024-01-31-s1-q13",
+   "exam": "jee-main",
+   "year": 2024,
+   "session": "jan",
+   "sitting": "31 Jan Shift 1",
+   "date": "2024-01-31",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.circles",
+   "chapter_name": "Circles",
+   "subtopic": "mat.circles.chords-and-points",
+   "pattern_id": "a-diameter-of-one-circle-as-a-chord-of-another",
+   "format": "single",
+   "question": "If one of the diameters of the circle $x^{2}+y^{2}-10x+4y+13=0$ is a chord of another circle $C$, whose centre is the point of intersection of the lines $2x+3y=12$ and $3x-2y=5$, then the radius of the circle $C$ is",
+   "options": [
+    "$\\sqrt{20}$",
+    "$6$",
+    "Option (3) is unreadable in the official question paper.",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$6$"
+   },
+   "answer_source": "official",
+   "solution": "**The small circle.** $x^{2}+y^{2}-10x+4y+13=0$ has centre $(5,-2)$ and radius\n\n$$r=\\sqrt{5^{2}+(-2)^{2}-13}=\\sqrt{25+4-13}=4 .$$\n\n**The centre of $C$.** Solve the two lines together. From $2x+3y=12$ and $3x-2y=5$, take $2\\times$ the first plus $3\\times$ the second: $13x=39$, so $x=3$, and then $y=2$. The centre of $C$ is $(3,2)$.\n\n**Why the perpendicular distance is forced.** The chord in question is a *diameter* of the small circle, so its midpoint is $(5,-2)$. For any chord of $C$, the perpendicular dropped from the centre of $C$ meets the chord exactly at its midpoint. So the foot of that perpendicular is $(5,-2)$, and the perpendicular distance from $(3,2)$ to the chord is simply the distance between the two centres:\n\n$$d=\\sqrt{(5-3)^{2}+(-2-2)^{2}}=\\sqrt{4+16}=\\sqrt{20}.$$\n\nNothing has to be assumed about *which* diameter it is: the midpoint condition picks out the one perpendicular to the line of centres by itself.\n\n**Half-chord, distance, radius.** The chord has length $2r=8$, so its half-length is $4$, and\n\n$$R^{2}=d^{2}+4^{2}=20+16=36,\\qquad R=6 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
   },
   {
    "id": "jee-main-2021-02-26-s1-q66",

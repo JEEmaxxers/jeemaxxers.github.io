@@ -24,17 +24,58 @@
    "name": "Equilateral triangle with one side on a given line",
    "approach_note": "The perpendicular distance from the opposite vertex to the line *is* the altitude, and for an equilateral triangle $h=\\tfrac{\\sqrt3}{2}a$. So compute the distance once, recover $a$, and finish with $\\text{area}=\\tfrac{\\sqrt3}{4}a^{2}$. Combining the two relations gives the shortcut $\\text{area}=h^{2}/\\sqrt3$ — you never need the vertices themselves.",
    "count": 1
+  },
+  {
+   "id": "rotating-a-line-about-a-point-on-it",
+   "name": "Rotating a line about a point on it",
+   "approach_note": "Rotation about a point of the line changes only the inclination, never the point. Clockwise through $\\theta$ sends inclination $\\alpha$ to $\\alpha-\\theta$, so read the new slope as a tangent and recover the angle — the exact values $\\tan 15^{\\circ}=2-\\sqrt3$ and $\\tan 75^{\\circ}=2+\\sqrt3$ turn up constantly here. Then use the distance condition on the **new** line to pin down the remaining unknown.",
+   "count": 1
   }
  ],
  "years": [
+  2025,
   2022,
   2021
  ],
  "formats": [
   "single"
  ],
- "count": 2,
+ "count": 3,
  "questions": [
+  {
+   "id": "jee-main-2025-04-08-s2-q10",
+   "exam": "jee-main",
+   "year": 2025,
+   "session": "April",
+   "sitting": "8 Apr Shift 2",
+   "date": "2025-04-08",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.straight-lines",
+   "chapter_name": "Straight Lines & Pair of Lines",
+   "subtopic": "mat.straight-lines.distances-angles-and-triangles",
+   "pattern_id": "rotating-a-line-about-a-point-on-it",
+   "format": "single",
+   "question": "A line passing through the point $P(a,0)$ makes an acute angle $\\alpha$ with the positive $x$-axis. Let this line be rotated about the point $P$ through an angle $\\dfrac{\\alpha}{2}$ in the clockwise direction. If in the new position the slope of the line is $2-\\sqrt3$ and its distance from the origin is $\\dfrac{1}{\\sqrt2}$, then the value of $3a^{2}\\tan^{2}\\alpha-2\\sqrt3$ is",
+   "options": [
+    "$8$",
+    "$5$",
+    "Option (3) is unreadable in the official question paper.",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$4$"
+   },
+   "answer_source": "official",
+   "solution": "**The new inclination.** Rotating clockwise through $\\alpha/2$ takes the inclination from $\\alpha$ to $\\alpha-\\dfrac{\\alpha}{2}=\\dfrac{\\alpha}{2}$. So\n\n$$\\tan\\frac{\\alpha}{2}=2-\\sqrt3 .$$\n\nThat value is $\\tan 15^{\\circ}$ (from $\\tan 15^{\\circ}=\\tan(45^{\\circ}-30^{\\circ})=\\dfrac{1-\\frac{1}{\\sqrt3}}{1+\\frac{1}{\\sqrt3}}=\\dfrac{\\sqrt3-1}{\\sqrt3+1}=2-\\sqrt3$), and $\\alpha$ is acute, so $\\dfrac{\\alpha}{2}=15^{\\circ}$ and $\\alpha=30^{\\circ}$.\n\n**The distance pins $a$.** The rotation keeps $P(a,0)$ fixed, so the new line still passes through it. A line through $(a,0)$ making angle $\\theta$ with the $x$-axis is at perpendicular distance $|a|\\sin\\theta$ from the origin — the right triangle with hypotenuse $OP=|a|$ and the angle $\\theta$ at $P$. Hence\n\n$$|a|\\sin 15^{\\circ}=\\frac{1}{\\sqrt2},\\qquad \\sin 15^{\\circ}=\\frac{\\sqrt3-1}{2\\sqrt2},$$\n\nso\n\n$$|a|=\\frac{1}{\\sqrt2}\\cdot\\frac{2\\sqrt2}{\\sqrt3-1}=\\frac{2}{\\sqrt3-1}=\\sqrt3+1 .$$\n\nOnly $a^{2}$ is needed: $a^{2}=(\\sqrt3+1)^{2}=4+2\\sqrt3$.\n\n**Put it together.** With $\\tan^{2}\\alpha=\\tan^{2}30^{\\circ}=\\dfrac13$,\n\n$$3a^{2}\\tan^{2}\\alpha-2\\sqrt3=3(4+2\\sqrt3)\\cdot\\frac13-2\\sqrt3=4+2\\sqrt3-2\\sqrt3=4 .$$",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "source_defect": 3
+  },
   {
    "id": "jee-main-2022-06-26-s1-q11",
    "exam": "jee-main",
