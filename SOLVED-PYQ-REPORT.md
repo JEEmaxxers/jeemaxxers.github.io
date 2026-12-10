@@ -2,8 +2,10 @@
 
 **Batch 1: JEE Main 2026 — 9 papers, 675 questions. Complete.**
 
-**Batch 2: JEE Main 2021, 2022, 2024, 2025 — 4 papers, 345 questions. In
-progress, chapter by chapter; each chapter is deployed as it is finished.**
+**Batch 2: JEE Main 2021, 2022, 2024, 2025 — 4 papers, 345 questions. Complete.**
+
+**Batch 3: JEE Advanced 2022–2026 — 10 papers, 510 questions. Staged; the
+transcription runs chapter by chapter, as before.**
 
 Everything under `content/solved-pyq/` is typed from scratch. Question text and
 options are retyped, every answer is derived here independently *before* the
@@ -55,6 +57,20 @@ Ethers, Aldehydes, Ketones & Carboxylic Acids, Redox Reactions & Electrochemistr
 and Binomial Theorem each listed one pattern more than the records use, and
 Haloalkanes & Haloarenes listed one subtopic and one pattern more. The question
 counts were right throughout; only the taxonomy columns had gone stale.
+
+### Batch 3 (JEE Advanced 2022–2026, staged)
+
+| | Questions |
+| --- | ---: |
+| In the batch | 510 |
+| **Published** | **0** |
+| Held (not published) | 0 |
+| Not yet transcribed | 510 |
+
+Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
+is staged as a held stub carrying only what a machine can know for certain —
+sitting, question number, subject, chapter, format, the official key, and the
+marking scheme of its own section (section 8).
 
 ### Combined
 
@@ -461,3 +477,58 @@ the card so a student is not left wondering.
 6. `grep -ro 'katex-error' dist/ | wc -l` — must be 0.
 7. Browser-verify any new figure at 375 px and at full width.
 8. Confirm every held id is absent from `dist/`.
+
+---
+
+## 8. JEE Advanced marking schemes
+
+An Advanced paper marks its own sections, and the schemes really do move from
+year to year. A checker with one scheme built into it would mis-score most of
+the archive, so each section's scheme is read from that paper's own printed
+instructions and stored with every question in it.
+
+What differs across 2022–2026:
+
+| | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- |
+| Multi-correct, full marks | +4 | +4 | +4 | +4 | +4 |
+| Multi-correct, negative | −2 | −2 | −2 | −2 | **−1** |
+| Partial credit tiers | +3 / +2 / +1 | +3 / +2 / +1 | +3 / +2 / +1 | +3 / +2 / +1 | +3 / +2 / +1 |
+| Single-correct | +3 / −1 | +3 / −1 | +3 / −1 | +3 / −1, and +4 / −1 in section 4 | +3 / −1, and +4 / −1 in section 4 |
+| Numerical | +3, no negative (but −1 in P2 Physics) | +4, and +3 in P2 section 4; no negative | +4, and +3 in P2 section 4; no negative | +4, no negative | +4, no negative, and +2 in P2 section 4 |
+
+The per-section differences inside one paper matter as much as the per-year
+ones. In 2022 Paper 2 the integer sections are marked +3/−1 in Physics but
++3/0 in Mathematics and Chemistry, and the Chemistry matching-list section
+carries no negative while the Physics and Mathematics ones carry −1. Those are
+not transcription slips; they are what the paper prints.
+
+**How it is stored.** `scripts/solved-pyq/stub-adv.mjs` writes, per section:
+full marks, negative marks, what an unanswered question scores, and the
+partial-credit tiers in our own wording. The instruction prose itself is never
+copied out of the private platform. The scheme is attached to each question as
+`marking_scheme` and repeated once on the paper.
+
+**How it is checked.** Every figure read out of the instructions is compared
+against the per-question marks the key file carries; a disagreement is reported,
+not reconciled silently. `build.mjs` and `audit.mjs` both refuse a published
+Advanced multi-correct or numerical question that has no scheme, or whose scheme
+is missing its full marks, its negative, or any of its three partial-credit
+tiers. `src/scripts/quiz.js` scores from the scheme on the card, and falls back
+to +4/+3/+2/+1/−2 only for a card that carries none.
+
+**Schemes to check by hand (4).** All four are in 2022 Paper 2, where one
+partial-credit figure did not survive the scan in a section. Each was taken from
+another multi-correct section of the same paper, which prints the same scheme,
+and each is recorded as such in the data:
+
+| Paper | Section | Note |
+| --- | --- | --- |
+| 2022 Paper 2 | `mat-s2` | The +3 tier did not print legibly; taken from `phy-s2` of the same paper. |
+| 2022 Paper 2 | `phy-s2` | The +2 tier did not print legibly; taken from `mat-s2` of the same paper. |
+| 2022 Paper 2 | `phy-s2` | The +1 tier did not print legibly; taken from `mat-s2` of the same paper. |
+| 2022 Paper 2 | `che-s2` | The +3 tier did not print legibly; taken from `mat-s2` of the same paper. |
+
+Nothing was filled in from another year or from general knowledge of the exam:
+where a figure is missing and no other section of the same paper states it, the
+scheme is left incomplete and the build refuses to publish the question.
