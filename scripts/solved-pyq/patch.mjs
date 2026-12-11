@@ -63,6 +63,8 @@ for (const f of files) {
 const unknown = [];
 let applied = 0, published = 0, held = 0;
 const answers = [];
+const accepted = [];     // keys that accept several answers, and ours is one of them
+const mismatched = [];   // ... and ours is not
 
 for (const [id, p] of Object.entries(patch)) {
   const hit = index.get(id);
@@ -113,6 +115,28 @@ for (const [id, p] of Object.entries(patch)) {
   // Numerical keys that accept a range: the checker treats |x - value| <= tolerance as correct.
   if (p.answer_tolerance !== undefined && q.answer?.kind === "value") q.answer.tolerance = p.answer_tolerance;
   if (p.answer_text !== undefined) q.answer.text = p.answer_text;
+  // One line on why the official key accepts more than one answer, shown on the card beside them.
+  if (p.accepted_note !== undefined) q.accepted_note = p.accepted_note;
+
+  /* A question whose official key accepts several answers is published only when our own derivation
+   * matches one of them. The transcriber supplies that derivation in the patch - the one case where a
+   * patch may carry an answer for an officially keyed question - and it is checked here rather than
+   * taken on trust. */
+  let altMismatch = false;
+  if (q.accepted_answers?.length) {
+    const same = (a, b) =>
+      a?.kind === b?.kind &&
+      (a.kind === "value" ? a.value === b.value
+       : a.kind === "options" ? String(a.indices) === String(b.indices)
+       : a.kind === "option" ? a.index === b.index
+       : false);
+    if (q.accepted_answers.some((alt) => same(alt, q.answer))) {
+      accepted.push(`  ${id}  ->  ours: ${q.answer.text}  |  key accepts: ${q.accepted_answers.map((a) => a.text).join(" or ")}`);
+    } else {
+      altMismatch = true;
+      mismatched.push(`  ${id}  ->  ours: ${q.answer?.text || q.answer?.kind}  |  key accepts: ${q.accepted_answers.map((a) => a.text).join(" or ")}`);
+    }
+  }
 
   const complete = q.question && q.solution && q.subtopic && q.pattern_id &&
                    q.answer?.text && (q.format !== "single" || q.options.length >= 2);
@@ -122,6 +146,12 @@ for (const [id, p] of Object.entries(patch)) {
   if (q.status === "published" && q.notes === "awaiting transcription") q.notes = "";
   if (q.status === "held" && (!q.notes || q.notes === "awaiting transcription"))
     q.notes = "incomplete transcription";
+
+  // An answer outside the accepted set holds the question whatever the patch asked for.
+  if (altMismatch) {
+    q.status = "held";
+    q.notes = "our derivation matches none of the answers the official key accepts";
+  }
 
   applied++;
   q.status === "published" ? published++ : held++;
@@ -134,6 +164,14 @@ for (const [id, p] of Object.entries(patch)) {
 
 for (const [f, doc] of docs) writeFileSync(join(RAW, f), JSON.stringify(doc, null, 1) + "\n");
 
+if (accepted.length) {
+  console.log(`official keys accepting more than one answer - ours is among them:`);
+  for (const a of accepted) console.log(a);
+}
+if (mismatched.length) {
+  console.log(`HELD - our derivation matches none of the accepted answers:`);
+  for (const a of mismatched) console.log(a);
+}
 if (unknown.length) {
   console.error(`unknown question ids (nothing written for these): ${unknown.join(", ")}`);
   process.exit(1);

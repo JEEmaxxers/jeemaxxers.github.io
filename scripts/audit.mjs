@@ -250,6 +250,43 @@ if (existsSync(SOLVED_ROOT)) {
           if (keyed.includes(i))
             fail(r, "placeholder is the answer", `${q.id} keys option ${i + 1}, which is the unreadable one`);
         }
+        /* Some official keys accept more than one answer. Every accepted answer has to be a real
+         * option or a real number, our published answer has to be one of them, and an unreadable
+         * option can no more be accepted than it can be keyed. A bonus question has no answer to
+         * accept at all. */
+        if (q.accepted_answers != null) {
+          const alts = q.accepted_answers;
+          const n = q.options?.length || 0;
+          if (!Array.isArray(alts) || alts.length < 2)
+            fail(r, "alternative answers", `${q.id} has accepted_answers with fewer than two answers`);
+          else {
+            for (const a of alts) {
+              const ok = a?.kind === "value" ? typeof a.value === "number"
+                : a?.kind === "option" ? Number.isInteger(a.index) && a.index >= 0 && a.index < n
+                : a?.kind === "options" ? a.indices?.length > 0 && a.indices.every((i) => Number.isInteger(i) && i >= 0 && i < n)
+                : false;
+              if (!ok) fail(r, "alternative answers", `${q.id} has an accepted answer that is not a usable answer: ${JSON.stringify(a)}`);
+              if (!String(a?.text ?? "").trim())
+                fail(r, "alternative answers", `${q.id} has an accepted answer with no text`);
+              const ix = a?.kind === "option" ? [a.index] : a?.kind === "options" ? (a.indices ?? []) : [];
+              for (const i of ph)
+                if (ix.includes(i))
+                  fail(r, "placeholder is the answer", `${q.id} accepts option ${i + 1}, which is the unreadable one`);
+            }
+            const same = (a, b) =>
+              a?.kind === b?.kind &&
+              (a.kind === "value" ? a.value === b.value
+               : a.kind === "options" ? String(a.indices) === String(b.indices)
+               : a.kind === "option" ? a.index === b.index : false);
+            if (!alts.some((a) => same(a, q.answer)))
+              fail(r, "alternative answers", `${q.id} publishes an answer that is not among the accepted ones`);
+          }
+          if (q.answer?.kind === "bonus")
+            fail(r, "alternative answers", `${q.id} is a bonus question carrying accepted answers`);
+        }
+        if (q.answer?.kind === "bonus" && q.answer.text !== "Bonus — marks awarded to all candidates")
+          fail(r, "bonus question", `${q.id} is a bonus question without the fixed bonus answer text`);
+
         used.add(q.pattern_id);
       }
       for (const p2 of doc.patterns || [])
@@ -318,6 +355,40 @@ for (const p of answerPages) {
     if (mode === "value" && !Number.isFinite(Number(correct)))
       fail(r, "unanswerable card", `${id} is numerical but data-correct is "${correct}"`);
 
+    /* Where the official key accepts more than one answer, the whole accepted set rides on the card.
+     * It must parse, it must suit the mode, and our own answer must be among it — otherwise the
+     * reader is scored against something the key never allowed. */
+    const acceptedRaw = /data-accepted="([^"]*)"/.exec(part)?.[1];
+    let acceptedList = null;
+    if (acceptedRaw) {
+      try { acceptedList = JSON.parse(acceptedRaw.replace(/&quot;/g, '"').replace(/&amp;/g, "&")); }
+      catch { fail(r, "alternative answers", `${id} has a data-accepted that does not parse`); }
+    }
+    if (acceptedList) {
+      if (!Array.isArray(acceptedList) || acceptedList.length < 2)
+        fail(r, "alternative answers", `${id} carries fewer than two accepted answers`);
+      else if (mode === "multi") {
+        for (const a of acceptedList)
+          if (!Array.isArray(a) || !a.length || !a.every((i) => Number.isInteger(i) && i >= 0))
+            fail(r, "alternative answers", `${id} has an accepted option set that is not usable: ${JSON.stringify(a)}`);
+        const ours = correct.split(",").filter(Boolean).map(Number).sort((x, y) => x - y).join(",");
+        if (!acceptedList.some((a) => [...a].sort((x, y) => x - y).join(",") === ours))
+          fail(r, "alternative answers", `${id} does not accept its own data-correct`);
+      } else if (mode === "value") {
+        for (const a of acceptedList)
+          if (typeof a !== "number") fail(r, "alternative answers", `${id} has a non-numeric accepted value`);
+        if (!acceptedList.some((a) => Number(a) === Number(correct)))
+          fail(r, "alternative answers", `${id} does not accept its own data-correct`);
+      } else if (mode === "single") {
+        for (const a of acceptedList)
+          if (!Number.isInteger(a) || a < 0) fail(r, "alternative answers", `${id} has an unusable accepted option`);
+        if (!acceptedList.includes(Number(correct)))
+          fail(r, "alternative answers", `${id} does not accept its own data-correct`);
+      } else {
+        fail(r, "alternative answers", `${id} is mode ${mode} but carries accepted answers`);
+      }
+    }
+
     // Options must each carry their own index, or the checker cannot tell them apart.
     const idxs = [...part.matchAll(/class="opt" data-i="(\d+)"/g)].map((m) => Number(m[1]));
     if (["single", "multi"].includes(mode)) {
@@ -329,6 +400,8 @@ for (const p of answerPages) {
     // The same rule again, this time against the served HTML: whatever the data says, the option the
     // checker accepts must not be the one the source paper failed to print.
     const keyedIdx = new Set(correct.split(",").map((x) => x.trim()).filter(Boolean));
+    if (acceptedList && (mode === "multi" || mode === "single"))
+      for (const a of acceptedList) for (const i of (Array.isArray(a) ? a : [a])) keyedIdx.add(String(i));
     for (const chunk of part.split(/class="opt" data-i="/).slice(1)) {
       const i = /^(\d+)/.exec(chunk)?.[1];
       const body = chunk.split(/<\/(?:button|label)>/)[0];

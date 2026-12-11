@@ -124,6 +124,24 @@ function setUpCard(card, page) {
   const target = mode === "value" ? Number(card.dataset.correct) : NaN;
   const tol = card.dataset.tolerance ? Number(card.dataset.tolerance) : NaN;
 
+  /* A few official keys accept more than one answer. data-accepted carries the whole accepted set,
+   * and every one of them counts as right; data-correct is still our own derivation, which is what
+   * the reveal marks on the options. */
+  let accepted = [];
+  try { accepted = card.dataset.accepted ? JSON.parse(card.dataset.accepted) : []; } catch { accepted = []; }
+  /* Our own derivation goes first, so that when two accepted answers would score the same the
+   * options are marked against the one the solution below actually explains. */
+  const acceptedSets = mode === "multi" && accepted.length
+    ? accepted.map((a) => [...a].sort((x, y) => x - y))
+        .sort((a, b) => (String(a) === String(correctSet) ? -1 : String(b) === String(correctSet) ? 1 : 0))
+    : mode === "multi" ? [correctSet] : [];
+  const acceptedOnes = mode === "single" && accepted.length ? accepted : [correctOne];
+  const acceptedValues = mode === "value" && accepted.length ? accepted : [target];
+  const acceptedPhrase = () =>
+    mode === "multi" ? acceptedSets.map((set) => `options ${set.map((i) => i + 1).join(", ")}`).join(" or ")
+    : mode === "single" ? acceptedOnes.map((i) => `option ${i + 1}`).join(" or ")
+    : acceptedValues.join(" or ");
+
   let done = false;
 
   function say(msg) { if (live) live.textContent = msg; }
@@ -160,12 +178,12 @@ function setUpCard(card, page) {
 
   function finishSingle(chosen) {
     if (done) return;
-    const right = chosen === correctOne;
+    const right = acceptedOnes.includes(chosen);
     markOption(optionAt(chosen), right ? "chosen-right" : "chosen-wrong");
-    if (!right) markOption(optionAt(correctOne), "missed");
+    if (!right) for (const i of acceptedOnes) markOption(optionAt(i), "missed");
     setState(right ? "Correct" : "Incorrect", right ? "text-emerald-700 dark:text-emerald-400" : "text-rose-700 dark:text-rose-400");
     if (card.dataset.marking) scoreOut.textContent = `${schemeLabel}: ${signed(right ? marking.f : marking.w)}`;
-    say(right ? "Correct." : `Incorrect. The correct answer is option ${correctOne + 1}.`);
+    say(right ? "Correct." : `Incorrect. The official key accepts ${acceptedPhrase()}.`);
     record(right ? "correct" : "wrong", [chosen]);
     lock();
   }
@@ -179,15 +197,22 @@ function setUpCard(card, page) {
       (opts[0]?.querySelector(".opt-box"))?.focus();
       return;
     }
+    /* Scored against whichever accepted answer treats the attempt best, so a candidate is never
+     * punished for having followed one of the readings the board itself allowed. */
+    let best = { marks: -Infinity, label: "", set: correctSet };
+    for (const set of acceptedSets) {
+      const got = partialMarks(chosen, set, marking);
+      if (got.marks > best.marks) best = { ...got, set };
+    }
+    const { marks, label, set: scoredAgainst } = best;
     for (const o of opts) {
       const i = Number(o.dataset.i);
       const picked = chosen.includes(i);
-      const isRight = correctSet.includes(i);
+      const isRight = scoredAgainst.includes(i);
       if (picked && isRight) markOption(o, "chosen-right");
       else if (picked && !isRight) markOption(o, "chosen-wrong");
       else if (!picked && isRight) markOption(o, "missed");
     }
-    const { marks, label } = partialMarks(chosen, correctSet, marking);
     const all = marks === marking.f;
     const verdict = all ? "correct" : marks > 0 ? "partial" : "wrong";
     setState(all ? "Correct" : marks > 0 ? "Partly correct" : "Incorrect",
@@ -196,7 +221,8 @@ function setUpCard(card, page) {
                  : "text-rose-700 dark:text-rose-400");
     scoreOut.textContent = `${schemeLabel}: ${label}`;
     say(`${all ? "All correct" : marks > 0 ? "Partly correct" : "Incorrect"}. ` +
-        `Correct options: ${correctSet.map((i) => i + 1).join(", ")}. Marks under ${schemeLabel.toLowerCase()}: ${label}.`);
+        `${accepted.length ? "The official key accepts" : "Correct:"} ${acceptedPhrase()}. ` +
+        `Marks under ${schemeLabel.toLowerCase()}: ${label}.`);
     record(verdict, chosen);
     lock();
   }
@@ -205,21 +231,26 @@ function setUpCard(card, page) {
     if (done) return;
     const typed = input.value;
     if (!typed.trim()) { input.focus(); say("Type a number first."); return; }
-    const ok = valueMatches(typed, target, tol);
-    if (ok === null) { input.focus(); say("That is not a number."); return; }
+    let ok = false;
+    for (const t of acceptedValues) {
+      const got = valueMatches(typed, t, tol);
+      if (got === null) { input.focus(); say("That is not a number."); return; }
+      if (got) ok = true;
+    }
     input.dataset.mark = ok ? "chosen-right" : "chosen-wrong";
     setState(ok ? "Correct" : "Incorrect", ok ? "text-emerald-700 dark:text-emerald-400" : "text-rose-700 dark:text-rose-400");
     if (card.dataset.marking) scoreOut.textContent = `${schemeLabel}: ${signed(ok ? marking.f : marking.w)}`;
-    const shown = Number.isFinite(tol) && tol > 0 ? `${card.dataset.correct} (± ${tol})` : card.dataset.correct;
-    say(ok ? "Correct." : `Incorrect. The correct answer is ${shown}.`);
+    const list = acceptedPhrase();
+    const shown = Number.isFinite(tol) && tol > 0 ? `${list} (± ${tol})` : list;
+    say(ok ? "Correct." : `Incorrect. The ${accepted.length ? "official key accepts" : "correct answer is"} ${shown}.`);
     record(ok ? "correct" : "wrong", typed.trim());
     lock();
   }
 
   function giveUp() {
     if (done) return;
-    if (mode === "single") markOption(optionAt(correctOne), "missed");
-    if (mode === "multi") for (const i of correctSet) markOption(optionAt(i), "missed");
+    if (mode === "single") for (const i of acceptedOnes) markOption(optionAt(i), "missed");
+    if (mode === "multi") for (const set of acceptedSets) for (const i of set) markOption(optionAt(i), "missed");
     setState("Answer shown", "text-slate-600 dark:text-slate-400");
     say("Answer shown.");
     record("shown", null);

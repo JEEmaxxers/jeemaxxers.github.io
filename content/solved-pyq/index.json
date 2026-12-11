@@ -3,19 +3,20 @@
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 16,
+   "count": 19,
    "years": [
     2026,
     2025,
     2024,
-    2023
+    2023,
+    2022
    ],
    "subjects": [
     {
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 16,
+     "count": 19,
      "units": [
       {
        "name": "Organic Chemistry",
@@ -25,13 +26,13 @@
          "slug": "carbonyls",
          "fullSlug": "che-carbonyls",
          "name": "Aldehydes, Ketones & Carboxylic Acids",
-         "count": 16,
+         "count": 19,
          "subtopics": [
           {
            "id": "che.carbonyls.preparation-and-reaction-sequences",
            "slug": "preparation-and-reaction-sequences",
            "name": "Preparing carbonyls and acids: multi-step sequences",
-           "count": 10,
+           "count": 12,
            "patterns": [
             {
              "id": "cumene-by-product-into-the-haloform-reaction",
@@ -41,6 +42,16 @@
             {
              "id": "named-reaction-matched-to-the-step-that-makes-its-substrate",
              "name": "A named reaction matched to the step that makes its substrate",
+             "count": 1
+            },
+            {
+             "id": "oxidative-ozonolysis-then-decarboxylation-of-beta-keto-acids",
+             "name": "Oxidative ozonolysis, then decarboxylation of the $\\beta$-keto acids",
+             "count": 1
+            },
+            {
+             "id": "anhydride-acylation-then-ring-closure-to-a-tetralone",
+             "name": "Anhydride acylation, Clemmensen, then ring closure to a tetralone",
              "count": 1
             },
             {
@@ -86,6 +97,34 @@
            ]
           },
           {
+           "id": "che.carbonyls.nucleophilic-addition-and-derivatives",
+           "slug": "nucleophilic-addition-and-derivatives",
+           "name": "Nucleophilic addition, acetals and carbonyl derivatives",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "a-phenol-that-reacts-through-its-triketone-tautomer",
+             "name": "A phenol that reacts through its triketone tautomer",
+             "count": 1
+            },
+            {
+             "id": "two-organometallic-additions-then-testing-for-a-stereocentre",
+             "name": "Two organometallic additions, then testing the product for a stereocentre",
+             "count": 1
+            },
+            {
+             "id": "ordering-reagents-so-each-group-survives-until-its-turn",
+             "name": "Ordering reagents so that each group survives until its turn",
+             "count": 1
+            },
+            {
+             "id": "aldoxime-versus-ketoxime-under-the-same-base",
+             "name": "Aldoxime versus ketoxime under the same base",
+             "count": 1
+            }
+           ]
+          },
+          {
            "id": "che.carbonyls.condensation-and-cannizzaro",
            "slug": "condensation-and-cannizzaro",
            "name": "Aldol, Cannizzaro and crossed condensations",
@@ -104,29 +143,6 @@
             {
              "id": "transannular-aldol-of-a-macrocyclic-diketone",
              "name": "Transannular aldol of the diketone left by ozonolysis",
-             "count": 1
-            }
-           ]
-          },
-          {
-           "id": "che.carbonyls.nucleophilic-addition-and-derivatives",
-           "slug": "nucleophilic-addition-and-derivatives",
-           "name": "Nucleophilic addition, acetals and carbonyl derivatives",
-           "count": 3,
-           "patterns": [
-            {
-             "id": "two-organometallic-additions-then-testing-for-a-stereocentre",
-             "name": "Two organometallic additions, then testing the product for a stereocentre",
-             "count": 1
-            },
-            {
-             "id": "ordering-reagents-so-each-group-survives-until-its-turn",
-             "name": "Ordering reagents so that each group survives until its turn",
-             "count": 1
-            },
-            {
-             "id": "aldoxime-versus-ketoxime-under-the-same-base",
-             "name": "Aldoxime versus ketoxime under the same base",
              "count": 1
             }
            ]
@@ -7040,8 +7056,8 @@
   }
  },
  "totals": {
-  "published": 1021,
-  "held": 18,
+  "published": 1024,
+  "held": 15,
   "notTranscribed": 491,
   "subtopics": 274,
   "patterns": 800

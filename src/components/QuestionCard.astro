@@ -40,6 +40,20 @@ const correct =
   : "";
 const tolerance = mode === "value" && q.answer.tolerance !== undefined ? String(q.answer.tolerance) : null;
 
+/* A handful of official keys accept more than one answer. The whole accepted set travels with the
+ * card so the checker can count any of them as right, and the reveal names them all. */
+const alts: any[] = q.accepted_answers ?? [];
+const acceptedData = alts.length
+  ? JSON.stringify(
+      mode === "multi" ? alts.map((a: any) => (a.kind === "options" ? a.indices : [a.index]))
+      : mode === "single" ? alts.map((a: any) => a.index)
+      : mode === "value" ? alts.map((a: any) => a.value)
+      : []
+    )
+  : null;
+const acceptedText = alts.length ? alts.map((a: any) => a.text).join(" or ") : null;
+const isBonus = kind === "bonus";
+
 /* Every JEE Advanced paper marks its own sections: the negative on a multi-correct question is −2
  * in 2022–2025 and −1 in 2026, and a numerical section runs +3 or +4 with or without a negative.
  * The scheme travels with the card so the checker scores the question the way its own paper did. */
@@ -62,6 +76,7 @@ const badgeClass = q.answer_source === "official"
     data-mode={mode}
     data-correct={correct}
     data-tolerance={tolerance}
+    data-accepted={acceptedData}
     data-marking={marking}>
 
   <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -78,9 +93,14 @@ const badgeClass = q.answer_source === "official"
         Source defect
       </span>
     )}
-    {kind === "bonus" && (
+    {isBonus && (
       <span class="rounded bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
-        Dropped by NTA / bonus
+        Bonus — marks awarded to all candidates
+      </span>
+    )}
+    {acceptedText && (
+      <span class="rounded bg-sky-100 px-1.5 py-0.5 font-medium text-sky-800 dark:bg-sky-900/40 dark:text-sky-300">
+        Official key accepts {alts.length} answers
       </span>
     )}
     <span class="q-state ml-auto hidden text-xs font-medium"></span>
@@ -179,6 +199,15 @@ const badgeClass = q.answer_source === "official"
         <span class="text-slate-800 dark:text-slate-200" set:html={mathText(q.answer?.text || "")} />
         <span class={`rounded px-1.5 py-0.5 text-xs ${badgeClass}`}>{badgeText}</span>
       </p>
+      {acceptedText && (
+        <p class="mt-1 text-sm text-slate-700 dark:text-slate-300">
+          <span class="font-medium">Official key accepts:</span>{" "}
+          <span set:html={mathText(acceptedText)} />
+        </p>
+      )}
+      {acceptedText && q.accepted_note && (
+        <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">{q.accepted_note}</p>
+      )}
     </div>
     <div class="q-solution qbody mt-3 border-t border-slate-200 pt-3 text-slate-700 dark:border-slate-800 dark:text-slate-300"
          set:html={markdownToHtml(q.solution)} />

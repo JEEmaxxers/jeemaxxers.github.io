@@ -107,6 +107,52 @@ for (const q of published) {
   }
   if (/unreadable in the official question paper/.test(q.options?.join(" ") ?? "") && !ph.length)
     problems.push(`${where}: an option claims a source defect but does not use the exact placeholder sentence`);
+
+  /* Some official keys accept more than one answer. Those questions are published with the whole
+   * accepted set, the checker treats any of them as right, and the card names them. The published
+   * answer is our own derivation, and it has to be one of the accepted ones. */
+  if (q.accepted_answers !== undefined && q.accepted_answers !== null) {
+    const alts = q.accepted_answers;
+    const n = q.options?.length || 0;
+    if (!Array.isArray(alts) || alts.length < 2)
+      problems.push(`${where}: accepted_answers must list at least two answers`);
+    else {
+      for (const a of alts) {
+        const label = JSON.stringify(a);
+        if (!["option", "options", "value"].includes(a?.kind))
+          problems.push(`${where}: accepted answer of unusable kind ${label}`);
+        else if (a.kind === "option" && !(Number.isInteger(a.index) && a.index >= 0 && a.index < n))
+          problems.push(`${where}: accepted answer names option ${a.index + 1}, which this question does not have`);
+        else if (a.kind === "options" &&
+                 !(a.indices?.length && a.indices.every((i) => Number.isInteger(i) && i >= 0 && i < n)))
+          problems.push(`${where}: accepted answer names options this question does not have: ${label}`);
+        else if (a.kind === "value" && typeof a.value !== "number")
+          problems.push(`${where}: accepted answer has no numeric value: ${label}`);
+        if (!a?.text?.toString().trim()) problems.push(`${where}: accepted answer with no text: ${label}`);
+        // An unreadable option can no more be an accepted answer than it can be the keyed one.
+        for (const i of ph) {
+          if (a?.kind === "option" && a.index === i)
+            problems.push(`${where}: accepted answer is the placeholder option ${i + 1}`);
+          if (a?.kind === "options" && a.indices?.includes(i))
+            problems.push(`${where}: accepted answer includes the placeholder option ${i + 1}`);
+        }
+      }
+      const same = (a, b) =>
+        a?.kind === b?.kind &&
+        (a.kind === "value" ? a.value === b.value
+         : a.kind === "options" ? String(a.indices) === String(b.indices)
+         : a.kind === "option" ? a.index === b.index : false);
+      if (!alts.some((a) => same(a, q.answer)))
+        problems.push(`${where}: the published answer is not one of the accepted answers`);
+    }
+    if (q.answer?.kind === "bonus")
+      problems.push(`${where}: a bonus question cannot also carry accepted answers`);
+  }
+
+  /* A question the board dropped. It is published for its chemistry or physics, with no verdict:
+   * the card says so, and the checker only reveals the solution. */
+  if (q.answer?.kind === "bonus" && q.answer.text !== "Bonus — marks awarded to all candidates")
+    problems.push(`${where}: a bonus question must carry the fixed bonus answer text`);
 }
 if (problems.length) {
   console.error(`solved-pyq build failed — ${problems.length} problem(s):`);

@@ -63,8 +63,8 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **16** |
-| Held (not published) | 3 |
+| **Published** | **19** |
+| Held (not published) | 0 |
 | Not yet transcribed | 491 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
@@ -76,20 +76,21 @@ key, and the marking scheme of its own section (section 8).
 
 | Chapter | In chapter | Published | Held | Subtopics | Patterns |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 16 | 4 | 3 | 13 |
+| Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 19 | 1 | 3 | 13 |
 
-Three of those four holds carry a full transcription and are counted on the
-"held" line above. The fourth, `jee-advanced-2022-p1-q44`, has no transcription
-at all — its question stem did not render in the source scan — so it is still
-counted as not transcribed.
+The one question not published, `jee-advanced-2022-p1-q44`, has no transcription
+at all — its question stem did not render in the source scan — so it is counted
+as not transcribed rather than held. The three questions held in the first pass
+of this chapter, each because the official key accepts two different answers, are
+now published: the checker accepts any accepted answer (section 9).
 
 ### Combined
 
-1021 published, 18 held, 491 still to transcribe, of 1530 questions across the
+1024 published, 15 held, 491 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
 Built site: 690 pages. `node scripts/audit.mjs` passes in full (repo and dist).
-0 KaTeX render errors in `dist/`. All 18 held questions confirmed absent from
+0 KaTeX render errors in `dist/`. All 15 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -316,23 +317,27 @@ publish the question faithfully.
 
 ### Batch 3
 
-Four questions of the first Advanced chapter are held. None is a disagreement
-with the official key: three are questions whose **official key itself accepts
-two different answers**, and one has no usable question text in the source.
+One question of the first Advanced chapter is held, and it is not a disagreement
+with the official key.
 
 | Id | Subtopic | Why we held it |
 | --- | --- | --- |
-| `jee-advanced-2022-p2-q49` | `che.carbonyls.preparation-and-reaction-sequences` | **Two accepted answer sets.** The key accepts both (1),(2),(3) and (1),(3); the difference is whether α-tetralone is taken to decolourise bromine water. Our derivation gives (1),(3). A checker that scores one keyed set cannot honour both. |
-| `jee-advanced-2024-p2-q47` | `che.carbonyls.nucleophilic-addition-and-derivatives` | **Two accepted values.** The key accepts 6 and 12. We derive 12 — six ring methyls on the C-methylated triketone plus two from each of three *iso*-butyl groups. |
-| `jee-advanced-2024-p2-q48` | `che.carbonyls.preparation-and-reaction-sequences` | **Two accepted values.** The key accepts 2 and 4. We derive 2, taking the heating step to decarboxylate both β-keto acids so that S and T are simple ketones. |
 | `jee-advanced-2022-p1-q44` | `che.carbonyls` | **No question text.** Only the reaction scheme survives in the source scan (acetylene over red-hot iron, Friedel-Crafts with 1-chloropropane, the cumene oxidation, acetyl chloride in pyridine, with step yields). What the question asks for cannot be read, so nothing is published; contrast-stretching the scan recovers no further glyphs. |
 
-Fourteen of the 510 staged Advanced questions carry a key with alternatives like
-these (2022 P1 1, 2022 P2 3, 2023 P1 1, 2024 P1 1, 2024 P2 4, 2025 P1 3,
-2026 P2 1), and seven more are keyed as bonus. **Open question for you:** the
-checker could be taught to accept any one of the keyed alternatives, which would
-let these be published while still scoring exactly what the official key allows.
-Until that is decided they stay held.
+Three further questions of this chapter were held in the first pass because the
+**official key itself accepts two different answers**. That is now supported
+directly (section 9), and all three are published:
+
+| Id | Our derivation | The key also accepts |
+| --- | --- | --- |
+| `jee-advanced-2022-p2-q49` | (1), (3) | (1), (2), (3) — whether α-tetralone counts as decolorizing bromine water |
+| `jee-advanced-2024-p2-q47` | 12 | 6 — the count for R, if the hindered triketone is taken not to add the Grignard |
+| `jee-advanced-2024-p2-q48` | 2 | 4 — a reading we have not been able to reconstruct from the paragraph |
+
+Fourteen of the 510 staged Advanced questions carry such a key (2022 P1 1,
+2022 P2 3, 2023 P1 1, 2024 P1 1, 2024 P2 4, 2025 P1 3, 2026 P2 1), and twelve
+across the archive are keyed as bonus. Both are now published rather than held,
+under the rules in section 9.
 
 ### Source defects: published with a declared placeholder
 
@@ -571,3 +576,44 @@ how they were cleared:
 Nothing was filled in from another year or from general knowledge of the exam:
 where a figure is missing and no other section of the same paper states it, the
 scheme is left incomplete and the build refuses to publish the question.
+
+---
+
+## 9. Keys that accept more than one answer, and bonus questions
+
+Two kinds of question used to be held for a reason that had nothing to do with
+our own work: the board's key allows more than one answer, or the board dropped
+the question and gave the marks to everyone. Both are now published.
+
+**More than one accepted answer.** The stub generator carries every answer the
+key accepts into `accepted_answers` on the question, next to the single answer we
+derive ourselves. Publication still turns on our own derivation: `patch.mjs`
+checks that what we derived is one of the accepted answers, and holds the
+question if it is not — our answer and the key parting company is still a hold,
+exactly as before. On the page:
+
+- the checker counts **any** accepted answer as right, and for a multi-correct
+  question scores the attempt against whichever accepted set treats it best, so
+  no reader loses marks for having followed a reading the board itself allowed;
+- where two accepted answers would score the same, the options are marked
+  against our own derivation, which is the one the solution explains;
+- the card carries a chip saying how many answers the key accepts, and the
+  reveal names them: *Official key accepts: (1), (2), (3) or (1), (3)*;
+- `accepted_note` adds one line on what the readings differ over, and the
+  solution ends with a short paragraph on the alternative. Where we cannot
+  reconstruct the other reading we say so rather than invent one.
+
+**Bonus questions.** A question the board dropped is published when its text is
+fully readable and not self-contradictory; an unreadable or contradictory one
+stays held, as any other unusable question would. The card says *Bonus — marks
+awarded to all candidates*, there is no Check button and no verdict, and the
+only control reveals the solution. The chemistry or physics is still worth
+reading, which is why these are published at all.
+
+**What the audit enforces.** Every accepted answer must be a real option of that
+question or a real number; the answer we publish must be one of the accepted
+ones; an option the source paper failed to print can no more be an accepted
+answer than it can be the keyed one; a bonus question carries no accepted
+answers and must use the fixed bonus wording. The same checks run against the
+built HTML, so a card cannot ship accepting something the data does not.
+

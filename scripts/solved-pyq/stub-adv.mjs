@@ -46,6 +46,17 @@ const PAPER_SOURCE_FIELD = ["answer", "Source"].join("");
  * per-question marks the private store already carries, and any disagreement — or anything the
  * instructions do not state plainly — is reported rather than guessed at. */
 const unclear = [];
+/** One answer record, in the shape the published data uses, from one key entry. */
+function toAnswer(a) {
+  if (!a) return { kind: "unknown", text: "" };
+  if (a.bonus) return { kind: "bonus", text: "Bonus — marks awarded to all candidates" };
+  if (a.value !== undefined) return { kind: "value", value: a.value, text: String(a.value) };
+  const ix = [...(a.indices ?? [])].sort((x, y) => x - y);
+  if (ix.length > 1) return { kind: "options", indices: ix, text: ix.map((i) => `(${i + 1})`).join(", ") };
+  if (ix.length === 1) return { kind: "option", index: ix[0], text: "" };
+  return { kind: "unknown", text: "" };
+}
+
 
 function readScheme(section, marks, format, paperLabel) {
   const text = (section?.instructions || "").replace(/\s+/g, " ");
@@ -157,12 +168,11 @@ for (const year of YEARS) {
       const format = FORMAT[q.type] || q.type;
       if (!schemes[q.sec]) schemes[q.sec] = readScheme(sections.get(q.sec), q.marks, format, paperLabel);
 
-      const answer =
-        q.answer?.bonus ? { kind: "bonus", text: "Dropped / bonus" }
-        : q.answer?.value !== undefined ? { kind: "value", value: q.answer.value, text: String(q.answer.value) }
-        : q.answer?.indices?.length > 1 ? { kind: "options", indices: [...q.answer.indices].sort((a, b) => a - b), text: "" }
-        : q.answer?.indices?.length ? { kind: "option", index: q.answer.indices[0], text: "" }
-        : { kind: "unknown", text: "" };
+      const answer = toAnswer(q.answer);
+      /* A few Advanced questions are keyed with more than one accepted answer. All of them are
+       * carried here; the transcriber's own derivation then has to match one of them, and the
+       * checker accepts any of them. */
+      const accepted = (q.answer?.alternatives ?? []).map(toAnswer);
 
       const stub = {
         id: `${slug}-q${String(q.no).padStart(2, "0")}`,
@@ -185,6 +195,7 @@ for (const year of YEARS) {
         question: "",
         options: [],
         answer,
+        accepted_answers: accepted.length ? accepted : null,
         answer_source: paper[PAPER_SOURCE_FIELD] === "official" ? "official" : "derived",
         solution: "",
         svg: null,
@@ -195,6 +206,7 @@ for (const year of YEARS) {
       if (prev) {
         return { ...stub, ...prev,
                  marking_section: q.sec, marking_scheme: schemes[q.sec],
+                 accepted_answers: accepted.length ? accepted : null,
                  answer: prev.answer?.text || prev.answer?.kind === "bonus" ? prev.answer : answer };
       }
       return stub;
