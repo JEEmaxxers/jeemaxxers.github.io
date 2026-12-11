@@ -1,0 +1,176 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.carbonyls",
+ "chapterSlug": "carbonyls",
+ "chapterFullSlug": "che-carbonyls",
+ "chapterName": "Aldehydes, Ketones & Carboxylic Acids",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+ "subtopicSlug": "condensation-and-cannizzaro",
+ "subtopicName": "Aldol, Cannizzaro and crossed condensations",
+ "patterns": [
+  {
+   "id": "crossed-aldol-exhaustively-then-crossed-cannizzaro",
+   "name": "Exhaustive crossed aldol, then a crossed Cannizzaro",
+   "approach_note": "Formaldehyde has no $\\alpha$-hydrogen, so it can only accept. Replace every $\\alpha$-hydrogen of the partner by CH$_2$OH, then let the last formaldehyde reduce the remaining CHO in a crossed Cannizzaro.",
+   "count": 1
+  },
+  {
+   "id": "intramolecular-aldol-of-a-keto-aldehyde-from-ozonolysis",
+   "name": "Ozonolysis to a keto aldehyde, then an intramolecular aldol",
+   "approach_note": "Cut the polymer or alkene first and write the keto aldehyde out as a chain. Then try each enolate in turn: only the one that reaches the other carbonyl across a five- or six-membered ring closes, and dehydration makes the enone.",
+   "count": 1
+  },
+  {
+   "id": "transannular-aldol-of-a-macrocyclic-diketone",
+   "name": "Transannular aldol of the diketone left by ozonolysis",
+   "approach_note": "Cutting a ring-fusion double bond fuses the two rings into one large ring with two ketones in it. Number that ring, form the more substituted enolate, and see which carbonyl it can reach across a five- or six-membered ring: that bond fixes both new ring sizes and where the OH and the ketone end up.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2024
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q47",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 47,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "transannular-aldol-of-a-macrocyclic-diketone",
+   "format": "single",
+   "marking_section": "che-s4",
+   "marking_scheme": {
+    "section": "che-s4",
+    "section_name": "Chemistry · Section 4",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The **List-II** contains products obtained from the reaction of compounds in **List-I** with O$_3$/Zn-H$_2$O followed by cyclization (via more stable enolate) in the presence of aqueous NaOH. Match each entry in **List-I** with appropriate entry in **List-II** and choose the correct option.",
+   "options": [
+    "P $\\rightarrow$ 2; Q $\\rightarrow$ 4; R $\\rightarrow$ 1; S $\\rightarrow$ 3",
+    "P $\\rightarrow$ 3; Q $\\rightarrow$ 4; R $\\rightarrow$ 5; S $\\rightarrow$ 2",
+    "P $\\rightarrow$ 2; Q $\\rightarrow$ 1; R $\\rightarrow$ 5; S $\\rightarrow$ 3",
+    "P $\\rightarrow$ 3; Q $\\rightarrow$ 5; R $\\rightarrow$ 4; S $\\rightarrow$ 2"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "P $\\rightarrow$ 2; Q $\\rightarrow$ 1; R $\\rightarrow$ 5; S $\\rightarrow$ 3"
+   },
+   "answer_source": "official",
+   "solution": "**The common pattern.** Every compound in List-I has its double bond *at the ring fusion*. Ozonolysis cuts exactly that bond, and in doing so it does not give two molecules — it turns the two fused rings into **one large ring** with a ketone at each of the former fusion carbons. The aldol that follows is therefore transannular: an enolate reaches across the big ring to the other carbonyl, and the new C-C bond divides it into two rings again.\n\nTwo rules settle every row:\n\n- **Which enolate.** The question specifies the more stable one, which is the more substituted — that is, the $\\alpha$-carbon carrying a methyl group. That carbon becomes a **quaternary ring-fusion carbon bearing the methyl**, and the carbonyl it attacks becomes the **tertiary alcohol at the other fusion carbon**.\n- **Which ring sizes.** Count round the large ring. The surviving ketone always sits next to the methylated fusion carbon, never next to the carbinol — which is why structure **(4)**, whose ketone is bonded straight to the C-OH, cannot be an aldol product at all.\n\n**P (6-6, methyls on *different* rings).** Cutting the fusion bond gives a ten-membered ring with the carbonyls 1,6 to each other and a methyl next to each. The methylated $\\alpha$-carbon reaches the far carbonyl across five atoms, so the ring splits 5 + 7. The second methyl ends up in the **seven-membered** ring, next to the carbinol carbon. That is structure **(2)**.\n\n**S (6-6, both methyls on the *same* ring).** The same cut and the same 1,6-diketone, but now both methyls lie on one side. The aldol again gives a 5-7 pair, and this time the second methyl is left in the **five-membered** ring, next to the carbinol. That is structure **(3)** — identical to (2) except for which ring holds that methyl, which is exactly what distinguishes P from S.\n\n**Q and R (5-7).** Cutting their fusion bond also gives a ten-membered ring, but the carbonyls are now 1,5 to each other. The methylated enolate can only reach the other carbonyl across six atoms, so these split **6 + 6** — a decalin skeleton.\n\n- In **Q** the methyls started on different rings, so after the cut the second methyl sits in the **same** ring as the surviving ketone, next to the C-OH: structure **(1)**.\n- In **R** both methyls started on the seven-membered ring, and the second one ends up in the ring **away** from the ketone: structure **(5)**.\n\n$$\\mathrm{P \\to 2},\\quad \\mathrm{Q \\to 1},\\quad \\mathrm{R \\to 5},\\quad \\mathrm{S \\to 3}$$",
+   "svg": "<svg viewBox=\"0 0 700 960\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"List-I: four bicyclic alkenes with the double bond at the ring fusion. List-II: five bicyclic hydroxy ketones\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"><title>List-I: four bicyclic alkenes with the double bond at the ring fusion. List-II: five bicyclic hydroxy ketones</title><line x1=\"110\" y1=\"80\" x2=\"135.98\" y2=\"95\"/><line x1=\"135.98\" y1=\"95\" x2=\"135.98\" y2=\"125\"/><line x1=\"132.78\" y1=\"100.4\" x2=\"132.78\" y2=\"119.6\"/><line x1=\"135.98\" y1=\"125\" x2=\"110\" y2=\"140\"/><line x1=\"110\" y1=\"140\" x2=\"84.02\" y2=\"125\"/><line x1=\"84.02\" y1=\"125\" x2=\"84.02\" y2=\"95\"/><line x1=\"84.02\" y1=\"95\" x2=\"110\" y2=\"80\"/><line x1=\"162\" y1=\"80\" x2=\"187.98\" y2=\"95\"/><line x1=\"187.98\" y1=\"95\" x2=\"187.98\" y2=\"125\"/><line x1=\"187.98\" y1=\"125\" x2=\"162\" y2=\"140\"/><line x1=\"162\" y1=\"140\" x2=\"136.02\" y2=\"125\"/><line x1=\"136.02\" y1=\"125\" x2=\"136.02\" y2=\"95\"/><line x1=\"136.02\" y1=\"95\" x2=\"162\" y2=\"80\"/><line x1=\"141.81\" y1=\"314.69\" x2=\"141.8\" y2=\"345.32\"/><line x1=\"138.6\" y1=\"320.2\" x2=\"138.6\" y2=\"339.8\"/><line x1=\"141.8\" y1=\"345.32\" x2=\"117.85\" y2=\"364.42\"/><line x1=\"117.85\" y1=\"364.42\" x2=\"87.99\" y2=\"357.6\"/><line x1=\"87.99\" y1=\"357.6\" x2=\"74.7\" y2=\"330\"/><line x1=\"74.7\" y1=\"330\" x2=\"87.99\" y2=\"302.4\"/><line x1=\"87.99\" y1=\"302.4\" x2=\"117.86\" y2=\"295.59\"/><line x1=\"117.86\" y1=\"295.59\" x2=\"141.81\" y2=\"314.69\"/><line x1=\"141.77\" y1=\"345.28\" x2=\"141.77\" y2=\"314.72\"/><line x1=\"141.77\" y1=\"314.72\" x2=\"170.83\" y2=\"305.27\"/><line x1=\"170.83\" y1=\"305.27\" x2=\"188.8\" y2=\"330\"/><line x1=\"188.8\" y1=\"330\" x2=\"170.83\" y2=\"354.73\"/><line x1=\"170.83\" y1=\"354.73\" x2=\"141.77\" y2=\"345.28\"/><line x1=\"141.81\" y1=\"534.69\" x2=\"141.8\" y2=\"565.32\"/><line x1=\"138.6\" y1=\"540.2\" x2=\"138.6\" y2=\"559.8\"/><line x1=\"141.8\" y1=\"565.32\" x2=\"117.85\" y2=\"584.42\"/><line x1=\"117.85\" y1=\"584.42\" x2=\"87.99\" y2=\"577.6\"/><line x1=\"87.99\" y1=\"577.6\" x2=\"74.7\" y2=\"550\"/><line x1=\"74.7\" y1=\"550\" x2=\"87.99\" y2=\"522.4\"/><line x1=\"87.99\" y1=\"522.4\" x2=\"117.86\" y2=\"515.59\"/><line x1=\"117.86\" y1=\"515.59\" x2=\"141.81\" y2=\"534.69\"/><line x1=\"141.77\" y1=\"565.28\" x2=\"141.77\" y2=\"534.72\"/><line x1=\"141.77\" y1=\"534.72\" x2=\"170.83\" y2=\"525.27\"/><line x1=\"170.83\" y1=\"525.27\" x2=\"188.8\" y2=\"550\"/><line x1=\"188.8\" y1=\"550\" x2=\"170.83\" y2=\"574.73\"/><line x1=\"170.83\" y1=\"574.73\" x2=\"141.77\" y2=\"565.28\"/><line x1=\"110\" y1=\"740\" x2=\"135.98\" y2=\"755\"/><line x1=\"135.98\" y1=\"755\" x2=\"135.98\" y2=\"785\"/><line x1=\"132.78\" y1=\"760.4\" x2=\"132.78\" y2=\"779.6\"/><line x1=\"135.98\" y1=\"785\" x2=\"110\" y2=\"800\"/><line x1=\"110\" y1=\"800\" x2=\"84.02\" y2=\"785\"/><line x1=\"84.02\" y1=\"785\" x2=\"84.02\" y2=\"755\"/><line x1=\"84.02\" y1=\"755\" x2=\"110\" y2=\"740\"/><line x1=\"162\" y1=\"740\" x2=\"187.98\" y2=\"755\"/><line x1=\"187.98\" y1=\"755\" x2=\"187.98\" y2=\"785\"/><line x1=\"187.98\" y1=\"785\" x2=\"162\" y2=\"800\"/><line x1=\"162\" y1=\"800\" x2=\"136.02\" y2=\"785\"/><line x1=\"136.02\" y1=\"785\" x2=\"136.02\" y2=\"755\"/><line x1=\"136.02\" y1=\"755\" x2=\"162\" y2=\"740\"/><line x1=\"470\" y1=\"80\" x2=\"495.98\" y2=\"95\"/><line x1=\"495.98\" y1=\"95\" x2=\"495.98\" y2=\"125\"/><line x1=\"495.98\" y1=\"125\" x2=\"470\" y2=\"140\"/><line x1=\"470\" y1=\"140\" x2=\"444.02\" y2=\"125\"/><line x1=\"444.02\" y1=\"125\" x2=\"444.02\" y2=\"95\"/><line x1=\"444.02\" y1=\"95\" x2=\"470\" y2=\"80\"/><line x1=\"522\" y1=\"80\" x2=\"547.98\" y2=\"95\"/><line x1=\"547.98\" y1=\"95\" x2=\"547.98\" y2=\"125\"/><line x1=\"547.98\" y1=\"125\" x2=\"522\" y2=\"140\"/><line x1=\"522\" y1=\"140\" x2=\"496.02\" y2=\"125\"/><line x1=\"496.02\" y1=\"125\" x2=\"496.02\" y2=\"95\"/><line x1=\"496.02\" y1=\"95\" x2=\"522\" y2=\"80\"/><line x1=\"491.03\" y1=\"284.72\" x2=\"491.03\" y2=\"315.28\"/><line x1=\"491.03\" y1=\"315.28\" x2=\"461.97\" y2=\"324.73\"/><line x1=\"461.97\" y1=\"324.73\" x2=\"444\" y2=\"300\"/><line x1=\"444\" y1=\"300\" x2=\"461.97\" y2=\"275.27\"/><line x1=\"461.97\" y1=\"275.27\" x2=\"491.03\" y2=\"284.72\"/><line x1=\"490.99\" y1=\"315.31\" x2=\"491\" y2=\"284.68\"/><line x1=\"491\" y1=\"284.68\" x2=\"514.95\" y2=\"265.58\"/><line x1=\"514.95\" y1=\"265.58\" x2=\"544.81\" y2=\"272.4\"/><line x1=\"544.81\" y1=\"272.4\" x2=\"558.1\" y2=\"300\"/><line x1=\"558.1\" y1=\"300\" x2=\"544.81\" y2=\"327.6\"/><line x1=\"544.81\" y1=\"327.6\" x2=\"514.94\" y2=\"334.41\"/><line x1=\"514.94\" y1=\"334.41\" x2=\"490.99\" y2=\"315.31\"/><line x1=\"491.03\" y1=\"474.72\" x2=\"491.03\" y2=\"505.28\"/><line x1=\"491.03\" y1=\"505.28\" x2=\"461.97\" y2=\"514.73\"/><line x1=\"461.97\" y1=\"514.73\" x2=\"444\" y2=\"490\"/><line x1=\"444\" y1=\"490\" x2=\"461.97\" y2=\"465.27\"/><line x1=\"461.97\" y1=\"465.27\" x2=\"491.03\" y2=\"474.72\"/><line x1=\"490.99\" y1=\"505.31\" x2=\"491\" y2=\"474.68\"/><line x1=\"491\" y1=\"474.68\" x2=\"514.95\" y2=\"455.58\"/><line x1=\"514.95\" y1=\"455.58\" x2=\"544.81\" y2=\"462.4\"/><line x1=\"544.81\" y1=\"462.4\" x2=\"558.1\" y2=\"490\"/><line x1=\"558.1\" y1=\"490\" x2=\"544.81\" y2=\"517.6\"/><line x1=\"544.81\" y1=\"517.6\" x2=\"514.94\" y2=\"524.41\"/><line x1=\"514.94\" y1=\"524.41\" x2=\"490.99\" y2=\"505.31\"/><line x1=\"470\" y1=\"650\" x2=\"495.98\" y2=\"665\"/><line x1=\"495.98\" y1=\"665\" x2=\"495.98\" y2=\"695\"/><line x1=\"495.98\" y1=\"695\" x2=\"470\" y2=\"710\"/><line x1=\"470\" y1=\"710\" x2=\"444.02\" y2=\"695\"/><line x1=\"444.02\" y1=\"695\" x2=\"444.02\" y2=\"665\"/><line x1=\"444.02\" y1=\"665\" x2=\"470\" y2=\"650\"/><line x1=\"522\" y1=\"650\" x2=\"547.98\" y2=\"665\"/><line x1=\"547.98\" y1=\"665\" x2=\"547.98\" y2=\"695\"/><line x1=\"547.98\" y1=\"695\" x2=\"522\" y2=\"710\"/><line x1=\"522\" y1=\"710\" x2=\"496.02\" y2=\"695\"/><line x1=\"496.02\" y1=\"695\" x2=\"496.02\" y2=\"665\"/><line x1=\"496.02\" y1=\"665\" x2=\"522\" y2=\"650\"/><line x1=\"470\" y1=\"840\" x2=\"495.98\" y2=\"855\"/><line x1=\"495.98\" y1=\"855\" x2=\"495.98\" y2=\"885\"/><line x1=\"495.98\" y1=\"885\" x2=\"470\" y2=\"900\"/><line x1=\"470\" y1=\"900\" x2=\"444.02\" y2=\"885\"/><line x1=\"444.02\" y1=\"885\" x2=\"444.02\" y2=\"855\"/><line x1=\"444.02\" y1=\"855\" x2=\"470\" y2=\"840\"/><line x1=\"522\" y1=\"840\" x2=\"547.98\" y2=\"855\"/><line x1=\"547.98\" y1=\"855\" x2=\"547.98\" y2=\"885\"/><line x1=\"547.98\" y1=\"885\" x2=\"522\" y2=\"900\"/><line x1=\"522\" y1=\"900\" x2=\"496.02\" y2=\"885\"/><line x1=\"496.02\" y1=\"885\" x2=\"496.02\" y2=\"855\"/><line x1=\"496.02\" y1=\"855\" x2=\"522\" y2=\"840\"/><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"56\"/><line x1=\"162\" y1=\"140\" x2=\"162\" y2=\"164\"/><line x1=\"117.86\" y1=\"295.59\" x2=\"117.8\" y2=\"271\"/><line x1=\"170.83\" y1=\"354.73\" x2=\"170.8\" y2=\"379\"/><line x1=\"117.86\" y1=\"515.59\" x2=\"117.8\" y2=\"491\"/><line x1=\"117.85\" y1=\"584.42\" x2=\"117.8\" y2=\"609\"/><line x1=\"110\" y1=\"740\" x2=\"110\" y2=\"716\"/><line x1=\"110\" y1=\"800\" x2=\"110\" y2=\"824\"/><line x1=\"495.98\" y1=\"95\" x2=\"480\" y2=\"70\"/><line x1=\"523.6\" y1=\"80\" x2=\"523.6\" y2=\"54\"/><line x1=\"520.4\" y1=\"54\" x2=\"520.4\" y2=\"80\"/><line x1=\"495.98\" y1=\"125\" x2=\"478\" y2=\"148\"/><line x1=\"522\" y1=\"140\" x2=\"522\" y2=\"164\"/><line x1=\"491.03\" y1=\"284.72\" x2=\"473\" y2=\"262\"/><line x1=\"516.55\" y1=\"265.59\" x2=\"516.6\" y2=\"240\"/><line x1=\"513.4\" y1=\"240\" x2=\"513.35\" y2=\"265.58\"/><line x1=\"491.03\" y1=\"315.28\" x2=\"473\" y2=\"338\"/><line x1=\"514.94\" y1=\"334.41\" x2=\"515\" y2=\"360\"/><line x1=\"491.03\" y1=\"474.72\" x2=\"473\" y2=\"452\"/><line x1=\"516.55\" y1=\"455.59\" x2=\"516.6\" y2=\"430\"/><line x1=\"513.4\" y1=\"430\" x2=\"513.35\" y2=\"455.58\"/><line x1=\"491.03\" y1=\"505.28\" x2=\"491\" y2=\"530\"/><line x1=\"461.97\" y1=\"514.73\" x2=\"450\" y2=\"538\"/><line x1=\"495.98\" y1=\"665\" x2=\"496\" y2=\"640\"/><line x1=\"470\" y1=\"650\" x2=\"452\" y2=\"628\"/><line x1=\"523.6\" y1=\"650\" x2=\"523.6\" y2=\"624\"/><line x1=\"520.4\" y1=\"624\" x2=\"520.4\" y2=\"650\"/><line x1=\"495.98\" y1=\"695\" x2=\"496\" y2=\"720\"/><line x1=\"495.98\" y1=\"855\" x2=\"496\" y2=\"830\"/><line x1=\"522\" y1=\"840\" x2=\"540\" y2=\"818\"/><line x1=\"495.98\" y1=\"885\" x2=\"496\" y2=\"910\"/><line x1=\"468.4\" y1=\"900\" x2=\"468.4\" y2=\"926\"/><line x1=\"471.6\" y1=\"926\" x2=\"471.6\" y2=\"900\"/><text x=\"110\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">List-I</text><text x=\"500\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">List-II</text><text x=\"20\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(P)</text><text x=\"110\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"162\" y=\"172\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"20\" y=\"290\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(Q)</text><text x=\"117.8\" y=\"263\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"170.8\" y=\"387\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"20\" y=\"510\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(R)</text><text x=\"117.8\" y=\"483\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"117.8\" y=\"617\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"20\" y=\"730\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(S)</text><text x=\"110\" y=\"708\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"110\" y=\"832\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"390\" y=\"70\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(1)</text><text x=\"474\" y=\"64\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"522\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"472\" y=\"154\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"522\" y=\"172\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"390\" y=\"260\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(2)</text><text x=\"467\" y=\"256\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"515\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"467\" y=\"344\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"515\" y=\"368\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"390\" y=\"450\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(3)</text><text x=\"467\" y=\"446\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"515\" y=\"422\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"491\" y=\"538\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"444\" y=\"544\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"390\" y=\"640\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(4)</text><text x=\"496\" y=\"632\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"446\" y=\"622\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"522\" y=\"616\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"496\" y=\"728\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"390\" y=\"830\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">(5)</text><text x=\"496\" y=\"822\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"546\" y=\"812\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"496\" y=\"918\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"470\" y=\"934\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2026-p2-q39",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 39,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "intramolecular-aldol-of-a-keto-aldehyde-from-ozonolysis",
+   "format": "single",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Natural rubber on complete ozonolysis (O$_3$/Zn-H$_2$O) gives compound **X** as the major product. **X** gives positive iodoform and Tollen's tests. **X** on heating with aqueous NaOH gives **Y** as the major product. **Y** is",
+   "options": [
+    "Cyclopent-2-en-1-one",
+    "1-(1-Hydroxycyclopropyl)ethan-1-one",
+    "1,4-Diacetylcyclohexa-1,4-diene",
+    "The bicyclic lactol shown: a cycloheptenone fused to a hydroxy-oxolane"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "Cyclopent-2-en-1-one"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — what ozonolysis gives.**\n\nNatural rubber is *cis*-1,4-polyisoprene: a chain of $-\\mathrm{CH_2C(CH_3){=}CHCH_2}-$ units. Cutting every double bond with a reductive work-up leaves each repeat unit as a single five-carbon fragment carrying a ketone where the methyl-bearing carbon was and an aldehyde at the other end:\n\n$$\\textbf{X} = \\mathrm{CH_3COCH_2CH_2CHO} \\quad (4\\text{-oxopentanal})$$\n\nBoth tests quoted follow at once: the methyl ketone answers the iodoform test, and the aldehyde answers Tollens'.\n\n**Step 2 — which aldol closes.**\n\nWith aqueous alkali, $\\mathbf{X}$ has two kinds of $\\alpha$-hydrogen and so two possible intramolecular aldols. Number the chain C1 (CHO) to C5 (the methyl):\n\n- the enolate at **C3**, next to the ketone on the inner side, would have to reach C1 — that closes a three-membered ring, which does not happen;\n- the enolate at **C5**, the methyl carbon, reaches C1 across a **five-membered** ring, which is exactly the size that forms easily.\n\nThe C5 enolate therefore adds to the aldehyde, giving the cyclic $\\beta$-hydroxy ketone, and the alkaline conditions dehydrate it because the new double bond ends up conjugated with the remaining carbonyl:\n\n$$\\textbf{Y} = \\text{cyclopent-}2\\text{-en-}1\\text{-one}$$\n\n**Why not the others.** The cyclopropane in option (2) would need the three-membered closure just ruled out; option (3) is a *dimer* of two fragments, which an intramolecular condensation does not give; option (4) keeps a lactol and a seven-membered ring, neither of which can come from a single five-carbon keto aldehyde.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 120 92\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclopent-2-en-1-one\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclopent-2-en-1-one</title><line x1=\"55\" y1=\"34\" x2=\"75.92\" y2=\"49.2\"/><line x1=\"75.92\" y1=\"49.2\" x2=\"67.93\" y2=\"73.8\"/><line x1=\"71.44\" y1=\"52.64\" x2=\"66.33\" y2=\"68.38\"/><line x1=\"67.93\" y1=\"73.8\" x2=\"42.07\" y2=\"73.8\"/><line x1=\"42.07\" y1=\"73.8\" x2=\"34.08\" y2=\"49.2\"/><line x1=\"34.08\" y1=\"49.2\" x2=\"55\" y2=\"34\"/><line x1=\"56.6\" y1=\"34\" x2=\"56.6\" y2=\"16\"/><line x1=\"53.4\" y1=\"16\" x2=\"53.4\" y2=\"34\"/><text x=\"55\" y=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 140 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1-(1-hydroxycyclopropyl)ethan-1-one\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>1-(1-hydroxycyclopropyl)ethan-1-one</title><line x1=\"40\" y1=\"38\" x2=\"55.59\" y2=\"65\"/><line x1=\"55.59\" y1=\"65\" x2=\"24.41\" y2=\"65\"/><line x1=\"24.41\" y1=\"65\" x2=\"40\" y2=\"38\"/><line x1=\"40\" y1=\"38\" x2=\"40\" y2=\"22\"/><line x1=\"40\" y1=\"38\" x2=\"72\" y2=\"50\"/><line x1=\"70.4\" y1=\"50\" x2=\"70.4\" y2=\"76\"/><line x1=\"73.6\" y1=\"76\" x2=\"73.6\" y2=\"50\"/><line x1=\"72\" y1=\"50\" x2=\"96\" y2=\"38\"/><text x=\"40\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"72\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"100\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>",
+    "<svg viewBox=\"0 0 210 136\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1,4-diacetylcyclohexa-1,4-diene\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>1,4-diacetylcyclohexa-1,4-diene</title><line x1=\"85\" y1=\"44\" x2=\"105.78\" y2=\"56\"/><line x1=\"87.14\" y1=\"48.93\" x2=\"100.44\" y2=\"56.61\"/><line x1=\"105.78\" y1=\"56\" x2=\"105.78\" y2=\"80\"/><line x1=\"105.78\" y1=\"80\" x2=\"85\" y2=\"92\"/><line x1=\"85\" y1=\"92\" x2=\"64.22\" y2=\"80\"/><line x1=\"82.86\" y1=\"87.07\" x2=\"69.56\" y2=\"79.39\"/><line x1=\"64.22\" y1=\"80\" x2=\"64.22\" y2=\"56\"/><line x1=\"64.22\" y1=\"56\" x2=\"85\" y2=\"44\"/><line x1=\"85\" y1=\"44\" x2=\"109\" y2=\"32\"/><line x1=\"110.6\" y1=\"32\" x2=\"110.6\" y2=\"12\"/><line x1=\"107.4\" y1=\"12\" x2=\"107.4\" y2=\"32\"/><line x1=\"109\" y1=\"32\" x2=\"133\" y2=\"44\"/><line x1=\"85\" y1=\"92\" x2=\"61\" y2=\"104\"/><line x1=\"59.4\" y1=\"104\" x2=\"59.4\" y2=\"124\"/><line x1=\"62.6\" y1=\"124\" x2=\"62.6\" y2=\"104\"/><line x1=\"61\" y1=\"104\" x2=\"37\" y2=\"92\"/><text x=\"109\" y=\"8\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"137\" y=\"44\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"61\" y=\"128\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"33\" y=\"92\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text></svg>",
+    "<svg viewBox=\"0 0 220 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"a cycloheptenone fused to a hydroxy-substituted oxolane\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>a cycloheptenone fused to a hydroxy-substituted oxolane</title><line x1=\"55.63\" y1=\"39.19\" x2=\"85.13\" y2=\"39.55\"/><line x1=\"85.13\" y1=\"39.55\" x2=\"103.24\" y2=\"62.85\"/><line x1=\"103.24\" y1=\"62.85\" x2=\"96.32\" y2=\"91.53\"/><line x1=\"96.32\" y1=\"91.53\" x2=\"69.58\" y2=\"104\"/><line x1=\"69.58\" y1=\"104\" x2=\"43.16\" y2=\"90.87\"/><line x1=\"43.16\" y1=\"90.87\" x2=\"36.95\" y2=\"62.02\"/><line x1=\"45.17\" y1=\"85\" x2=\"41.19\" y2=\"66.54\"/><line x1=\"36.95\" y1=\"62.02\" x2=\"55.63\" y2=\"39.19\"/><line x1=\"103.24\" y1=\"62.85\" x2=\"103\" y2=\"36\"/><line x1=\"103.24\" y1=\"62.85\" x2=\"132\" y2=\"70\"/><line x1=\"132\" y1=\"70\" x2=\"146\" y2=\"101\"/><line x1=\"146\" y1=\"101\" x2=\"120\" y2=\"118\"/><line x1=\"120\" y1=\"118\" x2=\"96.32\" y2=\"91.53\"/><line x1=\"67.98\" y1=\"103.96\" x2=\"67.4\" y2=\"131.97\"/><line x1=\"70.6\" y1=\"132.03\" x2=\"71.18\" y2=\"104.03\"/><line x1=\"146\" y1=\"101\" x2=\"172\" y2=\"101\"/><text x=\"103\" y=\"28\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"136\" y=\"68\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"69\" y=\"138\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"176\" y=\"101\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text></svg>"
+   ]
+  },
+  {
+   "id": "jee-advanced-2024-p1-q44",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 44,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "crossed-aldol-exhaustively-then-crossed-cannizzaro",
+   "format": "numerical",
+   "marking_section": "che-s3",
+   "marking_scheme": {
+    "section": "che-s3",
+    "section_name": "Chemistry · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Complete reaction of acetaldehyde with excess formaldehyde, upon heating with conc. NaOH solution, gives **P** and **Q**. Compound **P** does not give Tollens' test, whereas **Q** on acidification gives positive Tollens' test. Treatment of **P** with excess cyclohexanone in the presence of catalytic amount of *p*-toluenesulfonic acid (PTSA) gives product **R**.\n\nSum of the number of methylene groups (–CH$_2$–) and oxygen atoms in **R** is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "answer_source": "official",
+   "solution": "**Step 1 — the crossed aldol runs to exhaustion.**\n\nFormaldehyde has no $\\alpha$-hydrogen, so in the mixture only acetaldehyde can form an enolate. Each enolate attacks a molecule of formaldehyde, and the product still has $\\alpha$-hydrogens, so the process repeats until all three $\\alpha$-hydrogens of acetaldehyde have been replaced:\n\n$$\\mathrm{CH_3CHO} \\xrightarrow{\\ 3\\,\\mathrm{HCHO},\\ \\mathrm{OH^-}\\ } (\\mathrm{HOCH_2})_3\\mathrm{C\\!-\\!CHO}$$\n\n**Step 2 — a crossed Cannizzaro finishes it.**\n\nThe remaining aldehyde has no $\\alpha$-hydrogen left, so it cannot condense further; with concentrated alkali and the excess formaldehyde it undergoes a crossed Cannizzaro. Formaldehyde, the better hydride donor, is oxidised and the trisubstituted aldehyde is reduced:\n\n$$\\textbf{P} = \\mathrm{C(CH_2OH)_4}\\ (\\text{pentaerythritol}), \\qquad \\textbf{Q} = \\mathrm{HCOONa}$$\n\nThis fits the tests quoted: pentaerythritol is a simple alcohol and gives no silver mirror, while sodium formate on acidification gives formic acid, which still carries a CHO group and does reduce Tollens' reagent.\n\n**Step 3 — the acetal.**\n\nPentaerythritol has four hydroxyls arranged as two pairs on one carbon, and with a ketone and an acid catalyst each pair closes a six-membered 1,3-dioxane ring. Excess cyclohexanone therefore converts both pairs, giving the double (spiro) ketal\n\n$$\\textbf{R} = \\mathrm{C}\\big[(\\mathrm{CH_2O})_2\\mathrm{C(CH_2)_5}\\big]_2$$\n\nthat is, a central quaternary carbon carrying four $\\mathrm{CH_2O}$ groups, whose oxygens are tied in pairs to two acetal carbons, each of which also carries a cyclohexane ring.\n\n**Step 4 — the count.**\n\n- Methylene groups from pentaerythritol: the four $\\mathrm{CH_2}$ units, $4$.\n- Methylene groups from the rings: each cyclohexane ring has six carbons, one of which is the acetal carbon bearing the two oxygens, so five $\\mathrm{CH_2}$ each, $5 \\times 2 = 10$.\n- Oxygen atoms: all four hydroxyl oxygens survive as acetal oxygens, $4$.\n\n$$4 + 10 + 4 = \\boxed{18}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

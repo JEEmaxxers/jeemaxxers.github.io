@@ -1622,9 +1622,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "comparing-four-products-by-counting-unsaturated-carbons",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1636,18 +1636,23 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Monocyclic compounds **P**, **Q**, **R** and **S** are the major products formed in the reaction sequences given below.\n\nThe product having the highest number of unsaturated carbon atom(s) is",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "S"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "An \"unsaturated carbon\" here is any carbon that is aromatic or carries a double or triple bond, so each product has to be taken to its own end point first. Every benzene ring already contributes six.\n\n**P.** Bromine with red phosphorus is the Hell-Volhard-Zelinsky reaction, which brominates the carbon next to the carboxyl:\n\n$$\\mathrm{C_6H_5CH_2CH_2COOH} \\rightarrow \\textbf{P} = \\mathrm{C_6H_5CH_2CH(Br)COOH}$$\n\nUnsaturated carbons: six aromatic $+$ the carboxyl carbon $= \\mathbf{7}$.\n\n**Q.** Benzaldehyde has no $\\alpha$-hydrogen, so only acetaldehyde can enolise, and at 293 K the crossed aldol stops at the $\\beta$-hydroxy aldehyde — the temperature is the whole point of the condition quoted:\n\n$$\\textbf{Q} = \\mathrm{C_6H_5CH(OH)CH_2CHO}$$\n\nUnsaturated carbons: six aromatic $+$ the CHO carbon $= \\mathbf{7}$.\n\n**R.** Sodamide removes the terminal alkyne hydrogen and the acetylide displaces bromide from allyl bromide; mercuric ion in acid then hydrates the internal alkyne, the OH going to the carbon that gives the conjugated ketone:\n\n$$\\mathrm{C_6H_5C{\\equiv}CH} \\rightarrow \\mathrm{C_6H_5C{\\equiv}CCH_2CH{=}CH_2} \\rightarrow \\textbf{R} = \\mathrm{C_6H_5COCH_2CH_2CH{=}CH_2}$$\n\nUnsaturated carbons: six aromatic $+$ the ketone carbon $+$ two alkene carbons $= \\mathbf{9}$.\n\n**S.** Ozonolysis with a reductive work-up cuts the five-membered ring of indene open at its double bond and leaves the benzene ring alone, giving 2-(2-oxoethyl)benzaldehyde. Two equivalents of the Grignard convert both carbonyls to alcohols, and acid with heat dehydrates both — it cannot close a second ring, since the question tells us $\\mathbf{S}$ is monocyclic:\n\n$$\\textbf{S} = 1\\text{-ethenyl-}2\\text{-(prop-}1\\text{-en-}1\\text{-yl)benzene}$$\n\nUnsaturated carbons: six aromatic $+$ two in the vinyl group $+$ two in the propenyl group $= \\mathbf{10}$.\n\nThe largest count belongs to $\\mathbf{S}$.",
+   "svg": "<svg viewBox=\"0 0 560 430\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four sequences giving the monocyclic products P, Q, R and S\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Four sequences giving the monocyclic products P, Q, R and S</title><line x1=\"50\" y1=\"31\" x2=\"70.78\" y2=\"43\"/><line x1=\"52.14\" y1=\"35.93\" x2=\"65.44\" y2=\"43.61\"/><line x1=\"70.78\" y1=\"43\" x2=\"70.78\" y2=\"67\"/><line x1=\"70.78\" y1=\"67\" x2=\"50\" y2=\"79\"/><line x1=\"65.44\" y1=\"66.39\" x2=\"52.14\" y2=\"74.07\"/><line x1=\"50\" y1=\"79\" x2=\"29.22\" y2=\"67\"/><line x1=\"29.22\" y1=\"67\" x2=\"29.22\" y2=\"43\"/><line x1=\"32.42\" y1=\"62.68\" x2=\"32.42\" y2=\"47.32\"/><line x1=\"29.22\" y1=\"43\" x2=\"50\" y2=\"31\"/><line x1=\"50\" y1=\"126\" x2=\"70.78\" y2=\"138\"/><line x1=\"52.14\" y1=\"130.93\" x2=\"65.44\" y2=\"138.61\"/><line x1=\"70.78\" y1=\"138\" x2=\"70.78\" y2=\"162\"/><line x1=\"70.78\" y1=\"162\" x2=\"50\" y2=\"174\"/><line x1=\"65.44\" y1=\"161.39\" x2=\"52.14\" y2=\"169.07\"/><line x1=\"50\" y1=\"174\" x2=\"29.22\" y2=\"162\"/><line x1=\"29.22\" y1=\"162\" x2=\"29.22\" y2=\"138\"/><line x1=\"32.42\" y1=\"157.68\" x2=\"32.42\" y2=\"142.32\"/><line x1=\"29.22\" y1=\"138\" x2=\"50\" y2=\"126\"/><line x1=\"50\" y1=\"231\" x2=\"70.78\" y2=\"243\"/><line x1=\"52.14\" y1=\"235.93\" x2=\"65.44\" y2=\"243.61\"/><line x1=\"70.78\" y1=\"243\" x2=\"70.78\" y2=\"267\"/><line x1=\"70.78\" y1=\"267\" x2=\"50\" y2=\"279\"/><line x1=\"65.44\" y1=\"266.39\" x2=\"52.14\" y2=\"274.07\"/><line x1=\"50\" y1=\"279\" x2=\"29.22\" y2=\"267\"/><line x1=\"29.22\" y1=\"267\" x2=\"29.22\" y2=\"243\"/><line x1=\"32.42\" y1=\"262.68\" x2=\"32.42\" y2=\"247.32\"/><line x1=\"29.22\" y1=\"243\" x2=\"50\" y2=\"231\"/><line x1=\"60\" y1=\"346\" x2=\"80.78\" y2=\"358\"/><line x1=\"62.14\" y1=\"350.93\" x2=\"75.44\" y2=\"358.61\"/><line x1=\"80.78\" y1=\"358\" x2=\"80.78\" y2=\"382\"/><line x1=\"80.78\" y1=\"382\" x2=\"60\" y2=\"394\"/><line x1=\"75.44\" y1=\"381.39\" x2=\"62.14\" y2=\"389.07\"/><line x1=\"60\" y1=\"394\" x2=\"39.22\" y2=\"382\"/><line x1=\"39.22\" y1=\"382\" x2=\"39.22\" y2=\"358\"/><line x1=\"42.42\" y1=\"377.68\" x2=\"42.42\" y2=\"362.32\"/><line x1=\"39.22\" y1=\"358\" x2=\"60\" y2=\"346\"/><line x1=\"70.78\" y1=\"43\" x2=\"92\" y2=\"31\"/><line x1=\"92\" y1=\"31\" x2=\"114\" y2=\"44\"/><line x1=\"114\" y1=\"44\" x2=\"136\" y2=\"31\"/><line x1=\"70.78\" y1=\"138\" x2=\"92\" y2=\"126\"/><line x1=\"50\" y1=\"231\" x2=\"50\" y2=\"207\"/><line x1=\"53.2\" y1=\"231\" x2=\"53.2\" y2=\"207\"/><line x1=\"46.8\" y1=\"207\" x2=\"46.8\" y2=\"231\"/><line x1=\"80.78\" y1=\"358\" x2=\"106\" y2=\"346\"/><line x1=\"106\" y1=\"346\" x2=\"124\" y2=\"370\"/><line x1=\"122.72\" y1=\"369.04\" x2=\"104.72\" y2=\"393.04\"/><line x1=\"107.28\" y1=\"394.96\" x2=\"125.28\" y2=\"370.96\"/><line x1=\"106\" y1=\"394\" x2=\"80.78\" y2=\"382\"/><text x=\"142\" y=\"27\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">COOH</text><text x=\"96\" y=\"122\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"140\" y=\"150\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+   CH₃CHO</text><text x=\"428\" y=\"55\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"428\" y=\"150\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"428\" y=\"255\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"452\" y=\"370\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><line x1=\"215\" y1=\"55\" x2=\"408\" y2=\"55\"/><path d=\"M 414 55 L 407 58.2 L 407 51.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"314.5\" y=\"45\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) Br₂/Red phosphorus</text><text x=\"314.5\" y=\"67\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) H₂O</text><line x1=\"250\" y1=\"150\" x2=\"408\" y2=\"150\"/><path d=\"M 414 150 L 407 153.2 L 407 146.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"332\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">aq. NaOH, 293 K</text><line x1=\"150\" y1=\"255\" x2=\"408\" y2=\"255\"/><path d=\"M 414 255 L 407 258.2 L 407 251.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"282\" y=\"245\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) NaNH₂, then CH₂=CHCH₂Br</text><text x=\"282\" y=\"267\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) Hg₂+, H₃O+</text><line x1=\"200\" y1=\"370\" x2=\"432\" y2=\"370\"/><path d=\"M 438 370 L 431 373.2 L 431 366.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"319\" y=\"348\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) O₃, Zn-H₂O</text><text x=\"319\" y=\"360\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) CH₃MgBr (2 equiv.)</text><text x=\"319\" y=\"382\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iii) H+, Δ</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q36",
@@ -1661,9 +1666,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "which-route-ends-in-a-dicarboxylic-acid",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1675,18 +1680,23 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The correct reaction/reaction sequence that would produce a dicarboxylic acid as the major product is",
+   "options": [
+    "HOCH$_2$CH$_2$Cl with (i) NaCN, (ii) HO$^-$, H$_2$O, (iii) H$_3$O$^+$",
+    "CHO(CHOH)$_4$CH$_2$OH (glucose) with Br$_2$, H$_2$O",
+    "Cyclohexyl bromide with (i) KOH, EtOH, (ii) KMnO$_4$, H$_2$SO$_4$, $\\Delta$",
+    "(CH$_3$)$_2$CHCOCH(CH$_3$)CH$_2$OH with H$_2$CrO$_4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "Cyclohexyl bromide with (i) KOH, EtOH, (ii) KMnO$_4$, H$_2$SO$_4$, $\\Delta$"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "A dicarboxylic acid needs **two** carboxyl groups, so the test is how many each route can create.\n\n**Option (1).** Cyanide displaces the chloride, and hydrolysis turns that one nitrile into one carboxyl. The hydroxyl at the other end is untouched:\n\n$$\\mathrm{HOCH_2CH_2Cl} \\rightarrow \\mathrm{HOCH_2CH_2CN} \\rightarrow \\mathrm{HOCH_2CH_2COOH}$$\n\nA hydroxy acid, not a diacid.\n\n**Option (2).** Bromine water is a mild, selective oxidant: it oxidises the aldehyde group of an aldose and leaves the primary alcohol at the far end alone, giving gluconic acid. (It is nitric acid, not bromine water, that oxidises both ends to the dicarboxylic saccharic acid — the pair of reagents is a standard distinction.) One carboxyl only.\n\n**Option (3).** Alcoholic KOH dehydrohalogenates the bromide to cyclohexene, and hot acidic permanganate does not stop at the diol: it cleaves the ring right through the double bond, and each of the two carbons that carried the double bond becomes a carboxyl:\n\n$$\\mathrm{C_6H_{11}Br} \\rightarrow \\text{cyclohexene} \\rightarrow \\mathrm{HOOC(CH_2)_4COOH}\\ (\\text{hexanedioic acid})$$\n\nOne molecule, two carboxyls. **This is the answer.**\n\n**Option (4).** Chromic acid oxidises the primary alcohol to a carboxyl and leaves the ketone as it is — a ketone has no hydrogen on its carbonyl carbon for the oxidant to remove. The product is a keto acid with a single carboxyl.\n\nThe only route that creates two carboxyl groups is the oxidative cleavage of the ring alkene, option **(3)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q37",
@@ -1874,9 +1884,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "lactone-reduced-oxidised-and-cyclised",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -1904,21 +1914,26 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "For the reaction sequence given below, the correct statement(s) is(are)",
+   "options": [
+    "P is optically active.",
+    "S gives Bayer's test.",
+    "Q gives effervescence with aq. NaHCO$_3$.",
+    "R is an alkyne."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
      1,
      2
     ],
-    "text": ""
+    "text": "(2), (3)"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The starting material** is a six-membered lactone (a $\\delta$-lactone) whose benzyl group sits on the ring carbon directly opposite the ring oxygen — the middle carbon of the chain that the ring will become. The wedge fixes its configuration.\n\n**P.** Lithium aluminium hydride reduces the ester carbonyl twice over, which opens the ring and leaves both ends as primary alcohols:\n\n$$\\textbf{P} = \\mathrm{HOCH_2CH_2CH(CH_2C_6H_5)CH_2CH_2OH} \\quad (3\\text{-benzylpentane-}1,5\\text{-diol})$$\n\nThe configuration drawn in the lactone is not destroyed — but it stops being a stereocentre. In the opened chain the benzyl-bearing carbon has a $\\mathrm{CH_2CH_2OH}$ arm on *each* side, so two of its four groups are identical and the molecule has a mirror plane through it. **P is achiral, and option (1) is wrong.** This is worth watching for: a carbon that is a genuine stereocentre in a ring can lose that status the moment the ring is opened symmetrically.\n\n**Q.** Chromic acid oxidises both primary alcohols all the way to carboxylic acids:\n\n$$\\textbf{Q} = \\mathrm{HOOCCH_2CH(CH_2C_6H_5)CH_2COOH} \\quad (3\\text{-benzylpentanedioic acid})$$\n\nA carboxylic acid is stronger than carbonic acid, so it displaces CO$_2$ from bicarbonate and the mixture fizzes. **Option (3) is correct.**\n\n**R.** Soda lime takes off a carboxyl group and puts a hydrogen in its place. Removing both leaves a hydrocarbon,\n\n$$\\textbf{R} = (\\mathrm{CH_3})_2\\mathrm{CHCH_2C_6H_5}\\ (iso\\text{-butylbenzene}),$$\n\na saturated alkyl benzene. Decarboxylation never creates a carbon-carbon triple bond, so **option (4) is wrong**.\n\n**S.** Concentrated sulfuric acid at 443 K is the classical dehydration condition — the same one that turns ethanol into ethene — and here it acts on both ends of the diol:\n\n$$\\textbf{S} = \\mathrm{CH_2{=}CHCH(CH_2C_6H_5)CH{=}CH_2}\\ (3\\text{-benzylpenta-}1,4\\text{-diene})$$\n\nBaeyer's test, cold dilute alkaline $\\mathrm{KMnO_4}$, responds to a carbon-carbon double bond by adding across it and losing its purple colour, and $\\mathbf{S}$ now has two. **Option (2) is correct.**",
+   "svg": "<svg viewBox=\"0 0 560 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A benzyl-substituted six-membered lactone reduced, oxidised, decarboxylated and dehydrated\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>A benzyl-substituted six-membered lactone reduced, oxidised, decarboxylated and dehydrated</title><line x1=\"100\" y1=\"66\" x2=\"114.64\" y2=\"74.45\"/><line x1=\"122.52\" y1=\"88.1\" x2=\"122.52\" y2=\"105\"/><line x1=\"122.52\" y1=\"105\" x2=\"100\" y2=\"118\"/><line x1=\"100\" y1=\"118\" x2=\"77.48\" y2=\"105\"/><line x1=\"77.48\" y1=\"105\" x2=\"77.48\" y2=\"79\"/><line x1=\"77.48\" y1=\"79\" x2=\"100\" y2=\"66\"/><line x1=\"101.6\" y1=\"66\" x2=\"101.6\" y2=\"44\"/><line x1=\"98.4\" y1=\"44\" x2=\"98.4\" y2=\"66\"/><path d=\"M 77.48 105 L 55.41 125.8 L 60.59 130.2 Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"58\" y1=\"128\" x2=\"40\" y2=\"128\"/><text x=\"100\" y=\"38\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"122.52\" y=\"79\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"36\" y=\"128\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Ph</text><text x=\"232\" y=\"92\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"388\" y=\"92\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"540\" y=\"92\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"232\" y=\"210\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"252\" y=\"150\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">H₂SO₄, 443 K</text><line x1=\"150\" y1=\"92\" x2=\"212\" y2=\"92\"/><path d=\"M 218 92 L 211 95.2 L 211 88.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"184\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">LiAlH₄</text><line x1=\"248\" y1=\"92\" x2=\"366\" y2=\"92\"/><path d=\"M 372 92 L 365 95.2 L 365 88.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">CrO₃-H₂SO₄</text><line x1=\"404\" y1=\"92\" x2=\"520\" y2=\"92\"/><path d=\"M 526 92 L 519 95.2 L 519 88.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"465\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">NaOH and CaO, Δ</text><line x1=\"232\" y1=\"120\" x2=\"232\" y2=\"190\"/><path d=\"M 232 196 L 228.8 189 L 235.2 189 Z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q41",

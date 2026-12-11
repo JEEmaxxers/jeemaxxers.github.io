@@ -1684,9 +1684,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "two-organometallic-additions-then-testing-for-a-stereocentre",
    "format": "multi",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1714,21 +1714,26 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "In the following reactions, **P**, **Q**, **R**, and **S** are the major products.\n\nThe correct statement(s) about **P**, **Q**, **R**, and **S** is(are)",
+   "options": [
+    "Both P and Q have asymmetric carbon(s).",
+    "Both Q and R have asymmetric carbon(s).",
+    "Both P and R have asymmetric carbon(s).",
+    "P has asymmetric carbon(s), S does not have any asymmetric carbon."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
      2,
      3
     ],
-    "text": ""
+    "text": "(3), (4)"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "Each sequence has to be carried to its final skeleton before any stereochemistry is read off.\n\n**P.** A Grignard adds once to a nitrile and stops at the imine salt, which hydrolyses to a ketone; the second equivalent then adds to that ketone:\n\n$$\\mathrm{CH_3CH_2CH(CH_3)CH_2CN} \\rightarrow \\mathrm{CH_3CH_2CH(CH_3)CH_2COC_6H_5} \\rightarrow \\mathrm{CH_3CH_2CH(CH_3)CH_2C(OH)(C_6H_5)_2}$$\n\nThe carbinol carbon carries two phenyls and is not a stereocentre, but the $\\mathrm{CH(CH_3)}$ carbon of the original chain survives untouched, and it holds $\\mathrm{CH_3}$, $\\mathrm{C_2H_5}$, $\\mathrm{CH_2C(OH)Ph_2}$ and H — four different groups. **P is chiral.**\n\n**Q.** Friedel-Crafts acylation gives acetophenone, and phenylmagnesium bromide adds to it:\n\n$$\\mathrm{C_6H_6} \\rightarrow \\mathrm{C_6H_5COCH_3} \\rightarrow (\\mathrm{C_6H_5})_2\\mathrm{C(OH)CH_3}$$\n\nThe only $sp^3$ carbon worth checking is the carbinol carbon, and it carries two identical phenyl groups. **Q is not chiral.**\n\n**R.** A dialkylcadmium acylates an acid chloride once, giving a ketone and no further:\n\n$$\\mathrm{CH_3CH_2COCl} \\rightarrow \\mathrm{C_6H_5CH_2COCH_2CH_3} \\rightarrow \\mathrm{C_6H_5CH_2C(OH)(C_6H_5)CH_2CH_3}$$\n\nNow the carbinol carbon carries $\\mathrm{OH}$, phenyl, benzyl and ethyl — all different. **R is chiral.**\n\n**S.** The Grignard gives a secondary alcohol, chromic acid takes it to the ketone, HCN gives the cyanohydrin, and hot sulfuric acid hydrolyses the nitrile and dehydrates the tertiary alcohol in the same step:\n\n$$\\mathrm{C_6H_5CH_2CHO} \\rightarrow \\mathrm{C_6H_5CH_2CH(OH)C_6H_5} \\rightarrow \\mathrm{C_6H_5CH_2COC_6H_5} \\rightarrow \\mathrm{C_6H_5CH_2C(OH)(CN)C_6H_5} \\rightarrow \\mathrm{C_6H_5CH{=}C(C_6H_5)COOH}$$\n\nThe dehydration destroys the only candidate stereocentre: every carbon left is either aromatic or $sp^2$. **S is not chiral.**\n\nSo the chiral products are $\\mathbf{P}$ and $\\mathbf{R}$, which makes option (3) true; and since $\\mathbf{P}$ is chiral while $\\mathbf{S}$ is not, option (4) is true as well. Options (1) and (2) both claim $\\mathbf{Q}$ is chiral, and it is not.",
+   "svg": "<svg viewBox=\"0 0 560 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four reaction sequences giving the major products P, Q, R and S\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Four reaction sequences giving the major products P, Q, R and S</title><text x=\"8\" y=\"32\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃CH₂CH(CH₃)CH₂CN</text><text x=\"500\" y=\"32\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"8\" y=\"105\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Ph-H  +  CH₃COCl</text><text x=\"500\" y=\"105\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"8\" y=\"178\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃CH₂COCl</text><text x=\"500\" y=\"178\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"8\" y=\"251\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">PhCH₂CHO</text><text x=\"500\" y=\"251\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><line x1=\"210\" y1=\"32\" x2=\"474\" y2=\"32\"/><path d=\"M 480 32 L 473 35.2 L 473 28.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) PhMgBr, then H₃O+</text><text x=\"345\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) PhMgBr, then H₂O</text><line x1=\"210\" y1=\"105\" x2=\"474\" y2=\"105\"/><path d=\"M 480 105 L 473 108.2 L 473 101.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"95\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) anhyd. AlCl₃</text><text x=\"345\" y=\"117\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) PhMgBr, then H₂O</text><line x1=\"210\" y1=\"178\" x2=\"474\" y2=\"178\"/><path d=\"M 480 178 L 473 181.2 L 473 174.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"168\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) ½ (PhCH₂)₂Cd</text><text x=\"345\" y=\"190\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) PhMgBr, then H₂O</text><line x1=\"210\" y1=\"251\" x2=\"474\" y2=\"251\"/><path d=\"M 480 251 L 473 254.2 L 473 247.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"229\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) PhMgBr, then H₂O</text><text x=\"345\" y=\"241\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) CrO₃, dil. H₂SO₄</text><text x=\"345\" y=\"263\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iii) HCN</text><text x=\"345\" y=\"275\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iv) H₂SO₄, Δ</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q37",
@@ -1742,9 +1747,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "anti-markovnikov-alcohol-branching-into-two-acid-chains",
    "format": "multi",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1772,18 +1777,23 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the following reaction scheme and choose the correct option(s) for the major products **Q**, **R** and **S**.",
+   "options": [
+    "Q: C$_6$H$_5$CH(Cl)COOH; R: C$_6$H$_5$CH$_2$CH$_2$CONH$_2$; S: 4-(HO$_3$S)C$_6$H$_4$CH$_2$CH$_2$CONH$_2$",
+    "Q: C$_6$H$_5$CH(Cl)COOH; R: C$_6$H$_5$CH$_2$CH$_2$COOH; S: indan-1-one (2,3-dihydro-1H-inden-1-one)",
+    "Q: C$_6$H$_5$CH$_2$COCl; R: C$_6$H$_5$CH$_2$CH$_2$COOH; S: indan-1-one (2,3-dihydro-1H-inden-1-one)",
+    "Q: C$_6$H$_5$CH$_2$COCl; R: C$_6$H$_5$CH$_2$CH$_2$CONH$_2$; S: 4-(HO$_3$S)C$_6$H$_4$CH$_2$CH$_2$CONH$_2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "Q: C$_6$H$_5$CH(Cl)COOH; R: C$_6$H$_5$CH$_2$CH$_2$COOH; S: indan-1-one (2,3-dihydro-1H-inden-1-one)"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**P.** Diborane adds boron to the less substituted carbon and the alkaline peroxide replaces that boron by OH with retention, so hydroboration-oxidation of styrene gives the *anti*-Markovnikov alcohol\n\n$$\\textbf{P} = \\mathrm{C_6H_5CH_2CH_2OH}$$\n\n**Q.** Chromic acid takes the primary alcohol to the acid, $\\mathrm{C_6H_5CH_2COOH}$; chlorine with red phosphorus is the Hell-Volhard-Zelinsky reaction, which halogenates the carbon *next to the carboxyl* and nowhere else, and the aqueous work-up gives the free acid:\n\n$$\\textbf{Q} = \\mathrm{C_6H_5CH(Cl)COOH}$$\n\nThis rules out options (3) and (4), which both make $\\mathbf{Q}$ an acid chloride — $\\mathrm{PCl_3}$ formed in the HVZ step is a catalyst, not the fate of the product.\n\n**R.** The other branch converts the alcohol to the chloride, displaces chloride with cyanide — which lengthens the chain by one carbon — and hydrolyses the nitrile right through to the acid:\n\n$$\\mathrm{C_6H_5CH_2CH_2OH} \\rightarrow \\mathrm{C_6H_5CH_2CH_2Cl} \\rightarrow \\mathrm{C_6H_5CH_2CH_2CN} \\rightarrow \\textbf{R} = \\mathrm{C_6H_5CH_2CH_2COOH}$$\n\nHot aqueous acid takes a nitrile past the amide and does not stop there, so the amides in options (1) and (4) are wrong.\n\n**S.** Concentrated sulfuric acid protonates the acid and lets the ring attack its own side chain. Counting the atoms of the new ring — the acyl carbon, the two methylenes and the two aromatic carbons — gives five, so the intramolecular Friedel-Crafts acylation closes a five-membered ketone fused to the benzene ring:\n\n$$\\textbf{S} = \\text{indan-1-one}$$\n\nSulfonation, the other thing concentrated sulfuric acid is known for, needs fuming acid or heat and would in any case leave the carboxyl untouched; the intramolecular acylation is both faster and irreversible here.\n\nThe set $\\mathbf{Q} = \\mathrm{C_6H_5CH(Cl)COOH}$, $\\mathbf{R} = \\mathrm{C_6H_5CH_2CH_2COOH}$, $\\mathbf{S} = $ indan-1-one is option **(2)**.",
+   "svg": "<svg viewBox=\"0 0 560 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Styrene hydroborated to P, which branches into Q and into R and S\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Styrene hydroborated to P, which branches into Q and into R and S</title><text x=\"8\" y=\"50\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Styrene</text><text x=\"262\" y=\"50\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"518\" y=\"50\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"8\" y=\"140\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"245\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"448\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><line x1=\"70\" y1=\"50\" x2=\"244\" y2=\"50\"/><path d=\"M 250 50 L 243 53.2 L 243 46.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160\" y=\"40\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) B₂H₆</text><text x=\"160\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) NaOH, H₂O₂, H₂O</text><line x1=\"280\" y1=\"50\" x2=\"498\" y2=\"50\"/><path d=\"M 504 50 L 497 53.2 L 497 46.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"392\" y=\"28\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) CrO₃, H₂SO₄</text><text x=\"392\" y=\"40\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) Cl₂, Red phosphorus</text><text x=\"392\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iii) H₂O</text><line x1=\"26\" y1=\"140\" x2=\"224\" y2=\"140\"/><path d=\"M 230 140 L 223 143.2 L 223 136.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"128\" y=\"118\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) SOCl₂</text><text x=\"128\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) NaCN</text><text x=\"128\" y=\"152\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iii) H₃O+, Δ</text><line x1=\"265\" y1=\"140\" x2=\"428\" y2=\"140\"/><path d=\"M 434 140 L 427 143.2 L 427 136.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"349.5\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">conc. H₂SO₄</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q38",
@@ -2304,9 +2314,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "named-reaction-matched-to-the-step-that-makes-its-substrate",
    "format": "single",
    "marking_section": "che-s4",
    "marking_scheme": {
@@ -2318,18 +2328,23 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The major products obtained from the reactions in **List-II** are the reactants for the named reactions mentioned in **List-I**. Match **List-I** with **List-II** and choose the correct option.\n\n| List-I | | List-II |\n| --- | --- | --- |\n| (P) Etard reaction | (1) | Acetophenone $\\xrightarrow{\\ \\mathrm{Zn\\text{-}Hg,\\ HCl}\\ }$ |\n| (Q) Gattermann reaction | (2) | Toluene $\\xrightarrow[\\ \\text{(ii) SOCl}_2\\ ]{\\ \\text{(i) KMnO}_4,\\ \\mathrm{KOH},\\ \\Delta\\ }$ |\n| (R) Gattermann-Koch reaction | (3) | Benzene $\\xrightarrow[\\ \\text{anhyd. AlCl}_3\\ ]{\\ \\mathrm{CH_3Cl}\\ }$ |\n| (S) Rosenmund reduction | (4) | Aniline $\\xrightarrow[\\ 273\\text{-}278\\ \\mathrm{K}\\ ]{\\ \\mathrm{NaNO_2/HCl}\\ }$ |\n| | (5) | Phenol $\\xrightarrow{\\ \\mathrm{Zn},\\ \\Delta\\ }$ |",
+   "options": [
+    "P $\\rightarrow$ 2; Q $\\rightarrow$ 4; R $\\rightarrow$ 1; S $\\rightarrow$ 3",
+    "P $\\rightarrow$ 1; Q $\\rightarrow$ 3; R $\\rightarrow$ 5; S $\\rightarrow$ 2",
+    "P $\\rightarrow$ 3; Q $\\rightarrow$ 2; R $\\rightarrow$ 1; S $\\rightarrow$ 4",
+    "P $\\rightarrow$ 3; Q $\\rightarrow$ 4; R $\\rightarrow$ 5; S $\\rightarrow$ 2"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "P $\\rightarrow$ 3; Q $\\rightarrow$ 4; R $\\rightarrow$ 5; S $\\rightarrow$ 2"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "The matching is on the **substrate**, not the product: each List-II sequence has to deliver the compound that the named reaction in List-I then consumes.\n\n**(P) Etard reaction.** Chromyl chloride converts a methyl group on a ring into CHO through a chromium complex that is only hydrolysed at the end, which is what stops the oxidation at the aldehyde. Its substrate is **toluene**, and toluene is made in List-II by Friedel-Crafts methylation of benzene, entry **(3)**.\n\n**(Q) Gattermann reaction.** An arenediazonium salt heated with the halogen acid and copper powder gives the aryl halide. Its substrate is **benzenediazonium chloride**, which is exactly what aniline with nitrous acid at 273-278 K gives, entry **(4)**.\n\n**(R) Gattermann-Koch reaction.** Carbon monoxide and HCl with $\\mathrm{AlCl_3}$ formylate an arene directly — the one way to put a CHO group on a ring without going through an acyl chloride. Its substrate is **benzene**, obtained in List-II by distilling phenol with zinc dust, entry **(5)**.\n\n**(S) Rosenmund reduction.** Hydrogen over palladium poisoned with barium sulfate reduces an **acyl chloride** to an aldehyde and no further. The acyl chloride is made in List-II by oxidising toluene to benzoic acid and treating it with thionyl chloride, entry **(2)**.\n\nEntry (1), the Clemmensen reduction of acetophenone, gives ethylbenzene, which is not the substrate of any of the four named reactions; it is the distractor.\n\n$$\\mathrm{P \\to 3},\\quad \\mathrm{Q \\to 4},\\quad \\mathrm{R \\to 5},\\quad \\mathrm{S \\to 2}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   }
  ]
 }

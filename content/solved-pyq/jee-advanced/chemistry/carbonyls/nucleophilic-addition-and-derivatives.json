@@ -1,0 +1,214 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.carbonyls",
+ "chapterSlug": "carbonyls",
+ "chapterFullSlug": "che-carbonyls",
+ "chapterName": "Aldehydes, Ketones & Carboxylic Acids",
+ "unit": "Organic Chemistry",
+ "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+ "subtopicSlug": "nucleophilic-addition-and-derivatives",
+ "subtopicName": "Nucleophilic addition, acetals and carbonyl derivatives",
+ "patterns": [
+  {
+   "id": "two-organometallic-additions-then-testing-for-a-stereocentre",
+   "name": "Two organometallic additions, then testing the product for a stereocentre",
+   "approach_note": "Carry each sequence to its final carbon skeleton, then look at every $sp^3$ carbon in turn. A carbinol carbon that ends up with two identical aryl groups is not a stereocentre, however crowded it looks.",
+   "count": 1
+  },
+  {
+   "id": "ordering-reagents-so-each-group-survives-until-its-turn",
+   "name": "Ordering reagents so that each group survives until its turn",
+   "approach_note": "List the change each group must undergo, then ask what every reagent would do to the groups present at that moment. A hydride step must not meet an imine or an aldehyde, so it has to come before the step that unmasks one.",
+   "count": 1
+  },
+  {
+   "id": "aldoxime-versus-ketoxime-under-the-same-base",
+   "name": "Aldoxime versus ketoxime under the same base",
+   "approach_note": "Ask first whether the oxime carbon still carries a hydrogen. With one, elimination to a nitrile is open and a cyclised product can be opened again; without one, the molecule stops at the ring or simply loses its acetyl group.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2024,
+  2023
+ ],
+ "formats": [
+  "single",
+  "multi"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q48",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 48,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "aldoxime-versus-ketoxime-under-the-same-base",
+   "format": "single",
+   "marking_section": "che-s4",
+   "marking_scheme": {
+    "section": "che-s4",
+    "section_name": "Chemistry · Section 4",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Match the major products obtained in the reactions given in **List-I** with the corresponding structures in **List-II** and choose the correct option.\n\nEvery compound below is a benzene ring carrying a nitro group *para* to the bromine; the oxime or nitrile group is *ortho* to the bromine.\n\n| List-I | | List-II |\n| --- | --- | --- |\n| (P) 2-bromo-5-nitrobenzaldehyde oxime, $\\mathrm{ArCH{=}N\\!-\\!OH}$, with aqueous NaOH | (1) | 2-hydroxy-5-nitrobenzonitrile |\n| (Q) the same aldoxime with 1. $(\\mathrm{CH_3CO})_2\\mathrm{O}$, 2. $\\mathrm{Na_2CO_3}$ | (2) | 2-bromo-5-nitrobenzonitrile |\n| (R) 1-(2-bromo-5-nitrophenyl)ethan-1-one oxime, $\\mathrm{ArC(CH_3){=}N\\!-\\!OH}$, with aqueous NaOH | (3) | *N*-(2-bromo-5-nitrophenyl)acetamide |\n| (S) its *O*-acetyl oxime, $\\mathrm{ArC(CH_3){=}N\\!-\\!OCOCH_3}$, with aqueous $\\mathrm{Na_2CO_3}$ | (4) | 3-methyl-5-nitro-1,2-benzisoxazole |\n| | (5) | 1-(2-bromo-5-nitrophenyl)ethan-1-one oxime |",
+   "options": [
+    "P $\\rightarrow$ 2; Q $\\rightarrow$ 1; R $\\rightarrow$ 5; S $\\rightarrow$ 4",
+    "P $\\rightarrow$ 1; Q $\\rightarrow$ 2; R $\\rightarrow$ 4; S $\\rightarrow$ 5",
+    "P $\\rightarrow$ 1; Q $\\rightarrow$ 2; R $\\rightarrow$ 3; S $\\rightarrow$ 4",
+    "P $\\rightarrow$ 2; Q $\\rightarrow$ 1; R $\\rightarrow$ 3; S $\\rightarrow$ 5"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "P $\\rightarrow$ 1; Q $\\rightarrow$ 2; R $\\rightarrow$ 4; S $\\rightarrow$ 5"
+   },
+   "answer_source": "official",
+   "solution": "All four substrates share the same ring: a bromine that is *para* to a nitro group, so it is wide open to attack by a nucleophile, and an oxime sitting right next to that bromine. What separates them is **whether the oxime carbon carries a hydrogen** and **whether the oxime oxygen is free**.\n\n**P — free aldoxime, aqueous NaOH.** The base takes the oxime proton, and the oximate oxygen is perfectly placed to displace the bromide from the neighbouring carbon. That closes the five-membered ring of a 1,2-benzisoxazole. But this benzisoxazole still has a hydrogen on C-3, and hydroxide removes it: the ring opens in one step as the weak N-O bond breaks, leaving a nitrile and a phenoxide (the Kemp elimination). After work-up,\n\n$$\\textbf{P} \\rightarrow \\text{2-hydroxy-5-nitrobenzonitrile} = \\textbf{(1)}$$\n\n**Q — aldoxime, acetic anhydride then carbonate.** Acetylating the oxime oxygen makes acetate the leaving group, and the mild base removes the hydrogen on the oxime carbon. The two leave together, which is the standard way of dehydrating an aldoxime to a nitrile. Nothing in this sequence is basic enough to displace the aryl bromide, so it stays:\n\n$$\\textbf{Q} \\rightarrow \\text{2-bromo-5-nitrobenzonitrile} = \\textbf{(2)}$$\n\n**R — free ketoxime, aqueous NaOH.** The ring closure happens exactly as in $\\mathbf{P}$ and gives the benzisoxazole. There it stops: C-3 now carries a methyl group instead of a hydrogen, so there is nothing for hydroxide to remove and no ring opening:\n\n$$\\textbf{R} \\rightarrow \\text{3-methyl-5-nitro-1,2-benzisoxazole} = \\textbf{(4)}$$\n\nThis is the pair the question is built around: the same reagent on an aldoxime and a ketoxime stops at different points, and the hydrogen on C-3 is the reason.\n\n**S — *O*-acetyl ketoxime, aqueous sodium carbonate.** Elimination is impossible for the same reason as in $\\mathbf{R}$ — no hydrogen on the oxime carbon. Sodium carbonate in water is too weak to generate the oximate needed for the ring closure, but it is quite enough to hydrolyse an ester, so the acetyl group simply comes off:\n\n$$\\textbf{S} \\rightarrow \\text{the free ketoxime} = \\textbf{(5)}$$\n\nStructure (3), the acetanilide, is the Beckmann product of the ketoxime; a Beckmann rearrangement needs acid or a leaving group departing from nitrogen under acidic conditions, and neither $\\mathbf{R}$ nor $\\mathbf{S}$ meets aqueous base in a way that would bring it about.\n\n$$\\mathrm{P \\to 1},\\quad \\mathrm{Q \\to 2},\\quad \\mathrm{R \\to 4},\\quad \\mathrm{S \\to 5}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q40",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 40,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "ordering-reagents-so-each-group-survives-until-its-turn",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The option(s) with correct sequence of reagents for the conversion of **P** to **Q** is(are)",
+   "options": [
+    "i) Lindlar's catalyst, H$_2$; ii) SnCl$_2$/HCl; iii) NaBH$_4$; iv) H$_3$O$^+$",
+    "i) Lindlar's catalyst, H$_2$; ii) H$_3$O$^+$; iii) SnCl$_2$/HCl; iv) NaBH$_4$",
+    "i) NaBH$_4$; ii) SnCl$_2$/HCl; iii) H$_3$O$^+$; iv) Lindlar's catalyst, H$_2$",
+    "i) Lindlar's catalyst, H$_2$; ii) NaBH$_4$; iii) SnCl$_2$/HCl; iv) H$_3$O$^+$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     2,
+     3
+    ],
+    "text": "(3), (4)"
+   },
+   "answer_source": "official",
+   "solution": "**What has to change.** Comparing $\\mathbf{P}$ with $\\mathbf{Q}$, four things happen and nothing else:\n\n| change | reagent |\n| --- | --- |\n| both $\\mathrm{C{\\equiv}C}$ become *cis* $\\mathrm{C{=}C}$ | Lindlar's catalyst with H$_2$ |\n| the ring ketone becomes a secondary alcohol | NaBH$_4$ |\n| the nitrile becomes an aldehyde | SnCl$_2$/HCl (Stephen reduction), then hydrolysis |\n| the ester and the acetate become $-\\mathrm{CO_2H}$ and $-\\mathrm{OH}$ | H$_3$O$^+$ |\n\n**The one real constraint.** The Stephen reduction does not deliver an aldehyde directly: $\\mathrm{SnCl_2/HCl}$ stops at the aldimine salt, and it is the **aqueous acid afterwards** that hydrolyses it to CHO. So the sodium borohydride step must come *before* the tin chloride step. If it came after, the hydride would reduce the aldimine (or the aldehyde it becomes) to an amine or a primary alcohol, and neither appears in $\\mathbf{Q}$.\n\nNote also what NaBH$_4$ will *not* touch: a nitrile, an ester or an alkyne. It can therefore be used early with no damage.\n\n**Option (1)** — Lindlar, SnCl$_2$/HCl, NaBH$_4$, H$_3$O$^+$. The hydride arrives while the aldimine is sitting there and reduces it. Wrong.\n\n**Option (2)** — Lindlar, H$_3$O$^+$, SnCl$_2$/HCl, NaBH$_4$. Same fault, and worse: the sequence ends with NaBH$_4$, so there is no acid step left to hydrolyse the aldimine, and the ketone is reduced only at the very end. Wrong.\n\n**Option (3)** — NaBH$_4$, SnCl$_2$/HCl, H$_3$O$^+$, Lindlar. The hydride reduces the ketone while the nitrile, ester and alkynes are all unreactive to it; the tin chloride then makes the aldimine and the aqueous acid releases the aldehyde and hydrolyses both esters. Lindlar's catalyst last is still selective — it reduces an alkyne to a *cis* alkene and leaves an aldehyde or an acid untouched. This sequence gives $\\mathbf{Q}$.\n\n**Option (4)** — Lindlar, NaBH$_4$, SnCl$_2$/HCl, H$_3$O$^+$. The same four steps in the other workable order: the alkynes are halved first, the ketone is reduced while no aldehyde exists, and the aldimine is made and then hydrolysed in the final acid step, which also frees the acid and the alcohol. This sequence gives $\\mathbf{Q}$.\n\nBoth (3) and (4) keep the hydride away from the aldimine, and both end with every group in the state $\\mathbf{Q}$ requires.",
+   "svg": "<svg viewBox=\"0 0 700 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A cyclopentanone diyne ester nitrile converted into a cyclopentane diol with two cis alkenes, an acid and an aldehyde\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>A cyclopentanone diyne ester nitrile converted into a cyclopentane diol with two cis alkenes, an acid and an aldehyde</title><line x1=\"72.37\" y1=\"125.73\" x2=\"107.63\" y2=\"125.73\"/><line x1=\"107.63\" y1=\"125.73\" x2=\"118.53\" y2=\"159.27\"/><line x1=\"118.53\" y1=\"159.27\" x2=\"90\" y2=\"180\"/><line x1=\"90\" y1=\"180\" x2=\"61.47\" y2=\"159.27\"/><line x1=\"61.47\" y1=\"159.27\" x2=\"72.37\" y2=\"125.73\"/><line x1=\"452.37\" y1=\"125.73\" x2=\"487.63\" y2=\"125.73\"/><line x1=\"487.63\" y1=\"125.73\" x2=\"498.53\" y2=\"159.27\"/><line x1=\"498.53\" y1=\"159.27\" x2=\"470\" y2=\"180\"/><line x1=\"470\" y1=\"180\" x2=\"441.47\" y2=\"159.27\"/><line x1=\"441.47\" y1=\"159.27\" x2=\"452.37\" y2=\"125.73\"/><line x1=\"73.97\" y1=\"125.71\" x2=\"73.6\" y2=\"97.98\"/><line x1=\"70.4\" y1=\"98.02\" x2=\"70.77\" y2=\"125.75\"/><line x1=\"90\" y1=\"180\" x2=\"68\" y2=\"202\"/><line x1=\"68\" y1=\"202\" x2=\"52\" y2=\"226\"/><line x1=\"52.66\" y1=\"224.54\" x2=\"30.66\" y2=\"214.54\"/><line x1=\"29.34\" y1=\"217.46\" x2=\"51.34\" y2=\"227.46\"/><line x1=\"52\" y1=\"226\" x2=\"48\" y2=\"252\"/><line x1=\"107.63\" y1=\"125.73\" x2=\"130\" y2=\"113\"/><line x1=\"130\" y1=\"113\" x2=\"152\" y2=\"113\"/><line x1=\"152\" y1=\"113\" x2=\"176\" y2=\"113\"/><line x1=\"152\" y1=\"116.2\" x2=\"176\" y2=\"116.2\"/><line x1=\"176\" y1=\"109.8\" x2=\"152\" y2=\"109.8\"/><line x1=\"176\" y1=\"113\" x2=\"198\" y2=\"125\"/><line x1=\"198\" y1=\"125\" x2=\"220\" y2=\"113\"/><line x1=\"220\" y1=\"113\" x2=\"242\" y2=\"125\"/><line x1=\"242\" y1=\"125\" x2=\"258\" y2=\"118\"/><line x1=\"118.53\" y1=\"159.27\" x2=\"140\" y2=\"172\"/><line x1=\"140\" y1=\"172\" x2=\"162\" y2=\"172\"/><line x1=\"162\" y1=\"172\" x2=\"186\" y2=\"172\"/><line x1=\"162\" y1=\"175.2\" x2=\"186\" y2=\"175.2\"/><line x1=\"186\" y1=\"168.8\" x2=\"162\" y2=\"168.8\"/><line x1=\"186\" y1=\"172\" x2=\"208\" y2=\"184\"/><line x1=\"208\" y1=\"184\" x2=\"230\" y2=\"172\"/><line x1=\"230\" y1=\"172\" x2=\"252\" y2=\"184\"/><line x1=\"252\" y1=\"184\" x2=\"266\" y2=\"178\"/><line x1=\"452.37\" y1=\"125.73\" x2=\"452\" y2=\"100\"/><line x1=\"470\" y1=\"180\" x2=\"452\" y2=\"202\"/><line x1=\"487.63\" y1=\"125.73\" x2=\"510\" y2=\"113\"/><line x1=\"510\" y1=\"113\" x2=\"532\" y2=\"113\"/><line x1=\"532\" y1=\"114.6\" x2=\"556\" y2=\"114.6\"/><line x1=\"556\" y1=\"111.4\" x2=\"532\" y2=\"111.4\"/><line x1=\"556\" y1=\"113\" x2=\"578\" y2=\"125\"/><line x1=\"578\" y1=\"125\" x2=\"600\" y2=\"113\"/><line x1=\"600\" y1=\"113\" x2=\"622\" y2=\"125\"/><line x1=\"622\" y1=\"125\" x2=\"638\" y2=\"118\"/><line x1=\"498.53\" y1=\"159.27\" x2=\"520\" y2=\"172\"/><line x1=\"520\" y1=\"172\" x2=\"542\" y2=\"172\"/><line x1=\"542\" y1=\"173.6\" x2=\"566\" y2=\"173.6\"/><line x1=\"566\" y1=\"170.4\" x2=\"542\" y2=\"170.4\"/><line x1=\"566\" y1=\"172\" x2=\"588\" y2=\"184\"/><line x1=\"588\" y1=\"184\" x2=\"610\" y2=\"172\"/><line x1=\"610\" y1=\"172\" x2=\"632\" y2=\"184\"/><line x1=\"632\" y1=\"184\" x2=\"646\" y2=\"178\"/><text x=\"72\" y=\"92\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"68\" y=\"202\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"24\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"42\" y=\"258\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"262\" y=\"116\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CO₂Et</text><text x=\"270\" y=\"176\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CN</text><text x=\"150\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"448\" y=\"94\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"448\" y=\"208\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"642\" y=\"116\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CO₂H</text><text x=\"650\" y=\"176\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"530\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><line x1=\"310\" y1=\"150\" x2=\"394\" y2=\"150\"/><path d=\"M 400 150 L 393 153.2 L 393 146.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"355\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">reagents</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p1-q36",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 36,
+   "subject": "che",
+   "unit": "Organic Chemistry",
+   "chapter": "che.carbonyls",
+   "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "two-organometallic-additions-then-testing-for-a-stereocentre",
+   "format": "multi",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "In the following reactions, **P**, **Q**, **R**, and **S** are the major products.\n\nThe correct statement(s) about **P**, **Q**, **R**, and **S** is(are)",
+   "options": [
+    "Both P and Q have asymmetric carbon(s).",
+    "Both Q and R have asymmetric carbon(s).",
+    "Both P and R have asymmetric carbon(s).",
+    "P has asymmetric carbon(s), S does not have any asymmetric carbon."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     2,
+     3
+    ],
+    "text": "(3), (4)"
+   },
+   "answer_source": "official",
+   "solution": "Each sequence has to be carried to its final skeleton before any stereochemistry is read off.\n\n**P.** A Grignard adds once to a nitrile and stops at the imine salt, which hydrolyses to a ketone; the second equivalent then adds to that ketone:\n\n$$\\mathrm{CH_3CH_2CH(CH_3)CH_2CN} \\rightarrow \\mathrm{CH_3CH_2CH(CH_3)CH_2COC_6H_5} \\rightarrow \\mathrm{CH_3CH_2CH(CH_3)CH_2C(OH)(C_6H_5)_2}$$\n\nThe carbinol carbon carries two phenyls and is not a stereocentre, but the $\\mathrm{CH(CH_3)}$ carbon of the original chain survives untouched, and it holds $\\mathrm{CH_3}$, $\\mathrm{C_2H_5}$, $\\mathrm{CH_2C(OH)Ph_2}$ and H — four different groups. **P is chiral.**\n\n**Q.** Friedel-Crafts acylation gives acetophenone, and phenylmagnesium bromide adds to it:\n\n$$\\mathrm{C_6H_6} \\rightarrow \\mathrm{C_6H_5COCH_3} \\rightarrow (\\mathrm{C_6H_5})_2\\mathrm{C(OH)CH_3}$$\n\nThe only $sp^3$ carbon worth checking is the carbinol carbon, and it carries two identical phenyl groups. **Q is not chiral.**\n\n**R.** A dialkylcadmium acylates an acid chloride once, giving a ketone and no further:\n\n$$\\mathrm{CH_3CH_2COCl} \\rightarrow \\mathrm{C_6H_5CH_2COCH_2CH_3} \\rightarrow \\mathrm{C_6H_5CH_2C(OH)(C_6H_5)CH_2CH_3}$$\n\nNow the carbinol carbon carries $\\mathrm{OH}$, phenyl, benzyl and ethyl — all different. **R is chiral.**\n\n**S.** The Grignard gives a secondary alcohol, chromic acid takes it to the ketone, HCN gives the cyanohydrin, and hot sulfuric acid hydrolyses the nitrile and dehydrates the tertiary alcohol in the same step:\n\n$$\\mathrm{C_6H_5CH_2CHO} \\rightarrow \\mathrm{C_6H_5CH_2CH(OH)C_6H_5} \\rightarrow \\mathrm{C_6H_5CH_2COC_6H_5} \\rightarrow \\mathrm{C_6H_5CH_2C(OH)(CN)C_6H_5} \\rightarrow \\mathrm{C_6H_5CH{=}C(C_6H_5)COOH}$$\n\nThe dehydration destroys the only candidate stereocentre: every carbon left is either aromatic or $sp^2$. **S is not chiral.**\n\nSo the chiral products are $\\mathbf{P}$ and $\\mathbf{R}$, which makes option (3) true; and since $\\mathbf{P}$ is chiral while $\\mathbf{S}$ is not, option (4) is true as well. Options (1) and (2) both claim $\\mathbf{Q}$ is chiral, and it is not.",
+   "svg": "<svg viewBox=\"0 0 560 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four reaction sequences giving the major products P, Q, R and S\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>Four reaction sequences giving the major products P, Q, R and S</title><text x=\"8\" y=\"32\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃CH₂CH(CH₃)CH₂CN</text><text x=\"500\" y=\"32\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"8\" y=\"105\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Ph-H  +  CH₃COCl</text><text x=\"500\" y=\"105\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"8\" y=\"178\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃CH₂COCl</text><text x=\"500\" y=\"178\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"8\" y=\"251\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">PhCH₂CHO</text><text x=\"500\" y=\"251\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text><line x1=\"210\" y1=\"32\" x2=\"474\" y2=\"32\"/><path d=\"M 480 32 L 473 35.2 L 473 28.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) PhMgBr, then H₃O+</text><text x=\"345\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) PhMgBr, then H₂O</text><line x1=\"210\" y1=\"105\" x2=\"474\" y2=\"105\"/><path d=\"M 480 105 L 473 108.2 L 473 101.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"95\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) anhyd. AlCl₃</text><text x=\"345\" y=\"117\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) PhMgBr, then H₂O</text><line x1=\"210\" y1=\"178\" x2=\"474\" y2=\"178\"/><path d=\"M 480 178 L 473 181.2 L 473 174.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"168\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) ½ (PhCH₂)₂Cd</text><text x=\"345\" y=\"190\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) PhMgBr, then H₂O</text><line x1=\"210\" y1=\"251\" x2=\"474\" y2=\"251\"/><path d=\"M 480 251 L 473 254.2 L 473 247.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"345\" y=\"229\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(i) PhMgBr, then H₂O</text><text x=\"345\" y=\"241\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(ii) CrO₃, dil. H₂SO₄</text><text x=\"345\" y=\"263\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iii) HCN</text><text x=\"345\" y=\"275\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">(iv) H₂SO₄, Δ</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

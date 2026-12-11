@@ -64,6 +64,29 @@ function trimmed(a, b, ta, tb) {
   return [[a[0] + ux * ta, a[1] + uy * ta], [b[0] - ux * tb, b[1] - uy * tb]];
 }
 
+/** A stereobond: a solid wedge widening toward `b`, or a hashed wedge drawn as rungs. */
+function wedge(a, b, hashed) {
+  const dx = b[0] - a[0], dy = b[1] - a[1];
+  const len = Math.hypot(dx, dy) || 1;
+  const ux = dx / len, uy = dy / len;
+  const nx = -uy, ny = ux;
+  const half = 3.4;
+  if (!hashed) {
+    const p1 = [b[0] + nx * half, b[1] + ny * half];
+    const p2 = [b[0] - nx * half, b[1] - ny * half];
+    return `<path d="M ${n2(a[0])} ${n2(a[1])} L ${n2(p1[0])} ${n2(p1[1])} L ${n2(p2[0])} ${n2(p2[1])} Z" fill="currentColor" stroke="none"/>`;
+  }
+  const rungs = Math.max(3, Math.round(len / 5));
+  let out = "";
+  for (let i = 1; i <= rungs; i++) {
+    const t = i / rungs;
+    const w = half * t;
+    const cx = a[0] + dx * t, cy = a[1] + dy * t;
+    out += line([cx + nx * w, cy + ny * w], [cx - nx * w, cy - ny * w]);
+  }
+  return out;
+}
+
 function line(a, b) {
   return `<line x1="${n2(a[0])}" y1="${n2(a[1])}" x2="${n2(b[0])}" y2="${n2(b[1])}"/>`;
 }
@@ -230,7 +253,8 @@ export function renderSpec(spec) {
     const a = resolve(bd.a, rings), b = resolve(bd.b, rings);
     const [p, q] = trimmed(a, b, bd.trimA ?? clearAt(a), bd.trimB ?? clearAt(b));
     const order = bd.order ?? 1;
-    if (order === 1) out.push(line(p, q));
+    if (bd.wedge || bd.hash) out.push(wedge(p, q, !!bd.hash));
+    else if (order === 1) out.push(line(p, q));
     else if (order === 2) { out.push(parallel(p, q, null, gap / 2)); out.push(parallel(q, p, null, gap / 2)); }
     else { out.push(line(p, q)); out.push(parallel(p, q, null, gap)); out.push(parallel(q, p, null, gap)); }
   }
@@ -246,19 +270,29 @@ export function renderSpec(spec) {
     );
   }
 
-  // Reaction arrows, with optional reagents above and conditions below.
+  /* Reaction arrows, with optional reagents above and conditions below. The arrow may point in any
+   * direction: the head follows the line, and the two text stacks are laid out along the normal, so
+   * a downward arrow puts its "above" text to the right of the shaft rather than on top of it. */
   for (const ar of spec.arrows ?? []) {
     const [x1, y1] = ar.from, [x2, y2] = ar.to;
-    out.push(`<line x1="${n2(x1)}" y1="${n2(y1)}" x2="${n2(x2 - 6)}" y2="${n2(y2)}"/>`);
-    out.push(`<path d="M ${n2(x2)} ${n2(y2)} L ${n2(x2 - 7)} ${n2(y2 - 3.2)} L ${n2(x2 - 7)} ${n2(y2 + 3.2)} Z" fill="currentColor" stroke="none"/>`);
-    const mid = (x1 + x2) / 2;
-    const stack = (text, dy, i, n) =>
-      `<text x="${n2(mid)}" y="${n2(y1 + dy + i * 12)}" text-anchor="middle" dominant-baseline="middle"` +
+    const dx = x2 - x1, dy = y2 - y1;
+    const len = Math.hypot(dx, dy) || 1;
+    const ux = dx / len, uy = dy / len;
+    const nx = -uy, ny = ux;                     // left-hand normal: (0,1) for a left-to-right arrow
+    out.push(line([x1, y1], [x2 - ux * 6, y2 - uy * 6]));
+    const back = [x2 - ux * 7, y2 - uy * 7];
+    out.push(
+      `<path d="M ${n2(x2)} ${n2(y2)} L ${n2(back[0] + nx * 3.2)} ${n2(back[1] + ny * 3.2)}` +
+      ` L ${n2(back[0] - nx * 3.2)} ${n2(back[1] - ny * 3.2)} Z" fill="currentColor" stroke="none"/>`
+    );
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    const stack = (text, off) =>
+      `<text x="${n2(mx + nx * off)}" y="${n2(my + ny * off)}" text-anchor="middle" dominant-baseline="middle"` +
       ` font-size="11" fill="currentColor" stroke="none">${esc(formula(text))}</text>`;
     const above = [].concat(ar.above ?? []);
     const below = [].concat(ar.below ?? []);
-    above.forEach((t, i) => out.push(stack(t, -10 - (above.length - 1) * 12, i, above.length)));
-    below.forEach((t, i) => out.push(stack(t, 12, i, below.length)));
+    above.forEach((t, i) => out.push(stack(t, -10 - (above.length - 1 - i) * 12)));
+    below.forEach((t, i) => out.push(stack(t, 12 + i * 12)));
   }
 
   const title = spec.title ? `<title>${esc(spec.title)}</title>` : "";

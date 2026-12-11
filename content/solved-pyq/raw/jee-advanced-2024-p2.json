@@ -1830,9 +1830,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "ordering-reagents-so-each-group-survives-until-its-turn",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -1860,21 +1860,26 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The option(s) with correct sequence of reagents for the conversion of **P** to **Q** is(are)",
+   "options": [
+    "i) Lindlar's catalyst, H$_2$; ii) SnCl$_2$/HCl; iii) NaBH$_4$; iv) H$_3$O$^+$",
+    "i) Lindlar's catalyst, H$_2$; ii) H$_3$O$^+$; iii) SnCl$_2$/HCl; iv) NaBH$_4$",
+    "i) NaBH$_4$; ii) SnCl$_2$/HCl; iii) H$_3$O$^+$; iv) Lindlar's catalyst, H$_2$",
+    "i) Lindlar's catalyst, H$_2$; ii) NaBH$_4$; iii) SnCl$_2$/HCl; iv) H$_3$O$^+$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
      2,
      3
     ],
-    "text": ""
+    "text": "(3), (4)"
    },
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**What has to change.** Comparing $\\mathbf{P}$ with $\\mathbf{Q}$, four things happen and nothing else:\n\n| change | reagent |\n| --- | --- |\n| both $\\mathrm{C{\\equiv}C}$ become *cis* $\\mathrm{C{=}C}$ | Lindlar's catalyst with H$_2$ |\n| the ring ketone becomes a secondary alcohol | NaBH$_4$ |\n| the nitrile becomes an aldehyde | SnCl$_2$/HCl (Stephen reduction), then hydrolysis |\n| the ester and the acetate become $-\\mathrm{CO_2H}$ and $-\\mathrm{OH}$ | H$_3$O$^+$ |\n\n**The one real constraint.** The Stephen reduction does not deliver an aldehyde directly: $\\mathrm{SnCl_2/HCl}$ stops at the aldimine salt, and it is the **aqueous acid afterwards** that hydrolyses it to CHO. So the sodium borohydride step must come *before* the tin chloride step. If it came after, the hydride would reduce the aldimine (or the aldehyde it becomes) to an amine or a primary alcohol, and neither appears in $\\mathbf{Q}$.\n\nNote also what NaBH$_4$ will *not* touch: a nitrile, an ester or an alkyne. It can therefore be used early with no damage.\n\n**Option (1)** — Lindlar, SnCl$_2$/HCl, NaBH$_4$, H$_3$O$^+$. The hydride arrives while the aldimine is sitting there and reduces it. Wrong.\n\n**Option (2)** — Lindlar, H$_3$O$^+$, SnCl$_2$/HCl, NaBH$_4$. Same fault, and worse: the sequence ends with NaBH$_4$, so there is no acid step left to hydrolyse the aldimine, and the ketone is reduced only at the very end. Wrong.\n\n**Option (3)** — NaBH$_4$, SnCl$_2$/HCl, H$_3$O$^+$, Lindlar. The hydride reduces the ketone while the nitrile, ester and alkynes are all unreactive to it; the tin chloride then makes the aldimine and the aqueous acid releases the aldehyde and hydrolyses both esters. Lindlar's catalyst last is still selective — it reduces an alkyne to a *cis* alkene and leaves an aldehyde or an acid untouched. This sequence gives $\\mathbf{Q}$.\n\n**Option (4)** — Lindlar, NaBH$_4$, SnCl$_2$/HCl, H$_3$O$^+$. The same four steps in the other workable order: the alkynes are halved first, the ketone is reduced while no aldehyde exists, and the aldimine is made and then hydrolysed in the final acid step, which also frees the acid and the alcohol. This sequence gives $\\mathbf{Q}$.\n\nBoth (3) and (4) keep the hydride away from the aldimine, and both end with every group in the state $\\mathbf{Q}$ requires.",
+   "svg": "<svg viewBox=\"0 0 700 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A cyclopentanone diyne ester nitrile converted into a cyclopentane diol with two cis alkenes, an acid and an aldehyde\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>A cyclopentanone diyne ester nitrile converted into a cyclopentane diol with two cis alkenes, an acid and an aldehyde</title><line x1=\"72.37\" y1=\"125.73\" x2=\"107.63\" y2=\"125.73\"/><line x1=\"107.63\" y1=\"125.73\" x2=\"118.53\" y2=\"159.27\"/><line x1=\"118.53\" y1=\"159.27\" x2=\"90\" y2=\"180\"/><line x1=\"90\" y1=\"180\" x2=\"61.47\" y2=\"159.27\"/><line x1=\"61.47\" y1=\"159.27\" x2=\"72.37\" y2=\"125.73\"/><line x1=\"452.37\" y1=\"125.73\" x2=\"487.63\" y2=\"125.73\"/><line x1=\"487.63\" y1=\"125.73\" x2=\"498.53\" y2=\"159.27\"/><line x1=\"498.53\" y1=\"159.27\" x2=\"470\" y2=\"180\"/><line x1=\"470\" y1=\"180\" x2=\"441.47\" y2=\"159.27\"/><line x1=\"441.47\" y1=\"159.27\" x2=\"452.37\" y2=\"125.73\"/><line x1=\"73.97\" y1=\"125.71\" x2=\"73.6\" y2=\"97.98\"/><line x1=\"70.4\" y1=\"98.02\" x2=\"70.77\" y2=\"125.75\"/><line x1=\"90\" y1=\"180\" x2=\"68\" y2=\"202\"/><line x1=\"68\" y1=\"202\" x2=\"52\" y2=\"226\"/><line x1=\"52.66\" y1=\"224.54\" x2=\"30.66\" y2=\"214.54\"/><line x1=\"29.34\" y1=\"217.46\" x2=\"51.34\" y2=\"227.46\"/><line x1=\"52\" y1=\"226\" x2=\"48\" y2=\"252\"/><line x1=\"107.63\" y1=\"125.73\" x2=\"130\" y2=\"113\"/><line x1=\"130\" y1=\"113\" x2=\"152\" y2=\"113\"/><line x1=\"152\" y1=\"113\" x2=\"176\" y2=\"113\"/><line x1=\"152\" y1=\"116.2\" x2=\"176\" y2=\"116.2\"/><line x1=\"176\" y1=\"109.8\" x2=\"152\" y2=\"109.8\"/><line x1=\"176\" y1=\"113\" x2=\"198\" y2=\"125\"/><line x1=\"198\" y1=\"125\" x2=\"220\" y2=\"113\"/><line x1=\"220\" y1=\"113\" x2=\"242\" y2=\"125\"/><line x1=\"242\" y1=\"125\" x2=\"258\" y2=\"118\"/><line x1=\"118.53\" y1=\"159.27\" x2=\"140\" y2=\"172\"/><line x1=\"140\" y1=\"172\" x2=\"162\" y2=\"172\"/><line x1=\"162\" y1=\"172\" x2=\"186\" y2=\"172\"/><line x1=\"162\" y1=\"175.2\" x2=\"186\" y2=\"175.2\"/><line x1=\"186\" y1=\"168.8\" x2=\"162\" y2=\"168.8\"/><line x1=\"186\" y1=\"172\" x2=\"208\" y2=\"184\"/><line x1=\"208\" y1=\"184\" x2=\"230\" y2=\"172\"/><line x1=\"230\" y1=\"172\" x2=\"252\" y2=\"184\"/><line x1=\"252\" y1=\"184\" x2=\"266\" y2=\"178\"/><line x1=\"452.37\" y1=\"125.73\" x2=\"452\" y2=\"100\"/><line x1=\"470\" y1=\"180\" x2=\"452\" y2=\"202\"/><line x1=\"487.63\" y1=\"125.73\" x2=\"510\" y2=\"113\"/><line x1=\"510\" y1=\"113\" x2=\"532\" y2=\"113\"/><line x1=\"532\" y1=\"114.6\" x2=\"556\" y2=\"114.6\"/><line x1=\"556\" y1=\"111.4\" x2=\"532\" y2=\"111.4\"/><line x1=\"556\" y1=\"113\" x2=\"578\" y2=\"125\"/><line x1=\"578\" y1=\"125\" x2=\"600\" y2=\"113\"/><line x1=\"600\" y1=\"113\" x2=\"622\" y2=\"125\"/><line x1=\"622\" y1=\"125\" x2=\"638\" y2=\"118\"/><line x1=\"498.53\" y1=\"159.27\" x2=\"520\" y2=\"172\"/><line x1=\"520\" y1=\"172\" x2=\"542\" y2=\"172\"/><line x1=\"542\" y1=\"173.6\" x2=\"566\" y2=\"173.6\"/><line x1=\"566\" y1=\"170.4\" x2=\"542\" y2=\"170.4\"/><line x1=\"566\" y1=\"172\" x2=\"588\" y2=\"184\"/><line x1=\"588\" y1=\"184\" x2=\"610\" y2=\"172\"/><line x1=\"610\" y1=\"172\" x2=\"632\" y2=\"184\"/><line x1=\"632\" y1=\"184\" x2=\"646\" y2=\"178\"/><text x=\"72\" y=\"92\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"68\" y=\"202\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"24\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"42\" y=\"258\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text><text x=\"262\" y=\"116\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CO₂Et</text><text x=\"270\" y=\"176\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CN</text><text x=\"150\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"448\" y=\"94\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"448\" y=\"208\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">HO</text><text x=\"642\" y=\"116\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CO₂H</text><text x=\"650\" y=\"176\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CHO</text><text x=\"530\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><line x1=\"310\" y1=\"150\" x2=\"394\" y2=\"150\"/><path d=\"M 400 150 L 393 153.2 L 393 146.8 Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"355\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">reagents</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q41",
@@ -2139,9 +2144,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.nucleophilic-addition-and-derivatives",
+   "pattern_id": "a-phenol-that-reacts-through-its-triketone-tautomer",
    "format": "numerical",
    "marking_section": "che-s3",
    "marking_scheme": {
@@ -2153,17 +2158,17 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "An organic compound **P** having molecular formula C$_6$H$_6$O$_3$ gives ferric chloride test and does not have intramolecular hydrogen bond. The compound **P** reacts with 3 equivalents of NH$_2$OH to produce oxime **Q**. Treatment of **P** with excess methyl iodide in the presence of KOH produces compound **R** as the major product. Reaction of **R** with excess *iso*-butylmagnesium bromide followed by treatment with H$_3$O$^+$ gives compound **S** as the major product.\n\nThe total number of methyl ($-$CH$_3$) group(s) in compound **S** is ______.",
    "options": [],
    "answer": {
     "kind": "unknown",
     "text": ""
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — identifying P.**\n\nC$_6$H$_6$O$_3$ with four degrees of unsaturation and a positive ferric chloride test is a trihydroxybenzene. Of the three isomers, only the 1,3,5-isomer has no two hydroxyls close enough to hydrogen bond to each other, so\n\n$$\\textbf{P} = \\text{benzene-1,3,5-triol (phloroglucinol)}$$\n\n**Step 2 — why three oximes form.**\n\nPhloroglucinol is unusual among phenols: its keto tautomer, cyclohexane-1,3,5-trione, is present in appreciable amount because all three carbonyls are fully conjugation-free and the molecule loses little by giving up its aromaticity here. Hydroxylamine traps that tautomer, and three equivalents convert all three carbonyls:\n\n$$\\textbf{Q} = \\text{cyclohexane-1,3,5-trione trioxime}$$\n\nThe fact that the question insists on *three* equivalents is the clue that the triketone, not the aromatic ring, is doing the chemistry.\n\n**Step 3 — C-methylation, not O-methylation.**\n\nWith excess methyl iodide and KOH the same keto tautomer is deprotonated at the carbons between two carbonyls. Those carbanions are alkylated, and each of the three $\\mathrm{CH_2}$ groups can take two methyls before it runs out of hydrogens:\n\n$$\\textbf{R} = 2,2,4,4,6,6\\text{-hexamethylcyclohexane-1,3,5-trione}$$\n\nOnce both hydrogens on every $\\alpha$-carbon are gone the molecule can no longer tautomerise back to the aromatic form, which is why the fully C-methylated triketone is the product that survives.\n\n**Step 4 — the Grignard addition.**\n\n$\\mathbf{R}$ has three ketone carbonyls and no acidic hydrogen left. Excess $(\\mathrm{CH_3})_2\\mathrm{CHCH_2MgBr}$ adds to each of them, and the work-up gives the triol\n\n$$\\textbf{S} = 1,3,5\\text{-tri}(2\\text{-methylpropyl})\\text{-}2,2,4,4,6,6\\text{-hexamethylcyclohexane-}1,3,5\\text{-triol}$$\n\n**Step 5 — the count.**\n\n- Six methyls were already on the ring in $\\mathbf{R}$.\n- Each *iso*-butyl group, $-\\mathrm{CH_2CH(CH_3)_2}$, brings two methyls, and three of them add: $3 \\times 2 = 6$.\n\n$$6 + 6 = \\boxed{12}$$",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "held: the official key accepts two different values for this question (6 and 12). Our derivation gives 12 (six ring methyls plus two from each of three iso-butyl groups); 6 would follow if only the three new iso-butyl groups were counted or if the methylation stopped at one methyl per alpha carbon. A single-valued checker cannot honour both, so the question is not published."
   },
   {
    "id": "jee-advanced-2024-p2-q48",
@@ -2177,9 +2182,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "oxidative-ozonolysis-then-decarboxylation-of-beta-keto-acids",
    "format": "numerical",
    "marking_section": "che-s4",
    "marking_scheme": {
@@ -2191,17 +2196,17 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "**Paragraph I**\n\nAn organic compound **P** with molecular formula C$_9$H$_{18}$O$_2$ decolorizes bromine water and also shows positive iodoform test. **P** on ozonolysis followed by treatment with H$_2$O$_2$ gives **Q** and **R**. While compound **Q** shows positive iodoform test, compound **R** does not give positive iodoform test. **Q** and **R** on oxidation with pyridinium chlorochromate (PCC) followed by heating give **S** and **T**, respectively. Both **S** and **T** show positive iodoform test. Complete copolymerization of 500 moles of **Q** and 500 moles of **R** gives one mole of a single acyclic copolymer **U**.\n\n[Given, atomic mass: H $=$ 1, C $=$ 12, O $=$ 16]\n\nSum of number of oxygen atoms in **S** and **T** is ______.",
    "options": [],
    "answer": {
     "kind": "unknown",
     "text": ""
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — what the formula allows.**\n\nFor C$_9$H$_{18}$O$_2$ the degree of unsaturation is\n\n$$\\frac{2(9)+2-18}{2} = 1$$\n\nOne degree, and bromine water is decolourised, so that single degree is the C=C. Nothing is left for a ring or a carbonyl: both oxygens must be hydroxyl groups. $\\mathbf{P}$ is an unsaturated diol, and the positive iodoform test says one of those hydroxyls sits in a $\\mathrm{CH_3CH(OH)}-$ unit.\n\n**Step 2 — the cleavage.**\n\nOzonolysis with an oxidising work-up ($\\mathrm{H_2O_2}$) cuts the double bond and takes each carbon that still carries a hydrogen all the way to a carboxylic acid. The hydroxyls are untouched, so $\\mathbf{Q}$ and $\\mathbf{R}$ are hydroxy acids — which is exactly what the last sentence of the paragraph requires, since 500 moles of each give one single acyclic chain: a hydroxy acid is a self-complementary (AB) monomer and polyesterifies without needing a partner of opposite type.\n\n$\\mathbf{Q}$ keeps the $\\mathrm{CH_3CH(OH)}-$ end, so it still answers the iodoform test; $\\mathbf{R}$ carries its hydroxyl on a carbon whose neighbour is not a methyl, so it does not. A set consistent with every statement is\n\n$$\\textbf{Q} = \\mathrm{CH_3CH(OH)CH_2COOH}, \\qquad \\textbf{R} = \\mathrm{CH_3CH_2CH(OH)CH_2COOH}$$\n\nfrom $\\mathbf{P} = \\mathrm{CH_3CH(OH)CH_2\\!-\\!CH{=}CH\\!-\\!CH_2CH(OH)CH_2CH_3}$.\n\n**Step 3 — PCC, then heat.**\n\nPCC oxidises a secondary alcohol to a ketone and stops there, leaving the acid alone. Each product is then a $\\beta$-keto acid, and those lose carbon dioxide on warming through a six-membered cyclic transition state:\n\n$$\\mathbf{Q} \\xrightarrow{\\ \\mathrm{PCC}\\ } \\mathrm{CH_3COCH_2COOH} \\xrightarrow{\\ \\Delta,\\ -\\mathrm{CO_2}\\ } \\textbf{S} = \\mathrm{CH_3COCH_3}$$\n\n$$\\mathbf{R} \\xrightarrow{\\ \\mathrm{PCC}\\ } \\mathrm{CH_3CH_2COCH_2COOH} \\xrightarrow{\\ \\Delta,\\ -\\mathrm{CO_2}\\ } \\textbf{T} = \\mathrm{CH_3COCH_2CH_3}$$\n\nBoth are methyl ketones, so both give the iodoform test, as stated.\n\n**Step 4 — the count.**\n\nThe decarboxylation is what settles the answer: whatever the exact carbon skeleton of $\\mathbf{P}$, the acid group leaves as $\\mathrm{CO_2}$ and each of $\\mathbf{S}$ and $\\mathbf{T}$ is left as a simple ketone with one oxygen.\n\n$$1 + 1 = \\boxed{2}$$",
    "svg": null,
    "status": "held",
-   "notes": "awaiting transcription"
+   "notes": "held: the official key accepts two different values for this question (2 and 4). Our derivation gives 2, taking the heating step to decarboxylate both beta-keto acids so that S and T are simple ketones; 4 follows if the acids are taken to survive the heating. A single-valued checker cannot honour both, so the question is not published."
   },
   {
    "id": "jee-advanced-2024-p2-q49",

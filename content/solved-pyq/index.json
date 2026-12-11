@@ -1,6 +1,144 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "exams": {
+  "jee-advanced": {
+   "name": "JEE Advanced",
+   "count": 16,
+   "years": [
+    2026,
+    2025,
+    2024,
+    2023
+   ],
+   "subjects": [
+    {
+     "id": "che",
+     "name": "Chemistry",
+     "slug": "chemistry",
+     "count": 16,
+     "units": [
+      {
+       "name": "Organic Chemistry",
+       "chapters": [
+        {
+         "id": "che.carbonyls",
+         "slug": "carbonyls",
+         "fullSlug": "che-carbonyls",
+         "name": "Aldehydes, Ketones & Carboxylic Acids",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "che.carbonyls.preparation-and-reaction-sequences",
+           "slug": "preparation-and-reaction-sequences",
+           "name": "Preparing carbonyls and acids: multi-step sequences",
+           "count": 10,
+           "patterns": [
+            {
+             "id": "cumene-by-product-into-the-haloform-reaction",
+             "name": "The cumene process by-product carried into a haloform reaction",
+             "count": 1
+            },
+            {
+             "id": "named-reaction-matched-to-the-step-that-makes-its-substrate",
+             "name": "A named reaction matched to the step that makes its substrate",
+             "count": 1
+            },
+            {
+             "id": "yields-carried-through-a-coupling-and-a-cannizzaro",
+             "name": "Carrying step yields through a coupling and a Cannizzaro",
+             "count": 1
+            },
+            {
+             "id": "lactone-reduced-oxidised-and-cyclised",
+             "name": "A lactone reduced to a diol, then oxidised or dehydrated",
+             "count": 1
+            },
+            {
+             "id": "which-diacid-decarboxylates-and-which-makes-an-anhydride",
+             "name": "Which diacid decarboxylates, and which makes an anhydride",
+             "count": 1
+            },
+            {
+             "id": "anti-markovnikov-alcohol-branching-into-two-acid-chains",
+             "name": "One anti-Markovnikov alcohol branching into two acid chains",
+             "count": 1
+            },
+            {
+             "id": "four-routes-that-converge-on-the-same-benzenedicarboxylic-acid",
+             "name": "Four routes, and which converge on the same benzenedicarboxylic acid",
+             "count": 1
+            },
+            {
+             "id": "kolbe-to-an-arene-then-an-anhydride-acylation",
+             "name": "Kolbe electrolysis to an arene, then an anhydride acylation",
+             "count": 1
+            },
+            {
+             "id": "comparing-four-products-by-counting-unsaturated-carbons",
+             "name": "Comparing four products by counting unsaturated carbons",
+             "count": 1
+            },
+            {
+             "id": "which-route-ends-in-a-dicarboxylic-acid",
+             "name": "Which of four routes ends in a dicarboxylic acid",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.carbonyls.condensation-and-cannizzaro",
+           "slug": "condensation-and-cannizzaro",
+           "name": "Aldol, Cannizzaro and crossed condensations",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "crossed-aldol-exhaustively-then-crossed-cannizzaro",
+             "name": "Exhaustive crossed aldol, then a crossed Cannizzaro",
+             "count": 1
+            },
+            {
+             "id": "intramolecular-aldol-of-a-keto-aldehyde-from-ozonolysis",
+             "name": "Ozonolysis to a keto aldehyde, then an intramolecular aldol",
+             "count": 1
+            },
+            {
+             "id": "transannular-aldol-of-a-macrocyclic-diketone",
+             "name": "Transannular aldol of the diketone left by ozonolysis",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.carbonyls.nucleophilic-addition-and-derivatives",
+           "slug": "nucleophilic-addition-and-derivatives",
+           "name": "Nucleophilic addition, acetals and carbonyl derivatives",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "two-organometallic-additions-then-testing-for-a-stereocentre",
+             "name": "Two organometallic additions, then testing the product for a stereocentre",
+             "count": 1
+            },
+            {
+             "id": "ordering-reagents-so-each-group-survives-until-its-turn",
+             "name": "Ordering reagents so that each group survives until its turn",
+             "count": 1
+            },
+            {
+             "id": "aldoxime-versus-ketoxime-under-the-same-base",
+             "name": "Aldoxime versus ketoxime under the same base",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "jee-main": {
    "name": "JEE Main",
    "count": 1005,
@@ -6902,10 +7040,10 @@
   }
  },
  "totals": {
-  "published": 1005,
-  "held": 15,
-  "notTranscribed": 510,
+  "published": 1021,
+  "held": 18,
+  "notTranscribed": 491,
   "subtopics": 274,
-  "patterns": 781
+  "patterns": 800
  }
 }

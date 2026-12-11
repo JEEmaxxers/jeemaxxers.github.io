@@ -58,26 +58,38 @@ and Binomial Theorem each listed one pattern more than the records use, and
 Haloalkanes & Haloarenes listed one subtopic and one pattern more. The question
 counts were right throughout; only the taxonomy columns had gone stale.
 
-### Batch 3 (JEE Advanced 2022–2026, staged)
+### Batch 3 (JEE Advanced 2022–2026, in progress)
 
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **0** |
-| Held (not published) | 0 |
-| Not yet transcribed | 510 |
+| **Published** | **16** |
+| Held (not published) | 3 |
+| Not yet transcribed | 491 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
-is staged as a held stub carrying only what a machine can know for certain —
-sitting, question number, subject, chapter, format, the official key, and the
-marking scheme of its own section (section 8).
+not yet reached is staged as a held stub carrying only what a machine can know
+for certain — sitting, question number, subject, chapter, format, the official
+key, and the marking scheme of its own section (section 8).
+
+**Chapters finished**
+
+| Chapter | In chapter | Published | Held | Subtopics | Patterns |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 16 | 4 | 3 | 13 |
+
+Three of those four holds carry a full transcription and are counted on the
+"held" line above. The fourth, `jee-advanced-2022-p1-q44`, has no transcription
+at all — its question stem did not render in the source scan — so it is still
+counted as not transcribed.
 
 ### Combined
 
-1005 published, 15 held, nothing left to transcribe, of 1020 questions in the
-two batches. Every JEE Main question in the archive has now been worked through.
-Built site: 684 pages. `node scripts/audit.mjs --dist` passes.
-0 KaTeX render errors in `dist/`. All 15 held questions confirmed absent from
+1021 published, 18 held, 491 still to transcribe, of 1530 questions across the
+three batches. Every JEE Main question in the archive has been worked through;
+JEE Advanced is under way, one chapter at a time.
+Built site: 690 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+0 KaTeX render errors in `dist/`. All 18 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -302,6 +314,26 @@ publish the question faithfully.
 | `jee-main-2025-04-08-s2-q55` | `che.coordination.bonding-theories-and-metal-carbonyls` | Option (3) is a broken image, and here the key itself records **two** accepted answers, 4 and 3, reflecting the real sp³d² / d²sp³ disagreement over [CrF₆]³⁻. With the key split between two mutually exclusive values there is no single derivation to match, so the source-defect policy does not apply. |
 | `jee-main-2021-02-26-s1-q47` | `che.amines` | The two clues cannot both be met by any printed option. The Hinsberg result demands a secondary amine; ammonolysis of ethyl chloride demands diethylamine; diethylamine is not offered. The key's option (2) carries one CH₂ more than diethylamine, confirmed by enlarging the crop. |
 
+### Batch 3
+
+Four questions of the first Advanced chapter are held. None is a disagreement
+with the official key: three are questions whose **official key itself accepts
+two different answers**, and one has no usable question text in the source.
+
+| Id | Subtopic | Why we held it |
+| --- | --- | --- |
+| `jee-advanced-2022-p2-q49` | `che.carbonyls.preparation-and-reaction-sequences` | **Two accepted answer sets.** The key accepts both (1),(2),(3) and (1),(3); the difference is whether α-tetralone is taken to decolourise bromine water. Our derivation gives (1),(3). A checker that scores one keyed set cannot honour both. |
+| `jee-advanced-2024-p2-q47` | `che.carbonyls.nucleophilic-addition-and-derivatives` | **Two accepted values.** The key accepts 6 and 12. We derive 12 — six ring methyls on the C-methylated triketone plus two from each of three *iso*-butyl groups. |
+| `jee-advanced-2024-p2-q48` | `che.carbonyls.preparation-and-reaction-sequences` | **Two accepted values.** The key accepts 2 and 4. We derive 2, taking the heating step to decarboxylate both β-keto acids so that S and T are simple ketones. |
+| `jee-advanced-2022-p1-q44` | `che.carbonyls` | **No question text.** Only the reaction scheme survives in the source scan (acetylene over red-hot iron, Friedel-Crafts with 1-chloropropane, the cumene oxidation, acetyl chloride in pyridine, with step yields). What the question asks for cannot be read, so nothing is published; contrast-stretching the scan recovers no further glyphs. |
+
+Fourteen of the 510 staged Advanced questions carry a key with alternatives like
+these (2022 P1 1, 2022 P2 3, 2023 P1 1, 2024 P1 1, 2024 P2 4, 2025 P1 3,
+2026 P2 1), and seven more are keyed as bonus. **Open question for you:** the
+checker could be taught to accept any one of the keyed alternatives, which would
+let these be published while still scoring exactly what the official key allows.
+Until that is decided they stay held.
+
 ### Source defects: published with a declared placeholder
 
 The open decision logged here in the previous pass has been settled. A question
@@ -387,7 +419,7 @@ as a drawing, and were retyped rather than redrawn:
 | | Count |
 | --- | ---: |
 | Subtopics in `subtopics.json` | 274 |
-| Patterns in `patterns.json` | 781 |
+| Patterns in `patterns.json` | 800 |
 
 Two questions were retagged away from the chapter the private platform's
 metadata gave them, because the chemistry in them belongs elsewhere:
@@ -473,10 +505,15 @@ the card so a student is not left wondering.
    echo back against each solution; disagreement means HELD, not a rewrite.
 3. `node scripts/solved-pyq/build.mjs` — held questions are dropped here.
 4. `npx astro build`.
-5. `node scripts/audit.mjs --dist` — must pass.
+5. `node scripts/audit.mjs` — the **full** audit, repo checks included, must
+   pass. (`--dist` alone skips the repo checks and has let a private field name
+   reach a commit before now.)
 6. `grep -ro 'katex-error' dist/ | wc -l` — must be 0.
 7. Browser-verify any new figure at 375 px and at full width.
-8. Confirm every held id is absent from `dist/`.
+8. For an Advanced chapter, answer one multi-correct card fully and one
+   partially in the browser, and check the marks shown against that paper's own
+   scheme.
+9. Confirm every held id is absent from `dist/`.
 
 ---
 

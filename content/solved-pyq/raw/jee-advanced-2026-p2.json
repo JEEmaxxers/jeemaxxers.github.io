@@ -1844,9 +1844,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.condensation-and-cannizzaro",
+   "pattern_id": "intramolecular-aldol-of-a-keto-aldehyde-from-ozonolysis",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1858,18 +1858,29 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Natural rubber on complete ozonolysis (O$_3$/Zn-H$_2$O) gives compound **X** as the major product. **X** gives positive iodoform and Tollen's tests. **X** on heating with aqueous NaOH gives **Y** as the major product. **Y** is",
+   "options": [
+    "Cyclopent-2-en-1-one",
+    "1-(1-Hydroxycyclopropyl)ethan-1-one",
+    "1,4-Diacetylcyclohexa-1,4-diene",
+    "The bicyclic lactol shown: a cycloheptenone fused to a hydroxy-oxolane"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "Cyclopent-2-en-1-one"
    },
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Step 1 — what ozonolysis gives.**\n\nNatural rubber is *cis*-1,4-polyisoprene: a chain of $-\\mathrm{CH_2C(CH_3){=}CHCH_2}-$ units. Cutting every double bond with a reductive work-up leaves each repeat unit as a single five-carbon fragment carrying a ketone where the methyl-bearing carbon was and an aldehyde at the other end:\n\n$$\\textbf{X} = \\mathrm{CH_3COCH_2CH_2CHO} \\quad (4\\text{-oxopentanal})$$\n\nBoth tests quoted follow at once: the methyl ketone answers the iodoform test, and the aldehyde answers Tollens'.\n\n**Step 2 — which aldol closes.**\n\nWith aqueous alkali, $\\mathbf{X}$ has two kinds of $\\alpha$-hydrogen and so two possible intramolecular aldols. Number the chain C1 (CHO) to C5 (the methyl):\n\n- the enolate at **C3**, next to the ketone on the inner side, would have to reach C1 — that closes a three-membered ring, which does not happen;\n- the enolate at **C5**, the methyl carbon, reaches C1 across a **five-membered** ring, which is exactly the size that forms easily.\n\nThe C5 enolate therefore adds to the aldehyde, giving the cyclic $\\beta$-hydroxy ketone, and the alkaline conditions dehydrate it because the new double bond ends up conjugated with the remaining carbonyl:\n\n$$\\textbf{Y} = \\text{cyclopent-}2\\text{-en-}1\\text{-one}$$\n\n**Why not the others.** The cyclopropane in option (2) would need the three-membered closure just ruled out; option (3) is a *dimer* of two fragments, which an intramolecular condensation does not give; option (4) keeps a lactol and a seven-membered ring, neither of which can come from a single five-carbon keto aldehyde.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "option_svgs": [
+    "<svg viewBox=\"0 0 120 92\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cyclopent-2-en-1-one\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>cyclopent-2-en-1-one</title><line x1=\"55\" y1=\"34\" x2=\"75.92\" y2=\"49.2\"/><line x1=\"75.92\" y1=\"49.2\" x2=\"67.93\" y2=\"73.8\"/><line x1=\"71.44\" y1=\"52.64\" x2=\"66.33\" y2=\"68.38\"/><line x1=\"67.93\" y1=\"73.8\" x2=\"42.07\" y2=\"73.8\"/><line x1=\"42.07\" y1=\"73.8\" x2=\"34.08\" y2=\"49.2\"/><line x1=\"34.08\" y1=\"49.2\" x2=\"55\" y2=\"34\"/><line x1=\"56.6\" y1=\"34\" x2=\"56.6\" y2=\"16\"/><line x1=\"53.4\" y1=\"16\" x2=\"53.4\" y2=\"34\"/><text x=\"55\" y=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>",
+    "<svg viewBox=\"0 0 140 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1-(1-hydroxycyclopropyl)ethan-1-one\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>1-(1-hydroxycyclopropyl)ethan-1-one</title><line x1=\"40\" y1=\"38\" x2=\"55.59\" y2=\"65\"/><line x1=\"55.59\" y1=\"65\" x2=\"24.41\" y2=\"65\"/><line x1=\"24.41\" y1=\"65\" x2=\"40\" y2=\"38\"/><line x1=\"40\" y1=\"38\" x2=\"40\" y2=\"22\"/><line x1=\"40\" y1=\"38\" x2=\"72\" y2=\"50\"/><line x1=\"70.4\" y1=\"50\" x2=\"70.4\" y2=\"76\"/><line x1=\"73.6\" y1=\"76\" x2=\"73.6\" y2=\"50\"/><line x1=\"72\" y1=\"50\" x2=\"96\" y2=\"38\"/><text x=\"40\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text><text x=\"72\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"100\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text></svg>",
+    "<svg viewBox=\"0 0 210 136\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1,4-diacetylcyclohexa-1,4-diene\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>1,4-diacetylcyclohexa-1,4-diene</title><line x1=\"85\" y1=\"44\" x2=\"105.78\" y2=\"56\"/><line x1=\"87.14\" y1=\"48.93\" x2=\"100.44\" y2=\"56.61\"/><line x1=\"105.78\" y1=\"56\" x2=\"105.78\" y2=\"80\"/><line x1=\"105.78\" y1=\"80\" x2=\"85\" y2=\"92\"/><line x1=\"85\" y1=\"92\" x2=\"64.22\" y2=\"80\"/><line x1=\"82.86\" y1=\"87.07\" x2=\"69.56\" y2=\"79.39\"/><line x1=\"64.22\" y1=\"80\" x2=\"64.22\" y2=\"56\"/><line x1=\"64.22\" y1=\"56\" x2=\"85\" y2=\"44\"/><line x1=\"85\" y1=\"44\" x2=\"109\" y2=\"32\"/><line x1=\"110.6\" y1=\"32\" x2=\"110.6\" y2=\"12\"/><line x1=\"107.4\" y1=\"12\" x2=\"107.4\" y2=\"32\"/><line x1=\"109\" y1=\"32\" x2=\"133\" y2=\"44\"/><line x1=\"85\" y1=\"92\" x2=\"61\" y2=\"104\"/><line x1=\"59.4\" y1=\"104\" x2=\"59.4\" y2=\"124\"/><line x1=\"62.6\" y1=\"124\" x2=\"62.6\" y2=\"104\"/><line x1=\"61\" y1=\"104\" x2=\"37\" y2=\"92\"/><text x=\"109\" y=\"8\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"137\" y=\"44\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"61\" y=\"128\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"33\" y=\"92\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">H₃C</text></svg>",
+    "<svg viewBox=\"0 0 220 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"a cycloheptenone fused to a hydroxy-substituted oxolane\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"><title>a cycloheptenone fused to a hydroxy-substituted oxolane</title><line x1=\"55.63\" y1=\"39.19\" x2=\"85.13\" y2=\"39.55\"/><line x1=\"85.13\" y1=\"39.55\" x2=\"103.24\" y2=\"62.85\"/><line x1=\"103.24\" y1=\"62.85\" x2=\"96.32\" y2=\"91.53\"/><line x1=\"96.32\" y1=\"91.53\" x2=\"69.58\" y2=\"104\"/><line x1=\"69.58\" y1=\"104\" x2=\"43.16\" y2=\"90.87\"/><line x1=\"43.16\" y1=\"90.87\" x2=\"36.95\" y2=\"62.02\"/><line x1=\"45.17\" y1=\"85\" x2=\"41.19\" y2=\"66.54\"/><line x1=\"36.95\" y1=\"62.02\" x2=\"55.63\" y2=\"39.19\"/><line x1=\"103.24\" y1=\"62.85\" x2=\"103\" y2=\"36\"/><line x1=\"103.24\" y1=\"62.85\" x2=\"132\" y2=\"70\"/><line x1=\"132\" y1=\"70\" x2=\"146\" y2=\"101\"/><line x1=\"146\" y1=\"101\" x2=\"120\" y2=\"118\"/><line x1=\"120\" y1=\"118\" x2=\"96.32\" y2=\"91.53\"/><line x1=\"67.98\" y1=\"103.96\" x2=\"67.4\" y2=\"131.97\"/><line x1=\"70.6\" y1=\"132.03\" x2=\"71.18\" y2=\"104.03\"/><line x1=\"146\" y1=\"101\" x2=\"172\" y2=\"101\"/><text x=\"103\" y=\"28\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"136\" y=\"68\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"69\" y=\"138\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"176\" y=\"101\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">OH</text></svg>"
+   ]
   },
   {
    "id": "jee-advanced-2026-p2-q40",

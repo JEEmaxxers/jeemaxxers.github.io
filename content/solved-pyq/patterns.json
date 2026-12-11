@@ -330,6 +330,21 @@
    "id": "intramolecular-aldol-of-a-keto-aldehyde",
    "name": "Intramolecular aldol of a keto-aldehyde",
    "approach_note": "Two selectivities decide the product, and they point the same way. The **ketone** supplies the enolate, because its α-hydrogens are removed more readily under the reaction's thermodynamic control, and the **aldehyde** is the electrophile, being both more electrophilic and less hindered. Then ring size settles the rest: among the enolates available, the one that closes a **five- or six-membered** ring wins over any that would give a strained small ring or a floppy large one. Finish by dehydrating to put the new C=C in conjugation with the surviving carbonyl — the enone is the thermodynamic sink that drives the whole sequence."
+  },
+  {
+   "id": "crossed-aldol-exhaustively-then-crossed-cannizzaro",
+   "name": "Exhaustive crossed aldol, then a crossed Cannizzaro",
+   "approach_note": "Formaldehyde has no $\\alpha$-hydrogen, so it can only accept. Replace every $\\alpha$-hydrogen of the partner by CH$_2$OH, then let the last formaldehyde reduce the remaining CHO in a crossed Cannizzaro."
+  },
+  {
+   "id": "intramolecular-aldol-of-a-keto-aldehyde-from-ozonolysis",
+   "name": "Ozonolysis to a keto aldehyde, then an intramolecular aldol",
+   "approach_note": "Cut the polymer or alkene first and write the keto aldehyde out as a chain. Then try each enolate in turn: only the one that reaches the other carbonyl across a five- or six-membered ring closes, and dehydration makes the enone."
+  },
+  {
+   "id": "transannular-aldol-of-a-macrocyclic-diketone",
+   "name": "Transannular aldol of the diketone left by ozonolysis",
+   "approach_note": "Cutting a ring-fusion double bond fuses the two rings into one large ring with two ketones in it. Number that ring, form the more substituted enolate, and see which carbonyl it can reach across a five- or six-membered ring: that bond fixes both new ring sizes and where the OH and the ketone end up."
   }
  ],
  "che.carbonyls.nucleophilic-addition-and-derivatives": [
@@ -357,6 +372,26 @@
    "id": "one-equivalent-of-grignard-quenched-by-an-acidic-hydrogen",
    "name": "One equivalent of Grignard quenched by an acidic hydrogen",
    "approach_note": "A Grignard reagent is a powerful **base** as well as a nucleophile, and it reacts with any acidic O–H or N–H far faster than it adds to a carbonyl. So when a substrate carries a phenol, alcohol, acid or amine, the **first** equivalent is destroyed by simple proton transfer and is lost as the alkane. Count equivalents before drawing any addition: with only one equivalent available and one acidic hydrogen present, nothing adds to the carbonyl at all, and the acidic group is simply returned on aqueous work-up. The substrate comes back unchanged."
+  },
+  {
+   "id": "a-phenol-that-reacts-through-its-triketone-tautomer",
+   "name": "A phenol that reacts through its triketone tautomer",
+   "approach_note": "When a phenol forms an oxime or takes a C-alkyl group, it is the keto tautomer reacting. Draw that tautomer and count its carbonyls; the aromatic ring comes back only if nothing has blocked the $\\alpha$-carbons."
+  },
+  {
+   "id": "two-organometallic-additions-then-testing-for-a-stereocentre",
+   "name": "Two organometallic additions, then testing the product for a stereocentre",
+   "approach_note": "Carry each sequence to its final carbon skeleton, then look at every $sp^3$ carbon in turn. A carbinol carbon that ends up with two identical aryl groups is not a stereocentre, however crowded it looks."
+  },
+  {
+   "id": "ordering-reagents-so-each-group-survives-until-its-turn",
+   "name": "Ordering reagents so that each group survives until its turn",
+   "approach_note": "List the change each group must undergo, then ask what every reagent would do to the groups present at that moment. A hydride step must not meet an imine or an aldehyde, so it has to come before the step that unmasks one."
+  },
+  {
+   "id": "aldoxime-versus-ketoxime-under-the-same-base",
+   "name": "Aldoxime versus ketoxime under the same base",
+   "approach_note": "Ask first whether the oxime carbon still carries a hydrogen. With one, elimination to a nitrile is open and a cyclised product can be opened again; without one, the molecule stops at the ring or simply loses its acetyl group."
   }
  ],
  "che.carbonyls.preparation-and-reaction-sequences": [
@@ -384,6 +419,66 @@
    "id": "amide-to-acid-to-ester-identified-by-tests",
    "name": "Amide to acid to ester, identified by tests",
    "approach_note": "Work the clues in the order they are given. **Lassaigne's test positive for N** puts a nitrogen in the first compound; a **molar mass** then usually pins the formula outright. **Effervescence with aqueous NaHCO₃** is specific to a carboxylic acid — strong enough to displace carbonic acid, where a phenol is not — so it identifies the second compound without ambiguity. A **fruity smell** after EtOH/H₂SO₄ is an ester. Together these force the sequence amide → acid → ester, and the reagents confirm it: NaOH then H₃O⁺ hydrolyses an amide, and EtOH with hot H₂SO₄ is Fischer esterification."
+  },
+  {
+   "id": "cumene-by-product-into-the-haloform-reaction",
+   "name": "The cumene process by-product carried into a haloform reaction",
+   "approach_note": "Name the by-product first. The cumene hydroperoxide rearrangement splits into phenol and acetone, and every later step is a reaction of acetone: exhaustive chlorination at one methyl, then base cleaving the trihalomethyl ketone into haloform plus the carboxylate."
+  },
+  {
+   "id": "named-reaction-matched-to-the-step-that-makes-its-substrate",
+   "name": "A named reaction matched to the step that makes its substrate",
+   "approach_note": "Do not match on the product. Write down what each named reaction consumes — toluene, a diazonium salt, benzene, an acyl chloride — and then ask which of the listed sequences delivers exactly that."
+  },
+  {
+   "id": "oxidative-ozonolysis-then-decarboxylation-of-beta-keto-acids",
+   "name": "Oxidative ozonolysis, then decarboxylation of the $\\beta$-keto acids",
+   "approach_note": "Fix the degree of unsaturation first: it decides whether the oxygens are hydroxyls or carbonyls. Cleave the alkene oxidatively, oxidise each surviving alcohol, and let every $\\beta$-keto acid lose CO$_2$ on heating."
+  },
+  {
+   "id": "anhydride-acylation-then-ring-closure-to-a-tetralone",
+   "name": "Anhydride acylation, Clemmensen, then ring closure to a tetralone",
+   "approach_note": "A cyclic anhydride acylates an arene and opens, leaving a keto acid. Remove the ketone, make the acid chloride, and let the same ring attack it again: the second Friedel-Crafts closes a six-membered ring."
+  },
+  {
+   "id": "yields-carried-through-a-coupling-and-a-cannizzaro",
+   "name": "Carrying step yields through a coupling and a Cannizzaro",
+   "approach_note": "Track moles, not grams, until the last step. A coupling halves the mole count once and for all; every later percentage multiplies what is left, and only the final compound is weighed."
+  },
+  {
+   "id": "lactone-reduced-oxidised-and-cyclised",
+   "name": "A lactone reduced to a diol, then oxidised or dehydrated",
+   "approach_note": "Reduction opens a lactone to a diol, and that can quietly destroy a stereocentre if the two arms come out identical. From there, oxidising both ends gives a diacid, soda lime strips the carboxyls off, and hot concentrated sulfuric acid dehydrates rather than closing an ether."
+  },
+  {
+   "id": "which-diacid-decarboxylates-and-which-makes-an-anhydride",
+   "name": "Which diacid decarboxylates, and which makes an anhydride",
+   "approach_note": "Position decides the fate. A carboxyl $\\beta$ to a ketone leaves as CO$_2$ through a six-membered transition state; two carboxyls on neighbouring carbons instead lose water to a cyclic anhydride."
+  },
+  {
+   "id": "anti-markovnikov-alcohol-branching-into-two-acid-chains",
+   "name": "One anti-Markovnikov alcohol branching into two acid chains",
+   "approach_note": "Oxidation keeps the carbon count; the cyanide route adds one carbon. Decide which chain length each branch gives before choosing between the drawn products, and let chain length decide whether acylation can close a ring."
+  },
+  {
+   "id": "four-routes-that-converge-on-the-same-benzenedicarboxylic-acid",
+   "name": "Four routes, and which converge on the same benzenedicarboxylic acid",
+   "approach_note": "Take every side chain to its final oxidation level: a benzylic carbon with hydrogen becomes COOH, a nitrile becomes COOH, a protected aldehyde reappears and is oxidised. Then compare substitution patterns, not formulas."
+  },
+  {
+   "id": "kolbe-to-an-arene-then-an-anhydride-acylation",
+   "name": "Kolbe electrolysis to an arene, then an anhydride acylation",
+   "approach_note": "Kolbe doubles the alkyl part and drops the carboxyls; aromatisation then fixes the ring. From there a cyclic anhydride acylation gives a keto acid whose two ends can be closed back onto each other."
+  },
+  {
+   "id": "comparing-four-products-by-counting-unsaturated-carbons",
+   "name": "Comparing four products by counting unsaturated carbons",
+   "approach_note": "Carry each sequence to its own product, then count every carbon that is aromatic, doubly or triply bonded. Low-temperature aldol stops at the alcohol; acid and heat dehydrate rather than close a second ring."
+  },
+  {
+   "id": "which-route-ends-in-a-dicarboxylic-acid",
+   "name": "Which of four routes ends in a dicarboxylic acid",
+   "approach_note": "Count the carboxyls the route can actually create. Cyanide adds one, bromine water oxidises only the aldehyde end of a sugar, chromic acid oxidises only the alcohol - two carboxyls need a cleavage, which is what hot permanganate does to a ring double bond."
   }
  ],
  "che.coordination.bonding-theories-and-metal-carbonyls": [
