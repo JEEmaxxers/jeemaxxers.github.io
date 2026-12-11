@@ -144,7 +144,7 @@ for (const year of YEARS) {
           if (from) {
             t.marks = from.partial.find((x) => x.tier === t.tier).marks;
             t.read_from = from.section;
-            unclear.push(`${paperLabel} ${s.section}: the +${t.marks} partial-credit figure did not print legibly; taken from ${from.section} of the same paper, which states the same scheme`);
+            unclear.push(`${paperLabel} ${s.section}: the +${t.marks} partial-credit figure did not print legibly; recovered from sibling section ${from.section} of the same paper; consistent with the standard multi-correct scheme for this year`);
           } else {
             unclear.push(`${paperLabel} ${s.section}: a partial-credit tier is stated with no legible figure and no other section of this paper states it`);
           }

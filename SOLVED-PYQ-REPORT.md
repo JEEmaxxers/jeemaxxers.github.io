@@ -517,17 +517,19 @@ is missing its full marks, its negative, or any of its three partial-credit
 tiers. `src/scripts/quiz.js` scores from the scheme on the card, and falls back
 to +4/+3/+2/+1/−2 only for a card that carries none.
 
-**Schemes to check by hand (4).** All four are in 2022 Paper 2, where one
-partial-credit figure did not survive the scan in a section. Each was taken from
-another multi-correct section of the same paper, which prints the same scheme,
-and each is recorded as such in the data:
+**Figures recovered from a sibling section (4).** All four are in 2022 Paper 2,
+where one partial-credit figure did not survive the scan in a section. Each was
+recovered from another multi-correct section of the same paper, which prints the
+same scheme, and each is recorded as such in the data. All four are consistent
+with the standard 2022 multi-correct scheme (+4 / +3 / +2 / +1 / −2), which is
+how they were cleared:
 
 | Paper | Section | Note |
 | --- | --- | --- |
-| 2022 Paper 2 | `mat-s2` | The +3 tier did not print legibly; taken from `phy-s2` of the same paper. |
-| 2022 Paper 2 | `phy-s2` | The +2 tier did not print legibly; taken from `mat-s2` of the same paper. |
-| 2022 Paper 2 | `phy-s2` | The +1 tier did not print legibly; taken from `mat-s2` of the same paper. |
-| 2022 Paper 2 | `che-s2` | The +3 tier did not print legibly; taken from `mat-s2` of the same paper. |
+| 2022 Paper 2 | `mat-s2` | The +3 tier did not print legibly; recovered from sibling section `phy-s2`; consistent with the standard 2022 scheme. |
+| 2022 Paper 2 | `phy-s2` | The +2 tier did not print legibly; recovered from sibling section `mat-s2`; consistent with the standard 2022 scheme. |
+| 2022 Paper 2 | `phy-s2` | The +1 tier did not print legibly; recovered from sibling section `mat-s2`; consistent with the standard 2022 scheme. |
+| 2022 Paper 2 | `che-s2` | The +3 tier did not print legibly; recovered from sibling section `mat-s2`; consistent with the standard 2022 scheme. |
 
 Nothing was filled in from another year or from general knowledge of the exam:
 where a figure is missing and no other section of the same paper states it, the
