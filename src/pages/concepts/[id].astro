@@ -3,7 +3,7 @@ import "../../styles/katex.css";
 import Base from "../../layouts/Base.astro";
 import { SITE } from "../../lib/site.mjs";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import { conceptIndex, conceptBody, EXAMS, chapterSlug, chapterFormulas, hasFormulaPage,
+import { conceptIndex, conceptBody, conceptExamples, EXAMS, chapterSlug, chapterFormulas, hasFormulaPage,
          subjectById, examBySlug } from "../../lib/content.mjs";
 import { markdownToHtml, plainSummary } from "../../lib/math.mjs";
 
@@ -13,6 +13,8 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const md = conceptBody(p.id);
 const html = markdownToHtml(md, `Diagram: ${p.title}`);
+const examplesMd = conceptExamples(p.id);
+const examplesHtml = examplesMd ? markdownToHtml(examplesMd, `Diagram: ${p.title} worked example`) : "";
 const subj = subjectById(p.subject);
 const exams = EXAMS.filter((e) => p.exams.includes(e.tag));
 // Formula sheets that exist for this chapter, per exam
@@ -51,6 +53,17 @@ const ld = {
   {p.summary && <p class="mt-4 max-w-3xl rounded-lg bg-slate-50 p-4 leading-7 text-slate-700 dark:bg-slate-900 dark:text-slate-300">{p.summary}</p>}
 
   <article class="prose-page mt-6 max-w-3xl" set:html={html} />
+
+  {examplesHtml && (
+    <section class="mt-12 border-t border-slate-200 pt-7 dark:border-slate-800">
+      <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Worked examples</h2>
+      <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+        Written for this site — not taken from any paper, book or coaching material. Work them
+        yourself before reading the solution.
+      </p>
+      <div class="prose-page mt-5 max-w-3xl" set:html={examplesHtml} />
+    </section>
+  )}
 
   {sheets.length > 0 && (
     <section class="mt-10 border-t border-slate-200 pt-6 dark:border-slate-800">

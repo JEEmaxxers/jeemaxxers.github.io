@@ -39,6 +39,23 @@ export const conceptIndex = conceptIndexJson;
 export const extractReport = extractReportJson;
 export const pyq = { "jee-main": pyqMain, "jee-advanced": pyqAdv, "mht-cet": pyqCet };
 
+/* Worked examples written here, for this site.
+ *
+ * The concept notes come from the private platform, and their worked-example sections are stripped
+ * at extract time — those were exam-style questions that do not belong in the public scope. These
+ * replace them with problems written from scratch: our own numbers, our own wording, our own
+ * solutions. Nothing in this folder is taken from a past paper, a textbook or any coaching
+ * material, and the audit checks every published word against the private corpus to prove it.
+ *
+ * One file per concept page, named after it: original/examples/<concept-id>.md. */
+const EXAMPLES = import.meta.glob("../../original/examples/*.md", { query: "?raw", import: "default", eager: true });
+const EXAMPLE_BY_ID = Object.fromEntries(
+  Object.entries(EXAMPLES).map(([path, text]) => [path.split("/").pop().replace(/\.md$/, ""), text]));
+
+/** Our own worked examples for a concept page, or "" when none are written yet. */
+export const conceptExamples = (id) => EXAMPLE_BY_ID[id] ?? "";
+export const conceptsWithExamples = () => Object.keys(EXAMPLE_BY_ID).sort();
+
 export const conceptBody = (id) => BODY[id] ?? "";
 export const conceptIds = () => Object.keys(BODY).sort();
 
