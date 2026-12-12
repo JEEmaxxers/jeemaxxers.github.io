@@ -4,7 +4,7 @@ import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { EXAMS, pyq, weightage, SUBJECTS, chapterSlug, pct, hasFormulaPage } from "../../../lib/content.mjs";
 import { barChart, trendChart, stackedBar } from "../../../lib/charts.mjs";
 import { subjectSplit, cumulative, chaptersToCover, movers, quickWins, composition } from "../../../lib/analysis.mjs";
-import { LABELS } from "../../../lib/site.mjs";
+import { LABELS, syllabusNote } from "../../../lib/site.mjs";
 
 export function getStaticPaths() {
   return EXAMS.map((e) => ({ params: { exam: e.slug }, props: { e } }));
@@ -178,7 +178,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
       <h2 class="text-base font-semibold text-slate-900 dark:text-white">Chapters in these papers that are outside the current syllabus</h2>
       <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
         These appear in older papers in the sample but are not in the {e.name} syllabus as mapped here, so they are
-        excluded from the formula sheet. {LABELS.syllabus}
+        excluded from the formula sheet. {syllabusNote(e.tag)}
       </p>
       <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">{outOfSyllabus.map((r) => r.name).join(" · ")}</p>
     </section>

@@ -4,7 +4,7 @@ import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { EXAMS, SUBJECTS, pyq, weightage, chapterFormulas, hasFormulaPage, conceptIndex, pct } from "../../../lib/content.mjs";
 import { barChart, trendChart } from "../../../lib/charts.mjs";
 import { chaptersToCover } from "../../../lib/analysis.mjs";
-import { LABELS } from "../../../lib/site.mjs";
+import { LABELS, SYLLABUS, syllabusNote } from "../../../lib/site.mjs";
 
 export function getStaticPaths() {
   const out = [];
@@ -15,6 +15,9 @@ const { e, s } = Astro.props;
 const data = pyq[e.slug];
 const rows = weightage(e.slug, s.id);
 const inSyl = rows.filter((r) => r.inSyllabus);
+// Chapters the exam has dropped but whose old questions are still counted here.
+const dropped = rows.filter((r) => !r.inSyllabus);
+const droppedN = dropped.reduce((a, r) => a + r.n, 0);
 const years = [...data.years].sort((a, b) => a - b);
 const span = years.length ? `${years[0]}–${years[years.length - 1]}` : "";
 const subjTotal = rows.reduce((a, r) => a + r.n, 0);
@@ -87,6 +90,21 @@ const desc = `${e.name} ${s.name} chapter weightage: questions per chapter acros
     <p class="mt-3 text-xs text-slate-500 dark:text-slate-400">
       "To revise" is an editorial estimate of how long the chapter takes to get through, not a measure of difficulty.
     </p>
+
+    {dropped.length > 0 && (
+      <div class="surface-sunken mt-4 p-4 text-sm leading-6 text-slate-600 dark:text-slate-400">
+        <strong class="text-slate-800 dark:text-slate-200">
+          {dropped.length} chapter{dropped.length === 1 ? " is" : "s are"} marked "outside syllabus"
+        </strong>{" "}
+        — {dropped.map((r) => r.name).join("; ")}. {droppedN} question{droppedN === 1 ? "" : "s"} in this
+        table came from {droppedN === 1 ? "it" : "them"}, all from older papers. They are kept so the counts
+        stay honest, but they are left out of the charts, the "chapters to cover" figure and the test
+        simulator. {syllabusNote(e.tag)}{" "}
+        {SYLLABUS[e.tag]?.href && (
+          <a class="underline" href={SYLLABUS[e.tag].href} rel="noopener">{SYLLABUS[e.tag].source}</a>
+        )}
+      </div>
+    )}
   </section>
 
   <nav class="mt-10 flex flex-wrap gap-3 border-t border-slate-200 pt-5 text-sm dark:border-slate-800">

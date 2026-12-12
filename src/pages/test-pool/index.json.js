@@ -24,12 +24,20 @@ export function fullMarks(q) {
   return DEFAULT_MARKING[q.exam]?.full ?? 4;
 }
 
+/* Chapters an exam has since dropped from its syllabus. Their old questions stay on their own pages
+ * — they were really asked, and the weightage tables count them — but a mock test is a rehearsal for
+ * the paper a reader is about to sit, so drawing one of these would waste their time. */
+const DROPPED = new Set();
+for (const e of ["jee-main", "jee-advanced", "mht-cet"])
+  for (const row of weightage(e)) if (!row.inSyllabus) DROPPED.add(`${e}|${row.id}`);
+
 export function catalogue() {
   const rows = [];
   for (const d of SUBTOPICS) {
     for (const q of d.questions) {
       // A dropped question has no right answer, so it can never be scored: keep it out of papers.
       if (q.answer?.kind === "bonus" || q.answer?.kind === "unknown") continue;
+      if (DROPPED.has(`${d.exam}|${q.chapter}`)) continue;
       rows.push({
         id: q.id,
         e: d.exam,

@@ -2,7 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { EXAMS, formulaChaptersFor, chapterSlug } from "../../../lib/content.mjs";
-import { LABELS } from "../../../lib/site.mjs";
+import { LABELS, syllabusNote } from "../../../lib/site.mjs";
 
 export function getStaticPaths() {
   return EXAMS.map((e) => ({ params: { exam: e.slug }, props: { e } }));
@@ -20,7 +20,7 @@ const desc = `${e.name} formula sheet: ${total} formulas across ${chapters} chap
     {total} formulas across {chapters} chapters, scoped to the {e.name} syllabus. Every formula says what its
     symbols mean and when it applies — open a chapter to read it.
   </p>
-  <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{LABELS.syllabus}</p>
+  <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{syllabusNote(e.tag)}</p>
 
   {subjects.map((s) => (
     <section id={s.id} class="mt-10 scroll-mt-20">

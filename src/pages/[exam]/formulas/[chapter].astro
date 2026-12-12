@@ -6,7 +6,7 @@ import ChapterLinks from "../../../components/ChapterLinks.astro";
 import { EXAMS, formulaChaptersFor, chapterFormulas, chapterSlug, chapterById, shortName,
          conceptIndex, weightage, subjectById } from "../../../lib/content.mjs";
 import { tex, mathText } from "../../../lib/math.mjs";
-import { LABELS } from "../../../lib/site.mjs";
+import { LABELS, syllabusNote } from "../../../lib/site.mjs";
 import { solvedChapters } from "../../../lib/solved.mjs";
 
 export function getStaticPaths() {
@@ -49,7 +49,7 @@ const desc = `${c.name} formulas for ${e.name}: ${rows.length} formulas with sym
     {e.name} · {subj?.name} · {c.unit} · {rows.length} formulas
     {w && <> · <a class="text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}/pyq-analysis/${subj.slug}`}>{w.n} past questions</a></>}
   </p>
-  <p class="mt-1 text-xs text-amber-700 dark:text-amber-400">{LABELS.syllabus}</p>
+  <p class="mt-1 text-xs text-amber-700 dark:text-amber-400">{syllabusNote(e.tag)}</p>
 
   {concept && (
     <a href={`/concepts/${concept.id}`}
