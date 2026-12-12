@@ -27,7 +27,7 @@ const desc = `${total} past questions from JEE Main, JEE Advanced and MHT-CET, t
           {entry.count.toLocaleString("en-IN")} solved question{entry.count === 1 ? "" : "s"}
           {entry.years.length > 0 && <> · {entry.years.length === 1 ? entry.years[0] : `${entry.years[entry.years.length - 1]}–${entry.years[0]}`}</>}
         </p>
-        <p class="mt-1 text-xs text-slate-500 dark:text-slate-500">
+        <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">
           {entry.subjects.map((s) => `${s.name} ${s.count}`).join(" · ")}
         </p>
       </a>

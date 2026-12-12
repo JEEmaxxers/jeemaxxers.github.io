@@ -101,7 +101,7 @@ const desc = "Free JEE Main, JEE Advanced and MHT-CET prep: past questions solve
           <a href={`/${e.slug}`} class="tile group p-5">
             <h3 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">{e.name}</h3>
             <p class="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">{e.blurb}</p>
-            <p class="mt-4 text-xs text-slate-500 dark:text-slate-500">
+            <p class="mt-4 text-xs text-slate-500 dark:text-slate-400">
               {n(pyq[e.slug].questionCount)} questions tagged · {pyq[e.slug].paperCount} papers
               {se ? ` · ${n(se.count)} solved` : ""}
             </p>
@@ -118,7 +118,7 @@ const desc = "Free JEE Main, JEE Advanced and MHT-CET prep: past questions solve
         <a href={z.href} class="tile group p-5">
           <div class="flex items-baseline justify-between gap-3">
             <h3 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">{z.name}</h3>
-            <span class="shrink-0 text-xs text-slate-500 dark:text-slate-500">{z.meta}</span>
+            <span class="shrink-0 text-xs text-slate-500 dark:text-slate-400">{z.meta}</span>
           </div>
           <p class="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">{z.blurb}</p>
         </a>
@@ -151,7 +151,7 @@ const desc = "Free JEE Main, JEE Advanced and MHT-CET prep: past questions solve
         </p>
       </div>
     </div>
-    <p class="mt-6 text-xs text-slate-500 dark:text-slate-500">
+    <p class="mt-6 text-xs text-slate-500 dark:text-slate-400">
       Found a mistake? <a class="underline hover:text-sky-700 dark:hover:text-sky-400" href={SITE.issues} rel="noopener">Report it</a> —
       corrections go up the same day.
     </p>

@@ -1,0 +1,7 @@
+/* KaTeX's own stylesheet, kept out of the global bundle.
+ *
+ * It is 88 KB — bigger than any page on the site — and most pages have no maths on them at all.
+ * Pages that render maths import this file; Astro then emits it as a separate stylesheet that only
+ * those pages link to, so a reader landing on the home page or a weightage table never downloads a
+ * font stack they will not see. The .katex rules that are OURS stay in global.css. */
+@import "katex/dist/katex.min.css";

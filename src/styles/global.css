@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "katex/dist/katex.min.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -155,6 +154,11 @@ body { text-rendering: optimizeLegibility; font-family: var(--font-sans); }
 .btn-ghost { border-color: var(--border-strong); color: var(--text); background: transparent; }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 
+/* A link inside a paragraph is underlined, always. Colour alone is not a link: a reader who cannot
+ * separate sky from slate would never find it. Links that are buttons or whole tiles are exempt —
+ * they read as controls, not as words in a sentence. */
+p > a:not(.btn):not(.tile):not(.chip) { text-decoration: underline; text-underline-offset: 0.18em; }
+
 /* A number that is the point of its tile. */
 .stat-value { font-size: 1.875rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); line-height: 1.1; }
 .stat-label { font-size: 0.75rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
@@ -275,16 +279,6 @@ button.opt:disabled { @apply cursor-default; }
 
 .q-input[data-mark="chosen-right"] { @apply border-emerald-500 bg-emerald-50 dark:bg-emerald-950/30; }
 .q-input[data-mark="chosen-wrong"] { @apply border-rose-500 bg-rose-50 dark:bg-rose-950/30; }
-
-.btn-primary {
-  @apply rounded-md bg-sky-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-sky-700
-         focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500;
-}
-.btn-ghost {
-  @apply rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700
-         hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2
-         focus-visible:outline-sky-500 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800;
-}
 
 @media (prefers-reduced-motion: reduce) {
   .opt { transition: none; }
