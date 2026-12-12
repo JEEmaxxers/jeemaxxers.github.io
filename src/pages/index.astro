@@ -35,9 +35,31 @@ const zones = [
     meta: `${conceptIndex.length} pages` },
 ];
 
+/* Structured data. Only the types Google still shows a rich result for are used here:
+ * Organization and WebSite on the home page, BreadcrumbList on every page (see Breadcrumbs.astro).
+ * Quiz / "practice problem" markup, which would otherwise fit the solved questions exactly, was
+ * removed from Google Search in January 2026, and Education Q&A requires flashcard-format pages —
+ * ours are worked solutions. SEO-PLAYBOOK.md records that decision. */
+const ld = [
+  {
+    "@context": "https://schema.org", "@type": "Organization",
+    name: SITE.name, url: SITE.url + "/", logo: SITE.url + "/icon-512.png",
+    description: "Free, data-driven preparation for JEE Main, JEE Advanced and MHT-CET: solved past questions, chapter weightage from real papers, formula sheets and mock tests.",
+    sameAs: [SITE.youtube, SITE.repo],
+  },
+  {
+    "@context": "https://schema.org", "@type": "WebSite",
+    name: SITE.name, url: SITE.url + "/", inLanguage: "en-IN",
+    description: "Data-driven JEE prep: solved past papers, chapter weightage, formula sheets and free mock tests.",
+  },
+];
+
 const desc = "Free JEE Main, JEE Advanced and MHT-CET prep: past questions solved step by step, chapter-wise weightage from real papers, formula sheets and free mock tests. No sign-up, no ads.";
 ---
 <Base title={SITE.name} description={desc} path="/">
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  </Fragment>
   <section class="py-8 sm:py-14">
     <p class="eyebrow text-sky-700 dark:text-sky-400">{SITE.tagline}</p>
     <h1 class="mt-3 max-w-3xl text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl dark:text-white">

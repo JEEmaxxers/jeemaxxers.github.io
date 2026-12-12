@@ -92,6 +92,9 @@ for (const e of EXAMS)
       for (const c of u.chapters) FORMULA_PAGES.add(`${e.tag}|${c.id}`);
 export const hasFormulaPage = (examTag, chapterId) => FORMULA_PAGES.has(`${examTag}|${chapterId}`);
 
+/** A chapter name without its parenthesised subtopic list, for titles and headings. */
+export const shortName = (name) => name.replace(/\s*\([^)]*\)\s*$/, "").trim();
+
 /** Concepts available for an exam, grouped by subject. */
 export function conceptsFor(examTag) {
   const groups = SUBJECTS.map((s) => ({

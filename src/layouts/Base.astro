@@ -5,12 +5,22 @@ import { EXAMS } from "../lib/content.mjs";
 import { solvedTotal } from "../lib/solved.mjs";
 import Logo from "../components/Logo.astro";
 
-const { title, description, path = "/", ogType = "website", ogImage = "/og.png" } = Astro.props;
+const { title, description, path = "/", ogType = "website", ogImage } = Astro.props;
+
+/* One social card per zone, picked from the path, so a page never has to remember to ask for the
+ * right one. A page may still pass ogImage to override this. */
+const ZONE_CARD = [
+  [/\/solved-pyq(\/|$)/, "/og-solved.png"],
+  [/\/test-simulator(\/|$)/, "/og-tests.png"],
+  [/\/formulas(\/|$)/, "/og-formulas.png"],
+  [/\/pyq-analysis(\/|$)/, "/og-weightage.png"],
+];
+const card = ogImage || (ZONE_CARD.find(([re]) => re.test(path)) || [])[1] || "/og.png";
 // Pages are built as directories, so GitHub Pages serves "/about/" and redirects "/about" to it.
 // The canonical URL therefore carries the trailing slash, matching the served URL and the sitemap.
 const canonical = new URL(path.endsWith("/") ? path : path + "/", SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
-const ogUrl = new URL(ogImage, SITE.url).href;
+const ogUrl = new URL(card, SITE.url).href;
 const nav = [
   ...EXAMS.map((e) => ({ href: `/${e.slug}`, label: e.name })),
   ...(solvedTotal() > 0 ? [{ href: "/solved-pyq", label: "Solved PYQs" }] : []),
@@ -32,6 +42,10 @@ const year = new Date().getFullYear();
 
     <!-- Google Search Console, HTML tag method. Removing this unverifies the property. -->
     <meta name="google-site-verification" content="Bdkk_WrutJim7cbnT9b-87pREVsZWPvO6ieG2ojYjyQ" />
+
+    <!-- Bing Webmaster Tools, if verified by meta tag rather than imported from Search Console.
+         Paste the <meta name="msvalidate.01" ... /> tag Bing gives you on the line below.
+         SEO-PLAYBOOK.md §6 has the steps. -->
 
     <!-- ============================================================================
          COOKIE-FREE ANALYTICS — PLACEHOLDER

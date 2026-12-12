@@ -48,7 +48,7 @@ const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" 
 </svg>`;
 
 /** The social card. Type is set in the same geometric sans the site uses. */
-const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+const ogCard = (line1, line2, sub) => `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="${INK}"/>
@@ -71,10 +71,10 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
   ${bars(1.6, 86, 92)}
   <text x="152" y="138" font-family="${FONT}" font-size="34" font-weight="800" letter-spacing="2" fill="${TEXT}">JEE<tspan fill="${SKY}">MAXXERS</tspan></text>
 
-  <text x="86" y="286" font-family="${FONT}" font-size="78" font-weight="800" letter-spacing="-2" fill="${TEXT}">Data-driven</text>
-  <text x="86" y="374" font-family="${FONT}" font-size="78" font-weight="800" letter-spacing="-2" fill="${TEXT}">JEE prep.</text>
+  <text x="86" y="286" font-family="${FONT}" font-size="78" font-weight="800" letter-spacing="-2" fill="${TEXT}">${line1}</text>
+  <text x="86" y="374" font-family="${FONT}" font-size="78" font-weight="800" letter-spacing="-2" fill="${TEXT}">${line2}</text>
 
-  <text x="86" y="446" font-family="${FONT}" font-size="30" font-weight="500" fill="${MUTED}">Solved past papers · formula sheets · weightage · free tests</text>
+  <text x="86" y="446" font-family="${FONT}" font-size="30" font-weight="500" fill="${MUTED}">${sub}</text>
 
   <rect x="86" y="498" width="232" height="52" rx="26" fill="none" stroke="${AMBER}" stroke-width="2"/>
   <text x="202" y="532" text-anchor="middle" font-family="${FONT}" font-size="24" font-weight="700" letter-spacing="1" fill="${AMBER}">100% FREE</text>
@@ -90,7 +90,17 @@ await png(iconSvg(512), 32, "favicon-32.png");
 await png(iconSvg(512), 180, "apple-touch-icon.png");
 await png(iconSvg(512), 192, "icon-192.png");
 await png(iconSvg(512), 512, "icon-512.png");
-await sharp(Buffer.from(ogSvg)).png({ compressionLevel: 9 }).toFile(join(PUBLIC, "og.png"));
+/* One social card per zone rather than per page: 700 rendered cards would weigh more than the site
+ * and say nothing a zone card does not. Each page picks the card for the zone it belongs to. */
+const CARDS = [
+  ["og.png", "Data-driven", "JEE prep.", "Solved past papers · formula sheets · weightage · free tests"],
+  ["og-solved.png", "Past questions,", "solved in full.", "Typed out, worked step by step, grouped by problem pattern"],
+  ["og-tests.png", "Sit the paper,", "not just read it.", "Free timed mock tests · real format · real marking"],
+  ["og-formulas.png", "Every formula,", "with its fine print.", "What each symbol means and when the formula applies"],
+  ["og-weightage.png", "What the papers", "actually ask.", "Chapter weightage counted question by question"],
+];
+for (const [file, l1, l2, sub] of CARDS)
+  await sharp(Buffer.from(ogCard(l1, l2, sub))).png({ compressionLevel: 9 }).toFile(join(PUBLIC, file));
 
 writeFileSync(join(PUBLIC, "site.webmanifest"), JSON.stringify({
   name: "JEE MAXXERS",
@@ -112,7 +122,8 @@ writeFileSync(join(PUBLIC, "site.webmanifest"), JSON.stringify({
 /* Every published image is one of these files and nothing else. The audit allows an image only if
  * its hash is in this manifest, so a stray picture — a crop from the private platform, say — cannot
  * be dropped into public/ under one of these names and ride out to the site. */
-const assets = ["favicon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "og.png"];
+const assets = ["favicon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png",
+                ...CARDS.map(([f]) => f)];
 const manifest = Object.fromEntries(assets.map((f) =>
   [f, createHash("sha256").update(readFileSync(join(PUBLIC, f))).digest("hex")]));
 writeFileSync(join(PUBLIC, "brand-assets.sha256"),

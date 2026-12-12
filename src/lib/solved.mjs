@@ -19,6 +19,18 @@ export const examEntry = (exam) => solvedIndex.exams?.[exam] || null;
 export const hasSolved = (exam) => (examEntry(exam)?.count || 0) > 0;
 export const solvedTotal = () => Object.values(solvedIndex.exams || {}).reduce((a, e) => a + e.count, 0);
 
+/** Every chapter of one exam that has solved questions, flat, for cross-zone links. */
+export function solvedChapters(exam) {
+  const e = examEntry(exam);
+  if (!e) return [];
+  const out = [];
+  for (const s of e.subjects)
+    for (const u of s.units)
+      for (const c of u.chapters)
+        out.push({ id: c.id, name: c.name, slug: c.slug, count: c.count, subjectSlug: s.slug, subjectId: s.id });
+  return out;
+}
+
 /** Subtopics of one exam in reading order, for prev/next links. */
 export function orderedSubtopics(exam) {
   const e = examEntry(exam);

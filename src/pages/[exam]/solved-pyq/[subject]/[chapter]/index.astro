@@ -1,7 +1,8 @@
 ---
 import Base from "../../../../../layouts/Base.astro";
 import Breadcrumbs from "../../../../../components/Breadcrumbs.astro";
-import { EXAMS, chapterFormulas, hasFormulaPage, conceptIndex } from "../../../../../lib/content.mjs";
+import ChapterLinks from "../../../../../components/ChapterLinks.astro";
+import { EXAMS, chapterFormulas, hasFormulaPage, shortName, conceptIndex } from "../../../../../lib/content.mjs";
 import { examEntry } from "../../../../../lib/solved.mjs";
 import { LABELS } from "../../../../../lib/site.mjs";
 
@@ -20,9 +21,9 @@ export function getStaticPaths() {
 const { e, s, u, c } = Astro.props;
 const formulaCount = hasFormulaPage(e.tag, c.id) ? chapterFormulas(s.id, c.id, e.tag).length : 0;
 const concept = conceptIndex.find((p) => p.chapter === c.id);
-const desc = `${c.count} solved ${e.name} ${c.name} questions, grouped into subtopics and problem patterns, each typed in full with our own step-by-step solution.`;
+const desc = `${c.count} solved ${e.name} ${shortName(c.name)} past questions, grouped into subtopics and problem patterns, each typed in full with our own step-by-step solution.`;
 ---
-<Base title={`${c.name} — ${e.name} solved PYQs`} description={desc}
+<Base title={`${e.name} ${shortName(c.name)} questions with solutions`} description={desc}
       path={`/${e.slug}/solved-pyq/${s.slug}/${c.slug}`}>
   <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }, { href: `/${e.slug}/solved-pyq`, label: "Solved PYQs" }, { href: `/${e.slug}/solved-pyq/${s.slug}`, label: s.name }]} current={c.name} />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{c.name}</h1>
@@ -46,14 +47,5 @@ const desc = `${c.count} solved ${e.name} ${c.name} questions, grouped into subt
     ))}
   </ul>
 
-  <div class="mt-8 flex flex-wrap gap-3 text-sm">
-    {formulaCount > 0 && (
-      <a class="rounded-md border border-slate-200 px-3 py-1.5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500"
-         href={`/${e.slug}/formulas/${c.fullSlug}`}>{formulaCount} formulas for this chapter →</a>
-    )}
-    {concept && (
-      <a class="rounded-md border border-slate-200 px-3 py-1.5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500"
-         href={`/concepts/${concept.id}`}>Concept notes: {concept.title} →</a>
-    )}
-  </div>
+  <ChapterLinks exam={e.slug} chapterId={c.id} subject={s.id} solvedHref={null} omit="solved" />
 </Base>

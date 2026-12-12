@@ -1,4 +1,15 @@
+# https://jeemaxxers.github.io — everything here is free to read, and free to index.
 User-agent: *
 Allow: /
+
+# The test runner has no content of its own: a paper exists only once a reader draws one.
+Disallow: /test-simulator/run/
+Disallow: /jee-main/test-simulator/run/
+Disallow: /jee-advanced/test-simulator/run/
+Disallow: /mht-cet/test-simulator/run/
+
+# The question pool the simulator fetches. Every question in it is already on a solved-PYQ page,
+# where it is readable with its solution — these files would only spend crawl budget.
+Disallow: /test-pool/
 
 Sitemap: https://jeemaxxers.github.io/sitemap-index.xml

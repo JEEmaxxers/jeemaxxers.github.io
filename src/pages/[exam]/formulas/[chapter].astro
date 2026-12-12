@@ -1,10 +1,12 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
-import { EXAMS, formulaChaptersFor, chapterFormulas, chapterSlug, chapterById,
+import ChapterLinks from "../../../components/ChapterLinks.astro";
+import { EXAMS, formulaChaptersFor, chapterFormulas, chapterSlug, chapterById, shortName,
          conceptIndex, weightage, subjectById } from "../../../lib/content.mjs";
 import { tex, mathText } from "../../../lib/math.mjs";
 import { LABELS } from "../../../lib/site.mjs";
+import { solvedChapters } from "../../../lib/solved.mjs";
 
 export function getStaticPaths() {
   const paths = [];
@@ -34,9 +36,11 @@ for (const r of rows) {
 const concept = conceptIndex.find((p) => p.chapter === c.id && p.exams.includes(e.tag));
 const w = weightage(e.slug).find((r) => r.id === c.id);
 const subj = subjectById(c.subject);
+const solvedChapter = solvedChapters(e.slug).find((x) => x.id === c.id);
+const solvedHref = solvedChapter ? `/${e.slug}/solved-pyq/${solvedChapter.subjectSlug}/${solvedChapter.slug}/` : null;
 const desc = `${c.name} formulas for ${e.name}: ${rows.length} formulas with symbol meanings and when each one applies.`;
 ---
-<Base title={`${c.name} formulas — ${e.name}`} description={desc} path={`/${e.slug}/formulas/${chapterSlug(c.id)}`} ogType="article">
+<Base title={`${shortName(c.name)} formulas for ${e.name}`} description={desc} path={`/${e.slug}/formulas/${chapterSlug(c.id)}`} ogType="article">
   <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }, { href: `/${e.slug}/formulas`, label: "Formula sheets" }]} current={c.name} />
 
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{c.name}</h1>
@@ -77,6 +81,8 @@ const desc = `${c.name} formulas for ${e.name}: ${rows.length} formulas with sym
       </ul>
     </section>
   ))}
+
+  <ChapterLinks exam={e.slug} chapterId={c.id} subject={c.subject} solvedHref={solvedHref} omit="formulas" />
 
   <nav class="mt-12 flex items-stretch justify-between gap-3 border-t border-slate-200 pt-5 text-sm dark:border-slate-800">
     {prev ? (

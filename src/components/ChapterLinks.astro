@@ -1,0 +1,55 @@
+---
+/**
+ * Everything the site has on one chapter, in one row.
+ *
+ * The four zones are the same chapter seen four ways — the formulas, the idea behind them, how often
+ * it is asked, and the questions themselves — plus a test on it. A reader who lands on any one of
+ * them from a search should be able to reach the other three without going back to a menu, and
+ * search engines should see the four pages as one cluster rather than four strangers.
+ *
+ * A link is rendered only where the page actually exists, so this can never produce a dead end.
+ */
+import { chapterSlug, hasFormulaPage, chapterFormulas, conceptIndex, examBySlug } from "../lib/content.mjs";
+
+interface Props {
+  exam: string;            // slug: jee-main | jee-advanced | mht-cet
+  chapterId: string;       // phy.kinematics
+  subject: string;         // phy
+  solvedHref?: string | null;
+  omit?: "formulas" | "concept" | "weightage" | "solved" | "test";
+}
+const { exam, chapterId, subject, solvedHref = null, omit } = Astro.props;
+const e = examBySlug(exam);
+
+const formulas = hasFormulaPage(e.tag, chapterId) ? chapterFormulas(subject, chapterId, e.tag).length : 0;
+const concept = conceptIndex.find((p) => p.chapter === chapterId && p.exams.includes(e.tag));
+
+const links = [
+  formulas > 0 && omit !== "formulas"
+    ? { href: `/${exam}/formulas/${chapterSlug(chapterId)}/`, label: "Formula sheet", note: `${formulas} formulas` } : null,
+  concept && omit !== "concept"
+    ? { href: `/concepts/${concept.id}/`, label: "Concept page", note: concept.title } : null,
+  omit !== "weightage"
+    ? { href: `/${exam}/pyq-analysis/${subject === "phy" ? "physics" : subject === "che" ? "chemistry" : "mathematics"}/#${chapterSlug(chapterId)}`,
+        label: "Weightage", note: "how often it is asked" } : null,
+  solvedHref && omit !== "solved"
+    ? { href: solvedHref, label: "Solved questions", note: "with full solutions" } : null,
+  solvedHref && omit !== "test"
+    ? { href: `/${exam}/test-simulator/run/?m=chapter&c=${chapterId}&n=10&t=15`, label: "Chapter test", note: "10 questions, timed" } : null,
+].filter(Boolean);
+---
+{links.length > 0 && (
+  <section class="mt-10 border-t border-slate-200 pt-6 dark:border-slate-800">
+    <h2 class="text-sm font-semibold text-slate-900 dark:text-white">The rest of this chapter</h2>
+    <ul class="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      {links.map((l) => (
+        <li>
+          <a href={l.href} class="tile block px-3 py-2 text-sm">
+            <span class="font-medium text-slate-800 dark:text-slate-200">{l.label}</span>
+            <span class="block text-xs text-slate-500 dark:text-slate-400">{l.note}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

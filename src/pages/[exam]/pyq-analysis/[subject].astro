@@ -63,7 +63,7 @@ const desc = `${e.name} ${s.name} chapter weightage: questions per chapter acros
             const nf = hasFormulaPage(e.tag, r.id) ? chapterFormulas(s.id, r.id, e.tag).length : 0;
             const cp = conceptFor(r.id);
             return (
-              <tr class="border-b border-slate-200 dark:border-slate-800">
+              <tr id={r.slug} class="scroll-mt-20 border-b border-slate-200 target:bg-sky-50 dark:border-slate-800 dark:target:bg-sky-950/40">
                 <td class="py-2 pr-3">
                   <span class="font-medium text-slate-800 dark:text-slate-200">{r.name}</span>
                   {!r.inSyllabus && <span class="ml-2 rounded bg-slate-200 px-1.5 py-0.5 text-[11px] text-slate-600 dark:bg-slate-800 dark:text-slate-400">outside syllabus</span>}

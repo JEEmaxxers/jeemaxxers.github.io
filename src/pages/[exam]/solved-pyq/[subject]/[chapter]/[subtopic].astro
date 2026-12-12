@@ -1,7 +1,8 @@
 ---
 import Base from "../../../../../layouts/Base.astro";
 import Breadcrumbs from "../../../../../components/Breadcrumbs.astro";
-import { EXAMS, chapterFormulas, hasFormulaPage, conceptIndex, examBySlug } from "../../../../../lib/content.mjs";
+import ChapterLinks from "../../../../../components/ChapterLinks.astro";
+import { EXAMS, chapterFormulas, hasFormulaPage, conceptIndex, examBySlug, shortName } from "../../../../../lib/content.mjs";
 import { SUBTOPICS, orderedSubtopics, FORMAT_LABEL, FORMAT_ORDER, groupsByFormat } from "../../../../../lib/solved.mjs";
 import { markdownToHtml } from "../../../../../lib/math.mjs";
 import QuestionCard from "../../../../../components/QuestionCard.astro";
@@ -37,8 +38,8 @@ const prev = here > 0 ? order[here - 1] : null;
 const next = here >= 0 && here < order.length - 1 ? order[here + 1] : null;
 const url = (x) => `/${x.exam}/solved-pyq/${x.subjectSlug}/${x.chapterSlug}/${x.slug}`;
 
-const title = `${d.subtopicName} — ${e.name} PYQs with Solutions`;
-const desc = `${d.count} ${e.name} past question${d.count === 1 ? "" : "s"} on ${d.subtopicName} (${d.chapterName}), typed in full with our own step-by-step solutions and grouped by problem pattern.`;
+const title = `${e.name} ${d.subtopicName} questions with solutions`;
+const desc = `${d.count} ${e.name} past question${d.count === 1 ? "" : "s"} on ${d.subtopicName} (${shortName(d.chapterName)}), typed in full with our own step-by-step solutions and grouped by problem pattern.`;
 
 ---
 <Base title={title} description={desc}
@@ -114,16 +115,8 @@ const desc = `${d.count} ${e.name} past question${d.count === 1 ? "" : "s"} on $
     </section>
   ))}
 
-  <div class="mt-10 flex flex-wrap gap-3 text-sm">
-    {formulaCount > 0 && (
-      <a class="rounded-md border border-slate-200 px-3 py-1.5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500"
-         href={`/${d.exam}/formulas/${d.chapterFullSlug}`}>{formulaCount} formulas for {d.chapterName} →</a>
-    )}
-    {concept && (
-      <a class="rounded-md border border-slate-200 px-3 py-1.5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500"
-         href={`/concepts/${concept.id}`}>Concept notes →</a>
-    )}
-  </div>
+  <ChapterLinks exam={d.exam} chapterId={d.chapter} subject={d.subject}
+                solvedHref={`/${d.exam}/solved-pyq/${d.subjectSlug}/${d.chapterSlug}/`} />
 
   <nav class="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-4 text-sm sm:flex-row sm:justify-between dark:border-slate-800">
     {prev
