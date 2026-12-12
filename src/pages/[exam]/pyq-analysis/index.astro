@@ -1,6 +1,7 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { EXAMS, pyq, weightage, SUBJECTS, chapterSlug, pct } from "../../../lib/content.mjs";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { EXAMS, pyq, weightage, SUBJECTS, chapterSlug, pct, hasFormulaPage } from "../../../lib/content.mjs";
 import { barChart, trendChart, stackedBar } from "../../../lib/charts.mjs";
 import { subjectSplit, cumulative, chaptersToCover, movers, quickWins, composition } from "../../../lib/analysis.mjs";
 import { LABELS } from "../../../lib/site.mjs";
@@ -29,15 +30,14 @@ const trendSvg = years.length > 1
 const half = chaptersToCover(inSyl, 0.5);
 const top10 = cumulative(inSyl, 10);
 const mv = movers(rows, years, data.recentYears);
-const wins = quickWins(rows);
+// Every quick win links to its formula sheet, so a chapter without one cannot be listed here.
+const wins = quickWins(rows).filter((r) => hasFormulaPage(e.tag, r.id));
 const comp = composition(data.composition || []);
 const outOfSyllabus = rows.filter((r) => !r.inSyllabus);
 const desc = `${e.name} chapter weightage: which chapters the last ${years.length} years of papers actually asked, from ${data.questionCount} tagged questions across ${data.paperCount} papers.`;
 ---
 <Base title={`${e.name} chapter weightage and PYQ analysis`} description={desc} path={`/${e.slug}/pyq-analysis`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> › PYQ analysis
-  </nav>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }]} current="Chapter weightage" />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.name}: what the papers actually ask</h1>
   <p class="mt-3 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
     Every question in {data.paperCount} {e.name} papers ({span}) was read and filed under one chapter —
@@ -62,7 +62,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
 
   <section class="mt-10">
     <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Split by subject</h2>
-    <div class="mt-3 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={splitSvg} />
+    <div class="surface mt-3 p-4" set:html={splitSvg} />
   </section>
 
   <section class="mt-10">
@@ -71,7 +71,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
       Top 12 by number of questions, {span}. The first {half} chapters alone account for half the paper, so these
       are where revision time earns the most.
     </p>
-    <div class="mt-3 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={topSvg} />
+    <div class="surface mt-3 p-4" set:html={topSvg} />
   </section>
 
   {trendSvg && (
@@ -81,7 +81,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
         Share of the paper held by the five biggest chapters, year by year. Flat lines mean a chapter you can
         count on; a sharp move usually means a small sample that year rather than a change of policy.
       </p>
-      <div class="mt-3 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={trendSvg} />
+      <div class="surface mt-3 p-4" set:html={trendSvg} />
     </section>
   )}
 
@@ -127,7 +127,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
       </p>
       <ul class="mt-3 grid gap-2 sm:grid-cols-2">
         {wins.map((r) => (
-          <li class="flex items-baseline justify-between gap-3 rounded-lg border border-slate-200 px-3 py-2 text-sm dark:border-slate-800">
+          <li class="surface flex items-baseline justify-between gap-3 px-3 py-2 text-sm">
             <a class="font-medium text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}/formulas/${r.slug}`}>{r.name}</a>
             <span class="shrink-0 tabular-nums text-slate-500 dark:text-slate-400">{r.n} questions</span>
           </li>
@@ -164,7 +164,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
       {SUBJECTS.map((s) => {
         const n = rows.filter((r) => r.subject === s.id).length;
         return (
-          <a href={`/${e.slug}/pyq-analysis/${s.slug}`} class="rounded-lg border border-slate-200 p-4 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
+          <a href={`/${e.slug}/pyq-analysis/${s.slug}`} class="tile p-4">
             <h3 class="font-semibold text-slate-900 dark:text-white">{s.name}</h3>
             <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">{n} chapters, full table and trends →</p>
           </a>
@@ -174,7 +174,7 @@ const desc = `${e.name} chapter weightage: which chapters the last ${years.lengt
   </section>
 
   {outOfSyllabus.length > 0 && (
-    <section class="mt-10 rounded-xl bg-slate-50 p-5 dark:bg-slate-900">
+    <section class="mt-10 surface-sunken p-5">
       <h2 class="text-base font-semibold text-slate-900 dark:text-white">Chapters in these papers that are outside the current syllabus</h2>
       <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
         These appear in older papers in the sample but are not in the {e.name} syllabus as mapped here, so they are

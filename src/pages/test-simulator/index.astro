@@ -1,0 +1,84 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import Soon from "../../components/Soon.astro";
+import { EXAMS } from "../../lib/content.mjs";
+import { examEntry } from "../../lib/solved.mjs";
+import { EXAM_FORMAT, fullMockReady } from "../../lib/exam-format.mjs";
+import { catalogue } from "../test-pool/index.json.js";
+
+const rows = catalogue();
+const n = (x) => x.toLocaleString("en-IN");
+
+const exams = EXAMS.map((e) => {
+  const mine = rows.filter((q) => q.e === e.slug);
+  const have = {};
+  for (const q of mine) have[`${q.s}:${q.f}`] = (have[`${q.s}:${q.f}`] || 0) + 1;
+  return { ...e, count: mine.length, live: !!examEntry(e.slug), mock: fullMockReady(e.slug, have), fmt: EXAM_FORMAT[e.slug] };
+});
+const total = rows.length;
+const desc = `Free JEE Main, JEE Advanced and MHT-CET mock tests and chapter tests, drawn from ${n(total)} solved past questions, timed and marked by each exam's real scheme. No sign-up.`;
+---
+<Base title="Free mock tests and chapter tests" description={desc} path="/test-simulator">
+  <Breadcrumbs current="Test Simulator" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Test Simulator</h1>
+  <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
+    Sit a timed paper drawn from the {n(total)} past questions solved on this site. Real format, real clock,
+    real marking — and a result that tells you which chapters cost you the marks, with a link straight to
+    each one's formula sheet and solved questions.
+  </p>
+  <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">
+    Free, no account, and no data leaves your browser.
+  </p>
+
+  <div class="mt-8 grid gap-4 sm:grid-cols-3">
+    {exams.map((e) => (
+      e.live ? (
+        <a href={`/${e.slug}/test-simulator`} class="tile group p-5">
+          <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">{e.name}</h2>
+          <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
+            {n(e.count)} questions in the pool · {e.mock.ok ? "full mock ready" : "subject, chapter and custom tests"}
+          </p>
+          <p class="mt-3 text-xs text-slate-500 dark:text-slate-500">{e.fmt.minutes} minutes · {e.fmt.totalMarks} marks in the real paper</p>
+        </a>
+      ) : (
+        <div class="soon p-5">
+          <p class="flex flex-wrap items-center gap-2">
+            <span class="badge-top">Coming soon</span>
+            <span class="font-semibold text-slate-800 dark:text-slate-200">{e.name}</span>
+          </p>
+          <p class="mt-2 text-sm leading-6">
+            No questions from this exam have been typed out and solved yet, and a test drawn from an empty
+            pool would be worse than none.
+          </p>
+          <p class="mt-2 text-sm">
+            <a class="text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}`}>What is live for {e.name} →</a>
+          </p>
+        </div>
+      )
+    ))}
+  </div>
+
+  <section class="mt-12 grid gap-4 sm:grid-cols-2">
+    <Soon title="Original question bank"
+          what="Questions written here rather than drawn from a past paper, for drilling a pattern once the real ones run out."
+          links={[{ href: "/solved-pyq", label: "Solved past questions" }]} />
+    <Soon title="Practice from standard reference books"
+          what="Practice sets mapped chapter by chapter to the books students already own. Nothing from any book will be reproduced — these will be our own questions, mapped to each book's chapters."
+          links={[{ href: "/concepts", label: "Concept pages" }, { href: "/jee-main/formulas", label: "Formula sheets" }]} />
+  </section>
+
+  <section class="mt-12 max-w-2xl">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">What makes it a simulator</h2>
+    <ul class="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+      <li><strong>The real format.</strong> Sections, question types, duration and marks follow each exam's own
+        paper, and JEE Advanced questions are marked by the scheme of the paper they came from.</li>
+      <li><strong>The real distribution.</strong> Chapters are drawn in the proportion the papers actually ask
+        them, from the same counting the weightage pages publish.</li>
+      <li><strong>The exam's own controls.</strong> A countdown that auto-submits, a palette showing answered,
+        marked for review, seen and not visited, mark-for-review, clear response, and a submit confirmation.</li>
+      <li><strong>A result you can act on.</strong> Score, accuracy, time per question, chapter-by-chapter
+        marks, your weakest chapters, and every question again with our solution.</li>
+    </ul>
+  </section>
+</Base>

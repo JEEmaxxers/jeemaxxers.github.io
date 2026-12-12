@@ -3,21 +3,26 @@ import "../styles/global.css";
 import { SITE } from "../lib/site.mjs";
 import { EXAMS } from "../lib/content.mjs";
 import { solvedTotal } from "../lib/solved.mjs";
+import Logo from "../components/Logo.astro";
 
-const { title, description, path = "/", ogType = "website" } = Astro.props;
+const { title, description, path = "/", ogType = "website", ogImage = "/og.png" } = Astro.props;
 // Pages are built as directories, so GitHub Pages serves "/about/" and redirects "/about" to it.
 // The canonical URL therefore carries the trailing slash, matching the served URL and the sitemap.
 const canonical = new URL(path.endsWith("/") ? path : path + "/", SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
+const ogUrl = new URL(ogImage, SITE.url).href;
 const nav = [
   ...EXAMS.map((e) => ({ href: `/${e.slug}`, label: e.name })),
   ...(solvedTotal() > 0 ? [{ href: "/solved-pyq", label: "Solved PYQs" }] : []),
+  { href: "/test-simulator", label: "Test Simulator" },
   { href: "/about", label: "About" },
 ];
+const here = path.endsWith("/") ? path : path + "/";
+const isCurrent = (href) => here === href + "/" || here.startsWith(href + "/");
 const year = new Date().getFullYear();
 ---
 <!doctype html>
-<html lang="en" class="h-full">
+<html lang="en-IN" class="h-full">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -28,66 +33,127 @@ const year = new Date().getFullYear();
     <!-- Google Search Console, HTML tag method. Removing this unverifies the property. -->
     <meta name="google-site-verification" content="Bdkk_WrutJim7cbnT9b-87pREVsZWPvO6ieG2ojYjyQ" />
 
+    <!-- ============================================================================
+         COOKIE-FREE ANALYTICS — PLACEHOLDER
+         Paste the Cloudflare Web Analytics snippet on the line below, exactly as
+         Cloudflare gives it:
+           <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+                   data-cf-beacon='{"token":"YOUR_TOKEN"}'></script>
+         Nothing else needs to change — the audit already allows that host, and the
+         snippet sets no cookie.
+         ============================================================================ -->
+
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="en_IN" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogUrl} />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-    <meta name="theme-color" content="#0f172a" />
+    <meta name="theme-color" content="#020618" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <slot name="head" />
     <script is:inline>
       (() => {
-        const s = localStorage.getItem("theme");
-        const dark = s ? s === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.classList.toggle("dark", dark);
+        try {
+          const s = localStorage.getItem("theme");
+          const dark = s ? s === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.classList.toggle("dark", dark);
+        } catch { document.documentElement.classList.add("dark"); }
       })();
     </script>
   </head>
   <body class="flex min-h-full flex-col bg-white text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200">
-    <header class="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
-      <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3">
-        <a href="/" class="shrink-0 font-bold tracking-tight text-slate-900 dark:text-white">
-          JEE<span class="text-sky-600 dark:text-sky-400">MAXXERS</span>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50
+                           focus:rounded-md focus:bg-sky-600 focus:px-3 focus:py-2 focus:text-sm focus:text-white">
+      Skip to content
+    </a>
+
+    <header class="sticky top-0 z-20 border-b border-slate-200 bg-white/92 backdrop-blur dark:border-slate-800 dark:bg-slate-950/92">
+      <div class="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5">
+        <a href="/" class="shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
+           aria-label={`${SITE.name} home`}>
+          <Logo size={26} />
         </a>
-        <nav class="ml-auto flex min-w-0 flex-wrap items-center justify-end gap-x-0.5 gap-y-1 text-sm sm:gap-x-1" aria-label="Main">
+        <nav class="-mx-1 ml-auto flex min-w-0 items-center gap-0.5 overflow-x-auto px-1 text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+             aria-label="Main">
           {nav.map((n) => (
             <a href={n.href}
-               class="rounded-md px-1.5 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900 sm:px-2 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
+               aria-current={isCurrent(n.href) ? "page" : undefined}
+               class:list={["shrink-0 rounded-md px-2 py-1.5 transition-colors",
+                 isCurrent(n.href)
+                   ? "bg-sky-50 font-semibold text-sky-800 dark:bg-sky-950/60 dark:text-sky-300"
+                   : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"]}>
               {n.label}
             </a>
           ))}
-          <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
-                  class="shrink-0 rounded-md p-1.5 text-slate-600 hover:bg-slate-100 sm:ml-1 dark:text-slate-400 dark:hover:bg-slate-800">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path class="hidden dark:block" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.3 6.3-.7-.7M6.4 6.4l-.7-.7m12.6 0-.7.7M6.4 17.6l-.7.7M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/>
-              <path class="dark:hidden" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
-            </svg>
-          </button>
         </nav>
+        <button id="theme-toggle" type="button" aria-label="Switch between light and dark"
+                class="shrink-0 rounded-md p-1.5 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path class="hidden dark:block" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.3 6.3-.7-.7M6.4 6.4l-.7-.7m12.6 0-.7.7M6.4 17.6l-.7.7M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/>
+            <path class="dark:hidden" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+        </button>
       </div>
     </header>
 
-    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-8"><slot /></main>
+    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-4 py-8"><slot /></main>
 
-    <footer class="border-t border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-900/50">
-      <div class="mx-auto max-w-5xl px-4 py-8 text-sm text-slate-600 dark:text-slate-400">
-        <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
-          <span class="font-semibold text-slate-800 dark:text-slate-200">{SITE.name}</span>
-          <span>{SITE.tagline}</span>
-          <a class="hover:text-sky-600 dark:hover:text-sky-400" href={SITE.youtube} rel="noopener">YouTube</a>
-          <a class="hover:text-sky-600 dark:hover:text-sky-400" href={SITE.issues} rel="noopener">Report an error</a>
-          <a class="hover:text-sky-600 dark:hover:text-sky-400" href="/about">About</a>
+    <footer class="border-t border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-900/40">
+      <div class="mx-auto max-w-6xl px-4 py-10 text-sm">
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <Logo size={24} />
+            <p class="mt-3 max-w-xs text-slate-600 dark:text-slate-400">
+              {SITE.tagline} Free for everyone, with no account and no ads.
+            </p>
+          </div>
+          <div>
+            <h2 class="eyebrow">Study</h2>
+            <ul class="mt-3 space-y-1.5 text-slate-600 dark:text-slate-400">
+              {EXAMS.map((e) => (
+                <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href={`/${e.slug}`}>{e.name}</a></li>
+              ))}
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/solved-pyq">Solved PYQs</a></li>
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/test-simulator">Test Simulator</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="eyebrow">Site</h2>
+            <ul class="mt-3 space-y-1.5 text-slate-600 dark:text-slate-400">
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/about">About</a></li>
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/contact">Contact</a></li>
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href={SITE.issues} rel="noopener">Report an error</a></li>
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href={SITE.youtube} rel="noopener">YouTube</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="eyebrow">Legal</h2>
+            <ul class="mt-3 space-y-1.5 text-slate-600 dark:text-slate-400">
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/privacy">Privacy</a></li>
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/terms">Terms</a></li>
+              <li><a class="hover:text-sky-700 dark:hover:text-sky-400" href="/copyright">Copyright</a></li>
+            </ul>
+          </div>
         </div>
-        <p class="mt-4 max-w-3xl text-xs leading-5">
-          Free to use. Formula sheets, concept pages and the weightage analysis are written and compiled here;
-          no question papers, answer keys or solutions are published. Not affiliated with, endorsed by or
-          connected to the NTA, the IITs or the Maharashtra CET Cell. © {year} {SITE.name}.
+        <p class="mt-8 max-w-3xl text-xs leading-5 text-slate-500 dark:text-slate-500">
+          Everything here is free to use. Formula sheets, concept pages, the weightage analysis and every
+          solution are written and compiled here; official question papers, scans and answer-key files are
+          not republished. Not affiliated with, endorsed by or connected to the NTA, the IITs or the
+          Maharashtra CET Cell. © {year} {SITE.name}.
         </p>
       </div>
     </footer>
@@ -95,7 +161,7 @@ const year = new Date().getFullYear();
     <script is:inline>
       document.getElementById("theme-toggle")?.addEventListener("click", () => {
         const dark = document.documentElement.classList.toggle("dark");
-        localStorage.setItem("theme", dark ? "dark" : "light");
+        try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch { /* private mode */ }
       });
     </script>
   </body>

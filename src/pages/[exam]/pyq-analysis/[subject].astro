@@ -1,6 +1,7 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { EXAMS, SUBJECTS, pyq, weightage, chapterFormulas, conceptIndex, pct } from "../../../lib/content.mjs";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { EXAMS, SUBJECTS, pyq, weightage, chapterFormulas, hasFormulaPage, conceptIndex, pct } from "../../../lib/content.mjs";
 import { barChart, trendChart } from "../../../lib/charts.mjs";
 import { chaptersToCover } from "../../../lib/analysis.mjs";
 import { LABELS } from "../../../lib/site.mjs";
@@ -31,10 +32,7 @@ const EFFORT = { 1: "quick", 2: "medium", 3: "long" };
 const desc = `${e.name} ${s.name} chapter weightage: questions per chapter across ${data.paperCount} papers (${span}), with year-by-year trends.`;
 ---
 <Base title={`${e.name} ${s.name} — chapter weightage`} description={desc} path={`/${e.slug}/pyq-analysis/${s.slug}`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> ›
-    <a class="hover:underline" href={`/${e.slug}/pyq-analysis`}>PYQ analysis</a> › {s.name}
-  </nav>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }, { href: `/${e.slug}/pyq-analysis`, label: "Chapter weightage" }]} current={s.name} />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.name} {s.name}: chapter weightage</h1>
   <p class="mt-3 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
     {subjTotal.toLocaleString("en-IN")} {s.name.toLowerCase()} questions from {data.paperCount} papers ({span}),
@@ -42,9 +40,9 @@ const desc = `${e.name} ${s.name} chapter weightage: questions per chapter acros
   </p>
   <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{LABELS.pyq}</p>
 
-  <div class="mt-6 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={chartSvg} />
+  <div class="surface mt-6 p-4" set:html={chartSvg} />
 
-  {trendSvg && <div class="mt-6 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={trendSvg} />}
+  {trendSvg && <div class="surface mt-6 p-4" set:html={trendSvg} />}
 
   <section class="mt-10">
     <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Full table</h2>
@@ -62,7 +60,7 @@ const desc = `${e.name} ${s.name} chapter weightage: questions per chapter acros
         </thead>
         <tbody>
           {rows.map((r) => {
-            const nf = chapterFormulas(s.id, r.id, e.tag).length;
+            const nf = hasFormulaPage(e.tag, r.id) ? chapterFormulas(s.id, r.id, e.tag).length : 0;
             const cp = conceptFor(r.id);
             return (
               <tr class="border-b border-slate-200 dark:border-slate-800">

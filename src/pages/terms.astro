@@ -1,0 +1,82 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { SITE } from "../lib/site.mjs";
+const updated = "12 December 2026";
+---
+<Base title="Terms of use" description="JEE MAXXERS is free to use for study. What you can expect from the site, what it does not promise, and who it is not affiliated with." path="/terms">
+  <Breadcrumbs current="Terms of use" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Terms of use</h1>
+  <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated {updated}.</p>
+
+  <div class="surface mt-5 max-w-3xl p-4 text-sm leading-6 text-slate-600 dark:text-slate-400">
+    <strong class="text-slate-800 dark:text-slate-200">Template under review.</strong> Written in plain language
+    to describe how the site actually works. It has not been reviewed by a lawyer.
+  </div>
+
+  <div class="prose-page mt-6 max-w-3xl">
+    <h2>Free to use</h2>
+    <p>
+      {SITE.name} is free for everyone. There is no account, no subscription and no paid tier, and we do not
+      plan to put any part of the study material behind a payment or a login. Use it for your own preparation,
+      and quote or link to it in a classroom, a study group or a video as long as you say where it came from.
+    </p>
+
+    <h2>What you may not do</h2>
+    <ul>
+      <li>Republish the site's pages wholesale as if they were your own, or sell them.</li>
+      <li>Scrape the site to build a competing database of its solutions, or feed its pages into a product
+        that redistributes them without attribution.</li>
+      <li>Use the material in a way that would mislead a student about what is official — nothing here is an
+        official syllabus, key or paper.</li>
+    </ul>
+
+    <h2>Accuracy</h2>
+    <p>
+      This is the work of one person, checked carefully but not infallible. Chapter tagging is a judgement call,
+      every weightage figure is approximate, the syllabus mapping is still being verified, and a solution can
+      have a slip in it. Nothing here predicts a future paper. Check anything that matters against your official
+      syllabus, your textbook and the official paper, and treat a disagreement between this site and an official
+      source as the site being wrong.
+    </p>
+    <p>
+      Where our own working disagrees with an official answer key, the question is held back rather than
+      published — but that is a safeguard, not a guarantee.
+    </p>
+
+    <h2>Not affiliated</h2>
+    <p>
+      {SITE.name} is an independent project. It is not affiliated with, endorsed by, sponsored by or connected
+      to the National Testing Agency, the Indian Institutes of Technology, the Joint Admission Board, the
+      Maharashtra State CET Cell, or any coaching institute. Exam names are used only to say which exam a page
+      is about.
+    </p>
+
+    <h2>Past questions</h2>
+    <p>
+      Past questions are reproduced as retyped text for study and discussion, with the exam, year, session and
+      question number shown on every card. No scan, crop, image or PDF from any paper is published, and no
+      third party's solution is reproduced: every solution on the site is written here. If you hold rights in
+      material you believe is reproduced here, see <a class="text-sky-700 underline dark:text-sky-400" href="/copyright">the copyright page</a>.
+    </p>
+
+    <h2>No warranty</h2>
+    <p>
+      The site is provided as it is, without any warranty. We do not promise that it will be available, complete
+      or error-free, and we are not liable for any loss arising from using it — including marks lost in an exam.
+      Your preparation is your own.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      These terms may change as the site grows; the date at the top says when they last did. Material changes
+      will be noted on this page rather than applied quietly.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      <a class="text-sky-700 underline dark:text-sky-400" href="/contact">Contact us</a> with anything about
+      this page.
+    </p>
+  </div>
+</Base>

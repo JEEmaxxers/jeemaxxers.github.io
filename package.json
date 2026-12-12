@@ -6,6 +6,8 @@
   "scripts": {
     "extract": "node scripts/extract.mjs",
     "audit": "node scripts/audit.mjs",
+    "linkcheck": "node scripts/linkcheck.mjs",
+    "brand": "node scripts/brand/make-assets.mjs",
     "solved": "node scripts/solved-pyq/build.mjs",
     "dev": "astro dev",
     "build": "astro build",

@@ -1,5 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { EXAMS, formulaChaptersFor, chapterFormulas, chapterSlug, chapterById,
          conceptIndex, weightage, subjectById } from "../../../lib/content.mjs";
 import { tex, mathText } from "../../../lib/math.mjs";
@@ -36,10 +37,7 @@ const subj = subjectById(c.subject);
 const desc = `${c.name} formulas for ${e.name}: ${rows.length} formulas with symbol meanings and when each one applies.`;
 ---
 <Base title={`${c.name} formulas — ${e.name}`} description={desc} path={`/${e.slug}/formulas/${chapterSlug(c.id)}`} ogType="article">
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> ›
-    <a class="hover:underline" href={`/${e.slug}/formulas`}>Formulas</a> › {c.name}
-  </nav>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }, { href: `/${e.slug}/formulas`, label: "Formula sheets" }]} current={c.name} />
 
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{c.name}</h1>
   <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">

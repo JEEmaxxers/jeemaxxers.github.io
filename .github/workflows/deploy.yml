@@ -37,6 +37,10 @@ jobs:
       - name: Safety audit (built site)
         run: node scripts/audit.mjs --dist
 
+      # A dead internal link is a broken promise to a reader, so it fails the deploy too.
+      - name: Link check (built site)
+        run: npm run linkcheck
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4

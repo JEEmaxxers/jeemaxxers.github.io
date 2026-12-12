@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { conceptIndex, conceptBody, EXAMS, chapterSlug, chapterFormulas,
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { conceptIndex, conceptBody, EXAMS, chapterSlug, chapterFormulas, hasFormulaPage,
          subjectById, examBySlug } from "../../lib/content.mjs";
 import { markdownToHtml, plainSummary } from "../../lib/math.mjs";
 
@@ -14,7 +15,7 @@ const subj = subjectById(p.subject);
 const exams = EXAMS.filter((e) => p.exams.includes(e.tag));
 // Formula sheets that exist for this chapter, per exam
 const sheets = exams
-  .map((e) => ({ e, n: chapterFormulas(p.subject, p.chapter, e.tag).length }))
+  .map((e) => ({ e, n: hasFormulaPage(e.tag, p.chapter) ? chapterFormulas(p.subject, p.chapter, e.tag).length : 0 }))
   .filter((x) => x.n > 0);
 const related = conceptIndex
   .filter((x) => x.subject === p.subject && x.id !== p.id)
@@ -22,9 +23,7 @@ const related = conceptIndex
 const desc = p.summary ? p.summary.slice(0, 160) : plainSummary(md);
 ---
 <Base title={`${p.title} — concept notes`} description={desc} path={`/concepts/${p.id}`} ogType="article">
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href="/concepts">Concepts</a> › {p.title}
-  </nav>
+  <Breadcrumbs items={[{ href: "/concepts", label: "Concepts" }]} current={p.title} />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{p.title}</h1>
   <p class="mt-2 flex flex-wrap items-center gap-2 text-xs">
     {subj && <span class="rounded-full bg-slate-100 px-2.5 py-1 font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">{subj.name}</span>}
@@ -44,7 +43,7 @@ const desc = p.summary ? p.summary.slice(0, 160) : plainSummary(md);
         {sheets.map((s) => (
           <li>
             <a href={`/${s.e.slug}/formulas/${chapterSlug(p.chapter)}`}
-               class="inline-block rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
+               class="tile inline-block px-3 py-2 text-sm">
               {s.e.name} <span class="text-slate-500 dark:text-slate-500">· {s.n} formulas</span>
             </a>
           </li>

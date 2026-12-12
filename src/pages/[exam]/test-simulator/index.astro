@@ -1,0 +1,183 @@
+---
+/**
+ * The test builder for one exam.
+ *
+ * Rendered from the pool at build time, so the page is honest before a single byte of JavaScript
+ * runs: it knows how many questions exist per subject and per chapter, and which modes the pool can
+ * actually fill. A mode the pool cannot fill faithfully is shown as "coming soon" with the number
+ * that is missing, never as a button that produces a thin paper.
+ */
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import Soon from "../../../components/Soon.astro";
+import { EXAMS, SUBJECTS } from "../../../lib/content.mjs";
+import { examEntry } from "../../../lib/solved.mjs";
+import { EXAM_FORMAT, fullMockReady, SUBJECT_NAME, FORMAT_NAME } from "../../../lib/exam-format.mjs";
+import { catalogue } from "../../test-pool/index.json.js";
+
+export function getStaticPaths() {
+  return EXAMS.filter((e) => examEntry(e.slug)).map((e) => ({ params: { exam: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const fmt = EXAM_FORMAT[e.slug];
+const rows = catalogue().filter((q) => q.e === e.slug);
+const n = (x) => x.toLocaleString("en-IN");
+
+const have = {};
+for (const q of rows) have[`${q.s}:${q.f}`] = (have[`${q.s}:${q.f}`] || 0) + 1;
+const mock = fullMockReady(e.slug, have);
+
+const bySubject = SUBJECTS.map((s) => {
+  const qs = rows.filter((q) => q.s === s.id);
+  const chapters = [...new Map(qs.map((q) => [q.c, { id: q.c, name: q.cn }])).values()]
+    .map((c) => ({ ...c, count: qs.filter((q) => q.c === c.id).length }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  return { ...s, count: qs.length, chapters };
+}).filter((s) => s.count > 0);
+
+const total = rows.length;
+const desc = `Free ${e.name} mock tests and chapter tests, drawn from ${n(total)} solved past questions and marked by the real scheme. No sign-up: everything runs in your browser.`;
+---
+<Base title={`${e.name} free mock test and chapter tests`} description={desc} path={`/${e.slug}/test-simulator`}>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }]} current="Test Simulator" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">{e.name} test simulator</h1>
+  <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
+    Sit a timed paper built from {n(total)} past questions that have been solved here. The clock, the
+    palette and the marking are the exam's own — {fmt.note}
+  </p>
+  <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">
+    Free, no account, and nothing leaves your browser: an attempt is stored on this device only.
+  </p>
+
+  <form id="builder" class="mt-8 grid gap-5 lg:grid-cols-[1fr_18rem]">
+    <div>
+      <fieldset>
+        <legend class="text-sm font-semibold text-slate-900 dark:text-white">1. Pick a test</legend>
+        <div class="mt-3 grid gap-3 sm:grid-cols-2">
+          <label class={`pick items-start p-4 ${mock.ok ? "" : "pointer-events-none opacity-50"}`}>
+            <input type="radio" name="mode" value="full" checked={mock.ok} disabled={!mock.ok} class="mt-1" />
+            <span>
+              <span class="block font-semibold text-slate-900 dark:text-white">Full mock</span>
+              <span class="mt-1 block text-xs leading-5 text-slate-600 dark:text-slate-400">
+                The whole paper: {fmt.sections.reduce((a, s) => a + s.groups.reduce((b, g) => b + g.count, 0), 0)} questions,
+                {" "}{fmt.minutes} minutes, {fmt.totalMarks} marks.
+              </span>
+            </span>
+          </label>
+          <label class="pick items-start p-4">
+            <input type="radio" name="mode" value="subject" checked={!mock.ok} class="mt-1" />
+            <span>
+              <span class="block font-semibold text-slate-900 dark:text-white">Subject test</span>
+              <span class="mt-1 block text-xs leading-5 text-slate-600 dark:text-slate-400">One subject, drawn across its chapters by weightage.</span>
+            </span>
+          </label>
+          <label class="pick items-start p-4">
+            <input type="radio" name="mode" value="chapter" class="mt-1" />
+            <span>
+              <span class="block font-semibold text-slate-900 dark:text-white">Chapter test</span>
+              <span class="mt-1 block text-xs leading-5 text-slate-600 dark:text-slate-400">One chapter, as many questions as you want.</span>
+            </span>
+          </label>
+          <label class="pick items-start p-4">
+            <input type="radio" name="mode" value="custom" class="mt-1" />
+            <span>
+              <span class="block font-semibold text-slate-900 dark:text-white">Custom</span>
+              <span class="mt-1 block text-xs leading-5 text-slate-600 dark:text-slate-400">Any set of chapters, your own count and clock.</span>
+            </span>
+          </label>
+        </div>
+      </fieldset>
+
+      {!mock.ok && (
+        <p class="mt-3 text-sm text-slate-600 dark:text-slate-400">
+          A faithful full mock needs more questions than are published for {e.name} so far — short by
+          {" "}{mock.short.map((s) => `${s.need - s.have} ${FORMAT_NAME[s.key.split(":")[1]]} in ${SUBJECT_NAME[s.key.split(":")[0]]}`).join(", ")}.
+          It unlocks by itself as chapters go live; the other modes work today.
+        </p>
+      )}
+
+      <fieldset id="f-subject" class="mt-7" hidden>
+        <legend class="text-sm font-semibold text-slate-900 dark:text-white">2. Subject</legend>
+        <div class="mt-3 flex flex-wrap gap-2">
+          {bySubject.map((s, i) => (
+            <label class="pick">
+              <input type="radio" name="subject" value={s.id} checked={i === 0} />
+              <span>{s.name} <span class="text-xs text-slate-500 dark:text-slate-400">({n(s.count)})</span></span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset id="f-chapters" class="mt-7" hidden>
+        <legend class="text-sm font-semibold text-slate-900 dark:text-white">2. Chapters</legend>
+        <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">
+          Pick one for a chapter test, or any number for a custom paper. The count beside each is how many
+          solved questions it has.
+        </p>
+        {bySubject.map((s) => (
+          <div class="mt-4">
+            <h3 class="eyebrow">{s.name}</h3>
+            <div class="mt-2 flex flex-wrap gap-2">
+              {s.chapters.map((c) => (
+                <label class="pick">
+                  <input type="checkbox" name="chapter" value={c.id} data-count={c.count} />
+                  <span>{c.name} <span class="text-xs text-slate-500 dark:text-slate-400">({c.count})</span></span>
+                </label>
+              ))}
+            </div>
+          </div>
+        ))}
+      </fieldset>
+    </div>
+
+    <aside class="surface h-max p-4">
+      <h2 class="text-sm font-semibold text-slate-900 dark:text-white">3. Length</h2>
+      <label class="mt-3 block text-sm">
+        <span class="text-slate-600 dark:text-slate-400">Questions</span>
+        <input id="count" type="number" min="5" max="120" value="20"
+               class="mt-1 w-full rounded-md border border-slate-300 px-2.5 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-900" />
+      </label>
+      <label class="mt-3 block text-sm">
+        <span class="text-slate-600 dark:text-slate-400">Minutes</span>
+        <input id="minutes" type="number" min="5" max="240" value="25"
+               class="mt-1 w-full rounded-md border border-slate-300 px-2.5 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-900" />
+      </label>
+      <p id="avail" class="mt-3 text-xs text-slate-500 dark:text-slate-400"></p>
+      <button id="start" type="submit" class="btn btn-primary mt-4 w-full justify-center">Start the test</button>
+      <p class="mt-3 text-xs leading-5 text-slate-500 dark:text-slate-500">
+        The clock starts as soon as the paper is drawn. You can mark questions for review and come back to
+        them, exactly as in the real test.
+      </p>
+    </aside>
+  </form>
+
+  <section class="mt-14 grid gap-4 sm:grid-cols-2">
+    <Soon title="Original question bank"
+          what="Questions written here rather than taken from a past paper, so you can drill a pattern after the real ones run out."
+          links={[{ href: `/${e.slug}/solved-pyq`, label: "Solved past questions" },
+                  { href: `/${e.slug}/pyq-analysis`, label: "Chapter weightage" }]} />
+    <Soon title="Practice from standard reference books"
+          what="Chapter-by-chapter practice sets mapped to the books students already own. Nothing from any book is reproduced here; this will be our own questions, mapped to each book's chapters."
+          links={[{ href: `/${e.slug}/formulas`, label: "Formula sheets" },
+                  { href: "/concepts", label: "Concept pages" }]} />
+  </section>
+
+  <section class="mt-12 max-w-2xl">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">How the paper is drawn</h2>
+    <ul class="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+      <li><strong>By weightage.</strong> Chapters are drawn in the proportion the real papers ask them, so a
+        mock feels like the exam rather than like the question bank.</li>
+      <li><strong>No repeats.</strong> A question appears once in a paper, and questions you have seen in
+        recent attempts are skipped where the pool allows it.</li>
+      <li><strong>Marked properly.</strong> Each question is scored by its own paper's scheme — including
+        partial credit on JEE Advanced multiple-correct questions, and every answer the official key
+        accepts where a key accepts more than one.</li>
+      <li><strong>Private.</strong> Attempts are stored in this browser only. There is no account and no
+        server; clearing your browser data clears them.</li>
+    </ul>
+  </section>
+
+  <script>
+    import "../../../scripts/sim-build.js";
+  </script>
+</Base>

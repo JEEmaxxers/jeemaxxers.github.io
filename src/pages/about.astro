@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { SITE } from "../lib/site.mjs";
 import { EXAMS, pyq, conceptIndex, extractReport } from "../lib/content.mjs";
 import { solvedTotal } from "../lib/solved.mjs";
@@ -7,13 +8,15 @@ const questions = EXAMS.reduce((a, e) => a + pyq[e.slug].questionCount, 0);
 const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
 ---
 <Base title="About" description="What JEE MAXXERS is, how the formula sheets, weightage numbers and solved PYQs were produced, and what is deliberately not published here." path="/about">
-  <h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">About this site</h1>
+  <Breadcrumbs current="About" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">About this site</h1>
   <div class="prose-page mt-6 max-w-3xl">
     <p>
       {SITE.name} is a free, open study reference for <strong>JEE Main</strong>, <strong>JEE Advanced</strong> and
       <strong>MHT-CET</strong>. It holds four things: formula sheets scoped to each exam's syllabus, short concept
-      pages, a chapter-by-chapter analysis of what past papers have actually asked, and a growing set of solved
-      past questions. There is no sign-up, no paywall and no advertising.
+      pages, a chapter-by-chapter analysis of what past papers have actually asked, a growing set of solved
+      past questions, and a test simulator that builds a timed paper out of them. There is no sign-up, no
+      paywall and no advertising, and there is no plan to add any.
     </p>
 
     <h2>How the numbers were produced</h2>
@@ -67,6 +70,16 @@ const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
       block you can open yourself.
     </p>
 
+    <h2>The test simulator</h2>
+    <p>
+      The <a class="text-sky-700 underline dark:text-sky-400" href="/test-simulator">simulator</a> draws a paper
+      from the same solved questions, in the proportion the real papers ask each chapter, and marks it by the
+      exam's own scheme — including partial credit where JEE Advanced allows it. The clock, the palette and the
+      submit confirmation are modelled on the real test interface. It runs entirely in your browser: no account,
+      no server, and your attempts never leave the device. The result is scored chapter by chapter so you can
+      see where the marks went, with a link from each weak chapter to its formula sheet and solved questions.
+    </p>
+
     <h2>What is not published here</h2>
     <p>
       Deliberately: no question papers, no scans, crops or images from any paper, no PDFs, and no reproduction of
@@ -83,7 +96,8 @@ const papers = EXAMS.reduce((a, e) => a + pyq[e.slug].paperCount, 0);
       syllabus and NCERT.
     </p>
     <p>
-      Found an error? <a class="text-sky-700 underline dark:text-sky-400" href={SITE.issues} rel="noopener">Open an issue</a>
+      Found an error? <a class="text-sky-700 underline dark:text-sky-400" href="/contact">Get in touch</a> or
+      <a class="text-sky-700 underline dark:text-sky-400" href={SITE.issues} rel="noopener">open an issue</a>
       — say which page and what is wrong, and it will be fixed. The site is also on
       <a class="text-sky-700 underline dark:text-sky-400" href={SITE.youtube} rel="noopener">YouTube</a>.
     </p>

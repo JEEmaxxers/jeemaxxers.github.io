@@ -1,0 +1,25 @@
+---
+/**
+ * The JEE MAXXERS mark: three rising rounded bars, the tallest one amber.
+ *
+ * The bars are the brand's one idea — the site is built on counting what the papers actually ask,
+ * and the mark is that count rising. Amber is reserved for the tallest bar here and for the "top"
+ * accent elsewhere; it never appears twice on the same screen without reason.
+ *
+ * `wordmark` draws the type beside it. `variant="short"` is the square "JM" lockup for tight places.
+ */
+interface Props { size?: number; wordmark?: boolean; class?: string }
+const { size = 28, wordmark = true, class: cls = "" } = Astro.props;
+---
+<span class={`inline-flex items-center gap-2 ${cls}`}>
+  <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+    <rect x="3"  y="18" width="6" height="11" rx="2.4" fill="#38BDF8" opacity="0.72" />
+    <rect x="13" y="12" width="6" height="17" rx="2.4" fill="#38BDF8" />
+    <rect x="23" y="4"  width="6" height="25" rx="2.4" fill="#FBBF24" />
+  </svg>
+  {wordmark && (
+    <span class="text-[0.95rem] font-black tracking-[0.06em] text-slate-900 dark:text-white">
+      JEE<span class="text-sky-600 dark:text-sky-400">MAXXERS</span>
+    </span>
+  )}
+</span>

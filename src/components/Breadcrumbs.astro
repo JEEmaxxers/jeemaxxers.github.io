@@ -1,0 +1,38 @@
+---
+/**
+ * The trail, and the BreadcrumbList that goes with it.
+ *
+ * One component for both so they can never disagree: the same `items` array renders the visible
+ * links and the JSON-LD Google reads. Pass every step except the current page's own title, which is
+ * rendered as plain text at the end (`current`).
+ *
+ *   <Breadcrumbs items={[{ href: "/jee-main", label: "JEE Main" }]} current="Formula sheets" />
+ */
+import { SITE } from "../lib/site.mjs";
+
+interface Props { items?: { href: string; label: string }[]; current: string }
+const { items = [], current } = Astro.props;
+
+const trail = [{ href: "/", label: "Home" }, ...items];
+const abs = (href: string) => new URL(href.endsWith("/") ? href : href + "/", SITE.url).href;
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    ...trail.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.label, item: abs(t.href) })),
+    { "@type": "ListItem", position: trail.length + 1, name: current },
+  ],
+};
+---
+<nav aria-label="Breadcrumb" class="text-sm text-slate-500 dark:text-slate-400">
+  <ol class="flex flex-wrap items-center gap-x-1.5">
+    {trail.map((t) => (
+      <li class="flex items-center gap-x-1.5">
+        <a class="hover:text-sky-700 hover:underline dark:hover:text-sky-400" href={t.href}>{t.label}</a>
+        <span aria-hidden="true" class="text-slate-400 dark:text-slate-600">›</span>
+      </li>
+    ))}
+    <li class="text-slate-700 dark:text-slate-300" aria-current="page">{current}</li>
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

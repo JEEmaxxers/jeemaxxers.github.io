@@ -3,11 +3,180 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-:root { color-scheme: light; }
-.dark { color-scheme: dark; }
+/* ================================================================================================
+   JEE MAXXERS design tokens.  BRAND.md is the written specification; this block is the implementation.
+
+   The brand palette replaces Tailwind's own slate, sky and amber scales rather than sitting beside
+   them, so that every utility class already written in the pages (text-slate-600, border-slate-200,
+   text-sky-400 ...) renders in brand colour with no page-by-page rewrite, and nothing can drift back
+   to the stock palette by accident.
+   ============================================================================================== */
+@theme {
+  /* Ink: the navy the whole site is built on. 950 is the page, 900 the raised band,
+     800 the card surface in dark mode. */
+  --color-slate-50:  #F6F8FB;
+  --color-slate-100: #EDF1F7;
+  --color-slate-200: #DCE3EC;
+  --color-slate-300: #C2CCD9;
+  --color-slate-400: #90A1B9;
+  --color-slate-500: #6C7F99;
+  --color-slate-600: #4A5A70;
+  --color-slate-700: #2B3A52;
+  --color-slate-800: #1D293D;
+  --color-slate-900: #0B1426;
+  --color-slate-950: #020618;
+
+  /* Sky: the primary. 400 is the dark-mode voice, 700 the light-mode voice (both AA on their
+     own background). */
+  --color-sky-50:  #ECFAFF;
+  --color-sky-100: #D5F2FF;
+  --color-sky-200: #B0E7FF;
+  --color-sky-300: #7DD8FC;
+  --color-sky-400: #38BDF8;
+  --color-sky-500: #0EA5E9;
+  --color-sky-600: #0284C7;
+  --color-sky-700: #0369A1;
+  --color-sky-800: #075985;
+  --color-sky-900: #0C4A6E;
+  --color-sky-950: #082740;
+
+  /* Amber: the highlight, for the one thing on a screen that is "top" — used sparingly. */
+  --color-amber-50:  #FFFBEB;
+  --color-amber-100: #FEF3C7;
+  --color-amber-200: #FDE68A;
+  --color-amber-300: #FCD34D;
+  --color-amber-400: #FBBF24;
+  --color-amber-500: #F59E0B;
+  --color-amber-600: #D97706;
+  --color-amber-700: #B45309;
+  --color-amber-800: #92400E;
+  --color-amber-900: #78350F;
+
+  --font-sans: Inter, "Inter var", ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+}
+
+/* Semantic tokens. Components read these, never raw hex, so the light theme is a token swap. */
+:root {
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --bg-sunken: #F6F8FB;
+  --surface: #FFFFFF;
+  --surface-raised: #F6F8FB;
+  --border: #DCE3EC;
+  --border-strong: #C2CCD9;
+  --text: #0B1426;
+  --text-muted: #4A5A70;
+  --accent: #0369A1;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: #ECFAFF;
+  --highlight: #B45309;
+  --highlight-soft: #FFFBEB;
+  --ring: #0EA5E9;
+  --shadow-card: 0 1px 2px rgb(11 20 38 / 0.06), 0 1px 3px rgb(11 20 38 / 0.04);
+  --shadow-raised: 0 4px 12px rgb(11 20 38 / 0.08), 0 1px 3px rgb(11 20 38 / 0.04);
+  --motion-fast: 140ms;
+  --motion: 220ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+.dark {
+  color-scheme: dark;
+  --bg: #020618;
+  --bg-sunken: #020618;
+  --surface: #0B1426;
+  --surface-raised: #1D293D;
+  --border: #22304A;
+  --border-strong: #2B3A52;
+  --text: #E2E8F0;
+  --text-muted: #90A1B9;
+  --accent: #38BDF8;
+  --accent-contrast: #020618;
+  --accent-soft: #082740;
+  --highlight: #FBBF24;
+  --highlight-soft: #2A1F07;
+  --ring: #38BDF8;
+  --shadow-card: none;
+  --shadow-raised: 0 8px 24px rgb(2 6 24 / 0.6);
+}
 
 html { scroll-behavior: smooth; }
-body { text-rendering: optimizeLegibility; }
+body { text-rendering: optimizeLegibility; font-family: var(--font-sans); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---- components -------------------------------------------------------------------------------
+   Small, named, and used everywhere: a page should be able to be written out of these without
+   inventing one-off colour choices. */
+
+.surface {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+.surface-sunken { background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+
+/* A card that is also a link: the whole tile is the target, and it lifts on hover. */
+.tile {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--motion-fast) var(--ease), box-shadow var(--motion-fast) var(--ease),
+              transform var(--motion-fast) var(--ease);
+}
+.tile:hover { border-color: var(--accent); box-shadow: var(--shadow-raised); transform: translateY(-1px); }
+.tile:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.9rem;
+  font-size: 0.875rem; font-weight: 600;
+  border: 1px solid transparent;
+  transition: background-color var(--motion-fast) var(--ease), border-color var(--motion-fast) var(--ease),
+              color var(--motion-fast) var(--ease);
+}
+.btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.btn-primary { background: var(--accent); color: var(--accent-contrast); }
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-ghost { border-color: var(--border-strong); color: var(--text); background: transparent; }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+/* A number that is the point of its tile. */
+.stat-value { font-size: 1.875rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); line-height: 1.1; }
+.stat-label { font-size: 0.75rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+
+/* The one amber thing on a screen. */
+.mark-top { color: var(--highlight); }
+.badge-top {
+  background: var(--highlight-soft); color: var(--highlight);
+  border: 1px solid color-mix(in srgb, var(--highlight) 35%, transparent);
+  border-radius: 999px; padding: 0.1rem 0.5rem; font-size: 0.6875rem; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+
+/* Nothing here yet, and honest about it. */
+.soon {
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+  color: var(--text-muted);
+}
 
 /* KaTeX: keep long display formulas scrollable instead of overflowing on phones */
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.15rem 0; }
@@ -120,3 +289,34 @@ button.opt:disabled { @apply cursor-default; }
 @media (prefers-reduced-motion: reduce) {
   .opt { transition: none; }
 }
+
+/* ---- Test simulator ----------------------------------------------------------------------------
+   The palette is the exam hall's own vocabulary: answered, marked, seen, not visited. Each state
+   carries a shape as well as a colour (a ring, a dot) so it survives colour-blindness and print. */
+.pal {
+  @apply flex h-9 w-full items-center justify-center rounded-md border text-sm font-semibold
+         transition-colors;
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+  background: var(--surface);
+}
+.pal:hover { border-color: var(--accent); color: var(--accent); }
+.pal:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.pal[aria-current="true"] { box-shadow: 0 0 0 2px var(--ring); }
+.pal[data-state="answered"], .pal-key[data-state="answered"] { @apply border-emerald-500 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300; }
+.pal[data-state="answered-marked"] { @apply border-emerald-500 bg-emerald-500/15 text-emerald-700 ring-2 ring-amber-400 dark:text-emerald-300; }
+.pal[data-state="marked"], .pal-key[data-state="marked"] { @apply border-amber-400 bg-amber-400/15 text-amber-700 dark:text-amber-300; }
+.pal[data-state="seen"], .pal-key[data-state="seen"] { @apply border-slate-400 bg-slate-400/15 text-slate-700 dark:text-slate-200; }
+.pal-key { @apply inline-block h-3.5 w-3.5 shrink-0 rounded border; border-color: var(--border-strong); }
+
+/* The option the reader has picked. It says "chosen", never "right": the verdict only exists after
+   the paper is submitted. */
+.opt-picked { @apply border-sky-500 bg-sky-50 dark:border-sky-400 dark:bg-sky-950/40; }
+
+/* A chapter checkbox in the test builder. */
+.pick {
+  @apply flex items-center gap-2 rounded-md border px-2.5 py-1.5 text-sm transition-colors;
+  border-color: var(--border);
+}
+.pick:hover { border-color: var(--accent); }
+.pick:has(input:checked) { @apply border-sky-500 bg-sky-50 font-medium dark:border-sky-400 dark:bg-sky-950/40; }

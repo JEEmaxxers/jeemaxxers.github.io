@@ -36,12 +36,26 @@ const allFiles = [...repoFiles, ...distFiles];
 
 /* ---------- 1. file types ------------------------------------------------------------------- */
 // Images are allowed only from this list. Charts are inline SVG inside HTML, so no chart files exist.
-const IMAGE_ALLOWLIST = new Set(["public/favicon.svg", "dist/favicon.svg"]);
+/* The brand assets are the only images on the site, and each one must be byte-for-byte what
+ * scripts/brand/make-assets.mjs draws. public/brand-assets.sha256 records those hashes, so an image
+ * cannot be swapped in under an allowed name — a crop from the private platform saved as og.png
+ * fails the hash, not just the name. */
+const BRAND_HASHES = new Map(
+  (existsSync("public/brand-assets.sha256") ? readFileSync("public/brand-assets.sha256", "utf8") : "")
+    .split("\n").filter(Boolean)
+    .map((line) => { const [h, f] = line.trim().split(/\s+/); return [f, h]; }));
+const IMAGE_ALLOWLIST = new Set([...BRAND_HASHES.keys()].flatMap((f) => [`public/${f}`, `dist/${f}`]));
 const IMAGE_EXT = new Set([".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".tif", ".tiff", ".svg", ".ico", ".avif"]);
 for (const p of allFiles) {
   const r = rel(p), ext = extname(p).toLowerCase();
   if (ext === ".pdf") fail(r, "pdf file", "PDFs are never published");
   if (IMAGE_EXT.has(ext) && !IMAGE_ALLOWLIST.has(r)) fail(r, "image file", `${ext} outside the image allowlist`);
+  else if (IMAGE_EXT.has(ext)) {
+    const want = BRAND_HASHES.get(r.replace(/^(public|dist)\//, ""));
+    const got = createHash("sha256").update(readFileSync(p)).digest("hex");
+    if (want && want !== got)
+      fail(r, "image file", "does not match the brand asset of that name — re-run scripts/brand/make-assets.mjs");
+  }
 }
 
 /* ---------- 2 + 3. forbidden strings -------------------------------------------------------- */
@@ -68,7 +82,13 @@ const PATTERNS = [
   { rule: "absolute unix home path", re: /\/(?:home|Users)\/[A-Za-z0-9._-]+\//},
 ];
 const EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
-const EMAIL_OK = new Set(["364752399+JEEmaxxers@users.noreply.github.com"]);
+/* The only two addresses allowed anywhere on the site or in the repo: the account's noreply commit
+ * address, and the project's own public contact address. Every other address — above all the
+ * author's personal one — is a leak and fails the audit. */
+const EMAIL_OK = new Set([
+  "364752399+JEEmaxxers@users.noreply.github.com",
+  "jeemaxxers@gmail.com",
+]);
 
 const TEXT_EXT = new Set([".html", ".xml", ".txt", ".css", ".js", ".mjs", ".cjs", ".json", ".md", ".astro", ".yml", ".yaml", ".ts"]);
 // Files that are allowed to mention the private structure because that is their job.
@@ -415,6 +435,33 @@ for (const p of answerPages) {
   }
 }
 if (answerPages.length) console.log(`solved-pyq pages: ${cardsChecked} question card(s) checked for answer leakage`);
+
+/* ---------- 7. Test simulator: an empty room ---------------------------------------------------
+   The simulator draws its paper in the browser, so the page that is served must contain no question
+   and no answer at all — not the text, not an option, not a correct index, not a verdict mark. If
+   any of that is ever rendered at build time, a reader could read the answers out of the HTML
+   before the clock starts. The pool JSON is a different matter: it has to carry answers for the
+   marking to work offline, and it is not the visible UI. */
+const simPages = distFiles.filter((p) => /[\\/]test-simulator[\\/]/.test(p) && p.endsWith(".html"));
+let simChecked = 0;
+for (const p of simPages) {
+  const r = rel(p);
+  const html = readFileSync(p, "utf8");
+  simChecked++;
+  const forbidden = [
+    [/data-correct=/, "ships a data-correct attribute"],
+    [/data-accepted=/, "ships an accepted-answer list"],
+    [/data-mark="[a-z]/, "ships a pre-marked option"],
+    [/class="opt-picked"/, "ships an option already chosen"],
+    [/<ol[^>]*class="[^"]*q-opts/, "ships rendered options"],
+  ];
+  for (const [re, why] of forbidden)
+    if (re.test(html)) fail(r, "simulator leaks an answer", `${r} ${why}`);
+  // The runner must also keep itself out of the index: a half-finished paper is not a page.
+  if (/[\\/]run[\\/]/.test(p) && !/name="robots" content="noindex/.test(html))
+    fail(r, "simulator indexed", `${r} is a test runner without noindex`);
+}
+if (simPages.length) console.log(`test simulator: ${simChecked} page(s) checked — no question or answer is rendered at build time`);
 
 /* ---------- report --------------------------------------------------------------------------- */
 console.log(`audit: ${allFiles.length} files (${repoFiles.length} repo, ${distFiles.length} dist)`);

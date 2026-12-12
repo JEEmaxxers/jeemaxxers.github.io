@@ -1,0 +1,99 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { SITE } from "../lib/site.mjs";
+const updated = "12 December 2026";
+---
+<Base title="Privacy" description="What JEE MAXXERS stores (almost nothing), what stays in your own browser, and how to clear it. No accounts, no cookies, no tracking across sites." path="/privacy">
+  <Breadcrumbs current="Privacy" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Privacy</h1>
+  <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated {updated}.</p>
+
+  <div class="surface mt-5 max-w-3xl p-4 text-sm leading-6 text-slate-600 dark:text-slate-400">
+    <strong class="text-slate-800 dark:text-slate-200">Template under review.</strong> This page is written to
+    describe exactly what the site does today, and it is accurate as far as the site's own code goes. It has not
+    been reviewed by a lawyer.
+  </div>
+
+  <div class="prose-page mt-6 max-w-3xl">
+    <h2>The short version</h2>
+    <p>
+      There is no account to create, no form to fill in and no cookie set by this site. Nothing you do here is
+      sent to a server we run, because there is no server we run: the site is a set of static files, and
+      everything interactive — attempting a question, sitting a test, switching the theme — happens inside your
+      own browser.
+    </p>
+
+    <h2>What is stored, and where</h2>
+    <p>
+      Three things are kept in your browser's <strong>localStorage</strong>, on your device only. They are never
+      transmitted anywhere, and we cannot read them.
+    </p>
+    <ul>
+      <li><strong>Your attempts at questions</strong> (<code>jeemaxxers.attempts.v1</code>) — which option you
+        picked on a solved-PYQ card, so the page can show it again when you come back.</li>
+      <li><strong>Your test results and recent questions</strong> (<code>jeemaxxers.tests.v1</code>,
+        <code>jeemaxxers.seen.v1</code>) — the score of each test you have taken on this device, and the ids of
+        questions you have seen recently so the simulator can avoid repeating them.</li>
+      <li><strong>Your theme</strong> (<code>theme</code>) — whether you chose light or dark.</li>
+    </ul>
+
+    <h2>How to clear it</h2>
+    <p>
+      Every solved-PYQ page carries a <strong>"Clear my attempts on this page"</strong> link, and you can wipe
+      everything this site has stored at any time from here:
+    </p>
+    <p>
+      <button id="wipe" type="button" class="btn btn-ghost">Clear everything JEE MAXXERS stored in this browser</button>
+      <span id="wiped" class="ml-2 text-sm font-medium text-emerald-700 dark:text-emerald-400" hidden>Cleared.</span>
+    </p>
+    <p>
+      Clearing your browser's site data for this domain does the same thing, and uninstalling nothing is
+      required: there is nothing installed.
+    </p>
+
+    <h2>Analytics</h2>
+    <p>
+      The site currently runs <strong>no analytics at all</strong>. We intend to add Cloudflare Web Analytics,
+      which is cookie-free, collects no personal data and does not track visitors across sites; it reports only
+      aggregate page views and performance. This page will be updated on the day it is switched on.
+    </p>
+
+    <h2>Hosting and logs</h2>
+    <p>
+      The site is served by GitHub Pages. Like any web host, GitHub receives the requests your browser makes —
+      including your IP address and user agent — and handles them under
+      <a class="text-sky-700 underline dark:text-sky-400" rel="noopener" href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's own privacy statement</a>.
+      We have no access to those logs.
+    </p>
+
+    <h2>Third parties</h2>
+    <p>
+      No advertising, no trackers, no embedded social widgets, no fonts fetched from another domain. Links to
+      YouTube and GitHub are ordinary links: they only involve those companies if you click them.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The site is aimed at students preparing for entrance exams and collects no personal information from
+      anyone, of any age.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this page: <a class="text-sky-700 underline dark:text-sky-400" href="/contact">contact us</a>.
+      Corrections to the site itself are best filed as
+      <a class="text-sky-700 underline dark:text-sky-400" href={SITE.issues} rel="noopener">an issue</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    document.getElementById("wipe")?.addEventListener("click", () => {
+      try {
+        for (const k of Object.keys(localStorage))
+          if (k === "theme" || k.startsWith("jeemaxxers.")) localStorage.removeItem(k);
+      } catch { /* private mode */ }
+      document.getElementById("wiped").hidden = false;
+    });
+  </script>
+</Base>

@@ -1,6 +1,7 @@
 ---
 import Base from "../../../../../layouts/Base.astro";
-import { EXAMS, chapterFormulas, conceptIndex } from "../../../../../lib/content.mjs";
+import Breadcrumbs from "../../../../../components/Breadcrumbs.astro";
+import { EXAMS, chapterFormulas, hasFormulaPage, conceptIndex } from "../../../../../lib/content.mjs";
 import { examEntry } from "../../../../../lib/solved.mjs";
 import { LABELS } from "../../../../../lib/site.mjs";
 
@@ -17,17 +18,13 @@ export function getStaticPaths() {
   return out;
 }
 const { e, s, u, c } = Astro.props;
-const formulaCount = chapterFormulas(s.id, c.id, e.tag).length;
+const formulaCount = hasFormulaPage(e.tag, c.id) ? chapterFormulas(s.id, c.id, e.tag).length : 0;
 const concept = conceptIndex.find((p) => p.chapter === c.id);
 const desc = `${c.count} solved ${e.name} ${c.name} questions, grouped into subtopics and problem patterns, each typed in full with our own step-by-step solution.`;
 ---
 <Base title={`${c.name} — ${e.name} solved PYQs`} description={desc}
       path={`/${e.slug}/solved-pyq/${s.slug}/${c.slug}`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> ›
-    <a class="hover:underline" href={`/${e.slug}/solved-pyq`}>Solved PYQs</a> ›
-    <a class="hover:underline" href={`/${e.slug}/solved-pyq/${s.slug}`}>{s.name}</a> › {c.name}
-  </nav>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }, { href: `/${e.slug}/solved-pyq`, label: "Solved PYQs" }, { href: `/${e.slug}/solved-pyq/${s.slug}`, label: s.name }]} current={c.name} />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{c.name}</h1>
   <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">{e.name} · {s.name} · {u.name} · {c.count} solved questions</p>
   <p class="mt-2 text-sm text-amber-700 dark:text-amber-400">{LABELS.pyq}</p>
@@ -36,7 +33,7 @@ const desc = `${c.count} solved ${e.name} ${c.name} questions, grouped into subt
     {c.subtopics.map((st) => (
       <li>
         <a href={`/${e.slug}/solved-pyq/${s.slug}/${c.slug}/${st.slug}`}
-           class="block rounded-lg border border-slate-200 px-4 py-3 hover:border-sky-400 hover:bg-sky-50/50 dark:border-slate-800 dark:hover:border-sky-500 dark:hover:bg-sky-950/20">
+           class="tile px-4 py-3">
           <div class="flex items-baseline justify-between gap-3">
             <span class="font-medium text-slate-800 dark:text-slate-200">{st.name}</span>
             <span class="shrink-0 text-xs text-slate-500 dark:text-slate-500">{st.count} question{st.count === 1 ? "" : "s"}</span>

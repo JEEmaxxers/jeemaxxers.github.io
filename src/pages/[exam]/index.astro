@@ -1,5 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import Soon from "../../components/Soon.astro";
 import { EXAMS, pyq, formulaChaptersFor, conceptsFor, weightage, SUBJECTS } from "../../lib/content.mjs";
 import { barChart } from "../../lib/charts.mjs";
 import { examEntry } from "../../lib/solved.mjs";
@@ -10,6 +12,7 @@ export function getStaticPaths() {
 }
 const { e } = Astro.props;
 const data = pyq[e.slug];
+const n = (x) => x.toLocaleString("en-IN");
 const fchapters = formulaChaptersFor(e.tag).reduce((a, s) => a + s.units.reduce((b, u) => b + u.chapters.length, 0), 0);
 const cpages = conceptsFor(e.tag).reduce((a, g) => a + g.pages.length, 0);
 const solved = examEntry(e.slug);
@@ -19,40 +22,55 @@ const chart = barChart(
   top.map((r) => ({ name: r.name.length > 34 ? r.name.slice(0, 33) + "…" : r.name, value: r.share, label: `${r.n}` })),
   { title: `${e.name}: chapters with the most questions`, unit: "count shown" });
 const years = data.years.length ? `${Math.min(...data.years)}–${Math.max(...data.years)}` : "";
-const desc = `${e.name} study hub: exam-scoped formula sheets, concept pages and chapter weightage from ${data.questionCount} past questions across ${data.paperCount} papers (${years}).`;
+
+const zones = [
+  { href: `/${e.slug}/solved-pyq`, name: "Solved PYQs", live: !!solved,
+    blurb: solved
+      ? `${n(solved.count)} questions typed out in full and solved step by step, grouped by the problem pattern they belong to.`
+      : "", },
+  { href: `/${e.slug}/test-simulator`, name: "Test Simulator", live: !!solved,
+    blurb: "Sit a timed paper drawn from the solved questions, marked by this exam's own scheme and scored chapter by chapter." },
+  { href: `/${e.slug}/formulas`, name: "Formula sheets", live: true,
+    blurb: `${fchapters} chapters, scoped to the ${e.name} syllabus, each formula with its symbols and when it applies.` },
+  { href: `/${e.slug}/pyq-analysis`, name: "Chapter weightage", live: true,
+    blurb: `${n(data.questionCount)} questions across ${data.paperCount} papers, ${years}, counted chapter by chapter.` },
+  { href: `/${e.slug}/concepts`, name: "Concept pages", live: cpages > 0,
+    blurb: `${cpages} short pages on the ideas that repeat, with diagrams drawn by hand.` },
+];
+
+const desc = `${e.name} preparation, free: past questions solved step by step, chapter-wise weightage from ${n(data.questionCount)} questions across ${data.paperCount} papers (${years}), formula sheets and timed mock tests.`;
 ---
-<Base title={`${e.name} — formulas, concepts and chapter weightage`} description={desc} path={`/${e.slug}`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400"><a class="hover:underline" href="/">Home</a> › {e.name}</nav>
-  <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.long}</h1>
+<Base title={`${e.name} — solved PYQs, weightage, formulas and free mock tests`} description={desc} path={`/${e.slug}`}>
+  <Breadcrumbs current={e.name} />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">{e.long}</h1>
   <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">{e.blurb}</p>
 
-  <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-    <a href={`/${e.slug}/formulas`} class="group rounded-xl border border-slate-200 p-5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
-      <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">Formula sheets</h2>
-      <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{fchapters} chapters, scoped to the {e.name} syllabus.</p>
-    </a>
-    <a href={`/${e.slug}/concepts`} class="group rounded-xl border border-slate-200 p-5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
-      <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">Concept pages</h2>
-      <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{cpages} short pages on the ideas that repeat.</p>
-    </a>
-    <a href={`/${e.slug}/pyq-analysis`} class="group rounded-xl border border-slate-200 p-5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
-      <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">PYQ weightage</h2>
-      <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{data.questionCount.toLocaleString("en-IN")} questions, {data.paperCount} papers, {years}.</p>
-    </a>
-    {solved && (
-      <a href={`/${e.slug}/solved-pyq`} class="group rounded-xl border border-slate-200 p-5 hover:border-sky-400 dark:border-slate-800 dark:hover:border-sky-500">
-        <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">Solved PYQs</h2>
-        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
-          {solved.count.toLocaleString("en-IN")} questions typed out and solved, grouped by problem pattern.
-        </p>
+  <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {zones.filter((z) => z.live).map((z) => (
+      <a href={z.href} class="tile group p-5">
+        <h2 class="font-semibold text-slate-900 group-hover:text-sky-700 dark:text-white dark:group-hover:text-sky-400">{z.name}</h2>
+        <p class="mt-1.5 text-sm leading-6 text-slate-600 dark:text-slate-400">{z.blurb}</p>
       </a>
-    )}
+    ))}
   </div>
+
+  {!solved && (
+    <div class="mt-5">
+      <Soon title={`Solved ${e.name} PYQs and the test simulator`}
+            what={`Questions are being typed out and solved one chapter at a time, and the simulator draws its papers from that pool. ${e.name} is not in the pool yet — everything else below already covers this exam in full.`}
+            links={[
+              { href: `/${e.slug}/pyq-analysis`, label: "Chapter weightage" },
+              { href: `/${e.slug}/formulas`, label: "Formula sheets" },
+              { href: `/${e.slug}/concepts`, label: "Concept pages" },
+              { href: "/solved-pyq", label: "Solved PYQs for other exams" },
+            ]} />
+    </div>
+  )}
 
   <section class="mt-12">
     <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Where the questions come from</h2>
     <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Questions per chapter, {years}. {LABELS.pyq}</p>
-    <div class="mt-4 rounded-xl border border-slate-200 p-4 dark:border-slate-800" set:html={chart} />
+    <div class="surface mt-4 p-4" set:html={chart} />
     <a class="mt-3 inline-block text-sm font-medium text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}/pyq-analysis`}>
       Full chapter-by-chapter analysis →
     </a>
@@ -62,7 +80,7 @@ const desc = `${e.name} study hub: exam-scoped formula sheets, concept pages and
     <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">By subject</h2>
     <div class="mt-4 grid gap-3 sm:grid-cols-3">
       {SUBJECTS.map((s) => (
-        <div class="rounded-lg border border-slate-200 p-4 dark:border-slate-800">
+        <div class="surface p-4">
           <h3 class="font-semibold text-slate-900 dark:text-white">{s.name}</h3>
           <ul class="mt-2 space-y-1 text-sm">
             <li><a class="text-sky-700 hover:underline dark:text-sky-400" href={`/${e.slug}/formulas#${s.id}`}>Formulas</a></li>

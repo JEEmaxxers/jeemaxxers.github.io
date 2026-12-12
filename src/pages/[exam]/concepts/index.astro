@@ -1,5 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { EXAMS, conceptsFor } from "../../../lib/content.mjs";
 
 export function getStaticPaths() {
@@ -11,9 +12,7 @@ const total = groups.reduce((a, g) => a + g.pages.length, 0);
 const desc = `${total} short concept pages for ${e.name} across Physics, Chemistry and Mathematics — the core idea, the diagram and the traps, one chapter at a time.`;
 ---
 <Base title={`${e.name} concept pages`} description={desc} path={`/${e.slug}/concepts`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> › Concepts
-  </nav>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }]} current="Concepts" />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.name} concept pages</h1>
   <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
     {total} pages for {e.name}. Each one takes a single chapter and sets out the idea it rests on, a diagram
@@ -27,7 +26,7 @@ const desc = `${total} short concept pages for ${e.name} across Physics, Chemist
         {g.pages.map((p) => (
           <li>
             <a href={`/concepts/${p.id}`}
-               class="block h-full rounded-lg border border-slate-200 p-4 hover:border-sky-400 hover:bg-sky-50/40 dark:border-slate-800 dark:hover:border-sky-500 dark:hover:bg-sky-950/20">
+               class="tile h-full p-4">
               <h3 class="font-medium text-slate-900 dark:text-slate-100">{p.title}</h3>
               <p class="mt-1 line-clamp-3 text-sm leading-6 text-slate-600 dark:text-slate-400">{p.summary}</p>
             </a>

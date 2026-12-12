@@ -1,0 +1,54 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { SITE } from "../lib/site.mjs";
+---
+<Base title="Copyright and takedown" description="What JEE MAXXERS publishes, what it never publishes, and how to raise a copyright concern — content is removed promptly while a concern is looked at." path="/copyright">
+  <Breadcrumbs current="Copyright" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Copyright and takedown</h1>
+
+  <div class="prose-page mt-6 max-w-3xl">
+    <h2>What is ours</h2>
+    <p>
+      The formula sheets, the concept pages, the chapter weightage tabulations, every solution, every diagram
+      and all the site's code and design are written, drawn and built for {SITE.name}. None of it is copied from
+      a textbook, a coaching handout, another website or anyone else's solutions.
+    </p>
+
+    <h2>What is not ours</h2>
+    <p>
+      Past examination questions belong to the bodies that set them. They are reproduced here as
+      <strong>retyped text</strong>, question by question, with the exam, year, session and question number
+      shown on every card, for the purpose of study, comment and teaching. Figures are redrawn from scratch
+      rather than copied.
+    </p>
+    <p>
+      We deliberately do not publish, at any size: scans, crops, photographs or PDFs of any paper; official
+      answer-key files; or anyone else's worked solutions. Exam names and body names are used only to identify
+      which exam a page is about, and imply no affiliation or endorsement.
+    </p>
+
+    <h2>If you hold rights in something here</h2>
+    <p>
+      Write to <a class="text-sky-700 underline dark:text-sky-400" href="mailto:jeemaxxers@gmail.com">jeemaxxers@gmail.com</a>
+      with:
+    </p>
+    <ul>
+      <li>the URL of the page, and which part of it concerns you;</li>
+      <li>what the material is and what right you hold in it;</li>
+      <li>how to reach you.</li>
+    </ul>
+    <p>
+      <strong>The material comes down promptly while the concern is looked at</strong> — removal first,
+      discussion after. If it turns out the material was ours all along, or clearly falls within fair dealing
+      for study and comment, we will say so and explain why before restoring it.
+    </p>
+
+    <h2>Using our material</h2>
+    <p>
+      Quote it, link to it, use it in your own teaching: please credit {SITE.name} and link back. Republishing
+      whole pages as your own, or selling them, is not allowed — see
+      <a class="text-sky-700 underline dark:text-sky-400" href="/terms">the terms</a>.
+    </p>
+  </div>
+</Base>

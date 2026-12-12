@@ -1,0 +1,46 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { SITE } from "../lib/site.mjs";
+---
+<Base title="Contact" description="How to reach JEE MAXXERS: report an error on a page, ask a question, or raise a copyright concern." path="/contact">
+  <Breadcrumbs current="Contact" />
+  <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Contact</h1>
+  <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
+    One person runs this site, so the fastest way to get something fixed is to say exactly which page and what
+    is wrong. Corrections to a formula, a solution or a chapter tag are welcome and usually go up the same day.
+  </p>
+
+  <div class="mt-7 grid gap-4 sm:grid-cols-3">
+    <div class="surface p-5">
+      <h2 class="font-semibold text-slate-900 dark:text-white">Email</h2>
+      <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+        <a class="text-sky-700 hover:underline dark:text-sky-400" href="mailto:jeemaxxers@gmail.com">jeemaxxers@gmail.com</a>
+      </p>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-500">For anything, including copyright concerns.</p>
+    </div>
+    <div class="surface p-5">
+      <h2 class="font-semibold text-slate-900 dark:text-white">Report an error</h2>
+      <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+        <a class="text-sky-700 hover:underline dark:text-sky-400" href={SITE.issues} rel="noopener">Open an issue</a>
+      </p>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-500">Best for a wrong answer, a typo or a broken page — paste the URL.</p>
+    </div>
+    <div class="surface p-5">
+      <h2 class="font-semibold text-slate-900 dark:text-white">YouTube</h2>
+      <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+        <a class="text-sky-700 hover:underline dark:text-sky-400" href={SITE.youtube} rel="noopener">@JEEmaxxers</a>
+      </p>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-500">Walk-throughs of the questions and the weightage data.</p>
+    </div>
+  </div>
+
+  <section class="mt-12 max-w-2xl">
+    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">What helps</h2>
+    <ul class="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+      <li>The page URL, and the question id if it is a solved question (every card shows one in its link).</li>
+      <li>What you expected and what the page says.</li>
+      <li>For a disputed answer: your working, briefly. Several corrections have come in this way already.</li>
+    </ul>
+  </section>
+</Base>

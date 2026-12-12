@@ -1,5 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { EXAMS } from "../../../lib/content.mjs";
 import { examEntry } from "../../../lib/solved.mjs";
 import { LABELS } from "../../../lib/site.mjs";
@@ -14,9 +15,7 @@ const years = entry.years.length === 1 ? entry.years[0] : `${entry.years[entry.y
 const desc = `${entry.count} solved ${e.name} past questions from ${years}, typed out in full with our own step-by-step solutions, grouped by chapter and by problem pattern.`;
 ---
 <Base title={`${e.name} solved PYQs — by chapter and pattern`} description={desc} path={`/${e.slug}/solved-pyq`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${e.slug}`}>{e.name}</a> › Solved PYQs
-  </nav>
+  <Breadcrumbs items={[{ href: `/${e.slug}`, label: e.name }]} current="Solved PYQs" />
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{e.name} solved PYQs</h1>
   <p class="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
     {entry.count} past questions from {years}, retyped in full and solved in our own words. Inside each
@@ -40,7 +39,7 @@ const desc = `${entry.count} solved ${e.name} past questions from ${years}, type
             {u.chapters.map((c) => (
               <li>
                 <a href={`/${e.slug}/solved-pyq/${s.slug}/${c.slug}`}
-                   class="flex items-baseline justify-between gap-3 rounded-lg border border-slate-200 px-3 py-2 text-sm hover:border-sky-400 hover:bg-sky-50/50 dark:border-slate-800 dark:hover:border-sky-500 dark:hover:bg-sky-950/20">
+                   class="tile flex items-baseline justify-between gap-3 px-3 py-2 text-sm">
                   <span class="font-medium text-slate-800 dark:text-slate-200">{c.name}</span>
                   <span class="shrink-0 text-xs text-slate-500 dark:text-slate-500">{c.count}</span>
                 </a>

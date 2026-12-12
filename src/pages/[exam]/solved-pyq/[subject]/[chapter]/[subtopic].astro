@@ -1,6 +1,7 @@
 ---
 import Base from "../../../../../layouts/Base.astro";
-import { EXAMS, chapterFormulas, conceptIndex, examBySlug } from "../../../../../lib/content.mjs";
+import Breadcrumbs from "../../../../../components/Breadcrumbs.astro";
+import { EXAMS, chapterFormulas, hasFormulaPage, conceptIndex, examBySlug } from "../../../../../lib/content.mjs";
 import { SUBTOPICS, orderedSubtopics, FORMAT_LABEL, FORMAT_ORDER, groupsByFormat } from "../../../../../lib/solved.mjs";
 import { markdownToHtml } from "../../../../../lib/math.mjs";
 import QuestionCard from "../../../../../components/QuestionCard.astro";
@@ -27,7 +28,7 @@ const sections = d.patterns.map((p) => {
 });
 
 const years = d.years;
-const formulaCount = chapterFormulas(d.subject, d.chapter, e.tag).length;
+const formulaCount = hasFormulaPage(e.tag, d.chapter) ? chapterFormulas(d.subject, d.chapter, e.tag).length : 0;
 const concept = conceptIndex.find((p) => p.chapter === d.chapter);
 
 const order = orderedSubtopics(d.exam);
@@ -42,13 +43,12 @@ const desc = `${d.count} ${e.name} past question${d.count === 1 ? "" : "s"} on $
 ---
 <Base title={title} description={desc}
       path={`/${d.exam}/solved-pyq/${d.subjectSlug}/${d.chapterSlug}/${d.subtopicSlug}`}>
-  <nav class="text-sm text-slate-500 dark:text-slate-400">
-    <a class="hover:underline" href="/">Home</a> › <a class="hover:underline" href={`/${d.exam}`}>{e.name}</a> ›
-    <a class="hover:underline" href={`/${d.exam}/solved-pyq`}>Solved PYQs</a> ›
-    <a class="hover:underline" href={`/${d.exam}/solved-pyq/${d.subjectSlug}`}>{d.subjectName}</a> ›
-    <a class="hover:underline" href={`/${d.exam}/solved-pyq/${d.subjectSlug}/${d.chapterSlug}`}>{d.chapterName}</a> ›
-    {d.subtopicName}
-  </nav>
+  <Breadcrumbs items={[
+    { href: `/${d.exam}`, label: e.name },
+    { href: `/${d.exam}/solved-pyq`, label: "Solved PYQs" },
+    { href: `/${d.exam}/solved-pyq/${d.subjectSlug}`, label: d.subjectName },
+    { href: `/${d.exam}/solved-pyq/${d.subjectSlug}/${d.chapterSlug}`, label: d.chapterName },
+  ]} current={d.subtopicName} />
 
   <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{d.subtopicName}</h1>
   <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">

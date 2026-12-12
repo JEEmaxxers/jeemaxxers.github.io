@@ -81,6 +81,17 @@ export function formulaChaptersFor(examTag) {
   return bySubject;
 }
 
+/* Which chapters actually have a formula page built for them. The page exists only where the
+ * chapter is in that exam's syllabus scope AND has at least one formula scoped to it, so every link
+ * to a formula sheet has to ask this rather than "does this chapter have formulas", which is a
+ * different question and used to produce dead links. */
+const FORMULA_PAGES = new Set();
+for (const e of EXAMS)
+  for (const s of formulaChaptersFor(e.tag))
+    for (const u of s.units)
+      for (const c of u.chapters) FORMULA_PAGES.add(`${e.tag}|${c.id}`);
+export const hasFormulaPage = (examTag, chapterId) => FORMULA_PAGES.has(`${examTag}|${chapterId}`);
+
 /** Concepts available for an exam, grouped by subject. */
 export function conceptsFor(examTag) {
   const groups = SUBJECTS.map((s) => ({
