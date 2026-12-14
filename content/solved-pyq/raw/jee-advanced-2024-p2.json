@@ -220,9 +220,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "region-from-inequalities",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -234,19 +234,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $S=\\left\\{(x,y)\\in\\mathbb{R}\\times\\mathbb{R}:\\ x\\ge0,\\ y\\ge0,\\ y^{2}\\le4x,\\ y^{2}\\le12-2x\\ \\text{and}\\ 3y+\\sqrt{8}\\,x\\le5\\sqrt{8}\\right\\}$. If the area of the region $S$ is $\\alpha\\sqrt2$, then $\\alpha$ is equal to",
+   "options": [
+    "$\\dfrac{17}{2}$",
+    "$\\dfrac{17}{3}$",
+    "$\\dfrac{17}{4}$",
+    "$\\dfrac{17}{5}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{17}{3}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the three corners first.**\n\nThe two parabolas meet where $4x=12-2x$, so $x=2$ and $y^{2}=8$, giving $(2,2\\sqrt2)$ in the first quadrant.\n\nTest that point in the line $3y+2\\sqrt2\\,x=10\\sqrt2$ (the given line, since $\\sqrt8=2\\sqrt2$):\n\n$$3\\left(2\\sqrt2\\right)+2\\sqrt2(2)=6\\sqrt2+4\\sqrt2=10\\sqrt2 .$$\n\nThe line passes exactly through the meeting point of the parabolas — that is the gift in this question.\n\n**Integrate along $y$, not $x$.**\n\nBoth parabolas and the line are single-valued in $y$, so for a fixed $y$ the strip runs from the left boundary $x=\\frac{y^{2}}{4}$ (from $y^{2}\\le4x$) to the right boundary, which is the smaller of $x=\\frac{12-y^{2}}{2}$ and the line $x=5-\\frac{3y}{2\\sqrt2}$. At $y=0$ these are $6$ and $5$, and at $y=2\\sqrt2$ both are $2$: the line is the binding one throughout.\n\nThe strips exist from $y=0$ up to $y=2\\sqrt2$, where the left and right boundaries meet.\n\n**One integral.**\n\n$$\\text{Area}=\\int_{0}^{2\\sqrt2}\\left(5-\\frac{3y}{2\\sqrt2}-\\frac{y^{2}}{4}\\right)dy=\\left[5y-\\frac{3y^{2}}{4\\sqrt2}-\\frac{y^{3}}{12}\\right]_{0}^{2\\sqrt2}.$$\n\nWith $(2\\sqrt2)^{2}=8$ and $(2\\sqrt2)^{3}=16\\sqrt2$:\n\n$$=10\\sqrt2-\\frac{24}{4\\sqrt2}-\\frac{16\\sqrt2}{12}=10\\sqrt2-3\\sqrt2-\\frac{4\\sqrt2}{3}=\\frac{17\\sqrt2}{3}.$$\n\nSo $\\alpha=\\dfrac{17}{3}$.\n\n$$\\boxed{\\text{(B)}}$$\n\n*The trap:* integrating in $x$. That forces the region into two or three pieces, each with a square root in it, for the same answer.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q03",
@@ -717,9 +722,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "zeros-of-the-accumulated-area",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -731,7 +736,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let the function $f:[1,\\infty)\\to\\mathbb{R}$ be defined by\n\n$$f(t)=\\begin{cases}(-1)^{n+1}\\,2, & t=2n-1,\\ n\\in\\mathbb{N},\\\\[2mm] \\dfrac{(2n+1-t)}{2}f(2n-1)+\\dfrac{(t-(2n-1))}{2}f(2n+1), & 2n-1<t<2n+1,\\ n\\in\\mathbb{N}.\\end{cases}$$\n\nDefine $g(x)=\\displaystyle\\int_{1}^{x}f(t)\\,dt$, $x\\in(1,\\infty)$. Let $\\alpha$ denote the number of solutions of the equation $g(x)=0$ in the interval $(1,8]$ and $\\beta=\\lim_{x\\to1^{+}}\\dfrac{g(x)}{x-1}$. Then the value of $\\alpha+\\beta$ is equal to __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -740,10 +745,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read the definition as a picture.**\n\nThe second line is linear interpolation: between consecutive odd integers $f$ is the straight line joining the two values there. And the values there alternate:\n\n$$f(1)=2,\\quad f(3)=-2,\\quad f(5)=2,\\quad f(7)=-2,\\quad f(9)=2 .$$\n\nSo the graph is a zig-zag of straight segments running between $+2$ and $-2$, crossing the axis at $2,4,6,8$.\n\n**$\\beta$ is immediate.**\n\n$g(1)=0$, so $\\displaystyle\\lim_{x\\to1^{+}}\\frac{g(x)-g(1)}{x-1}=g'(1)=f(1)=2$ by the fundamental theorem. Hence $\\beta=2$.\n\n**Accumulate the signed area for $\\alpha$.**\n\nOn $[1,3]$ the segment is $f(t)=4-2t$, so\n\n$$g(x)=\\int_{1}^{x}(4-2t)\\,dt=4x-x^{2}-3=-(x-1)(x-3).$$\n\nThis is positive on $(1,3)$ and returns to $0$ at $x=3$: the triangle above the axis on $[1,2]$ and the one below on $[2,3]$ have equal area. The same thing happens on every later pair of segments, so\n\n$$g(3)=g(5)=g(7)=0,$$\n\nand between those points $g$ keeps one sign — on $(3,5)$, for instance, $g(x)=(x-3)(x-5)<0$. On $(7,8]$, $g(x)=(x-7)(x-9)<0$, so no further zero appears before $x=8$.\n\nThe solutions in $(1,8]$ are therefore $x=3,5,7$, giving $\\alpha=3$.\n\n**Add them.**\n\n$$\\alpha+\\beta=3+2=\\boxed{5}.$$\n\n*What to notice:* $g$ is a running total of signed area, so its zeros sit where the zig-zag has cancelled itself out — at the end of each full up-and-down pair, never in the middle.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q14",
@@ -835,9 +840,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "periodicity-and-symmetry",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -849,18 +854,19 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $f:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,1]$ be the function defined by $f(x)=\\sin^{2}x$ and let $g:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,\\infty)$ be the function defined by $g(x)=\\sqrt{\\dfrac{\\pi x}{2}-x^{2}}$.\n\nThe value of\n\n$$2\\int_{0}^{\\pi/2}f(x)\\,g(x)\\,dx-\\int_{0}^{\\pi/2}g(x)\\,dx$$\n\nis __________.",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0,
+    "text": "0"
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Put the two integrals together before touching either.**\n\n$$2\\int_{0}^{\\pi/2}fg-\\int_{0}^{\\pi/2}g=\\int_{0}^{\\pi/2}g(x)\\left(2\\sin^{2}x-1\\right)dx=-\\int_{0}^{\\pi/2}g(x)\\cos 2x\\,dx .$$\n\n**Now look at $g$.**\n\n$$g(x)=\\sqrt{\\frac{\\pi x}{2}-x^{2}}=\\sqrt{x\\left(\\frac{\\pi}{2}-x\\right)},$$\n\nwhich is unchanged by $x\\mapsto\\frac{\\pi}{2}-x$: the graph is symmetric about the midpoint $x=\\frac{\\pi}{4}$ (it is in fact a semicircle, as the next question uses).\n\n**And at $\\cos 2x$ under the same reflection.**\n\n$$\\cos\\left(2\\left(\\frac{\\pi}{2}-x\\right)\\right)=\\cos(\\pi-2x)=-\\cos 2x .$$\n\nSo the product $g(x)\\cos 2x$ is odd about $x=\\frac{\\pi}{4}$: whatever it contributes on the left half it takes back on the right half.\n\n**Therefore**\n\n$$\\int_{0}^{\\pi/2}g(x)\\cos 2x\\,dx=0\\quad\\Longrightarrow\\quad 2\\int_{0}^{\\pi/2}fg-\\int_{0}^{\\pi/2}g=\\boxed{0}.$$\n\n*Read the question before integrating:* the combination $2f-1$ was put there to become $-\\cos 2x$. Evaluating the two integrals separately means computing both of them, and neither is elementary on its own.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q17",
@@ -874,9 +880,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "recognise-a-semicircle",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -888,18 +894,19 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $f:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,1]$ be the function defined by $f(x)=\\sin^{2}x$ and let $g:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,\\infty)$ be the function defined by $g(x)=\\sqrt{\\dfrac{\\pi x}{2}-x^{2}}$.\n\nThe value of\n\n$$\\frac{16}{\\pi^{3}}\\int_{0}^{\\pi/2}f(x)\\,g(x)\\,dx$$\n\nis __________.",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.25,
+    "text": "0.25"
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Use the identity from the companion question.**\n\nSince $g(x)\\cos 2x$ is odd about $x=\\frac{\\pi}{4}$,\n\n$$\\int_{0}^{\\pi/2}g(x)\\left(2\\sin^{2}x-1\\right)dx=0\\quad\\Longrightarrow\\quad \\int_{0}^{\\pi/2}f\\,g=\\frac12\\int_{0}^{\\pi/2}g .$$\n\nSo only $\\int g$ has to be found.\n\n**Complete the square under the root.**\n\n$$\\frac{\\pi x}{2}-x^{2}=\\left(\\frac{\\pi}{4}\\right)^{2}-\\left(x-\\frac{\\pi}{4}\\right)^{2},$$\n\nso $y=g(x)$ is the upper half of the circle of radius $\\frac{\\pi}{4}$ centred at $\\left(\\frac{\\pi}{4},0\\right)$ — and the limits $0$ and $\\frac{\\pi}{2}$ are exactly the ends of its diameter.\n\n**Hence the integral is half a disc.**\n\n$$\\int_{0}^{\\pi/2}g=\\frac12\\pi\\left(\\frac{\\pi}{4}\\right)^{2}=\\frac{\\pi^{3}}{32},\\qquad\\text{so}\\qquad \\int_{0}^{\\pi/2}fg=\\frac{\\pi^{3}}{64}.$$\n\n**Finish.**\n\n$$\\frac{16}{\\pi^{3}}\\cdot\\frac{\\pi^{3}}{64}=\\boxed{0.25}.$$\n\n*Why the factor $\\frac{16}{\\pi^{3}}$ is there:* to turn an answer full of $\\pi$ into a clean decimal. Seeing it is a hint that $\\pi^{3}$ is about to appear, which a semicircle of radius $\\frac{\\pi}{4}$ duly provides.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q18",

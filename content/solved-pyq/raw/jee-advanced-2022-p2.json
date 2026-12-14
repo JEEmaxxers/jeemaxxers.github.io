@@ -237,9 +237,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "inverse-function-identity",
    "format": "numerical",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -251,7 +251,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "The greatest integer less than or equal to\n\n$$\\int_{1}^{2}\\log_{2}\\left(x^{3}+1\\right)dx+\\int_{1}^{\\log_{2}9}\\left(2^{x}-1\\right)^{1/3}dx$$\n\nis __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -260,10 +260,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two integrands are inverses of each other.**\n\nPut $y=f(x)=\\log_2(x^3+1)$ and solve for $x$:\n\n$$2^{y}=x^{3}+1\\quad\\Longrightarrow\\quad x=\\left(2^{y}-1\\right)^{1/3},$$\n\nso the second integrand is $f^{-1}$. The limits agree as well: $f(1)=\\log_2 2=1$ and $f(2)=\\log_2 9$, which are exactly the limits of the second integral.\n\n**Use the rectangle identity.**\n\nFor an increasing $f$,\n\n$$\\int_{a}^{b}f(x)\\,dx+\\int_{f(a)}^{f(b)}f^{-1}(y)\\,dy=b\\,f(b)-a\\,f(a).$$\n\nThe picture is the reason: the two areas fit together to fill the big rectangle $b\\times f(b)$ with the small one $a\\times f(a)$ removed. Here\n\n$$=2\\log_{2}9-1\\cdot 1=\\log_{2}81-1.$$\n\n**Evaluate.**\n\n$\\log_2 81=4\\log_2 3\\approx 4(1.58496)=6.3399$, so the sum is about $5.3399$ and\n\n$$\\left\\lfloor \\log_2 81-1\\right\\rfloor=\\boxed{5}.$$\n\n*Why it is worth spotting:* neither integral is pleasant on its own — the first needs integration by parts and a partial-fraction mess, the second worse. Recognising the inverse pair replaces all of it with one multiplication.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q04",
@@ -437,9 +437,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "between-two-curves",
    "format": "numerical",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -451,7 +451,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider the functions $f,\\;g:\\mathbb{R}\\to\\mathbb{R}$ defined by\n\n$$f(x)=x^{2}+\\frac{5}{12}\\qquad\\text{and}\\qquad g(x)=\\begin{cases}2\\left(1-\\dfrac{4|x|}{3}\\right), & |x|\\le\\dfrac34,\\\\[2mm] 0, & |x|>\\dfrac34.\\end{cases}$$\n\nIf $\\alpha$ is the area of the region\n\n$$\\left\\{(x,y)\\in\\mathbb{R}\\times\\mathbb{R}:\\ |x|\\le\\frac34,\\ 0\\le y\\le\\min\\{f(x),g(x)\\}\\right\\},$$\n\nthen the value of $9\\alpha$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -460,10 +460,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Both functions are even, so work on the right half and double.**\n\nOn $0\\le x\\le\\frac34$, $f$ rises from $\\frac5{12}$ to $\\frac{9}{16}+\\frac5{12}$ while $g$ falls from $2$ to $0$ along the line $g(x)=2-\\frac{8x}{3}$. They cross once.\n\n**Find the crossing.**\n\n$$x^{2}+\\frac{5}{12}=2-\\frac{8x}{3}\\ \\Longrightarrow\\ 12x^{2}+32x-19=0\\ \\Longrightarrow\\ x=\\frac{-32\\pm 44}{24},$$\n\nso $x=\\frac12$ in the range (the other root is negative). Both sides equal $\\frac23$ there, which is a useful check.\n\n**Which one is the minimum on each side?**\n\nAt $x=0$: $f=\\frac5{12}$ and $g=2$, so $f$ is the smaller. Past $x=\\frac12$ the line has dropped below the parabola. So\n\n$$\\alpha=2\\left[\\int_{0}^{1/2}\\left(x^{2}+\\frac5{12}\\right)dx+\\int_{1/2}^{3/4}\\left(2-\\frac{8x}{3}\\right)dx\\right].$$\n\n**Integrate.**\n\n$$\\int_{0}^{1/2}\\left(x^{2}+\\frac5{12}\\right)dx=\\left[\\frac{x^{3}}{3}+\\frac{5x}{12}\\right]_{0}^{1/2}=\\frac1{24}+\\frac5{24}=\\frac14,$$\n\n$$\\int_{1/2}^{3/4}\\left(2-\\frac{8x}{3}\\right)dx=\\left[2x-\\frac{4x^{2}}{3}\\right]_{1/2}^{3/4}=\\left(\\frac32-\\frac34\\right)-\\left(1-\\frac13\\right)=\\frac34-\\frac23=\\frac1{12}.$$\n\nHence $\\alpha=2\\left(\\frac14+\\frac1{12}\\right)=\\frac23$ and\n\n$$9\\alpha=\\boxed{6}.$$\n\n*The trap:* integrating $\\min\\{f,g\\}$ as though one of them won throughout. The crossing point is the whole question; everything after it is two short integrals.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q09",
@@ -953,9 +953,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "limit-of-a-sum",
    "format": "single",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -967,19 +967,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "For positive integer $n$, define\n\n$$f(n)=n+\\frac{16+5n-3n^{2}}{4n+3n^{2}}+\\frac{32+n-3n^{2}}{8n+3n^{2}}+\\frac{48-3n-3n^{2}}{12n+3n^{2}}+\\cdots+\\frac{25n-7n^{2}}{7n^{2}}.$$\n\nThen, the value of $\\displaystyle\\lim_{n\\to\\infty}f(n)$ is equal to",
+   "options": [
+    "$3+\\dfrac43\\log_e 7$",
+    "$4-\\dfrac34\\log_e\\left(\\dfrac73\\right)$",
+    "$4-\\dfrac43\\log_e\\left(\\dfrac73\\right)$",
+    "$3+\\dfrac34\\log_e 7$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$4-\\dfrac34\\log_e\\left(\\dfrac73\\right)$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the general term.**\n\nThe denominators are $4kn+3n^{2}$, so the last term, with denominator $7n^{2}=4n\\cdot n+3n^{2}$, is $k=n$. Matching the numerators $16+5n$, $32+n$, $48-3n$ gives $16k+(9-4k)n$, and at $k=n$ that is $25n-7n^{2}$, as printed. So\n\n$$f(n)=n+\\sum_{k=1}^{n}\\frac{16k+(9-4k)n-3n^{2}}{n(4k+3n)}.$$\n\n**Take out the part that cancels the leading $n$.**\n\nSince $-4kn-3n^{2}=-n(4k+3n)$, the general term splits as\n\n$$\\frac{-n(4k+3n)+16k+9n}{n(4k+3n)}=-1+\\frac{16k+9n}{n(4k+3n)} .$$\n\nSumming the $-1$ over $k=1,\\dots,n$ gives $-n$, which eats the leading $n$ exactly:\n\n$$f(n)=\\sum_{k=1}^{n}\\frac{16k+9n}{n(4k+3n)}=\\frac1n\\sum_{k=1}^{n}\\frac{16\\frac kn+9}{4\\frac kn+3}.$$\n\n**Read it as a Riemann sum.**\n\nWith $x=k/n$ this is $\\displaystyle\\frac1n\\sum g\\!\\left(\\frac kn\\right)$ for $g(x)=\\dfrac{16x+9}{4x+3}$, so\n\n$$\\lim_{n\\to\\infty}f(n)=\\int_{0}^{1}\\frac{16x+9}{4x+3}\\,dx=\\int_{0}^{1}\\left(4-\\frac{3}{4x+3}\\right)dx=4-\\frac34\\Big[\\log_e(4x+3)\\Big]_{0}^{1}.$$\n\n$$=4-\\frac34\\log_e\\frac73.$$\n\n$$\\boxed{\\text{(B)}}$$\n\n*The trap:* trying to take the limit term by term. Each term tends to $-1$ and there are $n$ of them, so the $-n$ and the leading $n$ cancel and everything of interest is in the correction — which is precisely the integral.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q19",

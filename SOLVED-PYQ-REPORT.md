@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **19** |
+| **Published** | **35** |
 | Held (not published) | 0 |
-| Not yet transcribed | 491 |
+| Not yet transcribed | 475 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -77,6 +77,7 @@ key, and the marking scheme of its own section (section 8).
 | Chapter | In chapter | Published | Held | Subtopics | Patterns |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 19 | 1 | 3 | 13 |
+| Mathematics — Definite Integration & Area Under Curves | 16 | 16 | 0 | 4 | 11 |
 
 The one question not published, `jee-advanced-2022-p1-q44`, has no transcription
 at all — its question stem did not render in the source scan — so it is counted
@@ -84,13 +85,33 @@ as not transcribed rather than held. The three questions held in the first pass
 of this chapter, each because the official key accepts two different answers, are
 now published: the checker accepts any accepted answer (section 9).
 
+**Definite integration — all 16 published, every official answer matched**
+
+Ten of the sixteen carry an official key, and our derivation agrees with all
+ten. The other six sit in sections where the published key has no entry for
+them (2024 Paper 2 Q16 and Q17, 2026 Paper 2 Q16 and Q18 among them); those
+four are published with our own worked answer and the card says so, carrying
+**Derived — verify** instead of **Official key**. `patch.mjs` gained an
+`answer_source` field for exactly this: an answer that is ours should never be
+dressed as the examiner's.
+
+Four new subtopic clusters were not needed — the chapter's five existing
+subtopics held — but seven new patterns were, and they say something about how
+this chapter is examined. Three of the sixteen are not integration questions at
+all: one is a Riemann sum in disguise, one is an intermediate-value argument
+about two areas, and one is the area under a chain of straight lines, which is
+four triangles. Two more are settled by the sign of the integrand and by
+recognising a semicircle under a square root. Only five of the sixteen are
+solved by the symmetry properties the chapter is named for.
+
 ### Combined
 
-1024 published, 15 held, 491 still to transcribe, of 1530 questions across the
+1040 published, 15 held, 475 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 690 pages. `node scripts/audit.mjs` passes in full (repo and dist).
-0 KaTeX render errors in `dist/`. All 15 held questions confirmed absent from
+Built site: 706 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+0 KaTeX render errors in `dist/`. Every internal link resolves
+(`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.
 
 ---
@@ -424,7 +445,12 @@ as a drawing, and were retyped rather than redrawn:
 | | Count |
 | --- | ---: |
 | Subtopics in `subtopics.json` | 274 |
-| Patterns in `patterns.json` | 800 |
+| Patterns in `patterns.json` | 807 |
+
+The seven patterns added with the definite-integration chapter:
+`limit-of-a-sum`, `existence-by-intermediate-value`, `piecewise-linear-area`,
+`zeros-of-the-accumulated-area`, `sign-of-the-integrand`,
+`recognise-a-semicircle` and `reciprocal-reflection`.
 
 Two questions were retagged away from the chapter the private platform's
 metadata gave them, because the chemistry in them belongs elsewhere:

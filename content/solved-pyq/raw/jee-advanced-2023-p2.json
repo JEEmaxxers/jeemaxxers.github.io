@@ -518,9 +518,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "sign-of-the-integrand",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -532,7 +532,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "For $x\\in\\mathbb{R}$, let $\\tan^{-1}(x)\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$. Then the minimum value of the function $f:\\mathbb{R}\\to\\mathbb{R}$ defined by\n\n$$f(x)=\\int_{0}^{x\\tan^{-1}x}\\frac{e^{(t-\\cos t)}}{1+t^{2023}}\\,dt$$\n\nis __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -541,10 +541,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Look at the upper limit before the integrand.**\n\n$x$ and $\\tan^{-1}x$ always have the same sign, and both vanish together, so\n\n$$u(x)=x\\tan^{-1}x\\ \\ge\\ 0\\quad\\text{for every }x,\\qquad u(x)=0\\iff x=0 .$$\n\nThe upper limit is therefore never negative.\n\n**Now the integrand, only on $t\\ge0$.**\n\nFor $t\\ge0$ the numerator $e^{\\,t-\\cos t}$ is positive, and the denominator $1+t^{2023}\\ge1$ is positive too. So the integrand is positive on exactly the range that is ever used, and\n\n$$f(x)=\\int_{0}^{u(x)}(\\text{something positive})\\,dt\\ \\ge\\ 0,$$\n\nwith equality only when the two limits coincide, that is when $u(x)=0$.\n\n**Hence the minimum.**\n\n$$f(0)=\\int_{0}^{0}\\cdots=0,\\qquad\\text{so}\\qquad \\min_{x\\in\\mathbb{R}}f(x)=\\boxed{0}.$$\n\n*The trap:* reaching for Leibniz and differentiating. $f'(x)=\\dfrac{e^{\\,u-\\cos u}}{1+u^{2023}}\\cdot\\left(\\tan^{-1}x+\\dfrac{x}{1+x^{2}}\\right)$ does give the same answer, but the sign argument needs no derivative at all — and the frightening exponent $2023$ is there only to make you think the integrand matters.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p2-q09",

@@ -1959,6 +1959,16 @@
    "id": "absolute-value-graph-area",
    "name": "Area bounded by an absolute-value graph",
    "approach_note": "Unfold the modulus into straight pieces or parabola arcs first and sketch it — a nested modulus like $||x-1|-2|$ is a W, not a V. Then read the limits off the sketch instead of solving blindly, and say in words which closed region you are measuring, because these questions are often ambiguous about that."
+  },
+  {
+   "id": "existence-by-intermediate-value",
+   "name": "Show a line of the right height exists, without finding it",
+   "approach_note": "The question asks whether some horizontal line splits two areas equally. Write the difference of the two areas as a continuous function of the height, evaluate it at the two ends of the allowed range, and quote the intermediate value theorem. A sign change answers the question; no line ever has to be found."
+  },
+  {
+   "id": "piecewise-linear-area",
+   "name": "Area under a graph made of straight pieces",
+   "approach_note": "When the graph is a chain of line segments, the area is a sum of triangles and trapezia. Add them with the formula for a triangle rather than integrating, and watch for pieces below the axis if the question asks for area rather than the integral."
   }
  ],
  "mat.definite-integration.evaluation-and-properties": [
@@ -1981,6 +1991,11 @@
    "id": "king-property-constant-sum",
    "name": "Add the integral to its reflection so the rest cancels",
    "approach_note": "Use $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ when the limits are symmetric about some $c$ and part of the integrand is unchanged by $x\\to a+b-x$. Adding the two forms makes the changing part collapse to a constant, so the hard factor never has to be integrated at all."
+  },
+  {
+   "id": "limit-of-a-sum",
+   "name": "Turn the limit of a sum into an integral",
+   "approach_note": "A sum of $n$ terms whose general term depends on $k/n$ is a Riemann sum waiting to be read. Force the term into the shape $\\frac1n\\,g\\!\\left(\\frac kn\\right)$ — usually by subtracting the part that sums to a multiple of $n$ first — and the limit is $\\int_0^1 g$."
   }
  ],
  "mat.definite-integration.functions-defined-by-an-integral": [
@@ -1993,6 +2008,16 @@
    "id": "monotonic-from-the-integrand",
    "name": "Read the shape of f from its integrand",
    "approach_note": "When f is defined as an integral with a variable upper limit, the fundamental theorem hands you f' as the integrand. Check its sign: if it never changes, f is monotonic and the extremes sit at the endpoints, so the difference between them is one clean integral."
+  },
+  {
+   "id": "zeros-of-the-accumulated-area",
+   "name": "Count the zeros of an accumulated area",
+   "approach_note": "$g(x)=\\int_a^x f$ returns to zero whenever the signed area cancels out. Integrate piece by piece, keep a running total at the join points, and count the crossings there instead of solving $g(x)=0$ anywhere."
+  },
+  {
+   "id": "sign-of-the-integrand",
+   "name": "Bound the integral from the sign of its integrand",
+   "approach_note": "Nothing has to be integrated. If the integrand keeps one sign, the integral is largest or smallest where the limits are, so find where the variable limit is extreme and read the bound off that."
   }
  ],
  "mat.definite-integration.greatest-integer-and-piecewise": [
@@ -2027,6 +2052,16 @@
    "id": "identity-to-telescope",
    "name": "Use an addition formula to turn a product into a difference",
    "approach_note": "A product of two cotangents (or tangents) whose arguments differ by a constant is never integrated directly. The addition formula for that constant difference rewrites the product as a difference of single cotangents, and each of those integrates to a logarithm of a sine."
+  },
+  {
+   "id": "recognise-a-semicircle",
+   "name": "Recognise a circle hiding under the square root",
+   "approach_note": "Complete the square inside a square root: $\\sqrt{px-x^2}$ is the upper half of a circle of radius $p/2$. The integral over the full range is then half the area of that circle, with no antiderivative needed."
+  },
+  {
+   "id": "reciprocal-reflection",
+   "name": "Reflect the integral through $x\\to 1/x$",
+   "approach_note": "Limits that multiply to $1$, such as $\\tfrac12$ to $2$, are the signal. Substituting $x=1/t$ maps the interval to itself, and an $\\arctan$ or logarithm in the numerator turns into a constant minus itself, so adding the two forms leaves an elementary integral."
   }
  ],
  "mat.differential-equations.from-an-integral-or-functional-equation": [

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-14",
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 19,
+   "count": 35,
    "years": [
     2026,
     2025,
@@ -143,6 +143,125 @@
             {
              "id": "transannular-aldol-of-a-macrocyclic-diketone",
              "name": "Transannular aldol of the diketone left by ozonolysis",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mat",
+     "name": "Mathematics",
+     "slug": "mathematics",
+     "count": 16,
+     "units": [
+      {
+       "name": "Calculus",
+       "chapters": [
+        {
+         "id": "mat.definite-integration",
+         "slug": "definite-integration",
+         "fullSlug": "mat-definite-integration",
+         "name": "Definite Integration & Area Under Curves",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "mat.definite-integration.area-under-curves",
+           "slug": "area-under-curves",
+           "name": "Area bounded by curves",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "between-two-curves",
+             "name": "Area between two curves, after finding where they cross",
+             "count": 3
+            },
+            {
+             "id": "region-from-inequalities",
+             "name": "Region described by inequalities",
+             "count": 2
+            },
+            {
+             "id": "existence-by-intermediate-value",
+             "name": "Show a line of the right height exists, without finding it",
+             "count": 1
+            },
+            {
+             "id": "piecewise-linear-area",
+             "name": "Area under a graph made of straight pieces",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.evaluation-and-properties",
+           "slug": "evaluation-and-properties",
+           "name": "Evaluating integrals with properties",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "periodicity-and-symmetry",
+             "name": "Kill the integral with periodicity or symmetry",
+             "count": 1
+            },
+            {
+             "id": "inverse-function-identity",
+             "name": "Pair an integral with the integral of its inverse",
+             "count": 1
+            },
+            {
+             "id": "king-property-constant-sum",
+             "name": "Add the integral to its reflection so the rest cancels",
+             "count": 1
+            },
+            {
+             "id": "limit-of-a-sum",
+             "name": "Turn the limit of a sum into an integral",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.substitution-and-rewriting",
+           "slug": "substitution-and-rewriting",
+           "name": "Substitutions and rewriting the integrand",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "smart-substitution",
+             "name": "One substitution collapses the integral",
+             "count": 1
+            },
+            {
+             "id": "recognise-a-semicircle",
+             "name": "Recognise a circle hiding under the square root",
+             "count": 1
+            },
+            {
+             "id": "reciprocal-reflection",
+             "name": "Reflect the integral through $x\\to 1/x$",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.definite-integration.functions-defined-by-an-integral",
+           "slug": "functions-defined-by-an-integral",
+           "name": "Functions defined by an integral",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "zeros-of-the-accumulated-area",
+             "name": "Count the zeros of an accumulated area",
+             "count": 1
+            },
+            {
+             "id": "sign-of-the-integrand",
+             "name": "Bound the integral from the sign of its integrand",
              "count": 1
             }
            ]
@@ -7056,10 +7175,10 @@
   }
  },
  "totals": {
-  "published": 1024,
+  "published": 1040,
   "held": 15,
-  "notTranscribed": 491,
+  "notTranscribed": 475,
   "subtopics": 274,
-  "patterns": 800
+  "patterns": 807
  }
 }

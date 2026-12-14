@@ -1,0 +1,188 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.definite-integration",
+ "chapterSlug": "definite-integration",
+ "chapterFullSlug": "mat-definite-integration",
+ "chapterName": "Definite Integration & Area Under Curves",
+ "unit": "Calculus",
+ "subtopic": "mat.definite-integration.substitution-and-rewriting",
+ "subtopicSlug": "substitution-and-rewriting",
+ "subtopicName": "Substitutions and rewriting the integrand",
+ "patterns": [
+  {
+   "id": "smart-substitution",
+   "name": "One substitution collapses the integral",
+   "approach_note": "The integrand resists direct attack but has an obvious inner function. Substitute it, and watch the limits travel with it. Scaling substitutions on an infinite range, and t = tan x on a trigonometric quotient, are the two that come up most.",
+   "count": 1
+  },
+  {
+   "id": "recognise-a-semicircle",
+   "name": "Recognise a circle hiding under the square root",
+   "approach_note": "Complete the square inside a square root: $\\sqrt{px-x^2}$ is the upper half of a circle of radius $p/2$. The integral over the full range is then half the area of that circle, with no antiderivative needed.",
+   "count": 1
+  },
+  {
+   "id": "reciprocal-reflection",
+   "name": "Reflect the integral through $x\\to 1/x$",
+   "approach_note": "Limits that multiply to $1$, such as $\\tfrac12$ to $2$, are the signal. Substituting $x=1/t$ maps the interval to itself, and an $\\arctan$ or logarithm in the numerator turns into a constant minus itself, so adding the two forms leaves an elementary integral.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2024,
+  2022
+ ],
+ "formats": [
+  "numerical",
+  "multi"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p2-q16",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "reciprocal-reflection",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "If\n\n$$\\alpha=\\int_{1/2}^{2}\\frac{\\tan^{-1}x}{2x^{2}-3x+2}\\,dx,$$\n\nthen the value of $\\sqrt7\\,\\tan\\left(\\dfrac{2\\alpha\\sqrt7}{\\pi}\\right)$ is __________. (Here, the inverse trigonometric function $\\tan^{-1}x$ assumes values in $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$.)",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 21,
+    "text": "21"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The limits multiply to $1$, so reflect through $x\\to\\frac1x$.**\n\nPut $x=\\frac1t$, $dx=-\\frac{dt}{t^{2}}$. The denominator becomes\n\n$$\\frac{2}{t^{2}}-\\frac3t+2=\\frac{2t^{2}-3t+2}{t^{2}},$$\n\nand the $t^{2}$ cancels against $dx$. With $\\tan^{-1}\\frac1t=\\frac{\\pi}{2}-\\tan^{-1}t$ for $t>0$, and the limits swapping back,\n\n$$\\alpha=\\int_{1/2}^{2}\\frac{\\frac{\\pi}{2}-\\tan^{-1}t}{2t^{2}-3t+2}\\,dt .$$\n\n**Add the two forms.**\n\n$$2\\alpha=\\frac{\\pi}{2}\\int_{1/2}^{2}\\frac{dx}{2x^{2}-3x+2},$$\n\nand the arctangent has gone.\n\n**Complete the square.**\n\n$$2x^{2}-3x+2=2\\left[\\left(x-\\frac34\\right)^{2}+\\frac{7}{16}\\right],$$\n\nso with $a=\\frac{\\sqrt7}{4}$,\n\n$$\\int_{1/2}^{2}\\frac{dx}{2x^{2}-3x+2}=\\frac{1}{2a}\\left[\\tan^{-1}\\frac{x-\\frac34}{a}\\right]_{1/2}^{2}=\\frac{2}{\\sqrt7}\\left[\\tan^{-1}\\frac{5}{\\sqrt7}+\\tan^{-1}\\frac{1}{\\sqrt7}\\right].$$\n\nThe two arctangents combine, since their product $\\frac57<1$:\n\n$$\\tan^{-1}\\frac{5}{\\sqrt7}+\\tan^{-1}\\frac{1}{\\sqrt7}=\\tan^{-1}\\frac{\\frac{6}{\\sqrt7}}{1-\\frac57}=\\tan^{-1}\\left(3\\sqrt7\\right).$$\n\n**Collect.**\n\n$$2\\alpha=\\frac{\\pi}{2}\\cdot\\frac{2}{\\sqrt7}\\tan^{-1}\\left(3\\sqrt7\\right)\\quad\\Longrightarrow\\quad \\frac{2\\alpha\\sqrt7}{\\pi}=\\tan^{-1}\\left(3\\sqrt7\\right),$$\n\nso\n\n$$\\sqrt7\\tan\\left(\\frac{2\\alpha\\sqrt7}{\\pi}\\right)=\\sqrt7\\cdot3\\sqrt7=\\boxed{21}.$$\n\n*How the question tells you the method:* the awkward factor $\\frac{2\\sqrt7}{\\pi}$ outside is exactly what the completed square $\\frac{7}{16}$ and the $\\frac{\\pi}{2}$ from the reflection will produce. Those constants are a hint, not decoration.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q17",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "recognise-a-semicircle",
+   "format": "numerical",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $f:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,1]$ be the function defined by $f(x)=\\sin^{2}x$ and let $g:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,\\infty)$ be the function defined by $g(x)=\\sqrt{\\dfrac{\\pi x}{2}-x^{2}}$.\n\nThe value of\n\n$$\\frac{16}{\\pi^{3}}\\int_{0}^{\\pi/2}f(x)\\,g(x)\\,dx$$\n\nis __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0.25,
+    "text": "0.25"
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Use the identity from the companion question.**\n\nSince $g(x)\\cos 2x$ is odd about $x=\\frac{\\pi}{4}$,\n\n$$\\int_{0}^{\\pi/2}g(x)\\left(2\\sin^{2}x-1\\right)dx=0\\quad\\Longrightarrow\\quad \\int_{0}^{\\pi/2}f\\,g=\\frac12\\int_{0}^{\\pi/2}g .$$\n\nSo only $\\int g$ has to be found.\n\n**Complete the square under the root.**\n\n$$\\frac{\\pi x}{2}-x^{2}=\\left(\\frac{\\pi}{4}\\right)^{2}-\\left(x-\\frac{\\pi}{4}\\right)^{2},$$\n\nso $y=g(x)$ is the upper half of the circle of radius $\\frac{\\pi}{4}$ centred at $\\left(\\frac{\\pi}{4},0\\right)$ — and the limits $0$ and $\\frac{\\pi}{2}$ are exactly the ends of its diameter.\n\n**Hence the integral is half a disc.**\n\n$$\\int_{0}^{\\pi/2}g=\\frac12\\pi\\left(\\frac{\\pi}{4}\\right)^{2}=\\frac{\\pi^{3}}{32},\\qquad\\text{so}\\qquad \\int_{0}^{\\pi/2}fg=\\frac{\\pi^{3}}{64}.$$\n\n**Finish.**\n\n$$\\frac{16}{\\pi^{3}}\\cdot\\frac{\\pi^{3}}{64}=\\boxed{0.25}.$$\n\n*Why the factor $\\frac{16}{\\pi^{3}}$ is there:* to turn an answer full of $\\pi$ into a clean decimal. Seeing it is a hint that $\\pi^{3}$ is about to appear, which a semicircle of radius $\\frac{\\pi}{4}$ duly provides.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q09",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the equation\n\n$$\\int_{1}^{e}\\frac{(\\log_e x)^{1/2}}{x\\left(a-(\\log_e x)^{3/2}\\right)^{2}}\\,dx=1,\\qquad a\\in(-\\infty,0)\\cup(1,\\infty).$$\n\nWhich of the following statements is/are TRUE?",
+   "options": [
+    "No $a$ satisfies the above equation",
+    "An integer $a$ satisfies the above equation",
+    "An irrational number $a$ satisfies the above equation",
+    "More than one $a$ satisfy the above equation"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     2,
+     3
+    ],
+    "text": "(3), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The substitution is written into the integrand.**\n\nThe factor $\\dfrac{(\\log_e x)^{1/2}}{x}\\,dx$ is exactly what $t=(\\log_e x)^{3/2}$ produces:\n\n$$dt=\\frac32(\\log_e x)^{1/2}\\cdot\\frac{dx}{x}\\quad\\Longrightarrow\\quad \\frac{(\\log_e x)^{1/2}}{x}\\,dx=\\frac23\\,dt.$$\n\nThe limits travel with it: $x=1\\Rightarrow t=0$ and $x=e\\Rightarrow\\log_e x=1\\Rightarrow t=1$.\n\n**Now the integral is elementary.**\n\n$$\\int_{1}^{e}\\frac{(\\log_e x)^{1/2}\\,dx}{x\\left(a-(\\log_e x)^{3/2}\\right)^{2}}=\\frac23\\int_{0}^{1}\\frac{dt}{(a-t)^{2}}=\\frac23\\left[\\frac{1}{a-t}\\right]_{0}^{1}=\\frac23\\left(\\frac{1}{a-1}-\\frac1a\\right)=\\frac{2}{3a(a-1)}.$$\n\nThe condition $a\\in(-\\infty,0)\\cup(1,\\infty)$ is exactly what keeps $a-t$ away from zero on $0\\le t\\le 1$, so the integral is proper.\n\n**Solve for $a$.**\n\n$$\\frac{2}{3(a^{2}-a)}=1\\quad\\Longrightarrow\\quad 3a^{2}-3a-2=0\\quad\\Longrightarrow\\quad a=\\frac{3\\pm\\sqrt{33}}{6}.$$\n\nWith $\\sqrt{33}\\approx 5.745$ the two roots are $a\\approx 1.457$ and $a\\approx -0.457$. The first lies in $(1,\\infty)$ and the second in $(-\\infty,0)$, so **both are admissible**, and both are irrational because $\\sqrt{33}$ is.\n\nSo an irrational $a$ works and more than one $a$ works, while no integer does.\n\n$$\\boxed{\\text{(C) and (D)}}$$\n\n*The trap:* stopping at one root. The quadratic has two, and the question's restriction on $a$ was designed to keep both of them — check each root against the stated set rather than assuming the negative one is excluded.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

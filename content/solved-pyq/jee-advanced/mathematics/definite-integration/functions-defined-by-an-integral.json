@@ -1,0 +1,117 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.definite-integration",
+ "chapterSlug": "definite-integration",
+ "chapterFullSlug": "mat-definite-integration",
+ "chapterName": "Definite Integration & Area Under Curves",
+ "unit": "Calculus",
+ "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+ "subtopicSlug": "functions-defined-by-an-integral",
+ "subtopicName": "Functions defined by an integral",
+ "patterns": [
+  {
+   "id": "zeros-of-the-accumulated-area",
+   "name": "Count the zeros of an accumulated area",
+   "approach_note": "$g(x)=\\int_a^x f$ returns to zero whenever the signed area cancels out. Integrate piece by piece, keep a running total at the join points, and count the crossings there instead of solving $g(x)=0$ anywhere.",
+   "count": 1
+  },
+  {
+   "id": "sign-of-the-integrand",
+   "name": "Bound the integral from the sign of its integrand",
+   "approach_note": "Nothing has to be integrated. If the integrand keeps one sign, the integral is largest or smallest where the limits are, so find where the variable limit is extreme and read the bound off that.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024,
+  2023
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-advanced-2024-p2-q13",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "zeros-of-the-accumulated-area",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let the function $f:[1,\\infty)\\to\\mathbb{R}$ be defined by\n\n$$f(t)=\\begin{cases}(-1)^{n+1}\\,2, & t=2n-1,\\ n\\in\\mathbb{N},\\\\[2mm] \\dfrac{(2n+1-t)}{2}f(2n-1)+\\dfrac{(t-(2n-1))}{2}f(2n+1), & 2n-1<t<2n+1,\\ n\\in\\mathbb{N}.\\end{cases}$$\n\nDefine $g(x)=\\displaystyle\\int_{1}^{x}f(t)\\,dt$, $x\\in(1,\\infty)$. Let $\\alpha$ denote the number of solutions of the equation $g(x)=0$ in the interval $(1,8]$ and $\\beta=\\lim_{x\\to1^{+}}\\dfrac{g(x)}{x-1}$. Then the value of $\\alpha+\\beta$ is equal to __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Read the definition as a picture.**\n\nThe second line is linear interpolation: between consecutive odd integers $f$ is the straight line joining the two values there. And the values there alternate:\n\n$$f(1)=2,\\quad f(3)=-2,\\quad f(5)=2,\\quad f(7)=-2,\\quad f(9)=2 .$$\n\nSo the graph is a zig-zag of straight segments running between $+2$ and $-2$, crossing the axis at $2,4,6,8$.\n\n**$\\beta$ is immediate.**\n\n$g(1)=0$, so $\\displaystyle\\lim_{x\\to1^{+}}\\frac{g(x)-g(1)}{x-1}=g'(1)=f(1)=2$ by the fundamental theorem. Hence $\\beta=2$.\n\n**Accumulate the signed area for $\\alpha$.**\n\nOn $[1,3]$ the segment is $f(t)=4-2t$, so\n\n$$g(x)=\\int_{1}^{x}(4-2t)\\,dt=4x-x^{2}-3=-(x-1)(x-3).$$\n\nThis is positive on $(1,3)$ and returns to $0$ at $x=3$: the triangle above the axis on $[1,2]$ and the one below on $[2,3]$ have equal area. The same thing happens on every later pair of segments, so\n\n$$g(3)=g(5)=g(7)=0,$$\n\nand between those points $g$ keeps one sign — on $(3,5)$, for instance, $g(x)=(x-3)(x-5)<0$. On $(7,8]$, $g(x)=(x-7)(x-9)<0$, so no further zero appears before $x=8$.\n\nThe solutions in $(1,8]$ are therefore $x=3,5,7$, giving $\\alpha=3$.\n\n**Add them.**\n\n$$\\alpha+\\beta=3+2=\\boxed{5}.$$\n\n*What to notice:* $g$ is a running total of signed area, so its zeros sit where the zig-zag has cancelled itself out — at the end of each full up-and-down pair, never in the middle.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q08",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 8,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.functions-defined-by-an-integral",
+   "pattern_id": "sign-of-the-integrand",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "For $x\\in\\mathbb{R}$, let $\\tan^{-1}(x)\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$. Then the minimum value of the function $f:\\mathbb{R}\\to\\mathbb{R}$ defined by\n\n$$f(x)=\\int_{0}^{x\\tan^{-1}x}\\frac{e^{(t-\\cos t)}}{1+t^{2023}}\\,dt$$\n\nis __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0,
+    "text": "0"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Look at the upper limit before the integrand.**\n\n$x$ and $\\tan^{-1}x$ always have the same sign, and both vanish together, so\n\n$$u(x)=x\\tan^{-1}x\\ \\ge\\ 0\\quad\\text{for every }x,\\qquad u(x)=0\\iff x=0 .$$\n\nThe upper limit is therefore never negative.\n\n**Now the integrand, only on $t\\ge0$.**\n\nFor $t\\ge0$ the numerator $e^{\\,t-\\cos t}$ is positive, and the denominator $1+t^{2023}\\ge1$ is positive too. So the integrand is positive on exactly the range that is ever used, and\n\n$$f(x)=\\int_{0}^{u(x)}(\\text{something positive})\\,dt\\ \\ge\\ 0,$$\n\nwith equality only when the two limits coincide, that is when $u(x)=0$.\n\n**Hence the minimum.**\n\n$$f(0)=\\int_{0}^{0}\\cdots=0,\\qquad\\text{so}\\qquad \\min_{x\\in\\mathbb{R}}f(x)=\\boxed{0}.$$\n\n*The trap:* reaching for Leibniz and differentiating. $f'(x)=\\dfrac{e^{\\,u-\\cos u}}{1+u^{2023}}\\cdot\\left(\\tan^{-1}x+\\dfrac{x}{1+x^{2}}\\right)$ does give the same answer, but the sign argument needs no derivative at all — and the frightening exponent $2023$ is there only to make you think the integrand matters.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

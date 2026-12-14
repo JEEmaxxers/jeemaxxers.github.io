@@ -115,6 +115,10 @@ for (const [id, p] of Object.entries(patch)) {
   // Numerical keys that accept a range: the checker treats |x - value| <= tolerance as correct.
   if (p.answer_tolerance !== undefined && q.answer?.kind === "value") q.answer.tolerance = p.answer_tolerance;
   if (p.answer_text !== undefined) q.answer.text = p.answer_text;
+  /* Where the official key has no entry for a question, the transcriber's own worked answer is the
+   * only one there is. Saying so is the point: the card then carries "Derived - verify" instead of
+   * "Official key", so a reader knows whose answer they are trusting. */
+  if (p.answer_source !== undefined) q.answer_source = p.answer_source;
   // One line on why the official key accepts more than one answer, shown on the card beside them.
   if (p.accepted_note !== undefined) q.accepted_note = p.accepted_note;
 

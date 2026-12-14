@@ -300,9 +300,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "king-property-constant-sum",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -314,19 +314,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The value of the definite integral\n\n$$\\int_{0}^{2}\\frac{1}{3^{x}+3}\\,dx$$\n\nis",
+   "options": [
+    "$\\dfrac12$",
+    "$\\dfrac13$",
+    "$\\dfrac{\\log_e 3}{3}$",
+    "$\\dfrac{\\log_e 3}{2}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac13$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Reflect the interval onto itself.**\n\nWith $a+b=2$, the property $\\int_{0}^{2}f(x)\\,dx=\\int_{0}^{2}f(2-x)\\,dx$ gives\n\n$$I=\\int_{0}^{2}\\frac{dx}{3^{\\,2-x}+3}.$$\n\n**Simplify the reflected integrand.**\n\n$$3^{\\,2-x}+3=\\frac{9}{3^{x}}+3=\\frac{9+3\\cdot3^{x}}{3^{x}}=\\frac{3\\left(3+3^{x}\\right)}{3^{x}}\\quad\\Longrightarrow\\quad \\frac{1}{3^{\\,2-x}+3}=\\frac{3^{x}}{3\\left(3^{x}+3\\right)} .$$\n\n**Add the two forms of $I$.**\n\n$$2I=\\int_{0}^{2}\\left[\\frac{1}{3^{x}+3}+\\frac{3^{x}}{3\\left(3^{x}+3\\right)}\\right]dx=\\int_{0}^{2}\\frac{3+3^{x}}{3\\left(3^{x}+3\\right)}\\,dx=\\int_{0}^{2}\\frac{dx}{3}=\\frac23 .$$\n\n$$I=\\boxed{\\dfrac13}\\qquad\\text{(B)}$$\n\n*Why no logarithm appears:* the integrand's awkward part cancels completely, so the answer is a plain rational number. Two of the options carry $\\log_e3$ precisely to reward the candidate who integrates term by term and never tries the reflection.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q05",
@@ -876,9 +881,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "between-two-curves",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -890,18 +895,19 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider the curve $C_1$ given by $y=e^{-x}$ for $x\\in[0,10\\pi]$, and the curve $C_2$ given by $y=e^{-x}(\\sin x+\\cos x)$ for $x\\in[0,10\\pi]$. Let $n$ be the total number of points of intersection of the curves $C_1$ and $C_2$. Suppose that $\\alpha_1,\\alpha_2,\\dots,\\alpha_n\\in[0,10\\pi]$ are the $x$-coordinates of the points of intersection of the curves $C_1$ and $C_2$ such that $\\alpha_1<\\alpha_2<\\cdots<\\alpha_n$.\n\nLet $\\beta$ be the area of the region enclosed between the curves $C_1$, $C_2$, and the lines $x=\\alpha_1$ and $x=\\alpha_4$. Then the value of\n\n$$-\\frac{1}{\\pi}\\log_e\\left(\\beta-2e^{-\\pi/2}\\right)$$\n\nis __________.",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 2.5,
+    "text": "2.5"
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Where the curves meet.**\n\n$e^{-x}$ is never zero, so $C_1$ and $C_2$ meet exactly where\n\n$$\\sin x+\\cos x=1\\quad\\Longleftrightarrow\\quad \\sqrt2\\sin\\left(x+\\frac{\\pi}{4}\\right)=1\\quad\\Longleftrightarrow\\quad x=2k\\pi\\ \\text{or}\\ x=\\frac{\\pi}{2}+2k\\pi .$$\n\nIn $[0,10\\pi]$ that is $x=0,2\\pi,4\\pi,6\\pi,8\\pi,10\\pi$ and $x=\\frac{\\pi}{2},\\frac{5\\pi}{2},\\frac{9\\pi}{2},\\frac{13\\pi}{2},\\frac{17\\pi}{2}$ — eleven points. In increasing order the first four are\n\n$$\\alpha_1=0,\\quad \\alpha_2=\\frac{\\pi}{2},\\quad \\alpha_3=2\\pi,\\quad \\alpha_4=\\frac{5\\pi}{2}.$$\n\n**One antiderivative covers the whole area.**\n\nThe gap between the curves is $d(x)=e^{-x}\\left(\\sin x+\\cos x-1\\right)$, and\n\n$$F(x)=e^{-x}\\left(1-\\cos x\\right)\\quad\\text{satisfies}\\quad F'(x)=e^{-x}\\left(\\sin x+\\cos x-1\\right)=d(x),$$\n\nas differentiating confirms. Area means $\\int|d|$, so the sign of $d$ on each stretch matters: $\\sin x+\\cos x>1$ on $\\left(0,\\frac{\\pi}{2}\\right)$ and on $\\left(2\\pi,\\frac{5\\pi}{2}\\right)$, and $<1$ on $\\left(\\frac{\\pi}{2},2\\pi\\right)$.\n\n**Add the three stretches.**\n\n$$F(0)=0,\\qquad F\\!\\left(\\frac{\\pi}{2}\\right)=e^{-\\pi/2},\\qquad F(2\\pi)=0,\\qquad F\\!\\left(\\frac{5\\pi}{2}\\right)=e^{-5\\pi/2},$$\n\nso\n\n$$\\beta=\\left[F\\!\\left(\\tfrac{\\pi}{2}\\right)-F(0)\\right]-\\left[F(2\\pi)-F\\!\\left(\\tfrac{\\pi}{2}\\right)\\right]+\\left[F\\!\\left(\\tfrac{5\\pi}{2}\\right)-F(2\\pi)\\right]=2e^{-\\pi/2}+e^{-5\\pi/2}.$$\n\n**Finish.**\n\n$$-\\frac1\\pi\\log_e\\left(\\beta-2e^{-\\pi/2}\\right)=-\\frac1\\pi\\log_e\\left(e^{-5\\pi/2}\\right)=\\boxed{2.50}.$$\n\n*The shape of the question gives the answer away:* subtracting $2e^{-\\pi/2}$ is only sensible if $\\beta$ contains exactly that term, which is a useful check on the two middle stretches before the logarithm is taken.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q17",
@@ -954,9 +960,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "between-two-curves",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -968,18 +974,19 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider the ellipses given by $x^{2}+4y^{2}=1$ and $4x^{2}+y^{2}=1$.\n\nIf $\\alpha$ is the area of the common region that lies inside both the given ellipses, then the value of $\\cot\\alpha$ is __________.",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.75,
+    "text": "0.75"
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Use the symmetry first.**\n\nSwapping $x$ and $y$ turns one ellipse into the other, so the common region is symmetric about $y=x$, about $y=-x$ and about both axes. Work in the first quadrant and multiply by $4$.\n\n**Where they cross.**\n\n$$x^{2}+4y^{2}=4x^{2}+y^{2}\\ \\Longrightarrow\\ y^{2}=x^{2}\\ \\Longrightarrow\\ y=\\pm x,$$\n\nand then $5x^{2}=1$, so in the first quadrant the curves cross at $\\left(\\frac{1}{\\sqrt5},\\frac{1}{\\sqrt5}\\right)$.\n\n**Which ellipse is the roof.**\n\nFor $0\\le x\\le\\frac1{\\sqrt5}$ the lower of the two is $y=\\frac{\\sqrt{1-x^{2}}}{2}$ (at $x=0$ it gives $\\frac12$ against $1$), and beyond the crossing it is $y=\\sqrt{1-4x^{2}}$, which reaches zero at $x=\\frac12$. So\n\n$$\\frac{\\alpha}{4}=\\int_{0}^{1/\\sqrt5}\\frac{\\sqrt{1-x^{2}}}{2}\\,dx+\\int_{1/\\sqrt5}^{1/2}\\sqrt{1-4x^{2}}\\,dx .$$\n\n**Integrate with the standard circle formula.**\n\nUsing $\\int\\sqrt{1-u^{2}}\\,du=\\frac{u\\sqrt{1-u^{2}}+\\sin^{-1}u}{2}$, the first piece is $\\frac1{10}+\\frac14\\sin^{-1}\\frac1{\\sqrt5}$ and the second, after $u=2x$, is $\\frac{\\pi}{8}-\\frac1{10}-\\frac14\\sin^{-1}\\frac{2}{\\sqrt5}$. The $\\frac1{10}$ terms cancel, and since $\\sin^{-1}\\frac{2}{\\sqrt5}=\\frac{\\pi}{2}-\\sin^{-1}\\frac{1}{\\sqrt5}$,\n\n$$\\frac{\\alpha}{4}=\\frac{\\pi}{8}+\\frac14\\left(2\\sin^{-1}\\frac1{\\sqrt5}-\\frac{\\pi}{2}\\right)=\\frac12\\sin^{-1}\\frac{1}{\\sqrt5}\\quad\\Longrightarrow\\quad \\alpha=2\\sin^{-1}\\frac{1}{\\sqrt5}.$$\n\n**Now the trigonometry.**\n\nWrite $\\alpha=2\\theta$ with $\\sin\\theta=\\frac1{\\sqrt5}$, so $\\cos\\theta=\\frac2{\\sqrt5}$ and $\\tan\\theta=\\frac12$. Then\n\n$$\\tan\\alpha=\\frac{2\\cdot\\frac12}{1-\\frac14}=\\frac43\\quad\\Longrightarrow\\quad \\cot\\alpha=\\boxed{0.75}.$$\n\n*Why $\\cot\\alpha$ and not $\\alpha$:* the area is an inverse sine, so the examiner undoes it with a tangent to get a clean decimal. Seeing that coming tells you the area is meant to be an angle, which is itself a hint to keep $\\sin^{-1}$ exact rather than reaching for a calculator.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q19",

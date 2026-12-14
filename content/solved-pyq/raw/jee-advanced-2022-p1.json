@@ -468,9 +468,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.substitution-and-rewriting",
+   "pattern_id": "smart-substitution",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -498,8 +498,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the equation\n\n$$\\int_{1}^{e}\\frac{(\\log_e x)^{1/2}}{x\\left(a-(\\log_e x)^{3/2}\\right)^{2}}\\,dx=1,\\qquad a\\in(-\\infty,0)\\cup(1,\\infty).$$\n\nWhich of the following statements is/are TRUE?",
+   "options": [
+    "No $a$ satisfies the above equation",
+    "An integer $a$ satisfies the above equation",
+    "An irrational number $a$ satisfies the above equation",
+    "More than one $a$ satisfy the above equation"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -510,10 +515,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The substitution is written into the integrand.**\n\nThe factor $\\dfrac{(\\log_e x)^{1/2}}{x}\\,dx$ is exactly what $t=(\\log_e x)^{3/2}$ produces:\n\n$$dt=\\frac32(\\log_e x)^{1/2}\\cdot\\frac{dx}{x}\\quad\\Longrightarrow\\quad \\frac{(\\log_e x)^{1/2}}{x}\\,dx=\\frac23\\,dt.$$\n\nThe limits travel with it: $x=1\\Rightarrow t=0$ and $x=e\\Rightarrow\\log_e x=1\\Rightarrow t=1$.\n\n**Now the integral is elementary.**\n\n$$\\int_{1}^{e}\\frac{(\\log_e x)^{1/2}\\,dx}{x\\left(a-(\\log_e x)^{3/2}\\right)^{2}}=\\frac23\\int_{0}^{1}\\frac{dt}{(a-t)^{2}}=\\frac23\\left[\\frac{1}{a-t}\\right]_{0}^{1}=\\frac23\\left(\\frac{1}{a-1}-\\frac1a\\right)=\\frac{2}{3a(a-1)}.$$\n\nThe condition $a\\in(-\\infty,0)\\cup(1,\\infty)$ is exactly what keeps $a-t$ away from zero on $0\\le t\\le 1$, so the integral is proper.\n\n**Solve for $a$.**\n\n$$\\frac{2}{3(a^{2}-a)}=1\\quad\\Longrightarrow\\quad 3a^{2}-3a-2=0\\quad\\Longrightarrow\\quad a=\\frac{3\\pm\\sqrt{33}}{6}.$$\n\nWith $\\sqrt{33}\\approx 5.745$ the two roots are $a\\approx 1.457$ and $a\\approx -0.457$. The first lies in $(1,\\infty)$ and the second in $(-\\infty,0)$, so **both are admissible**, and both are irrational because $\\sqrt{33}$ is.\n\nSo an irrational $a$ works and more than one $a$ works, while no integer does.\n\n$$\\boxed{\\text{(C) and (D)}}$$\n\n*The trap:* stopping at one root. The quadratic has two, and the question's restriction on $a$ was designed to keep both of them — check each root against the stated set rather than assuming the negative one is excluded.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q10",

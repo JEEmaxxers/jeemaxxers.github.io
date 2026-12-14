@@ -1,0 +1,219 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.definite-integration",
+ "chapterSlug": "definite-integration",
+ "chapterFullSlug": "mat-definite-integration",
+ "chapterName": "Definite Integration & Area Under Curves",
+ "unit": "Calculus",
+ "subtopic": "mat.definite-integration.evaluation-and-properties",
+ "subtopicSlug": "evaluation-and-properties",
+ "subtopicName": "Evaluating integrals with properties",
+ "patterns": [
+  {
+   "id": "periodicity-and-symmetry",
+   "name": "Kill the integral with periodicity or symmetry",
+   "approach_note": "Spot an interval that is a whole number of periods, or an integrand that is odd about the midpoint. Reduce the integrand to a constant plus an oscillating part: the oscillating part integrates to zero and only the constant survives.",
+   "count": 1
+  },
+  {
+   "id": "inverse-function-identity",
+   "name": "Pair an integral with the integral of its inverse",
+   "approach_note": "Two integrals appear whose integrands are inverse functions of each other, with limits that match up. Use the rectangle identity: the two areas together fill the rectangle, so their sum is b.f(b) - a.f(a) and neither integral need be evaluated.",
+   "count": 1
+  },
+  {
+   "id": "king-property-constant-sum",
+   "name": "Add the integral to its reflection so the rest cancels",
+   "approach_note": "Use $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ when the limits are symmetric about some $c$ and part of the integrand is unchanged by $x\\to a+b-x$. Adding the two forms makes the changing part collapse to a constant, so the hard factor never has to be integrated at all.",
+   "count": 1
+  },
+  {
+   "id": "limit-of-a-sum",
+   "name": "Turn the limit of a sum into an integral",
+   "approach_note": "A sum of $n$ terms whose general term depends on $k/n$ is a Riemann sum waiting to be read. Force the term into the shape $\\frac1n\\,g\\!\\left(\\frac kn\\right)$ — usually by subtracting the part that sums to a multiple of $n$ first — and the limit is $\\int_0^1 g$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2024,
+  2022
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p2-q04",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "king-property-constant-sum",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The value of the definite integral\n\n$$\\int_{0}^{2}\\frac{1}{3^{x}+3}\\,dx$$\n\nis",
+   "options": [
+    "$\\dfrac12$",
+    "$\\dfrac13$",
+    "$\\dfrac{\\log_e 3}{3}$",
+    "$\\dfrac{\\log_e 3}{2}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac13$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Reflect the interval onto itself.**\n\nWith $a+b=2$, the property $\\int_{0}^{2}f(x)\\,dx=\\int_{0}^{2}f(2-x)\\,dx$ gives\n\n$$I=\\int_{0}^{2}\\frac{dx}{3^{\\,2-x}+3}.$$\n\n**Simplify the reflected integrand.**\n\n$$3^{\\,2-x}+3=\\frac{9}{3^{x}}+3=\\frac{9+3\\cdot3^{x}}{3^{x}}=\\frac{3\\left(3+3^{x}\\right)}{3^{x}}\\quad\\Longrightarrow\\quad \\frac{1}{3^{\\,2-x}+3}=\\frac{3^{x}}{3\\left(3^{x}+3\\right)} .$$\n\n**Add the two forms of $I$.**\n\n$$2I=\\int_{0}^{2}\\left[\\frac{1}{3^{x}+3}+\\frac{3^{x}}{3\\left(3^{x}+3\\right)}\\right]dx=\\int_{0}^{2}\\frac{3+3^{x}}{3\\left(3^{x}+3\\right)}\\,dx=\\int_{0}^{2}\\frac{dx}{3}=\\frac23 .$$\n\n$$I=\\boxed{\\dfrac13}\\qquad\\text{(B)}$$\n\n*Why no logarithm appears:* the integrand's awkward part cancels completely, so the answer is a plain rational number. Two of the options carry $\\log_e3$ precisely to reward the candidate who integrates term by term and never tries the reflection.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q16",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "periodicity-and-symmetry",
+   "format": "numerical",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $f:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,1]$ be the function defined by $f(x)=\\sin^{2}x$ and let $g:\\left[0,\\dfrac{\\pi}{2}\\right]\\to[0,\\infty)$ be the function defined by $g(x)=\\sqrt{\\dfrac{\\pi x}{2}-x^{2}}$.\n\nThe value of\n\n$$2\\int_{0}^{\\pi/2}f(x)\\,g(x)\\,dx-\\int_{0}^{\\pi/2}g(x)\\,dx$$\n\nis __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0,
+    "text": "0"
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Put the two integrals together before touching either.**\n\n$$2\\int_{0}^{\\pi/2}fg-\\int_{0}^{\\pi/2}g=\\int_{0}^{\\pi/2}g(x)\\left(2\\sin^{2}x-1\\right)dx=-\\int_{0}^{\\pi/2}g(x)\\cos 2x\\,dx .$$\n\n**Now look at $g$.**\n\n$$g(x)=\\sqrt{\\frac{\\pi x}{2}-x^{2}}=\\sqrt{x\\left(\\frac{\\pi}{2}-x\\right)},$$\n\nwhich is unchanged by $x\\mapsto\\frac{\\pi}{2}-x$: the graph is symmetric about the midpoint $x=\\frac{\\pi}{4}$ (it is in fact a semicircle, as the next question uses).\n\n**And at $\\cos 2x$ under the same reflection.**\n\n$$\\cos\\left(2\\left(\\frac{\\pi}{2}-x\\right)\\right)=\\cos(\\pi-2x)=-\\cos 2x .$$\n\nSo the product $g(x)\\cos 2x$ is odd about $x=\\frac{\\pi}{4}$: whatever it contributes on the left half it takes back on the right half.\n\n**Therefore**\n\n$$\\int_{0}^{\\pi/2}g(x)\\cos 2x\\,dx=0\\quad\\Longrightarrow\\quad 2\\int_{0}^{\\pi/2}fg-\\int_{0}^{\\pi/2}g=\\boxed{0}.$$\n\n*Read the question before integrating:* the combination $2f-1$ was put there to become $-\\cos 2x$. Evaluating the two integrals separately means computing both of them, and neither is elementary on its own.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q03",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "inverse-function-identity",
+   "format": "numerical",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The greatest integer less than or equal to\n\n$$\\int_{1}^{2}\\log_{2}\\left(x^{3}+1\\right)dx+\\int_{1}^{\\log_{2}9}\\left(2^{x}-1\\right)^{1/3}dx$$\n\nis __________.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The two integrands are inverses of each other.**\n\nPut $y=f(x)=\\log_2(x^3+1)$ and solve for $x$:\n\n$$2^{y}=x^{3}+1\\quad\\Longrightarrow\\quad x=\\left(2^{y}-1\\right)^{1/3},$$\n\nso the second integrand is $f^{-1}$. The limits agree as well: $f(1)=\\log_2 2=1$ and $f(2)=\\log_2 9$, which are exactly the limits of the second integral.\n\n**Use the rectangle identity.**\n\nFor an increasing $f$,\n\n$$\\int_{a}^{b}f(x)\\,dx+\\int_{f(a)}^{f(b)}f^{-1}(y)\\,dy=b\\,f(b)-a\\,f(a).$$\n\nThe picture is the reason: the two areas fit together to fill the big rectangle $b\\times f(b)$ with the small one $a\\times f(a)$ removed. Here\n\n$$=2\\log_{2}9-1\\cdot 1=\\log_{2}81-1.$$\n\n**Evaluate.**\n\n$\\log_2 81=4\\log_2 3\\approx 4(1.58496)=6.3399$, so the sum is about $5.3399$ and\n\n$$\\left\\lfloor \\log_2 81-1\\right\\rfloor=\\boxed{5}.$$\n\n*Why it is worth spotting:* neither integral is pleasant on its own — the first needs integration by parts and a partial-fraction mess, the second worse. Recognising the inverse pair replaces all of it with one multiplication.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q18",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.definite-integration",
+   "chapter_name": "Definite Integration & Area Under Curves",
+   "subtopic": "mat.definite-integration.evaluation-and-properties",
+   "pattern_id": "limit-of-a-sum",
+   "format": "single",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "For positive integer $n$, define\n\n$$f(n)=n+\\frac{16+5n-3n^{2}}{4n+3n^{2}}+\\frac{32+n-3n^{2}}{8n+3n^{2}}+\\frac{48-3n-3n^{2}}{12n+3n^{2}}+\\cdots+\\frac{25n-7n^{2}}{7n^{2}}.$$\n\nThen, the value of $\\displaystyle\\lim_{n\\to\\infty}f(n)$ is equal to",
+   "options": [
+    "$3+\\dfrac43\\log_e 7$",
+    "$4-\\dfrac34\\log_e\\left(\\dfrac73\\right)$",
+    "$4-\\dfrac43\\log_e\\left(\\dfrac73\\right)$",
+    "$3+\\dfrac34\\log_e 7$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$4-\\dfrac34\\log_e\\left(\\dfrac73\\right)$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Write the general term.**\n\nThe denominators are $4kn+3n^{2}$, so the last term, with denominator $7n^{2}=4n\\cdot n+3n^{2}$, is $k=n$. Matching the numerators $16+5n$, $32+n$, $48-3n$ gives $16k+(9-4k)n$, and at $k=n$ that is $25n-7n^{2}$, as printed. So\n\n$$f(n)=n+\\sum_{k=1}^{n}\\frac{16k+(9-4k)n-3n^{2}}{n(4k+3n)}.$$\n\n**Take out the part that cancels the leading $n$.**\n\nSince $-4kn-3n^{2}=-n(4k+3n)$, the general term splits as\n\n$$\\frac{-n(4k+3n)+16k+9n}{n(4k+3n)}=-1+\\frac{16k+9n}{n(4k+3n)} .$$\n\nSumming the $-1$ over $k=1,\\dots,n$ gives $-n$, which eats the leading $n$ exactly:\n\n$$f(n)=\\sum_{k=1}^{n}\\frac{16k+9n}{n(4k+3n)}=\\frac1n\\sum_{k=1}^{n}\\frac{16\\frac kn+9}{4\\frac kn+3}.$$\n\n**Read it as a Riemann sum.**\n\nWith $x=k/n$ this is $\\displaystyle\\frac1n\\sum g\\!\\left(\\frac kn\\right)$ for $g(x)=\\dfrac{16x+9}{4x+3}$, so\n\n$$\\lim_{n\\to\\infty}f(n)=\\int_{0}^{1}\\frac{16x+9}{4x+3}\\,dx=\\int_{0}^{1}\\left(4-\\frac{3}{4x+3}\\right)dx=4-\\frac34\\Big[\\log_e(4x+3)\\Big]_{0}^{1}.$$\n\n$$=4-\\frac34\\log_e\\frac73.$$\n\n$$\\boxed{\\text{(B)}}$$\n\n*The trap:* trying to take the limit term by term. Each term tends to $-1$ and there are $n$ of them, so the $-n$ and the leading $n$ cancel and everything of interest is in the correction — which is precisely the integral.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

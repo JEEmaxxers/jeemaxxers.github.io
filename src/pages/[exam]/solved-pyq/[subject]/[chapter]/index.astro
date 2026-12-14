@@ -5,6 +5,7 @@ import ChapterLinks from "../../../../../components/ChapterLinks.astro";
 import { EXAMS, chapterFormulas, hasFormulaPage, shortName, conceptIndex } from "../../../../../lib/content.mjs";
 import { examEntry } from "../../../../../lib/solved.mjs";
 import { LABELS } from "../../../../../lib/site.mjs";
+import { mathText } from "../../../../../lib/math.mjs";
 
 export function getStaticPaths() {
   const out = [];
@@ -40,7 +41,7 @@ const desc = `${c.count} solved ${e.name} ${shortName(c.name)} past questions, g
             <span class="shrink-0 text-xs text-slate-500 dark:text-slate-400">{st.count} question{st.count === 1 ? "" : "s"}</span>
           </div>
           <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">
-            {st.patterns.map((p) => `${p.name} (${p.count})`).join(" · ")}
+            <span set:html={st.patterns.map((p) => `${mathText(p.name)} (${p.count})`).join(" · ")} />
           </p>
         </a>
       </li>

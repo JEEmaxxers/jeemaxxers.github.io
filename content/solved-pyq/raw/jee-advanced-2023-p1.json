@@ -299,9 +299,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "existence-by-intermediate-value",
    "format": "multi",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -329,8 +329,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $f:[0,1]\\to[0,1]$ be the function defined by $f(x)=\\dfrac{x^{3}}{3}-x^{2}+\\dfrac59 x+\\dfrac{17}{36}$. Consider the square region $S=[0,1]\\times[0,1]$. Let $G=\\{(x,y)\\in S:\\ y>f(x)\\}$ be called the green region and $R=\\{(x,y)\\in S:\\ y<f(x)\\}$ be called the red region. Let $L_h=\\{(x,h)\\in S:\\ x\\in[0,1]\\}$ be the horizontal line drawn at a height $h\\in[0,1]$. Then which of the following statements is(are) true?",
+   "options": [
+    "There exists an $h\\in\\left[\\dfrac14,\\dfrac23\\right]$ such that the area of the green region above the line $L_h$ equals the area of the green region below the line $L_h$",
+    "There exists an $h\\in\\left[\\dfrac14,\\dfrac23\\right]$ such that the area of the red region above the line $L_h$ equals the area of the red region below the line $L_h$",
+    "There exists an $h\\in\\left[\\dfrac14,\\dfrac23\\right]$ such that the area of the green region above the line $L_h$ equals the area of the red region below the line $L_h$",
+    "There exists an $h\\in\\left[\\dfrac14,\\dfrac23\\right]$ such that the area of the red region above the line $L_h$ equals the area of the green region below the line $L_h$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -342,10 +347,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Two facts about $f$ decide everything.**\n\nFirst, the total area under the curve:\n\n$$\\int_{0}^{1}f=\\frac1{12}-\\frac13+\\frac5{18}+\\frac{17}{36}=\\frac{3-12+10+17}{36}=\\frac12 .$$\n\nSo the red region has area $\\frac12$ and the green region has area $\\frac12$.\n\nSecond, where the curve lives. $f'(x)=x^{2}-2x+\\frac59=\\left(x-\\frac13\\right)\\left(x-\\frac53\\right)$, so on $[0,1]$ the only turning point is a maximum at $x=\\frac13$:\n\n$$f\\!\\left(\\tfrac13\\right)=\\frac{181}{324}\\approx 0.559,\\qquad f(1)=\\frac{13}{36}\\approx 0.361,\\qquad f(0)=\\frac{17}{36}\\approx 0.472 .$$\n\nThe whole graph therefore lies strictly between $\\frac14$ and $\\frac23$. That is why the question restricts $h$ to that interval: at $h=\\frac14$ the line is below the entire curve, at $h=\\frac23$ it is above it.\n\n**(B) is true, and needs no theorem.**\n\nTake $h=\\frac14$. The curve is above the line everywhere, so the red area below the line is the rectangle $1\\times\\frac14=\\frac14$, and the red area above it is $\\frac12-\\frac14=\\frac14$. Equal.\n\n**(C) and (D) by the intermediate value theorem.**\n\nAll four areas are continuous in $h$. For (C), let $\\varphi(h)=\\text{green above}-\\text{red below}$:\n\n$$\\varphi\\!\\left(\\tfrac14\\right)=\\frac12-\\frac14=+\\frac14,\\qquad \\varphi\\!\\left(\\tfrac23\\right)=\\frac13-\\frac12=-\\frac16 .$$\n\nThe sign changes, so $\\varphi$ vanishes somewhere in between: (C) is true. For (D) the same two heights give $+\\frac14$ and $0-\\frac16=-\\frac16$, so (D) is true too.\n\n**(A) is false.**\n\nGreen above the line decreases from $\\frac12$ to $\\frac13$ as $h$ goes from $\\frac14$ to $\\frac23$, while green below increases from $0$ to $\\frac16$. Their difference falls from $+\\frac12$ to $+\\frac16$ and never reaches zero.\n\n$$\\boxed{\\text{(B), (C) and (D)}}$$\n\n*What makes it quick:* evaluating the four areas at the two ends of the allowed range. Nothing in the question asks for the value of $h$, so nothing should be solved for it.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q04",
@@ -559,9 +564,9 @@
    "unit": "Calculus",
    "chapter": "mat.definite-integration",
    "chapter_name": "Definite Integration & Area Under Curves",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.definite-integration.area-under-curves",
+   "pattern_id": "piecewise-linear-area",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -573,7 +578,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $n\\ge2$ be a natural number and $f:[0,1]\\to\\mathbb{R}$ be the function defined by\n\n$$f(x)=\\begin{cases}n(1-2nx), & 0\\le x\\le\\dfrac1{2n},\\\\[2mm] 2n(2nx-1), & \\dfrac1{2n}\\le x\\le\\dfrac3{4n},\\\\[2mm] 4n(1-nx), & \\dfrac3{4n}\\le x\\le\\dfrac1n,\\\\[2mm] \\dfrac{n}{n-1}\\left(nx-1\\right), & \\dfrac1n\\le x\\le1.\\end{cases}$$\n\nIf $n$ is such that the area of the region bounded by the curves $x=0$, $x=1$, $y=0$ and $y=f(x)$ is $4$, then the maximum value of the function $f$ is __________.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -582,10 +587,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The graph is four straight pieces, so every area is a triangle.**\n\nRead the endpoints of each piece:\n\n| piece | from | to |\n|---|---|---|\n| $n(1-2nx)$ | $(0,\\;n)$ | $\\left(\\frac1{2n},\\;0\\right)$ |\n| $2n(2nx-1)$ | $\\left(\\frac1{2n},\\;0\\right)$ | $\\left(\\frac3{4n},\\;n\\right)$ |\n| $4n(1-nx)$ | $\\left(\\frac3{4n},\\;n\\right)$ | $\\left(\\frac1n,\\;0\\right)$ |\n| $\\frac{n}{n-1}(nx-1)$ | $\\left(\\frac1n,\\;0\\right)$ | $(1,\\;n)$ |\n\nEvery piece starts or ends on the axis, so the region is four triangles.\n\n**Add them.**\n\n$$\\frac12\\cdot\\frac1{2n}\\cdot n+\\frac12\\cdot\\frac1{4n}\\cdot n+\\frac12\\cdot\\frac1{4n}\\cdot n+\\frac12\\left(1-\\frac1n\\right)n=\\frac14+\\frac18+\\frac18+\\frac{n-1}{2}=\\frac{n}{2}.$$\n\n**Use the given area.**\n\n$$\\frac n2=4\\quad\\Longrightarrow\\quad n=8 .$$\n\nThe largest value $f$ takes is $n$ itself, reached at $x=0$, at $x=\\frac3{4n}$ and at $x=1$, so\n\n$$\\max f=\\boxed{8}.$$\n\n*What saves the time:* noticing that the three small triangles contribute $\\frac12$ between them, independently of $n$, so the area is always $\\frac12+\\frac{n-1}{2}$. There is nothing to integrate anywhere in this question.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q10",
