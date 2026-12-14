@@ -1,7 +1,7 @@
 # Launch report
 
 **Live:** <https://jeemaxxers.github.io/> — free, no account, no paywall, no ads.
-**Last updated:** 12 December 2026.
+**Last updated:** 14 December 2026.
 
 This is the state of the public site at launch: what is finished, what deliberately says "coming
 soon", what is held back, and what needs a person rather than a commit.
@@ -14,13 +14,13 @@ soon", what is held back, and what needs a person rather than a commit.
 |---|---|---|
 | Home, exam hubs, 404 | Done, on the brand system | 3 exams |
 | **Formula sheets** | Done | 677 formulas |
-| **Concept pages** | Done, more chapters to come | see §4 |
+| **Concept pages** | Done; original worked examples on 6 chapters so far | 77 pages |
 | **Chapter weightage** (PYQ analysis) | Done | 13 JEE Main papers, 2021–2026, plus Advanced and MHT-CET |
-| **Solved past questions** | Growing — 1,024 published | 1,024 solved / 15 held / 491 left to transcribe |
-| **Test simulator** | Engine done, pool growing | 1,020 questions in the pool |
+| **Solved past questions** | Growing — 1,040 published | 1,040 solved / 15 held / 475 left to transcribe |
+| **Test simulator** | Engine done, pool growing | 1,002 questions in the pool |
 | About, Privacy, Terms, Contact, Copyright | Done | Privacy and Terms are templates for review |
 
-700 pages built. Every internal link on the site resolves (~25,000 checked, in CI).
+706 pages built. Every internal link on the site resolves (~25,000 checked, in CI).
 
 ### Brand
 
@@ -83,10 +83,10 @@ gives no verdict, it just reveals the solution.
 
 | Check | Result |
 |---|---|
-| Safety audit (repo + built site) | passes — 1,420 files |
+| Safety audit (repo + built site) | passes — 1,440 files |
 | Link check | passes — every internal link resolves |
 | KaTeX render errors | 0 |
-| Answer-leakage check (1,024 cards + simulator) | passes |
+| Answer-leakage check (1,040 cards + simulator) | passes |
 | Lighthouse — home | 100 / 100 / 100 / 100 |
 | Lighthouse — exam hub | 100 / 100 / 100 / 100 |
 | Lighthouse — solved chapter page | 98 / 100 / 100 / 100 |
@@ -100,6 +100,25 @@ Two accessibility defects were found and fixed in this pass: a leftover pre-bran
 white-on-sky text was 2.6:1, and muted text that stayed at `slate-500` on dark surfaces. Inline links
 in running text are now underlined rather than coloured only. KaTeX's 88 KB stylesheet was taken out
 of the global bundle and now loads only on pages that contain maths.
+
+## 4a. Syllabus scope — checked 12 December 2026
+
+JEE Main chapter scoping is now verified line by line against the official NTA
+syllabus PDF (headed "Syllabus for JEE (Main) - 2027"), and `SYLLABUS-SCOPE.md` records the
+chapter-by-chapter result. The ten chapters marked "outside syllabus" are confirmed absent from it;
+their 18 published questions stay on their own pages and in the weightage tables, and are now
+excluded from the test simulator as well. JEE Advanced could not be verified — IIT Delhi's 2027
+syllabus page says "Coming soon" — and the site says so rather than implying otherwise. MHT-CET is
+likewise marked unverified.
+
+## 4b. Original worked examples
+
+The concept notes lost their worked-example sections when the extract stripped them. Six chapters
+now carry examples written here instead — definite integrals, 3D geometry, matrices and
+determinants, sequences and series, ray optics, coordination compounds — twelve problems in all,
+with the method, the arithmetic and the trap. Nothing is taken from a paper, a book or any coaching
+material, and the audit's 12-word overlap check against the private corpus proves it. The rest of
+the chapters follow in later sessions; `original/examples/` is where they go.
 
 ## 5. SEO
 
