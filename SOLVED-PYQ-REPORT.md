@@ -127,9 +127,9 @@ treatment when their chapters come up.
 
 **Two blank crops recovered.** `jee-advanced-2022-p1-q41` and `-q48` had crops
 that were all but empty — the pipeline's `deblue` step had wiped the text on
-those two pages. Re-cropping the same rectangles from the page renders in
-`build/pages/` brought both back in full, which is how a numerical question and
-a four-option multi-correct that were about to be written off as unreadable are
+those two pages. Re-cropping the same rectangles from the archive's own page
+renders brought both back in full, which is how a numerical question and a
+four-option multi-correct that were about to be written off as unreadable are
 published instead. `jee-advanced-2022-p1-q44`, held for the same reason, is
 worth re-checking the same way when the carbonyls chapter is next touched.
 
