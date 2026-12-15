@@ -16,7 +16,7 @@ soon", what is held back, and what needs a person rather than a commit.
 | **Formula sheets** | Done | 677 formulas |
 | **Concept pages** | Done; original worked examples on 6 chapters so far | 77 pages |
 | **Chapter weightage** (PYQ analysis) | Done | 13 JEE Main papers, 2021–2026, plus Advanced and MHT-CET |
-| **Solved past questions** | Growing — 1,040 published | 1,040 solved / 15 held / 475 left to transcribe |
+| **Solved past questions** | Growing — 1,142 published | 1,142 solved / 15 held / 373 left to transcribe |
 | **Test simulator** | Engine done, pool growing | 1,002 questions in the pool |
 | About, Privacy, Terms, Contact, Copyright | Done | Privacy and Terms are templates for review |
 
