@@ -2088,9 +2088,9 @@
    "unit": "Organic Chemistry",
    "chapter": "che.carbonyls",
    "chapter_name": "Aldehydes, Ketones & Carboxylic Acids",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.carbonyls.preparation-and-reaction-sequences",
+   "pattern_id": "yields-carried-through-an-aromatic-sequence",
    "format": "numerical",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -2102,18 +2102,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "If the reaction sequence given below is carried out with 15 moles of acetylene, the amount of the product $\\mathbf{D}$ formed (in g) is ______.\n\n$$\\ce{HC#CH ->[\\text{iron tube (red hot)}] A ->[\\ce{CH3CH2CH2Cl}][\\ce{AlCl3}] B ->[1.\\ \\ce{O2}][2.\\ \\ce{H3O+}] C ->[\\ce{CH3COCl}][\\text{pyridine}] D}$$\n\nThe yields of $\\mathbf{A}$, $\\mathbf{B}$, $\\mathbf{C}$ and $\\mathbf{D}$ are 80%, 50%, 50% and 100% respectively, and the third step also releases $\\ce{CH3COCH3}$.\n\n[Given: Atomic mass of H = 1, C = 12, O = 16, Cl = 35]",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 136,
+    "text": "136",
+    "tolerance": 0.2
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the letters first.**\n\nAcetylene over a red-hot iron tube trimerises — three molecules into one ring:\n\n$$\\ce{3C2H2 ->[\\text{red hot Fe}] C6H6} \\qquad \\mathbf{A} = \\text{benzene}$$\n\nFriedel-Crafts alkylation with 1-chloropropane does **not** give propylbenzene. The primary carbocation rearranges by a hydride shift to the secondary one before it ever reaches the ring:\n\n$$\\ce{CH3CH2CH2+ -> (CH3)2CH+} \\qquad \\mathbf{B} = \\text{isopropylbenzene (cumene)}$$\n\nThat rearrangement is the whole reason the question uses a primary halide.\n\nAir then acid is the cumene process: oxidation at the benzylic C-H gives the hydroperoxide, and acid cleaves it to phenol and acetone — the acetone that the scheme notes as a by-product is the tell.\n\n$$\\mathbf{C} = \\ce{C6H5OH}$$\n\nAcetyl chloride in pyridine acetylates the phenol (pyridine mops up the HCl):\n\n$$\\mathbf{D} = \\ce{C6H5OCOCH3} \\quad \\text{(phenyl acetate)}$$\n\n**Now carry the moles.**\n\nThree acetylenes make one benzene, so 15 moles give at most 5, and the 80% yield cuts that to\n\n$$n(\\mathbf{A}) = \\tfrac{15}{3} \\times 0.80 = 4\\ \\text{mol}$$\n\nEvery step after that is one molecule in, one molecule out, so the yields simply multiply:\n\n$$n(\\mathbf{D}) = 4 \\times 0.50 \\times 0.50 \\times 1.00 = 1\\ \\text{mol}$$\n\n**Mass.** Phenyl acetate is $\\ce{C8H8O2}$:\n\n$$M = 8(12) + 8(1) + 2(16) = 136$$\n\n$$m = 1 \\times 136 = \\mathbf{136.00\\ \\text{g}}$$\n\nThe chlorine in the data is there for the alkyl chloride, not for anything in the answer.",
    "svg": null,
-   "status": "held",
-   "notes": "held: the question stem did not render in the source scan. Only the reaction scheme survives (acetylene over a red-hot iron tube, Friedel-Crafts with 1-chloropropane, the cumene oxidation, then acetyl chloride in pyridine, with the step yields), so what the question asks for cannot be transcribed faithfully and nothing is published."
+   "status": "published",
+   "notes": "The crop of this question was blank in the first pass and it was held as untranscribable. It was recovered later by re-cropping the archive's own page render, which carried the text in full."
   },
   {
    "id": "jee-advanced-2022-p1-q45",

@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **51** |
+| **Published** | **52** |
 | Held (not published) | 0 |
-| Not yet transcribed | 459 |
+| Not yet transcribed | 458 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -76,13 +76,14 @@ key, and the marking scheme of its own section (section 8).
 
 | Chapter | In chapter | Published | Held | Subtopics | Patterns |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 19 | 1 | 3 | 13 |
+| Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 20 | 0 | 3 | 14 |
 | Mathematics — Definite Integration & Area Under Curves | 16 | 16 | 0 | 4 | 11 |
 | Chemistry — p-Block Elements (Groups 13–18) | 16 | 16 | 0 | 4 | 13 |
 
-The one question not published, `jee-advanced-2022-p1-q44`, has no transcription
-at all — its question stem did not render in the source scan — so it is counted
-as not transcribed rather than held. The three questions held in the first pass
+The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
+is now published: its crop was blank because of the pipeline's `deblue` step,
+and re-cropping the archive's own page render brought the stem back in full. The
+chapter is complete at 20 of 20. The three questions held in the first pass
 of this chapter, each because the official key accepts two different answers, are
 now published: the checker accepts any accepted answer (section 9).
 
@@ -130,12 +131,12 @@ that were all but empty — the pipeline's `deblue` step had wiped the text on
 those two pages. Re-cropping the same rectangles from the archive's own page
 renders brought both back in full, which is how a numerical question and a
 four-option multi-correct that were about to be written off as unreadable are
-published instead. `jee-advanced-2022-p1-q44`, held for the same reason, is
-worth re-checking the same way when the carbonyls chapter is next touched.
+published instead. `jee-advanced-2022-p1-q44` was recovered the same way in the
+same session, which closes the carbonyls chapter at 20 of 20.
 
 ### Combined
 
-1056 published, 15 held, 459 still to transcribe, of 1530 questions across the
+1057 published, 15 held, 458 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
 Built site: 711 pages. `node scripts/audit.mjs` passes in full (repo and dist).
@@ -474,7 +475,7 @@ as a drawing, and were retyped rather than redrawn:
 | | Count |
 | --- | ---: |
 | Subtopics in `subtopics.json` | 274 |
-| Patterns in `patterns.json` | 820 |
+| Patterns in `patterns.json` | 821 |
 
 The thirteen patterns added with the p-block chapter run from
 `stoichiometry-through-a-named-reaction` and `structural-feature-hidden-in-the-formula`
