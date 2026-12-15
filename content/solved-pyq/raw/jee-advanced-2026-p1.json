@@ -340,9 +340,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "checking-independence-after-mixing-two-boxes",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -370,8 +370,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Suppose that Box I contains $6$ red balls and $9$ green balls, and Box II contains $8$ red balls and $12$ green balls. All the balls of Box I and Box II are mixed together and a ball is chosen at random from them. Let $E_1$ be the event that the ball chosen belonged to Box I and let $E_2$ be the event that the ball chosen belonged to Box II. Let $F_1$ be the event that the ball chosen is red and let $F_2$ be the event that the ball chosen is green. Then which of the following statements is (are) TRUE?",
+   "options": [
+    "The events $E_1$ and $F_1$ are independent",
+    "The events $E_2$ and $F_2$ are dependent",
+    "The conditional probability $P\\left(F_1\\mid E_1\\right)$ is equal to the conditional probability $P\\left(F_1\\mid E_2\\right)$",
+    "The conditional probability $P\\left(F_1\\mid E_1\\right)$ is greater than the conditional probability $P\\left(F_2\\mid E_2\\right)$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -382,10 +387,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The pooled bag.** Box I contributes $6$ red and $9$ green, Box II contributes $8$ red and $12$ green: $35$ balls in all, $14$ red and $21$ green.\n\n$$P(E_1) = \\frac{15}{35} = \\frac37, \\quad P(E_2) = \\frac{20}{35} = \\frac47, \\quad P(F_1) = \\frac{14}{35} = \\frac25, \\quad P(F_2) = \\frac35$$\n\n**Notice the ratio.** Both boxes hold red and green in the ratio $2:3$ — that is what makes everything below work out.\n\n**(A)** $P(E_1\\cap F_1) = \\dfrac{6}{35}$, and\n\n$$P(E_1)P(F_1) = \\frac37\\cdot\\frac25 = \\frac{6}{35}$$\n\nEqual, so **independent — true**.\n\n**(B)** $P(E_2\\cap F_2) = \\dfrac{12}{35}$, and $P(E_2)P(F_2) = \\dfrac47\\cdot\\dfrac35 = \\dfrac{12}{35}$. They are *independent*, so calling them dependent is **false**.\n\n**(C)**\n\n$$P(F_1\\mid E_1) = \\frac{6}{15} = \\frac25, \\qquad P(F_1\\mid E_2) = \\frac{8}{20} = \\frac25$$\n\nEqual — **true**. (Which is the same observation as (A): the colour tells you nothing about the box.)\n\n**(D)** $P(F_1\\mid E_1) = \\dfrac25$ while $P(F_2\\mid E_2) = \\dfrac{12}{20} = \\dfrac35$, so it is smaller, not greater. **False.**\n\n**(A) and (C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q06",

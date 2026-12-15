@@ -220,9 +220,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "stop-at-the-first-repeat",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -234,19 +234,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider an experiment of tossing a coin repeatedly until the outcomes of two consecutive tosses are same. If the probability of a random toss resulting in head is $\\dfrac13$, then the probability that the experiment stops with head is",
+   "options": [
+    "$\\dfrac13$",
+    "$\\dfrac{5}{21}$",
+    "$\\dfrac{4}{21}$",
+    "$\\dfrac27$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\dfrac{5}{21}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Write $p = \\dfrac13$ for a head and $q = \\dfrac23$ for a tail, so $pq = \\dfrac29$.\n\n**What a stopping sequence looks like.** The experiment runs on while consecutive tosses differ, so up to the moment it stops the sequence strictly alternates; it then ends with a repeated pair. Stopping *with head* means the last two tosses are $HH$, and everything before them alternates.\n\n**Sequences that start with $H$.**\n\n$$HH,\\quad HTH\\,H,\\quad HTHTH\\,H,\\ \\ldots$$\n\nThe alternating run has $k+1$ heads and $k$ tails, then one more head:\n\n$$\\sum_{k\\ge0} p^{k+1}q^{k}\\cdot p = p^2\\sum_{k\\ge0}(pq)^k = \\frac{p^2}{1-pq}$$\n\n**Sequences that start with $T$.**\n\n$$THH,\\quad THTH\\,H,\\ \\ldots$$\n\nnow with $k$ tails and $k$ heads before the final head, $k \\ge 1$:\n\n$$\\sum_{k\\ge1} p^kq^k\\cdot p = \\frac{p^2q}{1-pq}$$\n\n**Add.**\n\n$$P(\\text{stops with head}) = \\frac{p^2(1+q)}{1 - pq} = \\frac{\\tfrac19\\cdot\\tfrac53}{\\tfrac79} = \\frac{5}{27}\\cdot\\frac97 = \\frac{5}{21}$$\n\n**(B).**\n\nA quick sanity check: swapping $p \\leftrightarrow q$ gives $\\dfrac{q^2(1+p)}{1-pq} = \\dfrac{16}{21}$ for stopping with a tail, and $\\dfrac{5}{21} + \\dfrac{16}{21} = 1$ — the experiment stops with probability one.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p2-q03",
@@ -841,9 +846,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.random-variables-and-variance",
+   "pattern_id": "expectation-as-an-average-degree",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -855,18 +860,19 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider a $6\\times6$ square grid, and let $A_1, A_2, \\ldots, A_{49}$ be its $49$ points of intersection (the $7\\times7$ array of grid points), in some order. We say that $A_i$ and $A_j$ are **friends** if they are adjacent along a row or along a column. Assume that each point $A_i$ has an equal chance of being chosen.\n\nLet $p_i$ be the probability that a randomly chosen point has $i$ many friends, $i = 0,1,2,3,4$. Let $X$ be a random variable such that for $i = 0,1,2,3,4$, the probability $P(X = i) = p_i$. Then the value of $7E(X)$ is",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 24,
+    "text": "24"
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Do not find the distribution.** $X$ counts a point's friends, so $E(X)$ is the average number of friends per point — and that is settled by counting friendships, not points.\n\n**Count the friendships.** In the $7\\times7$ array of points there are, in each of the $7$ rows, $6$ horizontally adjacent pairs, and likewise down each of the $7$ columns:\n\n$$7\\cdot6 + 7\\cdot6 = 84 \\text{ friendships}$$\n\n**Each friendship is counted by both of its points,** so the total of all $49$ friend-counts is $2\\times84 = 168$ and\n\n$$E(X) = \\frac{168}{49} = \\frac{24}{7}$$\n\n$$7E(X) = \\boxed{24}$$\n\n(For the record, the distribution is $p_2 = \\tfrac{4}{49}$ at the corners, $p_3 = \\tfrac{20}{49}$ along the edges, $p_4 = \\tfrac{25}{49}$ inside, and $p_0 = p_1 = 0$ — and $\\tfrac{8 + 60 + 100}{49} = \\tfrac{168}{49}$ as before.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p2-q17",
@@ -880,9 +886,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "count-the-adjacent-pairs-in-a-grid",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -894,18 +900,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider a $6\\times6$ square grid, and let $A_1, A_2, \\ldots, A_{49}$ be its $49$ points of intersection (the $7\\times7$ array of grid points), in some order. We say that $A_i$ and $A_j$ are **friends** if they are adjacent along a row or along a column. Assume that each point $A_i$ has an equal chance of being chosen.\n\nTwo distinct points are chosen randomly out of the points $A_1, A_2, \\ldots, A_{49}$. Let $p$ be the probability that they are friends. Then the value of $7p$ is",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.5,
+    "text": "0.5",
+    "tolerance": 0.01
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Favourable pairs.** In the $7\\times7$ array there are $6$ adjacent pairs along each of the $7$ rows and $6$ along each of the $7$ columns:\n\n$$7\\cdot6 + 7\\cdot6 = 84$$\n\n**All pairs.**\n\n$$\\binom{49}{2} = \\frac{49\\cdot48}{2} = 1176$$\n\n**Hence**\n\n$$p = \\frac{84}{1176} = \\frac{1}{14}, \\qquad 7p = \\boxed{0.5}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p2-q18",

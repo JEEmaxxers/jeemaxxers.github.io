@@ -1,0 +1,163 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.random-variables-and-variance",
+ "subtopicSlug": "random-variables-and-variance",
+ "subtopicName": "Random variables, mean and variance",
+ "patterns": [
+  {
+   "id": "expectation-as-an-average-degree",
+   "name": "An expectation that is really an average degree",
+   "approach_note": "When $X$ counts a point's neighbours, do not find the distribution. Every adjacent pair contributes to exactly two points, so $E(X) = \\dfrac{2\\,(\\text{number of pairs})}{\\text{number of points}}$ - the handshake count, in one line.",
+   "count": 1
+  },
+  {
+   "id": "probabilities-on-a-straight-line",
+   "name": "Probabilities that lie on a straight line",
+   "approach_note": "Write $p(x) = a + bx$ and impose the two conditions you are given - the probabilities summing to $1$ and the stated mean. Two linear equations fix $a$ and $b$; then $E(X^2)$ and the variance are plain sums.",
+   "count": 1
+  },
+  {
+   "id": "mean-of-an-absolute-difference-count",
+   "name": "The mean of an absolute difference between two counts",
+   "approach_note": "With a fixed number of items drawn, one count determines the other, so $X$ is a function of a single hypergeometric variable. Tabulate the few possible splits with weights $\\binom{m}{k}\\binom{n}{r-k}$ and sum $|{\\cdot}|$ against them - no distributional identity is needed.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2024,
+  2023
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p2-q11",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.random-variables-and-variance",
+   "pattern_id": "mean-of-an-absolute-difference-count",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A bookshelf contains $6$ distinct books of Mathematics and $5$ distinct books of Physics. From these $11$ books, $6$ books are chosen at random. Let $X$ be the absolute value of the difference between the number of Mathematics books chosen and the number of Physics books chosen. If $\\alpha$ is the mean of the random variable $X$, then the value of $77\\alpha$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 100,
+    "text": "100"
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**One variable, not two.** If $m$ Mathematics books are chosen then $6 - m$ Physics books are, so\n\n$$X = |m - (6-m)| = |2m - 6|$$\n\nand $m$ runs from $1$ (there are only $5$ Physics books) to $6$.\n\n**Weights.** $\\dbinom{11}{6} = 462$, and the number of ways to choose $m$ Mathematics and $6-m$ Physics books is $\\dbinom{6}{m}\\dbinom{5}{6-m}$:\n\n| $m$ | $6-m$ | ways | $X$ | ways $\\times X$ |\n| ---: | ---: | ---: | ---: | ---: |\n| 1 | 5 | $6\\cdot1 = 6$ | 4 | 24 |\n| 2 | 4 | $15\\cdot5 = 75$ | 2 | 150 |\n| 3 | 3 | $20\\cdot10 = 200$ | 0 | 0 |\n| 4 | 2 | $15\\cdot10 = 150$ | 2 | 300 |\n| 5 | 1 | $6\\cdot5 = 30$ | 4 | 120 |\n| 6 | 0 | $1\\cdot1 = 1$ | 6 | 6 |\n\nThe ways total $6+75+200+150+30+1 = 462$ ✓, and the last column totals $600$.\n\n**Hence**\n\n$$\\alpha = E(X) = \\frac{600}{462} = \\frac{100}{77}, \\qquad 77\\alpha = \\boxed{100}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p1-q13",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.random-variables-and-variance",
+   "pattern_id": "probabilities-on-a-straight-line",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $X$ be a random variable, and let $P(X = x)$ denote the probability that $X$ takes the value $x$. Suppose that the points $\\left(x, P(X=x)\\right)$, $x = 0,1,2,3,4$, lie on a fixed straight line in the $xy$-plane, and $P(X = x) = 0$ for all $x \\in \\mathbb{R} - \\{0,1,2,3,4\\}$. If the mean of $X$ is $\\dfrac52$, and the variance of $X$ is $\\alpha$, then the value of $24\\alpha$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 42,
+    "text": "42"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Write the line.** $P(X = x) = a + bx$ for $x = 0,1,2,3,4$.\n\n**Two conditions.** The probabilities sum to $1$:\n\n$$\\sum_{x=0}^{4}(a + bx) = 5a + 10b = 1$$\n\nand the mean is $\\tfrac52$:\n\n$$\\sum_{x=0}^{4}x(a+bx) = 10a + 30b = \\frac52$$\n\n**Solve.** The second equation is $2(5a + 10b) + 10b = 2 + 10b$, so\n\n$$2 + 10b = \\frac52 \\quad\\Longrightarrow\\quad b = \\frac{1}{20}, \\qquad a = \\frac{1 - 10b}{5} = \\frac{1}{10}$$\n\n$$P(X = x) = \\frac{2 + x}{20} \\quad\\Longrightarrow\\quad \\frac{2}{20}, \\frac{3}{20}, \\frac{4}{20}, \\frac{5}{20}, \\frac{6}{20}$$\n\n(These sum to $1$ and give the mean $\\tfrac{50}{20} = \\tfrac52$, as required.)\n\n**Second moment and variance.**\n\n$$E\\left(X^2\\right) = \\frac{0\\cdot2 + 1\\cdot3 + 4\\cdot4 + 9\\cdot5 + 16\\cdot6}{20} = \\frac{160}{20} = 8$$\n\n$$\\alpha = 8 - \\left(\\frac52\\right)^2 = 8 - \\frac{25}{4} = \\frac74$$\n\n$$24\\alpha = 24\\cdot\\frac74 = \\boxed{42}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q16",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.random-variables-and-variance",
+   "pattern_id": "expectation-as-an-average-degree",
+   "format": "numerical",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider a $6\\times6$ square grid, and let $A_1, A_2, \\ldots, A_{49}$ be its $49$ points of intersection (the $7\\times7$ array of grid points), in some order. We say that $A_i$ and $A_j$ are **friends** if they are adjacent along a row or along a column. Assume that each point $A_i$ has an equal chance of being chosen.\n\nLet $p_i$ be the probability that a randomly chosen point has $i$ many friends, $i = 0,1,2,3,4$. Let $X$ be a random variable such that for $i = 0,1,2,3,4$, the probability $P(X = i) = p_i$. Then the value of $7E(X)$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 24,
+    "text": "24"
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Do not find the distribution.** $X$ counts a point's friends, so $E(X)$ is the average number of friends per point — and that is settled by counting friendships, not points.\n\n**Count the friendships.** In the $7\\times7$ array of points there are, in each of the $7$ rows, $6$ horizontally adjacent pairs, and likewise down each of the $7$ columns:\n\n$$7\\cdot6 + 7\\cdot6 = 84 \\text{ friendships}$$\n\n**Each friendship is counted by both of its points,** so the total of all $49$ friend-counts is $2\\times84 = 168$ and\n\n$$E(X) = \\frac{168}{49} = \\frac{24}{7}$$\n\n$$7E(X) = \\boxed{24}$$\n\n(For the record, the distribution is $p_2 = \\tfrac{4}{49}$ at the corners, $p_3 = \\tfrac{20}{49}$ along the edges, $p_4 = \\tfrac{25}{49}$ inside, and $p_0 = p_1 = 0$ — and $\\tfrac{8 + 60 + 100}{49} = \\tfrac{168}{49}$ as before.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

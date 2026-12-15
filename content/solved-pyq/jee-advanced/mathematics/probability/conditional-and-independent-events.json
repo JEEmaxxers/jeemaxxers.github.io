@@ -1,0 +1,245 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.conditional-and-independent-events",
+ "subtopicSlug": "conditional-and-independent-events",
+ "subtopicName": "Conditional probability and independent events",
+ "patterns": [
+  {
+   "id": "conditioning-on-a-compound-event",
+   "name": "Conditioning on a compound event",
+   "approach_note": "Go back to the definition $P(E\\mid F)=P(E\\cap F)/P(F)$ and simplify the intersection with set algebra *before* reaching for numbers — a term like $B\\cap\\bar B$ is empty and disappears. Recover the missing pieces from $P(A)=P(A\\cap B)+P(A\\cap\\bar B)$, which is usually faster than the inclusion–exclusion identity.",
+   "count": 1
+  },
+  {
+   "id": "draws-without-replacement-fix-the-total",
+   "name": "Draws without replacement, with the total unknown",
+   "approach_note": "Write each sequential draw as a fraction with a shrinking denominator, and read the conditional probability as the last factor alone - the earlier draws cancel out of it. That single factor is usually a linear equation for the unknown total, and the other datum is then a check.",
+   "count": 1
+  },
+  {
+   "id": "read-the-event-descriptions-exactly",
+   "name": "Read each event's wording before computing anything",
+   "approach_note": "'$A$ happens, given that $B$ does not' is a conditional probability, not the joint event $A\\cap B'$ - and the two give different answers, both of which may be on the option list. Translate each description into symbols first; the algebra afterwards is just multiplying complements.",
+   "count": 1
+  },
+  {
+   "id": "checking-independence-after-mixing-two-boxes",
+   "name": "Checking independence after two boxes are mixed",
+   "approach_note": "Independence is a numerical check, not an intuition: compare $P(E\\cap F)$ with $P(E)P(F)$. When the two boxes happen to have the same colour ratio, every such check succeeds and the conditional probabilities agree across boxes - which is exactly what these questions are testing.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2025,
+  2024,
+  2022
+ ],
+ "formats": [
+  "multi",
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q05",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "checking-independence-after-mixing-two-boxes",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Suppose that Box I contains $6$ red balls and $9$ green balls, and Box II contains $8$ red balls and $12$ green balls. All the balls of Box I and Box II are mixed together and a ball is chosen at random from them. Let $E_1$ be the event that the ball chosen belonged to Box I and let $E_2$ be the event that the ball chosen belonged to Box II. Let $F_1$ be the event that the ball chosen is red and let $F_2$ be the event that the ball chosen is green. Then which of the following statements is (are) TRUE?",
+   "options": [
+    "The events $E_1$ and $F_1$ are independent",
+    "The events $E_2$ and $F_2$ are dependent",
+    "The conditional probability $P\\left(F_1\\mid E_1\\right)$ is equal to the conditional probability $P\\left(F_1\\mid E_2\\right)$",
+    "The conditional probability $P\\left(F_1\\mid E_1\\right)$ is greater than the conditional probability $P\\left(F_2\\mid E_2\\right)$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2
+    ],
+    "text": "(1), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The pooled bag.** Box I contributes $6$ red and $9$ green, Box II contributes $8$ red and $12$ green: $35$ balls in all, $14$ red and $21$ green.\n\n$$P(E_1) = \\frac{15}{35} = \\frac37, \\quad P(E_2) = \\frac{20}{35} = \\frac47, \\quad P(F_1) = \\frac{14}{35} = \\frac25, \\quad P(F_2) = \\frac35$$\n\n**Notice the ratio.** Both boxes hold red and green in the ratio $2:3$ — that is what makes everything below work out.\n\n**(A)** $P(E_1\\cap F_1) = \\dfrac{6}{35}$, and\n\n$$P(E_1)P(F_1) = \\frac37\\cdot\\frac25 = \\frac{6}{35}$$\n\nEqual, so **independent — true**.\n\n**(B)** $P(E_2\\cap F_2) = \\dfrac{12}{35}$, and $P(E_2)P(F_2) = \\dfrac47\\cdot\\dfrac35 = \\dfrac{12}{35}$. They are *independent*, so calling them dependent is **false**.\n\n**(C)**\n\n$$P(F_1\\mid E_1) = \\frac{6}{15} = \\frac25, \\qquad P(F_1\\mid E_2) = \\frac{8}{20} = \\frac25$$\n\nEqual — **true**. (Which is the same observation as (A): the colour tells you nothing about the box.)\n\n**(D)** $P(F_1\\mid E_1) = \\dfrac25$ while $P(F_2\\mid E_2) = \\dfrac{12}{20} = \\dfrac35$, so it is smaller, not greater. **False.**\n\n**(A) and (C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p1-q02",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2025-p1",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "read-the-event-descriptions-exactly",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Three students $S_1$, $S_2$, and $S_3$ are given a problem to solve. Consider the following events:\n\n$U$: At least one of $S_1$, $S_2$, and $S_3$ can solve the problem,\n$V$: $S_1$ can solve the problem, given that neither $S_2$ nor $S_3$ can solve the problem,\n$W$: $S_2$ can solve the problem and $S_3$ cannot solve the problem,\n$T$: $S_3$ can solve the problem.\n\nFor any event $E$, let $P(E)$ denote the probability of $E$. If\n\n$$P(U) = \\frac12, \\qquad P(V) = \\frac{1}{10}, \\qquad\\text{and}\\qquad P(W) = \\frac{1}{12}$$\n\nthen $P(T)$ is equal to",
+   "options": [
+    "$\\dfrac{13}{36}$",
+    "$\\dfrac13$",
+    "$\\dfrac{19}{60}$",
+    "$\\dfrac14$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\dfrac{13}{36}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Let $p_i$ be the probability that $S_i$ solves the problem and $q_i = 1 - p_i$; the three students work independently.\n\n**Translate each line carefully.**\n\n* $P(U) = 1 - q_1q_2q_3 = \\dfrac12 \\quad\\Longrightarrow\\quad q_1q_2q_3 = \\dfrac12$\n\n* $V$ is worded as a *conditional* probability — $S_1$ solves it, **given** that the other two do not. By independence the condition changes nothing about $S_1$:\n\n$$P(V) = P\\left(S_1 \\mid S_2'\\cap S_3'\\right) = p_1 = \\frac{1}{10} \\quad\\Longrightarrow\\quad q_1 = \\frac{9}{10}$$\n\n* $P(W) = p_2q_3 = \\dfrac{1}{12}$\n\n**Now unwind.** From the first two,\n\n$$q_2q_3 = \\frac{1/2}{9/10} = \\frac59$$\n\nAdd $P(W)$ to it, and the $q_2$, $p_2$ collapse:\n\n$$q_3 = q_2q_3 + p_2q_3 = \\frac59 + \\frac{1}{12} = \\frac{20}{36} + \\frac{3}{36} = \\frac{23}{36}$$\n\n$$P(T) = p_3 = 1 - \\frac{23}{36} = \\frac{13}{36}$$\n\n**(A).**\n\n**The trap.** Read $V$ instead as the *joint* event $S_1\\cap S_2'\\cap S_3'$ and the same working gives $q_2q_3 = \\tfrac12 + \\tfrac1{10} = \\tfrac35$, then $q_3 = \\tfrac{41}{60}$ and $p_3 = \\tfrac{19}{60}$ — which is option (C), sitting on the list waiting for exactly that misreading. The words \"given that\" decide it.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q09",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 9,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "draws-without-replacement-fix-the-total",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A bag contains $N$ balls out of which $3$ balls are white, $6$ balls are green, and the remaining balls are blue. Assume that the balls are identical otherwise. Three balls are drawn randomly one after the other without replacement. For $i = 1,2,3$, let $W_i$, $G_i$, and $B_i$ denote the events that the ball drawn in the $i^{\\text{th}}$ draw is a white ball, green ball, and blue ball, respectively. If the probability $P\\left(W_1\\cap G_2\\cap B_3\\right) = \\dfrac{2}{5N}$ and the conditional probability $P\\left(B_3\\mid W_1\\cap G_2\\right) = \\dfrac29$, then $N$ equals",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 11,
+    "text": "11"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Write the sequential probability.** There are $N - 9$ blue balls, so\n\n$$P\\left(W_1\\cap G_2\\cap B_3\\right) = \\frac{3}{N}\\cdot\\frac{6}{N-1}\\cdot\\frac{N-9}{N-2}$$\n\n**The conditional probability is just the last factor** — the first two draws are exactly what is being conditioned on:\n\n$$P\\left(B_3\\mid W_1\\cap G_2\\right) = \\frac{N-9}{N-2} = \\frac29$$\n\n$$9(N-9) = 2(N-2) \\quad\\Longrightarrow\\quad 9N - 81 = 2N - 4 \\quad\\Longrightarrow\\quad 7N = 77 \\quad\\Longrightarrow\\quad N = 11$$\n\n**Check against the other datum.**\n\n$$\\frac{3}{11}\\cdot\\frac{6}{10}\\cdot\\frac{2}{9} = \\frac{36}{990} = \\frac{2}{55} = \\frac{2}{5\\cdot 11} \\ \\checkmark$$\n\n$$N = \\boxed{11}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q17",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "conditioning-on-a-compound-event",
+   "format": "single",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Suppose that\n\n* Box-I contains $8$ red, $3$ blue and $5$ green balls,\n* Box-II contains $24$ red, $9$ blue and $15$ green balls,\n* Box-III contains $1$ blue, $12$ green and $3$ yellow balls,\n* Box-IV contains $10$ green, $16$ orange and $6$ white balls.\n\nA ball is chosen randomly from Box-I; call this ball $b$. If $b$ is red then a ball is chosen randomly from Box-II, if $b$ is blue then a ball is chosen randomly from Box-III, and if $b$ is green then a ball is chosen randomly from Box-IV. The conditional probability of the event 'one of the chosen balls is white' given that the event 'at least one of the chosen balls is green' has happened, is equal to",
+   "options": [
+    "$\\dfrac{15}{256}$",
+    "$\\dfrac{3}{16}$",
+    "$\\dfrac{5}{52}$",
+    "$\\dfrac18$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{5}{52}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The first draw.** Box-I holds $16$ balls, so\n\n$$P(\\text{red}) = \\frac{8}{16} = \\frac12, \\qquad P(\\text{blue}) = \\frac{3}{16}, \\qquad P(\\text{green}) = \\frac{5}{16}$$\n\n**The event $W$ (a white ball).** White occurs only in Box-IV, which is reached only when $b$ is green:\n\n$$P(W) = \\frac{5}{16}\\cdot\\frac{6}{32} = \\frac{15}{256}$$\n\n**The event $G$ (at least one green).** Three disjoint ways:\n\n* $b$ red, then green from Box-II: $\\dfrac12\\cdot\\dfrac{15}{48} = \\dfrac{5}{32}$\n* $b$ blue, then green from Box-III: $\\dfrac{3}{16}\\cdot\\dfrac{12}{16} = \\dfrac{9}{64}$\n* $b$ green (the second ball is then irrelevant): $\\dfrac{5}{16}$\n\n$$P(G) = \\frac{10}{64} + \\frac{9}{64} + \\frac{20}{64} = \\frac{39}{64}$$\n\n**The overlap.** If a white ball appears then $b$ was green, so $G$ has already happened:\n\n$$P(W\\cap G) = P(W) = \\frac{15}{256}$$\n\n**Divide.**\n\n$$P(W\\mid G) = \\frac{15/256}{39/64} = \\frac{15}{256}\\cdot\\frac{64}{39} = \\frac{15}{156} = \\frac{5}{52}$$\n\n**(C).** Note that $\\dfrac{15}{256}$ is $P(W)$ itself — option (A) is there for anyone who forgets to condition.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

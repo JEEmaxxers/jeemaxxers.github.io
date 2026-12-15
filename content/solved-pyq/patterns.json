@@ -2593,6 +2593,21 @@
    "id": "conditioning-on-a-compound-event",
    "name": "Conditioning on a compound event",
    "approach_note": "Go back to the definition $P(E\\mid F)=P(E\\cap F)/P(F)$ and simplify the intersection with set algebra *before* reaching for numbers — a term like $B\\cap\\bar B$ is empty and disappears. Recover the missing pieces from $P(A)=P(A\\cap B)+P(A\\cap\\bar B)$, which is usually faster than the inclusion–exclusion identity."
+  },
+  {
+   "id": "draws-without-replacement-fix-the-total",
+   "name": "Draws without replacement, with the total unknown",
+   "approach_note": "Write each sequential draw as a fraction with a shrinking denominator, and read the conditional probability as the last factor alone - the earlier draws cancel out of it. That single factor is usually a linear equation for the unknown total, and the other datum is then a check."
+  },
+  {
+   "id": "read-the-event-descriptions-exactly",
+   "name": "Read each event's wording before computing anything",
+   "approach_note": "'$A$ happens, given that $B$ does not' is a conditional probability, not the joint event $A\\cap B'$ - and the two give different answers, both of which may be on the option list. Translate each description into symbols first; the algebra afterwards is just multiplying complements."
+  },
+  {
+   "id": "checking-independence-after-mixing-two-boxes",
+   "name": "Checking independence after two boxes are mixed",
+   "approach_note": "Independence is a numerical check, not an intuition: compare $P(E\\cap F)$ with $P(E)P(F)$. When the two boxes happen to have the same colour ratio, every such check succeeds and the conditional probabilities agree across boxes - which is exactly what these questions are testing."
   }
  ],
  "mat.probability.counting-based-probability": [
@@ -2610,6 +2625,21 @@
    "id": "probability-of-a-perfect-pairing",
    "name": "Probability that every drawn pair is mixed",
    "approach_note": "Count the total number of ways to split the objects into unordered pairs placed in order, $\\dfrac{(2n)!}{2^n}$, and the favourable ones, $(n!)^2$ — one factor for choosing which object of each type lands in each pair. Dividing is far safer than chaining conditional probabilities draw by draw."
+  },
+  {
+   "id": "inclusion-exclusion-from-pairwise-unions",
+   "name": "Inclusion-exclusion when the data are unions, not intersections",
+   "approach_note": "Survey data often gives $|A\\cup B|$ where the calculation wants $|A\\cap B|$; convert each with $|A\\cap B| = |A| + |B| - |A\\cup B|$ before anything else. Then 'at least two' is the sum of the three exactly-two counts plus the all-three count, and 'at most one' is the complement."
+  },
+  {
+   "id": "lattice-points-then-triangles-of-integer-area",
+   "name": "List the lattice points, then count the triangles",
+   "approach_note": "Solve the constraints for integer points first and write them all down - there are usually few, and they often fall on two or three vertical lines. For three lattice points the doubled area $|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$ is an integer, so the area is a positive integer exactly when that determinant is non-zero and even."
+  },
+  {
+   "id": "count-the-adjacent-pairs-in-a-grid",
+   "name": "Count the adjacent pairs in a grid",
+   "approach_note": "In an $m\\times m$ array of points there are $m(m-1)$ horizontal neighbouring pairs and as many vertical ones, so $2m(m-1)$ in all. Divide by $\\binom{m^2}{2}$ for the probability that two points chosen at random are neighbours."
   }
  ],
  "mat.probability.random-variables-and-variance": [
@@ -2617,6 +2647,21 @@
    "id": "variance-of-a-hypergeometric-count",
    "name": "Variance of a count drawn without replacement",
    "approach_note": "Drawing without replacement makes the trials dependent, so the binomial formula $npq$ does **not** apply. Build the distribution by counting: $P(X=k)=\\binom{a}{k}\\binom{b}{n-k}\\big/\\binom{a+b}{n}$. Keep every probability over the common denominator $\\binom{a+b}{n}$ throughout, compute $E[X]$ and $E[X^{2}]$ as integers over it, and only subtract at the very end."
+  },
+  {
+   "id": "expectation-as-an-average-degree",
+   "name": "An expectation that is really an average degree",
+   "approach_note": "When $X$ counts a point's neighbours, do not find the distribution. Every adjacent pair contributes to exactly two points, so $E(X) = \\dfrac{2\\,(\\text{number of pairs})}{\\text{number of points}}$ - the handshake count, in one line."
+  },
+  {
+   "id": "probabilities-on-a-straight-line",
+   "name": "Probabilities that lie on a straight line",
+   "approach_note": "Write $p(x) = a + bx$ and impose the two conditions you are given - the probabilities summing to $1$ and the stated mean. Two linear equations fix $a$ and $b$; then $E(X^2)$ and the variance are plain sums."
+  },
+  {
+   "id": "mean-of-an-absolute-difference-count",
+   "name": "The mean of an absolute difference between two counts",
+   "approach_note": "With a fixed number of items drawn, one count determines the other, so $X$ is a function of a single hypergeometric variable. Tabulate the few possible splits with weights $\\binom{m}{k}\\binom{n}{r-k}$ and sum $|{\\cdot}|$ against them - no distributional identity is needed."
   }
  ],
  "mat.probability.repeated-trials": [
@@ -2639,6 +2684,16 @@
    "id": "equal-binomial-probabilities-fix-the-bias",
    "name": "Equal binomial probabilities fixing the bias",
    "approach_note": "For a **biased** coin the same equality instead determines $p$: cancel the common factor $p^{\\min}q^{\\min}$ from both sides and you are left with a linear relation between $p$ and $q$, which $p+q=1$ then solves. Expect ugly fractions like $\\tfrac56$ — and factor the common $q^{n}$ out of the final sum rather than adding decimals."
+  },
+  {
+   "id": "two-player-duel-on-the-score-difference",
+   "name": "A two-player duel, tracked by the score difference",
+   "approach_note": "When each round awards the same points to whoever wins it, the comparison after $n$ rounds depends only on how many rounds each player won, never on the totals. Count rounds as win / draw / loss with probabilities fixed once, then ask for the number of wins against the number of losses - and use the symmetry $P(\\text{more wins}) = P(\\text{more losses})$ to get one from the other."
+  },
+  {
+   "id": "stop-at-the-first-repeat",
+   "name": "Tossing until two consecutive outcomes agree",
+   "approach_note": "Before the experiment stops the sequence must alternate, so the whole history is an alternating run followed by one repeat. Split on the first toss, write the alternating run as a geometric series in $pq$, and sum."
   }
  ],
  "mat.probability.total-probability-and-bayes": [

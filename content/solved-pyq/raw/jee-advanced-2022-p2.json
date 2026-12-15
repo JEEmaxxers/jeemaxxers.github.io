@@ -913,9 +913,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "conditioning-on-a-compound-event",
    "format": "single",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -927,19 +927,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Suppose that\n\n* Box-I contains $8$ red, $3$ blue and $5$ green balls,\n* Box-II contains $24$ red, $9$ blue and $15$ green balls,\n* Box-III contains $1$ blue, $12$ green and $3$ yellow balls,\n* Box-IV contains $10$ green, $16$ orange and $6$ white balls.\n\nA ball is chosen randomly from Box-I; call this ball $b$. If $b$ is red then a ball is chosen randomly from Box-II, if $b$ is blue then a ball is chosen randomly from Box-III, and if $b$ is green then a ball is chosen randomly from Box-IV. The conditional probability of the event 'one of the chosen balls is white' given that the event 'at least one of the chosen balls is green' has happened, is equal to",
+   "options": [
+    "$\\dfrac{15}{256}$",
+    "$\\dfrac{3}{16}$",
+    "$\\dfrac{5}{52}$",
+    "$\\dfrac18$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{5}{52}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The first draw.** Box-I holds $16$ balls, so\n\n$$P(\\text{red}) = \\frac{8}{16} = \\frac12, \\qquad P(\\text{blue}) = \\frac{3}{16}, \\qquad P(\\text{green}) = \\frac{5}{16}$$\n\n**The event $W$ (a white ball).** White occurs only in Box-IV, which is reached only when $b$ is green:\n\n$$P(W) = \\frac{5}{16}\\cdot\\frac{6}{32} = \\frac{15}{256}$$\n\n**The event $G$ (at least one green).** Three disjoint ways:\n\n* $b$ red, then green from Box-II: $\\dfrac12\\cdot\\dfrac{15}{48} = \\dfrac{5}{32}$\n* $b$ blue, then green from Box-III: $\\dfrac{3}{16}\\cdot\\dfrac{12}{16} = \\dfrac{9}{64}$\n* $b$ green (the second ball is then irrelevant): $\\dfrac{5}{16}$\n\n$$P(G) = \\frac{10}{64} + \\frac{9}{64} + \\frac{20}{64} = \\frac{39}{64}$$\n\n**The overlap.** If a white ball appears then $b$ was green, so $G$ has already happened:\n\n$$P(W\\cap G) = P(W) = \\frac{15}{256}$$\n\n**Divide.**\n\n$$P(W\\mid G) = \\frac{15/256}{39/64} = \\frac{15}{256}\\cdot\\frac{64}{39} = \\frac{15}{156} = \\frac{5}{52}$$\n\n**(C).** Note that $\\dfrac{15}{256}$ is $P(W)$ itself — option (A) is there for anyone who forgets to condition.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q18",

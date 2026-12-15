@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **96** |
+| **Published** | **110** |
 | Held (not published) | 0 |
-| Not yet transcribed | 414 |
+| Not yet transcribed | 400 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -82,6 +82,7 @@ key, and the marking scheme of its own section (section 8).
 | Mathematics — Conic Sections | 15 | 15 | 0 | 4 | 13 |
 | Physics — Electrostatics | 15 | 15 | 0 | 4 | 15 |
 | Mathematics — Limits, Continuity & Differentiability | 14 | 14 | 0 | 2 | 16 |
+| Mathematics — Probability | 14 | 14 | 0 | 5 | 12 |
 
 The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
 is now published: its crop was blank because of the pipeline's `deblue` step,
@@ -220,12 +221,43 @@ as $x 	o \infty$ — the limit is zero precisely when the envelope is, since the
 oscillating factor reaches $\pm 1$ along a sequence; that is the whole of the
 2024 Paper 2 multi-correct, and it is the step most solutions skip.
 
+**Probability — all 14 published, every official answer matched**
+
+Nine are officially keyed and the derivation agrees with all nine; the other
+five have no key entry and are published as **Derived — verify** (2022 Paper 1
+Q3, the two 2023 Paper 2 grid questions, 2025 Paper 2 Q11 and 2026 Paper 2
+Q11). Two of those five were checked a second way: the lattice-point count and
+the triangle count in 2023 Paper 1 Q6 were reproduced by enumeration, and the
+$inom{12}{3} = 220$ that comes out of it is the denominator printed in all
+four options, which is a strong confirmation that the point set is right.
+
+2025 Paper 1 Q2 is the question of the chapter, and it turns on reading rather
+than algebra. The event $V$ is worded "$S_1$ can solve the problem, **given
+that** neither $S_2$ nor $S_3$ can" — a conditional probability, so
+$P(V) = p_1$ and the answer is $13/36$. Read it instead as the joint event
+$S_1\cap S_2'\cap S_3'$ and the same working gives $19/60$, which is also on
+the option list. Our derivation first took the joint reading, the key read-back
+caught the disagreement, and re-reading the wording settled it for the official
+answer; the published solution now shows both readings and says which words
+decide it. That is the clearest argument yet for the key read-back step: the
+derivation was internally consistent and still wrong.
+
+Two crops in this chapter (2022 Paper 1 Q3 and Q16) were blank from the
+`deblue` defect and were recovered from the archive's page renders.
+
+Ten patterns were new; three questions reused existing ones. The chapter's
+recurring move is refusing to compute a distribution: the grid expectation is
+an average degree (every friendship counted twice, $168/49$), the two-player
+duel depends only on wins against losses with the symmetry
+$P(	ext{more wins}) = P(	ext{more losses})$ doing half the work, and the
+bookshelf mean is one small table rather than a hypergeometric identity.
+
 ### Combined
 
-1101 published, 15 held, 414 still to transcribe, of 1530 questions across the
+1115 published, 15 held, 400 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 725 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 731 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.

@@ -1,0 +1,170 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.counting-based-probability",
+ "subtopicSlug": "counting-based-probability",
+ "subtopicName": "Probability by counting favourable cases",
+ "patterns": [
+  {
+   "id": "inclusion-exclusion-from-pairwise-unions",
+   "name": "Inclusion-exclusion when the data are unions, not intersections",
+   "approach_note": "Survey data often gives $|A\\cup B|$ where the calculation wants $|A\\cap B|$; convert each with $|A\\cap B| = |A| + |B| - |A\\cup B|$ before anything else. Then 'at least two' is the sum of the three exactly-two counts plus the all-three count, and 'at most one' is the complement.",
+   "count": 1
+  },
+  {
+   "id": "lattice-points-then-triangles-of-integer-area",
+   "name": "List the lattice points, then count the triangles",
+   "approach_note": "Solve the constraints for integer points first and write them all down - there are usually few, and they often fall on two or three vertical lines. For three lattice points the doubled area $|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$ is an integer, so the area is a positive integer exactly when that determinant is non-zero and even.",
+   "count": 1
+  },
+  {
+   "id": "count-the-adjacent-pairs-in-a-grid",
+   "name": "Count the adjacent pairs in a grid",
+   "approach_note": "In an $m\\times m$ array of points there are $m(m-1)$ horizontal neighbouring pairs and as many vertical ones, so $2m(m-1)$ in all. Divide by $\\binom{m^2}{2}$ for the probability that two points chosen at random are neighbours.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2023,
+  2022
+ ],
+ "formats": [
+  "single",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2023-p1-q06",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "lattice-points-then-triangles-of-integer-area",
+   "format": "single",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $X = \\left\\{(x,y)\\in\\mathbb{Z}\\times\\mathbb{Z} : \\dfrac{x^2}{8} + \\dfrac{y^2}{20} < 1 \\text{ and } y^2 < 5x\\right\\}$. Three distinct points $P$, $Q$ and $R$ are randomly chosen from $X$. Then the probability that $P$, $Q$ and $R$ form a triangle whose area is a positive integer, is",
+   "options": [
+    "$\\dfrac{71}{220}$",
+    "$\\dfrac{73}{220}$",
+    "$\\dfrac{79}{220}$",
+    "$\\dfrac{83}{220}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{73}{220}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Find $X$.** The condition $y^2 < 5x$ forces $x \\ge 1$, and $\\dfrac{x^2}{8} < 1$ forces $x \\le 2$.\n\n* $x = 1$: $y^2 < 5$ and $\\dfrac18 + \\dfrac{y^2}{20} < 1$, so $y \\in \\{-2,-1,0,1,2\\}$ — **5 points**.\n* $x = 2$: $y^2 < 10$ and $\\dfrac12 + \\dfrac{y^2}{20} < 1$ gives $y^2 < 10$, so $y \\in \\{-3,\\ldots,3\\}$ — **7 points**.\n\nSo $|X| = 12$ and $\\dbinom{12}{3} = 220$ — which is the denominator in every option, a useful confirmation.\n\n**When is the area a positive integer?** For lattice points the doubled area\n\n$$D = (x_2 - x_1)(y_3-y_1) - (x_3-x_1)(y_2-y_1)$$\n\nis an integer, and the area is $\\tfrac{|D|}{2}$. So the area is a positive integer exactly when $D$ is **non-zero and even**.\n\n**Count.** The points lie on just two vertical lines, so any triple has two points on one line and one on the other (three collinear points on one line give $D = 0$).\n\nTake $P = (c, y_1)$, $Q = (c, y_2)$ on one line and $R$ on the other, a horizontal distance $1$ away. Then\n\n$$|D| = |y_2 - y_1|\\cdot 1$$\n\nso the area is a positive integer exactly when $y_1$ and $y_2$ have the **same parity**.\n\n* Two points from $x=1$ ($y$-values $-2,-1,0,1,2$: three even, two odd) and one from $x=2$:\n $$\\left[\\binom32 + \\binom22\\right]\\cdot 7 = (3+1)\\cdot 7 = 28$$\n* Two points from $x=2$ ($y$-values $-3,\\ldots,3$: three even, four odd) and one from $x=1$:\n $$\\left[\\binom32 + \\binom42\\right]\\cdot 5 = (3+6)\\cdot 5 = 45$$\n\n$$28 + 45 = 73$$\n\n$$\\text{Probability} = \\frac{73}{220}$$\n\n**(B).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q17",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "count-the-adjacent-pairs-in-a-grid",
+   "format": "numerical",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider a $6\\times6$ square grid, and let $A_1, A_2, \\ldots, A_{49}$ be its $49$ points of intersection (the $7\\times7$ array of grid points), in some order. We say that $A_i$ and $A_j$ are **friends** if they are adjacent along a row or along a column. Assume that each point $A_i$ has an equal chance of being chosen.\n\nTwo distinct points are chosen randomly out of the points $A_1, A_2, \\ldots, A_{49}$. Let $p$ be the probability that they are friends. Then the value of $7p$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0.5,
+    "text": "0.5",
+    "tolerance": 0.01
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Favourable pairs.** In the $7\\times7$ array there are $6$ adjacent pairs along each of the $7$ rows and $6$ along each of the $7$ columns:\n\n$$7\\cdot6 + 7\\cdot6 = 84$$\n\n**All pairs.**\n\n$$\\binom{49}{2} = \\frac{49\\cdot48}{2} = 1176$$\n\n**Hence**\n\n$$p = \\frac{84}{1176} = \\frac{1}{14}, \\qquad 7p = \\boxed{0.5}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q03",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "inclusion-exclusion-from-pairwise-unions",
+   "format": "numerical",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "In a study about a pandemic, data of $900$ persons was collected. It was found that\n\n* $190$ persons had symptom of fever,\n* $220$ persons had symptom of cough,\n* $220$ persons had symptom of breathing problem,\n* $330$ persons had symptom of fever or cough or both,\n* $350$ persons had symptom of cough or breathing problem or both,\n* $340$ persons had symptom of fever or breathing problem or both,\n* $30$ persons had all three symptoms (fever, cough and breathing problem).\n\nIf a person is chosen randomly from these $900$ persons, then the probability that the person has at most one symptom is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0.8,
+    "text": "0.8",
+    "tolerance": 0.01
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Turn the unions into intersections.** Write $F$, $C$, $B$ for the three symptom sets.\n\n$$|F\\cap C| = 190 + 220 - 330 = 80$$\n\n$$|C\\cap B| = 220 + 220 - 350 = 90$$\n\n$$|F\\cap B| = 190 + 220 - 340 = 70$$\n\nand $|F\\cap C\\cap B| = 30$ is given.\n\n**Peel off the triple overlap.** The numbers with *exactly* two symptoms are\n\n$$80 - 30 = 50, \\qquad 90 - 30 = 60, \\qquad 70 - 30 = 40$$\n\n**Count 'at least two'.**\n\n$$50 + 60 + 40 + 30 = 180$$\n\n**Hence 'at most one'** is everyone else:\n\n$$900 - 180 = 720, \\qquad \\text{probability } = \\frac{720}{900} = \\boxed{0.8}$$\n\nNote that the individual totals $190$, $220$, $220$ are never needed again once the three pairwise intersections are in hand.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

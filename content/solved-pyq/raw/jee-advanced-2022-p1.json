@@ -233,9 +233,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.counting-based-probability",
+   "pattern_id": "inclusion-exclusion-from-pairwise-unions",
    "format": "numerical",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -247,18 +247,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "In a study about a pandemic, data of $900$ persons was collected. It was found that\n\n* $190$ persons had symptom of fever,\n* $220$ persons had symptom of cough,\n* $220$ persons had symptom of breathing problem,\n* $330$ persons had symptom of fever or cough or both,\n* $350$ persons had symptom of cough or breathing problem or both,\n* $340$ persons had symptom of fever or breathing problem or both,\n* $30$ persons had all three symptoms (fever, cough and breathing problem).\n\nIf a person is chosen randomly from these $900$ persons, then the probability that the person has at most one symptom is",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.8,
+    "text": "0.8",
+    "tolerance": 0.01
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Turn the unions into intersections.** Write $F$, $C$, $B$ for the three symptom sets.\n\n$$|F\\cap C| = 190 + 220 - 330 = 80$$\n\n$$|C\\cap B| = 220 + 220 - 350 = 90$$\n\n$$|F\\cap B| = 190 + 220 - 340 = 70$$\n\nand $|F\\cap C\\cap B| = 30$ is given.\n\n**Peel off the triple overlap.** The numbers with *exactly* two symptoms are\n\n$$80 - 30 = 50, \\qquad 90 - 30 = 60, \\qquad 70 - 30 = 40$$\n\n**Count 'at least two'.**\n\n$$50 + 60 + 40 + 30 = 180$$\n\n**Hence 'at most one'** is everyone else:\n\n$$900 - 180 = 720, \\qquad \\text{probability } = \\frac{720}{900} = \\boxed{0.8}$$\n\nNote that the individual totals $190$, $220$, $220$ are never needed again once the three pairwise intersections are in hand.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q04",
@@ -877,9 +879,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "two-player-duel-on-the-score-difference",
    "format": "single",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -891,19 +893,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Two players, $P_1$ and $P_2$, play a game against each other. In every round of the game, each player rolls a fair die once, where the six faces of the die have six distinct numbers. Let $x$ and $y$ denote the readings on the die rolled by $P_1$ and $P_2$, respectively. If $x > y$, then $P_1$ scores $5$ points and $P_2$ scores $0$ point. If $x = y$, then each player scores $2$ points. If $x < y$, then $P_1$ scores $0$ point and $P_2$ scores $5$ points. Let $X_i$ and $Y_i$ be the total scores of $P_1$ and $P_2$, respectively, after playing the $i^{\\text{th}}$ round.\n\n**List-I**\n\n(I) Probability of $\\left(X_2 \\ge Y_2\\right)$ is\n\n(II) Probability of $\\left(X_2 > Y_2\\right)$ is\n\n(III) Probability of $\\left(X_3 = Y_3\\right)$ is\n\n(IV) Probability of $\\left(X_3 > Y_3\\right)$ is\n\n**List-II**\n\n(P) $\\dfrac38$ (Q) $\\dfrac{11}{16}$ (R) $\\dfrac{5}{16}$ (S) $\\dfrac{355}{864}$ (T) $\\dfrac{77}{432}$\n\nThe correct option is:",
+   "options": [
+    "(I)$\\to$(Q); (II)$\\to$(R); (III)$\\to$(T); (IV)$\\to$(S)",
+    "(I)$\\to$(Q); (II)$\\to$(R); (III)$\\to$(T); (IV)$\\to$(T)",
+    "(I)$\\to$(P); (II)$\\to$(R); (III)$\\to$(Q); (IV)$\\to$(S)",
+    "(I)$\\to$(P); (II)$\\to$(R); (III)$\\to$(Q); (IV)$\\to$(T)"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "(I)$\\to$(Q); (II)$\\to$(R); (III)$\\to$(T); (IV)$\\to$(S)"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**One round.** Of the $36$ equally likely pairs $(x,y)$, six have $x = y$ and the remaining $30$ split evenly:\n\n$$P(\\text{win}) = \\frac{15}{36} = \\frac{5}{12}, \\qquad P(\\text{draw}) = \\frac{6}{36} = \\frac{1}{6}, \\qquad P(\\text{loss}) = \\frac{5}{12}$$\n\n**The scores only ever differ through wins and losses.** A win moves the difference $X - Y$ by $+5$, a loss by $-5$, a draw by $0$ (both gain $2$). So after $n$ rounds\n\n$$X_n - Y_n = 5\\left(\\#\\text{wins} - \\#\\text{losses}\\right)$$\n\nand every question becomes a question about counting wins against losses. Work in twelfths: $W : D : L = 5 : 2 : 5$ out of $12$.\n\n**Two rounds** ($12^2 = 144$ weighted outcomes):\n\n| wins vs losses | outcomes | weight |\n| :-- | :-- | ---: |\n| more wins | $WW,\\ WD,\\ DW$ | $25 + 10 + 10 = 45$ |\n| level | $DD,\\ WL,\\ LW$ | $4 + 25 + 25 = 54$ |\n| more losses | (mirror image) | $45$ |\n\n$$P\\left(X_2 > Y_2\\right) = \\frac{45}{144} = \\frac{5}{16} \\quad \\textbf{(II)}\\to\\textbf{(R)}$$\n\n$$P\\left(X_2 \\ge Y_2\\right) = \\frac{45 + 54}{144} = \\frac{99}{144} = \\frac{11}{16} \\quad \\textbf{(I)}\\to\\textbf{(Q)}$$\n\n**Three rounds** ($12^3 = 1728$). Level means equal wins and losses, so either all three are draws, or one win, one loss and one draw:\n\n$$2^3 + 3!\\cdot(5)(5)(2) = 8 + 300 = 308$$\n\n$$P\\left(X_3 = Y_3\\right) = \\frac{308}{1728} = \\frac{77}{432} \\quad \\textbf{(III)}\\to\\textbf{(T)}$$\n\nBy symmetry the rest splits equally between 'more wins' and 'more losses':\n\n$$P\\left(X_3 > Y_3\\right) = \\frac{1728 - 308}{2\\cdot 1728} = \\frac{710}{1728} = \\frac{355}{864} \\quad \\textbf{(IV)}\\to\\textbf{(S)}$$\n\n**(A).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q17",

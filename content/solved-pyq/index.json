@@ -3,7 +3,7 @@
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 96,
+   "count": 110,
    "years": [
     2026,
     2025,
@@ -397,7 +397,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 45,
+     "count": 59,
      "units": [
       {
        "name": "Coordinate Geometry",
@@ -699,6 +699,125 @@
              "id": "sign-of-the-integrand",
              "name": "Bound the integral from the sign of its integrand",
              "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Statistics & Probability",
+       "chapters": [
+        {
+         "id": "mat.probability",
+         "slug": "probability",
+         "fullSlug": "mat-probability",
+         "name": "Probability & Probability Distributions",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "mat.probability.conditional-and-independent-events",
+           "slug": "conditional-and-independent-events",
+           "name": "Conditional probability and independent events",
+           "count": 4,
+           "patterns": [
+            {
+             "id": "conditioning-on-a-compound-event",
+             "name": "Conditioning on a compound event",
+             "count": 1
+            },
+            {
+             "id": "draws-without-replacement-fix-the-total",
+             "name": "Draws without replacement, with the total unknown",
+             "count": 1
+            },
+            {
+             "id": "read-the-event-descriptions-exactly",
+             "name": "Read each event's wording before computing anything",
+             "count": 1
+            },
+            {
+             "id": "checking-independence-after-mixing-two-boxes",
+             "name": "Checking independence after two boxes are mixed",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.probability.counting-based-probability",
+           "slug": "counting-based-probability",
+           "name": "Probability by counting favourable cases",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "inclusion-exclusion-from-pairwise-unions",
+             "name": "Inclusion-exclusion when the data are unions, not intersections",
+             "count": 1
+            },
+            {
+             "id": "lattice-points-then-triangles-of-integer-area",
+             "name": "List the lattice points, then count the triangles",
+             "count": 1
+            },
+            {
+             "id": "count-the-adjacent-pairs-in-a-grid",
+             "name": "Count the adjacent pairs in a grid",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.probability.random-variables-and-variance",
+           "slug": "random-variables-and-variance",
+           "name": "Random variables, mean and variance",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "expectation-as-an-average-degree",
+             "name": "An expectation that is really an average degree",
+             "count": 1
+            },
+            {
+             "id": "probabilities-on-a-straight-line",
+             "name": "Probabilities that lie on a straight line",
+             "count": 1
+            },
+            {
+             "id": "mean-of-an-absolute-difference-count",
+             "name": "The mean of an absolute difference between two counts",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.probability.repeated-trials",
+           "slug": "repeated-trials",
+           "name": "Repeated trials and coin tosses",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "two-player-duel-on-the-score-difference",
+             "name": "A two-player duel, tracked by the score difference",
+             "count": 1
+            },
+            {
+             "id": "stop-at-the-first-repeat",
+             "name": "Tossing until two consecutive outcomes agree",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.probability.total-probability-and-bayes",
+           "slug": "total-probability-and-bayes",
+           "name": "Total probability and Bayes' theorem",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "total-probability-to-find-a-parameter",
+             "name": "Total probability solved backwards for a parameter",
+             "count": 2
             }
            ]
           }
@@ -7611,10 +7730,10 @@
   }
  },
  "totals": {
-  "published": 1101,
+  "published": 1115,
   "held": 15,
-  "notTranscribed": 414,
+  "notTranscribed": 400,
   "subtopics": 274,
-  "patterns": 850
+  "patterns": 861
  }
 }

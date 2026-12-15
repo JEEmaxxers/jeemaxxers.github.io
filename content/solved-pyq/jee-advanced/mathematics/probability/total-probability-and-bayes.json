@@ -1,0 +1,118 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.total-probability-and-bayes",
+ "subtopicSlug": "total-probability-and-bayes",
+ "subtopicName": "Total probability and Bayes' theorem",
+ "patterns": [
+  {
+   "id": "total-probability-to-find-a-parameter",
+   "name": "Total probability solved backwards for a parameter",
+   "approach_note": "Write the overall probability as a function of the unknown count, simplify it to a single rational expression, and set it equal to the given value. One linear equation results — the unknown almost never enters quadratically, so if it does, re-check the setup.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2025,
+  2024
+ ],
+ "formats": [
+  "numerical",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p2-q11",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "total-probability-to-find-a-parameter",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A factory has a total of three manufacturing units, $M_1$, $M_2$, and $M_3$, which produce bulbs independent of each other. The units $M_1$, $M_2$, and $M_3$ produce bulbs in the proportions of $2:2:1$, respectively. It is known that $20\\%$ of the bulbs produced in the factory are defective. It is also known that, of all the bulbs produced by $M_1$, $15\\%$ are defective. Suppose that, if a randomly chosen bulb produced in the factory is found to be defective, the probability that it was produced by $M_2$ is $\\dfrac25$. If a bulb is chosen randomly from the bulbs produced by $M_3$, then the probability that it is defective is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0.3,
+    "text": "0.3",
+    "tolerance": 0.01
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Shares of production.** The ratio $2:2:1$ gives\n\n$$P(M_1) = 0.4, \\qquad P(M_2) = 0.4, \\qquad P(M_3) = 0.2$$\n\n**Work in joint probabilities, not conditional ones** — they simply add up to the total.\n\n$$P(D) = 0.2$$\n\n$$P(M_1\\cap D) = 0.4\\times0.15 = 0.06$$\n\n$$P(M_2\\cap D) = P(M_2\\mid D)\\,P(D) = \\frac25\\times0.2 = 0.08$$\n\n**What is left belongs to $M_3$.**\n\n$$P(M_3\\cap D) = 0.2 - 0.06 - 0.08 = 0.06$$\n\n$$P(D\\mid M_3) = \\frac{0.06}{0.2} = \\boxed{0.3}$$\n\nThe one step worth noticing is turning the posterior $P(M_2\\mid D) = \\tfrac25$ into the joint $P(M_2\\cap D)$ straight away; after that the three branches just have to add to $0.2$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p1-q02",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "total-probability-to-find-a-parameter",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A student appears for a quiz consisting of only true-false type questions and answers all the questions. The student knows the answers of some questions and guesses the answers for the remaining questions. Whenever the student knows the answer of a question, he gives the correct answer. Assume that the probability of the student giving the correct answer for a question, given that he has guessed it, is $\\dfrac12$. Also assume that the probability of the answer for a question being guessed, given that the student's answer is correct, is $\\dfrac16$. Then the probability that the student knows the answer of a randomly chosen question is",
+   "options": [
+    "$\\dfrac{1}{12}$",
+    "$\\dfrac17$",
+    "$\\dfrac57$",
+    "$\\dfrac{5}{12}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac57$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Set up.** Let $k = P(\\text{knows})$ and $g = 1 - k = P(\\text{guesses})$. The student is always right when he knows, and right with probability $\\tfrac12$ when he guesses, so\n\n$$P(\\text{correct}) = k + \\frac{g}{2}$$\n\n**Use Bayes backwards.** The given datum is a posterior probability:\n\n$$P(\\text{guessed}\\mid\\text{correct}) = \\frac{g/2}{k + g/2} = \\frac16$$\n\nCross-multiplying,\n\n$$6\\cdot\\frac{g}{2} = k + \\frac{g}{2} \\quad\\Longrightarrow\\quad 3g = k + \\frac{g}{2} \\quad\\Longrightarrow\\quad k = \\frac{5g}{2}$$\n\n**Close with $k + g = 1$.**\n\n$$\\frac{5g}{2} + g = 1 \\quad\\Longrightarrow\\quad \\frac{7g}{2} = 1 \\quad\\Longrightarrow\\quad g = \\frac27, \\qquad k = \\frac57$$\n\n**(C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

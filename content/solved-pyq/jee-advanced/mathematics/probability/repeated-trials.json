@@ -1,0 +1,127 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.probability",
+ "chapterSlug": "probability",
+ "chapterFullSlug": "mat-probability",
+ "chapterName": "Probability & Probability Distributions",
+ "unit": "Statistics & Probability",
+ "subtopic": "mat.probability.repeated-trials",
+ "subtopicSlug": "repeated-trials",
+ "subtopicName": "Repeated trials and coin tosses",
+ "patterns": [
+  {
+   "id": "two-player-duel-on-the-score-difference",
+   "name": "A two-player duel, tracked by the score difference",
+   "approach_note": "When each round awards the same points to whoever wins it, the comparison after $n$ rounds depends only on how many rounds each player won, never on the totals. Count rounds as win / draw / loss with probabilities fixed once, then ask for the number of wins against the number of losses - and use the symmetry $P(\\text{more wins}) = P(\\text{more losses})$ to get one from the other.",
+   "count": 1
+  },
+  {
+   "id": "stop-at-the-first-repeat",
+   "name": "Tossing until two consecutive outcomes agree",
+   "approach_note": "Before the experiment stops the sequence must alternate, so the whole history is an alternating run followed by one repeat. Split on the first toss, write the alternating run as a geometric series in $pq$, and sum.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2023,
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-advanced-2023-p2-q02",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "stop-at-the-first-repeat",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider an experiment of tossing a coin repeatedly until the outcomes of two consecutive tosses are same. If the probability of a random toss resulting in head is $\\dfrac13$, then the probability that the experiment stops with head is",
+   "options": [
+    "$\\dfrac13$",
+    "$\\dfrac{5}{21}$",
+    "$\\dfrac{4}{21}$",
+    "$\\dfrac27$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$\\dfrac{5}{21}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Write $p = \\dfrac13$ for a head and $q = \\dfrac23$ for a tail, so $pq = \\dfrac29$.\n\n**What a stopping sequence looks like.** The experiment runs on while consecutive tosses differ, so up to the moment it stops the sequence strictly alternates; it then ends with a repeated pair. Stopping *with head* means the last two tosses are $HH$, and everything before them alternates.\n\n**Sequences that start with $H$.**\n\n$$HH,\\quad HTH\\,H,\\quad HTHTH\\,H,\\ \\ldots$$\n\nThe alternating run has $k+1$ heads and $k$ tails, then one more head:\n\n$$\\sum_{k\\ge0} p^{k+1}q^{k}\\cdot p = p^2\\sum_{k\\ge0}(pq)^k = \\frac{p^2}{1-pq}$$\n\n**Sequences that start with $T$.**\n\n$$THH,\\quad THTH\\,H,\\ \\ldots$$\n\nnow with $k$ tails and $k$ heads before the final head, $k \\ge 1$:\n\n$$\\sum_{k\\ge1} p^kq^k\\cdot p = \\frac{p^2q}{1-pq}$$\n\n**Add.**\n\n$$P(\\text{stops with head}) = \\frac{p^2(1+q)}{1 - pq} = \\frac{\\tfrac19\\cdot\\tfrac53}{\\tfrac79} = \\frac{5}{27}\\cdot\\frac97 = \\frac{5}{21}$$\n\n**(B).**\n\nA quick sanity check: swapping $p \\leftrightarrow q$ gives $\\dfrac{q^2(1+p)}{1-pq} = \\dfrac{16}{21}$ for stopping with a tail, and $\\dfrac{5}{21} + \\dfrac{16}{21} = 1$ — the experiment stops with probability one.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q16",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Statistics & Probability",
+   "chapter": "mat.probability",
+   "chapter_name": "Probability & Probability Distributions",
+   "subtopic": "mat.probability.repeated-trials",
+   "pattern_id": "two-player-duel-on-the-score-difference",
+   "format": "single",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Two players, $P_1$ and $P_2$, play a game against each other. In every round of the game, each player rolls a fair die once, where the six faces of the die have six distinct numbers. Let $x$ and $y$ denote the readings on the die rolled by $P_1$ and $P_2$, respectively. If $x > y$, then $P_1$ scores $5$ points and $P_2$ scores $0$ point. If $x = y$, then each player scores $2$ points. If $x < y$, then $P_1$ scores $0$ point and $P_2$ scores $5$ points. Let $X_i$ and $Y_i$ be the total scores of $P_1$ and $P_2$, respectively, after playing the $i^{\\text{th}}$ round.\n\n**List-I**\n\n(I) Probability of $\\left(X_2 \\ge Y_2\\right)$ is\n\n(II) Probability of $\\left(X_2 > Y_2\\right)$ is\n\n(III) Probability of $\\left(X_3 = Y_3\\right)$ is\n\n(IV) Probability of $\\left(X_3 > Y_3\\right)$ is\n\n**List-II**\n\n(P) $\\dfrac38$ (Q) $\\dfrac{11}{16}$ (R) $\\dfrac{5}{16}$ (S) $\\dfrac{355}{864}$ (T) $\\dfrac{77}{432}$\n\nThe correct option is:",
+   "options": [
+    "(I)$\\to$(Q); (II)$\\to$(R); (III)$\\to$(T); (IV)$\\to$(S)",
+    "(I)$\\to$(Q); (II)$\\to$(R); (III)$\\to$(T); (IV)$\\to$(T)",
+    "(I)$\\to$(P); (II)$\\to$(R); (III)$\\to$(Q); (IV)$\\to$(S)",
+    "(I)$\\to$(P); (II)$\\to$(R); (III)$\\to$(Q); (IV)$\\to$(T)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "(I)$\\to$(Q); (II)$\\to$(R); (III)$\\to$(T); (IV)$\\to$(S)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**One round.** Of the $36$ equally likely pairs $(x,y)$, six have $x = y$ and the remaining $30$ split evenly:\n\n$$P(\\text{win}) = \\frac{15}{36} = \\frac{5}{12}, \\qquad P(\\text{draw}) = \\frac{6}{36} = \\frac{1}{6}, \\qquad P(\\text{loss}) = \\frac{5}{12}$$\n\n**The scores only ever differ through wins and losses.** A win moves the difference $X - Y$ by $+5$, a loss by $-5$, a draw by $0$ (both gain $2$). So after $n$ rounds\n\n$$X_n - Y_n = 5\\left(\\#\\text{wins} - \\#\\text{losses}\\right)$$\n\nand every question becomes a question about counting wins against losses. Work in twelfths: $W : D : L = 5 : 2 : 5$ out of $12$.\n\n**Two rounds** ($12^2 = 144$ weighted outcomes):\n\n| wins vs losses | outcomes | weight |\n| :-- | :-- | ---: |\n| more wins | $WW,\\ WD,\\ DW$ | $25 + 10 + 10 = 45$ |\n| level | $DD,\\ WL,\\ LW$ | $4 + 25 + 25 = 54$ |\n| more losses | (mirror image) | $45$ |\n\n$$P\\left(X_2 > Y_2\\right) = \\frac{45}{144} = \\frac{5}{16} \\quad \\textbf{(II)}\\to\\textbf{(R)}$$\n\n$$P\\left(X_2 \\ge Y_2\\right) = \\frac{45 + 54}{144} = \\frac{99}{144} = \\frac{11}{16} \\quad \\textbf{(I)}\\to\\textbf{(Q)}$$\n\n**Three rounds** ($12^3 = 1728$). Level means equal wins and losses, so either all three are draws, or one win, one loss and one draw:\n\n$$2^3 + 3!\\cdot(5)(5)(2) = 8 + 300 = 308$$\n\n$$P\\left(X_3 = Y_3\\right) = \\frac{308}{1728} = \\frac{77}{432} \\quad \\textbf{(III)}\\to\\textbf{(T)}$$\n\nBy symmetry the rest splits equally between 'more wins' and 'more losses':\n\n$$P\\left(X_3 > Y_3\\right) = \\frac{1728 - 308}{2\\cdot 1728} = \\frac{710}{1728} = \\frac{355}{864} \\quad \\textbf{(IV)}\\to\\textbf{(S)}$$\n\n**(A).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

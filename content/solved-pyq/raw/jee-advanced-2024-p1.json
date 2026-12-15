@@ -220,9 +220,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.total-probability-and-bayes",
+   "pattern_id": "total-probability-to-find-a-parameter",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -234,19 +234,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "A student appears for a quiz consisting of only true-false type questions and answers all the questions. The student knows the answers of some questions and guesses the answers for the remaining questions. Whenever the student knows the answer of a question, he gives the correct answer. Assume that the probability of the student giving the correct answer for a question, given that he has guessed it, is $\\dfrac12$. Also assume that the probability of the answer for a question being guessed, given that the student's answer is correct, is $\\dfrac16$. Then the probability that the student knows the answer of a randomly chosen question is",
+   "options": [
+    "$\\dfrac{1}{12}$",
+    "$\\dfrac17$",
+    "$\\dfrac57$",
+    "$\\dfrac{5}{12}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac57$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Set up.** Let $k = P(\\text{knows})$ and $g = 1 - k = P(\\text{guesses})$. The student is always right when he knows, and right with probability $\\tfrac12$ when he guesses, so\n\n$$P(\\text{correct}) = k + \\frac{g}{2}$$\n\n**Use Bayes backwards.** The given datum is a posterior probability:\n\n$$P(\\text{guessed}\\mid\\text{correct}) = \\frac{g/2}{k + g/2} = \\frac16$$\n\nCross-multiplying,\n\n$$6\\cdot\\frac{g}{2} = k + \\frac{g}{2} \\quad\\Longrightarrow\\quad 3g = k + \\frac{g}{2} \\quad\\Longrightarrow\\quad k = \\frac{5g}{2}$$\n\n**Close with $k + g = 1$.**\n\n$$\\frac{5g}{2} + g = 1 \\quad\\Longrightarrow\\quad \\frac{7g}{2} = 1 \\quad\\Longrightarrow\\quad g = \\frac27, \\qquad k = \\frac57$$\n\n**(C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p1-q03",
@@ -726,9 +731,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.random-variables-and-variance",
+   "pattern_id": "probabilities-on-a-straight-line",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -740,7 +745,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $X$ be a random variable, and let $P(X = x)$ denote the probability that $X$ takes the value $x$. Suppose that the points $\\left(x, P(X=x)\\right)$, $x = 0,1,2,3,4$, lie on a fixed straight line in the $xy$-plane, and $P(X = x) = 0$ for all $x \\in \\mathbb{R} - \\{0,1,2,3,4\\}$. If the mean of $X$ is $\\dfrac52$, and the variance of $X$ is $\\alpha$, then the value of $24\\alpha$ is",
    "options": [],
    "answer": {
     "kind": "value",
@@ -749,10 +754,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the line.** $P(X = x) = a + bx$ for $x = 0,1,2,3,4$.\n\n**Two conditions.** The probabilities sum to $1$:\n\n$$\\sum_{x=0}^{4}(a + bx) = 5a + 10b = 1$$\n\nand the mean is $\\tfrac52$:\n\n$$\\sum_{x=0}^{4}x(a+bx) = 10a + 30b = \\frac52$$\n\n**Solve.** The second equation is $2(5a + 10b) + 10b = 2 + 10b$, so\n\n$$2 + 10b = \\frac52 \\quad\\Longrightarrow\\quad b = \\frac{1}{20}, \\qquad a = \\frac{1 - 10b}{5} = \\frac{1}{10}$$\n\n$$P(X = x) = \\frac{2 + x}{20} \\quad\\Longrightarrow\\quad \\frac{2}{20}, \\frac{3}{20}, \\frac{4}{20}, \\frac{5}{20}, \\frac{6}{20}$$\n\n(These sum to $1$ and give the mean $\\tfrac{50}{20} = \\tfrac52$, as required.)\n\n**Second moment and variance.**\n\n$$E\\left(X^2\\right) = \\frac{0\\cdot2 + 1\\cdot3 + 4\\cdot4 + 9\\cdot5 + 16\\cdot6}{20} = \\frac{160}{20} = 8$$\n\n$$\\alpha = 8 - \\left(\\frac52\\right)^2 = 8 - \\frac{25}{4} = \\frac74$$\n\n$$24\\alpha = 24\\cdot\\frac74 = \\boxed{42}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p1-q14",

@@ -582,9 +582,9 @@
    "unit": "Statistics & Probability",
    "chapter": "mat.probability",
    "chapter_name": "Probability & Probability Distributions",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.probability.conditional-and-independent-events",
+   "pattern_id": "draws-without-replacement-fix-the-total",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -596,7 +596,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A bag contains $N$ balls out of which $3$ balls are white, $6$ balls are green, and the remaining balls are blue. Assume that the balls are identical otherwise. Three balls are drawn randomly one after the other without replacement. For $i = 1,2,3$, let $W_i$, $G_i$, and $B_i$ denote the events that the ball drawn in the $i^{\\text{th}}$ draw is a white ball, green ball, and blue ball, respectively. If the probability $P\\left(W_1\\cap G_2\\cap B_3\\right) = \\dfrac{2}{5N}$ and the conditional probability $P\\left(B_3\\mid W_1\\cap G_2\\right) = \\dfrac29$, then $N$ equals",
    "options": [],
    "answer": {
     "kind": "value",
@@ -605,10 +605,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write the sequential probability.** There are $N - 9$ blue balls, so\n\n$$P\\left(W_1\\cap G_2\\cap B_3\\right) = \\frac{3}{N}\\cdot\\frac{6}{N-1}\\cdot\\frac{N-9}{N-2}$$\n\n**The conditional probability is just the last factor** — the first two draws are exactly what is being conditioned on:\n\n$$P\\left(B_3\\mid W_1\\cap G_2\\right) = \\frac{N-9}{N-2} = \\frac29$$\n\n$$9(N-9) = 2(N-2) \\quad\\Longrightarrow\\quad 9N - 81 = 2N - 4 \\quad\\Longrightarrow\\quad 7N = 77 \\quad\\Longrightarrow\\quad N = 11$$\n\n**Check against the other datum.**\n\n$$\\frac{3}{11}\\cdot\\frac{6}{10}\\cdot\\frac{2}{9} = \\frac{36}{990} = \\frac{2}{55} = \\frac{2}{5\\cdot 11} \\ \\checkmark$$\n\n$$N = \\boxed{11}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q10",
