@@ -131,23 +131,20 @@ slash canonicals, a sitemap with lastmod and priorities, robots.txt, per-zone so
 
 ## 6. What needs you
 
-1. **Cloudflare Web Analytics** — a marked placeholder sits in `src/layouts/Base.astro`. Create the
-   site at <https://dash.cloudflare.com> → Web Analytics, copy the snippet, paste it there. It is
-   cookie-free and needs no consent banner; its domain is already allowed by the audit and the CSP.
-2. **Bing Webmaster Tools** — SEO-PLAYBOOK.md §6 step 2 has the steps. The quickest route is
-   "Import from Google Search Console" once Google verification is confirmed.
-3. **Google Search Console** — the verification tag is live; confirm the property and submit
-   `sitemap-index.xml`.
-4. **Review `/privacy` and `/terms`** — both are marked on the page as templates written in plain
-   language and not reviewed by a lawyer.
-5. **IndexNow after big deploys** — `node scripts/indexnow.mjs` (nothing submits automatically).
+1. **Review `/privacy` and `/terms`** — both are marked on the page as templates written in plain
+   language and not reviewed by a lawyer. They stay marked until you say otherwise.
+2. **IndexNow after big deploys** — `node scripts/indexnow.mjs` (nothing submits automatically).
+
+Done and off this list: Google Search Console (verified, sitemap submitted, home page indexed),
+Bing Webmaster Tools (imported from Search Console), and Cloudflare Web Analytics, whose snippet is
+now in `src/layouts/Base.astro` on every page and described on `/privacy`.
 
 ## 7. What comes next
 
 In order:
 
-1. Remaining solved-PYQ batches: `mat.definite-integration`, then the rest of JEE Advanced 2022–26,
-   then Advanced 2017–21, then MHT-CET — 491 questions still to transcribe.
+1. Remaining solved-PYQ batches: the rest of JEE Advanced 2022–26, then Advanced 2017–21, then
+   MHT-CET — 475 questions still to transcribe.
 2. Re-run weightage and the syllabus scoping once those land.
 3. The concept chapters that do not have a page yet, with original worked examples.
 4. Revisit the "pattern needs ≥2 questions" rule once the pool is bigger.

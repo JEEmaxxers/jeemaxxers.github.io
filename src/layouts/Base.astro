@@ -47,15 +47,15 @@ const year = new Date().getFullYear();
          Paste the <meta name="msvalidate.01" ... /> tag Bing gives you on the line below.
          SEO-PLAYBOOK.md §6 has the steps. -->
 
-    <!-- ============================================================================
-         COOKIE-FREE ANALYTICS — PLACEHOLDER
-         Paste the Cloudflare Web Analytics snippet on the line below, exactly as
-         Cloudflare gives it:
-           <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
-                   data-cf-beacon='{"token":"YOUR_TOKEN"}'></script>
-         Nothing else needs to change — the audit already allows that host, and the
-         snippet sets no cookie.
-         ============================================================================ -->
+    <!-- Cookie-free analytics: Cloudflare Web Analytics. Page views and visits only;
+         it sets no cookie, stores no identifier and does not follow anyone between
+         sites. is:inline keeps Astro from bundling it, so it ships exactly as
+         Cloudflare gives it. /privacy says what it collects. -->
+    <script
+      is:inline
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "82856a1d3b6942888f94a169ad3c787a"}'></script>
 
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
