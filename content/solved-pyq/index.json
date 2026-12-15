@@ -3,7 +3,7 @@
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 124,
+   "count": 137,
    "years": [
     2026,
     2025,
@@ -495,8 +495,101 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 59,
+     "count": 72,
      "units": [
+      {
+       "name": "Algebra",
+       "chapters": [
+        {
+         "id": "mat.matrices",
+         "slug": "matrices",
+         "fullSlug": "mat-matrices",
+         "name": "Matrices & Determinants",
+         "count": 13,
+         "subtopics": [
+          {
+           "id": "mat.matrices.matrix-algebra-and-powers",
+           "slug": "matrix-algebra-and-powers",
+           "name": "Matrix algebra, trace and powers",
+           "count": 8,
+           "patterns": [
+            {
+             "id": "binomial-on-a-nilpotent-part",
+             "name": "Split A as I + N and expand the power binomially",
+             "count": 2
+            },
+            {
+             "id": "factor-a-matrix-polynomial-then-take-determinants",
+             "name": "Factor the matrix polynomial, then take determinants",
+             "count": 1
+            },
+            {
+             "id": "rows-that-must-be-permutations",
+             "name": "When every row has to be a permutation of the same three numbers",
+             "count": 1
+            },
+            {
+             "id": "integer-orthogonal-means-signed-permutation",
+             "name": "An integer orthogonal matrix is a signed permutation",
+             "count": 1
+            },
+            {
+             "id": "similar-matrices-share-eigenvalues",
+             "name": "QR = RP makes the two matrices similar",
+             "count": 1
+            },
+            {
+             "id": "row-operations-reach-exactly-the-invertible-matrices",
+             "name": "Row operations on I reach exactly the invertible matrices",
+             "count": 1
+            },
+            {
+             "id": "a-matrix-acting-as-a-mobius-map",
+             "name": "A 2x2 matrix read as a Möbius map",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.determinant-properties",
+           "slug": "determinant-properties",
+           "name": "Evaluating determinants with their properties",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "characteristic-equation",
+             "name": "Expand det(A - xI) into a cubic and solve it",
+             "count": 1
+            },
+            {
+             "id": "count-matrices-by-counting-equal-products",
+             "name": "Counting matrices: count the equal products instead",
+             "count": 1
+            },
+            {
+             "id": "expand-the-determinant-then-count-cases",
+             "name": "Expand the determinant, then count the cases",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.matrices.consistency-of-linear-systems",
+           "slug": "consistency-of-linear-systems",
+           "name": "Consistency of a linear system",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "combination-of-the-first-two",
+             "name": "Infinitely many solutions: the third equation repeats the other two",
+             "count": 2
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
       {
        "name": "Coordinate Geometry",
        "chapters": [
@@ -7828,10 +7921,10 @@
   }
  },
  "totals": {
-  "published": 1129,
+  "published": 1142,
   "held": 15,
-  "notTranscribed": 386,
+  "notTranscribed": 373,
   "subtopics": 274,
-  "patterns": 873
+  "patterns": 881
  }
 }

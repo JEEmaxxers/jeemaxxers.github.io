@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **124** |
+| **Published** | **137** |
 | Held (not published) | 0 |
-| Not yet transcribed | 386 |
+| Not yet transcribed | 373 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -84,6 +84,7 @@ key, and the marking scheme of its own section (section 8).
 | Mathematics — Limits, Continuity & Differentiability | 14 | 14 | 0 | 2 | 16 |
 | Mathematics — Probability | 14 | 14 | 0 | 5 | 12 |
 | Physics — Rotational Motion | 14 | 14 | 0 | 3 | 12 |
+| Mathematics — Matrices & Determinants | 13 | 13 | 0 | 3 | 8 |
 
 The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
 is now published: its crop was blank because of the pipeline's `deblue` step,
@@ -282,12 +283,35 @@ rolling, the point on the rod that lets the string stay taut, the number of
 turns a tossed coin makes — comes from setting those two against a third
 condition. Twelve patterns were new; two were used twice.
 
+**Matrices and determinants — all 13 published, every official answer matched**
+
+All thirteen are officially keyed and the derivation agrees with all thirteen;
+nothing is held and nothing is published as Derived — verify.
+
+The chapter is unusually uniform in method. Four of the thirteen turn on
+splitting a matrix as $I + N$ with $N^2 = O$, which makes $M^{k} = I + kN$ and
+reduces a $26$th or $2022$nd power to one multiplication; two more are
+consistency questions settled by writing the third row as a combination of the
+first two and comparing right-hand sides; two are counting questions where the
+determinant collapses to $ad - bc$ or to a sum of two independent small pieces,
+so the count is done on the pieces rather than on the matrices.
+
+The two 2026 multi-correct questions are the ones worth the time. Paper 1 Q8
+hides a perfect square — the coefficient determinant of its last statement is
+$t^2 + 52t + 676 = (t+26)^2$, which is why it is non-zero for every positive
+$t$. Paper 2 Q9 reads a $2	imes2$ matrix as a Möbius map: $ST$ has order $6$,
+so $(ST)^2 = (ST)^m$ needs only $6 \mid (m-2)$, and $m = 14$ is the
+counterexample that makes the "multiple of $8$" statement false.
+
+No figures were needed. Eight patterns were new; five questions reused existing
+ones.
+
 ### Combined
 
-1129 published, 15 held, 386 still to transcribe, of 1530 questions across the
+1142 published, 15 held, 373 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 735 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 739 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.

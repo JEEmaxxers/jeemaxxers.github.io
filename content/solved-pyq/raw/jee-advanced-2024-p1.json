@@ -611,9 +611,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "expand-the-determinant-then-count-cases",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -625,7 +625,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $S = \\left\\{ A = \\begin{pmatrix} 0 & 1 & c \\\\ 1 & a & d \\\\ 1 & b & e\\end{pmatrix} : a,b,c,d,e \\in \\{0,1\\} \\text{ and } |A| \\in \\{-1,1\\} \\right\\}$, where $|A|$ denotes the determinant of $A$. Then the number of elements in $S$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -634,10 +634,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Expand once, along the first row.**\n\n$$|A| = 0\\cdot(ae - bd) - 1\\cdot(e - d) + c\\left(b - a\\right) = \\left(d - e\\right) + c\\left(b - a\\right)$$\n\nCall the two pieces $u = d - e$ and $v = c(b-a)$. They involve **disjoint** variables, so they can be counted separately; we need $u + v \\in \\{-1, 1\\}$.\n\n**Count $u$ over $(d,e)$** — four assignments:\n\n$$u = 0:\\ (0,0),(1,1) \\to 2, \\qquad u = 1:\\ (1,0) \\to 1, \\qquad u = -1:\\ (0,1) \\to 1$$\n\n**Count $v$ over $(a,b,c)$** — eight assignments. If $c = 0$ then $v = 0$ ($4$ ways). If $c = 1$ then $v = b - a$:\n\n$$v = 0:\\ 4 + 2 = 6, \\qquad v = 1:\\ 1, \\qquad v = -1:\\ 1$$\n\n**Combine.** $u + v = \\pm1$ happens in exactly three ways:\n\n$$\\underbrace{2\\times1}_{u=0,\\,v=1} + \\underbrace{2\\times1}_{u=0,\\,v=-1} + \\underbrace{1\\times6}_{u=1,\\,v=0} + \\underbrace{1\\times6}_{u=-1,\\,v=0} = 4 + 12 = \\boxed{16}$$\n\n(The cases $u = \\pm1$ with $v = \\mp1$ give $0$, and $u = v = \\pm1$ gives $\\pm2$ — neither is allowed.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p1-q11",
@@ -771,9 +771,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "rows-that-must-be-permutations",
    "format": "single",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -785,19 +785,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $\\alpha$ and $\\beta$ be the distinct roots of the equation $x^2 + x - 1 = 0$. Consider the set $T = \\{1, \\alpha, \\beta\\}$. For a $3\\times3$ matrix $M = (a_{ij})_{3\\times3}$, define $R_i = a_{i1} + a_{i2} + a_{i3}$ and $C_j = a_{1j} + a_{2j} + a_{3j}$ for $i = 1,2,3$ and $j = 1,2,3$.\n\nMatch each entry in **List-I** to the correct entry in **List-II**.\n\n**List-I**\n\n(P) The number of matrices $M = (a_{ij})_{3\\times3}$ with all entries in $T$ such that $R_i = C_j = 0$ for all $i,j$, is\n\n(Q) The number of symmetric matrices $M = (a_{ij})_{3\\times3}$ with all entries in $T$ such that $C_j = 0$ for all $j$, is\n\n(R) Let $M = (a_{ij})_{3\\times3}$ be a skew symmetric matrix such that $a_{ij} \\in T$ for $i > j$. Then the number of elements in the set $\\left\\{ \\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix} : x,y,z \\in \\mathbb{R},\\ M\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix} = \\begin{pmatrix}a_{12}\\\\0\\\\-a_{23}\\end{pmatrix}\\right\\}$ is\n\n(S) Let $M = (a_{ij})_{3\\times3}$ be a matrix with all entries in $T$ such that $R_i = 0$ for all $i$. Then the absolute value of the determinant of $M$ is\n\n**List-II**\n\n(1) $1$ (2) $12$ (3) infinite (4) $6$ (5) $0$\n\nThe correct option is",
+   "options": [
+    "(P) $\\to$ (4)  (Q) $\\to$ (2)  (R) $\\to$ (5)  (S) $\\to$ (1)",
+    "(P) $\\to$ (2)  (Q) $\\to$ (4)  (R) $\\to$ (1)  (S) $\\to$ (5)",
+    "(P) $\\to$ (2)  (Q) $\\to$ (4)  (R) $\\to$ (3)  (S) $\\to$ (5)",
+    "(P) $\\to$ (1)  (Q) $\\to$ (5)  (R) $\\to$ (3)  (S) $\\to$ (4)"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "(P) $\\to$ (2)  (Q) $\\to$ (4)  (R) $\\to$ (3)  (S) $\\to$ (5)"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The one fact the whole question rests on.** From $x^2 + x - 1 = 0$, $\\alpha + \\beta = -1$ and so\n\n$$1 + \\alpha + \\beta = 0$$\n\nIs any *other* triple from $T$ (repetitions allowed) zero? $3 \\ne 0$; $2 + \\alpha = 0$ would need $\\alpha = -2$; $1 + 2\\alpha = 0$ would need $\\alpha = -\\tfrac12$; $2\\alpha + \\beta = \\alpha - 1 = 0$ would need $\\alpha = 1$ — and none of $-2, -\\tfrac12, 1$ is a root. So **a row sums to zero only if it is a permutation of $(1, \\alpha, \\beta)$.**\n\n**(P)** Every row and every column is a permutation of the three distinct symbols — that is precisely a **Latin square** of order $3$, and there are $12$. $\\to$ **(2)**\n\n**(Q)** Symmetric with all column sums zero: again each row is a permutation. Fixing the first row $(x,y,z)$, a Latin square can be completed in two ways,\n\n$$\\begin{pmatrix}x&y&z\\\\y&z&x\\\\z&x&y\\end{pmatrix} \\quad\\text{(symmetric)}, \\qquad \\begin{pmatrix}x&y&z\\\\z&x&y\\\\y&z&x\\end{pmatrix} \\quad\\text{(not)}$$\n\nso exactly one of the two is symmetric for each of the $6$ first rows: **$6$**. $\\to$ **(4)**\n\n**(R)** With $p = a_{21}$, $q = a_{31}$, $r = a_{32}$,\n\n$$M = \\begin{pmatrix}0 & -p & -q\\\\ p & 0 & -r\\\\ q & r & 0\\end{pmatrix}, \\qquad M\\mathbf{x} = \\mathbf{v}\\times\\mathbf{x} \\ \\text{ with } \\ \\mathbf{v} = (r, -q, p)$$\n\nA $3\\times3$ skew-symmetric matrix is singular, and its range is the plane perpendicular to $\\mathbf{v}$. The right-hand side is $\\mathbf{b} = (-p, 0, r)$, and\n\n$$\\mathbf{b}\\cdot\\mathbf{v} = -pr + 0 + rp = 0$$\n\nalways. So the system is consistent and its solution set is a **line**: **infinitely many**. $\\to$ **(3)**\n\n**(S)** $R_i = 0$ for all $i$ says $M\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix} = \\mathbf{0}$, so $M$ is singular and $\\left|\\det M\\right| = 0$. $\\to$ **(5)**\n\n**(C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p1-q15",

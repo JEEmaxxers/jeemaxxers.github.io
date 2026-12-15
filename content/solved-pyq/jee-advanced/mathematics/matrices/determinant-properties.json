@@ -1,0 +1,187 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.matrices",
+ "chapterSlug": "matrices",
+ "chapterFullSlug": "mat-matrices",
+ "chapterName": "Matrices & Determinants",
+ "unit": "Algebra",
+ "subtopic": "mat.matrices.determinant-properties",
+ "subtopicSlug": "determinant-properties",
+ "subtopicName": "Evaluating determinants with their properties",
+ "patterns": [
+  {
+   "id": "characteristic-equation",
+   "name": "Expand det(A - xI) into a cubic and solve it",
+   "approach_note": "The condition det(A - xI) = 0 turns a matrix question into a cubic in x. Build it from the three invariants — trace, sum of principal 2x2 minors and determinant — then hunt for an integer root among the divisors of the constant term and factor the rest.",
+   "count": 1
+  },
+  {
+   "id": "count-matrices-by-counting-equal-products",
+   "name": "Counting matrices: count the equal products instead",
+   "approach_note": "When the determinant reduces to $ad - bc$, the singular matrices are the solutions of $ad = bc$, and their number is $\\sum_p n(p)^2$ where $n(p)$ counts the ordered pairs with product $p$. Subtract from the total. Zero and the primes need separate counts — zero is the large one.",
+   "count": 1
+  },
+  {
+   "id": "expand-the-determinant-then-count-cases",
+   "name": "Expand the determinant, then count the cases",
+   "approach_note": "With $0/1$ entries, write the determinant out as a small expression in the free entries — often a sum of two independent pieces — tabulate how many assignments give each value of each piece, and combine. Far quicker than listing all $2^n$ matrices.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2024,
+  2023
+ ],
+ "formats": [
+  "numerical",
+  "multi"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2024-p1-q10",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "expand-the-determinant-then-count-cases",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $S = \\left\\{ A = \\begin{pmatrix} 0 & 1 & c \\\\ 1 & a & d \\\\ 1 & b & e\\end{pmatrix} : a,b,c,d,e \\in \\{0,1\\} \\text{ and } |A| \\in \\{-1,1\\} \\right\\}$, where $|A|$ denotes the determinant of $A$. Then the number of elements in $S$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 16,
+    "text": "16"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Expand once, along the first row.**\n\n$$|A| = 0\\cdot(ae - bd) - 1\\cdot(e - d) + c\\left(b - a\\right) = \\left(d - e\\right) + c\\left(b - a\\right)$$\n\nCall the two pieces $u = d - e$ and $v = c(b-a)$. They involve **disjoint** variables, so they can be counted separately; we need $u + v \\in \\{-1, 1\\}$.\n\n**Count $u$ over $(d,e)$** — four assignments:\n\n$$u = 0:\\ (0,0),(1,1) \\to 2, \\qquad u = 1:\\ (1,0) \\to 1, \\qquad u = -1:\\ (0,1) \\to 1$$\n\n**Count $v$ over $(a,b,c)$** — eight assignments. If $c = 0$ then $v = 0$ ($4$ ways). If $c = 1$ then $v = b - a$:\n\n$$v = 0:\\ 4 + 2 = 6, \\qquad v = 1:\\ 1, \\qquad v = -1:\\ 1$$\n\n**Combine.** $u + v = \\pm1$ happens in exactly three ways:\n\n$$\\underbrace{2\\times1}_{u=0,\\,v=1} + \\underbrace{2\\times1}_{u=0,\\,v=-1} + \\underbrace{1\\times6}_{u=1,\\,v=0} + \\underbrace{1\\times6}_{u=-1,\\,v=0} = 4 + 12 = \\boxed{16}$$\n\n(The cases $u = \\pm1$ with $v = \\mp1$ give $0$, and $u = v = \\pm1$ gives $\\pm2$ — neither is allowed.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q05",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "characteristic-equation",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $M = (a_{ij})$, $i, j \\in \\{1,2,3\\}$, be the $3\\times3$ matrix such that $a_{ij} = 1$ if $j+1$ is divisible by $i$, otherwise $a_{ij} = 0$. Then which of the following statements is(are) true?",
+   "options": [
+    "$M$ is invertible",
+    "There exists a nonzero column matrix $\\begin{pmatrix}a_1\\\\a_2\\\\a_3\\end{pmatrix}$ such that $M\\begin{pmatrix}a_1\\\\a_2\\\\a_3\\end{pmatrix} = \\begin{pmatrix}-a_1\\\\-a_2\\\\-a_3\\end{pmatrix}$",
+    "The set $\\{X \\in \\mathbb{R}^3 : MX = \\mathbf{0}\\} \\ne \\{\\mathbf{0}\\}$",
+    "The matrix $(M - 2I)$ is invertible, where $I$ is the $3\\times3$ identity matrix"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     2
+    ],
+    "text": "(2), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Write the matrix out.** $a_{ij} = 1$ when $i \\mid (j+1)$:\n\n* $i = 1$: every $j+1$ is divisible by $1$ — row $(1,1,1)$.\n* $i = 2$: $j+1 \\in \\{2,3,4\\}$, divisible by $2$ for $j = 1, 3$ — row $(1,0,1)$.\n* $i = 3$: $j + 1 = 3$ only, at $j = 2$ — row $(0,1,0)$.\n\n$$M = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 0\\end{pmatrix}$$\n\n**One characteristic polynomial settles all four statements.**\n\n$$\\det(M - \\lambda I) = \\begin{vmatrix} 1-\\lambda & 1 & 1 \\\\ 1 & -\\lambda & 1 \\\\ 0 & 1 & -\\lambda\\end{vmatrix} = (1-\\lambda)\\left(\\lambda^2 - 1\\right) + \\lambda + 1 = (\\lambda + 1)\\left(1 - (\\lambda-1)^2\\right)$$\n\n$$= \\lambda\\left(\\lambda + 1\\right)\\left(2 - \\lambda\\right)$$\n\nso the eigenvalues are $\\boxed{0,\\ -1,\\ 2}$.\n\n* **(A)** $0$ is an eigenvalue, so $\\det M = 0$: **not invertible — false.**\n* **(B)** asks whether $-1$ is an eigenvalue. It is: **true.**\n* **(C)** asks whether the null space is non-trivial — the same statement as $\\det M = 0$: **true.**\n* **(D)** $M - 2I$ is invertible only if $2$ is *not* an eigenvalue. It is: **false.**\n\n**(B) and (C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q12",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.determinant-properties",
+   "pattern_id": "count-matrices-by-counting-equal-products",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $R = \\left\\{ \\begin{pmatrix} a & 3 & b \\\\ c & 2 & d \\\\ 0 & 5 & 0 \\end{pmatrix} : a,b,c,d \\in \\{0,3,5,7,11,13,17,19\\} \\right\\}$. Then the number of invertible matrices in $R$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3780,
+    "text": "3780"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Reduce the determinant.** Expanding along the third row, only the middle entry survives:\n\n$$\\det = 5\\cdot(-1)^{3+2}\\begin{vmatrix} a & b \\\\ c & d\\end{vmatrix} = -5\\left(ad - bc\\right)$$\n\nSo the matrix is invertible exactly when $ad \\ne bc$. There are $8^4 = 4096$ matrices in all; count the **singular** ones, where $ad = bc$.\n\n**Count ordered pairs by their product.** Let $n(p)$ be the number of ordered pairs $(x,y)$ from the set with $xy = p$. Then\n\n$$\\#\\{ad = bc\\} = \\sum_p n(p)^2$$\n\nThe set is $\\{0\\} \\cup \\{3,5,7,11,13,17,19\\}$ — a zero and **seven distinct primes**, so products factor uniquely:\n\n* $p = 0$: $x = 0$ or $y = 0$, that is $8 + 8 - 1 = 15$ pairs. $n(0) = 15$.\n* $p = x^2$ for one of the seven primes: one ordered pair each. Seven values with $n = 1$.\n* $p = xy$ with $x \\ne y$: two ordered pairs each. $\\binom72 = 21$ values with $n = 2$.\n\n$$\\sum_p n(p)^2 = 15^2 + 7\\cdot1^2 + 21\\cdot2^2 = 225 + 7 + 84 = 316$$\n\n**Subtract.**\n\n$$4096 - 316 = \\boxed{3780}$$\n\nThe primes are there to make every nonzero product unique; the real work is the $225$ from the zero.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

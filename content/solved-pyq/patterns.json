@@ -2467,6 +2467,16 @@
    "id": "differentiate-a-determinant-row-by-row",
    "name": "Differentiating a determinant one row at a time",
    "approach_note": "$\\dfrac{d}{dx}\\det$ is **not** the determinant of the derivatives. Instead it is a sum of $n$ determinants, the $k$-th having row $k$ differentiated and every other row left alone. Substitute $x=0$ only after writing those $n$ determinants down; usually most of them have a zero row or two equal rows and vanish."
+  },
+  {
+   "id": "count-matrices-by-counting-equal-products",
+   "name": "Counting matrices: count the equal products instead",
+   "approach_note": "When the determinant reduces to $ad - bc$, the singular matrices are the solutions of $ad = bc$, and their number is $\\sum_p n(p)^2$ where $n(p)$ counts the ordered pairs with product $p$. Subtract from the total. Zero and the primes need separate counts — zero is the large one."
+  },
+  {
+   "id": "expand-the-determinant-then-count-cases",
+   "name": "Expand the determinant, then count the cases",
+   "approach_note": "With $0/1$ entries, write the determinant out as a small expression in the free entries — often a sum of two independent pieces — tabulate how many assignments give each value of each piece, and combine. Far quicker than listing all $2^n$ matrices."
   }
  ],
  "mat.matrices.finding-a-matrix": [
@@ -2503,6 +2513,36 @@
    "id": "count-matrices-from-a-trace-condition",
    "name": "Counting matrices that satisfy a trace condition",
    "approach_note": "Write the general matrix of the stated type with letters — a symmetric $2\\times2$ is $\\begin{pmatrix} a & b \\\\ b & c\\end{pmatrix}$ — compute the required quantity in those letters, and the condition becomes a single Diophantine equation. Then count integer solutions by fixing the variable with the largest coefficient first, since it has the fewest cases."
+  },
+  {
+   "id": "factor-a-matrix-polynomial-then-take-determinants",
+   "name": "Factor the matrix polynomial, then take determinants",
+   "approach_note": "$A^7 - (\\beta-1)A^6 - \\beta A^5 = A^5\\left(A - \\beta I\\right)\\left(A + I\\right)$ — factor first, because $\\det$ is multiplicative and the product is singular exactly when one factor is. Usually only one factor can vanish, and it gives a linear equation in the parameter."
+  },
+  {
+   "id": "rows-that-must-be-permutations",
+   "name": "When every row has to be a permutation of the same three numbers",
+   "approach_note": "If the only way three entries from the allowed set can sum to zero is by taking each one once, then 'every row sums to zero' forces each row to be a permutation — and 'every column too' turns the count into a count of Latin squares ($12$ of order $3$, of which $6$ are symmetric). All rows summing to zero also means $M(1,1,1)^{T} = 0$, so $\\det M = 0$ for free."
+  },
+  {
+   "id": "integer-orthogonal-means-signed-permutation",
+   "name": "An integer orthogonal matrix is a signed permutation",
+   "approach_note": "$Q^{-1} = Q^{T}$ with integer entries forces every row and column to be a unit vector, so each has one $\\pm1$ and the rest zero: $n!\\,2^n$ of them. A commuting condition $PQ = QP$ then just says $Q$ must preserve each eigenspace of $P$, which splits the signed permutations into blocks."
+  },
+  {
+   "id": "similar-matrices-share-eigenvalues",
+   "name": "QR = RP makes the two matrices similar",
+   "approach_note": "Read $QR = RP$ column by column: with $P$ diagonal, $Q r_j = p_j r_j$, so every column of $R$ is an eigenvector. Distinct $p_j$ make those columns independent, so $R$ is invertible even when the question never says so — and $Q$ then has exactly the eigenvalues of $P$, which fixes its trace and determinant."
+  },
+  {
+   "id": "row-operations-reach-exactly-the-invertible-matrices",
+   "name": "Row operations on I reach exactly the invertible matrices",
+   "approach_note": "Every elementary row operation is multiplication by an invertible elementary matrix, and every invertible matrix is a product of them. So the question 'which of these comes from $I$ by row operations?' is only the question 'which of these is invertible?' — compute four determinants and stop."
+  },
+  {
+   "id": "a-matrix-acting-as-a-mobius-map",
+   "name": "A 2x2 matrix read as a Möbius map",
+   "approach_note": "$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ acts on $z$ as $\\dfrac{az+b}{cz+d}$, and matrix multiplication matches composition. Real entries with $ad - bc > 0$ keep the upper half-plane; the order of the matrix (from its characteristic roots) is the order of the map, so $(ST)^2 = (ST)^m$ asks only for $m - 2$ a multiple of that order."
   }
  ],
  "mat.pnc.arrangements": [

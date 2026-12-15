@@ -260,9 +260,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "row-operations-reach-exactly-the-invertible-matrices",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -274,19 +274,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Which one of the following matrices can be obtained by performing elementary row transformations on the $3\\times3$ identity matrix?",
+   "options": [
+    "$\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}$",
+    "$\\begin{pmatrix}1&1&1\\\\2&3&4\\\\1&2&1\\end{pmatrix}$",
+    "$\\begin{pmatrix}1&1&1\\\\2&3&4\\\\2&5&8\\end{pmatrix}$",
+    "$\\begin{pmatrix}1&1&1\\\\-1&1&2\\\\0&2&3\\end{pmatrix}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\begin{pmatrix}1&1&1\\\\2&3&4\\\\1&2&1\\end{pmatrix}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The question is really about invertibility.** Each elementary row operation is left multiplication by an elementary matrix, and every elementary matrix is invertible; conversely every invertible matrix is a product of elementary matrices. So a matrix can be reached from $I$ by row operations **if and only if it is invertible**. Four determinants settle it.\n\n$$\\textbf{(A)}\\quad \\begin{vmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{vmatrix} = 0 \\quad\\text{(repeated rows)}$$\n\n$$\\textbf{(B)}\\quad \\begin{vmatrix}1&1&1\\\\2&3&4\\\\1&2&1\\end{vmatrix} = (3 - 8) - (2 - 4) + (4 - 3) = -5 + 2 + 1 = -2 \\ne 0$$\n\n$$\\textbf{(C)}\\quad \\begin{vmatrix}1&1&1\\\\2&3&4\\\\2&5&8\\end{vmatrix} = (24 - 20) - (16 - 8) + (10 - 6) = 4 - 8 + 4 = 0$$\n\n$$\\textbf{(D)}\\quad \\begin{vmatrix}1&1&1\\\\-1&1&2\\\\0&2&3\\end{vmatrix} = (3 - 4) - (-3 - 0) + (-2 - 0) = -1 + 3 - 2 = 0$$\n\nOnly **(B)** is invertible.\n\nFor (C) and (D) the dependence is visible without expanding: in (C), $R_3 = 3R_2 - 2R_1 \\cdot 2$… more simply $R_1 + R_3 = (3,6,9) = 3\\cdot(1,2,3)$ and $R_2 - R_1 = (1,2,3)$, so $R_1 + R_3 = 3(R_2 - R_1)$; in (D), $R_1 + R_2 = (0,2,3) = R_3$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q04",
@@ -527,9 +532,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "binomial-on-a-nilpotent-part",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -557,8 +562,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the matrix\n\n$$M = \\begin{pmatrix} 2 & -1 \\\\ 1 & 0\\end{pmatrix}$$\n\nLet $p, q, r, s, a, b, c$ and $d$ be integers such that\n\n$$M^{26} = \\begin{pmatrix} p & q \\\\ r & s\\end{pmatrix} \\quad\\text{and}\\quad \\sum_{k=1}^{26} M^{k} = \\begin{pmatrix} a & b \\\\ c & d\\end{pmatrix}$$\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "There exists a $2\\times2$ invertible matrix $N$ with real entries such that $MN = N\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$",
+    "The value of $a$ is $378$",
+    "For any two given integers $m$ and $n$, there exist unique integers $x$ and $y$ such that $px + qy = m$ and $rx + sy = n$",
+    "For each positive real number $t$, the system of linear equations $(a+t)x + by = 1$, $cx + (d+t)y = -1$ has a unique solution"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -570,10 +580,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Split off the identity.** $\\operatorname{tr} M = 2$ and $\\det M = 1$, so $(\\lambda - 1)^2 = 0$ and\n\n$$N_0 = M - I = \\begin{pmatrix}1 & -1\\\\ 1 & -1\\end{pmatrix}, \\qquad N_0^2 = O$$\n\n$$M^{k} = I + kN_0$$\n\n**The two matrices in the question.**\n\n$$M^{26} = I + 26N_0 = \\begin{pmatrix}27 & -26 \\\\ 26 & -25\\end{pmatrix} \\ \\Rightarrow\\ p = 27,\\ q = -26,\\ r = 26,\\ s = -25$$\n\n$$\\sum_{k=1}^{26} M^{k} = 26I + \\left(\\sum_{k=1}^{26}k\\right)N_0 = 26I + 351N_0 = \\begin{pmatrix}377 & -351\\\\ 351 & -325\\end{pmatrix}$$\n\nso $a = 377$, $b = -351$, $c = 351$, $d = -325$.\n\n**(A)** The claim is that $M$ is similar to the Jordan block $J = \\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$. Both have the single eigenvalue $1$ and both have $\\operatorname{rank}(X - I) = 1$, so neither is diagonalisable and the two are similar. **True.** (Explicitly, $N = \\begin{pmatrix}1 & 1\\\\ 1 & 0\\end{pmatrix}$ works.)\n\n**(B)** $a = 377$, not $378$. **False** — the sum runs from $k=1$, so the identity contributes $26$, not $27$.\n\n**(C)** The system is $M^{26}\\begin{pmatrix}x\\\\y\\end{pmatrix} = \\begin{pmatrix}m\\\\n\\end{pmatrix}$, and $\\det M^{26} = (\\det M)^{26} = 1$. A determinant of $\\pm1$ means the inverse has integer entries, so there is exactly one solution and it is integral. **True.**\n\n**(D)** The coefficient determinant is\n\n$$(377+t)(-325+t) + 351^2 = t^2 + 52t - 122525 + 123201 = t^2 + 52t + 676 = (t + 26)^2$$\n\nwhich is non-zero for every $t > 0$. **True.**\n\n**(A), (C) and (D).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q09",

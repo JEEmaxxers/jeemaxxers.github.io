@@ -588,9 +588,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "a-matrix-acting-as-a-mobius-map",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -618,8 +618,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $\\mathbb{R}$ denote the set of all real numbers and let $i = \\sqrt{-1}$. Consider the matrices\n\n$$S = \\begin{pmatrix}0 & -1\\\\ 1 & 0\\end{pmatrix} \\quad\\text{and}\\quad T = \\begin{pmatrix}1 & 1\\\\ 0 & 1\\end{pmatrix}$$\n\nLet $a, b, c, d$ be real numbers such that $ST = \\begin{pmatrix}a & b\\\\ c & d\\end{pmatrix}$. Let\n\n$$H = \\{x + iy :\\ x, y \\in \\mathbb{R} \\text{ and } y > 0\\}$$\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "$\\dfrac{b + ia}{d + ic} = i$",
+    "If $\\omega = \\dfrac{-1 + i\\sqrt3}{2}$, then $\\dfrac{a\\omega + b}{c\\omega + d} = \\omega$",
+    "If $m$ is an integer greater than $2$ such that $(ST)^2 = (ST)^m$, then $m$ is an integer multiple of $8$",
+    "If $z \\in H$, then $\\dfrac{az + b}{cz + d} \\in H$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -630,10 +635,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The product.**\n\n$$ST = \\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix} = \\begin{pmatrix}0 & -1\\\\ 1 & 1\\end{pmatrix} \\quad\\Longrightarrow\\quad a = 0,\\ b = -1,\\ c = 1,\\ d = 1$$\n\n**(A)**\n\n$$\\frac{b + ia}{d + ic} = \\frac{-1}{1 + i} = \\frac{-(1-i)}{2} = \\frac{-1 + i}{2} \\ne i$$\n\n**False.**\n\n**(B)** $\\omega$ is a primitive cube root of unity, so $1 + \\omega + \\omega^2 = 0$ and $1 + \\omega = -\\omega^2$:\n\n$$\\frac{a\\omega + b}{c\\omega + d} = \\frac{-1}{\\omega + 1} = \\frac{-1}{-\\omega^2} = \\frac{1}{\\omega^2} = \\omega$$\n\nusing $\\omega^3 = 1$. **True.**\n\n**(C)** $\\operatorname{tr}(ST) = 1$ and $\\det(ST) = 1$, so $\\lambda^2 - \\lambda + 1 = 0$: the eigenvalues are primitive sixth roots of unity and $(ST)^6 = I$, with $6$ the exact order. Hence\n\n$$(ST)^2 = (ST)^m \\iff (ST)^{m-2} = I \\iff 6 \\mid (m - 2)$$\n\n$m = 8$ qualifies, but so does $m = 14$, which is not a multiple of $8$. **False.**\n\n**(D)** With real entries and $ad - bc = 0\\cdot1 - (-1)\\cdot1 = 1 > 0$, the map $z \\mapsto \\dfrac{az+b}{cz+d}$ sends the upper half-plane to itself:\n\n$$\\operatorname{Im}\\left(\\frac{az+b}{cz+d}\\right) = \\frac{(ad - bc)\\operatorname{Im} z}{\\left|cz + d\\right|^2} = \\frac{\\operatorname{Im} z}{\\left|z+1\\right|^2} > 0$$\n\n**True.**\n\n**(B) and (D).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q10",

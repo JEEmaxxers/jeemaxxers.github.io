@@ -305,9 +305,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "integer-orthogonal-means-signed-permutation",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -319,19 +319,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the matrix\n\n$$P = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3\\end{pmatrix}$$\n\nLet the transpose of a matrix $X$ be denoted by $X^{T}$. Then the number of $3\\times3$ invertible matrices $Q$ with integer entries, such that\n\n$$Q^{-1} = Q^{T} \\quad\\text{and}\\quad PQ = QP,$$\n\nis",
+   "options": [
+    "$32$",
+    "$8$",
+    "$16$",
+    "$24$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$16$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What $Q^{-1} = Q^{T}$ with integer entries forces.** $Q^{T}Q = I$ says every column is a unit vector and the columns are orthogonal. An integer vector of length $1$ has one entry $\\pm1$ and the rest $0$, so $Q$ is a **signed permutation matrix**: pick the permutation ($3! = 6$) and the signs ($2^3 = 8$), giving $48$ in all.\n\n**What $PQ = QP$ forces.** $P = \\operatorname{diag}(2,2,3)$ has eigenspace $\\operatorname{span}(e_1, e_2)$ for $2$ and $\\operatorname{span}(e_3)$ for $3$. A matrix commuting with $P$ must map each eigenspace to itself, so\n\n$$Q = \\begin{pmatrix} A & \\mathbf{0} \\\\ \\mathbf{0}^{T} & d\\end{pmatrix}, \\qquad A \\text{ of size } 2\\times2$$\n\n(Directly: comparing the $(i,j)$ entries of $PQ$ and $QP$ gives $(p_i - p_j)q_{ij} = 0$, so $q_{ij} = 0$ whenever $p_i \\ne p_j$ — the entries linking the two blocks.)\n\n**Count the block form.** $A$ must itself be a signed permutation of size $2$: $2!\\cdot2^2 = 8$ choices, and $d = \\pm1$ gives $2$.\n\n$$8 \\times 2 = \\boxed{16}$$\n\n**(C).**\n\n$32$ is what you get by forgetting that $A$ must be a $2\\times2$ signed *permutation* (allowing all $16$ sign/permutation pairs of a wrong count), and $48$ — not offered — is the answer without the commuting condition.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p1-q05",

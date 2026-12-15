@@ -1,0 +1,121 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.matrices",
+ "chapterSlug": "matrices",
+ "chapterFullSlug": "mat-matrices",
+ "chapterName": "Matrices & Determinants",
+ "unit": "Algebra",
+ "subtopic": "mat.matrices.consistency-of-linear-systems",
+ "subtopicSlug": "consistency-of-linear-systems",
+ "subtopicName": "Consistency of a linear system",
+ "patterns": [
+  {
+   "id": "combination-of-the-first-two",
+   "name": "Infinitely many solutions: the third equation repeats the other two",
+   "approach_note": "The giveaway is a system with two unknown constants and the words *infinitely many solutions*. Rather than expanding a determinant, write the third equation as a combination of the first two and match coefficients — when the first two equations have small numbers the combination is usually just their sum or difference, and both unknowns drop out at once.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2023,
+  2022
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-advanced-2023-p1-q14",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "combination-of-the-first-two",
+   "format": "single",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $\\alpha$, $\\beta$ and $\\gamma$ be real numbers. Consider the following system of linear equations\n\n$$x + 2y + z = 7$$\n$$x + \\alpha z = 11$$\n$$2x - 3y + \\beta z = \\gamma$$\n\nMatch each entry in **List-I** to the correct entries in **List-II**.\n\n**List-I**\n\n(P) If $\\beta = \\dfrac12(7\\alpha - 3)$ and $\\gamma = 28$, then the system has\n\n(Q) If $\\beta = \\dfrac12(7\\alpha - 3)$ and $\\gamma \\ne 28$, then the system has\n\n(R) If $\\beta \\ne \\dfrac12(7\\alpha - 3)$ where $\\alpha = 1$ and $\\gamma \\ne 28$, then the system has\n\n(S) If $\\beta \\ne \\dfrac12(7\\alpha - 3)$ where $\\alpha = 1$ and $\\gamma = 28$, then the system has\n\n**List-II**\n\n(1) a unique solution (2) no solution (3) infinitely many solutions (4) $x = 11$, $y = -2$ and $z = 0$ as a solution (5) $x = -15$, $y = 4$ and $z = 0$ as a solution\n\nThe correct option is:",
+   "options": [
+    "(P) $\\to$ (3)  (Q) $\\to$ (2)  (R) $\\to$ (1)  (S) $\\to$ (4)",
+    "(P) $\\to$ (3)  (Q) $\\to$ (2)  (R) $\\to$ (5)  (S) $\\to$ (4)",
+    "(P) $\\to$ (2)  (Q) $\\to$ (1)  (R) $\\to$ (4)  (S) $\\to$ (5)",
+    "(P) $\\to$ (2)  (Q) $\\to$ (1)  (R) $\\to$ (1)  (S) $\\to$ (3)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "(P) $\\to$ (3)  (Q) $\\to$ (2)  (R) $\\to$ (1)  (S) $\\to$ (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The determinant.**\n\n$$D = \\begin{vmatrix} 1 & 2 & 1 \\\\ 1 & 0 & \\alpha \\\\ 2 & -3 & \\beta\\end{vmatrix} = 1(0 + 3\\alpha) - 2(\\beta - 2\\alpha) + 1(-3 - 0) = 7\\alpha - 2\\beta - 3$$\n\nso $D = 0$ exactly when $\\beta = \\dfrac12(7\\alpha - 3)$ — the condition the question keeps repeating.\n\n**When $D = 0$, write row 3 as a combination of rows 1 and 2.** Looking for $R_3 = aR_1 + bR_2$:\n\n$$a + b = 2, \\qquad 2a = -3 \\ \\Rightarrow\\ a = -\\tfrac32,\\ b = \\tfrac72$$\n\nand the $z$ coefficient then comes out as $-\\tfrac32 + \\tfrac72\\alpha = \\dfrac{7\\alpha - 3}{2} = \\beta$ — consistent, as it must be. The same combination applied to the right-hand sides gives\n\n$$-\\tfrac32(7) + \\tfrac72(11) = -\\tfrac{21}{2} + \\tfrac{77}{2} = 28$$\n\n**So when $D = 0$ the system is consistent if and only if $\\gamma = 28$.**\n\n* **(P)** $D = 0$, $\\gamma = 28$: the third equation adds nothing — two independent equations, three unknowns — **infinitely many solutions, (3)**.\n* **(Q)** $D = 0$, $\\gamma \\ne 28$: the same combination gives $28 = \\gamma$, a contradiction — **no solution, (2)**.\n* **(R)** $D \\ne 0$: **a unique solution, (1)**. (It is not (5): with $\\alpha = 1$ the second equation reads $x + z = 11$, and $x = -15$, $z = 0$ fails it.)\n* **(S)** $D \\ne 0$ and $\\gamma = 28$: unique again, and $x = 11,\\ y = -2,\\ z = 0$ satisfies all three equations for every $\\beta$ because $z = 0$ — **(4)**.\n\n**(A).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q17",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Algebra",
+   "chapter": "mat.matrices",
+   "chapter_name": "Matrices & Determinants",
+   "subtopic": "mat.matrices.consistency-of-linear-systems",
+   "pattern_id": "combination-of-the-first-two",
+   "format": "single",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $p, q, r$ be nonzero real numbers that are, respectively, the $10^{\\text{th}}$, $100^{\\text{th}}$ and $1000^{\\text{th}}$ terms of a harmonic progression. Consider the system of linear equations\n\n$$x + y + z = 1$$\n$$10x + 100y + 1000z = 0$$\n$$qr\\,x + pr\\,y + pq\\,z = 0$$\n\n**List-I**\n\n(I) If $\\dfrac{q}{r} = 10$, then the system of linear equations has\n\n(II) If $\\dfrac{p}{r} \\ne 100$, then the system of linear equations has\n\n(III) If $\\dfrac{p}{q} \\ne 10$, then the system of linear equations has\n\n(IV) If $\\dfrac{p}{q} = 10$, then the system of linear equations has\n\n**List-II**\n\n(P) $x = 0$, $y = \\dfrac{10}{9}$, $z = -\\dfrac19$ as a solution\n\n(Q) $x = \\dfrac{10}{9}$, $y = -\\dfrac19$, $z = 0$ as a solution\n\n(R) infinitely many solutions\n\n(S) no solution\n\n(T) at least one solution\n\nThe correct option is:",
+   "options": [
+    "(I) $\\to$ (T); (II) $\\to$ (R); (III) $\\to$ (S); (IV) $\\to$ (T)",
+    "(I) $\\to$ (Q); (II) $\\to$ (S); (III) $\\to$ (S); (IV) $\\to$ (R)",
+    "(I) $\\to$ (Q); (II) $\\to$ (R); (III) $\\to$ (P); (IV) $\\to$ (R)",
+    "(I) $\\to$ (T); (II) $\\to$ (S); (III) $\\to$ (P); (IV) $\\to$ (T)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "(I) $\\to$ (Q); (II) $\\to$ (S); (III) $\\to$ (S); (IV) $\\to$ (R)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Turn the HP into an AP.** $\\dfrac1p, \\dfrac1q, \\dfrac1r$ are the $10^{\\text{th}}$, $100^{\\text{th}}$ and $1000^{\\text{th}}$ terms of an AP:\n\n$$\\frac1p = a + 9d, \\qquad \\frac1q = a + 99d, \\qquad \\frac1r = a + 999d$$\n\n**Rewrite the third equation.** Dividing $qr\\,x + pr\\,y + pq\\,z = 0$ by $pqr$ gives\n\n$$\\frac{x}{p} + \\frac{y}{q} + \\frac{z}{r} = 0 \\quad\\Longrightarrow\\quad a\\left(x+y+z\\right) + d\\left(9x + 99y + 999z\\right) = 0$$\n\n**Both brackets are known from the first two equations.** Writing the second equation as $x + 10y + 100z = 0$,\n\n$$9x + 99y + 999z = -\\left(x+y+z\\right) + 10\\left(x + 10y + 100z\\right) = -1 + 0 = -1$$\n\nso the third equation collapses to\n\n$$a\\cdot 1 + d\\cdot(-1) = 0 \\quad\\Longrightarrow\\quad \\boxed{a = d}$$\n\nThat is the whole question: **if $a = d$ the third equation is a consequence of the first two** (two independent equations in three unknowns — infinitely many solutions), and **if $a \\ne d$ the system is inconsistent** — no solution.\n\n**Translate each condition.**\n\n$$\\frac{q}{r} = \\frac{1/r}{1/q} = \\frac{a + 999d}{a + 99d} = 10 \\iff 9d = 9a \\iff a = d$$\n\n$$\\frac{p}{r} = \\frac{a+999d}{a+9d} = 100 \\iff a = d, \\qquad \\frac{p}{q} = \\frac{a+99d}{a+9d} = 10 \\iff a = d$$\n\nSo all four conditions are the single dichotomy $a = d$ or not:\n\n* **(I)** $a = d$: infinitely many solutions — and one must check which List-II entry the option offers. Both $(0, \\tfrac{10}{9}, -\\tfrac19)$ and $(\\tfrac{10}{9}, -\\tfrac19, 0)$ satisfy $x+y+z=1$ and $x+10y+100z=0$, so **(Q)** is correct for (I).\n* **(II)** $\\dfrac{p}{r} \\ne 100 \\iff a \\ne d$: **(S)** no solution.\n* **(III)** $\\dfrac{p}{q} \\ne 10 \\iff a \\ne d$: **(S)** no solution.\n* **(IV)** $\\dfrac{p}{q} = 10 \\iff a = d$: **(R)** infinitely many solutions.\n\n**(B).**\n\nOptions (A) and (C) send (II) to (R), and (D) sends (III) to (P) — both claim solutions where the system has none.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

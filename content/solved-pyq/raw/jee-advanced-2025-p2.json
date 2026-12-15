@@ -328,9 +328,9 @@
    "unit": "Algebra",
    "chapter": "mat.matrices",
    "chapter_name": "Matrices & Determinants",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.matrices.matrix-algebra-and-powers",
+   "pattern_id": "similar-matrices-share-eigenvalues",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -358,8 +358,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $I = \\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$ and $P = \\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}$. Let $Q = \\begin{pmatrix}x&y\\\\z&4\\end{pmatrix}$ for some non-zero real numbers $x$, $y$ and $z$, for which there is a $2\\times2$ matrix $R$ with all entries being non-zero real numbers, such that $QR = RP$.\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "The determinant of $Q - 2I$ is zero",
+    "The determinant of $Q - 6I$ is $12$",
+    "The determinant of $Q - 3I$ is $15$",
+    "$yz = 2$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -370,10 +375,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Read $QR = RP$ one column at a time.** With $P$ diagonal, $RP$ has columns $2r_1$ and $3r_2$, so\n\n$$Q r_1 = 2 r_1, \\qquad Q r_2 = 3 r_2$$\n\nEvery entry of $R$ is non-zero, so neither column is the zero vector: **$2$ and $3$ are both eigenvalues of $Q$.** (They are distinct, so $r_1$ and $r_2$ are independent and $R$ is invertible — the question never says so, and never needs to.)\n\n**That fixes the trace and determinant.**\n\n$$\\operatorname{tr} Q = x + 4 = 2 + 3 = 5 \\ \\Rightarrow\\ x = 1, \\qquad \\det Q = 4x - yz = 6 \\ \\Rightarrow\\ yz = 4 - 6 = -2$$\n\n**Now test the statements.**\n\n* **(A)** $2$ is an eigenvalue, so $\\det(Q - 2I) = 0$: **true.**\n* **(B)** $\\det(Q - \\lambda I) = (\\lambda - 2)(\\lambda - 3)$, so at $\\lambda = 6$ it is $(6-2)(6-3) = 12$: **true.** (Directly: $(1-6)(4-6) - yz = 10 + 2 = 12$.)\n* **(C)** $3$ is an eigenvalue, so $\\det(Q - 3I) = 0$, not $15$: **false.**\n* **(D)** $yz = -2$: **false.**\n\n**(A) and (B).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q06",
