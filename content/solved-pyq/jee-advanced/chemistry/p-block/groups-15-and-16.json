@@ -1,0 +1,490 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.p-block",
+ "chapterSlug": "p-block",
+ "chapterFullSlug": "che-p-block",
+ "chapterName": "p-Block Elements (Groups 13–18)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.p-block.groups-15-and-16",
+ "subtopicSlug": "groups-15-and-16",
+ "subtopicName": "Groups 15 and 16: anomalous behaviour and hydrides",
+ "patterns": [
+  {
+   "id": "stoichiometry-through-a-named-reaction",
+   "name": "Mass question built on a named p-block reaction",
+   "approach_note": "The arithmetic is easy; the marks are in the two equations. Write both balanced, read the mole ratio from them, and only then put numbers in. With $\\mathrm{P_4}$, remember the molar mass is 124, not 31.",
+   "count": 1
+  },
+  {
+   "id": "identify-the-gas-then-judge-it",
+   "name": "Name the gas first, then judge the statements",
+   "approach_note": "Half of these questions is deciding which gas comes off. Once it is named, each option is a one-line property check: count the electrons for paramagnetism, count the atoms before calling a shape bent, and ask whether the oxide really reacts with water as an acid.",
+   "count": 1
+  },
+  {
+   "id": "match-reactions-to-their-products",
+   "name": "Match each reaction to one of its products",
+   "approach_note": "Work the reactions, not the options. The stoichiometry printed in List-I is part of the question: it tells you whether the alkali is enough to disproportionate the phosphorus, and how many equivalents of oxidant the reducing acid has to meet.",
+   "count": 1
+  },
+  {
+   "id": "disproportionation-in-water",
+   "name": "Disproportionation of an unstable oxoacid",
+   "approach_note": "The middle oxidation state goes both ways at once. Write the oxidation state of the central atom, pick the stable states above and below it, and balance; in water the acid produced appears as $\\mathrm{H_3O^+}$ and its anion.",
+   "count": 1
+  },
+  {
+   "id": "ionic-forms-of-phosphorus-pentahalides",
+   "name": "Ionic forms of the phosphorus pentahalides",
+   "approach_note": "In a polar solvent $\\mathrm{PCl_5}$ is not molecular: it is $[\\mathrm{PCl_4}]^+[\\mathrm{PCl_6}]^-$. The tetrahedral cation has no room for an incoming nucleophile, so substitution happens at the octahedral anion.",
+   "count": 1
+  },
+  {
+   "id": "structural-feature-hidden-in-the-formula",
+   "name": "A structural feature hidden in the formula",
+   "approach_note": "Count instead of recalling. Assign the usual oxidation states and see whether the arithmetic closes; where it does not, the missing charge sits in an $\\mathrm{O\\text{-}O}$ or an $\\mathrm{E\\text{-}H}$ bond. Basicity is the same count read from the other end: a tribasic-looking acid that is only dibasic has one hydrogen on the central atom.",
+   "count": 2
+  },
+  {
+   "id": "thermal-decomposition-of-ammonium-salts",
+   "name": "Thermal decomposition of an ammonium oxo-salt",
+   "approach_note": "Both halves of the salt hold nitrogen, one at $-3$ and one positive, so heating is an internal redox. They meet somewhere in between, and the temperature named in the question decides where they stop.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2024,
+  2023,
+  2022
+ ],
+ "formats": [
+  "single",
+  "multi",
+  "numerical"
+ ],
+ "count": 8,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p1-q33",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2025-p1",
+   "qno": 33,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "thermal-decomposition-of-ammonium-salts",
+   "format": "single",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The heating of $\\ce{NH4NO2}$ at 60-70 °C and $\\ce{NH4NO3}$ at 200-250 °C is associated with the formation of nitrogen containing compounds $\\mathbf{X}$ and $\\mathbf{Y}$, respectively. $\\mathbf{X}$ and $\\mathbf{Y}$, respectively, are",
+   "options": [
+    "$\\ce{N2}$ and $\\ce{N2O}$",
+    "$\\ce{NH3}$ and $\\ce{NO2}$",
+    "$\\ce{NO}$ and $\\ce{N2O}$",
+    "$\\ce{N2}$ and $\\ce{NH3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\ce{N2}$ and $\\ce{N2O}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Both salts carry nitrogen twice over, once in the cation and once in the anion, so heating sets up an internal redox between them. Find the two oxidation states and let them meet.\n\n**Ammonium nitrite.** Nitrogen is $-3$ in $\\ce{NH4+}$ and $+3$ in $\\ce{NO2^-}$. They are symmetric about zero, and they meet there:\n\n$$\\ce{NH4NO2 ->[60-70 ^\\circ C] N2 ^ + 2H2O}$$\n\nThis is the standard laboratory preparation of pure nitrogen. $\\mathbf{X} = \\ce{N2}$.\n\n**Ammonium nitrate.** Nitrogen is $-3$ in the cation and $+5$ in the anion. The midpoint is $+1$, which is nitrous oxide:\n\n$$\\ce{NH4NO3 ->[200-250 ^\\circ C] N2O ^ + 2H2O}$$\n\n$\\mathbf{Y} = \\ce{N2O}$ — laughing gas, and this is how it is made.\n\nSo **(A)**.\n\n**Why the temperature is quoted.** Ammonium nitrate has a second decomposition above about 300 °C, $\\ce{2NH4NO3 -> 2N2 + O2 + 4H2O}$, which is the explosive one. The question's 200-250 °C puts you squarely in the $\\ce{N2O}$ range, and that is the whole reason the number is given.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p2-q38",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 38,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "structural-feature-hidden-in-the-formula",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The compound(s) with P-H bond(s) is(are)",
+   "options": [
+    "$\\ce{H3PO4}$",
+    "$\\ce{H3PO3}$",
+    "$\\ce{H4P2O7}$",
+    "$\\ce{H3PO2}$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     3
+    ],
+    "text": "(2), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The test.** In an oxoacid of phosphorus, only a hydrogen attached to oxygen is ionisable. So basicity counts the $\\ce{P-OH}$ groups, and any hydrogen left over is sitting on the phosphorus itself:\n\n$$\\text{number of } \\ce{P-H} \\text{ bonds} = (\\text{total } \\mathrm{H}) - (\\text{basicity})$$\n\n**(A) $\\ce{H3PO4}$** is tribasic: all three hydrogens are on oxygen, phosphorus at $+5$ with three $\\ce{P-OH}$ and one $\\ce{P=O}$. $3 - 3 = 0$. No $\\ce{P-H}$.\n\n**(B) $\\ce{H3PO3}$** is dibasic, not tribasic — a fact worth memorising, because the formula does not show it. $3 - 2 = 1$. **One $\\ce{P-H}$.**\n\n**(C) $\\ce{H4P2O7}$** is tetrabasic: two $\\ce{PO4}$ tetrahedra sharing an oxygen, two $\\ce{P-OH}$ on each. $4 - 4 = 0$. No $\\ce{P-H}$.\n\n**(D) $\\ce{H3PO2}$** is monobasic. $3 - 1 = 2$. **Two $\\ce{P-H}$.**\n\nSo **(B) and (D)**.\n\n**Why it matters.** The $\\ce{P-H}$ bond is what makes these acids reducing agents, and it is why $\\ce{H3PO2}$, with two of them, reduces silver salts to the metal where $\\ce{H3PO4}$ does nothing at all.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p1-q36",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 36,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "disproportionation-in-water",
+   "format": "single",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "At room temperature, disproportionation of an aqueous solution of *in situ* generated nitrous acid ($\\ce{HNO2}$) gives the species",
+   "options": [
+    "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO}$",
+    "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO2}$",
+    "$\\ce{H3O+}$, $\\ce{NO^-}$ and $\\ce{NO2}$",
+    "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{N2O}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Why it disproportionates at all.**\n\nNitrogen is at $+3$ in $\\ce{HNO2}$, in the middle of its range, and the acid is not stable in solution — which is why it has to be made *in situ*, usually from a nitrite and a dilute acid. Some of the nitrogen goes up to $+5$ and the rest comes down to $+2$:\n\n$$\\ce{3HNO2 -> HNO3 + 2NO ^ + H2O}$$\n\n**What is in the beaker afterwards.**\n\nNitric acid is strong, so it is not there as molecules — it is ionised:\n\n$$\\ce{HNO3 + H2O -> H3O+ + NO3^-}$$\n\nand the nitric oxide, barely soluble, leaves as a gas. So the species are $\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO}$: option **(A)**.\n\n**The distractors.** $\\ce{NO2}$ is what the $\\ce{NO}$ becomes on contact with air, not a product of the disproportionation itself. $\\ce{N2O}$ ($+1$) and $\\ce{NO^-}$ ($+1$) both require the nitrogen to be reduced two full steps, which this reaction does not do at room temperature.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q38",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 38,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "ionic-forms-of-phosphorus-pentahalides",
+   "format": "single",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The species formed on fluorination of phosphorus pentachloride in a polar organic solvent are",
+   "options": [
+    "$[\\ce{PF4}]^+[\\ce{PF6}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$",
+    "$[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$",
+    "$\\ce{PF3}$ and $\\ce{PCl3}$",
+    "$\\ce{PF5}$ and $\\ce{PCl3}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$"
+   },
+   "accepted_answers": [
+    {
+     "kind": "option",
+     "index": 0,
+     "text": "$[\\ce{PF4}]^+[\\ce{PF6}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$"
+    },
+    {
+     "kind": "option",
+     "index": 1,
+     "text": "$[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$"
+    }
+   ],
+   "answer_source": "official",
+   "solution": "**What $\\ce{PCl5}$ is in a polar solvent.**\n\nIn the vapour it is a trigonal bipyramidal molecule, but in the solid and in polar solvents it is a salt — the ligands rearrange into a four-coordinate cation and a six-coordinate anion:\n\n$$\\ce{2PCl5 <=> [PCl4]^+ + [PCl6]^-}$$\n\n**Where fluorination happens.**\n\n$[\\ce{PCl4}]^+$ is tetrahedral and coordinatively saturated: there is no low-energy path for a fluoride to reach the phosphorus, and the cation is the thermodynamic sink for the chlorine. The octahedral $[\\ce{PCl6}]^-$ is the reactive half, and its chlorines are replaced in steps, the smaller fluorine being comfortable in six-coordination:\n\n$$\\ce{[PCl6]^- ->[F^-] [PCl4F2]^- ->[F^-] ... ->[F^-] [PF6]^-}$$\n\nSo the salts you can isolate from the mixture are the partly fluorinated $[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and the fully fluorinated $[\\ce{PCl4}]^+[\\ce{PF6}]^-$ — option **(B)**.\n\n**Why not (C) or (D).** Both need phosphorus to be reduced from $+5$ to $+3$, and fluorination is not a reduction: nothing in the flask takes two electrons off a fluoride to make that happen.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits both (A) and (B). What is at issue is whether the cation is fluorinated too: the derivation below follows substitution at the anion only, which is (B)."
+  },
+  {
+   "id": "jee-advanced-2024-p2-q41",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 41,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "structural-feature-hidden-in-the-formula",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The compound(s) having peroxide linkage is(are)",
+   "options": [
+    "$\\ce{H2S2O7}$",
+    "$\\ce{H2S2O8}$",
+    "$\\ce{H2S2O5}$",
+    "$\\ce{H2SO5}$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     3
+    ],
+    "text": "(2), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Do not try to recall the structures; count. Give every hydrogen $+1$ and every oxygen $-2$, and see what oxidation state that forces on sulfur. Sulfur cannot go past $+6$, so an impossible number means some of the oxygen is not at $-2$ — it is in an $\\ce{O-O}$ bond, where oxygen is $-1$.\n\n**(A) $\\ce{H2S2O7}$.** $2(+1) + 2x + 7(-2) = 0$ gives $x = +6$. Allowed, so no peroxide: this is pyrosulfuric acid, two $\\ce{SO4}$ tetrahedra sharing one oxygen, $\\ce{HO3S-O-SO3H}$.\n\n**(B) $\\ce{H2S2O8}$.** $2(+1) + 2x + 8(-2) = 0$ gives $x = +7$ — impossible. One $\\ce{O-O}$ linkage fixes it: peroxydisulfuric acid, $\\ce{HO3S-O-O-SO3H}$, with both sulfurs back at $+6$. **Peroxide.**\n\n**(C) $\\ce{H2S2O5}$.** $x = +4$ on average. Allowed. Disulfurous acid in fact has an $\\ce{S-S}$ bond, with the two sulfurs at $+3$ and $+5$ — a sulfur-sulfur bond, not an oxygen-oxygen one.\n\n**(D) $\\ce{H2SO5}$.** $2(+1) + x + 5(-2) = 0$ gives $x = +8$ — impossible again. Caro's acid, $\\ce{HO-O-SO3H}$, has one peroxide linkage and sulfur at $+6$. **Peroxide.**\n\nSo **(B) and (D)**. The same counting explains why both are oxidising agents: the weak $\\ce{O-O}$ bond, not the sulfur, is what does the work.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p1-q48",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 48,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "match-reactions-to-their-products",
+   "format": "single",
+   "marking_section": "che-s4",
+   "marking_scheme": {
+    "section": "che-s4",
+    "section_name": "Chemistry · Section 4",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Match the reactions (in the given stoichiometry of the reactants) in List-I with one of their products given in List-II and choose the correct option.\n\n**List-I**\n\n(P) $\\ce{P2O3 + 3H2O ->}$\n\n(Q) $\\ce{P4 + 3NaOH + 3H2O ->}$\n\n(R) $\\ce{PCl5 + CH3COOH ->}$\n\n(S) $\\ce{H3PO2 + 2H2O + 4AgNO3 ->}$\n\n**List-II**\n\n(1) $\\ce{P(O)(OCH3)Cl2}$\n\n(2) $\\ce{H3PO3}$\n\n(3) $\\ce{PH3}$\n\n(4) $\\ce{POCl3}$\n\n(5) $\\ce{H3PO4}$",
+   "options": [
+    "P $\\to$ 2; Q $\\to$ 3; R $\\to$ 1; S $\\to$ 5",
+    "P $\\to$ 3; Q $\\to$ 5; R $\\to$ 4; S $\\to$ 2",
+    "P $\\to$ 5; Q $\\to$ 2; R $\\to$ 1; S $\\to$ 3",
+    "P $\\to$ 2; Q $\\to$ 3; R $\\to$ 4; S $\\to$ 5"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "P $\\to$ 2; Q $\\to$ 3; R $\\to$ 4; S $\\to$ 5"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Work the four reactions; the options then pick themselves.\n\n**(P)** An oxide of phosphorus plus water gives the acid of the same oxidation state. Phosphorus is $+3$ in $\\ce{P2O3}$, so the acid is phosphorous acid, $+3$:\n\n$$\\ce{P2O3 + 3H2O -> 2H3PO3} \\qquad \\mathbf{P \\to 2}$$\n\n**(Q)** White phosphorus in alkali disproportionates — part down to phosphine, part up to hypophosphite:\n\n$$\\ce{P4 + 3NaOH + 3H2O -> PH3 ^ + 3NaH2PO2} \\qquad \\mathbf{Q \\to 3}$$\n\n**(R)** $\\ce{PCl5}$ with a carboxylic acid converts the $\\ce{-OH}$ to $\\ce{-Cl}$, giving the acid chloride, and the phosphorus leaves as phosphorus oxychloride:\n\n$$\\ce{CH3COOH + PCl5 -> CH3COCl + POCl3 + HCl} \\qquad \\mathbf{R \\to 4}$$\n\nList-II's $\\ce{P(O)(OCH3)Cl2}$ would come from methanol, not from acetic acid — the trap is to see $\\ce{CH3}$ and reach for it.\n\n**(S)** Hypophosphorous acid, phosphorus at $+1$, is a strong reducing agent; silver ion takes it all the way to $+5$:\n\n$$\\ce{H3PO2 + 2H2O + 4AgNO3 -> 4Ag v + H3PO4 + 4HNO3} \\qquad \\mathbf{S \\to 5}$$\n\nFour moles of silver for one of the acid, which is the clue that both $\\ce{P-H}$ bonds are being used.\n\nP $\\to$ 2; Q $\\to$ 3; R $\\to$ 4; S $\\to$ 5, which is option **(D)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q41",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 41,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "stoichiometry-through-a-named-reaction",
+   "format": "numerical",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Dissolving 1.24 g of white phosphorous in boiling NaOH solution in an inert atmosphere gives a gas $\\mathbf{Q}$. The amount of $\\ce{CuSO4}$ (in g) required to completely consume the gas $\\mathbf{Q}$ is ______.\n\n[Given: Atomic mass of H = 1, O = 16, Na = 23, P = 31, S = 32, Cu = 63]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2.39,
+    "text": "2.39",
+    "tolerance": 0.02
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The gas.**\n\nWhite phosphorus disproportionates in hot alkali: some of it is reduced to phosphine and the rest is oxidised to hypophosphite.\n\n$$\\ce{P4 + 3NaOH + 3H2O -> PH3 ^ + 3NaH2PO2}$$\n\nSo $\\mathbf{Q} = \\ce{PH3}$. The inert atmosphere is there because phosphine is spontaneously flammable in air.\n\n**How much of it.**\n\nThe molar mass of $\\ce{P4}$ is $4 \\times 31 = 124$, not 31 — the commonest slip in this question.\n\n$$n(\\ce{P4}) = \\frac{1.24}{124} = 0.01\\ \\text{mol} \\quad\\Rightarrow\\quad n(\\ce{PH3}) = 0.01\\ \\text{mol}$$\n\n**Consuming it with copper sulfate.**\n\nPhosphine precipitates copper phosphide from a copper(II) solution:\n\n$$\\ce{2PH3 + 3CuSO4 -> Cu3P2 v + 3H2SO4}$$\n\nThree moles of $\\ce{CuSO4}$ for every two of $\\ce{PH3}$:\n\n$$n(\\ce{CuSO4}) = \\tfrac32 \\times 0.01 = 0.015\\ \\text{mol}$$\n\nWith the atomic masses given, $M(\\ce{CuSO4}) = 63 + 32 + 4(16) = 159$, so\n\n$$m = 0.015 \\times 159 = 2.385 \\approx \\mathbf{2.39\\ \\text{g}}$$\n\nThe official key allows 2.37 to 2.41, which covers 2.40 from the rounder $M = 160$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q48",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 48,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "identify-the-gas-then-judge-it",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The treatment of galena with $\\ce{HNO3}$ produces a gas that is",
+   "options": [
+    "paramagnetic",
+    "bent in geometry",
+    "an acidic oxide",
+    "colorless"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     3
+    ],
+    "text": "(1), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Which gas.**\n\nGalena is lead(II) sulfide. Nitric acid oxidises the sulfide to sulfur and is itself reduced; with the dilute acid the nitrogen stops at nitric oxide.\n\n$$\\ce{3PbS + 8HNO3 -> 3Pb(NO3)2 + 3S v + 2NO ^ + 4H2O}$$\n\nThe gas is $\\ce{NO}$. Nothing else leaves the flask: the sulfur stays behind as a solid and the lead as its nitrate.\n\n**Now each statement, about NO.**\n\n**(A) Paramagnetic — true.** Nitric oxide has $5 + 6 = 11$ valence electrons, an odd number, so one electron is unpaired no matter how you pair the rest. In molecular-orbital terms it sits alone in a $\\pi^*$ orbital, which also explains the bond order of 2.5.\n\n**(B) Bent — false.** Two atoms cannot be bent. Only three or more atoms have an angle to argue about.\n\n**(C) An acidic oxide — false.** $\\ce{NO}$ is a neutral oxide: it does not dissolve in water to give an acid and does not react with alkali to give a salt. The acidic oxides of nitrogen are $\\ce{N2O3}$ and $\\ce{N2O5}$.\n\n**(D) Colorless — true.** $\\ce{NO}$ itself is colorless; the brown you see at the mouth of the tube is $\\ce{NO2}$, formed the moment it meets air.\n\nSo **(A) and (D)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

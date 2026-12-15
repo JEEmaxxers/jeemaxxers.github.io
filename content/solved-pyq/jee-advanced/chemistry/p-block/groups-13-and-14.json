@@ -1,0 +1,167 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.p-block",
+ "chapterSlug": "p-block",
+ "chapterFullSlug": "che-p-block",
+ "chapterName": "p-Block Elements (Groups 13–18)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.p-block.groups-13-and-14",
+ "subtopicSlug": "groups-13-and-14",
+ "subtopicName": "Groups 13 and 14: inert pair effect and aluminium chemistry",
+ "patterns": [
+  {
+   "id": "routes-to-boron-nitride",
+   "name": "Which reagents reach the same boron compound",
+   "approach_note": "Ask of each reagent one question: can ammonia strip everything off the boron and put nitrogen there instead? Boron held as a stable anion, as in $[\\mathrm{BF_4}]^-$, is already satisfied and only gives an ammonium salt. Boron as the element, as the hydride or as the oxide all give up what they hold to nitrogen at high temperature.",
+   "count": 1
+  },
+  {
+   "id": "precipitate-that-dissolves-in-excess-reagent",
+   "name": "A precipitate that dissolves in excess of the same reagent",
+   "approach_note": "A sparingly soluble halide that dissolves in more of the halide is forming a complex anion, not a higher halide. Keep the oxidation state fixed unless something in the mixture can oxidise the metal, and let the coordination number decide the formula.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "multi",
+  "single"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-advanced-2022-p2-q47",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 47,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "routes-to-boron-nitride",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3,
+      "read_from": "mat-s2"
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The compound(s) which react(s) with $\\ce{NH3}$ to give boron nitride (BN) is(are)",
+   "options": [
+    "$\\ce{B}$",
+    "$\\ce{B2H6}$",
+    "$\\ce{B2O3}$",
+    "$\\ce{HBF4}$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     1,
+     2
+    ],
+    "text": "(1), (2), (3)"
+   },
+   "accepted_answers": [
+    {
+     "kind": "options",
+     "indices": [
+      1,
+      2
+     ],
+     "text": "(2), (3)"
+    },
+    {
+     "kind": "options",
+     "indices": [
+      0,
+      1,
+      2
+     ],
+     "text": "(1), (2), (3)"
+    }
+   ],
+   "answer_source": "official",
+   "solution": "Boron nitride is made whenever ammonia can take everything off the boron and bond to it instead. Go through the four.\n\n**(A) Boron.** At about 1200 K the element reacts with ammonia directly:\n\n$$\\ce{2B + 2NH3 ->[\\Delta] 2BN + 3H2}$$\n\n**(B) Diborane.** Ammonia first gives the addition compound; heating it gives borazine, \"inorganic benzene\", and heating that harder drives off the rest of the hydrogen:\n\n$$\\ce{3B2H6 + 6NH3 ->[\\Delta] 2B3N3H6 + 12H2 ->[\\Delta] 6BN + 6H2}$$\n\n**(C) Boron trioxide.** The classical laboratory route, and the easiest to remember because the oxygen simply leaves as water:\n\n$$\\ce{B2O3 + 2NH3 ->[\\Delta] 2BN + 3H2O}$$\n\n**(D) Fluoroboric acid.** Here the boron is already locked inside $[\\ce{BF4}]^-$, a tetrahedral anion that is stable in water and has nothing for ammonia to attack. All you get is the salt $\\ce{NH4BF4}$ — an acid-base reaction, with the boron untouched.\n\nSo **(A), (B) and (C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits both $(2), (3)$ and $(1), (2), (3)$. The point at issue is elemental boron: it does react with ammonia to boron nitride, but only at around 1200 °C, and not every textbook lists it. Our derivation takes that reaction as real, which is $(1), (2), (3)$."
+  },
+  {
+   "id": "jee-advanced-2022-p2-q53",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 53,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "precipitate-that-dissolves-in-excess-reagent",
+   "format": "single",
+   "marking_section": "che-s3",
+   "marking_scheme": {
+    "section": "che-s3",
+    "section_name": "Chemistry · Section 3",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The reaction of $\\ce{Pb(NO3)2}$ and NaCl in water produces a precipitate that dissolves upon the addition of HCl of appropriate concentration. The dissolution of the precipitate is due to the formation of",
+   "options": [
+    "$\\ce{PbCl2}$",
+    "$\\ce{PbCl4}$",
+    "$[\\ce{PbCl4}]^{2-}$",
+    "$[\\ce{PbCl6}]^{2-}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$[\\ce{PbCl4}]^{2-}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The precipitate.**\n\n$$\\ce{Pb^2+ + 2Cl^- -> PbCl2 v}$$\n\nWhite lead(II) chloride, sparingly soluble in cold water — the same precipitate that dissolves on boiling and returns as needles on cooling.\n\n**Why more chloride dissolves it.**\n\nExcess chloride does not make the salt more soluble by mass action; it takes it into solution as a complex anion:\n\n$$\\ce{PbCl2 + 2Cl^- -> [PbCl4]^{2-}}$$\n\nThat is option **(C)**.\n\n**The two traps.** Both $\\ce{PbCl4}$ and $[\\ce{PbCl6}]^{2-}$ need lead in the $+4$ state, and nothing here can oxidise it: HCl is an acid, not an oxidising agent. Lead is also the element where the inert pair effect is strongest, so $+2$ is the stable state and $\\ce{PbCl4}$ decomposes to $\\ce{PbCl2}$ and $\\ce{Cl2}$ above about 50 °C. Option (A) is the precipitate itself, which is what we are trying to dissolve.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

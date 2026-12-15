@@ -1,0 +1,223 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.p-block",
+ "chapterSlug": "p-block",
+ "chapterFullSlug": "che-p-block",
+ "chapterName": "p-Block Elements (Groups 13–18)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.p-block.noble-gases",
+ "subtopicSlug": "noble-gases",
+ "subtopicName": "Group 18: the noble gases",
+ "patterns": [
+  {
+   "id": "xenon-fluoride-from-the-conditions-then-react-it",
+   "name": "Pick the xenon fluoride from the conditions, then react it",
+   "approach_note": "The ratio, the temperature and the pressure decide which of $\\mathrm{XeF_2}$, $\\mathrm{XeF_4}$ and $\\mathrm{XeF_6}$ you have. After that, hydrolysis is bookkeeping: every $\\mathrm{Xe\\text{-}F}$ bond ends as one HF, and what is left of the xenon is the element, the oxide or the oxyfluoride.",
+   "count": 2
+  },
+  {
+   "id": "the-bartlett-experiment",
+   "name": "The experiment that broke the noble gases open",
+   "approach_note": "$\\mathrm{PtF_6}$ is a strong enough oxidant to take an electron from $\\mathrm{O_2}$, which is why Bartlett tried it on xenon next. Nothing here is fluorinated: an electron moves, and the products are the cation and $[\\mathrm{PtF_6}]^-$. For the $d$ count, subtract the oxidation state from the group number.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2022
+ ],
+ "formats": [
+  "multi",
+  "numerical"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q39",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 39,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.noble-gases",
+   "pattern_id": "the-bartlett-experiment",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Reaction of $\\ce{PtF6}$ with oxygen ($\\ce{O2}$) gas results in the formation of an ionic compound, $\\mathbf{X^+Y^-}$. Correct statement(s) is(are)",
+   "options": [
+    "The bond order of $\\mathbf{X^+}$ is 1.5.",
+    "Valence $d$-orbitals of the metal ion in $\\mathbf{X^+Y^-}$ has 5 electrons.",
+    "$\\ce{PtF6}$ acts as an oxidant in this reaction.",
+    "$\\ce{PtF6}$ acts as a fluorinating agent in this reaction."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     2
+    ],
+    "text": "(2), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The compound.**\n\n$$\\ce{O2 + PtF6 -> [O2]^+[PtF6]^-}$$\n\nThis is Neil Bartlett's 1962 observation. Seeing that $\\ce{PtF6}$ could strip an electron from $\\ce{O2}$, and knowing that xenon's first ionisation energy is almost the same as that of $\\ce{O2}$, he tried the same reagent on xenon — and the noble gases stopped being inert. So $\\mathbf{X^+} = \\ce{O2^+}$, the dioxygenyl cation, and $\\mathbf{Y^-} = [\\ce{PtF6}]^-$.\n\n**(A) False.** $\\ce{O2}$ has bond order 2, with two electrons in antibonding $\\pi^*$ orbitals. Removing one of them *raises* the bond order:\n\n$$\\text{b.o.}(\\ce{O2^+}) = \\frac{10 - 5}{2} = 2.5$$\n\nThe bond gets shorter, not longer — 112 pm against 121 pm. Bond order 1.5 belongs to the superoxide ion $\\ce{O2^-}$, which is what this option is fishing for.\n\n**(B) True.** In $[\\ce{PtF6}]^-$, six fluorides at $-1$ and an overall charge of $-1$ put platinum at $+5$. Platinum is in group 10, so\n\n$$d\\text{-electrons} = 10 - 5 = 5$$\n\nA $5d^5$ ion.\n\n**(C) True.** $\\ce{PtF6}$ takes an electron from $\\ce{O2}$ and is itself reduced from Pt(VI) to Pt(V). Taking electrons is what an oxidant does — and this is the strongest ordinary chemical oxidant there is.\n\n**(D) False.** Count the fluorines: six before, six after. None is transferred to the oxygen. A single electron moves, which is why the product is a salt and not an oxygen fluoride.\n\nSo **(B) and (C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2026-p2-q42",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 42,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.noble-gases",
+   "pattern_id": "xenon-fluoride-from-the-conditions-then-react-it",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Correct statement(s) about the compounds $\\mathbf{P}$, $\\mathbf{Q}$ and $\\mathbf{R}$ is(are)\n\n$$\\ce{Xe(g) + F2(g) ->[873\\ K,\\ 7\\ bar] P} \\quad (1 : 5 \\text{ ratio})$$\n\n$$\\ce{P + O2F2 ->[143\\ K] Q + O2}$$\n\n$$\\ce{Q + H2O ->[\\text{complete hydrolysis}] R + HF}$$",
+   "options": [
+    "$\\mathbf{P}$ has two lone pairs of electrons on the central atom.",
+    "$\\mathbf{Q}$ has a perfect octahedral geometry.",
+    "$\\mathbf{Q}$ can act as a fluorinating agent.",
+    "The molecular structure of $\\mathbf{R}$ is trigonal pyramidal."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2,
+     3
+    ],
+    "text": "(1), (3), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Which fluoride is P.**\n\nThe three preparations are told apart by the ratio and the conditions, and all three numbers here point one way:\n\n| Xe : $\\ce{F2}$ | conditions | product |\n| --- | --- | --- |\n| 2 : 1 | 673 K, 1 bar | $\\ce{XeF2}$ |\n| 1 : 5 | 873 K, 7 bar | $\\ce{XeF4}$ |\n| 1 : 20 | 573 K, 60 bar | $\\ce{XeF6}$ |\n\nSo $\\mathbf{P} = \\ce{XeF4}$. Then dioxygen difluoride, a fluorinating agent fierce enough to work at 143 K, adds one more pair of fluorines:\n\n$$\\ce{XeF4 + O2F2 -> XeF6 + O2} \\qquad \\mathbf{Q} = \\ce{XeF6}$$\n\nand complete hydrolysis of $\\ce{XeF6}$ gives the trioxide — all six fluorines leaving as HF, as they must:\n\n$$\\ce{XeF6 + 3H2O -> XeO3 + 6HF} \\qquad \\mathbf{R} = \\ce{XeO3}$$\n\n**The statements.**\n\n**(A) True.** $\\ce{XeF4}$: eight valence electrons on xenon, four used in bonds, four left — two lone pairs. Six electron pairs in all, octahedral arrangement, lone pairs opposite each other, so the molecule is square planar.\n\n**(B) False.** $\\ce{XeF6}$ has seven electron pairs: six bonds and one lone pair. That lone pair is stereochemically active, so the shape is a distorted octahedron (a capped octahedron), not a perfect one. \"Perfect octahedral\" is the standard trap on this compound.\n\n**(C) True.** $\\ce{XeF6}$ is the most reactive of the xenon fluorides and fluorinates readily — with silica it even gives $\\ce{XeOF4}$, which is why it cannot be kept in glass.\n\n**(D) True.** $\\ce{XeO3}$: three bond pairs and one lone pair on xenon, tetrahedral arrangement of four pairs, so the molecular shape is trigonal pyramidal — the same shape as ammonia.\n\nSo **(A), (C) and (D)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q40",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 40,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.noble-gases",
+   "pattern_id": "xenon-fluoride-from-the-conditions-then-react-it",
+   "format": "numerical",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The reaction of Xe and $\\ce{O2F2}$ gives a Xe compound $\\mathbf{P}$. The number of moles of HF produced by the complete hydrolysis of 1 mol of $\\mathbf{P}$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2,
+    "text": "2"
+   },
+   "accepted_answers": [
+    {
+     "kind": "value",
+     "value": 2,
+     "text": "2"
+    },
+    {
+     "kind": "value",
+     "value": 4,
+     "text": "4"
+    },
+    {
+     "kind": "value",
+     "value": 6,
+     "text": "6"
+    }
+   ],
+   "answer_source": "official",
+   "solution": "**The compound.**\n\nDioxygen difluoride fluorinates xenon at low temperature — this is the mild route to xenon difluoride, run at about 118 K:\n\n$$\\ce{Xe + O2F2 -> XeF2 + O2}$$\n\nSo $\\mathbf{P} = \\ce{XeF2}$.\n\n**Its hydrolysis.**\n\n$\\ce{XeF2}$ does not give an oxide. The xenon is reduced all the way back to the element and the oxygen of the water is what gets oxidised:\n\n$$\\ce{2XeF2 + 2H2O -> 2Xe + 4HF + O2}$$\n\n**Counting.**\n\nTwo moles of $\\ce{XeF2}$ give four of HF, so one mole gives $\\mathbf{2}$ moles of HF — which is just the statement that each $\\ce{Xe-F}$ bond ends up as one $\\ce{H-F}$ bond. That rule is worth keeping: complete hydrolysis of $\\ce{XeF4}$ gives 4 HF and of $\\ce{XeF6}$ gives 6.",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits 2, 4 and 6. The question fixes neither the ratio nor the temperature, and dioxygen difluoride is a fierce enough fluorinating agent to be argued up to $\\ce{XeF4}$ or $\\ce{XeF6}$; each $\\ce{Xe-F}$ bond ends as one HF, so those readings give 4 and 6. The solution below takes the reaction as it is usually written."
+  }
+ ]
+}

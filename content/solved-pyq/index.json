@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 35,
+   "count": 51,
    "years": [
     2026,
     2025,
@@ -16,8 +16,119 @@
      "id": "che",
      "name": "Chemistry",
      "slug": "chemistry",
-     "count": 19,
+     "count": 35,
      "units": [
+      {
+       "name": "Inorganic Chemistry",
+       "chapters": [
+        {
+         "id": "che.p-block",
+         "slug": "p-block",
+         "fullSlug": "che-p-block",
+         "name": "p-Block Elements (Groups 13–18)",
+         "count": 16,
+         "subtopics": [
+          {
+           "id": "che.p-block.groups-15-and-16",
+           "slug": "groups-15-and-16",
+           "name": "Groups 15 and 16: anomalous behaviour and hydrides",
+           "count": 8,
+           "patterns": [
+            {
+             "id": "stoichiometry-through-a-named-reaction",
+             "name": "Mass question built on a named p-block reaction",
+             "count": 1
+            },
+            {
+             "id": "identify-the-gas-then-judge-it",
+             "name": "Name the gas first, then judge the statements",
+             "count": 1
+            },
+            {
+             "id": "match-reactions-to-their-products",
+             "name": "Match each reaction to one of its products",
+             "count": 1
+            },
+            {
+             "id": "disproportionation-in-water",
+             "name": "Disproportionation of an unstable oxoacid",
+             "count": 1
+            },
+            {
+             "id": "ionic-forms-of-phosphorus-pentahalides",
+             "name": "Ionic forms of the phosphorus pentahalides",
+             "count": 1
+            },
+            {
+             "id": "structural-feature-hidden-in-the-formula",
+             "name": "A structural feature hidden in the formula",
+             "count": 2
+            },
+            {
+             "id": "thermal-decomposition-of-ammonium-salts",
+             "name": "Thermal decomposition of an ammonium oxo-salt",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.noble-gases",
+           "slug": "noble-gases",
+           "name": "Group 18: the noble gases",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "xenon-fluoride-from-the-conditions-then-react-it",
+             "name": "Pick the xenon fluoride from the conditions, then react it",
+             "count": 2
+            },
+            {
+             "id": "the-bartlett-experiment",
+             "name": "The experiment that broke the noble gases open",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.halogens-and-oxide-character",
+           "slug": "halogens-and-oxide-character",
+           "name": "Halogens and the acid-base character of oxides",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "hydrolysis-of-interhalogens",
+             "name": "Hydrolysis of an interhalogen compound",
+             "count": 1
+            },
+            {
+             "id": "follow-a-chain-of-chlorine-chemistry",
+             "name": "Follow a chain of chlorine chemistry",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "che.p-block.groups-13-and-14",
+           "slug": "groups-13-and-14",
+           "name": "Groups 13 and 14: inert pair effect and aluminium chemistry",
+           "count": 2,
+           "patterns": [
+            {
+             "id": "routes-to-boron-nitride",
+             "name": "Which reagents reach the same boron compound",
+             "count": 1
+            },
+            {
+             "id": "precipitate-that-dissolves-in-excess-reagent",
+             "name": "A precipitate that dissolves in excess of the same reagent",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
       {
        "name": "Organic Chemistry",
        "chapters": [
@@ -7175,10 +7286,10 @@
   }
  },
  "totals": {
-  "published": 1040,
+  "published": 1056,
   "held": 15,
-  "notTranscribed": 475,
+  "notTranscribed": 459,
   "subtopics": 274,
-  "patterns": 807
+  "patterns": 820
  }
 }

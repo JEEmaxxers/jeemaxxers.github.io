@@ -2265,9 +2265,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "match-reactions-to-their-products",
    "format": "single",
    "marking_section": "che-s4",
    "marking_scheme": {
@@ -2279,19 +2279,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Match the reactions (in the given stoichiometry of the reactants) in List-I with one of their products given in List-II and choose the correct option.\n\n**List-I**\n\n(P) $\\ce{P2O3 + 3H2O ->}$\n\n(Q) $\\ce{P4 + 3NaOH + 3H2O ->}$\n\n(R) $\\ce{PCl5 + CH3COOH ->}$\n\n(S) $\\ce{H3PO2 + 2H2O + 4AgNO3 ->}$\n\n**List-II**\n\n(1) $\\ce{P(O)(OCH3)Cl2}$\n\n(2) $\\ce{H3PO3}$\n\n(3) $\\ce{PH3}$\n\n(4) $\\ce{POCl3}$\n\n(5) $\\ce{H3PO4}$",
+   "options": [
+    "P $\\to$ 2; Q $\\to$ 3; R $\\to$ 1; S $\\to$ 5",
+    "P $\\to$ 3; Q $\\to$ 5; R $\\to$ 4; S $\\to$ 2",
+    "P $\\to$ 5; Q $\\to$ 2; R $\\to$ 1; S $\\to$ 3",
+    "P $\\to$ 2; Q $\\to$ 3; R $\\to$ 4; S $\\to$ 5"
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "P $\\to$ 2; Q $\\to$ 3; R $\\to$ 4; S $\\to$ 5"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Work the four reactions; the options then pick themselves.\n\n**(P)** An oxide of phosphorus plus water gives the acid of the same oxidation state. Phosphorus is $+3$ in $\\ce{P2O3}$, so the acid is phosphorous acid, $+3$:\n\n$$\\ce{P2O3 + 3H2O -> 2H3PO3} \\qquad \\mathbf{P \\to 2}$$\n\n**(Q)** White phosphorus in alkali disproportionates — part down to phosphine, part up to hypophosphite:\n\n$$\\ce{P4 + 3NaOH + 3H2O -> PH3 ^ + 3NaH2PO2} \\qquad \\mathbf{Q \\to 3}$$\n\n**(R)** $\\ce{PCl5}$ with a carboxylic acid converts the $\\ce{-OH}$ to $\\ce{-Cl}$, giving the acid chloride, and the phosphorus leaves as phosphorus oxychloride:\n\n$$\\ce{CH3COOH + PCl5 -> CH3COCl + POCl3 + HCl} \\qquad \\mathbf{R \\to 4}$$\n\nList-II's $\\ce{P(O)(OCH3)Cl2}$ would come from methanol, not from acetic acid — the trap is to see $\\ce{CH3}$ and reach for it.\n\n**(S)** Hypophosphorous acid, phosphorus at $+1$, is a strong reducing agent; silver ion takes it all the way to $+5$:\n\n$$\\ce{H3PO2 + 2H2O + 4AgNO3 -> 4Ag v + H3PO4 + 4HNO3} \\qquad \\mathbf{S \\to 5}$$\n\nFour moles of silver for one of the acid, which is the clue that both $\\ce{P-H}$ bonds are being used.\n\nP $\\to$ 2; Q $\\to$ 3; R $\\to$ 4; S $\\to$ 5, which is option **(D)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q49",

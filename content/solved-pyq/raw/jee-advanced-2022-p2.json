@@ -1958,9 +1958,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.noble-gases",
+   "pattern_id": "xenon-fluoride-from-the-conditions-then-react-it",
    "format": "numerical",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1972,11 +1972,12 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "The reaction of Xe and $\\ce{O2F2}$ gives a Xe compound $\\mathbf{P}$. The number of moles of HF produced by the complete hydrolysis of 1 mol of $\\mathbf{P}$ is ______.",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 2,
+    "text": "2"
    },
    "accepted_answers": [
     {
@@ -1996,10 +1997,11 @@
     }
    ],
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The compound.**\n\nDioxygen difluoride fluorinates xenon at low temperature — this is the mild route to xenon difluoride, run at about 118 K:\n\n$$\\ce{Xe + O2F2 -> XeF2 + O2}$$\n\nSo $\\mathbf{P} = \\ce{XeF2}$.\n\n**Its hydrolysis.**\n\n$\\ce{XeF2}$ does not give an oxide. The xenon is reduced all the way back to the element and the oxygen of the water is what gets oxidised:\n\n$$\\ce{2XeF2 + 2H2O -> 2Xe + 4HF + O2}$$\n\n**Counting.**\n\nTwo moles of $\\ce{XeF2}$ give four of HF, so one mole gives $\\mathbf{2}$ moles of HF — which is just the statement that each $\\ce{Xe-F}$ bond ends up as one $\\ce{H-F}$ bond. That rule is worth keeping: complete hydrolysis of $\\ce{XeF4}$ gives 4 HF and of $\\ce{XeF6}$ gives 6.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits 2, 4 and 6. The question fixes neither the ratio nor the temperature, and dioxygen difluoride is a fierce enough fluorinating agent to be argued up to $\\ce{XeF4}$ or $\\ce{XeF6}$; each $\\ce{Xe-F}$ bond ends as one HF, so those readings give 4 and 6. The solution below takes the reaction as it is usually written."
   },
   {
    "id": "jee-advanced-2022-p2-q41",
@@ -2294,9 +2296,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "routes-to-boron-nitride",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -2325,11 +2327,21 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The compound(s) which react(s) with $\\ce{NH3}$ to give boron nitride (BN) is(are)",
+   "options": [
+    "$\\ce{B}$",
+    "$\\ce{B2H6}$",
+    "$\\ce{B2O3}$",
+    "$\\ce{HBF4}$"
+   ],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "options",
+    "indices": [
+     0,
+     1,
+     2
+    ],
+    "text": "(1), (2), (3)"
    },
    "accepted_answers": [
     {
@@ -2351,10 +2363,11 @@
     }
    ],
    "answer_source": "official",
-   "solution": "",
+   "solution": "Boron nitride is made whenever ammonia can take everything off the boron and bond to it instead. Go through the four.\n\n**(A) Boron.** At about 1200 K the element reacts with ammonia directly:\n\n$$\\ce{2B + 2NH3 ->[\\Delta] 2BN + 3H2}$$\n\n**(B) Diborane.** Ammonia first gives the addition compound; heating it gives borazine, \"inorganic benzene\", and heating that harder drives off the rest of the hydrogen:\n\n$$\\ce{3B2H6 + 6NH3 ->[\\Delta] 2B3N3H6 + 12H2 ->[\\Delta] 6BN + 6H2}$$\n\n**(C) Boron trioxide.** The classical laboratory route, and the easiest to remember because the oxygen simply leaves as water:\n\n$$\\ce{B2O3 + 2NH3 ->[\\Delta] 2BN + 3H2O}$$\n\n**(D) Fluoroboric acid.** Here the boron is already locked inside $[\\ce{BF4}]^-$, a tetrahedral anion that is stable in water and has nothing for ammonia to attack. All you get is the salt $\\ce{NH4BF4}$ — an acid-base reaction, with the boron untouched.\n\nSo **(A), (B) and (C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits both $(2), (3)$ and $(1), (2), (3)$. The point at issue is elemental boron: it does react with ammonia to boron nitride, but only at around 1200 °C, and not every textbook lists it. Our derivation takes that reaction as real, which is $(1), (2), (3)$."
   },
   {
    "id": "jee-advanced-2022-p2-q48",
@@ -2613,9 +2626,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "follow-a-chain-of-chlorine-chemistry",
    "format": "single",
    "marking_section": "che-s3",
    "marking_scheme": {
@@ -2627,19 +2640,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The reaction of $\\ce{HClO3}$ with HCl gives a paramagnetic gas, which upon reaction with $\\ce{O3}$ produces",
+   "options": [
+    "$\\ce{Cl2O}$",
+    "$\\ce{ClO2}$",
+    "$\\ce{Cl2O6}$",
+    "$\\ce{Cl2O7}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\ce{Cl2O6}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The paramagnetic gas.**\n\nChlorine at $+5$ meeting chlorine at $-1$ is a comproportionation, and it stops at chlorine dioxide:\n\n$$\\ce{2HClO3 + 2HCl -> 2ClO2 + Cl2 + 2H2O}$$\n\n$\\ce{ClO2}$ is the paramagnetic one. Count its valence electrons: $7 + 2(6) = 19$, odd, so one electron must stay unpaired. That odd electron is also why it is a yellow-green gas and why it is handled dilute — concentrated, it explodes.\n\n**With ozone.**\n\nOzone oxidises chlorine dioxide to the mixed-valence anhydride dichlorine hexaoxide:\n\n$$\\ce{2ClO2 + 2O3 -> Cl2O6 + 2O2}$$\n\nSo the product is $\\ce{Cl2O6}$, option **(C)**.\n\n**Why not the others.** $\\ce{Cl2O}$ is the anhydride of hypochlorous acid, made from $\\ce{Cl2}$ and $\\ce{HgO}$ — a reduction relative to $\\ce{ClO2}$, which ozone will not do. $\\ce{ClO2}$ is the starting gas itself. $\\ce{Cl2O7}$ is the anhydride of perchloric acid, obtained by dehydrating $\\ce{HClO4}$ with $\\ce{P4O10}$, not from $\\ce{ClO2}$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q53",
@@ -2653,9 +2671,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-13-and-14",
+   "pattern_id": "precipitate-that-dissolves-in-excess-reagent",
    "format": "single",
    "marking_section": "che-s3",
    "marking_scheme": {
@@ -2667,19 +2685,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The reaction of $\\ce{Pb(NO3)2}$ and NaCl in water produces a precipitate that dissolves upon the addition of HCl of appropriate concentration. The dissolution of the precipitate is due to the formation of",
+   "options": [
+    "$\\ce{PbCl2}$",
+    "$\\ce{PbCl4}$",
+    "$[\\ce{PbCl4}]^{2-}$",
+    "$[\\ce{PbCl6}]^{2-}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$[\\ce{PbCl4}]^{2-}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The precipitate.**\n\n$$\\ce{Pb^2+ + 2Cl^- -> PbCl2 v}$$\n\nWhite lead(II) chloride, sparingly soluble in cold water — the same precipitate that dissolves on boiling and returns as needles on cooling.\n\n**Why more chloride dissolves it.**\n\nExcess chloride does not make the salt more soluble by mass action; it takes it into solution as a complex anion:\n\n$$\\ce{PbCl2 + 2Cl^- -> [PbCl4]^{2-}}$$\n\nThat is option **(C)**.\n\n**The two traps.** Both $\\ce{PbCl4}$ and $[\\ce{PbCl6}]^{2-}$ need lead in the $+4$ state, and nothing here can oxidise it: HCl is an acid, not an oxidising agent. Lead is also the element where the inert pair effect is strongest, so $+2$ is the stable state and $\\ce{PbCl4}$ decomposes to $\\ce{PbCl2}$ and $\\ce{Cl2}$ above about 50 °C. Option (A) is the precipitate itself, which is what we are trying to dissolve.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q54",

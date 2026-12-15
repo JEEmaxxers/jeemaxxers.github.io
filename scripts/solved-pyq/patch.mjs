@@ -12,7 +12,8 @@
  *   { "jee-main-2026-04-05-s1-q01": {
  *       question, options[], solution, subtopic, pattern_id,
  *       chapter?, status?, notes?, svg?,
- *       answer_value?, answer_tolerance?, answer_indices?, answer_text?         } }
+ *       answer_value?, answer_tolerance?, answer_indices?, answer_text?,
+ *       answer_source?, accepted_answers?, accepted_note?                        } }
  *
  * A record is published only when it has a question, a solution, a subtopic, a pattern and an answer.
  * Anything short of that stays held, which is the safe direction.
@@ -105,7 +106,9 @@ for (const [id, p] of Object.entries(patch)) {
     q.answer.text = q.options[q.answer.index];
   if (p.answer_indices !== undefined) {
     const ix = [...p.answer_indices].sort((a, b) => a - b);
-    q.answer = ix.length === 1 ? { kind: "option", index: ix[0], text: "" } : { kind: "options", indices: ix, text: "" };
+    q.answer = ix.length === 1
+      ? { kind: "option", index: ix[0], text: q.options[ix[0]] ?? "" }
+      : { kind: "options", indices: ix, text: "" };
   }
   // A multi-correct answer reads as the option labels, so a locked card can name them without
   // repeating four option bodies.
@@ -119,6 +122,18 @@ for (const [id, p] of Object.entries(patch)) {
    * only one there is. Saying so is the point: the card then carries "Derived - verify" instead of
    * "Official key", so a reader knows whose answer they are trusting. */
   if (p.answer_source !== undefined) q.answer_source = p.answer_source;
+  /* A single-correct question whose official key credits two different options. The stub reads that
+   * key as one multi-answer, which would ask a reader to tick both; this field restores what the key
+   * actually says - either one is credited - and the checker then accepts either. Give the accepted
+   * set here and our own derivation in answer_indices; the check below still has to pass. */
+  if (p.accepted_answers !== undefined) {
+    q.accepted_answers = p.accepted_answers.map((a) =>
+      Array.isArray(a)
+        ? (a.length === 1
+            ? { kind: "option", index: a[0], text: q.options[a[0]] ?? "" }
+            : { kind: "options", indices: [...a].sort((x, y) => x - y), text: [...a].sort((x, y) => x - y).map((i) => `(${i + 1})`).join(", ") })
+        : { kind: "value", value: a, text: String(a) });
+  }
   // One line on why the official key accepts more than one answer, shown on the card beside them.
   if (p.accepted_note !== undefined) q.accepted_note = p.accepted_note;
 
@@ -147,7 +162,10 @@ for (const [id, p] of Object.entries(patch)) {
   if (p.status) q.status = p.status;
   else q.status = complete ? "published" : "held";
 
-  if (q.status === "published" && q.notes === "awaiting transcription") q.notes = "";
+  // Clear the pipeline's own placeholder notes once the question is complete; a note written by the
+  // transcriber is left alone. Both placeholders have to be listed: a question held by one run and
+  // published by the next would otherwise keep "incomplete transcription" on a finished card.
+  if (q.status === "published" && ["awaiting transcription", "incomplete transcription"].includes(q.notes)) q.notes = "";
   if (q.status === "held" && (!q.notes || q.notes === "awaiting transcription"))
     q.notes = "incomplete transcription";
 

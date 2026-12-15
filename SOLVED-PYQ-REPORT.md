@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **35** |
+| **Published** | **51** |
 | Held (not published) | 0 |
-| Not yet transcribed | 475 |
+| Not yet transcribed | 459 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -78,6 +78,7 @@ key, and the marking scheme of its own section (section 8).
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 19 | 1 | 3 | 13 |
 | Mathematics — Definite Integration & Area Under Curves | 16 | 16 | 0 | 4 | 11 |
+| Chemistry — p-Block Elements (Groups 13–18) | 16 | 16 | 0 | 4 | 13 |
 
 The one question not published, `jee-advanced-2022-p1-q44`, has no transcription
 at all — its question stem did not render in the source scan — so it is counted
@@ -104,12 +105,40 @@ four triangles. Two more are settled by the sign of the integrand and by
 recognising a semicircle under a square root. Only five of the sixteen are
 solved by the symmetry properties the chapter is named for.
 
+**p-block — all 16 published, every official answer matched**
+
+Sixteen questions across the ten papers, and our derivation agrees with the key
+on every one of them. Three are keyed to accept more than one answer and are
+published under the rules in section 9: the moles of HF from hydrolysing a
+xenon fluoride (the key credits 2, 4 and 6, because the question fixes neither
+the ratio nor the temperature); which reagents give boron nitride with ammonia
+(the key credits both with and without elemental boron, which needs about
+1200 °C); and the fluorination of PCl₅, where the key credits two different
+single options.
+
+That last one exposed a real defect. The key for a single-correct question that
+credits two options reached the stub as one multi-answer — a card that would
+have asked a reader to tick both. `patch.mjs` now takes an `accepted_answers`
+field, so such a key is recorded as what it says: either option is credited, the
+checker accepts either, and our own derivation is the one the solution explains.
+Two more questions in the archive carry the same shape and are still held:
+`jee-advanced-2026-p1-q20` and `jee-main-2025-04-08-s2-q55`. They get the same
+treatment when their chapters come up.
+
+**Two blank crops recovered.** `jee-advanced-2022-p1-q41` and `-q48` had crops
+that were all but empty — the pipeline's `deblue` step had wiped the text on
+those two pages. Re-cropping the same rectangles from the page renders in
+`build/pages/` brought both back in full, which is how a numerical question and
+a four-option multi-correct that were about to be written off as unreadable are
+published instead. `jee-advanced-2022-p1-q44`, held for the same reason, is
+worth re-checking the same way when the carbonyls chapter is next touched.
+
 ### Combined
 
-1040 published, 15 held, 475 still to transcribe, of 1530 questions across the
+1056 published, 15 held, 459 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 706 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 711 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.
@@ -445,9 +474,12 @@ as a drawing, and were retyped rather than redrawn:
 | | Count |
 | --- | ---: |
 | Subtopics in `subtopics.json` | 274 |
-| Patterns in `patterns.json` | 807 |
+| Patterns in `patterns.json` | 820 |
 
-The seven patterns added with the definite-integration chapter:
+The thirteen patterns added with the p-block chapter run from
+`stoichiometry-through-a-named-reaction` and `structural-feature-hidden-in-the-formula`
+(the one pattern of this batch that holds two questions on its own) to
+`the-bartlett-experiment`. The seven added with the definite-integration chapter:
 `limit-of-a-sum`, `existence-by-intermediate-value`, `piecewise-linear-area`,
 `zeros-of-the-accumulated-area`, `sign-of-the-integrand`,
 `recognise-a-semicircle` and `reciprocal-reflection`.

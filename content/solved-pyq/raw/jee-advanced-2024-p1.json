@@ -1700,9 +1700,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "disproportionation-in-water",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1714,19 +1714,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "At room temperature, disproportionation of an aqueous solution of *in situ* generated nitrous acid ($\\ce{HNO2}$) gives the species",
+   "options": [
+    "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO}$",
+    "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO2}$",
+    "$\\ce{H3O+}$, $\\ce{NO^-}$ and $\\ce{NO2}$",
+    "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{N2O}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Why it disproportionates at all.**\n\nNitrogen is at $+3$ in $\\ce{HNO2}$, in the middle of its range, and the acid is not stable in solution — which is why it has to be made *in situ*, usually from a nitrite and a dilute acid. Some of the nitrogen goes up to $+5$ and the rest comes down to $+2$:\n\n$$\\ce{3HNO2 -> HNO3 + 2NO ^ + H2O}$$\n\n**What is in the beaker afterwards.**\n\nNitric acid is strong, so it is not there as molecules — it is ionised:\n\n$$\\ce{HNO3 + H2O -> H3O+ + NO3^-}$$\n\nand the nitric oxide, barely soluble, leaves as a gas. So the species are $\\ce{H3O+}$, $\\ce{NO3^-}$ and $\\ce{NO}$: option **(A)**.\n\n**The distractors.** $\\ce{NO2}$ is what the $\\ce{NO}$ becomes on contact with air, not a product of the disproportionation itself. $\\ce{N2O}$ ($+1$) and $\\ce{NO^-}$ ($+1$) both require the nitrogen to be reduced two full steps, which this reaction does not do at room temperature.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p1-q37",

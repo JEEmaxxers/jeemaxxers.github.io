@@ -1,0 +1,192 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "che",
+ "subjectName": "Chemistry",
+ "subjectSlug": "chemistry",
+ "chapter": "che.p-block",
+ "chapterSlug": "p-block",
+ "chapterFullSlug": "che-p-block",
+ "chapterName": "p-Block Elements (Groups 13–18)",
+ "unit": "Inorganic Chemistry",
+ "subtopic": "che.p-block.halogens-and-oxide-character",
+ "subtopicSlug": "halogens-and-oxide-character",
+ "subtopicName": "Halogens and the acid-base character of oxides",
+ "patterns": [
+  {
+   "id": "hydrolysis-of-interhalogens",
+   "name": "Hydrolysis of an interhalogen compound",
+   "approach_note": "In $\\mathrm{XY}_n$ the more electronegative halogen leaves as its halide ion, and the less electronegative one keeps the oxidation state it already had. Read that number off the formula and write the oxoanion of exactly that state.",
+   "count": 1
+  },
+  {
+   "id": "follow-a-chain-of-chlorine-chemistry",
+   "name": "Follow a chain of chlorine chemistry",
+   "approach_note": "Name every species before looking at what is asked. A paramagnetic chlorine gas is $\\mathrm{ClO_2}$, odd electron and all; the greenish yellow one is $\\mathrm{Cl_2}$. Once each letter has a formula, the question is ordinary descriptive chemistry.",
+   "count": 2
+  }
+ ],
+ "years": [
+  2026,
+  2025,
+  2022
+ ],
+ "formats": [
+  "multi",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q38",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 38,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "follow-a-chain-of-chlorine-chemistry",
+   "format": "multi",
+   "marking_section": "che-s2",
+   "marking_scheme": {
+    "section": "che-s2",
+    "section_name": "Chemistry · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Correct statement(s) about the compounds $\\mathbf{X}$, $\\mathbf{Y}$ and $\\mathbf{Z}$ is(are)\n\n$$\\ce{MnO2 + Conc. HCl -> MnCl2 + X + H2O}$$\n\n($\\mathbf{X}$ is the greenish yellow gas)\n\n$$\\ce{NH3 (excess) + X -> Y + HCl}$$\n\n$$\\ce{X + F2 (excess) ->[573\\ K] Z}$$",
+   "options": [
+    "$\\mathbf{X}$ is used for sterilizing drinking water.",
+    "$\\mathbf{Y}$ has a planar structure.",
+    "$\\mathbf{Z}$ is used in the enrichment of $^{235}\\ce{U}$.",
+    "$\\mathbf{Y}$ is a stronger Lewis base than ammonia."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2
+    ],
+    "text": "(1), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Name the three.**\n\nManganese dioxide with concentrated hydrochloric acid is the classical laboratory preparation of chlorine, and \"greenish yellow gas\" settles it:\n\n$$\\ce{MnO2 + 4HCl -> MnCl2 + Cl2 ^ + 2H2O} \\qquad \\mathbf{X} = \\ce{Cl2}$$\n\nChlorine with fluorine at 573 K gives the trifluoride:\n\n$$\\ce{Cl2 + 3F2 ->[573\\ K] 2ClF3} \\qquad \\mathbf{Z} = \\ce{ClF3}$$\n\n$\\mathbf{Y}$ is the ammonia product, and the scheme is ambiguous about it. Written with excess ammonia it is nitrogen: $\\ce{8NH3 + 3Cl2 -> N2 + 6NH4Cl}$. Written with HCl as the co-product, as the scheme has it, it is nitrogen trichloride: $\\ce{NH3 + 3Cl2 -> NCl3 + 3HCl}$, which needs excess chlorine. Both readings are settled the same way below, so the ambiguity costs nothing.\n\n**Now the statements.**\n\n**(A) True.** Chlorination is the standard disinfection of drinking water; the active species is the hypochlorous acid formed when chlorine meets water.\n\n**(B) False, on either reading.** $\\ce{N2}$ is a two-atom molecule, so there is no plane to speak of; $\\ce{NCl3}$ has a lone pair on nitrogen and is trigonal pyramidal, like ammonia.\n\n**(C) True.** $\\ce{ClF3}$ converts uranium to the volatile $\\ce{UF6}$, which is what the enrichment cascade separates by mass. It is the industrial use the compound is known for.\n\n**(D) False, on either reading.** $\\ce{N2}$ holds its lone pairs in $sp$ orbitals of high $s$ character and is a famously poor donor. $\\ce{NCl3}$ is worse than ammonia too: three electronegative chlorines pull density off the nitrogen.\n\nSo **(A) and (C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p2-q34",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 34,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "hydrolysis-of-interhalogens",
+   "format": "single",
+   "marking_section": "che-s1",
+   "marking_scheme": {
+    "section": "che-s1",
+    "section_name": "Chemistry · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The complete hydrolysis of ICl, $\\ce{ClF3}$ and $\\ce{BrF5}$, respectively, gives",
+   "options": [
+    "$\\ce{IO^-}$, $\\ce{ClO2^-}$ and $\\ce{BrO3^-}$",
+    "$\\ce{IO3^-}$, $\\ce{ClO2^-}$ and $\\ce{BrO3^-}$",
+    "$\\ce{IO^-}$, $\\ce{ClO^-}$ and $\\ce{BrO2^-}$",
+    "$\\ce{IO3^-}$, $\\ce{ClO4^-}$ and $\\ce{BrO2^-}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$\\ce{IO^-}$, $\\ce{ClO2^-}$ and $\\ce{BrO3^-}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**One rule does all three.**\n\nIn an interhalogen $\\ce{XY}_n$, the more electronegative halogen $\\ce{Y}$ is already negative and leaves as $\\ce{Y^-}$. The less electronegative $\\ce{X}$ keeps the oxidation state it had — hydrolysis is not a redox reaction — and ends up in the oxoanion of exactly that state. So read the oxidation state off the formula and write the matching anion.\n\n**ICl.** Chlorine is more electronegative, so iodine is $+1$. The $+1$ anion is hypoiodite:\n\n$$\\ce{ICl + 2OH^- -> IO^- + Cl^- + H2O}$$\n\n**$\\ce{ClF3}$.** Chlorine is $+3$. The $+3$ anion is chlorite:\n\n$$\\ce{ClF3 + 4OH^- -> ClO2^- + 3F^- + 2H2O}$$\n\n**$\\ce{BrF5}$.** Bromine is $+5$. The $+5$ anion is bromate:\n\n$$\\ce{BrF5 + 6OH^- -> BrO3^- + 5F^- + 3H2O}$$\n\n$\\ce{IO^-}$, $\\ce{ClO2^-}$, $\\ce{BrO3^-}$ — option **(A)**.\n\nEvery wrong option breaks the rule in the same way: it changes the oxidation state of the central halogen, which nothing in a hydrolysis can do.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q52",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 52,
+   "subject": "che",
+   "unit": "Inorganic Chemistry",
+   "chapter": "che.p-block",
+   "chapter_name": "p-Block Elements (Groups 13–18)",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "follow-a-chain-of-chlorine-chemistry",
+   "format": "single",
+   "marking_section": "che-s3",
+   "marking_scheme": {
+    "section": "che-s3",
+    "section_name": "Chemistry · Section 3",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "The reaction of $\\ce{HClO3}$ with HCl gives a paramagnetic gas, which upon reaction with $\\ce{O3}$ produces",
+   "options": [
+    "$\\ce{Cl2O}$",
+    "$\\ce{ClO2}$",
+    "$\\ce{Cl2O6}$",
+    "$\\ce{Cl2O7}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\ce{Cl2O6}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The paramagnetic gas.**\n\nChlorine at $+5$ meeting chlorine at $-1$ is a comproportionation, and it stops at chlorine dioxide:\n\n$$\\ce{2HClO3 + 2HCl -> 2ClO2 + Cl2 + 2H2O}$$\n\n$\\ce{ClO2}$ is the paramagnetic one. Count its valence electrons: $7 + 2(6) = 19$, odd, so one electron must stay unpaired. That odd electron is also why it is a yellow-green gas and why it is handled dilute — concentrated, it explodes.\n\n**With ozone.**\n\nOzone oxidises chlorine dioxide to the mixed-valence anhydride dichlorine hexaoxide:\n\n$$\\ce{2ClO2 + 2O3 -> Cl2O6 + 2O2}$$\n\nSo the product is $\\ce{Cl2O6}$, option **(C)**.\n\n**Why not the others.** $\\ce{Cl2O}$ is the anhydride of hypochlorous acid, made from $\\ce{Cl2}$ and $\\ce{HgO}$ — a reduction relative to $\\ce{ClO2}$, which ozone will not do. $\\ce{ClO2}$ is the starting gas itself. $\\ce{Cl2O7}$ is the anhydride of perchloric acid, obtained by dehydrating $\\ce{HClO4}$ with $\\ce{P4O10}$, not from $\\ce{ClO2}$.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1774,9 +1774,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "ionic-forms-of-phosphorus-pentahalides",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1788,22 +1788,36 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The species formed on fluorination of phosphorus pentachloride in a polar organic solvent are",
+   "options": [
+    "$[\\ce{PF4}]^+[\\ce{PF6}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$",
+    "$[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$",
+    "$\\ce{PF3}$ and $\\ce{PCl3}$",
+    "$\\ce{PF5}$ and $\\ce{PCl3}$"
+   ],
    "answer": {
-    "kind": "options",
-    "indices": [
-     0,
-     1
-    ],
-    "text": "(1), (2)"
+    "kind": "option",
+    "index": 1,
+    "text": "$[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$"
    },
-   "accepted_answers": null,
+   "accepted_answers": [
+    {
+     "kind": "option",
+     "index": 0,
+     "text": "$[\\ce{PF4}]^+[\\ce{PF6}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$"
+    },
+    {
+     "kind": "option",
+     "index": 1,
+     "text": "$[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and $[\\ce{PCl4}]^+[\\ce{PF6}]^-$"
+    }
+   ],
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What $\\ce{PCl5}$ is in a polar solvent.**\n\nIn the vapour it is a trigonal bipyramidal molecule, but in the solid and in polar solvents it is a salt — the ligands rearrange into a four-coordinate cation and a six-coordinate anion:\n\n$$\\ce{2PCl5 <=> [PCl4]^+ + [PCl6]^-}$$\n\n**Where fluorination happens.**\n\n$[\\ce{PCl4}]^+$ is tetrahedral and coordinatively saturated: there is no low-energy path for a fluoride to reach the phosphorus, and the cation is the thermodynamic sink for the chlorine. The octahedral $[\\ce{PCl6}]^-$ is the reactive half, and its chlorines are replaced in steps, the smaller fluorine being comfortable in six-coordination:\n\n$$\\ce{[PCl6]^- ->[F^-] [PCl4F2]^- ->[F^-] ... ->[F^-] [PF6]^-}$$\n\nSo the salts you can isolate from the mixture are the partly fluorinated $[\\ce{PCl4}]^+[\\ce{PCl4F2}]^-$ and the fully fluorinated $[\\ce{PCl4}]^+[\\ce{PF6}]^-$ — option **(B)**.\n\n**Why not (C) or (D).** Both need phosphorus to be reduced from $+5$ to $+3$, and fluorination is not a reduction: nothing in the flask takes two electrons off a fluoride to make that happen.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits both (A) and (B). What is at issue is whether the cation is fluorinated too: the derivation below follows substitution at the anion only, which is (B)."
   },
   {
    "id": "jee-advanced-2024-p2-q39",
@@ -1940,9 +1954,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "structural-feature-hidden-in-the-formula",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -1970,8 +1984,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The compound(s) having peroxide linkage is(are)",
+   "options": [
+    "$\\ce{H2S2O7}$",
+    "$\\ce{H2S2O8}$",
+    "$\\ce{H2S2O5}$",
+    "$\\ce{H2SO5}$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1982,10 +2001,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Do not try to recall the structures; count. Give every hydrogen $+1$ and every oxygen $-2$, and see what oxidation state that forces on sulfur. Sulfur cannot go past $+6$, so an impossible number means some of the oxygen is not at $-2$ — it is in an $\\ce{O-O}$ bond, where oxygen is $-1$.\n\n**(A) $\\ce{H2S2O7}$.** $2(+1) + 2x + 7(-2) = 0$ gives $x = +6$. Allowed, so no peroxide: this is pyrosulfuric acid, two $\\ce{SO4}$ tetrahedra sharing one oxygen, $\\ce{HO3S-O-SO3H}$.\n\n**(B) $\\ce{H2S2O8}$.** $2(+1) + 2x + 8(-2) = 0$ gives $x = +7$ — impossible. One $\\ce{O-O}$ linkage fixes it: peroxydisulfuric acid, $\\ce{HO3S-O-O-SO3H}$, with both sulfurs back at $+6$. **Peroxide.**\n\n**(C) $\\ce{H2S2O5}$.** $x = +4$ on average. Allowed. Disulfurous acid in fact has an $\\ce{S-S}$ bond, with the two sulfurs at $+3$ and $+5$ — a sulfur-sulfur bond, not an oxygen-oxygen one.\n\n**(D) $\\ce{H2SO5}$.** $2(+1) + x + 5(-2) = 0$ gives $x = +8$ — impossible again. Caro's acid, $\\ce{HO-O-SO3H}$, has one peroxide linkage and sulfur at $+6$. **Peroxide.**\n\nSo **(B) and (D)**. The same counting explains why both are oxidising agents: the weak $\\ce{O-O}$ bond, not the sulfur, is what does the work.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q42",

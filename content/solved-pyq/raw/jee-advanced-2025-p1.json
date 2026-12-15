@@ -1586,9 +1586,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "thermal-decomposition-of-ammonium-salts",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1600,19 +1600,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The heating of $\\ce{NH4NO2}$ at 60-70 °C and $\\ce{NH4NO3}$ at 200-250 °C is associated with the formation of nitrogen containing compounds $\\mathbf{X}$ and $\\mathbf{Y}$, respectively. $\\mathbf{X}$ and $\\mathbf{Y}$, respectively, are",
+   "options": [
+    "$\\ce{N2}$ and $\\ce{N2O}$",
+    "$\\ce{NH3}$ and $\\ce{NO2}$",
+    "$\\ce{NO}$ and $\\ce{N2O}$",
+    "$\\ce{N2}$ and $\\ce{NH3}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\ce{N2}$ and $\\ce{N2O}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Both salts carry nitrogen twice over, once in the cation and once in the anion, so heating sets up an internal redox between them. Find the two oxidation states and let them meet.\n\n**Ammonium nitrite.** Nitrogen is $-3$ in $\\ce{NH4+}$ and $+3$ in $\\ce{NO2^-}$. They are symmetric about zero, and they meet there:\n\n$$\\ce{NH4NO2 ->[60-70 ^\\circ C] N2 ^ + 2H2O}$$\n\nThis is the standard laboratory preparation of pure nitrogen. $\\mathbf{X} = \\ce{N2}$.\n\n**Ammonium nitrate.** Nitrogen is $-3$ in the cation and $+5$ in the anion. The midpoint is $+1$, which is nitrous oxide:\n\n$$\\ce{NH4NO3 ->[200-250 ^\\circ C] N2O ^ + 2H2O}$$\n\n$\\mathbf{Y} = \\ce{N2O}$ — laughing gas, and this is how it is made.\n\nSo **(A)**.\n\n**Why the temperature is quoted.** Ammonium nitrate has a second decomposition above about 300 °C, $\\ce{2NH4NO3 -> 2N2 + O2 + 4H2O}$, which is the explosive one. The question's 200-250 °C puts you squarely in the $\\ce{N2O}$ range, and that is the whole reason the number is given.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p1-q34",

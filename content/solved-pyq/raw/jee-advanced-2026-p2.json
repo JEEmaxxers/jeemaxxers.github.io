@@ -2053,9 +2053,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.noble-gases",
+   "pattern_id": "xenon-fluoride-from-the-conditions-then-react-it",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -2083,8 +2083,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Correct statement(s) about the compounds $\\mathbf{P}$, $\\mathbf{Q}$ and $\\mathbf{R}$ is(are)\n\n$$\\ce{Xe(g) + F2(g) ->[873\\ K,\\ 7\\ bar] P} \\quad (1 : 5 \\text{ ratio})$$\n\n$$\\ce{P + O2F2 ->[143\\ K] Q + O2}$$\n\n$$\\ce{Q + H2O ->[\\text{complete hydrolysis}] R + HF}$$",
+   "options": [
+    "$\\mathbf{P}$ has two lone pairs of electrons on the central atom.",
+    "$\\mathbf{Q}$ has a perfect octahedral geometry.",
+    "$\\mathbf{Q}$ can act as a fluorinating agent.",
+    "The molecular structure of $\\mathbf{R}$ is trigonal pyramidal."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -2096,10 +2101,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Which fluoride is P.**\n\nThe three preparations are told apart by the ratio and the conditions, and all three numbers here point one way:\n\n| Xe : $\\ce{F2}$ | conditions | product |\n| --- | --- | --- |\n| 2 : 1 | 673 K, 1 bar | $\\ce{XeF2}$ |\n| 1 : 5 | 873 K, 7 bar | $\\ce{XeF4}$ |\n| 1 : 20 | 573 K, 60 bar | $\\ce{XeF6}$ |\n\nSo $\\mathbf{P} = \\ce{XeF4}$. Then dioxygen difluoride, a fluorinating agent fierce enough to work at 143 K, adds one more pair of fluorines:\n\n$$\\ce{XeF4 + O2F2 -> XeF6 + O2} \\qquad \\mathbf{Q} = \\ce{XeF6}$$\n\nand complete hydrolysis of $\\ce{XeF6}$ gives the trioxide — all six fluorines leaving as HF, as they must:\n\n$$\\ce{XeF6 + 3H2O -> XeO3 + 6HF} \\qquad \\mathbf{R} = \\ce{XeO3}$$\n\n**The statements.**\n\n**(A) True.** $\\ce{XeF4}$: eight valence electrons on xenon, four used in bonds, four left — two lone pairs. Six electron pairs in all, octahedral arrangement, lone pairs opposite each other, so the molecule is square planar.\n\n**(B) False.** $\\ce{XeF6}$ has seven electron pairs: six bonds and one lone pair. That lone pair is stereochemically active, so the shape is a distorted octahedron (a capped octahedron), not a perfect one. \"Perfect octahedral\" is the standard trap on this compound.\n\n**(C) True.** $\\ce{XeF6}$ is the most reactive of the xenon fluorides and fluorinates readily — with silica it even gives $\\ce{XeOF4}$, which is why it cannot be kept in glass.\n\n**(D) True.** $\\ce{XeO3}$: three bond pairs and one lone pair on xenon, tetrahedral arrangement of four pairs, so the molecular shape is trigonal pyramidal — the same shape as ammonia.\n\nSo **(A), (C) and (D)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q43",

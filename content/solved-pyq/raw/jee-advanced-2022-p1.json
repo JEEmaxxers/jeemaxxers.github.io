@@ -1969,9 +1969,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "stoichiometry-through-a-named-reaction",
    "format": "numerical",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1983,18 +1983,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Dissolving 1.24 g of white phosphorous in boiling NaOH solution in an inert atmosphere gives a gas $\\mathbf{Q}$. The amount of $\\ce{CuSO4}$ (in g) required to completely consume the gas $\\mathbf{Q}$ is ______.\n\n[Given: Atomic mass of H = 1, O = 16, Na = 23, P = 31, S = 32, Cu = 63]",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 2.39,
+    "text": "2.39",
+    "tolerance": 0.02
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The gas.**\n\nWhite phosphorus disproportionates in hot alkali: some of it is reduced to phosphine and the rest is oxidised to hypophosphite.\n\n$$\\ce{P4 + 3NaOH + 3H2O -> PH3 ^ + 3NaH2PO2}$$\n\nSo $\\mathbf{Q} = \\ce{PH3}$. The inert atmosphere is there because phosphine is spontaneously flammable in air.\n\n**How much of it.**\n\nThe molar mass of $\\ce{P4}$ is $4 \\times 31 = 124$, not 31 — the commonest slip in this question.\n\n$$n(\\ce{P4}) = \\frac{1.24}{124} = 0.01\\ \\text{mol} \\quad\\Rightarrow\\quad n(\\ce{PH3}) = 0.01\\ \\text{mol}$$\n\n**Consuming it with copper sulfate.**\n\nPhosphine precipitates copper phosphide from a copper(II) solution:\n\n$$\\ce{2PH3 + 3CuSO4 -> Cu3P2 v + 3H2SO4}$$\n\nThree moles of $\\ce{CuSO4}$ for every two of $\\ce{PH3}$:\n\n$$n(\\ce{CuSO4}) = \\tfrac32 \\times 0.01 = 0.015\\ \\text{mol}$$\n\nWith the atomic masses given, $M(\\ce{CuSO4}) = 63 + 32 + 4(16) = 159$, so\n\n$$m = 0.015 \\times 159 = 2.385 \\approx \\mathbf{2.39\\ \\text{g}}$$\n\nThe official key allows 2.37 to 2.41, which covers 2.40 from the rounder $M = 160$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q42",
@@ -2313,9 +2315,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "identify-the-gas-then-judge-it",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -2343,8 +2345,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The treatment of galena with $\\ce{HNO3}$ produces a gas that is",
+   "options": [
+    "paramagnetic",
+    "bent in geometry",
+    "an acidic oxide",
+    "colorless"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -2355,10 +2362,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Which gas.**\n\nGalena is lead(II) sulfide. Nitric acid oxidises the sulfide to sulfur and is itself reduced; with the dilute acid the nitrogen stops at nitric oxide.\n\n$$\\ce{3PbS + 8HNO3 -> 3Pb(NO3)2 + 3S v + 2NO ^ + 4H2O}$$\n\nThe gas is $\\ce{NO}$. Nothing else leaves the flask: the sulfur stays behind as a solid and the lead as its nitrate.\n\n**Now each statement, about NO.**\n\n**(A) Paramagnetic — true.** Nitric oxide has $5 + 6 = 11$ valence electrons, an odd number, so one electron is unpaired no matter how you pair the rest. In molecular-orbital terms it sits alone in a $\\pi^*$ orbital, which also explains the bond order of 2.5.\n\n**(B) Bent — false.** Two atoms cannot be bent. Only three or more atoms have an angle to argue about.\n\n**(C) An acidic oxide — false.** $\\ce{NO}$ is a neutral oxide: it does not dissolve in water to give an acid and does not react with alkali to give a salt. The acidic oxides of nitrogen are $\\ce{N2O3}$ and $\\ce{N2O5}$.\n\n**(D) Colorless — true.** $\\ce{NO}$ itself is colorless; the brown you see at the mouth of the tube is $\\ce{NO2}$, formed the moment it meets air.\n\nSo **(A) and (D)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q49",

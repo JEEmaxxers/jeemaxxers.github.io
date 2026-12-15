@@ -1621,9 +1621,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "hydrolysis-of-interhalogens",
    "format": "single",
    "marking_section": "che-s1",
    "marking_scheme": {
@@ -1635,19 +1635,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The complete hydrolysis of ICl, $\\ce{ClF3}$ and $\\ce{BrF5}$, respectively, gives",
+   "options": [
+    "$\\ce{IO^-}$, $\\ce{ClO2^-}$ and $\\ce{BrO3^-}$",
+    "$\\ce{IO3^-}$, $\\ce{ClO2^-}$ and $\\ce{BrO3^-}$",
+    "$\\ce{IO^-}$, $\\ce{ClO^-}$ and $\\ce{BrO2^-}$",
+    "$\\ce{IO3^-}$, $\\ce{ClO4^-}$ and $\\ce{BrO2^-}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\ce{IO^-}$, $\\ce{ClO2^-}$ and $\\ce{BrO3^-}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**One rule does all three.**\n\nIn an interhalogen $\\ce{XY}_n$, the more electronegative halogen $\\ce{Y}$ is already negative and leaves as $\\ce{Y^-}$. The less electronegative $\\ce{X}$ keeps the oxidation state it had — hydrolysis is not a redox reaction — and ends up in the oxoanion of exactly that state. So read the oxidation state off the formula and write the matching anion.\n\n**ICl.** Chlorine is more electronegative, so iodine is $+1$. The $+1$ anion is hypoiodite:\n\n$$\\ce{ICl + 2OH^- -> IO^- + Cl^- + H2O}$$\n\n**$\\ce{ClF3}$.** Chlorine is $+3$. The $+3$ anion is chlorite:\n\n$$\\ce{ClF3 + 4OH^- -> ClO2^- + 3F^- + 2H2O}$$\n\n**$\\ce{BrF5}$.** Bromine is $+5$. The $+5$ anion is bromate:\n\n$$\\ce{BrF5 + 6OH^- -> BrO3^- + 5F^- + 3H2O}$$\n\n$\\ce{IO^-}$, $\\ce{ClO2^-}$, $\\ce{BrO3^-}$ — option **(A)**.\n\nEvery wrong option breaks the rule in the same way: it changes the oxidation state of the central halogen, which nothing in a hydrolysis can do.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q35",
@@ -1810,9 +1815,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.groups-15-and-16",
+   "pattern_id": "structural-feature-hidden-in-the-formula",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -1840,8 +1845,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "The compound(s) with P-H bond(s) is(are)",
+   "options": [
+    "$\\ce{H3PO4}$",
+    "$\\ce{H3PO3}$",
+    "$\\ce{H4P2O7}$",
+    "$\\ce{H3PO2}$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1852,10 +1862,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The test.** In an oxoacid of phosphorus, only a hydrogen attached to oxygen is ionisable. So basicity counts the $\\ce{P-OH}$ groups, and any hydrogen left over is sitting on the phosphorus itself:\n\n$$\\text{number of } \\ce{P-H} \\text{ bonds} = (\\text{total } \\mathrm{H}) - (\\text{basicity})$$\n\n**(A) $\\ce{H3PO4}$** is tribasic: all three hydrogens are on oxygen, phosphorus at $+5$ with three $\\ce{P-OH}$ and one $\\ce{P=O}$. $3 - 3 = 0$. No $\\ce{P-H}$.\n\n**(B) $\\ce{H3PO3}$** is dibasic, not tribasic — a fact worth memorising, because the formula does not show it. $3 - 2 = 1$. **One $\\ce{P-H}$.**\n\n**(C) $\\ce{H4P2O7}$** is tetrabasic: two $\\ce{PO4}$ tetrahedra sharing an oxygen, two $\\ce{P-OH}$ on each. $4 - 4 = 0$. No $\\ce{P-H}$.\n\n**(D) $\\ce{H3PO2}$** is monobasic. $3 - 1 = 2$. **Two $\\ce{P-H}$.**\n\nSo **(B) and (D)**.\n\n**Why it matters.** The $\\ce{P-H}$ bond is what makes these acids reducing agents, and it is why $\\ce{H3PO2}$, with two of them, reduces silver salts to the metal where $\\ce{H3PO4}$ does nothing at all.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q39",

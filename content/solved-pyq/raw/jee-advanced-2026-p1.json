@@ -1833,9 +1833,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.halogens-and-oxide-character",
+   "pattern_id": "follow-a-chain-of-chlorine-chemistry",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -1863,8 +1863,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Correct statement(s) about the compounds $\\mathbf{X}$, $\\mathbf{Y}$ and $\\mathbf{Z}$ is(are)\n\n$$\\ce{MnO2 + Conc. HCl -> MnCl2 + X + H2O}$$\n\n($\\mathbf{X}$ is the greenish yellow gas)\n\n$$\\ce{NH3 (excess) + X -> Y + HCl}$$\n\n$$\\ce{X + F2 (excess) ->[573\\ K] Z}$$",
+   "options": [
+    "$\\mathbf{X}$ is used for sterilizing drinking water.",
+    "$\\mathbf{Y}$ has a planar structure.",
+    "$\\mathbf{Z}$ is used in the enrichment of $^{235}\\ce{U}$.",
+    "$\\mathbf{Y}$ is a stronger Lewis base than ammonia."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1875,10 +1880,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Name the three.**\n\nManganese dioxide with concentrated hydrochloric acid is the classical laboratory preparation of chlorine, and \"greenish yellow gas\" settles it:\n\n$$\\ce{MnO2 + 4HCl -> MnCl2 + Cl2 ^ + 2H2O} \\qquad \\mathbf{X} = \\ce{Cl2}$$\n\nChlorine with fluorine at 573 K gives the trifluoride:\n\n$$\\ce{Cl2 + 3F2 ->[573\\ K] 2ClF3} \\qquad \\mathbf{Z} = \\ce{ClF3}$$\n\n$\\mathbf{Y}$ is the ammonia product, and the scheme is ambiguous about it. Written with excess ammonia it is nitrogen: $\\ce{8NH3 + 3Cl2 -> N2 + 6NH4Cl}$. Written with HCl as the co-product, as the scheme has it, it is nitrogen trichloride: $\\ce{NH3 + 3Cl2 -> NCl3 + 3HCl}$, which needs excess chlorine. Both readings are settled the same way below, so the ambiguity costs nothing.\n\n**Now the statements.**\n\n**(A) True.** Chlorination is the standard disinfection of drinking water; the active species is the hypochlorous acid formed when chlorine meets water.\n\n**(B) False, on either reading.** $\\ce{N2}$ is a two-atom molecule, so there is no plane to speak of; $\\ce{NCl3}$ has a lone pair on nitrogen and is trigonal pyramidal, like ammonia.\n\n**(C) True.** $\\ce{ClF3}$ converts uranium to the volatile $\\ce{UF6}$, which is what the enrichment cascade separates by mass. It is the industrial use the compound is known for.\n\n**(D) False, on either reading.** $\\ce{N2}$ holds its lone pairs in $sp$ orbitals of high $s$ character and is a famously poor donor. $\\ce{NCl3}$ is worse than ammonia too: three electronegative chlorines pull density off the nitrogen.\n\nSo **(A) and (C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q39",
@@ -1892,9 +1897,9 @@
    "unit": "Inorganic Chemistry",
    "chapter": "che.p-block",
    "chapter_name": "p-Block Elements (Groups 13–18)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "che.p-block.noble-gases",
+   "pattern_id": "the-bartlett-experiment",
    "format": "multi",
    "marking_section": "che-s2",
    "marking_scheme": {
@@ -1922,8 +1927,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Reaction of $\\ce{PtF6}$ with oxygen ($\\ce{O2}$) gas results in the formation of an ionic compound, $\\mathbf{X^+Y^-}$. Correct statement(s) is(are)",
+   "options": [
+    "The bond order of $\\mathbf{X^+}$ is 1.5.",
+    "Valence $d$-orbitals of the metal ion in $\\mathbf{X^+Y^-}$ has 5 electrons.",
+    "$\\ce{PtF6}$ acts as an oxidant in this reaction.",
+    "$\\ce{PtF6}$ acts as a fluorinating agent in this reaction."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1934,10 +1944,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The compound.**\n\n$$\\ce{O2 + PtF6 -> [O2]^+[PtF6]^-}$$\n\nThis is Neil Bartlett's 1962 observation. Seeing that $\\ce{PtF6}$ could strip an electron from $\\ce{O2}$, and knowing that xenon's first ionisation energy is almost the same as that of $\\ce{O2}$, he tried the same reagent on xenon — and the noble gases stopped being inert. So $\\mathbf{X^+} = \\ce{O2^+}$, the dioxygenyl cation, and $\\mathbf{Y^-} = [\\ce{PtF6}]^-$.\n\n**(A) False.** $\\ce{O2}$ has bond order 2, with two electrons in antibonding $\\pi^*$ orbitals. Removing one of them *raises* the bond order:\n\n$$\\text{b.o.}(\\ce{O2^+}) = \\frac{10 - 5}{2} = 2.5$$\n\nThe bond gets shorter, not longer — 112 pm against 121 pm. Bond order 1.5 belongs to the superoxide ion $\\ce{O2^-}$, which is what this option is fishing for.\n\n**(B) True.** In $[\\ce{PtF6}]^-$, six fluorides at $-1$ and an overall charge of $-1$ put platinum at $+5$. Platinum is in group 10, so\n\n$$d\\text{-electrons} = 10 - 5 = 5$$\n\nA $5d^5$ ion.\n\n**(C) True.** $\\ce{PtF6}$ takes an electron from $\\ce{O2}$ and is itself reduced from Pt(VI) to Pt(V). Taking electrons is what an oxidant does — and this is the strongest ordinary chemical oxidant there is.\n\n**(D) False.** Count the fluorines: six before, six after. None is transferred to the oxygen. A single electron moves, which is why the product is a salt and not an oxygen fluoride.\n\nSo **(B) and (C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q40",
