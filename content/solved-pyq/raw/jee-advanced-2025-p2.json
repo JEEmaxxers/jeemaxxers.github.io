@@ -153,9 +153,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "simplify-before-taking-the-limit",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -167,19 +167,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $x_0$ be the real number such that $e^{x_0} + x_0 = 0$. For a given real number $\\alpha$, define\n\n$$g(x) = \\frac{3xe^x + 3x - \\alpha e^x - \\alpha x}{3\\left(e^x + 1\\right)}$$\n\nfor all real numbers $x$. Then which one of the following statements is TRUE?",
+   "options": [
+    "For $\\alpha = 2$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 0$",
+    "For $\\alpha = 2$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 1$",
+    "For $\\alpha = 3$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 0$",
+    "For $\\alpha = 3$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = \\frac23$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "For $\\alpha = 3$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 0$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Simplify $g$ first.** Group the numerator against the denominator's bracket:\n\n$$3xe^x + 3x - \\alpha e^x - \\alpha x = 3x\\left(e^x+1\\right) - \\alpha\\left(e^x + x\\right)$$\n\n$$g(x) = x - \\frac{\\alpha}{3}\\,\\varphi(x), \\qquad \\varphi(x) = \\frac{e^x + x}{e^x + 1}$$\n\n**Use the defining property of $x_0$.** Since $e^{x_0} + x_0 = 0$ we have both\n\n$$e^{x_0} = -x_0 \\qquad\\text{and}\\qquad \\varphi(x_0) = 0$$\n\nSo\n\n$$g(x) + e^{x_0} = g(x) - x_0 = (x - x_0) - \\frac{\\alpha}{3}\\varphi(x)$$\n\nand, because $\\varphi(x_0) = 0$,\n\n$$\\frac{g(x) + e^{x_0}}{x - x_0} = 1 - \\frac{\\alpha}{3}\\cdot\\frac{\\varphi(x) - \\varphi(x_0)}{x - x_0} \\longrightarrow 1 - \\frac{\\alpha}{3}\\varphi'(x_0)$$\n\n**Compute $\\varphi'(x_0)$.**\n\n$$\\varphi'(x) = \\frac{\\left(e^x+1\\right)^2 - \\left(e^x + x\\right)e^x}{\\left(e^x+1\\right)^2}$$\n\nAt $x_0$ the second term in the numerator carries the factor $e^{x_0} + x_0 = 0$, so\n\n$$\\varphi'(x_0) = 1$$\n\n**Hence the limit is $\\left|1 - \\dfrac{\\alpha}{3}\\right|$:**\n\n$$\\alpha = 2:\\ \\ \\left|1 - \\tfrac23\\right| = \\tfrac13 \\qquad\\qquad \\alpha = 3:\\ \\ |1 - 1| = 0$$\n\nSo (A), (B) and (D) are false and **(C)** is true.\n\n**(C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q02",

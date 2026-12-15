@@ -317,9 +317,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
    "format": "numerical",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -331,7 +331,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "If\n\n$$\\beta = \\lim_{x\\to 0}\\frac{e^{x^3} - \\left(1 - x^3\\right)^{1/3} + \\left(\\left(1 - x^2\\right)^{1/2} - 1\\right)\\sin x}{x\\,\\sin^2 x}$$\n\nthen the value of $6\\beta$ is",
    "options": [],
    "answer": {
     "kind": "value",
@@ -340,10 +340,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The denominator sets the order.**\n\n$$x\\sin^2 x = x\\left(x + O(x^3)\\right)^2 = x^3 + O(x^5)$$\n\nso every term in the numerator is needed only to order $x^3$.\n\n**Term by term.**\n\n$$e^{x^3} = 1 + x^3 + O(x^6)$$\n\n$$\\left(1 - x^3\\right)^{1/3} = 1 - \\frac{x^3}{3} + O(x^6)$$\n\nso their difference is\n\n$$x^3 + \\frac{x^3}{3} = \\frac43 x^3$$\n\nFor the third term, $\\left(1-x^2\\right)^{1/2} - 1 = -\\dfrac{x^2}{2} + O(x^4)$ and $\\sin x = x + O(x^3)$, so\n\n$$\\left(\\left(1-x^2\\right)^{1/2} - 1\\right)\\sin x = -\\frac{x^3}{2} + O(x^5)$$\n\n**Add and divide.**\n\n$$\\text{numerator} = \\left(\\frac43 - \\frac12\\right)x^3 + O(x^5) = \\frac56 x^3 + O(x^5)$$\n\n$$\\beta = \\lim_{x\\to0}\\frac{\\tfrac56 x^3 + O(x^5)}{x^3 + O(x^5)} = \\frac56$$\n\n$$6\\beta = \\boxed{5}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q06",

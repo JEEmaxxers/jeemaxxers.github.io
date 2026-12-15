@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **82** |
+| **Published** | **96** |
 | Held (not published) | 0 |
-| Not yet transcribed | 428 |
+| Not yet transcribed | 414 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -81,6 +81,7 @@ key, and the marking scheme of its own section (section 8).
 | Chemistry — p-Block Elements (Groups 13–18) | 16 | 16 | 0 | 4 | 13 |
 | Mathematics — Conic Sections | 15 | 15 | 0 | 4 | 13 |
 | Physics — Electrostatics | 15 | 15 | 0 | 4 | 15 |
+| Mathematics — Limits, Continuity & Differentiability | 14 | 14 | 0 | 2 | 16 |
 
 The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
 is now published: its crop was blank because of the pipeline's `deblue` step,
@@ -194,12 +195,37 @@ exist when the stub was made. The build refused to publish it, correctly. The
 patch step now fills that text in from the options once they arrive, so the
 card can name each answer the key credits.
 
+**Limits and continuity — all 14 published, every official answer matched**
+
+Twelve of the fourteen are officially keyed and the derivation agrees with all
+twelve. The other two have no key entry (2022 Paper 1 Q2 and 2025 Paper 1 Q11,
+both numericals) and are published as **Derived — verify**: $0.5$ for the first,
+where the ratio of two logarithms swallows the constant $\sqrtlpha$ and the
+inner limit is $2$ whatever $lpha$ is, and $2.4$ for the second, where
+matching the $x$ and $x^3$ coefficients gives $lpha = 24/5$ and
+$eta = -12/5$.
+
+The crop for 2022 Paper 1 Q2 was blank — the same `deblue` defect — and was
+recovered from the archive's page render, as in the two earlier chapters.
+
+Eight patterns were new and three existing ones took a question each. Two
+chapter-wide habits stand out. First, almost every "how many points" question
+is settled by discarding what cannot matter before doing any calculus: in the
+2024 Paper 2 numerical, three positive factors (an exponential, $2 + \sin x$,
+and a quadratic with negative discriminant) come off and leave one monotone
+polynomial with exactly one root; in the 2026 Paper 2 numerical, the
+greatest-integer factor's 53 jump points lose exactly the five where the other
+factor vanishes. Second, where a bounded factor keeps oscillating — $\sin(x^2)$
+as $x 	o \infty$ — the limit is zero precisely when the envelope is, since the
+oscillating factor reaches $\pm 1$ along a sequence; that is the whole of the
+2024 Paper 2 multi-correct, and it is the step most solutions skip.
+
 ### Combined
 
-1087 published, 15 held, 428 still to transcribe, of 1530 questions across the
+1101 published, 15 held, 414 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 722 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 725 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.

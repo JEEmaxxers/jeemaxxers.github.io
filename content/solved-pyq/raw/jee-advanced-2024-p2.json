@@ -265,9 +265,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -279,19 +279,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $k \\in \\mathbb{R}$. If $\\displaystyle\\lim_{x\\to 0^+}\\left(\\sin(\\sin kx) + \\cos x + x\\right)^{2/x} = e^6$, then the value of $k$ is",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$2$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Check the form first.** As $x \\to 0^+$ the base tends to $\\sin(\\sin 0) + \\cos 0 + 0 = 1$ and the exponent to $+\\infty$: a genuine $1^\\infty$.\n\n**Use the standard reduction.** For a $1^\\infty$ limit,\n\n$$L = \\exp\\left[\\lim_{x\\to0^+}\\frac{2}{x}\\Big(\\sin(\\sin kx) + \\cos x + x - 1\\Big)\\right]$$\n\n**Expand the bracket to first order.**\n\n$$\\sin(\\sin kx) = kx + O(x^3), \\qquad \\cos x - 1 = -\\frac{x^2}{2} + O(x^4)$$\n\nso\n\n$$\\sin(\\sin kx) + \\cos x + x - 1 = (k+1)x + O(x^2)$$\n\n**Hence**\n\n$$\\frac{2}{x}\\Big[(k+1)x + O(x^2)\\Big] \\longrightarrow 2(k+1)$$\n\nand $L = e^{2(k+1)}$. Setting this equal to $e^6$:\n\n$$2(k+1) = 6 \\quad\\Longrightarrow\\quad k = 2$$\n\n**(B).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q04",
@@ -305,9 +310,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "roots-of-a-sine-with-a-reciprocal-argument",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -319,19 +324,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a function defined by\n\n$$f(x) = \\begin{cases} x^2\\sin\\left(\\dfrac{\\pi}{x^2}\\right), & \\text{if } x \\ne 0 \\\\[6pt] 0, & \\text{if } x = 0\\end{cases}$$\n\nThen which of the following statements is TRUE?",
+   "options": [
+    "$f(x) = 0$ has infinitely many solutions in the interval $\\left[\\dfrac{1}{10^{10}},\\ \\infty\\right)$.",
+    "$f(x) = 0$ has no solutions in the interval $\\left[\\dfrac{1}{\\pi},\\ \\infty\\right)$.",
+    "The set of solutions of $f(x) = 0$ in the interval $\\left(0,\\ \\dfrac{1}{10^{10}}\\right)$ is finite.",
+    "$f(x) = 0$ has more than $25$ solutions in the interval $\\left(\\dfrac{1}{\\pi^2},\\ \\dfrac{1}{\\pi}\\right)$."
+   ],
    "answer": {
     "kind": "option",
     "index": 3,
-    "text": ""
+    "text": "$f(x) = 0$ has more than $25$ solutions in the interval $\\left(\\dfrac{1}{\\pi^2},\\ \\dfrac{1}{\\pi}\\right)$."
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Where the function vanishes.**\n\nFor $x \\ne 0$, $f(x) = 0$ exactly when $\\sin\\left(\\dfrac{\\pi}{x^2}\\right) = 0$, i.e. $\\dfrac{\\pi}{x^2} = n\\pi$ for a positive integer $n$:\n\n$$x = \\frac{1}{\\sqrt n}, \\qquad n = 1, 2, 3, \\ldots$$\n\n(and their negatives). These roots crowd towards $0$ and stop at $x = 1$.\n\n**Counting is now counting integers.** $x = \\dfrac{1}{\\sqrt n}$ lies in $(a, b)$ precisely when $\\dfrac{1}{b^2} < n < \\dfrac{1}{a^2}$.\n\n**(A)** $x \\ge 10^{-10}$ needs $n \\le 10^{20}$ — a large but *finite* number of roots. **False.**\n\n**(B)** $x \\ge \\dfrac1\\pi$ needs $n \\le \\pi^2 \\approx 9.87$, so $n = 1,\\ldots,9$: nine roots, not none. **False.**\n\n**(C)** $0 < x < 10^{-10}$ needs $n > 10^{20}$ — infinitely many. **False.**\n\n**(D)** $\\dfrac{1}{\\pi^2} < x < \\dfrac1\\pi$ needs\n\n$$\\pi^2 < n < \\pi^4, \\qquad \\text{i.e.}\\qquad 9.87 < n < 97.41$$\n\nso $n = 10, 11, \\ldots, 97$: that is $88$ roots, comfortably more than $25$. **True.**\n\n**(D).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q05",
@@ -345,9 +355,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "exponents-that-make-the-limit-vanish",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -375,8 +385,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $S$ be the set of all $(\\alpha, \\beta) \\in \\mathbb{R}\\times\\mathbb{R}$ such that\n\n$$\\lim_{x\\to\\infty}\\frac{\\sin(x^2)\\left(\\log_e x\\right)^{\\alpha}\\sin\\left(\\dfrac{1}{x^2}\\right)}{x^{\\alpha\\beta}\\left(\\log_e(1+x)\\right)^{\\beta}} = 0$$\n\nThen which of the following is (are) correct?",
+   "options": [
+    "$(-1,\\ 3) \\in S$",
+    "$(-1,\\ 1) \\in S$",
+    "$(1,\\ -1) \\in S$",
+    "$(1,\\ -2) \\in S$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -387,10 +402,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Reduce the expression to its envelope.**\n\nAs $x \\to \\infty$:\n\n$$\\sin\\left(\\frac{1}{x^2}\\right) \\sim \\frac{1}{x^2}, \\qquad \\log_e(1+x) \\sim \\log_e x$$\n\nwhile $\\sin(x^2)$ merely oscillates between $-1$ and $1$. So the quotient is\n\n$$\\sin(x^2)\\cdot\\underbrace{\\left(\\log_e x\\right)^{\\alpha-\\beta} x^{-2-\\alpha\\beta}}_{\\text{envelope } E(x)}\\left(1 + o(1)\\right)$$\n\nAlong a sequence with $\\sin(x^2) = 1$ the quotient equals $E(x)$, so the limit is $0$ **exactly when** $E(x) \\to 0$:\n\n$$\\boxed{\\alpha\\beta > -2, \\quad\\text{or}\\quad \\alpha\\beta = -2 \\text{ and } \\alpha < \\beta}$$\n\n(The power of $x$ decides; the logarithm only breaks the tie.)\n\n**(A) $(-1,3)$:** $\\alpha\\beta = -3$, so $x^{-2+3} = x \\to \\infty$. **False.**\n\n**(B) $(-1,1)$:** $\\alpha\\beta = -1 > -2$, and $E(x) = \\left(\\log_e x\\right)^{-2}x^{-1}\\to 0$. **True.**\n\n**(C) $(1,-1)$:** $\\alpha\\beta = -1 > -2$, and $E(x) = \\left(\\log_e x\\right)^{2}x^{-1}\\to 0$, since a power of $x$ beats any power of $\\log x$. **True.**\n\n**(D) $(1,-2)$:** $\\alpha\\beta = -2$, so the power of $x$ is $x^0$ and the tie-break applies: $\\alpha - \\beta = 3 > 0$, so $E(x) = \\left(\\log_e x\\right)^{3}\\to\\infty$. **False.**\n\n**(B) and (C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q06",
@@ -607,9 +622,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "strip-the-positive-factors-then-count-roots",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -621,7 +636,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let the function $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by\n\n$$f(x) = \\frac{\\sin x}{e^{\\pi x}}\\cdot\\frac{x^{2023} + 2024x + 2025}{x^2 - x + 3} + \\frac{2}{e^{\\pi x}}\\cdot\\frac{x^{2023} + 2024x + 2025}{x^2 - x + 3}$$\n\nThen the number of solutions of $f(x) = 0$ in $\\mathbb{R}$ is",
    "options": [],
    "answer": {
     "kind": "value",
@@ -630,10 +645,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Factor first — do not differentiate anything yet.**\n\nBoth terms share the same two fractions, so\n\n$$f(x) = \\frac{x^{2023} + 2024x + 2025}{x^2 - x + 3}\\cdot\\frac{\\sin x + 2}{e^{\\pi x}}$$\n\n**Throw away everything that cannot vanish.**\n\n* $e^{\\pi x} > 0$ for all $x$.\n* $\\sin x + 2 \\ge 1 > 0$ for all $x$.\n* $x^2 - x + 3$ has discriminant $1 - 12 = -11 < 0$ and a positive leading coefficient, so it is positive for all $x$.\n\nTherefore\n\n$$f(x) = 0 \\iff P(x) = x^{2023} + 2024x + 2025 = 0$$\n\n**Count the roots of $P$.**\n\n$$P'(x) = 2023\\,x^{2022} + 2024 \\ge 2024 > 0$$\n\nsince $2022$ is even. So $P$ is strictly increasing on $\\mathbb{R}$; being an odd-degree polynomial it runs from $-\\infty$ to $+\\infty$, so it crosses zero **exactly once**.\n\n$$\\boxed{1}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q11",

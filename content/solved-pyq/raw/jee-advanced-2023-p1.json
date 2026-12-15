@@ -369,9 +369,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "squeeze-between-two-estimates",
    "format": "single",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -383,19 +383,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $f : (0,1) \\to \\mathbb{R}$ be the function defined as $f(x) = \\sqrt{n}$ if $x \\in \\left[\\dfrac{1}{n+1}, \\dfrac{1}{n}\\right)$ where $n \\in \\mathbb{N}$. Let $g : (0,1) \\to \\mathbb{R}$ be a function such that\n\n$$\\int_{x^2}^{x}\\sqrt{\\frac{1-t}{t}}\\,dt < g(x) < 2\\sqrt{x} \\quad \\text{for all } x \\in (0,1)$$\n\nThen $\\displaystyle\\lim_{x\\to 0} f(x)g(x)$",
+   "options": [
+    "does **NOT** exist",
+    "is equal to $1$",
+    "is equal to $2$",
+    "is equal to $3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "is equal to $2$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**What $f$ does near $0$.**\n\nIf $x \\in \\left[\\tfrac{1}{n+1}, \\tfrac1n\\right)$ then $f(x) = \\sqrt n$, and on that same interval\n\n$$\\sqrt n \\le \\frac{1}{\\sqrt x} < \\sqrt{n+1}$$\n\nso $\\sqrt n\\,\\sqrt x \\in \\left[\\sqrt{\\dfrac{n}{n+1}},\\ 1\\right)$. As $x \\to 0$ we have $n \\to \\infty$, hence\n\n$$\\boxed{f(x)\\sqrt x \\longrightarrow 1}$$\n\n**Estimate the lower bound.**\n\n$$\\int_{x^2}^{x}\\sqrt{\\frac{1-t}{t}}\\,dt = \\int_{x^2}^{x} t^{-1/2}\\sqrt{1-t}\\,dt$$\n\nFor $t$ between $x^2$ and $x$ with $x$ small, $\\sqrt{1-t} = 1 + O(x)$, so\n\n$$\\int_{x^2}^{x}\\sqrt{\\frac{1-t}{t}}\\,dt = \\left(1 + O(x)\\right)\\int_{x^2}^{x}t^{-1/2}dt = \\left(1+O(x)\\right)\\left(2\\sqrt x - 2x\\right) = 2\\sqrt x\\left(1 + O(\\sqrt x)\\right)$$\n\n**Squeeze.**\n\n$$f(x)\\cdot 2\\sqrt x\\left(1 + O(\\sqrt x)\\right) < f(x)g(x) < f(x)\\cdot 2\\sqrt x$$\n\nBoth outer expressions are $2\\left(f(x)\\sqrt x\\right)$ times something tending to $1$, and $f(x)\\sqrt x \\to 1$. So both tend to $2$, and so does what is between them:\n\n$$\\lim_{x\\to0} f(x)g(x) = 2$$\n\n**(C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q05",

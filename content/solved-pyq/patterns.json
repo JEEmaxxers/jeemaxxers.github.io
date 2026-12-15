@@ -2337,6 +2337,26 @@
    "id": "match-pieces-of-a-composite-at-the-join",
    "name": "Differentiating a composite of two piecewise functions",
    "approach_note": "Work out which branch of the **outer** function the inner value lands in, separately on each side of the join — that is what decides the formula, not the sign of $x$. Then impose continuity (values agree) and differentiability (one-sided derivatives agree) at the join; two conditions fix two constants. Evaluate the required points last, again checking which branch each one uses."
+  },
+  {
+   "id": "greatest-integer-times-a-polynomial",
+   "name": "A greatest-integer factor multiplying a polynomial",
+   "approach_note": "Split the interval at the points where the integer part changes, and on each piece the function is an ordinary polynomial. Continuity at a join needs the two polynomials to agree there — which they do automatically when the polynomial factor vanishes at that join — and differentiability needs the one-sided derivatives to agree as well. Extremes are then found piece by piece."
+  },
+  {
+   "id": "roots-of-a-sine-with-a-reciprocal-argument",
+   "name": "Zeros of a sine whose argument blows up at the origin",
+   "approach_note": "$\\sin(\\pi/x^2) = 0$ means $x = 1/\\sqrt n$: a sequence of roots piling up at $0$ and thinning out away from it. So any interval that excludes a neighbourhood of $0$ holds finitely many, and any interval reaching down to $0$ holds infinitely many. Counting the roots in $(a,b)$ is just counting the integers $n$ with $1/b^2 < n < 1/a^2$."
+  },
+  {
+   "id": "strip-the-positive-factors-then-count-roots",
+   "name": "Strip the factors that cannot vanish, then count roots",
+   "approach_note": "Before differentiating anything, discard every factor that is positive for all $x$ — an exponential, a quadratic with negative discriminant, $2 + \\sin x$. What is left is usually one polynomial, and if its derivative has a fixed sign the root count is one."
+  },
+  {
+   "id": "match-list-on-continuity-monotonicity-and-extrema",
+   "name": "A matching list over continuity, monotonicity and extrema",
+   "approach_note": "Four short, unrelated checks: whether an integer part stays constant on an interval (look at the range of what is inside it), whether a cubic factor's coefficient is positive, whether the exponent at a root is even, and where $\\sin|x-k|$ has a corner. Note that $\\cos|u| = \\cos u$ is smooth, so only the sine terms can break differentiability."
   }
  ],
  "mat.limits-continuity.evaluating-limits": [
@@ -2369,6 +2389,26 @@
    "id": "check-the-base-before-calling-it-one-to-the-infinity",
    "name": "Check the base before treating a limit as 1 to the infinity",
    "approach_note": "$\\left(\\text{base}\\right)^{\\text{large}}$ is only an indeterminate form when the base tends to **1**. If the base tends to a number less than 1 the limit is simply $0$, and if it is greater than 1 the limit is $\\infty$ — no logarithm needed. Evaluate the base first; $\\left(\\frac{1+x}{2+x}\\right)^{1/x} \\to \\left(\\frac12\\right)^{\\infty} = 0$ is the standard trap."
+  },
+  {
+   "id": "logs-swallow-the-additive-constant",
+   "name": "A ratio of logarithms, where the constant washes out",
+   "approach_note": "When both the top and the bottom blow up like $\\ln(\\text{small})$, write the bottom as $\\text{constant} + \\ln(\\text{same small})$ and divide through by that logarithm. The constant is finite while the logarithm is not, so it drops out and the limit is the ratio of the coefficients — nothing else survives."
+  },
+  {
+   "id": "squeeze-between-two-estimates",
+   "name": "Squeeze a function given only by two bounds",
+   "approach_note": "When a function is never written down, only trapped between two others, estimate each bound to leading order and show the two estimates have the same limit. An integral bound is estimated by keeping the leading behaviour of the integrand, so $\\int_{x^2}^{x}t^{-1/2}dt = 2(\\sqrt x - x)$ does the work."
+  },
+  {
+   "id": "exponents-that-make-the-limit-vanish",
+   "name": "Which exponents make an oscillating quotient vanish",
+   "approach_note": "A bounded factor that keeps oscillating — $\\sin(x^2)$ as $x \\to \\infty$ — never helps the limit: along a sequence where it equals $\\pm1$ the quotient is its own envelope, so the limit is $0$ exactly when the envelope tends to $0$. Reduce everything else to powers of $x$ and $\\ln x$, and compare the power first, the logarithm only in the tie."
+  },
+  {
+   "id": "simplify-before-taking-the-limit",
+   "name": "Simplify the expression before going anywhere near the limit",
+   "approach_note": "A quotient built to look forbidding may factor. Group the numerator by the bracket that appears in the denominator; what is left is often a line plus one simple term, and the limit is then an ordinary derivative at a point."
   }
  ],
  "mat.logic.connectives-and-tautologies": [

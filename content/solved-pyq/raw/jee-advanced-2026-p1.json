@@ -458,9 +458,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "differentiability-and-monotonicity-statements",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -488,8 +488,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $\\mathbb{R}$ denote the set of all real numbers. Let $f : \\mathbb{R}\\to\\mathbb{R}$ be an arbitrary function and let $g : \\mathbb{R}\\to\\mathbb{R}$ be the function defined by\n\n$$g(x) = x f(x), \\quad \\text{for all } x \\in \\mathbb{R}$$\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "The function $g$ is always continuous at $x = 0$",
+    "If $f$ is continuous at $x = 0$, then $g$ is differentiable at $x = 0$",
+    "If $g$ is differentiable at $x = 0$, then $f$ is continuous at $x = 0$",
+    "If $g$ is differentiable at $x = 0$, then $\\displaystyle\\lim_{x\\to0} f(x)$ exists"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -500,10 +505,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Note first that $g(0) = 0\\cdot f(0) = 0$ whatever $f(0)$ is, so the difference quotient at the origin is simply\n\n$$\\frac{g(x) - g(0)}{x - 0} = \\frac{x f(x)}{x} = f(x) \\quad (x \\ne 0)$$\n\nEverything follows from that one line.\n\n**(A)** \"Always\" is too strong: $f$ is arbitrary and need not be bounded. Take\n\n$$f(x) = \\begin{cases}\\dfrac{1}{x^2}, & x \\ne 0\\\\ 0, & x = 0\\end{cases} \\quad\\Longrightarrow\\quad g(x) = \\frac1x \\ (x\\ne0)$$\n\nwhich has no limit at $0$. **False.**\n\n**(B)** If $f$ is continuous at $0$, the difference quotient $f(x)$ tends to $f(0)$, so $g'(0)$ exists and equals $f(0)$. **True.**\n\n**(C)** $g$ differentiable at $0$ means $\\lim_{x\\to0}f(x)$ exists — but it says nothing about $f(0)$, which $g$ never sees. Take $f(x) = 0$ for $x \\ne 0$ and $f(0) = 1$: then $g \\equiv 0$ is differentiable everywhere while $f$ is discontinuous at $0$. **False.**\n\n**(D)** As above, $g'(0) = \\lim_{x\\to0}f(x)$, so that limit exists. **True.**\n\n**(B) and (D).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q08",
@@ -617,9 +622,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -631,7 +636,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider the function $f : \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right) \\to (-\\infty, \\infty)$ defined by\n\n$$f(x) = \\left(|x| + |x-1|\\right)\\sin x + [x\\sin x]$$\n\nwhere $[x\\sin x]$ is the greatest integer less than or equal to $x\\sin x$.\n\nLet $\\alpha$ be the total number of points in the interval $\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$ at which $f$ is **NOT** continuous, and let $\\beta$ be the total number of points in the interval $\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$ at which $f$ is **NOT** differentiable.\n\nThen the value of $\\alpha + \\beta$ is",
    "options": [],
    "answer": {
     "kind": "value",
@@ -640,10 +645,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Treat the two parts separately.\n\n**The smooth-looking part: $u(x) = \\left(|x| + |x-1|\\right)\\sin x$.**\n\nIt is continuous everywhere. Its only candidates for a corner are $x = 0$ and $x = 1$ (both inside the interval, since $1 < \\tfrac\\pi2$).\n\n* At $x = 0$ the suspect term is $|x|\\sin x$, and\n\n$$\\lim_{h\\to0}\\frac{|h|\\sin h}{h} = \\lim_{h\\to0}|h|\\cdot\\frac{\\sin h}{h} = 0$$\n\nso the corner is smoothed out by the factor $\\sin x$, which vanishes there. **Differentiable at $0$.**\n\n* At $x = 1$ the suspect term is $|x-1|\\sin x$, and $\\sin 1 \\ne 0$, so the corner survives. **Not differentiable at $1$.**\n\n**The jumpy part: $v(x) = [x\\sin x]$.**\n\nLet $w(x) = x\\sin x$. It is even, $w(0) = 0$, and it is positive and increasing in $|x|$, approaching $\\tfrac\\pi2 \\approx 1.571$ at the ends. So $w$ takes values in $\\left[0, \\tfrac\\pi2\\right)$, and $[w]$ changes only where $w = 1$:\n\n$$c\\sin c = 1 \\quad\\Longrightarrow\\quad c \\approx 1.114$$\n\ngiving two points $x = \\pm c$, both inside the interval. There $[w]$ jumps from $0$ to $1$ — genuine discontinuities. Nowhere else does $w$ meet an integer ($w = 0$ only at $x = 0$, where it does not cross).\n\n**Count.**\n\n$$\\alpha = 2 \\quad (x = \\pm c)$$\n\n$$\\beta = 2\\ (\\text{the same two points, discontinuity}) + 1\\ (x = 1) = 3$$\n\n$$\\alpha + \\beta = \\boxed{5}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q11",

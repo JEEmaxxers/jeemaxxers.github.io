@@ -636,9 +636,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -650,18 +650,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $\\alpha$ and $\\beta$ be the real numbers such that\n\n$$\\lim_{x\\to0}\\frac{1}{x^3}\\left(\\frac{\\alpha}{2}\\int_0^x\\frac{1}{1-t^2}\\,dt + \\beta x\\cos x\\right) = 2$$\n\nThen the value of $\\alpha + \\beta$ is",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 2.4,
+    "text": "2.4",
+    "tolerance": 0.01
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Expand both pieces to order $x^3$.**\n\n$$\\int_0^x\\frac{dt}{1-t^2} = \\tanh^{-1}x = x + \\frac{x^3}{3} + O(x^5)$$\n\n$$\\beta x\\cos x = \\beta x\\left(1 - \\frac{x^2}{2} + O(x^4)\\right) = \\beta x - \\frac{\\beta x^3}{2} + O(x^5)$$\n\nSo the bracket is\n\n$$\\left(\\frac{\\alpha}{2} + \\beta\\right)x + \\left(\\frac{\\alpha}{6} - \\frac{\\beta}{2}\\right)x^3 + O(x^5)$$\n\n**Match the orders.**\n\nFor the quotient by $x^3$ to have a finite limit, the coefficient of $x$ must vanish:\n\n$$\\frac{\\alpha}{2} + \\beta = 0 \\quad\\Longrightarrow\\quad \\beta = -\\frac{\\alpha}{2}$$\n\nand then the $x^3$ coefficient is the limit:\n\n$$\\frac{\\alpha}{6} - \\frac{\\beta}{2} = 2 \\quad\\Longrightarrow\\quad \\frac{\\alpha}{6} + \\frac{\\alpha}{4} = 2 \\quad\\Longrightarrow\\quad \\frac{5\\alpha}{12} = 2$$\n\n$$\\alpha = \\frac{24}{5} = 4.8, \\qquad \\beta = -2.4$$\n\n$$\\alpha + \\beta = \\boxed{2.4}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p1-q12",
@@ -795,9 +797,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "match-list-on-continuity-monotonicity-and-extrema",
    "format": "single",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -809,19 +811,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $\\mathbb{R}$ denote the set of all real numbers. For a real number $x$, let $[x]$ denote the greatest integer less than or equal to $x$. Let $n$ denote a natural number.\n\nMatch each entry in **List-I** to the correct entry in **List-II** and choose the correct option.\n\n**List-I**\n\n(P) The minimum value of $n$ for which the function $f(x) = \\left[\\dfrac{10x^3 - 45x^2 + 60x + 35}{n}\\right]$ is continuous on the interval $[1,2]$, is\n\n(Q) The minimum value of $n$ for which $g(x) = \\left(2n^2 - 13n - 15\\right)\\left(x^3 + 3x\\right)$, $x\\in\\mathbb{R}$, is an increasing function on $\\mathbb{R}$, is\n\n(R) The smallest natural number $n$ which is greater than $5$, such that $x = 3$ is a point of local minima of $h(x) = \\left(x^2 - 9\\right)^n\\left(x^2 + 2x + 3\\right)$, is\n\n(S) Number of $x_0 \\in \\mathbb{R}$ such that $l(x) = \\displaystyle\\sum_{k=0}^{4}\\left(\\sin|x-k| + \\cos\\left|x - k + \\tfrac12\\right|\\right)$, $x\\in\\mathbb{R}$, is **NOT** differentiable at $x_0$, is\n\n**List-II**\n\n(1) $8$ (2) $9$ (3) $5$ (4) $6$ (5) $10$",
+   "options": [
+    "(P)$\\to$(1) (Q)$\\to$(3) (R)$\\to$(2) (S)$\\to$(5)",
+    "(P)$\\to$(2) (Q)$\\to$(1) (R)$\\to$(4) (S)$\\to$(3)",
+    "(P)$\\to$(5) (Q)$\\to$(1) (R)$\\to$(4) (S)$\\to$(3)",
+    "(P)$\\to$(2) (Q)$\\to$(3) (R)$\\to$(1) (S)$\\to$(5)"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "(P)$\\to$(2) (Q)$\\to$(1) (R)$\\to$(4) (S)$\\to$(3)"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**(P).** Let $p(x) = 10x^3 - 45x^2 + 60x + 35$. Then\n\n$$p'(x) = 30\\left(x^2 - 3x + 2\\right) = 30(x-1)(x-2) \\le 0 \\text{ on } [1,2]$$\n\nso $p$ decreases from $p(1) = 60$ to $p(2) = 55$: its range is $[55, 60]$.\n\n$\\left[\\dfrac{p(x)}{n}\\right]$ is continuous on $[1,2]$ exactly when $\\dfrac{p}{n}$ never crosses an integer, i.e. when no integer lies in $\\left(\\dfrac{55}{n}, \\dfrac{60}{n}\\right]$. Checking upwards:\n\n| $n$ | interval | integer inside? |\n| ---: | :-- | :-- |\n| 5 | $(11,\\ 12]$ | 12 |\n| 6 | $(9.17,\\ 10]$ | 10 |\n| 7 | $(7.86,\\ 8.57]$ | 8 |\n| 8 | $(6.875,\\ 7.5]$ | 7 |\n| 9 | $(6.11,\\ 6.67]$ | **none** |\n\nSo the minimum is $n = 9$: **(P)$\\to$(2)**.\n\n**(Q).** $x^3 + 3x$ has derivative $3x^2 + 3 > 0$, so it is increasing; $g$ is increasing exactly when\n\n$$2n^2 - 13n - 15 = (2n - 15)(n+1) > 0 \\quad\\Longleftrightarrow\\quad n > 7.5$$\n\nThe smallest natural number is $n = 8$: **(Q)$\\to$(1)**.\n\n**(R).** Near $x = 3$, $x^2 - 9 = (x-3)(x+3) \\approx 6(x-3)$ and $x^2 + 2x + 3 \\to 18$, so\n\n$$h(x) \\approx 18\\cdot 6^n (x-3)^n$$\n\nThis has a local minimum at $x = 3$ exactly when $n$ is even. The smallest even $n > 5$ is $n = 6$: **(R)$\\to$(4)**.\n\n**(S).** $\\cos|u| = \\cos u$, which is smooth — the cosine terms never break differentiability. Only $\\sin|x - k|$ does, and it has a corner at $x = k$ (the derivative $\\cos|x-k|\\,\\mathrm{sgn}(x-k)$ jumps from $-1$ to $1$ there). With $k = 0,1,2,3,4$ that is $5$ points: **(S)$\\to$(3)**.\n\nP$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$3.\n\n**(B).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p1-q16",

@@ -806,9 +806,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -820,7 +820,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "For a real number $\\alpha$, let $[\\alpha]$ denote the greatest integer less than or equal to $\\alpha$. For a finite set $S$, let $|S|$ denote the number of elements in the set $S$.\n\nConsider the functions $f : (-3,3) \\to (-\\infty, \\infty)$ and $g : (-3,3) \\to (-\\infty, \\infty)$ defined by\n\n$$f(x) = \\left[x^3\\right]\\log_e\\left(1 + \\sin^2\\left(\\pi\\left(x - [x]\\right)\\right)\\right)$$\n\nand\n\n$$g(x) = x^3\\sin^2\\left(\\pi\\log_e\\left(1 + x - [x]\\right)\\right)$$\n\nLet\n\n$$A = \\{x \\in (-3,3) : f \\text{ is discontinuous at } x\\}$$\n\nand\n\n$$B = \\{x \\in (-3,3) : g \\text{ is discontinuous at } x\\}$$\n\nThen the value of $|A| + 2|B| - |A \\cap B|$ is",
    "options": [],
    "answer": {
     "kind": "value",
@@ -829,10 +829,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Write $\\{x\\} = x - [x]$ for the fractional part.\n\n**The set $A$.**\n\nFirst, the logarithm is harmless: $\\sin^2\\left(\\pi\\{x\\}\\right) = \\sin^2(\\pi x)$, because $\\sin$ has period $\\pi$ in its square. So\n\n$$f(x) = \\left[x^3\\right]\\,h(x), \\qquad h(x) = \\log_e\\left(1 + \\sin^2(\\pi x)\\right)$$\n\nand $h$ is continuous everywhere, vanishing exactly at the integers.\n\n$\\left[x^3\\right]$ jumps where $x^3$ is an integer, i.e. at $x = k^{1/3}$. Inside $(-3,3)$ that means $-27 < k < 27$, so $k = -26, \\ldots, 26$: **53 jump points**.\n\nAt such a point $f$ is discontinuous *unless* the other factor kills the jump, which happens exactly when $h = 0$ there, i.e. when $k^{1/3}$ is an integer:\n\n$$k \\in \\{-8, -1, 0, 1, 8\\} \\quad\\Longrightarrow\\quad x \\in \\{-2,-1,0,1,2\\}$$\n\nAt each of those, the jump of $\\left[x^3\\right]$ is bounded while $h \\to 0$, so the product tends to $0 = f(x)$ — continuous. Hence\n\n$$|A| = 53 - 5 = 48$$\n\n**The set $B$.**\n\nHere the fractional part does *not* simplify away. Away from the integers $g$ is continuous, so only $x = -2,-1,0,1,2$ need checking. At an integer $n$:\n\n$$g(n) = n^3\\sin^2\\left(\\pi\\log_e 1\\right) = 0, \\qquad \\lim_{x\\to n^+}g(x) = 0$$\n\nbut from the left $\\{x\\}\\to1^-$, so\n\n$$\\lim_{x\\to n^-}g(x) = n^3\\sin^2\\left(\\pi\\log_e 2\\right) \\approx 0.673\\,n^3$$\n\nThat is non-zero unless $n = 0$. So $g$ is discontinuous at $n = -2,-1,1,2$ and continuous at $0$:\n\n$$|B| = 4$$\n\n**The intersection.** Every element of $B$ is an integer, and the integers were precisely the points excluded from $A$. So\n\n$$|A\\cap B| = 0$$\n\n**Finally**\n\n$$|A| + 2|B| - |A\\cap B| = 48 + 8 - 0 = \\boxed{56}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q15",

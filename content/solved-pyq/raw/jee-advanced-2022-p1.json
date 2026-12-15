@@ -192,9 +192,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "logs-swallow-the-additive-constant",
    "format": "numerical",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -206,18 +206,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Let $\\alpha$ be a positive real number. Let $f : \\mathbb{R} \\to \\mathbb{R}$ and $g : (\\alpha, \\infty) \\to \\mathbb{R}$ be the functions defined by\n\n$$f(x) = \\sin\\left(\\frac{\\pi x}{12}\\right) \\qquad\\text{and}\\qquad g(x) = \\frac{2\\log_e\\left(\\sqrt{x} - \\sqrt{\\alpha}\\right)}{\\log_e\\left(e^{\\sqrt{x}} - e^{\\sqrt{\\alpha}}\\right)}$$\n\nThen the value of $\\displaystyle\\lim_{x \\to \\alpha^+} f(g(x))$ is",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.5,
+    "text": "0.5",
+    "tolerance": 0.01
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Substitute $u = \\sqrt x$, $a = \\sqrt\\alpha$,** so that $u \\to a^+$ and\n\n$$g = \\frac{2\\ln(u - a)}{\\ln\\left(e^{u} - e^{a}\\right)}$$\n\n**Untangle the denominator.**\n\n$$e^{u} - e^{a} = e^{a}\\left(e^{\\,u-a} - 1\\right)$$\n\nand as $u \\to a^+$, $e^{\\,u-a} - 1 = (u-a)\\left[1 + O(u-a)\\right]$, so\n\n$$\\ln\\left(e^u - e^a\\right) = a + \\ln(u-a) + \\ln\\left[1 + O(u-a)\\right] = a + \\ln(u-a) + o(1)$$\n\n**Now the constant washes out.**\n\nWrite $t = \\ln(u-a)$, which tends to $-\\infty$. Then\n\n$$g = \\frac{2t}{t + a + o(1)} = \\frac{2}{1 + \\dfrac{a + o(1)}{t}} \\longrightarrow 2$$\n\nThe $a$ — that is, $\\sqrt\\alpha$ — is finite while $t$ is not, so it disappears. The limit does not depend on $\\alpha$ at all.\n\n**Finish with the outer function,** which is continuous:\n\n$$\\lim_{x\\to\\alpha^+} f(g(x)) = f(2) = \\sin\\frac{2\\pi}{12} = \\sin\\frac{\\pi}{6} = \\boxed{0.5}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q03",

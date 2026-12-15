@@ -3,7 +3,7 @@
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 82,
+   "count": 96,
    "years": [
     2026,
     2025,
@@ -397,7 +397,7 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 31,
+     "count": 45,
      "units": [
       {
        "name": "Coordinate Geometry",
@@ -513,6 +513,91 @@
       {
        "name": "Calculus",
        "chapters": [
+        {
+         "id": "mat.limits-continuity",
+         "slug": "limits-continuity",
+         "fullSlug": "mat-limits-continuity",
+         "name": "Limits, Continuity & Differentiability",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "mat.limits-continuity.continuity-and-differentiability",
+           "slug": "continuity-and-differentiability",
+           "name": "Continuity and differentiability",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "counting-discontinuities",
+             "name": "Counting points of discontinuity",
+             "count": 2
+            },
+            {
+             "id": "differentiability-and-monotonicity-statements",
+             "name": "True-or-false statements about a function",
+             "count": 1
+            },
+            {
+             "id": "greatest-integer-times-a-polynomial",
+             "name": "A greatest-integer factor multiplying a polynomial",
+             "count": 1
+            },
+            {
+             "id": "roots-of-a-sine-with-a-reciprocal-argument",
+             "name": "Zeros of a sine whose argument blows up at the origin",
+             "count": 1
+            },
+            {
+             "id": "strip-the-positive-factors-then-count-roots",
+             "name": "Strip the factors that cannot vanish, then count roots",
+             "count": 1
+            },
+            {
+             "id": "match-list-on-continuity-monotonicity-and-extrema",
+             "name": "A matching list over continuity, monotonicity and extrema",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.limits-continuity.evaluating-limits",
+           "slug": "evaluating-limits",
+           "name": "Evaluating limits",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "unknown-constants-from-a-finite-limit",
+             "name": "Unknown constants fixed by a finite limit",
+             "count": 2
+            },
+            {
+             "id": "standard-expansions-at-zero",
+             "name": "Limits at zero by standard expansions",
+             "count": 1
+            },
+            {
+             "id": "logs-swallow-the-additive-constant",
+             "name": "A ratio of logarithms, where the constant washes out",
+             "count": 1
+            },
+            {
+             "id": "squeeze-between-two-estimates",
+             "name": "Squeeze a function given only by two bounds",
+             "count": 1
+            },
+            {
+             "id": "exponents-that-make-the-limit-vanish",
+             "name": "Which exponents make an oscillating quotient vanish",
+             "count": 1
+            },
+            {
+             "id": "simplify-before-taking-the-limit",
+             "name": "Simplify the expression before going anywhere near the limit",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        },
         {
          "id": "mat.definite-integration",
          "slug": "definite-integration",
@@ -7526,10 +7611,10 @@
   }
  },
  "totals": {
-  "published": 1087,
+  "published": 1101,
   "held": 15,
-  "notTranscribed": 428,
+  "notTranscribed": 414,
   "subtopics": 274,
-  "patterns": 842
+  "patterns": 850
  }
 }

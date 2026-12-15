@@ -1,0 +1,381 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.limits-continuity",
+ "chapterSlug": "limits-continuity",
+ "chapterFullSlug": "mat-limits-continuity",
+ "chapterName": "Limits, Continuity & Differentiability",
+ "unit": "Calculus",
+ "subtopic": "mat.limits-continuity.evaluating-limits",
+ "subtopicSlug": "evaluating-limits",
+ "subtopicName": "Evaluating limits",
+ "patterns": [
+  {
+   "id": "unknown-constants-from-a-finite-limit",
+   "name": "Unknown constants fixed by a finite limit",
+   "approach_note": "The denominator vanishes to some order, so the numerator must vanish to **at least** that order or the limit blows up. Force the numerator and as many of its derivatives as needed to be zero at the point; that pins the unknown constants, and the leftover ratio gives the limit.",
+   "count": 2
+  },
+  {
+   "id": "standard-expansions-at-zero",
+   "name": "Limits at zero by standard expansions",
+   "approach_note": "Replace every factor by its leading term: $\\sin t \\approx t$, $\\tan t \\approx t$, $1-\\cos t \\approx t^2/2$, $t - \\sin t \\approx t^3/6$. Keep enough terms that the leading terms of the numerator and denominator do not both cancel, then take the ratio of the surviving powers.",
+   "count": 1
+  },
+  {
+   "id": "logs-swallow-the-additive-constant",
+   "name": "A ratio of logarithms, where the constant washes out",
+   "approach_note": "When both the top and the bottom blow up like $\\ln(\\text{small})$, write the bottom as $\\text{constant} + \\ln(\\text{same small})$ and divide through by that logarithm. The constant is finite while the logarithm is not, so it drops out and the limit is the ratio of the coefficients — nothing else survives.",
+   "count": 1
+  },
+  {
+   "id": "squeeze-between-two-estimates",
+   "name": "Squeeze a function given only by two bounds",
+   "approach_note": "When a function is never written down, only trapped between two others, estimate each bound to leading order and show the two estimates have the same limit. An integral bound is estimated by keeping the leading behaviour of the integrand, so $\\int_{x^2}^{x}t^{-1/2}dt = 2(\\sqrt x - x)$ does the work.",
+   "count": 1
+  },
+  {
+   "id": "exponents-that-make-the-limit-vanish",
+   "name": "Which exponents make an oscillating quotient vanish",
+   "approach_note": "A bounded factor that keeps oscillating — $\\sin(x^2)$ as $x \\to \\infty$ — never helps the limit: along a sequence where it equals $\\pm1$ the quotient is its own envelope, so the limit is $0$ exactly when the envelope tends to $0$. Reduce everything else to powers of $x$ and $\\ln x$, and compare the power first, the logarithm only in the tie.",
+   "count": 1
+  },
+  {
+   "id": "simplify-before-taking-the-limit",
+   "name": "Simplify the expression before going anywhere near the limit",
+   "approach_note": "A quotient built to look forbidding may factor. Group the numerator by the bracket that appears in the denominator; what is left is often a line plus one simple term, and the limit is then an ordinary derivative at a point.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2024,
+  2023,
+  2022
+ ],
+ "formats": [
+  "numerical",
+  "single",
+  "multi"
+ ],
+ "count": 7,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p1-q11",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2025-p1",
+   "qno": 11,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $\\alpha$ and $\\beta$ be the real numbers such that\n\n$$\\lim_{x\\to0}\\frac{1}{x^3}\\left(\\frac{\\alpha}{2}\\int_0^x\\frac{1}{1-t^2}\\,dt + \\beta x\\cos x\\right) = 2$$\n\nThen the value of $\\alpha + \\beta$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 2.4,
+    "text": "2.4",
+    "tolerance": 0.01
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Expand both pieces to order $x^3$.**\n\n$$\\int_0^x\\frac{dt}{1-t^2} = \\tanh^{-1}x = x + \\frac{x^3}{3} + O(x^5)$$\n\n$$\\beta x\\cos x = \\beta x\\left(1 - \\frac{x^2}{2} + O(x^4)\\right) = \\beta x - \\frac{\\beta x^3}{2} + O(x^5)$$\n\nSo the bracket is\n\n$$\\left(\\frac{\\alpha}{2} + \\beta\\right)x + \\left(\\frac{\\alpha}{6} - \\frac{\\beta}{2}\\right)x^3 + O(x^5)$$\n\n**Match the orders.**\n\nFor the quotient by $x^3$ to have a finite limit, the coefficient of $x$ must vanish:\n\n$$\\frac{\\alpha}{2} + \\beta = 0 \\quad\\Longrightarrow\\quad \\beta = -\\frac{\\alpha}{2}$$\n\nand then the $x^3$ coefficient is the limit:\n\n$$\\frac{\\alpha}{6} - \\frac{\\beta}{2} = 2 \\quad\\Longrightarrow\\quad \\frac{\\alpha}{6} + \\frac{\\alpha}{4} = 2 \\quad\\Longrightarrow\\quad \\frac{5\\alpha}{12} = 2$$\n\n$$\\alpha = \\frac{24}{5} = 4.8, \\qquad \\beta = -2.4$$\n\n$$\\alpha + \\beta = \\boxed{2.4}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p2-q01",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 1,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "simplify-before-taking-the-limit",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $x_0$ be the real number such that $e^{x_0} + x_0 = 0$. For a given real number $\\alpha$, define\n\n$$g(x) = \\frac{3xe^x + 3x - \\alpha e^x - \\alpha x}{3\\left(e^x + 1\\right)}$$\n\nfor all real numbers $x$. Then which one of the following statements is TRUE?",
+   "options": [
+    "For $\\alpha = 2$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 0$",
+    "For $\\alpha = 2$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 1$",
+    "For $\\alpha = 3$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 0$",
+    "For $\\alpha = 3$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = \\frac23$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "For $\\alpha = 3$, $\\displaystyle\\lim_{x\\to x_0}\\left|\\frac{g(x) + e^{x_0}}{x - x_0}\\right| = 0$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Simplify $g$ first.** Group the numerator against the denominator's bracket:\n\n$$3xe^x + 3x - \\alpha e^x - \\alpha x = 3x\\left(e^x+1\\right) - \\alpha\\left(e^x + x\\right)$$\n\n$$g(x) = x - \\frac{\\alpha}{3}\\,\\varphi(x), \\qquad \\varphi(x) = \\frac{e^x + x}{e^x + 1}$$\n\n**Use the defining property of $x_0$.** Since $e^{x_0} + x_0 = 0$ we have both\n\n$$e^{x_0} = -x_0 \\qquad\\text{and}\\qquad \\varphi(x_0) = 0$$\n\nSo\n\n$$g(x) + e^{x_0} = g(x) - x_0 = (x - x_0) - \\frac{\\alpha}{3}\\varphi(x)$$\n\nand, because $\\varphi(x_0) = 0$,\n\n$$\\frac{g(x) + e^{x_0}}{x - x_0} = 1 - \\frac{\\alpha}{3}\\cdot\\frac{\\varphi(x) - \\varphi(x_0)}{x - x_0} \\longrightarrow 1 - \\frac{\\alpha}{3}\\varphi'(x_0)$$\n\n**Compute $\\varphi'(x_0)$.**\n\n$$\\varphi'(x) = \\frac{\\left(e^x+1\\right)^2 - \\left(e^x + x\\right)e^x}{\\left(e^x+1\\right)^2}$$\n\nAt $x_0$ the second term in the numerator carries the factor $e^{x_0} + x_0 = 0$, so\n\n$$\\varphi'(x_0) = 1$$\n\n**Hence the limit is $\\left|1 - \\dfrac{\\alpha}{3}\\right|$:**\n\n$$\\alpha = 2:\\ \\ \\left|1 - \\tfrac23\\right| = \\tfrac13 \\qquad\\qquad \\alpha = 3:\\ \\ |1 - 1| = 0$$\n\nSo (A), (B) and (D) are false and **(C)** is true.\n\n**(C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q03",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 3,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "unknown-constants-from-a-finite-limit",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $k \\in \\mathbb{R}$. If $\\displaystyle\\lim_{x\\to 0^+}\\left(\\sin(\\sin kx) + \\cos x + x\\right)^{2/x} = e^6$, then the value of $k$ is",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$2$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Check the form first.** As $x \\to 0^+$ the base tends to $\\sin(\\sin 0) + \\cos 0 + 0 = 1$ and the exponent to $+\\infty$: a genuine $1^\\infty$.\n\n**Use the standard reduction.** For a $1^\\infty$ limit,\n\n$$L = \\exp\\left[\\lim_{x\\to0^+}\\frac{2}{x}\\Big(\\sin(\\sin kx) + \\cos x + x - 1\\Big)\\right]$$\n\n**Expand the bracket to first order.**\n\n$$\\sin(\\sin kx) = kx + O(x^3), \\qquad \\cos x - 1 = -\\frac{x^2}{2} + O(x^4)$$\n\nso\n\n$$\\sin(\\sin kx) + \\cos x + x - 1 = (k+1)x + O(x^2)$$\n\n**Hence**\n\n$$\\frac{2}{x}\\Big[(k+1)x + O(x^2)\\Big] \\longrightarrow 2(k+1)$$\n\nand $L = e^{2(k+1)}$. Setting this equal to $e^6$:\n\n$$2(k+1) = 6 \\quad\\Longrightarrow\\quad k = 2$$\n\n**(B).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q05",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "exponents-that-make-the-limit-vanish",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $S$ be the set of all $(\\alpha, \\beta) \\in \\mathbb{R}\\times\\mathbb{R}$ such that\n\n$$\\lim_{x\\to\\infty}\\frac{\\sin(x^2)\\left(\\log_e x\\right)^{\\alpha}\\sin\\left(\\dfrac{1}{x^2}\\right)}{x^{\\alpha\\beta}\\left(\\log_e(1+x)\\right)^{\\beta}} = 0$$\n\nThen which of the following is (are) correct?",
+   "options": [
+    "$(-1,\\ 3) \\in S$",
+    "$(-1,\\ 1) \\in S$",
+    "$(1,\\ -1) \\in S$",
+    "$(1,\\ -2) \\in S$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     2
+    ],
+    "text": "(2), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Reduce the expression to its envelope.**\n\nAs $x \\to \\infty$:\n\n$$\\sin\\left(\\frac{1}{x^2}\\right) \\sim \\frac{1}{x^2}, \\qquad \\log_e(1+x) \\sim \\log_e x$$\n\nwhile $\\sin(x^2)$ merely oscillates between $-1$ and $1$. So the quotient is\n\n$$\\sin(x^2)\\cdot\\underbrace{\\left(\\log_e x\\right)^{\\alpha-\\beta} x^{-2-\\alpha\\beta}}_{\\text{envelope } E(x)}\\left(1 + o(1)\\right)$$\n\nAlong a sequence with $\\sin(x^2) = 1$ the quotient equals $E(x)$, so the limit is $0$ **exactly when** $E(x) \\to 0$:\n\n$$\\boxed{\\alpha\\beta > -2, \\quad\\text{or}\\quad \\alpha\\beta = -2 \\text{ and } \\alpha < \\beta}$$\n\n(The power of $x$ decides; the logarithm only breaks the tie.)\n\n**(A) $(-1,3)$:** $\\alpha\\beta = -3$, so $x^{-2+3} = x \\to \\infty$. **False.**\n\n**(B) $(-1,1)$:** $\\alpha\\beta = -1 > -2$, and $E(x) = \\left(\\log_e x\\right)^{-2}x^{-1}\\to 0$. **True.**\n\n**(C) $(1,-1)$:** $\\alpha\\beta = -1 > -2$, and $E(x) = \\left(\\log_e x\\right)^{2}x^{-1}\\to 0$, since a power of $x$ beats any power of $\\log x$. **True.**\n\n**(D) $(1,-2)$:** $\\alpha\\beta = -2$, so the power of $x$ is $x^0$ and the tie-break applies: $\\alpha - \\beta = 3 > 0$, so $E(x) = \\left(\\log_e x\\right)^{3}\\to\\infty$. **False.**\n\n**(B) and (C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p1-q04",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "squeeze-between-two-estimates",
+   "format": "single",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $f : (0,1) \\to \\mathbb{R}$ be the function defined as $f(x) = \\sqrt{n}$ if $x \\in \\left[\\dfrac{1}{n+1}, \\dfrac{1}{n}\\right)$ where $n \\in \\mathbb{N}$. Let $g : (0,1) \\to \\mathbb{R}$ be a function such that\n\n$$\\int_{x^2}^{x}\\sqrt{\\frac{1-t}{t}}\\,dt < g(x) < 2\\sqrt{x} \\quad \\text{for all } x \\in (0,1)$$\n\nThen $\\displaystyle\\lim_{x\\to 0} f(x)g(x)$",
+   "options": [
+    "does **NOT** exist",
+    "is equal to $1$",
+    "is equal to $2$",
+    "is equal to $3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "is equal to $2$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**What $f$ does near $0$.**\n\nIf $x \\in \\left[\\tfrac{1}{n+1}, \\tfrac1n\\right)$ then $f(x) = \\sqrt n$, and on that same interval\n\n$$\\sqrt n \\le \\frac{1}{\\sqrt x} < \\sqrt{n+1}$$\n\nso $\\sqrt n\\,\\sqrt x \\in \\left[\\sqrt{\\dfrac{n}{n+1}},\\ 1\\right)$. As $x \\to 0$ we have $n \\to \\infty$, hence\n\n$$\\boxed{f(x)\\sqrt x \\longrightarrow 1}$$\n\n**Estimate the lower bound.**\n\n$$\\int_{x^2}^{x}\\sqrt{\\frac{1-t}{t}}\\,dt = \\int_{x^2}^{x} t^{-1/2}\\sqrt{1-t}\\,dt$$\n\nFor $t$ between $x^2$ and $x$ with $x$ small, $\\sqrt{1-t} = 1 + O(x)$, so\n\n$$\\int_{x^2}^{x}\\sqrt{\\frac{1-t}{t}}\\,dt = \\left(1 + O(x)\\right)\\int_{x^2}^{x}t^{-1/2}dt = \\left(1+O(x)\\right)\\left(2\\sqrt x - 2x\\right) = 2\\sqrt x\\left(1 + O(\\sqrt x)\\right)$$\n\n**Squeeze.**\n\n$$f(x)\\cdot 2\\sqrt x\\left(1 + O(\\sqrt x)\\right) < f(x)g(x) < f(x)\\cdot 2\\sqrt x$$\n\nBoth outer expressions are $2\\left(f(x)\\sqrt x\\right)$ times something tending to $1$, and $f(x)\\sqrt x \\to 1$. So both tend to $2$, and so does what is between them:\n\n$$\\lim_{x\\to0} f(x)g(x) = 2$$\n\n**(C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q02",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "logs-swallow-the-additive-constant",
+   "format": "numerical",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $\\alpha$ be a positive real number. Let $f : \\mathbb{R} \\to \\mathbb{R}$ and $g : (\\alpha, \\infty) \\to \\mathbb{R}$ be the functions defined by\n\n$$f(x) = \\sin\\left(\\frac{\\pi x}{12}\\right) \\qquad\\text{and}\\qquad g(x) = \\frac{2\\log_e\\left(\\sqrt{x} - \\sqrt{\\alpha}\\right)}{\\log_e\\left(e^{\\sqrt{x}} - e^{\\sqrt{\\alpha}}\\right)}$$\n\nThen the value of $\\displaystyle\\lim_{x \\to \\alpha^+} f(g(x))$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 0.5,
+    "text": "0.5",
+    "tolerance": 0.01
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Substitute $u = \\sqrt x$, $a = \\sqrt\\alpha$,** so that $u \\to a^+$ and\n\n$$g = \\frac{2\\ln(u - a)}{\\ln\\left(e^{u} - e^{a}\\right)}$$\n\n**Untangle the denominator.**\n\n$$e^{u} - e^{a} = e^{a}\\left(e^{\\,u-a} - 1\\right)$$\n\nand as $u \\to a^+$, $e^{\\,u-a} - 1 = (u-a)\\left[1 + O(u-a)\\right]$, so\n\n$$\\ln\\left(e^u - e^a\\right) = a + \\ln(u-a) + \\ln\\left[1 + O(u-a)\\right] = a + \\ln(u-a) + o(1)$$\n\n**Now the constant washes out.**\n\nWrite $t = \\ln(u-a)$, which tends to $-\\infty$. Then\n\n$$g = \\frac{2t}{t + a + o(1)} = \\frac{2}{1 + \\dfrac{a + o(1)}{t}} \\longrightarrow 2$$\n\nThe $a$ — that is, $\\sqrt\\alpha$ — is finite while $t$ is not, so it disappears. The limit does not depend on $\\alpha$ at all.\n\n**Finish with the outer function,** which is continuous:\n\n$$\\lim_{x\\to\\alpha^+} f(g(x)) = f(2) = \\sin\\frac{2\\pi}{12} = \\sin\\frac{\\pi}{6} = \\boxed{0.5}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q05",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 5,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.evaluating-limits",
+   "pattern_id": "standard-expansions-at-zero",
+   "format": "numerical",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "If\n\n$$\\beta = \\lim_{x\\to 0}\\frac{e^{x^3} - \\left(1 - x^3\\right)^{1/3} + \\left(\\left(1 - x^2\\right)^{1/2} - 1\\right)\\sin x}{x\\,\\sin^2 x}$$\n\nthen the value of $6\\beta$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The denominator sets the order.**\n\n$$x\\sin^2 x = x\\left(x + O(x^3)\\right)^2 = x^3 + O(x^5)$$\n\nso every term in the numerator is needed only to order $x^3$.\n\n**Term by term.**\n\n$$e^{x^3} = 1 + x^3 + O(x^6)$$\n\n$$\\left(1 - x^3\\right)^{1/3} = 1 - \\frac{x^3}{3} + O(x^6)$$\n\nso their difference is\n\n$$x^3 + \\frac{x^3}{3} = \\frac43 x^3$$\n\nFor the third term, $\\left(1-x^2\\right)^{1/2} - 1 = -\\dfrac{x^2}{2} + O(x^4)$ and $\\sin x = x + O(x^3)$, so\n\n$$\\left(\\left(1-x^2\\right)^{1/2} - 1\\right)\\sin x = -\\frac{x^3}{2} + O(x^5)$$\n\n**Add and divide.**\n\n$$\\text{numerator} = \\left(\\frac43 - \\frac12\\right)x^3 + O(x^5) = \\frac56 x^3 + O(x^5)$$\n\n$$\\beta = \\lim_{x\\to0}\\frac{\\tfrac56 x^3 + O(x^5)}{x^3 + O(x^5)} = \\frac56$$\n\n$$6\\beta = \\boxed{5}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

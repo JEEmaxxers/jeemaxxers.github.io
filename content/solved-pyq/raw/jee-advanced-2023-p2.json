@@ -399,9 +399,9 @@
    "unit": "Calculus",
    "chapter": "mat.limits-continuity",
    "chapter_name": "Limits, Continuity & Differentiability",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "greatest-integer-times-a-polynomial",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -429,8 +429,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $f : (0,1) \\to \\mathbb{R}$ be the function defined as $f(x) = [4x]\\left(x - \\dfrac14\\right)^2\\left(x - \\dfrac12\\right)$, where $[x]$ denotes the greatest integer less than or equal to $x$. Then which of the following statements is(are) true?",
+   "options": [
+    "The function $f$ is discontinuous exactly at one point in $(0,1)$",
+    "There is exactly one point in $(0,1)$ at which the function $f$ is continuous but **NOT** differentiable",
+    "The function $f$ is **NOT** differentiable at more than three points in $(0,1)$",
+    "The minimum value of the function $f$ is $-\\dfrac{1}{512}$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -441,10 +446,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write $f$ piece by piece.** With $p(x) = \\left(x-\\tfrac14\\right)^2\\left(x-\\tfrac12\\right)$,\n\n$$f(x) = \\begin{cases}\n0, & 0 < x < \\tfrac14 \\\\[2pt]\np(x), & \\tfrac14 \\le x < \\tfrac12 \\\\[2pt]\n2p(x), & \\tfrac12 \\le x < \\tfrac34 \\\\[2pt]\n3p(x), & \\tfrac34 \\le x < 1\n\\end{cases}$$\n\n**Continuity at the three joins.**\n\n* At $x = \\tfrac14$: $p\\left(\\tfrac14\\right) = 0$, and the left piece is $0$. **Continuous.**\n* At $x = \\tfrac12$: $p\\left(\\tfrac12\\right) = 0$, so both $p$ and $2p$ give $0$. **Continuous.**\n* At $x = \\tfrac34$: the left limit is $2p\\left(\\tfrac34\\right) = 2\\cdot\\tfrac{1}{4}\\cdot\\tfrac14 = \\tfrac18$, the value is $3p\\left(\\tfrac34\\right) = \\tfrac{3}{16}$. **Discontinuous**, and this is the only one.\n\nSo **(A) is true**. Note how the first two joins are rescued by $p$ vanishing exactly there.\n\n**Differentiability.** $p'(x) = \\left(x-\\tfrac14\\right)\\left(3x - \\tfrac54\\right)$.\n\n* At $x = \\tfrac14$: left derivative $0$; right derivative $p'\\left(\\tfrac14\\right) = 0$. **Differentiable.**\n* At $x = \\tfrac12$: left derivative $p'\\left(\\tfrac12\\right) = \\tfrac14\\cdot\\tfrac14 = \\tfrac{1}{16}$; right derivative $2p'\\left(\\tfrac12\\right) = \\tfrac18$. Different, so **continuous but not differentiable** — and it is the only such point, so **(B) is true**.\n* At $x = \\tfrac34$: discontinuous, hence not differentiable.\n\nThat is two points of non-differentiability in all, not more than three, so **(C) is false**.\n\n**Minimum.** $f \\ge 0$ on $\\left[\\tfrac12, 1\\right)$ and $f = 0$ on $\\left(0,\\tfrac14\\right)$, so look at $\\left[\\tfrac14,\\tfrac12\\right)$, where $f = p \\le 0$. Setting $p'(x) = 0$ gives $x = \\tfrac14$ or $x = \\tfrac{5}{12}$, and\n\n$$p\\left(\\frac{5}{12}\\right) = \\left(\\frac{1}{6}\\right)^2\\left(-\\frac{1}{12}\\right) = -\\frac{1}{432}$$\n\nSo the minimum value is $-\\dfrac{1}{432}$, not $-\\dfrac{1}{512}$. **(D) is false.**\n\n**(A) and (B).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p2-q07",

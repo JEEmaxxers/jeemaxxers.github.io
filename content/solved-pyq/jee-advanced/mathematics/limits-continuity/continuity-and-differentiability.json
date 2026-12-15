@@ -1,0 +1,398 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.limits-continuity",
+ "chapterSlug": "limits-continuity",
+ "chapterFullSlug": "mat-limits-continuity",
+ "chapterName": "Limits, Continuity & Differentiability",
+ "unit": "Calculus",
+ "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+ "subtopicSlug": "continuity-and-differentiability",
+ "subtopicName": "Continuity and differentiability",
+ "patterns": [
+  {
+   "id": "counting-discontinuities",
+   "name": "Counting points of discontinuity",
+   "approach_note": "List the only places a break can happen: where a piecewise definition changes over, and where an inner function hits a value at which the outer one jumps (an integer for $[\\,\\cdot\\,]$, a sign change for a composite). Then test each candidate separately with one-sided limits.",
+   "count": 2
+  },
+  {
+   "id": "differentiability-and-monotonicity-statements",
+   "name": "True-or-false statements about a function",
+   "approach_note": "Each statement needs its own short calculation. For differentiability at a corner candidate, compare the one-sided derivatives; for monotonicity on an interval, work out the sign of $f'$ there rather than sketching.",
+   "count": 1
+  },
+  {
+   "id": "greatest-integer-times-a-polynomial",
+   "name": "A greatest-integer factor multiplying a polynomial",
+   "approach_note": "Split the interval at the points where the integer part changes, and on each piece the function is an ordinary polynomial. Continuity at a join needs the two polynomials to agree there — which they do automatically when the polynomial factor vanishes at that join — and differentiability needs the one-sided derivatives to agree as well. Extremes are then found piece by piece.",
+   "count": 1
+  },
+  {
+   "id": "roots-of-a-sine-with-a-reciprocal-argument",
+   "name": "Zeros of a sine whose argument blows up at the origin",
+   "approach_note": "$\\sin(\\pi/x^2) = 0$ means $x = 1/\\sqrt n$: a sequence of roots piling up at $0$ and thinning out away from it. So any interval that excludes a neighbourhood of $0$ holds finitely many, and any interval reaching down to $0$ holds infinitely many. Counting the roots in $(a,b)$ is just counting the integers $n$ with $1/b^2 < n < 1/a^2$.",
+   "count": 1
+  },
+  {
+   "id": "strip-the-positive-factors-then-count-roots",
+   "name": "Strip the factors that cannot vanish, then count roots",
+   "approach_note": "Before differentiating anything, discard every factor that is positive for all $x$ — an exponential, a quadratic with negative discriminant, $2 + \\sin x$. What is left is usually one polynomial, and if its derivative has a fixed sign the root count is one.",
+   "count": 1
+  },
+  {
+   "id": "match-list-on-continuity-monotonicity-and-extrema",
+   "name": "A matching list over continuity, monotonicity and extrema",
+   "approach_note": "Four short, unrelated checks: whether an integer part stays constant on an interval (look at the range of what is inside it), whether a cubic factor's coefficient is positive, whether the exponent at a root is even, and where $\\sin|x-k|$ has a corner. Note that $\\cos|u| = \\cos u$ is smooth, so only the sine terms can break differentiability.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2025,
+  2024,
+  2023
+ ],
+ "formats": [
+  "multi",
+  "numerical",
+  "single"
+ ],
+ "count": 7,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q07",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "differentiability-and-monotonicity-statements",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $\\mathbb{R}$ denote the set of all real numbers. Let $f : \\mathbb{R}\\to\\mathbb{R}$ be an arbitrary function and let $g : \\mathbb{R}\\to\\mathbb{R}$ be the function defined by\n\n$$g(x) = x f(x), \\quad \\text{for all } x \\in \\mathbb{R}$$\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "The function $g$ is always continuous at $x = 0$",
+    "If $f$ is continuous at $x = 0$, then $g$ is differentiable at $x = 0$",
+    "If $g$ is differentiable at $x = 0$, then $f$ is continuous at $x = 0$",
+    "If $g$ is differentiable at $x = 0$, then $\\displaystyle\\lim_{x\\to0} f(x)$ exists"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     3
+    ],
+    "text": "(2), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Note first that $g(0) = 0\\cdot f(0) = 0$ whatever $f(0)$ is, so the difference quotient at the origin is simply\n\n$$\\frac{g(x) - g(0)}{x - 0} = \\frac{x f(x)}{x} = f(x) \\quad (x \\ne 0)$$\n\nEverything follows from that one line.\n\n**(A)** \"Always\" is too strong: $f$ is arbitrary and need not be bounded. Take\n\n$$f(x) = \\begin{cases}\\dfrac{1}{x^2}, & x \\ne 0\\\\ 0, & x = 0\\end{cases} \\quad\\Longrightarrow\\quad g(x) = \\frac1x \\ (x\\ne0)$$\n\nwhich has no limit at $0$. **False.**\n\n**(B)** If $f$ is continuous at $0$, the difference quotient $f(x)$ tends to $f(0)$, so $g'(0)$ exists and equals $f(0)$. **True.**\n\n**(C)** $g$ differentiable at $0$ means $\\lim_{x\\to0}f(x)$ exists — but it says nothing about $f(0)$, which $g$ never sees. Take $f(x) = 0$ for $x \\ne 0$ and $f(0) = 1$: then $g \\equiv 0$ is differentiable everywhere while $f$ is discontinuous at $0$. **False.**\n\n**(D)** As above, $g'(0) = \\lim_{x\\to0}f(x)$, so that limit exists. **True.**\n\n**(B) and (D).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2026-p1-q10",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the function $f : \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right) \\to (-\\infty, \\infty)$ defined by\n\n$$f(x) = \\left(|x| + |x-1|\\right)\\sin x + [x\\sin x]$$\n\nwhere $[x\\sin x]$ is the greatest integer less than or equal to $x\\sin x$.\n\nLet $\\alpha$ be the total number of points in the interval $\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$ at which $f$ is **NOT** continuous, and let $\\beta$ be the total number of points in the interval $\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$ at which $f$ is **NOT** differentiable.\n\nThen the value of $\\alpha + \\beta$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 5,
+    "text": "5"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Treat the two parts separately.\n\n**The smooth-looking part: $u(x) = \\left(|x| + |x-1|\\right)\\sin x$.**\n\nIt is continuous everywhere. Its only candidates for a corner are $x = 0$ and $x = 1$ (both inside the interval, since $1 < \\tfrac\\pi2$).\n\n* At $x = 0$ the suspect term is $|x|\\sin x$, and\n\n$$\\lim_{h\\to0}\\frac{|h|\\sin h}{h} = \\lim_{h\\to0}|h|\\cdot\\frac{\\sin h}{h} = 0$$\n\nso the corner is smoothed out by the factor $\\sin x$, which vanishes there. **Differentiable at $0$.**\n\n* At $x = 1$ the suspect term is $|x-1|\\sin x$, and $\\sin 1 \\ne 0$, so the corner survives. **Not differentiable at $1$.**\n\n**The jumpy part: $v(x) = [x\\sin x]$.**\n\nLet $w(x) = x\\sin x$. It is even, $w(0) = 0$, and it is positive and increasing in $|x|$, approaching $\\tfrac\\pi2 \\approx 1.571$ at the ends. So $w$ takes values in $\\left[0, \\tfrac\\pi2\\right)$, and $[w]$ changes only where $w = 1$:\n\n$$c\\sin c = 1 \\quad\\Longrightarrow\\quad c \\approx 1.114$$\n\ngiving two points $x = \\pm c$, both inside the interval. There $[w]$ jumps from $0$ to $1$ — genuine discontinuities. Nowhere else does $w$ meet an integer ($w = 0$ only at $x = 0$, where it does not cross).\n\n**Count.**\n\n$$\\alpha = 2 \\quad (x = \\pm c)$$\n\n$$\\beta = 2\\ (\\text{the same two points, discontinuity}) + 1\\ (x = 1) = 3$$\n\n$$\\alpha + \\beta = \\boxed{5}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2026-p2-q14",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 14,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "counting-discontinuities",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "For a real number $\\alpha$, let $[\\alpha]$ denote the greatest integer less than or equal to $\\alpha$. For a finite set $S$, let $|S|$ denote the number of elements in the set $S$.\n\nConsider the functions $f : (-3,3) \\to (-\\infty, \\infty)$ and $g : (-3,3) \\to (-\\infty, \\infty)$ defined by\n\n$$f(x) = \\left[x^3\\right]\\log_e\\left(1 + \\sin^2\\left(\\pi\\left(x - [x]\\right)\\right)\\right)$$\n\nand\n\n$$g(x) = x^3\\sin^2\\left(\\pi\\log_e\\left(1 + x - [x]\\right)\\right)$$\n\nLet\n\n$$A = \\{x \\in (-3,3) : f \\text{ is discontinuous at } x\\}$$\n\nand\n\n$$B = \\{x \\in (-3,3) : g \\text{ is discontinuous at } x\\}$$\n\nThen the value of $|A| + 2|B| - |A \\cap B|$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 56,
+    "text": "56"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Write $\\{x\\} = x - [x]$ for the fractional part.\n\n**The set $A$.**\n\nFirst, the logarithm is harmless: $\\sin^2\\left(\\pi\\{x\\}\\right) = \\sin^2(\\pi x)$, because $\\sin$ has period $\\pi$ in its square. So\n\n$$f(x) = \\left[x^3\\right]\\,h(x), \\qquad h(x) = \\log_e\\left(1 + \\sin^2(\\pi x)\\right)$$\n\nand $h$ is continuous everywhere, vanishing exactly at the integers.\n\n$\\left[x^3\\right]$ jumps where $x^3$ is an integer, i.e. at $x = k^{1/3}$. Inside $(-3,3)$ that means $-27 < k < 27$, so $k = -26, \\ldots, 26$: **53 jump points**.\n\nAt such a point $f$ is discontinuous *unless* the other factor kills the jump, which happens exactly when $h = 0$ there, i.e. when $k^{1/3}$ is an integer:\n\n$$k \\in \\{-8, -1, 0, 1, 8\\} \\quad\\Longrightarrow\\quad x \\in \\{-2,-1,0,1,2\\}$$\n\nAt each of those, the jump of $\\left[x^3\\right]$ is bounded while $h \\to 0$, so the product tends to $0 = f(x)$ — continuous. Hence\n\n$$|A| = 53 - 5 = 48$$\n\n**The set $B$.**\n\nHere the fractional part does *not* simplify away. Away from the integers $g$ is continuous, so only $x = -2,-1,0,1,2$ need checking. At an integer $n$:\n\n$$g(n) = n^3\\sin^2\\left(\\pi\\log_e 1\\right) = 0, \\qquad \\lim_{x\\to n^+}g(x) = 0$$\n\nbut from the left $\\{x\\}\\to1^-$, so\n\n$$\\lim_{x\\to n^-}g(x) = n^3\\sin^2\\left(\\pi\\log_e 2\\right) \\approx 0.673\\,n^3$$\n\nThat is non-zero unless $n = 0$. So $g$ is discontinuous at $n = -2,-1,1,2$ and continuous at $0$:\n\n$$|B| = 4$$\n\n**The intersection.** Every element of $B$ is an integer, and the integers were precisely the points excluded from $A$. So\n\n$$|A\\cap B| = 0$$\n\n**Finally**\n\n$$|A| + 2|B| - |A\\cap B| = 48 + 8 - 0 = \\boxed{56}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p1-q15",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2025-p1",
+   "qno": 15,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "match-list-on-continuity-monotonicity-and-extrema",
+   "format": "single",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $\\mathbb{R}$ denote the set of all real numbers. For a real number $x$, let $[x]$ denote the greatest integer less than or equal to $x$. Let $n$ denote a natural number.\n\nMatch each entry in **List-I** to the correct entry in **List-II** and choose the correct option.\n\n**List-I**\n\n(P) The minimum value of $n$ for which the function $f(x) = \\left[\\dfrac{10x^3 - 45x^2 + 60x + 35}{n}\\right]$ is continuous on the interval $[1,2]$, is\n\n(Q) The minimum value of $n$ for which $g(x) = \\left(2n^2 - 13n - 15\\right)\\left(x^3 + 3x\\right)$, $x\\in\\mathbb{R}$, is an increasing function on $\\mathbb{R}$, is\n\n(R) The smallest natural number $n$ which is greater than $5$, such that $x = 3$ is a point of local minima of $h(x) = \\left(x^2 - 9\\right)^n\\left(x^2 + 2x + 3\\right)$, is\n\n(S) Number of $x_0 \\in \\mathbb{R}$ such that $l(x) = \\displaystyle\\sum_{k=0}^{4}\\left(\\sin|x-k| + \\cos\\left|x - k + \\tfrac12\\right|\\right)$, $x\\in\\mathbb{R}$, is **NOT** differentiable at $x_0$, is\n\n**List-II**\n\n(1) $8$ (2) $9$ (3) $5$ (4) $6$ (5) $10$",
+   "options": [
+    "(P)$\\to$(1) (Q)$\\to$(3) (R)$\\to$(2) (S)$\\to$(5)",
+    "(P)$\\to$(2) (Q)$\\to$(1) (R)$\\to$(4) (S)$\\to$(3)",
+    "(P)$\\to$(5) (Q)$\\to$(1) (R)$\\to$(4) (S)$\\to$(3)",
+    "(P)$\\to$(2) (Q)$\\to$(3) (R)$\\to$(1) (S)$\\to$(5)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "(P)$\\to$(2) (Q)$\\to$(1) (R)$\\to$(4) (S)$\\to$(3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**(P).** Let $p(x) = 10x^3 - 45x^2 + 60x + 35$. Then\n\n$$p'(x) = 30\\left(x^2 - 3x + 2\\right) = 30(x-1)(x-2) \\le 0 \\text{ on } [1,2]$$\n\nso $p$ decreases from $p(1) = 60$ to $p(2) = 55$: its range is $[55, 60]$.\n\n$\\left[\\dfrac{p(x)}{n}\\right]$ is continuous on $[1,2]$ exactly when $\\dfrac{p}{n}$ never crosses an integer, i.e. when no integer lies in $\\left(\\dfrac{55}{n}, \\dfrac{60}{n}\\right]$. Checking upwards:\n\n| $n$ | interval | integer inside? |\n| ---: | :-- | :-- |\n| 5 | $(11,\\ 12]$ | 12 |\n| 6 | $(9.17,\\ 10]$ | 10 |\n| 7 | $(7.86,\\ 8.57]$ | 8 |\n| 8 | $(6.875,\\ 7.5]$ | 7 |\n| 9 | $(6.11,\\ 6.67]$ | **none** |\n\nSo the minimum is $n = 9$: **(P)$\\to$(2)**.\n\n**(Q).** $x^3 + 3x$ has derivative $3x^2 + 3 > 0$, so it is increasing; $g$ is increasing exactly when\n\n$$2n^2 - 13n - 15 = (2n - 15)(n+1) > 0 \\quad\\Longleftrightarrow\\quad n > 7.5$$\n\nThe smallest natural number is $n = 8$: **(Q)$\\to$(1)**.\n\n**(R).** Near $x = 3$, $x^2 - 9 = (x-3)(x+3) \\approx 6(x-3)$ and $x^2 + 2x + 3 \\to 18$, so\n\n$$h(x) \\approx 18\\cdot 6^n (x-3)^n$$\n\nThis has a local minimum at $x = 3$ exactly when $n$ is even. The smallest even $n > 5$ is $n = 6$: **(R)$\\to$(4)**.\n\n**(S).** $\\cos|u| = \\cos u$, which is smooth — the cosine terms never break differentiability. Only $\\sin|x - k|$ does, and it has a corner at $x = k$ (the derivative $\\cos|x-k|\\,\\mathrm{sgn}(x-k)$ jumps from $-1$ to $1$ there). With $k = 0,1,2,3,4$ that is $5$ points: **(S)$\\to$(3)**.\n\nP$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$3.\n\n**(B).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q04",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "roots-of-a-sine-with-a-reciprocal-argument",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a function defined by\n\n$$f(x) = \\begin{cases} x^2\\sin\\left(\\dfrac{\\pi}{x^2}\\right), & \\text{if } x \\ne 0 \\\\[6pt] 0, & \\text{if } x = 0\\end{cases}$$\n\nThen which of the following statements is TRUE?",
+   "options": [
+    "$f(x) = 0$ has infinitely many solutions in the interval $\\left[\\dfrac{1}{10^{10}},\\ \\infty\\right)$.",
+    "$f(x) = 0$ has no solutions in the interval $\\left[\\dfrac{1}{\\pi},\\ \\infty\\right)$.",
+    "The set of solutions of $f(x) = 0$ in the interval $\\left(0,\\ \\dfrac{1}{10^{10}}\\right)$ is finite.",
+    "$f(x) = 0$ has more than $25$ solutions in the interval $\\left(\\dfrac{1}{\\pi^2},\\ \\dfrac{1}{\\pi}\\right)$."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 3,
+    "text": "$f(x) = 0$ has more than $25$ solutions in the interval $\\left(\\dfrac{1}{\\pi^2},\\ \\dfrac{1}{\\pi}\\right)$."
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Where the function vanishes.**\n\nFor $x \\ne 0$, $f(x) = 0$ exactly when $\\sin\\left(\\dfrac{\\pi}{x^2}\\right) = 0$, i.e. $\\dfrac{\\pi}{x^2} = n\\pi$ for a positive integer $n$:\n\n$$x = \\frac{1}{\\sqrt n}, \\qquad n = 1, 2, 3, \\ldots$$\n\n(and their negatives). These roots crowd towards $0$ and stop at $x = 1$.\n\n**Counting is now counting integers.** $x = \\dfrac{1}{\\sqrt n}$ lies in $(a, b)$ precisely when $\\dfrac{1}{b^2} < n < \\dfrac{1}{a^2}$.\n\n**(A)** $x \\ge 10^{-10}$ needs $n \\le 10^{20}$ — a large but *finite* number of roots. **False.**\n\n**(B)** $x \\ge \\dfrac1\\pi$ needs $n \\le \\pi^2 \\approx 9.87$, so $n = 1,\\ldots,9$: nine roots, not none. **False.**\n\n**(C)** $0 < x < 10^{-10}$ needs $n > 10^{20}$ — infinitely many. **False.**\n\n**(D)** $\\dfrac{1}{\\pi^2} < x < \\dfrac1\\pi$ needs\n\n$$\\pi^2 < n < \\pi^4, \\qquad \\text{i.e.}\\qquad 9.87 < n < 97.41$$\n\nso $n = 10, 11, \\ldots, 97$: that is $88$ roots, comfortably more than $25$. **True.**\n\n**(D).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q10",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 10,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "strip-the-positive-factors-then-count-roots",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let the function $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by\n\n$$f(x) = \\frac{\\sin x}{e^{\\pi x}}\\cdot\\frac{x^{2023} + 2024x + 2025}{x^2 - x + 3} + \\frac{2}{e^{\\pi x}}\\cdot\\frac{x^{2023} + 2024x + 2025}{x^2 - x + 3}$$\n\nThen the number of solutions of $f(x) = 0$ in $\\mathbb{R}$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 1,
+    "text": "1"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Factor first — do not differentiate anything yet.**\n\nBoth terms share the same two fractions, so\n\n$$f(x) = \\frac{x^{2023} + 2024x + 2025}{x^2 - x + 3}\\cdot\\frac{\\sin x + 2}{e^{\\pi x}}$$\n\n**Throw away everything that cannot vanish.**\n\n* $e^{\\pi x} > 0$ for all $x$.\n* $\\sin x + 2 \\ge 1 > 0$ for all $x$.\n* $x^2 - x + 3$ has discriminant $1 - 12 = -11 < 0$ and a positive leading coefficient, so it is positive for all $x$.\n\nTherefore\n\n$$f(x) = 0 \\iff P(x) = x^{2023} + 2024x + 2025 = 0$$\n\n**Count the roots of $P$.**\n\n$$P'(x) = 2023\\,x^{2022} + 2024 \\ge 2024 > 0$$\n\nsince $2022$ is even. So $P$ is strictly increasing on $\\mathbb{R}$; being an odd-degree polynomial it runs from $-\\infty$ to $+\\infty$, so it crosses zero **exactly once**.\n\n$$\\boxed{1}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q06",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Calculus",
+   "chapter": "mat.limits-continuity",
+   "chapter_name": "Limits, Continuity & Differentiability",
+   "subtopic": "mat.limits-continuity.continuity-and-differentiability",
+   "pattern_id": "greatest-integer-times-a-polynomial",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $f : (0,1) \\to \\mathbb{R}$ be the function defined as $f(x) = [4x]\\left(x - \\dfrac14\\right)^2\\left(x - \\dfrac12\\right)$, where $[x]$ denotes the greatest integer less than or equal to $x$. Then which of the following statements is(are) true?",
+   "options": [
+    "The function $f$ is discontinuous exactly at one point in $(0,1)$",
+    "There is exactly one point in $(0,1)$ at which the function $f$ is continuous but **NOT** differentiable",
+    "The function $f$ is **NOT** differentiable at more than three points in $(0,1)$",
+    "The minimum value of the function $f$ is $-\\dfrac{1}{512}$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     1
+    ],
+    "text": "(1), (2)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Write $f$ piece by piece.** With $p(x) = \\left(x-\\tfrac14\\right)^2\\left(x-\\tfrac12\\right)$,\n\n$$f(x) = \\begin{cases}\n0, & 0 < x < \\tfrac14 \\\\[2pt]\np(x), & \\tfrac14 \\le x < \\tfrac12 \\\\[2pt]\n2p(x), & \\tfrac12 \\le x < \\tfrac34 \\\\[2pt]\n3p(x), & \\tfrac34 \\le x < 1\n\\end{cases}$$\n\n**Continuity at the three joins.**\n\n* At $x = \\tfrac14$: $p\\left(\\tfrac14\\right) = 0$, and the left piece is $0$. **Continuous.**\n* At $x = \\tfrac12$: $p\\left(\\tfrac12\\right) = 0$, so both $p$ and $2p$ give $0$. **Continuous.**\n* At $x = \\tfrac34$: the left limit is $2p\\left(\\tfrac34\\right) = 2\\cdot\\tfrac{1}{4}\\cdot\\tfrac14 = \\tfrac18$, the value is $3p\\left(\\tfrac34\\right) = \\tfrac{3}{16}$. **Discontinuous**, and this is the only one.\n\nSo **(A) is true**. Note how the first two joins are rescued by $p$ vanishing exactly there.\n\n**Differentiability.** $p'(x) = \\left(x-\\tfrac14\\right)\\left(3x - \\tfrac54\\right)$.\n\n* At $x = \\tfrac14$: left derivative $0$; right derivative $p'\\left(\\tfrac14\\right) = 0$. **Differentiable.**\n* At $x = \\tfrac12$: left derivative $p'\\left(\\tfrac12\\right) = \\tfrac14\\cdot\\tfrac14 = \\tfrac{1}{16}$; right derivative $2p'\\left(\\tfrac12\\right) = \\tfrac18$. Different, so **continuous but not differentiable** — and it is the only such point, so **(B) is true**.\n* At $x = \\tfrac34$: discontinuous, hence not differentiable.\n\nThat is two points of non-differentiability in all, not more than three, so **(C) is false**.\n\n**Minimum.** $f \\ge 0$ on $\\left[\\tfrac12, 1\\right)$ and $f = 0$ on $\\left(0,\\tfrac14\\right)$, so look at $\\left[\\tfrac14,\\tfrac12\\right)$, where $f = p \\le 0$. Setting $p'(x) = 0$ gives $x = \\tfrac14$ or $x = \\tfrac{5}{12}$, and\n\n$$p\\left(\\frac{5}{12}\\right) = \\left(\\frac{1}{6}\\right)^2\\left(-\\frac{1}{12}\\right) = -\\frac{1}{432}$$\n\nSo the minimum value is $-\\dfrac{1}{432}$, not $-\\dfrac{1}{512}$. **(D) is false.**\n\n**(A) and (B).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
