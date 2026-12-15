@@ -1165,9 +1165,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "point-on-a-rolling-rim-then-projectile",
    "format": "numerical",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -1179,18 +1179,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "At time $t = 0$, a disk of radius $1$ m starts to roll without slipping on a horizontal plane with an angular acceleration of $\\alpha = \\dfrac23$ rad s$^{-2}$. A small stone is stuck to the disk. At $t = 0$, it is at the contact point of the disk and the plane. Later, at time $t = \\sqrt\\pi$ s, the stone detaches itself and flies off tangentially from the disk. The maximum height (in m) reached by the stone measured from the plane is $\\dfrac12 + \\dfrac{x}{10}$. The value of $x$ is [Take $g = 10$ m s$^{-2}$.]",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.5236,
+    "text": "0.5236",
+    "tolerance": 0.04
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Where the stone is when it lets go.**\n\n$$\\theta = \\tfrac12\\alpha t^2 = \\tfrac12\\cdot\\tfrac23\\cdot\\pi = \\frac{\\pi}{3}, \\qquad \\omega = \\alpha t = \\frac23\\sqrt\\pi$$\n\nSo the stone has swung $60^\\circ$ round from the contact point, and its height above the plane is\n\n$$y = R - R\\cos\\theta = 1 - \\tfrac12 = \\tfrac12\\ \\text{m}$$\n\nwhich is exactly the $\\tfrac12$ already written into the answer — so $\\dfrac{x}{10}$ is the rise *after* release.\n\n**Its velocity.** With the centre moving at $v_{\\text{cm}} = \\omega R$ and the stone at $(-R\\sin\\theta,\\,-R\\cos\\theta)$ from the centre,\n\n$$\\vec v = \\omega R\\left(1 - \\cos\\theta,\\ \\sin\\theta\\right)$$\n\nso the vertical component is\n\n$$v_y = \\omega R\\sin\\theta = \\frac23\\sqrt\\pi\\cdot\\frac{\\sqrt3}{2} = \\frac{\\sqrt{3\\pi}}{3}, \\qquad v_y^2 = \\frac49\\pi\\cdot\\frac34 = \\frac{\\pi}{3}$$\n\n**The rise after release.**\n\n$$\\Delta h = \\frac{v_y^2}{2g} = \\frac{\\pi/3}{20} = \\frac{\\pi}{60}$$\n\n**Match the given form.**\n\n$$\\frac12 + \\frac{x}{10} = \\frac12 + \\frac{\\pi}{60} \\quad\\Longrightarrow\\quad x = \\frac{\\pi}{6} \\approx \\boxed{0.52}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q24",
@@ -1204,9 +1206,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "two-equal-opposite-forces-make-a-couple",
    "format": "numerical",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -1218,18 +1220,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A solid sphere of mass $1$ kg and radius $1$ m rolls without slipping on a fixed inclined plane with an angle of inclination $\\theta = 30^\\circ$ from the horizontal. Two forces of magnitude $1$ N each, parallel to the incline, act on the sphere, both at distance $r = 0.5$ m from the center of the sphere, as shown in the figure. The acceleration of the sphere down the plane is ______ m s$^{-2}$. (Take $g = 10$ m s$^{-2}$.)",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 2.86,
+    "text": "2.86",
+    "tolerance": 0.03
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "answer_source": "derived",
+   "solution": "**The two applied forces form a couple.**\n\nThey are equal, opposite and parallel to the incline, so they add nothing to the net force. Their lines of action are separated by $2r = 1$ m (each passes a distance $r$ from the centre, on opposite sides), so together they exert a torque\n\n$$\\tau_{\\text{couple}} = F\\cdot 2r = 1\\times1 = 1\\ \\text{N m}$$\n\nand, with the down-plane force acting on the side *nearer* the incline, it opposes the rolling-down rotation.\n\n**Write the two equations.** Taking down-plane as positive and $f$ for friction (up the plane):\n\n$$Ma = Mg\\sin\\theta - f$$\n\n$$fR - \\tau_{\\text{couple}} = I_{\\text{cm}}\\alpha = \\frac25MR^2\\cdot\\frac{a}{R}$$\n\n**Eliminate $f$.**\n\n$$a\\left(M + \\frac25 M\\right) = Mg\\sin\\theta - \\frac{\\tau_{\\text{couple}}}{R}$$\n\n$$1.4\\,a = (1)(10)(0.5) - \\frac{1}{1} = 5 - 1 = 4$$\n\n$$a = \\frac{4}{1.4} = \\frac{20}{7} \\approx \\boxed{2.86\\ \\text{m s}^{-2}}$$\n\nWithout the couple the answer would be $\\dfrac{5}{1.4} = 3.57$ m s$^{-2}$ — the whole question is the one extra term.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A solid sphere on a 30 degree incline with two equal forces parallel to the incline, applied at distance r on opposite sides of the centre\"><path d=\"M 60 270 L 380 270 L 60 85 Z\"/><circle cx=\"216.4\" cy=\"124.6\" r=\"44\" fill=\"currentColor\" fill-opacity=\"0.07\"/><path d=\"M 216.4 124.6 L 227.4 105.6\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><text x=\"212.5\" y=\"118.1\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">r</text><path d=\"M 288.0 140.6 L 232.6 108.6\"/><path d=\"M 239.6 109.4 L 232.6 108.6 L 236.8 114.2\"/><text x=\"305.0\" y=\"144.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">1 N</text><path d=\"M 216.4 124.6 L 205.4 143.7\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><text x=\"200.4\" y=\"139.1\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">r</text><path d=\"M 144.8 108.6 L 200.2 140.7\"/><path d=\"M 193.3 139.8 L 200.2 140.7 L 196.0 135.1\"/><text x=\"124.2\" y=\"103.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">1 N</text><circle cx=\"216.4\" cy=\"124.6\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 310 270 A 70 70 0 0 0 319.4 235.0\" stroke-width=\"1\"/><text x=\"294.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q25",

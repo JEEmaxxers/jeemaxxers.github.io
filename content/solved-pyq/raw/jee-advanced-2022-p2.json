@@ -1003,9 +1003,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "central-force-keeps-l-z-constant",
    "format": "numerical",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -1017,7 +1017,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A particle of mass $1$ kg is subjected to a force which depends on the position as $\\vec F = -k\\left(x\\hat\\imath + y\\hat\\jmath\\right)$ kg m s$^{-2}$ with $k = 1$ kg s$^{-2}$. At time $t = 0$, the particle's position $\\vec r = \\left(\\dfrac{1}{\\sqrt2}\\hat\\imath + \\sqrt2\\,\\hat\\jmath\\right)$ m and its velocity $\\vec v = \\left(-\\sqrt2\\,\\hat\\imath + \\sqrt2\\,\\hat\\jmath + \\dfrac{2}{\\pi}\\hat k\\right)$ m s$^{-1}$. Let $v_x$ and $v_y$ denote the $x$ and the $y$ components of the particle's velocity, respectively. **Ignore gravity.** When $z = 0.5$ m, the value of $\\left(x v_y - y v_x\\right)$ is ______ m$^2$ s$^{-1}$.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1026,10 +1026,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The quantity asked for is an angular momentum.** With $m = 1$ kg,\n\n$$L_z = m\\left(xv_y - yv_x\\right) = xv_y - yv_x$$\n\n**Its rate of change is the torque about the $z$-axis:**\n\n$$\\tau_z = xF_y - yF_x = x(-ky) - y(-kx) = 0$$\n\nSo $xv_y - yv_x$ is **constant for all time** — the force always points straight at the $z$-axis, and such a force has no moment about it.\n\n**Evaluate at $t = 0$.**\n\n$$x = \\frac{1}{\\sqrt2},\\quad y = \\sqrt2,\\quad v_x = -\\sqrt2,\\quad v_y = \\sqrt2$$\n\n$$xv_y - yv_x = \\frac{1}{\\sqrt2}\\cdot\\sqrt2 - \\sqrt2\\cdot\\left(-\\sqrt2\\right) = 1 + 2 = \\boxed{3}$$\n\nThe condition $z = 0.5$ m only says *when* to look: with no force along $z$, the particle drifts at $v_z = \\tfrac{2}{\\pi}$ and reaches $z = 0.5$ m at $t = \\tfrac{\\pi}{4}$ s. The answer would be the same at any other moment.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q20",
@@ -1694,9 +1694,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "rolling-around-another-disk",
    "format": "single",
    "marking_section": "phy-s3",
    "marking_scheme": {
@@ -1708,19 +1708,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "A flat surface of a thin uniform disk $A$ of radius $R$ is glued to a horizontal table. Another thin uniform disk $B$ of mass $M$ and with the same radius $R$ rolls without slipping on the circumference of $A$, as shown in the figure. A flat surface of $B$ also lies on the plane of the table. The center of mass of $B$ has fixed angular speed $\\omega$ about the vertical axis passing through the center of $A$. The angular momentum of $B$ is $nM\\omega R^2$ with respect to the center of $A$. Which of the following is the value of $n$?",
+   "options": [
+    "$2$",
+    "$5$",
+    "$\\dfrac72$",
+    "$\\dfrac92$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$5$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The geometry of the rolling.** The centre of $B$ stays a distance $2R$ from the centre of $A$ and goes round it at $\\omega$, so\n\n$$v_{\\text{cm}} = 2R\\omega$$\n\nRolling without slipping on the fixed rim means the contact point of $B$ is instantaneously at rest, so its spin about its own centre satisfies\n\n$$\\omega_{\\text{spin}}R = v_{\\text{cm}} = 2R\\omega \\quad\\Longrightarrow\\quad \\omega_{\\text{spin}} = 2\\omega$$\n\nin the same sense as the orbital motion.\n\n**Angular momentum about the centre of $A$** is orbital plus spin:\n\n$$L = M\\left(2R\\right)^2\\omega + \\frac{MR^2}{2}\\left(2\\omega\\right) = 4MR^2\\omega + MR^2\\omega = 5M\\omega R^2$$\n\n$$n = 5$$\n\n**(B).**\n\nDropping the spin term gives $n = 4$, and dropping the orbital term gives $n = 1$ — neither is on the list, which is a hint that both are wanted.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Disk B of radius R rolling without slipping on the circumference of a fixed disk A of the same radius\"><circle cx=\"150\" cy=\"215\" r=\"78\" fill=\"currentColor\" fill-opacity=\"0.12\"/><circle cx=\"239.5\" cy=\"87.2\" r=\"78\" fill=\"none\"/><text x=\"124.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">A</text><text x=\"245.5\" y=\"145.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">B</text><path d=\"M 205.5 -0.8 A 44 44 0 0 1 279.5 3.2\" stroke-width=\"1.4\"/><path d=\"M 213.5 -4.8 L 199.5 3.2\"/><path d=\"M 203.1 -1.6 L 199.5 3.2 L 205.4 2.5\"/><text x=\"243.5\" y=\"-8.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">ω</text><circle cx=\"150.0\" cy=\"215.0\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p2-q34",

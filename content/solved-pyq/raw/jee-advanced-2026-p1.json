@@ -911,9 +911,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "rolling-around-another-disk",
    "format": "single",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -925,19 +925,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider a large disk of radius $R$ and two smaller disks, each of radius $r = R/50$, lying on its circumference, as shown in the figure. The smaller disks are initially in contact with each other, with an angular separation $\\Delta\\theta$ between their centers. They are made to roll without slipping in opposite directions, with constant angular velocities $\\omega$ and $2\\omega$ while the large disk is held stationary. The time $\\tau$ at which the smaller disks are again in contact is: [Use $\\sin(\\Delta\\theta) = \\Delta\\theta$ and ignore gravity.]",
+   "options": [
+    "$\\tau = 51\\times\\left(2\\pi - \\dfrac{4}{51}\\right)\\Big/\\omega$",
+    "$\\tau = 51\\times\\left(2\\pi - \\dfrac{2}{51}\\right)\\Big/3\\omega$",
+    "$\\tau = 51\\times\\left(2\\pi - \\dfrac{4}{51}\\right)\\Big/3\\omega$",
+    "$\\tau = 51\\times\\left(2\\pi - \\dfrac{2}{51}\\right)\\Big/\\omega$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\tau = 51\\times\\left(2\\pi - \\dfrac{4}{51}\\right)\\Big/3\\omega$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**How fast each centre goes round.** A small disk spinning at $\\omega$ rolls with centre speed $\\omega r$, on a circle of radius $R + r$, so its orbital rate is\n\n$$\\Omega = \\frac{\\omega r}{R+r} = \\frac{\\omega (R/50)}{51R/50} = \\frac{\\omega}{51}$$\n\nand the other, spinning at $2\\omega$, has $\\Omega' = \\dfrac{2\\omega}{51}$ the other way. They separate at the **relative** rate\n\n$$\\Omega + \\Omega' = \\frac{3\\omega}{51}$$\n\n**The initial gap.** Touching disks have centres $2r$ apart, so with the small-angle rule\n\n$$(R+r)\\,\\Delta\\theta = 2r \\quad\\Longrightarrow\\quad \\Delta\\theta = \\frac{2r}{R+r} = \\frac{2}{51}$$\n\n**How far they must turn relative to each other.** They start $\\Delta\\theta$ apart, drift apart the long way round, and are in contact again when the separation measured the *other* way is $\\Delta\\theta$ once more. So the relative angle covered is\n\n$$\\left(2\\pi - \\Delta\\theta\\right) - \\Delta\\theta = 2\\pi - 2\\Delta\\theta = 2\\pi - \\frac{4}{51}$$\n\n**Divide.**\n\n$$\\tau = \\frac{2\\pi - \\dfrac{4}{51}}{\\dfrac{3\\omega}{51}} = 51\\times\\left(2\\pi - \\frac{4}{51}\\right)\\Big/3\\omega$$\n\n**(C).**\n\nThe trap is to stop at $2\\pi - \\Delta\\theta$, which brings the centres together rather than the rims — and that answer, with $\\tfrac{2}{51}$ in place of $\\tfrac{4}{51}$, is option (B).",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Two small disks of radius r touching each other on the circumference of a large disk of radius R, rolling in opposite directions\"><circle cx=\"170\" cy=\"185\" r=\"110\" fill=\"none\"/><circle cx=\"233.8\" cy=\"64.9\" r=\"26\" fill=\"none\"/><path d=\"M 170 185 L 233.8 64.9\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><text x=\"237.8\" y=\"69.9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">r</text><text x=\"229.8\" y=\"30.9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">ω</text><circle cx=\"264.5\" cy=\"87.2\" r=\"26\" fill=\"none\"/><path d=\"M 170 185 L 264.5 87.2\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><text x=\"268.5\" y=\"92.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">r</text><text x=\"282.5\" y=\"53.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2ω</text><path d=\"M 170.0 185.0 L 280.0 185.0\" stroke-dasharray=\"4 4\"/><path d=\"M 273.6 187.7 L 280.0 185.0 L 273.6 182.3\"/><text x=\"236.0\" y=\"177.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">R</text><path d=\"M 214.0 151.0 A 56 56 0 0 0 200.0 137.0\" stroke-width=\"1\"/><text x=\"222.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">Δθ</text><circle cx=\"170.0\" cy=\"185.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q18",
@@ -991,9 +996,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.rolling-motion",
+   "pattern_id": "rolling-over-an-edge-until-contact-is-lost",
    "format": "single",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -1005,19 +1010,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "A solid cylinder of radius $R$ rolls without slipping with a center of mass speed $v_0 = \\sqrt{\\dfrac{gR}{3}}$ on a horizontal surface with a vertical edge, as shown in the figure. Here, $g$ is the acceleration due to the gravity. At the moment when the cylinder loses contact with the surface due to rotation around the corner, the speed of its center of mass is:",
+   "options": [
+    "$0$",
+    "$\\sqrt{\\dfrac{5gR}{7}}$",
+    "$\\sqrt{\\dfrac{gR}{15}}$",
+    "$\\sqrt{\\dfrac{3gR}{7}}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$\\sqrt{\\dfrac{5gR}{7}}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Nothing is lost at the corner.** While rolling, the cylinder is already turning about its contact point; when that point becomes the edge, the motion continues smoothly — no impulsive blow, so **energy is conserved** with\n\n$$I_{\\text{edge}} = \\frac12MR^2 + MR^2 = \\frac32MR^2$$\n\n**Energy, with $\\theta$ measured from the top.** The centre falls by $R(1-\\cos\\theta)$:\n\n$$\\frac12\\cdot\\frac32Mv^2 = \\frac12\\cdot\\frac32Mv_0^2 + MgR\\left(1 - \\cos\\theta\\right)$$\n\n$$\\frac34v^2 = \\frac34v_0^2 + gR\\left(1-\\cos\\theta\\right)$$\n\n**Contact is lost when gravity can no longer hold it on the circle:**\n\n$$Mg\\cos\\theta = \\frac{Mv^2}{R} \\quad\\Longrightarrow\\quad v^2 = gR\\cos\\theta$$\n\n**Put them together** with $v_0^2 = \\dfrac{gR}{3}$:\n\n$$\\frac34 gR\\cos\\theta = \\frac{gR}{4} + gR - gR\\cos\\theta \\quad\\Longrightarrow\\quad \\frac74\\cos\\theta = \\frac54 \\quad\\Longrightarrow\\quad \\cos\\theta = \\frac57$$\n\n$$v = \\sqrt{gR\\cos\\theta} = \\sqrt{\\frac{5gR}{7}}$$\n\n**(B).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A solid cylinder rolling with speed v nought on a horizontal surface that ends in a vertical edge\"><path d=\"M 60 150 L 300 150 L 300 230 L 60 230 Z\" fill=\"currentColor\" fill-opacity=\"0.08\"/><circle cx=\"150\" cy=\"108\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.10\"/><path d=\"M 150.0 108.0 L 236.0 108.0\"/><path d=\"M 229.6 110.7 L 236.0 108.0 L 229.6 105.3\"/><text x=\"250.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">v</text><text x=\"258\" y=\"117\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\" font-style=\"italic\">0</text><circle cx=\"150.0\" cy=\"108.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q20",
@@ -1588,9 +1598,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.moment-of-inertia",
+   "pattern_id": "rods-at-an-angle-to-the-axis",
    "format": "single",
    "marking_section": "phy-s4",
    "marking_scheme": {
@@ -1602,19 +1612,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "**List-I** shows four planar structures made of uniform solid rods each of mass $m$ and length $l$. In the **List-II** the possible moment of inertia of these structures about an axis $OCO'$, which lies in the plane of the structures, are given.\n\nChoose the option that describes the correct match between the entries in **List-I** to those in **List-II**.\n\n**List-I**\n\n(P) Two rods $CA$ and $CB$ meeting at right angles at $C$, with the axis through $C$ at $45^\\circ$ to each rod.\n\n(Q) An equilateral triangle $ABC$, with the axis along the line through the apex $C$ making $60^\\circ$ with each of $CA$ and $CB$ (so $AB$ is parallel to the axis).\n\n(R) A square $ABCD$ with the axis along the diagonal $AC$.\n\n(S) Two rods $CA$ and $CB$ from $C$, each making $30^\\circ$ with the axis.\n\n**List-II**\n\n(1) $\\dfrac54 ml^2$ (2) $\\dfrac16 ml^2$ (3) $\\dfrac{1}{12}ml^2$ (4) $\\dfrac23 ml^2$ (5) $\\dfrac13 ml^2$",
+   "options": [
+    "P$\\to$5, Q$\\to$1, R$\\to$4, S$\\to$2",
+    "P$\\to$1, Q$\\to$3, R$\\to$4, S$\\to$2",
+    "P$\\to$5, Q$\\to$3, R$\\to$2, S$\\to$1",
+    "P$\\to$5, Q$\\to$4, R$\\to$2, S$\\to$1"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "P$\\to$5, Q$\\to$1, R$\\to$4, S$\\to$2"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The one formula needed.** For a rod of mass $m$, length $l$, with one end on the axis and making an angle $\\varphi$ with it,\n\n$$I = \\frac{ml^2}{3}\\sin^2\\varphi$$\n\nand a rod *parallel* to the axis at distance $d$ contributes $md^2$.\n\n**(P)** Both rods have an end at $C$ on the axis, each at $45^\\circ$:\n\n$$I = 2\\cdot\\frac{ml^2}{3}\\sin^245^\\circ = 2\\cdot\\frac{ml^2}{3}\\cdot\\frac12 = \\frac{ml^2}{3} \\quad\\Rightarrow\\quad \\textbf{(5)}$$\n\n**(Q)** The two slanted sides have an end on the axis at $60^\\circ$, and the base $AB$ is parallel to the axis at the triangle's height $d = \\dfrac{\\sqrt3}{2}l$:\n\n$$I = 2\\cdot\\frac{ml^2}{3}\\cdot\\frac34 + m\\left(\\frac{\\sqrt3}{2}l\\right)^2 = \\frac{ml^2}{2} + \\frac{3ml^2}{4} = \\frac54 ml^2 \\quad\\Rightarrow\\quad \\textbf{(1)}$$\n\n**(R)** The axis is the diagonal $AC$; each of the four sides has one end at $A$ or $C$ and makes $45^\\circ$ with it:\n\n$$I = 4\\cdot\\frac{ml^2}{3}\\cdot\\frac12 = \\frac23 ml^2 \\quad\\Rightarrow\\quad \\textbf{(4)}$$\n\n**(S)** Both rods start at $C$ on the axis at $30^\\circ$:\n\n$$I = 2\\cdot\\frac{ml^2}{3}\\cdot\\frac14 = \\frac{ml^2}{6} \\quad\\Rightarrow\\quad \\textbf{(2)}$$\n\nP$\\to$5, Q$\\to$1, R$\\to$4, S$\\to$2.\n\n**(A).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 640\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Four planar structures made of uniform rods, each with the axis O C O prime marked\"><text x=\"54.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(P)</text><path d=\"M 150 52 L 220 52\" stroke-width=\"3.4\"/><path d=\"M 150 52 L 150 122\" stroke-width=\"3.4\"/><path d=\"M 98 104 L 190 12\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"196.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"90.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"140.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"228.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><text x=\"152.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><path d=\"M 124 78 A 36 36 0 0 1 150 88\" stroke-width=\"1\"/><text x=\"128.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">45°</text><text x=\"54.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(Q)</text><path d=\"M 150 181 L 112.0 246.8 L 188.0 246.8 Z\" stroke-width=\"3.2\"/><path d=\"M 70 181 L 230 181\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"60.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"240.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"150.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"100.0\" y=\"252.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><text x=\"200.0\" y=\"252.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><text x=\"120.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">60°</text><text x=\"180.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">60°</text><text x=\"54.0\" y=\"370.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(R)</text><path d=\"M 150 314 L 206 370 L 150 426 L 94 370 Z\" stroke-width=\"3.2\"/><path d=\"M 150 288 L 150 452\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"164.0\" y=\"290.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"162.0\" y=\"460.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"160.0\" y=\"310.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"220.0\" y=\"374.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><text x=\"80.0\" y=\"374.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">D</text><text x=\"162.0\" y=\"428.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><text x=\"54.0\" y=\"545.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(S)</text><path d=\"M 150 503 L 110.0 572.3\" stroke-width=\"3.2\"/><text x=\"98.0\" y=\"582.3\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><path d=\"M 150 503 L 190.0 572.3\" stroke-width=\"3.2\"/><text x=\"202.0\" y=\"582.3\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><path d=\"M 150 477 L 150 593\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"164.0\" y=\"479.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"162.0\" y=\"605.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"160.0\" y=\"499.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"126.0\" y=\"535.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">30°</text><text x=\"174.0\" y=\"535.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">30°</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p1-q33",

@@ -1125,9 +1125,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "elastic-hit-on-a-pivoted-rod",
    "format": "single",
    "marking_section": "phy-s2",
    "marking_scheme": {
@@ -1139,19 +1139,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "A bar of mass $M = 1.00$ kg and length $L = 0.20$ m is lying on a horizontal frictionless surface. One end of the bar is pivoted at a point about which it is free to rotate. A small mass $m = 0.10$ kg is moving on the same horizontal surface with $5.00$ m s$^{-1}$ speed on a path perpendicular to the bar. It hits the bar at a distance $L/2$ from the pivoted end and returns back on the same path with speed $v$. After this elastic collision, the bar rotates with an angular velocity $\\omega$. Which of the following statement is correct?",
+   "options": [
+    "$\\omega = 6.98$ rad s$^{-1}$ and $v = 4.30$ m s$^{-1}$",
+    "$\\omega = 3.75$ rad s$^{-1}$ and $v = 4.30$ m s$^{-1}$",
+    "$\\omega = 3.75$ rad s$^{-1}$ and $v = 10.0$ m s$^{-1}$",
+    "$\\omega = 6.80$ rad s$^{-1}$ and $v = 4.10$ m s$^{-1}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$\\omega = 6.98$ rad s$^{-1}$ and $v = 4.30$ m s$^{-1}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Two conservation laws.** About the pivot, with $d = L/2 = 0.1$ m, $u = 5$ m s$^{-1}$ and $I = \\dfrac{ML^2}{3} = \\dfrac{0.04}{3}$ kg m$^2$:\n\n$$mud = -mvd + I\\omega \\qquad\\text{(angular momentum)}$$\n\n$$\\tfrac12mu^2 = \\tfrac12mv^2 + \\tfrac12I\\omega^2 \\qquad\\text{(elastic)}$$\n\n**Divide the second by the first** — this is what saves the algebra:\n\n$$\\frac{m\\left(u^2 - v^2\\right)}{md(u+v)} = \\frac{I\\omega^2}{I\\omega} \\quad\\Longrightarrow\\quad \\frac{u - v}{d} = \\omega$$\n\n$$\\omega = \\frac{5 - v}{0.1} = 10(5-v)$$\n\n**Substitute back into the angular-momentum equation.**\n\n$$md(u+v) = I\\omega \\quad\\Longrightarrow\\quad 0.01(5+v) = \\frac{0.04}{3}\\cdot 10(5-v)$$\n\n$$0.05 + 0.01v = 0.6667 - 0.1333v \\quad\\Longrightarrow\\quad 0.1433v = 0.6167$$\n\n$$v = 4.30\\ \\text{m s}^{-1}, \\qquad \\omega = 10(5 - 4.302) = 6.98\\ \\text{rad s}^{-1}$$\n\n**(A).**\n\nThe relation $\\omega = (u-v)/d$ is just the elastic-collision rule \"relative speed of separation equals relative speed of approach\", applied at the point of impact: the bar's surface there moves at $\\omega d$.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q22",

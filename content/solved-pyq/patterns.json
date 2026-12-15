@@ -4463,6 +4463,36 @@
    "id": "moment-of-inertia-from-torque-and-spin-up",
    "name": "Moment of inertia from a torque and a spin-up",
    "approach_note": "A constant torque gives constant angular acceleration, so $\\alpha = \\dfrac{\\omega_2-\\omega_1}{t}$ and $I = \\tau/\\alpha$. Convert rpm to rad s$^{-1}$ with the factor $2\\pi/60$ before anything else — the $\\pi$ usually cancels against a $\\pi$ in the given torque, which is a good sign the conversion was done right. Then match $I$ to the standard formula for the stated axis, being careful that a disc about a **diameter** is $\\tfrac14MR^2$, not $\\tfrac12MR^2$, and read whether the question wants the radius or the diameter."
+  },
+  {
+   "id": "central-force-keeps-l-z-constant",
+   "name": "A force along the position vector keeps angular momentum fixed",
+   "approach_note": "If $\\vec F = -k(x\\hat\\imath + y\\hat\\jmath)$ then $\\tau_z = xF_y - yF_x = 0$, so $xv_y - yv_x$ never changes. Evaluate it at $t = 0$ and stop - any later data in the question (a height reached, a time) is there to look relevant."
+  },
+  {
+   "id": "elastic-hit-on-a-pivoted-rod",
+   "name": "An elastic hit on a pivoted rod",
+   "approach_note": "Two conservation laws about the pivot: angular momentum $mud = -mvd + I\\omega$, and kinetic energy. Divide the energy equation by the momentum equation and the quadratic collapses to $\\omega$ linear in $v$ - much quicker than solving the pair head-on."
+  },
+  {
+   "id": "off-centre-impulse-spin-and-flight-time",
+   "name": "An off-centre impulse: spin and flight time together",
+   "approach_note": "One impulse settles both motions: $v = J/m$ gives the flight time $2v/g$, and $Jd = I\\omega$ gives the spin. The number of turns is then $\\dfrac{\\omega t}{2\\pi}$ - and the moment of inertia must be the one about the spin axis actually named (for a coin spinning about a diameter, $mR^2/4$)."
+  },
+  {
+   "id": "zero-total-angular-momentum-on-a-free-turntable",
+   "name": "A motor on a free turntable: total angular momentum stays zero",
+   "approach_note": "Nothing outside exerts a torque about the vertical axis, so the two angular momenta must cancel. Include the small body's *orbital* term $Md^2\\Omega$ alongside its spin $I_{\\text{cm}}\\omega$ - forgetting it is the usual slip - and be clear whether the stated $\\omega$ is measured in the lab or relative to the turntable."
+  },
+  {
+   "id": "impulse-that-makes-a-rod-swing-rigidly",
+   "name": "The impulse point that makes a rod swing rigidly",
+   "approach_note": "A string can only pull along itself, so if the rod is to move on a circle immediately - no radial velocity - the string's impulse must be zero, and the blow alone sets both $v_{\\text{cm}} = P/m$ and $\\omega = Px/I_{\\text{cm}}$. Rigid rotation about the far pivot then demands $v_{\\text{cm}} = \\omega d$, which fixes $x$."
+  },
+  {
+   "id": "collision-with-a-pivoted-disk",
+   "name": "A particle striking a pivoted disk",
+   "approach_note": "Angular momentum about the pivot is conserved through the collision (the pivot's impulsive reaction has no moment about itself), so take $L_z = x p_y - y p_x$ for the particle before and after and give the difference to the disk, whose $I$ comes from the parallel-axis theorem. Energy is *not* conserved - the loss is what is left over."
   }
  ],
  "phy.rotation.moment-of-inertia": [
@@ -4480,6 +4510,11 @@
    "id": "parallel-axis-over-a-group-of-bodies",
    "name": "Parallel axis applied body by body",
    "approach_note": "Moments of inertia about a *common* axis simply add, so handle each body separately and sum. For every body ask one question: how far is **its own centre of mass** from the axis? A body whose centre lies on the axis contributes only its own $I_{\\text{cm}}$ with no $md^2$ term at all, and spotting those first halves the work. Group the identical cases together — in a symmetric arrangement there are usually only two distinct distances."
+  },
+  {
+   "id": "rods-at-an-angle-to-the-axis",
+   "name": "Rods set at an angle to the axis",
+   "approach_note": "For a rod making an angle $\\varphi$ with an axis through one end, only the perpendicular part counts: $I = \\dfrac{ml^2}{3}\\sin^2\\varphi$ (and $\\dfrac{ml^2}{12}\\sin^2\\varphi$ about its centre). A rod *parallel* to the axis at distance $d$ contributes simply $md^2$. Those three lines settle every frame of this kind."
   }
  ],
  "phy.rotation.rolling-motion": [
@@ -4502,6 +4537,31 @@
    "id": "kinetic-energy-of-a-rolling-body",
    "name": "Kinetic energy of a rolling body",
    "approach_note": "Rolling without slipping means $v = \\omega R$, so the total kinetic energy is\n\n$$K = \\tfrac12Mv^2\\left(1 + \\frac{I_{\\text{cm}}}{MR^2}\\right),$$\n\nwhich is $\\tfrac34Mv^2$ for a disc or cylinder, $\\tfrac{7}{10}Mv^2$ for a solid sphere and $Mv^2$ for a ring. The work needed to stop the body is this whole amount, rotational part included — taking only $\\tfrac12Mv^2$ is the standard slip. Note that neither the radius nor the floor's friction appears in the answer."
+  },
+  {
+   "id": "point-on-a-rolling-rim-then-projectile",
+   "name": "A point on a rolling rim, released as a projectile",
+   "approach_note": "The velocity of a rim point is $\\vec v_{\\text{cm}} + \\vec\\omega\\times\\vec r$, which for rolling gives speed $2v\\sin(\\theta/2)$ at rim angle $\\theta$ from the contact point - and, more usefully here, the components separately. Take the vertical component for the projectile, and remember that the launch height is the rim point's own height, $R(1-\\cos\\theta)$, not $R$."
+  },
+  {
+   "id": "two-equal-opposite-forces-make-a-couple",
+   "name": "Two equal and opposite forces: a couple, not a push",
+   "approach_note": "Equal and opposite forces contribute nothing to $\\sum F$ but a torque $Fd$ about every point, where $d$ is the perpendicular distance between their lines of action. So they change the rolling equations only through the torque equation - and whether they help or hinder is settled by which of the two acts farther from the surface."
+  },
+  {
+   "id": "rolling-around-another-disk",
+   "name": "One disk rolling on the rim of another",
+   "approach_note": "The centre travels on a circle of radius $R + r$, and rolling fixes the spin: $v_{\\text{cm}} = \\omega_{\\text{spin}} r$, so the orbital rate is $\\Omega = \\dfrac{\\omega_{\\text{spin}} r}{R+r}$. Angular momentum about the fixed centre is then orbital plus spin, $M(R+r)^2\\Omega + I_{\\text{cm}}\\omega_{\\text{spin}}$ - two terms, never one."
+  },
+  {
+   "id": "impulse-height-that-starts-rolling",
+   "name": "The height of a blow that starts pure rolling",
+   "approach_note": "A horizontal impulse $J$ at height $h$ above the centre gives $v = J/M$ and $\\omega = Jh/I_{\\text{cm}}$ at once. Pure rolling needs $v = \\omega b$, which fixes $h = \\dfrac{I_{\\text{cm}}}{Mb}$ - the radius of gyration squared over the radius, and nothing to do with how hard the blow is."
+  },
+  {
+   "id": "rolling-over-an-edge-until-contact-is-lost",
+   "name": "Rolling over an edge, until contact is lost",
+   "approach_note": "At the corner the body simply keeps rotating about its contact point, now the edge - there is no impulsive change, so energy is conserved with $I_{\\text{edge}}$. Contact is lost when gravity alone can no longer supply the centripetal force: $mg\\cos\\theta = \\dfrac{mv^2}{R}$. Two equations, one unknown angle."
   }
  ],
  "phy.semiconductors.diode-circuits": [

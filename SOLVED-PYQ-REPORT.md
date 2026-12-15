@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **110** |
+| **Published** | **124** |
 | Held (not published) | 0 |
-| Not yet transcribed | 400 |
+| Not yet transcribed | 386 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -83,6 +83,7 @@ key, and the marking scheme of its own section (section 8).
 | Physics — Electrostatics | 15 | 15 | 0 | 4 | 15 |
 | Mathematics — Limits, Continuity & Differentiability | 14 | 14 | 0 | 2 | 16 |
 | Mathematics — Probability | 14 | 14 | 0 | 5 | 12 |
+| Physics — Rotational Motion | 14 | 14 | 0 | 3 | 12 |
 
 The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
 is now published: its crop was blank because of the pipeline's `deblue` step,
@@ -252,12 +253,41 @@ duel depends only on wins against losses with the symmetry
 $P(	ext{more wins}) = P(	ext{more losses})$ doing half the work, and the
 bookshelf mean is one small table rather than a hypergeometric identity.
 
+**Rotational motion — all 14 published, every official answer matched**
+
+Twelve are officially keyed and the derivation agrees with all twelve; the two
+2026 Paper 2 paragraph questions have no key entry and are published as
+**Derived — verify**.
+
+The key read-back earned its place again on 2026 Paper 1 Q1. Two small disks
+roll in opposite directions around a large one, and our first answer stopped at
+a relative rotation of $2\pi - \Delta	heta$ — the angle that brings the two
+*centres* together. The key is the option with $2\pi - 2\Delta	heta$: the
+disks are in contact when their centres are $\Delta	heta$ apart again, not
+coincident, so the gap has to be closed twice over. The wrong reading is itself
+one of the four options, which is how the question is built; the published
+solution names the trap.
+
+Nine figures in this chapter are drawn from computed coordinates — the sphere
+with its couple on the incline, the disk rolling on the rim of another, the
+annular disk struck at height $h$, the motor-driven pair of discs, the rod on
+its string in top view, the two small disks on the large one, the cylinder at
+the edge, the four rod frames of the matching question, and the pivoted disk
+struck by a particle. None is traced from a paper.
+
+The chapter's recurring move is refusing to treat an impulse as doing one job.
+The same blow fixes $v_{	ext{cm}} = J/m$ and $\omega = Jd/I_{	ext{cm}}$ at
+once, and every numerical answer in the set — the height that starts pure
+rolling, the point on the rod that lets the string stay taut, the number of
+turns a tossed coin makes — comes from setting those two against a third
+condition. Twelve patterns were new; two were used twice.
+
 ### Combined
 
-1115 published, 15 held, 400 still to transcribe, of 1530 questions across the
+1129 published, 15 held, 386 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 731 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 735 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.

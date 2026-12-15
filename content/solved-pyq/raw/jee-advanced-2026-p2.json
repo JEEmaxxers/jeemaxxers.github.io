@@ -1767,9 +1767,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "collision-with-a-pivoted-disk",
    "format": "numerical",
    "marking_section": "phy-s4",
    "marking_scheme": {
@@ -1781,18 +1781,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A uniform circular disk of radius $0.2$ m and mass $1$ kg is pivoted at its top point $C$ such that it can rotate freely around $C$ in the $XY$ plane, as shown in the figure. Initially, when the disk is at rest, a particle of mass $20$ g, travelling along negative $x$ direction in the $XY$ plane with speed $100$ m s$^{-1}$, hits the circumference of the disk at a point $P$. After collision the particle moves along negative $y$ direction at a speed of $90$ m s$^{-1}$. [Given: the acceleration due to gravity $g = -10\\,\\hat\\jmath$ m s$^{-2}$]\n\nAfter the collision the disk starts to rotate around point $C$ in the $XY$ plane. The maximum change in the height (in m) of its center $O$ is:",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 0.15,
+    "text": "0.15",
+    "tolerance": 0.01
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "answer_source": "derived",
+   "solution": "**Set up coordinates at the pivot.** Put $C$ at the origin, so the centre $O$ is at $(0, -R)$ with $R = 0.2$ m, and $P$ — at $45^\\circ$ from the downward vertical through $O$ — is at\n\n$$\\vec r_P = \\left(\\frac{R}{\\sqrt2},\\ -R - \\frac{R}{\\sqrt2}\\right) = (0.1414,\\ -0.3414)\\ \\text{m}$$\n\n**Angular momentum about $C$ is conserved through the collision:** the pivot's impulsive reaction acts at $C$ and so has no moment about $C$.\n\n$$L_z = m\\left(xv_y - yv_x\\right)$$\n\n$$L_{\\text{before}} = 0.02\\left[0 - (-0.3414)(-100)\\right] = -0.6828\\ \\text{kg m}^2\\text{s}^{-1}$$\n\n$$L_{\\text{after, particle}} = 0.02\\left[(0.1414)(-90) - 0\\right] = -0.2546\\ \\text{kg m}^2\\text{s}^{-1}$$\n\nSo the disk takes\n\n$$L_{\\text{disk}} = -0.6828 + 0.2546 = -0.4283\\ \\text{kg m}^2\\text{s}^{-1}$$\n\n**The disk's moment of inertia about $C$** (parallel axis, pivot on the rim):\n\n$$I_C = \\frac12MR^2 + MR^2 = \\frac32(1)(0.04) = 0.06\\ \\text{kg m}^2$$\n\n$$\\omega = \\frac{0.4283}{0.06} = 7.138\\ \\text{rad s}^{-1}, \\qquad K_{\\text{disk}} = \\frac12 I_C\\omega^2 = 1.529\\ \\text{J}$$\n\n**Now let it swing.** The centre $O$ hangs a distance $R$ below the pivot, so as the disk turns through $\\varphi$ the centre rises by $R(1-\\cos\\varphi)$. It stops when all the kinetic energy has become potential energy:\n\n$$Mg\\,\\Delta h = K_{\\text{disk}} \\quad\\Longrightarrow\\quad \\Delta h = \\frac{1.529}{(1)(10)} = 0.153\\ \\text{m}$$\n\n(The disk does not go over the top: that would need $Mg\\cdot2R = 4$ J, well above $1.53$ J. The turning angle is $\\cos\\varphi = 1 - 0.153/0.2 = 0.236$, about $76^\\circ$.)\n\n$$\\Delta h \\approx \\boxed{0.15\\ \\text{m}}$$",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A uniform disk pivoted at its top point C, struck at a point P on its rim by a particle moving along the negative x direction\"><circle cx=\"170\" cy=\"170\" r=\"100\" fill=\"currentColor\" fill-opacity=\"0.10\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"170.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">C</text><circle cx=\"170.0\" cy=\"170.0\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"156.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">O</text><path d=\"M 170 70 L 170 270\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M 170 170 L 240.7 240.7\" stroke-width=\"1\"/><path d=\"M 170 206 A 36 36 0 0 0 195.5 195.5\" stroke-width=\"1\"/><text x=\"186.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">45°</text><text x=\"244.7\" y=\"232.7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">P</text><path d=\"M 314.7 240.7 L 250.7 240.7\"/><path d=\"M 257.2 238.0 L 250.7 240.7 L 257.2 243.4\"/><circle cx=\"314.7\" cy=\"240.7\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"324.7\" y=\"245.7\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">m</text><path d=\"M 44.0 300.0 L 44.0 250.0\"/><path d=\"M 46.7 256.4 L 44.0 250.0 L 41.3 256.4\"/><text x=\"36.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">y</text><path d=\"M 44.0 300.0 L 94.0 300.0\"/><path d=\"M 87.6 302.7 L 94.0 300.0 L 87.6 297.3\"/><text x=\"100.0\" y=\"306.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">x</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q36",
@@ -1806,9 +1808,9 @@
    "unit": "General & Mechanics",
    "chapter": "phy.rotation",
    "chapter_name": "Rotational Motion",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.rotation.kinematics-torque-and-angular-momentum",
+   "pattern_id": "collision-with-a-pivoted-disk",
    "format": "numerical",
    "marking_section": "phy-s4",
    "marking_scheme": {
@@ -1820,18 +1822,20 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A uniform circular disk of radius $0.2$ m and mass $1$ kg is pivoted at its top point $C$ such that it can rotate freely around $C$ in the $XY$ plane, as shown in the figure. Initially, when the disk is at rest, a particle of mass $20$ g, travelling along negative $x$ direction in the $XY$ plane with speed $100$ m s$^{-1}$, hits the circumference of the disk at a point $P$. After collision the particle moves along negative $y$ direction at a speed of $90$ m s$^{-1}$. [Given: the acceleration due to gravity $g = -10\\,\\hat\\jmath$ m s$^{-2}$]\n\nAmount of energy loss (in J) in the collision is:",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 17.47,
+    "text": "17.47",
+    "tolerance": 0.1
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "answer_source": "derived",
+   "solution": "**Set up coordinates at the pivot.** Put $C$ at the origin, so the centre $O$ is at $(0, -R)$ with $R = 0.2$ m, and $P$ — at $45^\\circ$ from the downward vertical through $O$ — is at\n\n$$\\vec r_P = \\left(\\frac{R}{\\sqrt2},\\ -R - \\frac{R}{\\sqrt2}\\right) = (0.1414,\\ -0.3414)\\ \\text{m}$$\n\n**Angular momentum about $C$ is conserved through the collision:** the pivot's impulsive reaction acts at $C$ and so has no moment about $C$.\n\n$$L_z = m\\left(xv_y - yv_x\\right)$$\n\n$$L_{\\text{before}} = 0.02\\left[0 - (-0.3414)(-100)\\right] = -0.6828\\ \\text{kg m}^2\\text{s}^{-1}$$\n\n$$L_{\\text{after, particle}} = 0.02\\left[(0.1414)(-90) - 0\\right] = -0.2546\\ \\text{kg m}^2\\text{s}^{-1}$$\n\nSo the disk takes\n\n$$L_{\\text{disk}} = -0.6828 + 0.2546 = -0.4283\\ \\text{kg m}^2\\text{s}^{-1}$$\n\n**The disk's moment of inertia about $C$** (parallel axis, pivot on the rim):\n\n$$I_C = \\frac12MR^2 + MR^2 = \\frac32(1)(0.04) = 0.06\\ \\text{kg m}^2$$\n\n$$\\omega = \\frac{0.4283}{0.06} = 7.138\\ \\text{rad s}^{-1}, \\qquad K_{\\text{disk}} = \\frac12 I_C\\omega^2 = 1.529\\ \\text{J}$$\n\n**Compare the kinetic energies.**\n\n$$K_{\\text{before}} = \\frac12(0.02)(100)^2 = 100\\ \\text{J}$$\n\n$$K_{\\text{after}} = \\underbrace{\\frac12(0.02)(90)^2}_{81\\ \\text{J, particle}} + \\underbrace{1.529}_{\\text{disk}} = 82.53\\ \\text{J}$$\n\n$$\\Delta K = 100 - 82.53 = \\boxed{17.47\\ \\text{J}}$$\n\nAlmost all of the loss is in the particle itself — it drops from $100$ to $90$ m s$^{-1}$, which is $19$ J — while the disk carries away only about $1.5$ J. The collision is nowhere near elastic.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A uniform disk pivoted at its top point C, struck at a point P on its rim by a particle moving along the negative x direction\"><circle cx=\"170\" cy=\"170\" r=\"100\" fill=\"currentColor\" fill-opacity=\"0.10\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"170.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">C</text><circle cx=\"170.0\" cy=\"170.0\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"156.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">O</text><path d=\"M 170 70 L 170 270\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M 170 170 L 240.7 240.7\" stroke-width=\"1\"/><path d=\"M 170 206 A 36 36 0 0 0 195.5 195.5\" stroke-width=\"1\"/><text x=\"186.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">45°</text><text x=\"244.7\" y=\"232.7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">P</text><path d=\"M 314.7 240.7 L 250.7 240.7\"/><path d=\"M 257.2 238.0 L 250.7 240.7 L 257.2 243.4\"/><circle cx=\"314.7\" cy=\"240.7\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"324.7\" y=\"245.7\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">m</text><path d=\"M 44.0 300.0 L 44.0 250.0\"/><path d=\"M 46.7 256.4 L 44.0 250.0 L 41.3 256.4\"/><text x=\"36.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">y</text><path d=\"M 44.0 300.0 L 94.0 300.0\"/><path d=\"M 87.6 302.7 L 94.0 300.0 L 87.6 297.3\"/><text x=\"100.0\" y=\"306.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">x</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q37",

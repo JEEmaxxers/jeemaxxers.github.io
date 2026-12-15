@@ -3,7 +3,7 @@
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 110,
+   "count": 124,
    "years": [
     2026,
     2025,
@@ -16,8 +16,106 @@
      "id": "phy",
      "name": "Physics",
      "slug": "physics",
-     "count": 15,
+     "count": 29,
      "units": [
+      {
+       "name": "General & Mechanics",
+       "chapters": [
+        {
+         "id": "phy.rotation",
+         "slug": "rotation",
+         "fullSlug": "phy-rotation",
+         "name": "Rotational Motion",
+         "count": 14,
+         "subtopics": [
+          {
+           "id": "phy.rotation.kinematics-torque-and-angular-momentum",
+           "slug": "kinematics-torque-and-angular-momentum",
+           "name": "Rotational kinematics, torque and angular momentum",
+           "count": 7,
+           "patterns": [
+            {
+             "id": "central-force-keeps-l-z-constant",
+             "name": "A force along the position vector keeps angular momentum fixed",
+             "count": 1
+            },
+            {
+             "id": "elastic-hit-on-a-pivoted-rod",
+             "name": "An elastic hit on a pivoted rod",
+             "count": 1
+            },
+            {
+             "id": "off-centre-impulse-spin-and-flight-time",
+             "name": "An off-centre impulse: spin and flight time together",
+             "count": 1
+            },
+            {
+             "id": "zero-total-angular-momentum-on-a-free-turntable",
+             "name": "A motor on a free turntable: total angular momentum stays zero",
+             "count": 1
+            },
+            {
+             "id": "impulse-that-makes-a-rod-swing-rigidly",
+             "name": "The impulse point that makes a rod swing rigidly",
+             "count": 1
+            },
+            {
+             "id": "collision-with-a-pivoted-disk",
+             "name": "A particle striking a pivoted disk",
+             "count": 2
+            }
+           ]
+          },
+          {
+           "id": "phy.rotation.rolling-motion",
+           "slug": "rolling-motion",
+           "name": "Rolling motion",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "point-on-a-rolling-rim-then-projectile",
+             "name": "A point on a rolling rim, released as a projectile",
+             "count": 1
+            },
+            {
+             "id": "two-equal-opposite-forces-make-a-couple",
+             "name": "Two equal and opposite forces: a couple, not a push",
+             "count": 1
+            },
+            {
+             "id": "rolling-around-another-disk",
+             "name": "One disk rolling on the rim of another",
+             "count": 2
+            },
+            {
+             "id": "impulse-height-that-starts-rolling",
+             "name": "The height of a blow that starts pure rolling",
+             "count": 1
+            },
+            {
+             "id": "rolling-over-an-edge-until-contact-is-lost",
+             "name": "Rolling over an edge, until contact is lost",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "phy.rotation.moment-of-inertia",
+           "slug": "moment-of-inertia",
+           "name": "Moment of inertia",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "rods-at-an-angle-to-the-axis",
+             "name": "Rods set at an angle to the axis",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
       {
        "name": "Electricity & Magnetism",
        "chapters": [
@@ -7730,10 +7828,10 @@
   }
  },
  "totals": {
-  "published": 1115,
+  "published": 1129,
   "held": 15,
-  "notTranscribed": 400,
+  "notTranscribed": 386,
   "subtopics": 274,
-  "patterns": 861
+  "patterns": 873
  }
 }

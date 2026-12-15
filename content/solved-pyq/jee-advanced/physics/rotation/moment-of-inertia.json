@@ -1,0 +1,76 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.rotation",
+ "chapterSlug": "rotation",
+ "chapterFullSlug": "phy-rotation",
+ "chapterName": "Rotational Motion",
+ "unit": "General & Mechanics",
+ "subtopic": "phy.rotation.moment-of-inertia",
+ "subtopicSlug": "moment-of-inertia",
+ "subtopicName": "Moment of inertia",
+ "patterns": [
+  {
+   "id": "rods-at-an-angle-to-the-axis",
+   "name": "Rods set at an angle to the axis",
+   "approach_note": "For a rod making an angle $\\varphi$ with an axis through one end, only the perpendicular part counts: $I = \\dfrac{ml^2}{3}\\sin^2\\varphi$ (and $\\dfrac{ml^2}{12}\\sin^2\\varphi$ about its centre). A rod *parallel* to the axis at distance $d$ contributes simply $md^2$. Those three lines settle every frame of this kind.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026
+ ],
+ "formats": [
+  "single"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q32",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 32,
+   "subject": "phy",
+   "unit": "General & Mechanics",
+   "chapter": "phy.rotation",
+   "chapter_name": "Rotational Motion",
+   "subtopic": "phy.rotation.moment-of-inertia",
+   "pattern_id": "rods-at-an-angle-to-the-axis",
+   "format": "single",
+   "marking_section": "phy-s4",
+   "marking_scheme": {
+    "section": "phy-s4",
+    "section_name": "Physics · Section 4",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "**List-I** shows four planar structures made of uniform solid rods each of mass $m$ and length $l$. In the **List-II** the possible moment of inertia of these structures about an axis $OCO'$, which lies in the plane of the structures, are given.\n\nChoose the option that describes the correct match between the entries in **List-I** to those in **List-II**.\n\n**List-I**\n\n(P) Two rods $CA$ and $CB$ meeting at right angles at $C$, with the axis through $C$ at $45^\\circ$ to each rod.\n\n(Q) An equilateral triangle $ABC$, with the axis along the line through the apex $C$ making $60^\\circ$ with each of $CA$ and $CB$ (so $AB$ is parallel to the axis).\n\n(R) A square $ABCD$ with the axis along the diagonal $AC$.\n\n(S) Two rods $CA$ and $CB$ from $C$, each making $30^\\circ$ with the axis.\n\n**List-II**\n\n(1) $\\dfrac54 ml^2$ (2) $\\dfrac16 ml^2$ (3) $\\dfrac{1}{12}ml^2$ (4) $\\dfrac23 ml^2$ (5) $\\dfrac13 ml^2$",
+   "options": [
+    "P$\\to$5, Q$\\to$1, R$\\to$4, S$\\to$2",
+    "P$\\to$1, Q$\\to$3, R$\\to$4, S$\\to$2",
+    "P$\\to$5, Q$\\to$3, R$\\to$2, S$\\to$1",
+    "P$\\to$5, Q$\\to$4, R$\\to$2, S$\\to$1"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "P$\\to$5, Q$\\to$1, R$\\to$4, S$\\to$2"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The one formula needed.** For a rod of mass $m$, length $l$, with one end on the axis and making an angle $\\varphi$ with it,\n\n$$I = \\frac{ml^2}{3}\\sin^2\\varphi$$\n\nand a rod *parallel* to the axis at distance $d$ contributes $md^2$.\n\n**(P)** Both rods have an end at $C$ on the axis, each at $45^\\circ$:\n\n$$I = 2\\cdot\\frac{ml^2}{3}\\sin^245^\\circ = 2\\cdot\\frac{ml^2}{3}\\cdot\\frac12 = \\frac{ml^2}{3} \\quad\\Rightarrow\\quad \\textbf{(5)}$$\n\n**(Q)** The two slanted sides have an end on the axis at $60^\\circ$, and the base $AB$ is parallel to the axis at the triangle's height $d = \\dfrac{\\sqrt3}{2}l$:\n\n$$I = 2\\cdot\\frac{ml^2}{3}\\cdot\\frac34 + m\\left(\\frac{\\sqrt3}{2}l\\right)^2 = \\frac{ml^2}{2} + \\frac{3ml^2}{4} = \\frac54 ml^2 \\quad\\Rightarrow\\quad \\textbf{(1)}$$\n\n**(R)** The axis is the diagonal $AC$; each of the four sides has one end at $A$ or $C$ and makes $45^\\circ$ with it:\n\n$$I = 4\\cdot\\frac{ml^2}{3}\\cdot\\frac12 = \\frac23 ml^2 \\quad\\Rightarrow\\quad \\textbf{(4)}$$\n\n**(S)** Both rods start at $C$ on the axis at $30^\\circ$:\n\n$$I = 2\\cdot\\frac{ml^2}{3}\\cdot\\frac14 = \\frac{ml^2}{6} \\quad\\Rightarrow\\quad \\textbf{(2)}$$\n\nP$\\to$5, Q$\\to$1, R$\\to$4, S$\\to$2.\n\n**(A).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 640\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Four planar structures made of uniform rods, each with the axis O C O prime marked\"><text x=\"54.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(P)</text><path d=\"M 150 52 L 220 52\" stroke-width=\"3.4\"/><path d=\"M 150 52 L 150 122\" stroke-width=\"3.4\"/><path d=\"M 98 104 L 190 12\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"196.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"90.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"140.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"228.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><text x=\"152.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><path d=\"M 124 78 A 36 36 0 0 1 150 88\" stroke-width=\"1\"/><text x=\"128.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">45°</text><text x=\"54.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(Q)</text><path d=\"M 150 181 L 112.0 246.8 L 188.0 246.8 Z\" stroke-width=\"3.2\"/><path d=\"M 70 181 L 230 181\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"60.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"240.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"150.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"100.0\" y=\"252.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><text x=\"200.0\" y=\"252.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><text x=\"120.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">60°</text><text x=\"180.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">60°</text><text x=\"54.0\" y=\"370.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(R)</text><path d=\"M 150 314 L 206 370 L 150 426 L 94 370 Z\" stroke-width=\"3.2\"/><path d=\"M 150 288 L 150 452\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"164.0\" y=\"290.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"162.0\" y=\"460.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"160.0\" y=\"310.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"220.0\" y=\"374.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><text x=\"80.0\" y=\"374.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">D</text><text x=\"162.0\" y=\"428.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><text x=\"54.0\" y=\"545.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(S)</text><path d=\"M 150 503 L 110.0 572.3\" stroke-width=\"3.2\"/><text x=\"98.0\" y=\"582.3\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">A</text><path d=\"M 150 503 L 190.0 572.3\" stroke-width=\"3.2\"/><text x=\"202.0\" y=\"582.3\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">B</text><path d=\"M 150 477 L 150 593\" stroke-dasharray=\"6 4\" stroke-width=\"1\"/><text x=\"164.0\" y=\"479.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O′</text><text x=\"162.0\" y=\"605.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">O</text><text x=\"160.0\" y=\"499.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" font-style=\"italic\">C</text><text x=\"126.0\" y=\"535.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">30°</text><text x=\"174.0\" y=\"535.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">30°</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
