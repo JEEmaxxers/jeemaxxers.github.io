@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **52** |
+| **Published** | **67** |
 | Held (not published) | 0 |
-| Not yet transcribed | 458 |
+| Not yet transcribed | 443 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -79,6 +79,7 @@ key, and the marking scheme of its own section (section 8).
 | Chemistry — Aldehydes, Ketones & Carboxylic Acids | 20 | 20 | 0 | 3 | 14 |
 | Mathematics — Definite Integration & Area Under Curves | 16 | 16 | 0 | 4 | 11 |
 | Chemistry — p-Block Elements (Groups 13–18) | 16 | 16 | 0 | 4 | 13 |
+| Mathematics — Conic Sections | 15 | 15 | 0 | 4 | 13 |
 
 The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
 is now published: its crop was blank because of the pipeline's `deblue` step,
@@ -134,12 +135,34 @@ four-option multi-correct that were about to be written off as unreadable are
 published instead. `jee-advanced-2022-p1-q44` was recovered the same way in the
 same session, which closes the carbonyls chapter at 20 of 20.
 
+**Conics — all 15 published, every official answer matched**
+
+Fifteen questions, fourteen of them officially keyed, and the derivation agrees
+with all fourteen; the fifteenth (2026 Paper 2 Q17) has no key entry and is
+published as **Derived — verify**. Four of the chapter's existing patterns took
+a question each without any new tagging, which is the first sign that the
+taxonomy is beginning to settle: the common tangent to two curves, the normal
+through a given point, eliminating a parameter from a family of lines, and one
+conic's data defining another.
+
+Nine patterns were new. The one that repeats, `chord-of-contact-then-work-in-the-triangle`,
+covers both questions that start from tangents drawn to a parabola from an
+outside point — one asking for feet of perpendiculars, the other for an
+orthocentre — and it is a fair summary of how the chapter is examined: the
+conic gets you two or three points, and the rest is ordinary coordinate
+geometry. The 2022 hyperbola question is the exception worth studying, since
+the reflection property and the cosine rule between them make the position of
+the point drop out entirely.
+
+The crops for 2022 Paper 1 Q13 and Q18 were blank, like the p-block pair, and
+were recovered the same way.
+
 ### Combined
 
-1057 published, 15 held, 458 still to transcribe, of 1530 questions across the
+1072 published, 15 held, 443 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 711 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 716 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.
@@ -475,7 +498,7 @@ as a drawing, and were retyped rather than redrawn:
 | | Count |
 | --- | ---: |
 | Subtopics in `subtopics.json` | 274 |
-| Patterns in `patterns.json` | 821 |
+| Patterns in `patterns.json` | 830 |
 
 The thirteen patterns added with the p-block chapter run from
 `stoichiometry-through-a-named-reaction` and `structural-feature-hidden-in-the-formula`

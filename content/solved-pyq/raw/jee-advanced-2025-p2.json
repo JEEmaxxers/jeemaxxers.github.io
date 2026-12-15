@@ -278,9 +278,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "eliminate-the-parameter",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -292,19 +292,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $S$ denote the locus of the point of intersection of the pair of lines\n\n$$4x - 3y = 12\\alpha,$$\n$$4\\alpha x + 3\\alpha y = 12,$$\n\nwhere $\\alpha$ varies over the set of non-zero real numbers. Let $T$ be the tangent to $S$ passing through the points $(p,0)$ and $(0,q)$, $q > 0$, and parallel to the line $4x - \\dfrac{3}{\\sqrt2}y = 0$.\n\nThen the value of $pq$ is",
+   "options": [
+    "$-6\\sqrt2$",
+    "$-3\\sqrt2$",
+    "$-9\\sqrt2$",
+    "$-12\\sqrt2$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$-6\\sqrt2$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Eliminate $\\alpha$.**\n\nThe second line divided by $\\alpha \\ne 0$ is $4x + 3y = \\dfrac{12}{\\alpha}$. So\n\n$$4x - 3y = 12\\alpha, \\qquad 4x + 3y = \\frac{12}{\\alpha}$$\n\nMultiplying the two kills $\\alpha$ outright:\n\n$$(4x-3y)(4x+3y) = 144 \\quad\\Longrightarrow\\quad 16x^2 - 9y^2 = 144 \\quad\\Longrightarrow\\quad \\frac{x^2}{9} - \\frac{y^2}{16} = 1$$\n\nA hyperbola with $a^2 = 9$, $b^2 = 16$.\n\n**The tangent with the given slope.**\n\nThe given line has slope $m = \\dfrac{4}{3/\\sqrt2} = \\dfrac{4\\sqrt2}{3}$, and a tangent of slope $m$ to this hyperbola is\n\n$$y = mx \\pm \\sqrt{a^2m^2 - b^2} = \\frac{4\\sqrt2}{3}x \\pm \\sqrt{9\\cdot\\frac{32}{9} - 16} = \\frac{4\\sqrt2}{3}x \\pm 4$$\n\n**Read off the intercepts.**\n\nThe $y$-intercept is $q = \\pm4$, and $q > 0$ picks the $+$ sign. Then\n\n$$q = 4, \\qquad p = -\\frac{4}{m} = -\\frac{4 \\cdot 3}{4\\sqrt2} = -\\frac{3}{\\sqrt2}$$\n\n$$pq = 4 \\cdot \\left(-\\frac{3}{\\sqrt2}\\right) = -\\frac{12}{\\sqrt2} = -6\\sqrt2$$\n\nSo **(A)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q05",
@@ -377,9 +382,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "locus-of-midpoints-fixed-by-an-area",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -407,8 +412,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $S$ denote the locus of the mid-points of those chords of the parabola $y^2 = x$, such that the area of the region enclosed between the parabola and the chord is $\\dfrac43$. Let $\\mathcal{R}$ denote the region lying in the first quadrant, enclosed by the parabola $y^2 = x$, the curve $S$, and the lines $x = 1$ and $x = 4$.\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "$(4,\\ \\sqrt3) \\in S$",
+    "$(5,\\ \\sqrt2) \\in S$",
+    "Area of $\\mathcal{R}$ is $\\dfrac{14}{3} - 2\\sqrt3$",
+    "Area of $\\mathcal{R}$ is $\\dfrac{14}{3} - \\sqrt3$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -419,10 +429,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Parametrise the chord.**\n\nOn $y^2 = x$ write the ends as $(t_1^2, t_1)$ and $(t_2^2, t_2)$. The chord is $x = (t_1+t_2)y - t_1t_2$, and integrating in $y$ (the parabola is a function of $y$ here, which is what makes this clean):\n\n$$\\text{Area} = \\int_{t_2}^{t_1}\\Bigl[(t_1+t_2)y - t_1t_2 - y^2\\Bigr]dy = \\frac{(t_1-t_2)^3}{6}$$\n\nThe condition $\\text{Area} = \\dfrac43$ gives $(t_1-t_2)^3 = 8$, so\n\n$$t_1 - t_2 = 2$$\n\n**The locus.**\n\nFor the midpoint $(h,k)$, write $s = t_1+t_2 = 2k$ and $d = t_1 - t_2 = 2$:\n\n$$h = \\frac{t_1^2+t_2^2}{2} = \\frac{s^2+d^2}{4} = \\frac{4k^2+4}{4} = k^2+1$$\n\n$$S: \\ x = y^2 + 1$$\n\nthe same parabola shifted one unit right.\n\n**(A)** $(4,\\sqrt3)$: $3 + 1 = 4$. **True.**\n\n**(B)** $(5,\\sqrt2)$: $2 + 1 = 3 \\ne 5$. **False.**\n\n**The area of $\\mathcal{R}$.**\n\nIn the first quadrant the two curves are $y = \\sqrt{x}$ and $y = \\sqrt{x-1}$, with $\\sqrt x$ on top. Between $x = 1$ and $x = 4$:\n\n$$\\text{Area} = \\int_1^4\\left(\\sqrt{x} - \\sqrt{x-1}\\right)dx = \\left[\\frac23 x^{3/2}\\right]_1^4 - \\left[\\frac23 (x-1)^{3/2}\\right]_1^4$$\n\n$$= \\frac23(8 - 1) - \\frac23\\left(3\\sqrt3\\right) = \\frac{14}{3} - 2\\sqrt3$$\n\n**(C) is true, (D) is false.** So **(A) and (C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q07",
@@ -436,9 +446,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "auxiliary-circle-and-the-eccentric-angle",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -466,8 +476,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $P(x_1,y_1)$ and $Q(x_2,y_2)$ be two distinct points on the ellipse\n\n$$\\frac{x^2}{9} + \\frac{y^2}{4} = 1$$\n\nsuch that $y_1 > 0$, and $y_2 > 0$. Let $C$ denote the circle $x^2 + y^2 = 9$, and $M$ be the point $(3,0)$.\n\nSuppose the line $x = x_1$ intersects $C$ at $R$, and the line $x = x_2$ intersects $C$ at $S$, such that the $y$-coordinates of $R$ and $S$ are positive. Let $\\angle ROM = \\dfrac{\\pi}{6}$ and $\\angle SOM = \\dfrac{\\pi}{3}$, where $O$ denotes the origin $(0,0)$. Let $|XY|$ denote the length of the line segment $XY$.\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "The equation of the line joining $P$ and $Q$ is $2x + 3y = 3(1+\\sqrt3)$",
+    "The equation of the line joining $P$ and $Q$ is $2x + y = 3(1+\\sqrt3)$",
+    "If $N_2 = (x_2, 0)$, then $3\\,|N_2Q| = 2\\,|N_2S|$",
+    "If $N_1 = (x_1, 0)$, then $9\\,|N_1P| = 4\\,|N_1R|$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -478,10 +493,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**$C$ is the auxiliary circle.**\n\n$x^2+y^2 = 9$ is the circle on the major axis, so $R$ and $S$ are the auxiliary-circle points of $P$ and $Q$, and the angles given at the centre are exactly the eccentric angles:\n\n$$R = 3(\\cos\\tfrac{\\pi}{6},\\ \\sin\\tfrac{\\pi}{6}) = \\left(\\frac{3\\sqrt3}{2},\\ \\frac32\\right), \\qquad S = 3(\\cos\\tfrac{\\pi}{3},\\ \\sin\\tfrac{\\pi}{3}) = \\left(\\frac32,\\ \\frac{3\\sqrt3}{2}\\right)$$\n\nThe ellipse point below each one has the same $x$ and $\\dfrac{b}{a} = \\dfrac23$ of the $y$:\n\n$$P = \\left(\\frac{3\\sqrt3}{2},\\ 1\\right), \\qquad Q = \\left(\\frac32,\\ \\sqrt3\\right)$$\n\n**(A) and (B): the line $PQ$.**\n\n$$m = \\frac{\\sqrt3 - 1}{\\frac32 - \\frac{3\\sqrt3}{2}} = \\frac{\\sqrt3-1}{\\frac32(1-\\sqrt3)} = -\\frac23$$\n\nThrough $Q$: $\\ y - \\sqrt3 = -\\tfrac23\\left(x - \\tfrac32\\right)$, i.e.\n\n$$2x + 3y = 3 + 3\\sqrt3 = 3(1+\\sqrt3)$$\n\n**(A) is true, (B) is false.**\n\n**(C) and (D): the $2:3$ ratio.**\n\n$N_1$ and $N_2$ are the feet on the $x$-axis, so these lengths are just the $y$-coordinates, and every ellipse point is $\\dfrac{b}{a} = \\dfrac23$ of the height of its circle point:\n\n$$3|N_2Q| = 3\\sqrt3, \\qquad 2|N_2S| = 2 \\cdot \\frac{3\\sqrt3}{2} = 3\\sqrt3 \\qquad \\textbf{(C) is true}$$\n\n$$9|N_1P| = 9(1) = 9, \\qquad 4|N_1R| = 4 \\cdot \\frac32 = 6 \\qquad \\textbf{(D) is false}$$\n\nIn fact (D) could never hold: $9|N_1P| = 9 \\cdot \\tfrac23 |N_1R| = 6|N_1R|$, whatever the angle. So **(A) and (C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q08",

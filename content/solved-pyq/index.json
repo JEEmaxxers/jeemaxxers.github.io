@@ -3,7 +3,7 @@
  "exams": {
   "jee-advanced": {
    "name": "JEE Advanced",
-   "count": 52,
+   "count": 67,
    "years": [
     2026,
     2025,
@@ -273,8 +273,119 @@
      "id": "mat",
      "name": "Mathematics",
      "slug": "mathematics",
-     "count": 16,
+     "count": 31,
      "units": [
+      {
+       "name": "Coordinate Geometry",
+       "chapters": [
+        {
+         "id": "mat.conics",
+         "slug": "conics",
+         "fullSlug": "mat-conics",
+         "name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+         "count": 15,
+         "subtopics": [
+          {
+           "id": "mat.conics.locus-and-linked-conics",
+           "slug": "locus-and-linked-conics",
+           "name": "Loci, and conics linked to each other",
+           "count": 6,
+           "patterns": [
+            {
+             "id": "eliminate-the-parameter",
+             "name": "Write the moving point's coordinates, then eliminate",
+             "count": 1
+            },
+            {
+             "id": "match-two-conics",
+             "name": "One conic's data defines the other",
+             "count": 1
+            },
+            {
+             "id": "common-tangent-to-two-curves",
+             "name": "Common tangent to two curves",
+             "count": 1
+            },
+            {
+             "id": "locus-of-midpoints-fixed-by-an-area",
+             "name": "A locus of midpoints, fixed by the area the chord cuts off",
+             "count": 1
+            },
+            {
+             "id": "four-small-conic-facts-in-one-match",
+             "name": "Four small facts, one from each conic",
+             "count": 1
+            },
+            {
+             "id": "angle-between-two-curves-at-their-intersection",
+             "name": "The angle between two curves where they meet",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.conics.parabola",
+           "slug": "parabola",
+           "name": "Parabola",
+           "count": 5,
+           "patterns": [
+            {
+             "id": "normal-through-a-given-point",
+             "name": "Normal through a given point",
+             "count": 1
+            },
+            {
+             "id": "chord-of-contact-then-work-in-the-triangle",
+             "name": "Chord of contact from an external point, then plain geometry",
+             "count": 2
+            },
+            {
+             "id": "normal-foot-on-the-axis-and-an-area-condition",
+             "name": "Where the normal meets the axis, and an area that fixes the constants",
+             "count": 1
+            },
+            {
+             "id": "perpendicular-tangents-and-the-focal-distance",
+             "name": "Perpendicular tangents, then a focal distance",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.conics.ellipse",
+           "slug": "ellipse",
+           "name": "Ellipse",
+           "count": 3,
+           "patterns": [
+            {
+             "id": "auxiliary-circle-and-the-eccentric-angle",
+             "name": "Let the eccentric angle carry both the ellipse and its auxiliary circle",
+             "count": 2
+            },
+            {
+             "id": "tangent-at-an-eccentric-angle-pinned-by-an-area",
+             "name": "An area that pins down the point of contact",
+             "count": 1
+            }
+           ]
+          },
+          {
+           "id": "mat.conics.hyperbola",
+           "slug": "hyperbola",
+           "name": "Hyperbola",
+           "count": 1,
+           "patterns": [
+            {
+             "id": "focal-triangle-and-the-reflection-property",
+             "name": "The focal triangle, and the tangent that bisects its angle",
+             "count": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
       {
        "name": "Calculus",
        "chapters": [
@@ -7291,10 +7402,10 @@
   }
  },
  "totals": {
-  "published": 1057,
+  "published": 1072,
   "held": 15,
-  "notTranscribed": 458,
+  "notTranscribed": 443,
   "subtopics": 274,
-  "patterns": 821
+  "patterns": 830
  }
 }

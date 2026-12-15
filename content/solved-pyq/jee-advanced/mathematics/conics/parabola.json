@@ -1,0 +1,309 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.parabola",
+ "subtopicSlug": "parabola",
+ "subtopicName": "Parabola",
+ "patterns": [
+  {
+   "id": "normal-through-a-given-point",
+   "name": "Normal through a given point",
+   "approach_note": "Work in the parameter. For $y^2 = 4ax$ the point is $(at^2, 2at)$ and the normal there is $y = -tx + 2at + at^3$; substituting the given point turns the geometry into a cubic in $t$. Test the small integers first — these cubics are built to have one obvious root, and the quadratic left behind usually has a negative discriminant, so the real $t$ is unique. Once $t$ is known, the tangent $ty = x + at^2$ and the directrix $x = -a$ are both one line each.",
+   "count": 1
+  },
+  {
+   "id": "chord-of-contact-then-work-in-the-triangle",
+   "name": "Chord of contact from an external point, then plain geometry",
+   "approach_note": "Write $T = 0$ for the external point — $yy_1 = 2a(x + x_1)$ — and intersect it with the parabola to get both points of contact. Everything after that is coordinate geometry on three known points: feet of perpendiculars, lengths, orthocentre.",
+   "count": 2
+  },
+  {
+   "id": "normal-foot-on-the-axis-and-an-area-condition",
+   "name": "Where the normal meets the axis, and an area that fixes the constants",
+   "approach_note": "In slope form the normal at $(am^2, -2am)$ meets the axis at $(2a + am^2, 0)$, so the base measured from the focus is $a(1+m^2)$ and the height is $2am$. The area is then one expression in $a$ and $m$, and an integrality condition does the rest.",
+   "count": 1
+  },
+  {
+   "id": "perpendicular-tangents-and-the-focal-distance",
+   "name": "Perpendicular tangents, then a focal distance",
+   "approach_note": "At $(x_0, y_0)$ on $y^2 = 4ax$ the tangent has slope $2a/y_0$, so perpendicularity fixes the second $y$ at once. Finish with the focal distance as the focal-directrix form gives it: $x + a$, never the distance formula.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2024,
+  2023,
+  2022
+ ],
+ "formats": [
+  "single",
+  "multi",
+  "numerical"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p2-q02",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "perpendicular-tangents-and-the-focal-distance",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $T$ be the tangent to the parabola $y^2 = 16x$ at the point $(64, 32)$. Let $L$ be the tangent to the same parabola at another point $(x_1,\\ y_1)$ on the parabola. If $L$ and $T$ are perpendicular to each other, then the distance between the point $(x_1,\\ y_1)$ and the focus of the parabola, is",
+   "options": [
+    "$\\dfrac{15}{4}$",
+    "$4$",
+    "$\\dfrac{17}{4}$",
+    "$5$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{17}{4}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The slope at a point of $y^2 = 4ax$.**\n\nHere $4a = 16$, so $a = 4$ and the focus is $(4,0)$. Differentiating, $2y\\,y' = 16$, so\n\n$$y' = \\frac{8}{y}$$\n\nAt $(64,32)$ that is $\\dfrac{8}{32} = \\dfrac14$.\n\n**Perpendicularity fixes the other point.**\n\nThe second tangent must have slope $-4$:\n\n$$\\frac{8}{y_1} = -4 \\quad\\Longrightarrow\\quad y_1 = -2 \\quad\\Longrightarrow\\quad x_1 = \\frac{y_1^2}{16} = \\frac14$$\n\n**The focal distance.**\n\nUse the focal-distance form rather than the distance formula — for $y^2 = 4ax$ it is $x + a$:\n\n$$\\text{distance} = x_1 + a = \\frac14 + 4 = \\frac{17}{4}$$\n\nSo **(C)**.\n\n(As a check, the two tangents meet on the directrix $x = -4$, as perpendicular tangents to a parabola always do.)",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q07",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "chord-of-contact-then-work-in-the-triangle",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $A_1, B_1, C_1$ be three points in the $xy$-plane. Suppose that the lines $A_1C_1$ and $B_1C_1$ are tangents to the curve $y^2 = 8x$ at $A_1$ and $B_1$, respectively. If $O = (0,0)$ and $C_1 = (-4,0)$, then which of the following statements is (are) TRUE?",
+   "options": [
+    "The length of the line segment $OA_1$ is $4\\sqrt3$",
+    "The length of the line segment $A_1B_1$ is 16",
+    "The orthocenter of the triangle $A_1B_1C_1$ is $(0,0)$",
+    "The orthocenter of the triangle $A_1B_1C_1$ is $(1,0)$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2
+    ],
+    "text": "(1), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The chord of contact.**\n\nFor $y^2 = 8x$ (so $a = 2$) the chord of contact from $C_1 = (-4,0)$ is $yy_1 = 4(x + x_1)$:\n\n$$0 = 4(x - 4) \\quad\\Longrightarrow\\quad x = 4$$\n\nThe points of contact are where $x = 4$ meets the parabola: $y^2 = 32$, so\n\n$$A_1 = (4,\\ 4\\sqrt2), \\qquad B_1 = (4,\\ -4\\sqrt2)$$\n\n**(A)** $OA_1 = \\sqrt{16 + 32} = \\sqrt{48} = 4\\sqrt3$. **True.**\n\n**(B)** $A_1B_1 = 8\\sqrt2 \\approx 11.3$, not 16. **False.**\n\n**The orthocentre.**\n\nThe figure is symmetric about the $x$-axis, so the orthocentre lies on it. Take the altitude from $A_1$, perpendicular to $B_1C_1$. The direction of $B_1C_1$ is $(-8,\\ 4\\sqrt2)$, slope $-\\dfrac{\\sqrt2}{2}$, so the altitude has slope $\\sqrt2$:\n\n$$y - 4\\sqrt2 = \\sqrt2\\,(x - 4)$$\n\nSetting $y = 0$ gives $x - 4 = -4$, so $x = 0$:\n\n$$\\text{orthocentre} = (0,0)$$\n\n**(C) is true, (D) is false.** So **(A) and (C)**.\n\nThe symmetry is what makes this quick: with $C_1$ on the axis of the parabola, the chord of contact is vertical and the whole figure is an isosceles triangle, so one altitude is the $x$-axis itself and only one more is needed.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q12",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 12,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "normal-through-a-given-point",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A normal with slope $\\dfrac{1}{\\sqrt6}$ is drawn from the point $(0,-\\alpha)$ to the parabola $x^2 = -4ay$, where $a > 0$. Let $L$ be the line passing through $(0,-\\alpha)$ and parallel to the directrix of the parabola. Suppose that $L$ intersects the parabola at two points $A$ and $B$. Let $r$ denote the length of the latus rectum and $s$ denote the square of the length of the line segment $AB$. If $r : s = 1 : 16$, then the value of $24a$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 12,
+    "text": "12"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The ratio gives $\\alpha$.**\n\n$x^2 = -4ay$ opens downwards, with directrix $y = a$ and latus rectum $r = 4a$. The line $L$ is parallel to the directrix through $(0,-\\alpha)$, so it is $y = -\\alpha$, and it meets the parabola where\n\n$$x^2 = 4a\\alpha \\quad\\Longrightarrow\\quad x = \\pm 2\\sqrt{a\\alpha}, \\qquad AB = 4\\sqrt{a\\alpha}, \\qquad s = 16a\\alpha$$\n\n$$\\frac{r}{s} = \\frac{4a}{16a\\alpha} = \\frac{1}{4\\alpha} = \\frac{1}{16} \\quad\\Longrightarrow\\quad \\alpha = 4$$\n\n**The normal gives $a$.**\n\nAt $(x_0, y_0)$ on the parabola, $2x_0 = -4a\\,y'$, so the tangent slope is $-\\dfrac{x_0}{2a}$ and the normal slope is $\\dfrac{2a}{x_0}$. Setting that equal to $\\dfrac{1}{\\sqrt6}$:\n\n$$x_0 = 2a\\sqrt6, \\qquad y_0 = -\\frac{x_0^2}{4a} = -\\frac{24a^2}{4a} = -6a$$\n\nThe normal passes through $(0,-4)$, so the slope between the two points must be the same:\n\n$$\\frac{-6a - (-4)}{2a\\sqrt6 - 0} = \\frac{1}{\\sqrt6} \\quad\\Longrightarrow\\quad -6a + 4 = 2a \\quad\\Longrightarrow\\quad a = \\frac12$$\n\n$$24a = \\mathbf{12}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p1-q07",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "normal-foot-on-the-axis-and-an-area-condition",
+   "format": "single",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $P$ be a point on the parabola $y^2 = 4ax$, where $a > 0$. The normal to the parabola at $P$ meets the $x$-axis at a point $Q$. The area of the triangle $PFQ$, where $F$ is the focus of the parabola, is 120. If the slope $m$ of the normal and $a$ are both positive integers, then the pair $(a,m)$ is",
+   "options": [
+    "$(2,3)$",
+    "$(1,3)$",
+    "$(2,4)$",
+    "$(3,4)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$(2,3)$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Write everything in slope form.**\n\nThe normal of slope $m$ to $y^2 = 4ax$ touches at\n\n$$P = (am^2,\\ -2am)$$\n\nand meets the axis at the standard point\n\n$$Q = (2a + am^2,\\ 0)$$\n\nThe focus is $F = (a, 0)$, so the triangle $PFQ$ has its base along the $x$-axis:\n\n$$FQ = |2a + am^2 - a| = a(1 + m^2), \\qquad \\text{height} = |y_P| = 2am$$\n\n**The area condition.**\n\n$$\\text{Area} = \\tfrac12 \\cdot a(1+m^2) \\cdot 2am = a^2 m (1 + m^2) = 120$$\n\nNow test the four pairs, which is quicker than factoring:\n\n| $(a,m)$ | $a^2m(1+m^2)$ |\n| --- | ---: |\n| $(2,3)$ | $4 \\cdot 3 \\cdot 10 = 120$ |\n| $(1,3)$ | $1 \\cdot 3 \\cdot 10 = 30$ |\n| $(2,4)$ | $4 \\cdot 4 \\cdot 17 = 272$ |\n| $(3,4)$ | $9 \\cdot 4 \\cdot 17 = 612$ |\n\nOnly $(2,3)$ gives 120, so the answer is **(A)**.\n\nThe sign of $m$ never matters here: $P$ is below the axis for $m>0$, above it for $m<0$, and the triangle is the mirror image either way.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q13",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "chord-of-contact-then-work-in-the-triangle",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the parabola $y^2 = 4x$. Let $S$ be the focus of the parabola. A pair of tangents drawn to the parabola from the point $P = (-2,\\ 1)$ meet the parabola at $P_1$ and $P_2$. Let $Q_1$ and $Q_2$ be points on the lines $SP_1$ and $SP_2$ respectively such that $PQ_1$ is perpendicular to $SP_1$ and $PQ_2$ is perpendicular to $SP_2$. Then, which of the following is/are TRUE?",
+   "options": [
+    "$SQ_1 = 2$",
+    "$Q_1Q_2 = \\dfrac{3\\sqrt{10}}{5}$",
+    "$PQ_1 = 3$",
+    "$SQ_2 = 1$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     2,
+     3
+    ],
+    "text": "(2), (3), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The two points of contact.**\n\nFor $y^2 = 4x$ the chord of contact from $(x_1,y_1)$ is $yy_1 = 2(x+x_1)$. From $P=(-2,1)$:\n\n$$y = 2(x-2) \\quad\\Longrightarrow\\quad x = \\frac{y+4}{2}$$\n\nPut that into $y^2 = 4x$:\n\n$$y^2 = 2y + 8 \\quad\\Longrightarrow\\quad y^2 - 2y - 8 = 0 \\quad\\Longrightarrow\\quad y = 4,\\ -2$$\n\n$$y = 4 \\Rightarrow x = 4, \\qquad y = -2 \\Rightarrow x = 1$$\n\nso $P_1 = (4,4)$ and $P_2 = (1,-2)$. The focus is $S = (1,0)$.\n\n**$Q_1$: the foot of the perpendicular from $P$ to the line $SP_1$.**\n\n$S=(1,0)$ and $P_1=(4,4)$ give direction $(3,4)$, so the line is\n\n$$4x - 3y - 4 = 0$$\n\nThe distance from $P=(-2,1)$ to it is\n\n$$PQ_1 = \\frac{|4(-2) - 3(1) - 4|}{5} = \\frac{15}{5} = 3$$\n\nso **(C) is true**. The foot itself: with signed distance $-3$ and unit normal $\\tfrac15(4,-3)$,\n\n$$Q_1 = (-2,1) + 3\\cdot\\tfrac15(4,-3) = \\left(\\tfrac{2}{5}, -\\tfrac45\\right)$$\n\n$$SQ_1 = \\left|\\left(\\tfrac25 - 1,\\ -\\tfrac45\\right)\\right| = \\left|\\left(-\\tfrac35, -\\tfrac45\\right)\\right| = 1$$\n\nso **(A) is false** — it is 1, not 2.\n\n**$Q_2$.**\n\n$S = (1,0)$ and $P_2 = (1,-2)$ both have $x = 1$, so the line $SP_2$ is vertical. The foot of the perpendicular from $P = (-2,1)$ onto $x = 1$ is\n\n$$Q_2 = (1,1), \\qquad SQ_2 = |(0,1)| = 1$$\n\nso **(D) is true**.\n\n**The last length.**\n\n$$Q_1Q_2 = \\left|\\left(1 - \\tfrac25,\\ 1 + \\tfrac45\\right)\\right| = \\left|\\left(\\tfrac35, \\tfrac95\\right)\\right| = \\frac{\\sqrt{9 + 81}}{5} = \\frac{3\\sqrt{10}}{5}$$\n\nso **(B) is true**.\n\n**(B), (C) and (D).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

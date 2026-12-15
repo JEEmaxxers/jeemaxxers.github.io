@@ -711,9 +711,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "chord-of-contact-then-work-in-the-triangle",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -741,8 +741,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the parabola $y^2 = 4x$. Let $S$ be the focus of the parabola. A pair of tangents drawn to the parabola from the point $P = (-2,\\ 1)$ meet the parabola at $P_1$ and $P_2$. Let $Q_1$ and $Q_2$ be points on the lines $SP_1$ and $SP_2$ respectively such that $PQ_1$ is perpendicular to $SP_1$ and $PQ_2$ is perpendicular to $SP_2$. Then, which of the following is/are TRUE?",
+   "options": [
+    "$SQ_1 = 2$",
+    "$Q_1Q_2 = \\dfrac{3\\sqrt{10}}{5}$",
+    "$PQ_1 = 3$",
+    "$SQ_2 = 1$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -754,10 +759,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The two points of contact.**\n\nFor $y^2 = 4x$ the chord of contact from $(x_1,y_1)$ is $yy_1 = 2(x+x_1)$. From $P=(-2,1)$:\n\n$$y = 2(x-2) \\quad\\Longrightarrow\\quad x = \\frac{y+4}{2}$$\n\nPut that into $y^2 = 4x$:\n\n$$y^2 = 2y + 8 \\quad\\Longrightarrow\\quad y^2 - 2y - 8 = 0 \\quad\\Longrightarrow\\quad y = 4,\\ -2$$\n\n$$y = 4 \\Rightarrow x = 4, \\qquad y = -2 \\Rightarrow x = 1$$\n\nso $P_1 = (4,4)$ and $P_2 = (1,-2)$. The focus is $S = (1,0)$.\n\n**$Q_1$: the foot of the perpendicular from $P$ to the line $SP_1$.**\n\n$S=(1,0)$ and $P_1=(4,4)$ give direction $(3,4)$, so the line is\n\n$$4x - 3y - 4 = 0$$\n\nThe distance from $P=(-2,1)$ to it is\n\n$$PQ_1 = \\frac{|4(-2) - 3(1) - 4|}{5} = \\frac{15}{5} = 3$$\n\nso **(C) is true**. The foot itself: with signed distance $-3$ and unit normal $\\tfrac15(4,-3)$,\n\n$$Q_1 = (-2,1) + 3\\cdot\\tfrac15(4,-3) = \\left(\\tfrac{2}{5}, -\\tfrac45\\right)$$\n\n$$SQ_1 = \\left|\\left(\\tfrac25 - 1,\\ -\\tfrac45\\right)\\right| = \\left|\\left(-\\tfrac35, -\\tfrac45\\right)\\right| = 1$$\n\nso **(A) is false** — it is 1, not 2.\n\n**$Q_2$.**\n\n$S = (1,0)$ and $P_2 = (1,-2)$ both have $x = 1$, so the line $SP_2$ is vertical. The foot of the perpendicular from $P = (-2,1)$ onto $x = 1$ is\n\n$$Q_2 = (1,1), \\qquad SQ_2 = |(0,1)| = 1$$\n\nso **(D) is true**.\n\n**The last length.**\n\n$$Q_1Q_2 = \\left|\\left(1 - \\tfrac25,\\ 1 + \\tfrac45\\right)\\right| = \\left|\\left(\\tfrac35, \\tfrac95\\right)\\right| = \\frac{\\sqrt{9 + 81}}{5} = \\frac{3\\sqrt{10}}{5}$$\n\nso **(B) is true**.\n\n**(B), (C) and (D).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q14",
@@ -950,9 +955,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "auxiliary-circle-and-the-eccentric-angle",
    "format": "single",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -964,19 +969,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the ellipse\n\n$$\\frac{x^2}{4} + \\frac{y^2}{3} = 1.$$\n\nLet $H(\\alpha, 0)$, $0 < \\alpha < 2$, be a point. A straight line drawn through $H$ parallel to the $y$-axis crosses the ellipse and its auxiliary circle at points $E$ and $F$ respectively, in the first quadrant. The tangent to the ellipse at the point $E$ intersects the positive $x$-axis at a point $G$. Suppose the straight line joining $F$ and the origin makes an angle $\\phi$ with the positive $x$-axis.\n\n**List-I**\n\n(I) If $\\phi = \\dfrac{\\pi}{4}$, then the area of the triangle $FGH$ is\n\n(II) If $\\phi = \\dfrac{\\pi}{3}$, then the area of the triangle $FGH$ is\n\n(III) If $\\phi = \\dfrac{\\pi}{6}$, then the area of the triangle $FGH$ is\n\n(IV) If $\\phi = \\dfrac{\\pi}{12}$, then the area of the triangle $FGH$ is\n\n**List-II**\n\n(P) $\\dfrac{(\\sqrt3 - 1)^4}{8}$\n\n(Q) $1$\n\n(R) $\\dfrac34$\n\n(S) $\\dfrac{1}{2\\sqrt3}$\n\n(T) $\\dfrac{3\\sqrt3}{2}$\n\nThe correct option is:",
+   "options": [
+    "(I) $\\to$ (R); (II) $\\to$ (S); (III) $\\to$ (Q); (IV) $\\to$ (P)",
+    "(I) $\\to$ (R); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)",
+    "(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)",
+    "(I) $\\to$ (Q); (II) $\\to$ (S); (III) $\\to$ (Q); (IV) $\\to$ (P)"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**One formula for all four parts.**\n\nHere $a = 2$ and $b = \\sqrt3$, so the auxiliary circle is $x^2 + y^2 = 4$. The line $x = \\alpha$ meets it at $F$, and $\\phi$ is the angle $OF$ makes with the $x$-axis, so\n\n$$F = (2\\cos\\phi,\\ 2\\sin\\phi), \\qquad \\alpha = 2\\cos\\phi$$\n\nThat is exactly what the auxiliary circle is for: $E$ sits directly below $F$, so $E$ has the same eccentric angle,\n\n$$E = (2\\cos\\phi,\\ \\sqrt3\\sin\\phi), \\qquad H = (2\\cos\\phi,\\ 0)$$\n\nThe tangent at $E$ is $\\dfrac{x\\cos\\phi}{2} + \\dfrac{y\\sin\\phi}{\\sqrt3} = 1$, which meets the $x$-axis at\n\n$$G = \\left(\\frac{2}{\\cos\\phi},\\ 0\\right)$$\n\nThe triangle $FGH$ is right-angled at $H$, with\n\n$$FH = 2\\sin\\phi, \\qquad HG = \\frac{2}{\\cos\\phi} - 2\\cos\\phi = \\frac{2\\sin^2\\phi}{\\cos\\phi}$$\n\n$$\\boxed{\\ \\text{Area} = \\tfrac12 \\cdot 2\\sin\\phi \\cdot \\frac{2\\sin^2\\phi}{\\cos\\phi} = \\frac{2\\sin^3\\phi}{\\cos\\phi}\\ }$$\n\n**Now substitute.**\n\n**(I)** $\\phi = \\pi/4$: $\\ \\dfrac{2 \\cdot (1/\\sqrt2)^3}{1/\\sqrt2} = 2\\sin^2\\phi = 1$. $\\to$ **(Q)**\n\n**(II)** $\\phi = \\pi/3$: $\\ \\dfrac{2(\\sqrt3/2)^3}{1/2} = \\dfrac{3\\sqrt3}{2}$. $\\to$ **(T)**\n\n**(III)** $\\phi = \\pi/6$: $\\ \\dfrac{2(1/2)^3}{\\sqrt3/2} = \\dfrac{1}{2\\sqrt3}$. $\\to$ **(S)**\n\n**(IV)** $\\phi = \\pi/12$: with $\\sin 15^\\circ = \\dfrac{\\sqrt3-1}{2\\sqrt2}$ and $\\cos 15^\\circ = \\dfrac{\\sqrt3+1}{2\\sqrt2}$,\n\n$$\\text{Area} = \\frac{2(\\sqrt3-1)^3}{(2\\sqrt2)^3} \\cdot \\frac{2\\sqrt2}{\\sqrt3+1} = \\frac{(\\sqrt3-1)^3}{4(\\sqrt3+1)} = \\frac{(\\sqrt3-1)^4}{4(\\sqrt3+1)(\\sqrt3-1)} = \\frac{(\\sqrt3-1)^4}{8}$$\n\n$\\to$ **(P)**, using $(\\sqrt3+1)(\\sqrt3-1) = 2$ in the last step.\n\n(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P), which is option **(C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2022-p1-q19",

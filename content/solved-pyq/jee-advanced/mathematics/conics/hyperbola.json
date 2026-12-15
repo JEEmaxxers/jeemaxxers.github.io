@@ -1,0 +1,71 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.hyperbola",
+ "subtopicSlug": "hyperbola",
+ "subtopicName": "Hyperbola",
+ "patterns": [
+  {
+   "id": "focal-triangle-and-the-reflection-property",
+   "name": "The focal triangle, and the tangent that bisects its angle",
+   "approach_note": "Two facts carry these. The tangent at $P$ bisects $\\angle SPS'$, so a line through a focus parallel to the tangent meets the other focal ray at the half-angle; and the cosine rule on the focal triangle, together with $|S'P - SP| = 2a$, turns $SP \\cdot S'P \\sin^2(\\alpha/2)$ into $b^2$ — a constant, with the position of $P$ gone.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2022
+ ],
+ "formats": [
+  "numerical"
+ ],
+ "count": 1,
+ "questions": [
+  {
+   "id": "jee-advanced-2022-p2-q07",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.hyperbola",
+   "pattern_id": "focal-triangle-and-the-reflection-property",
+   "format": "numerical",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the hyperbola\n\n$$\\frac{x^2}{100} - \\frac{y^2}{64} = 1$$\n\nwith foci at $S$ and $S_1$, where $S$ lies on the positive $x$-axis. Let $P$ be a point on the hyperbola, in the first quadrant. Let $\\angle SPS_1 = \\alpha$, with $\\alpha < \\dfrac{\\pi}{2}$. The straight line passing through the point $S$ and having the same slope as that of the tangent at $P$ to the hyperbola, intersects the straight line $S_1P$ at $P_1$. Let $\\delta$ be the distance of $P$ from the straight line $SP_1$, and $\\beta = S_1P$. Then the greatest integer less than or equal to $\\dfrac{\\beta\\delta}{9}\\sin\\dfrac{\\alpha}{2}$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 7,
+    "text": "7"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The reflection property does the geometry.**\n\nThe tangent at $P$ bisects the angle $\\angle SPS_1$ — that is the hyperbola's reflection property. The line $SP_1$ is drawn through $S$ *parallel* to that tangent, so the angle it makes with the focal ray $PS$ equals the angle the tangent makes with $PS$, which is $\\alpha/2$:\n\n$$\\angle PSP_1 = \\frac{\\alpha}{2}$$\n\nThe distance from $P$ to the line $SP_1$ is therefore\n\n$$\\delta = SP\\,\\sin\\frac{\\alpha}{2}$$\n\nso the quantity asked for is\n\n$$\\frac{\\beta\\delta}{9}\\sin\\frac{\\alpha}{2} = \\frac{(S_1P)(SP)\\sin^2(\\alpha/2)}{9}$$\n\n**And the cosine rule kills the position of $P$.**\n\nIn the triangle $SPS_1$, with $SS_1 = 2c$ and the angle $\\alpha$ at $P$:\n\n$$4c^2 = SP^2 + S_1P^2 - 2(SP)(S_1P)\\cos\\alpha = (S_1P - SP)^2 + 2(SP)(S_1P)\\bigl(1-\\cos\\alpha\\bigr)$$\n\nThe hyperbola gives $|S_1P - SP| = 2a$, and $1 - \\cos\\alpha = 2\\sin^2(\\alpha/2)$, so\n\n$$4c^2 = 4a^2 + 4(SP)(S_1P)\\sin^2\\frac{\\alpha}{2} \\quad\\Longrightarrow\\quad (SP)(S_1P)\\sin^2\\frac{\\alpha}{2} = c^2 - a^2 = b^2$$\n\nA constant: wherever $P$ sits on the hyperbola, this product is $b^2$.\n\n**Finish.**\n\nHere $a^2 = 100$, $b^2 = 64$, so\n\n$$\\frac{\\beta\\delta}{9}\\sin\\frac{\\alpha}{2} = \\frac{b^2}{9} = \\frac{64}{9} = 7.11\\ldots \\quad\\Longrightarrow\\quad \\left\\lfloor \\frac{64}{9} \\right\\rfloor = \\mathbf{7}$$\n\nNeither $\\alpha$ nor the position of $P$ was ever needed — which is the point of the question.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

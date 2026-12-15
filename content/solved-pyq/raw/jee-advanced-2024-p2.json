@@ -463,9 +463,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "chord-of-contact-then-work-in-the-triangle",
    "format": "multi",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -493,8 +493,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $A_1, B_1, C_1$ be three points in the $xy$-plane. Suppose that the lines $A_1C_1$ and $B_1C_1$ are tangents to the curve $y^2 = 8x$ at $A_1$ and $B_1$, respectively. If $O = (0,0)$ and $C_1 = (-4,0)$, then which of the following statements is (are) TRUE?",
+   "options": [
+    "The length of the line segment $OA_1$ is $4\\sqrt3$",
+    "The length of the line segment $A_1B_1$ is 16",
+    "The orthocenter of the triangle $A_1B_1C_1$ is $(0,0)$",
+    "The orthocenter of the triangle $A_1B_1C_1$ is $(1,0)$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -505,10 +510,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The chord of contact.**\n\nFor $y^2 = 8x$ (so $a = 2$) the chord of contact from $C_1 = (-4,0)$ is $yy_1 = 4(x + x_1)$:\n\n$$0 = 4(x - 4) \\quad\\Longrightarrow\\quad x = 4$$\n\nThe points of contact are where $x = 4$ meets the parabola: $y^2 = 32$, so\n\n$$A_1 = (4,\\ 4\\sqrt2), \\qquad B_1 = (4,\\ -4\\sqrt2)$$\n\n**(A)** $OA_1 = \\sqrt{16 + 32} = \\sqrt{48} = 4\\sqrt3$. **True.**\n\n**(B)** $A_1B_1 = 8\\sqrt2 \\approx 11.3$, not 16. **False.**\n\n**The orthocentre.**\n\nThe figure is symmetric about the $x$-axis, so the orthocentre lies on it. Take the altitude from $A_1$, perpendicular to $B_1C_1$. The direction of $B_1C_1$ is $(-8,\\ 4\\sqrt2)$, slope $-\\dfrac{\\sqrt2}{2}$, so the altitude has slope $\\sqrt2$:\n\n$$y - 4\\sqrt2 = \\sqrt2\\,(x - 4)$$\n\nSetting $y = 0$ gives $x - 4 = -4$, so $x = 0$:\n\n$$\\text{orthocentre} = (0,0)$$\n\n**(C) is true, (D) is false.** So **(A) and (C)**.\n\nThe symmetry is what makes this quick: with $C_1$ on the axis of the parabola, the chord of contact is vertical and the whole figure is an isosceles triangle, so one altitude is the $x$-axis itself and only one more is needed.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q08",
@@ -682,9 +687,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "normal-through-a-given-point",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -696,7 +701,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A normal with slope $\\dfrac{1}{\\sqrt6}$ is drawn from the point $(0,-\\alpha)$ to the parabola $x^2 = -4ay$, where $a > 0$. Let $L$ be the line passing through $(0,-\\alpha)$ and parallel to the directrix of the parabola. Suppose that $L$ intersects the parabola at two points $A$ and $B$. Let $r$ denote the length of the latus rectum and $s$ denote the square of the length of the line segment $AB$. If $r : s = 1 : 16$, then the value of $24a$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -705,10 +710,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The ratio gives $\\alpha$.**\n\n$x^2 = -4ay$ opens downwards, with directrix $y = a$ and latus rectum $r = 4a$. The line $L$ is parallel to the directrix through $(0,-\\alpha)$, so it is $y = -\\alpha$, and it meets the parabola where\n\n$$x^2 = 4a\\alpha \\quad\\Longrightarrow\\quad x = \\pm 2\\sqrt{a\\alpha}, \\qquad AB = 4\\sqrt{a\\alpha}, \\qquad s = 16a\\alpha$$\n\n$$\\frac{r}{s} = \\frac{4a}{16a\\alpha} = \\frac{1}{4\\alpha} = \\frac{1}{16} \\quad\\Longrightarrow\\quad \\alpha = 4$$\n\n**The normal gives $a$.**\n\nAt $(x_0, y_0)$ on the parabola, $2x_0 = -4a\\,y'$, so the tangent slope is $-\\dfrac{x_0}{2a}$ and the normal slope is $\\dfrac{2a}{x_0}$. Setting that equal to $\\dfrac{1}{\\sqrt6}$:\n\n$$x_0 = 2a\\sqrt6, \\qquad y_0 = -\\frac{x_0^2}{4a} = -\\frac{24a^2}{4a} = -6a$$\n\nThe normal passes through $(0,-4)$, so the slope between the two points must be the same:\n\n$$\\frac{-6a - (-4)}{2a\\sqrt6 - 0} = \\frac{1}{\\sqrt6} \\quad\\Longrightarrow\\quad -6a + 4 = 2a \\quad\\Longrightarrow\\quad a = \\frac12$$\n\n$$24a = \\mathbf{12}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q13",

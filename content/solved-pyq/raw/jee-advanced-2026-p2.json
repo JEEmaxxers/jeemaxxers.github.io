@@ -220,9 +220,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "perpendicular-tangents-and-the-focal-distance",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -234,19 +234,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $T$ be the tangent to the parabola $y^2 = 16x$ at the point $(64, 32)$. Let $L$ be the tangent to the same parabola at another point $(x_1,\\ y_1)$ on the parabola. If $L$ and $T$ are perpendicular to each other, then the distance between the point $(x_1,\\ y_1)$ and the focus of the parabola, is",
+   "options": [
+    "$\\dfrac{15}{4}$",
+    "$4$",
+    "$\\dfrac{17}{4}$",
+    "$5$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{17}{4}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The slope at a point of $y^2 = 4ax$.**\n\nHere $4a = 16$, so $a = 4$ and the focus is $(4,0)$. Differentiating, $2y\\,y' = 16$, so\n\n$$y' = \\frac{8}{y}$$\n\nAt $(64,32)$ that is $\\dfrac{8}{32} = \\dfrac14$.\n\n**Perpendicularity fixes the other point.**\n\nThe second tangent must have slope $-4$:\n\n$$\\frac{8}{y_1} = -4 \\quad\\Longrightarrow\\quad y_1 = -2 \\quad\\Longrightarrow\\quad x_1 = \\frac{y_1^2}{16} = \\frac14$$\n\n**The focal distance.**\n\nUse the focal-distance form rather than the distance formula — for $y^2 = 4ax$ it is $x + a$:\n\n$$\\text{distance} = x_1 + a = \\frac14 + 4 = \\frac{17}{4}$$\n\nSo **(C)**.\n\n(As a check, the two tangents meet on the directrix $x = -4$, as perpendicular tangents to a parabola always do.)",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q03",
@@ -761,9 +766,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
    "format": "numerical",
    "marking_section": "mat-s3",
    "marking_scheme": {
@@ -775,7 +780,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider the ellipse $E$ given by $\\dfrac{x^2}{18} + \\dfrac{y^2}{12} = 1$. Let $H$ be the hyperbola whose eccentricity is the reciprocal of the eccentricity of $E$ and whose foci are the same as that of $E$. Let $P$ and $Q$ be the points of intersection of $H$ and the parabola $\\sqrt5\\,y = x^2$ in the first quadrant. Let $d$ be the distance between $P$ and $Q$.\n\nIf $a$ and $b$ are the integers such that $d^2 = a + b\\sqrt5$, then the value of $a - b$ is ______.",
    "options": [],
    "answer": {
     "kind": "value",
@@ -784,10 +789,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**The hyperbola.**\n\nFor $E$: $a^2 = 18$, $b^2 = 12$, so $c^2 = 6$ and\n\n$$e_E = \\frac{\\sqrt6}{\\sqrt{18}} = \\frac{1}{\\sqrt3} \\quad\\Longrightarrow\\quad e_H = \\sqrt3$$\n\nThe foci are shared, so for $H$ with semi-axis $A$:\n\n$$A e_H = \\sqrt6 \\quad\\Longrightarrow\\quad A = \\sqrt2, \\qquad B^2 = c^2 - A^2 = 6 - 2 = 4$$\n\n$$H: \\ \\frac{x^2}{2} - \\frac{y^2}{4} = 1$$\n\n**Intersect with the parabola.**\n\nFrom $\\sqrt5\\,y = x^2$, $y = \\dfrac{x^2}{\\sqrt5}$, so $y^2 = \\dfrac{x^4}{5}$ and\n\n$$\\frac{x^2}{2} - \\frac{x^4}{20} = 1 \\quad\\Longrightarrow\\quad x^4 - 10x^2 + 20 = 0 \\quad\\Longrightarrow\\quad x^2 = 5 \\pm \\sqrt5$$\n\nBoth roots are positive, so in the first quadrant\n\n$$y = \\frac{x^2}{\\sqrt5} = \\frac{5 \\pm \\sqrt5}{\\sqrt5} = \\sqrt5 \\pm 1$$\n\n**The distance — without ever taking a square root of a square root.**\n\n$$(y_P - y_Q)^2 = 2^2 = 4$$\n\n$$(x_P - x_Q)^2 = x_P^2 + x_Q^2 - 2x_Px_Q = 10 - 2\\sqrt{(5+\\sqrt5)(5-\\sqrt5)} = 10 - 2\\sqrt{20} = 10 - 4\\sqrt5$$\n\n$$d^2 = 14 - 4\\sqrt5 \\quad\\Longrightarrow\\quad a = 14,\\ b = -4 \\quad\\Longrightarrow\\quad a - b = \\mathbf{18}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q14",
@@ -921,9 +926,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "angle-between-two-curves-at-their-intersection",
    "format": "numerical",
    "marking_section": "mat-s4",
    "marking_scheme": {
@@ -935,18 +940,19 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "Consider the ellipses given by\n\n$$x^2 + 4y^2 = 1 \\quad \\text{and} \\quad 4x^2 + y^2 = 1.$$\n\nLet $P$ be the point in the first quadrant where the given ellipses intersect. If $\\theta$ is the acute angle between the tangents to the given ellipses at the point $P$, then the value of $4\\tan\\theta$ is ______.",
    "options": [],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "value",
+    "value": 7.5,
+    "text": "7.5"
    },
    "accepted_answers": null,
-   "answer_source": "official",
-   "solution": "",
+   "answer_source": "derived",
+   "solution": "**Where they meet.**\n\nThe two ellipses are each other's reflection in $y = x$, so subtracting the equations finds the intersection in one line:\n\n$$x^2 + 4y^2 = 4x^2 + y^2 \\quad\\Longrightarrow\\quad 3y^2 = 3x^2 \\quad\\Longrightarrow\\quad y = \\pm x$$\n\nIn the first quadrant $y = x$, and then $5x^2 = 1$:\n\n$$P = \\left(\\frac{1}{\\sqrt5},\\ \\frac{1}{\\sqrt5}\\right)$$\n\n**The two slopes.**\n\nDifferentiate each implicitly at $P$, where $x = y$:\n\n$$x^2 + 4y^2 = 1:\\quad 2x + 8y\\,y' = 0 \\ \\Longrightarrow\\ m_1 = -\\frac{x}{4y} = -\\frac14$$\n\n$$4x^2 + y^2 = 1:\\quad 8x + 2y\\,y' = 0 \\ \\Longrightarrow\\ m_2 = -\\frac{4x}{y} = -4$$\n\n**The angle.**\n\n$$\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1m_2}\\right| = \\left|\\frac{-\\frac14 + 4}{1 + 1}\\right| = \\frac{15/4}{2} = \\frac{15}{8}$$\n\n$$4\\tan\\theta = \\frac{15}{2} = \\mathbf{7.5}$$",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q18",

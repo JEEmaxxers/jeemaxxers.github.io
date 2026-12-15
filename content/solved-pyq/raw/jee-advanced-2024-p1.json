@@ -300,9 +300,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "tangent-at-an-eccentric-angle-pinned-by-an-area",
    "format": "single",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -314,19 +314,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider the ellipse $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1$. Let $S(p,q)$ be a point in the first quadrant such that $\\dfrac{p^2}{9} + \\dfrac{q^2}{4} > 1$. Two tangents are drawn from $S$ to the ellipse, of which one meets the ellipse at one end point of the minor axis and the other meets the ellipse at a point $T$ in the fourth quadrant. Let $R$ be the vertex of the ellipse with positive $x$-coordinate and $O$ be the center of the ellipse. If the area of the triangle $\\triangle ORT$ is $\\dfrac32$, then which of the following options is correct?",
+   "options": [
+    "$q = 2,\\ p = 3\\sqrt3$",
+    "$q = 2,\\ p = 4\\sqrt3$",
+    "$q = 1,\\ p = 5\\sqrt3$",
+    "$q = 1,\\ p = 6\\sqrt3$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$q = 2,\\ p = 3\\sqrt3$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Here $a = 3$, $b = 2$.\n\n**$q$ comes free.**\n\nOne tangent from $S$ touches at an end of the minor axis, $(0, \\pm 2)$. The tangent there is the horizontal line $y = \\pm 2$, and $S$ lies on it with $q > 0$, so\n\n$$q = 2$$\n\n**The area fixes $T$.**\n\n$R = (3,0)$ and $O = (0,0)$, so the triangle $ORT$ has base $OR = 3$ along the $x$-axis and height $|y_T|$:\n\n$$\\tfrac12 \\cdot 3 \\cdot |y_T| = \\tfrac32 \\quad\\Longrightarrow\\quad |y_T| = 1$$\n\nWrite $T = (3\\cos\\theta,\\ 2\\sin\\theta)$. In the fourth quadrant $\\sin\\theta < 0$ and $\\cos\\theta > 0$, so $2\\sin\\theta = -1$ gives $\\sin\\theta = -\\tfrac12$, $\\cos\\theta = \\tfrac{\\sqrt3}{2}$:\n\n$$T = \\left(\\frac{3\\sqrt3}{2},\\ -1\\right)$$\n\n**Then $p$.**\n\nThe tangent at $T$ is\n\n$$\\frac{x\\cos\\theta}{3} + \\frac{y\\sin\\theta}{2} = 1 \\quad\\Longrightarrow\\quad \\frac{\\sqrt3\\,x}{6} - \\frac{y}{4} = 1$$\n\nand $S = (p, 2)$ lies on it:\n\n$$\\frac{\\sqrt3\\,p}{6} - \\frac12 = 1 \\quad\\Longrightarrow\\quad \\sqrt3\\,p = 9 \\quad\\Longrightarrow\\quad p = 3\\sqrt3$$\n\n**Check** that $S$ really is outside: $\\dfrac{27}{9} + \\dfrac{4}{4} = 4 > 1$. So **(A)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p1-q05",

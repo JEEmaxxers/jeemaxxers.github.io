@@ -240,9 +240,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "common-tangent-to-two-curves",
    "format": "multi",
    "marking_section": "mat-s1",
    "marking_scheme": {
@@ -270,8 +270,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $T_1$ and $T_2$ be two distinct common tangents to the ellipse $E: \\dfrac{x^2}{6} + \\dfrac{y^2}{3} = 1$ and the parabola $P: y^2 = 12x$. Suppose that the tangent $T_1$ touches $P$ and $E$ at the points $A_1$ and $A_2$, respectively and the tangent $T_2$ touches $P$ and $E$ at the points $A_4$ and $A_3$, respectively. Then which of the following statements is(are) true?",
+   "options": [
+    "The area of the quadrilateral $A_1A_2A_3A_4$ is 35 square units",
+    "The area of the quadrilateral $A_1A_2A_3A_4$ is 36 square units",
+    "The tangents $T_1$ and $T_2$ meet the $x$-axis at the point $(-3,0)$",
+    "The tangents $T_1$ and $T_2$ meet the $x$-axis at the point $(-6,0)$"
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -282,10 +287,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Find the common tangents.**\n\nWrite the tangent to the parabola in slope form. For $y^2 = 12x$, $a = 3$:\n\n$$y = mx + \\frac{3}{m}$$\n\nIt touches the ellipse $\\dfrac{x^2}{6} + \\dfrac{y^2}{3} = 1$ exactly when $c^2 = a^2m^2 + b^2$:\n\n$$\\frac{9}{m^2} = 6m^2 + 3 \\quad\\Longrightarrow\\quad 6m^4 + 3m^2 - 9 = 0 \\quad\\Longrightarrow\\quad (m^2-1)(2m^2+3) = 0$$\n\nso $m = \\pm 1$ and the two common tangents are\n\n$$T_1: y = x + 3, \\qquad T_2: y = -x - 3$$\n\nBoth meet the $x$-axis at $(-3,0)$: **(C) is true, (D) is false.**\n\n**The four points of contact.**\n\nOn the parabola, $y = mx + a/m$ touches at $\\left(\\dfrac{a}{m^2}, \\dfrac{2a}{m}\\right)$:\n\n$$A_1 = (3,\\ 6) \\quad (m=1), \\qquad A_4 = (3,\\ -6) \\quad (m=-1)$$\n\nOn the ellipse, $y = mx + c$ touches at $\\left(-\\dfrac{a^2m}{c}, \\dfrac{b^2}{c}\\right)$ with $a^2 = 6$, $b^2 = 3$:\n\n$$A_2 = (-2,\\ 1) \\quad (m=1,\\ c=3), \\qquad A_3 = (-2,\\ -1) \\quad (m=-1,\\ c=-3)$$\n\n**The area.**\n\nThe four points are symmetric about the $x$-axis, so $A_1A_4$ and $A_2A_3$ are parallel vertical sides — a trapezium:\n\n$$A_1A_4 = 12, \\qquad A_2A_3 = 2, \\qquad \\text{distance between them} = 3 - (-2) = 5$$\n\n$$\\text{Area} = \\tfrac12 (12 + 2)(5) = 35$$\n\n**(A) is true, (B) is false.** So **(A) and (C)**.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q03",
@@ -484,9 +489,9 @@
    "unit": "Coordinate Geometry",
    "chapter": "mat.conics",
    "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "mat.conics.parabola",
+   "pattern_id": "normal-foot-on-the-axis-and-an-area-condition",
    "format": "single",
    "marking_section": "mat-s2",
    "marking_scheme": {
@@ -498,19 +503,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Let $P$ be a point on the parabola $y^2 = 4ax$, where $a > 0$. The normal to the parabola at $P$ meets the $x$-axis at a point $Q$. The area of the triangle $PFQ$, where $F$ is the focus of the parabola, is 120. If the slope $m$ of the normal and $a$ are both positive integers, then the pair $(a,m)$ is",
+   "options": [
+    "$(2,3)$",
+    "$(1,3)$",
+    "$(2,4)$",
+    "$(3,4)$"
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "$(2,3)$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Write everything in slope form.**\n\nThe normal of slope $m$ to $y^2 = 4ax$ touches at\n\n$$P = (am^2,\\ -2am)$$\n\nand meets the axis at the standard point\n\n$$Q = (2a + am^2,\\ 0)$$\n\nThe focus is $F = (a, 0)$, so the triangle $PFQ$ has its base along the $x$-axis:\n\n$$FQ = |2a + am^2 - a| = a(1 + m^2), \\qquad \\text{height} = |y_P| = 2am$$\n\n**The area condition.**\n\n$$\\text{Area} = \\tfrac12 \\cdot a(1+m^2) \\cdot 2am = a^2 m (1 + m^2) = 120$$\n\nNow test the four pairs, which is quicker than factoring:\n\n| $(a,m)$ | $a^2m(1+m^2)$ |\n| --- | ---: |\n| $(2,3)$ | $4 \\cdot 3 \\cdot 10 = 120$ |\n| $(1,3)$ | $1 \\cdot 3 \\cdot 10 = 30$ |\n| $(2,4)$ | $4 \\cdot 4 \\cdot 17 = 272$ |\n| $(3,4)$ | $9 \\cdot 4 \\cdot 17 = 612$ |\n\nOnly $(2,3)$ gives 120, so the answer is **(A)**.\n\nThe sign of $m$ never matters here: $P$ is below the axis for $m>0$, above it for $m<0$, and the triangle is the mirror image either way.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p1-q08",

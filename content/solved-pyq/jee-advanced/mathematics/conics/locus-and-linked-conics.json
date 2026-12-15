@@ -1,0 +1,358 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.locus-and-linked-conics",
+ "subtopicSlug": "locus-and-linked-conics",
+ "subtopicName": "Loci, and conics linked to each other",
+ "patterns": [
+  {
+   "id": "eliminate-the-parameter",
+   "name": "Write the moving point's coordinates, then eliminate",
+   "approach_note": "Express the moving point in terms of whatever varies — a parameter on a curve, or the position of a second point — then eliminate that variable between the two coordinate equations. Recognising the resulting equation as a standard conic is the whole answer; a geometric reading (a constant sum of distances, say) often gets there faster.",
+   "count": 1
+  },
+  {
+   "id": "match-two-conics",
+   "name": "One conic's data defines the other",
+   "approach_note": "Two conics appear and a feature of one — its latus rectum, eccentricity or axis — is declared equal to a feature of the other. Write both features in their own letters, set them equal, and solve. Expect a quadratic in the eccentricity, and remember e < 1 for an ellipse and e > 1 for a hyperbola when choosing the root.",
+   "count": 1
+  },
+  {
+   "id": "common-tangent-to-two-curves",
+   "name": "Common tangent to two curves",
+   "approach_note": "Write the tangent in the slope form of the *harder* curve and impose the easier curve's condition on it. For $y^2 = 4ax$ that is $y = mx + a/m$; for a circle of radius $R$ about the origin the condition is simply that the distance from the centre equals $R$, which gives a quadratic in $m^2$. Keep only $m^2 > 0$, take both signs of $m$, and intersect the resulting pair — by symmetry the meeting point lies on the axis, so one coordinate is zero.",
+   "count": 1
+  },
+  {
+   "id": "locus-of-midpoints-fixed-by-an-area",
+   "name": "A locus of midpoints, fixed by the area the chord cuts off",
+   "approach_note": "Parametrise the two ends of the chord, write the area it cuts from the parabola in terms of the parameters, and read what the given area forces. The midpoint's coordinates carry the sum of the parameters, the area carries their difference, and eliminating between them leaves the locus.",
+   "count": 1
+  },
+  {
+   "id": "four-small-conic-facts-in-one-match",
+   "name": "Four small facts, one from each conic",
+   "approach_note": "Each entry is a short standard computation, so do them and look for the point afterwards: the radius as a distance to a tangent line, the common tangent through the tangency condition, the normal at the end of a latus rectum, and $a$ and $e$ from one focus and its own directrix.",
+   "count": 1
+  },
+  {
+   "id": "angle-between-two-curves-at-their-intersection",
+   "name": "The angle between two curves where they meet",
+   "approach_note": "Find the intersection first — with two conics that are each other's mirror image, subtracting the equations gives it in one line — then differentiate each curve implicitly at that point and put the two slopes into $\\tan\\theta = |(m_1-m_2)/(1+m_1m_2)|$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2025,
+  2023
+ ],
+ "formats": [
+  "single",
+  "numerical",
+  "multi"
+ ],
+ "count": 6,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p1-q16",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2026-p1",
+   "qno": 16,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "four-small-conic-facts-in-one-match",
+   "format": "single",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Match each entry in List-I to the correct entry in List-II and choose the correct option.\n\n**List-I**\n\n(P) The circle with centre $(1,2)$ and touching the straight line $3x + 4y = 1$, passes through\n\n(Q) The common tangent to the circle $x^2 + y^2 = 2$ and the parabola $y^2 = 8x$ with positive slope, passes through\n\n(R) Let $M$ be the end point of the latus rectum of the ellipse $3x^2 + 4y^2 = 48$ such that $M$ lies in the first quadrant. Then the normal to the ellipse drawn at $M$ passes through\n\n(S) Let $H$ be the hyperbola whose centre is at the origin, one of the foci is at $(5,0)$, and one directrix is $5x + 16 = 0$. Then $H$ passes through\n\n**List-II**\n\n(1) the point $(1,1)$\n\n(2) the point $(7,9)$\n\n(3) the point $(3,2)$\n\n(4) the point $(2,5)$\n\n(5) the point $(8, 3\\sqrt3)$",
+   "options": [
+    "(P) $\\to$ (3), (Q) $\\to$ (4), (R) $\\to$ (1), (S) $\\to$ (2)",
+    "(P) $\\to$ (3), (Q) $\\to$ (2), (R) $\\to$ (1), (S) $\\to$ (5)",
+    "(P) $\\to$ (3), (Q) $\\to$ (2), (R) $\\to$ (4), (S) $\\to$ (5)",
+    "(P) $\\to$ (4), (Q) $\\to$ (1), (R) $\\to$ (2), (S) $\\to$ (3)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "(P) $\\to$ (3), (Q) $\\to$ (2), (R) $\\to$ (1), (S) $\\to$ (5)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**(P) The circle.**\n\nThe radius is the distance from the centre to the line it touches:\n\n$$r = \\frac{|3(1) + 4(2) - 1|}{5} = 2 \\quad\\Longrightarrow\\quad (x-1)^2 + (y-2)^2 = 4$$\n\nOf the five points only $(3,2)$ satisfies it: $4 + 0 = 4$. $\\ \\mathbf{P \\to 3}$\n\n**(Q) The common tangent.**\n\nFor $y^2 = 8x$ ($a = 2$) a tangent is $y = mx + \\dfrac{2}{m}$. It touches $x^2+y^2 = 2$ when its distance from the origin is $\\sqrt2$:\n\n$$\\frac{2/|m|}{\\sqrt{1+m^2}} = \\sqrt2 \\quad\\Longrightarrow\\quad m^4 + m^2 - 2 = 0 \\quad\\Longrightarrow\\quad m = \\pm 1$$\n\nPositive slope gives $y = x + 2$, which passes through $(7,9)$. $\\ \\mathbf{Q \\to 2}$\n\n**(R) The normal at the end of a latus rectum.**\n\n$3x^2 + 4y^2 = 48$ is $\\dfrac{x^2}{16} + \\dfrac{y^2}{12} = 1$, so $a = 4$, $b^2 = 12$, $c^2 = 4$, $c = 2$. The first-quadrant end of the latus rectum is\n\n$$M = \\left(c,\\ \\frac{b^2}{a}\\right) = (2,\\ 3)$$\n\nThe normal there is $\\dfrac{a^2x}{x_1} - \\dfrac{b^2y}{y_1} = a^2 - b^2$:\n\n$$\\frac{16x}{2} - \\frac{12y}{3} = 4 \\quad\\Longrightarrow\\quad 2x - y = 1$$\n\nwhich passes through $(1,1)$. $\\ \\mathbf{R \\to 1}$\n\n**(S) The hyperbola.**\n\nFor the focus $(-c,0)$ the matching directrix is $x = -\\dfrac{a}{e}$, so here $\\dfrac{a}{e} = \\dfrac{16}{5}$ while $ae = c = 5$. Multiplying the two:\n\n$$a^2 = \\frac{a}{e} \\cdot ae = \\frac{16}{5}\\cdot 5 = 16, \\qquad b^2 = c^2 - a^2 = 25 - 16 = 9$$\n\n$$H: \\ \\frac{x^2}{16} - \\frac{y^2}{9} = 1$$\n\nand $(8, 3\\sqrt3)$ satisfies it: $4 - 3 = 1$. $\\ \\mathbf{S \\to 5}$\n\n(P)$\\to$(3), (Q)$\\to$(2), (R)$\\to$(1), (S)$\\to$(5), which is option **(B)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2026-p2-q13",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 13,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "match-two-conics",
+   "format": "numerical",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the ellipse $E$ given by $\\dfrac{x^2}{18} + \\dfrac{y^2}{12} = 1$. Let $H$ be the hyperbola whose eccentricity is the reciprocal of the eccentricity of $E$ and whose foci are the same as that of $E$. Let $P$ and $Q$ be the points of intersection of $H$ and the parabola $\\sqrt5\\,y = x^2$ in the first quadrant. Let $d$ be the distance between $P$ and $Q$.\n\nIf $a$ and $b$ are the integers such that $d^2 = a + b\\sqrt5$, then the value of $a - b$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 18,
+    "text": "18"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The hyperbola.**\n\nFor $E$: $a^2 = 18$, $b^2 = 12$, so $c^2 = 6$ and\n\n$$e_E = \\frac{\\sqrt6}{\\sqrt{18}} = \\frac{1}{\\sqrt3} \\quad\\Longrightarrow\\quad e_H = \\sqrt3$$\n\nThe foci are shared, so for $H$ with semi-axis $A$:\n\n$$A e_H = \\sqrt6 \\quad\\Longrightarrow\\quad A = \\sqrt2, \\qquad B^2 = c^2 - A^2 = 6 - 2 = 4$$\n\n$$H: \\ \\frac{x^2}{2} - \\frac{y^2}{4} = 1$$\n\n**Intersect with the parabola.**\n\nFrom $\\sqrt5\\,y = x^2$, $y = \\dfrac{x^2}{\\sqrt5}$, so $y^2 = \\dfrac{x^4}{5}$ and\n\n$$\\frac{x^2}{2} - \\frac{x^4}{20} = 1 \\quad\\Longrightarrow\\quad x^4 - 10x^2 + 20 = 0 \\quad\\Longrightarrow\\quad x^2 = 5 \\pm \\sqrt5$$\n\nBoth roots are positive, so in the first quadrant\n\n$$y = \\frac{x^2}{\\sqrt5} = \\frac{5 \\pm \\sqrt5}{\\sqrt5} = \\sqrt5 \\pm 1$$\n\n**The distance — without ever taking a square root of a square root.**\n\n$$(y_P - y_Q)^2 = 2^2 = 4$$\n\n$$(x_P - x_Q)^2 = x_P^2 + x_Q^2 - 2x_Px_Q = 10 - 2\\sqrt{(5+\\sqrt5)(5-\\sqrt5)} = 10 - 2\\sqrt{20} = 10 - 4\\sqrt5$$\n\n$$d^2 = 14 - 4\\sqrt5 \\quad\\Longrightarrow\\quad a = 14,\\ b = -4 \\quad\\Longrightarrow\\quad a - b = \\mathbf{18}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2026-p2-q17",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 17,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "angle-between-two-curves-at-their-intersection",
+   "format": "numerical",
+   "marking_section": "mat-s4",
+   "marking_scheme": {
+    "section": "mat-s4",
+    "section_name": "Mathematics · Section 4",
+    "full": 2,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the ellipses given by\n\n$$x^2 + 4y^2 = 1 \\quad \\text{and} \\quad 4x^2 + y^2 = 1.$$\n\nLet $P$ be the point in the first quadrant where the given ellipses intersect. If $\\theta$ is the acute angle between the tangents to the given ellipses at the point $P$, then the value of $4\\tan\\theta$ is ______.",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 7.5,
+    "text": "7.5"
+   },
+   "accepted_answers": null,
+   "answer_source": "derived",
+   "solution": "**Where they meet.**\n\nThe two ellipses are each other's reflection in $y = x$, so subtracting the equations finds the intersection in one line:\n\n$$x^2 + 4y^2 = 4x^2 + y^2 \\quad\\Longrightarrow\\quad 3y^2 = 3x^2 \\quad\\Longrightarrow\\quad y = \\pm x$$\n\nIn the first quadrant $y = x$, and then $5x^2 = 1$:\n\n$$P = \\left(\\frac{1}{\\sqrt5},\\ \\frac{1}{\\sqrt5}\\right)$$\n\n**The two slopes.**\n\nDifferentiate each implicitly at $P$, where $x = y$:\n\n$$x^2 + 4y^2 = 1:\\quad 2x + 8y\\,y' = 0 \\ \\Longrightarrow\\ m_1 = -\\frac{x}{4y} = -\\frac14$$\n\n$$4x^2 + y^2 = 1:\\quad 8x + 2y\\,y' = 0 \\ \\Longrightarrow\\ m_2 = -\\frac{4x}{y} = -4$$\n\n**The angle.**\n\n$$\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1m_2}\\right| = \\left|\\frac{-\\frac14 + 4}{1 + 1}\\right| = \\frac{15/4}{2} = \\frac{15}{8}$$\n\n$$4\\tan\\theta = \\frac{15}{2} = \\mathbf{7.5}$$",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p2-q04",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "eliminate-the-parameter",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $S$ denote the locus of the point of intersection of the pair of lines\n\n$$4x - 3y = 12\\alpha,$$\n$$4\\alpha x + 3\\alpha y = 12,$$\n\nwhere $\\alpha$ varies over the set of non-zero real numbers. Let $T$ be the tangent to $S$ passing through the points $(p,0)$ and $(0,q)$, $q > 0$, and parallel to the line $4x - \\dfrac{3}{\\sqrt2}y = 0$.\n\nThen the value of $pq$ is",
+   "options": [
+    "$-6\\sqrt2$",
+    "$-3\\sqrt2$",
+    "$-9\\sqrt2$",
+    "$-12\\sqrt2$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$-6\\sqrt2$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Eliminate $\\alpha$.**\n\nThe second line divided by $\\alpha \\ne 0$ is $4x + 3y = \\dfrac{12}{\\alpha}$. So\n\n$$4x - 3y = 12\\alpha, \\qquad 4x + 3y = \\frac{12}{\\alpha}$$\n\nMultiplying the two kills $\\alpha$ outright:\n\n$$(4x-3y)(4x+3y) = 144 \\quad\\Longrightarrow\\quad 16x^2 - 9y^2 = 144 \\quad\\Longrightarrow\\quad \\frac{x^2}{9} - \\frac{y^2}{16} = 1$$\n\nA hyperbola with $a^2 = 9$, $b^2 = 16$.\n\n**The tangent with the given slope.**\n\nThe given line has slope $m = \\dfrac{4}{3/\\sqrt2} = \\dfrac{4\\sqrt2}{3}$, and a tangent of slope $m$ to this hyperbola is\n\n$$y = mx \\pm \\sqrt{a^2m^2 - b^2} = \\frac{4\\sqrt2}{3}x \\pm \\sqrt{9\\cdot\\frac{32}{9} - 16} = \\frac{4\\sqrt2}{3}x \\pm 4$$\n\n**Read off the intercepts.**\n\nThe $y$-intercept is $q = \\pm4$, and $q > 0$ picks the $+$ sign. Then\n\n$$q = 4, \\qquad p = -\\frac{4}{m} = -\\frac{4 \\cdot 3}{4\\sqrt2} = -\\frac{3}{\\sqrt2}$$\n\n$$pq = 4 \\cdot \\left(-\\frac{3}{\\sqrt2}\\right) = -\\frac{12}{\\sqrt2} = -6\\sqrt2$$\n\nSo **(A)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p2-q06",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 6,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "locus-of-midpoints-fixed-by-an-area",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $S$ denote the locus of the mid-points of those chords of the parabola $y^2 = x$, such that the area of the region enclosed between the parabola and the chord is $\\dfrac43$. Let $\\mathcal{R}$ denote the region lying in the first quadrant, enclosed by the parabola $y^2 = x$, the curve $S$, and the lines $x = 1$ and $x = 4$.\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "$(4,\\ \\sqrt3) \\in S$",
+    "$(5,\\ \\sqrt2) \\in S$",
+    "Area of $\\mathcal{R}$ is $\\dfrac{14}{3} - 2\\sqrt3$",
+    "Area of $\\mathcal{R}$ is $\\dfrac{14}{3} - \\sqrt3$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2
+    ],
+    "text": "(1), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Parametrise the chord.**\n\nOn $y^2 = x$ write the ends as $(t_1^2, t_1)$ and $(t_2^2, t_2)$. The chord is $x = (t_1+t_2)y - t_1t_2$, and integrating in $y$ (the parabola is a function of $y$ here, which is what makes this clean):\n\n$$\\text{Area} = \\int_{t_2}^{t_1}\\Bigl[(t_1+t_2)y - t_1t_2 - y^2\\Bigr]dy = \\frac{(t_1-t_2)^3}{6}$$\n\nThe condition $\\text{Area} = \\dfrac43$ gives $(t_1-t_2)^3 = 8$, so\n\n$$t_1 - t_2 = 2$$\n\n**The locus.**\n\nFor the midpoint $(h,k)$, write $s = t_1+t_2 = 2k$ and $d = t_1 - t_2 = 2$:\n\n$$h = \\frac{t_1^2+t_2^2}{2} = \\frac{s^2+d^2}{4} = \\frac{4k^2+4}{4} = k^2+1$$\n\n$$S: \\ x = y^2 + 1$$\n\nthe same parabola shifted one unit right.\n\n**(A)** $(4,\\sqrt3)$: $3 + 1 = 4$. **True.**\n\n**(B)** $(5,\\sqrt2)$: $2 + 1 = 3 \\ne 5$. **False.**\n\n**The area of $\\mathcal{R}$.**\n\nIn the first quadrant the two curves are $y = \\sqrt{x}$ and $y = \\sqrt{x-1}$, with $\\sqrt x$ on top. Between $x = 1$ and $x = 4$:\n\n$$\\text{Area} = \\int_1^4\\left(\\sqrt{x} - \\sqrt{x-1}\\right)dx = \\left[\\frac23 x^{3/2}\\right]_1^4 - \\left[\\frac23 (x-1)^{3/2}\\right]_1^4$$\n\n$$= \\frac23(8 - 1) - \\frac23\\left(3\\sqrt3\\right) = \\frac{14}{3} - 2\\sqrt3$$\n\n**(C) is true, (D) is false.** So **(A) and (C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p1-q02",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2023-p1",
+   "qno": 2,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.locus-and-linked-conics",
+   "pattern_id": "common-tangent-to-two-curves",
+   "format": "multi",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $T_1$ and $T_2$ be two distinct common tangents to the ellipse $E: \\dfrac{x^2}{6} + \\dfrac{y^2}{3} = 1$ and the parabola $P: y^2 = 12x$. Suppose that the tangent $T_1$ touches $P$ and $E$ at the points $A_1$ and $A_2$, respectively and the tangent $T_2$ touches $P$ and $E$ at the points $A_4$ and $A_3$, respectively. Then which of the following statements is(are) true?",
+   "options": [
+    "The area of the quadrilateral $A_1A_2A_3A_4$ is 35 square units",
+    "The area of the quadrilateral $A_1A_2A_3A_4$ is 36 square units",
+    "The tangents $T_1$ and $T_2$ meet the $x$-axis at the point $(-3,0)$",
+    "The tangents $T_1$ and $T_2$ meet the $x$-axis at the point $(-6,0)$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2
+    ],
+    "text": "(1), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Find the common tangents.**\n\nWrite the tangent to the parabola in slope form. For $y^2 = 12x$, $a = 3$:\n\n$$y = mx + \\frac{3}{m}$$\n\nIt touches the ellipse $\\dfrac{x^2}{6} + \\dfrac{y^2}{3} = 1$ exactly when $c^2 = a^2m^2 + b^2$:\n\n$$\\frac{9}{m^2} = 6m^2 + 3 \\quad\\Longrightarrow\\quad 6m^4 + 3m^2 - 9 = 0 \\quad\\Longrightarrow\\quad (m^2-1)(2m^2+3) = 0$$\n\nso $m = \\pm 1$ and the two common tangents are\n\n$$T_1: y = x + 3, \\qquad T_2: y = -x - 3$$\n\nBoth meet the $x$-axis at $(-3,0)$: **(C) is true, (D) is false.**\n\n**The four points of contact.**\n\nOn the parabola, $y = mx + a/m$ touches at $\\left(\\dfrac{a}{m^2}, \\dfrac{2a}{m}\\right)$:\n\n$$A_1 = (3,\\ 6) \\quad (m=1), \\qquad A_4 = (3,\\ -6) \\quad (m=-1)$$\n\nOn the ellipse, $y = mx + c$ touches at $\\left(-\\dfrac{a^2m}{c}, \\dfrac{b^2}{c}\\right)$ with $a^2 = 6$, $b^2 = 3$:\n\n$$A_2 = (-2,\\ 1) \\quad (m=1,\\ c=3), \\qquad A_3 = (-2,\\ -1) \\quad (m=-1,\\ c=-3)$$\n\n**The area.**\n\nThe four points are symmetric about the $x$-axis, so $A_1A_4$ and $A_2A_3$ are parallel vertical sides — a trapezium:\n\n$$A_1A_4 = 12, \\qquad A_2A_3 = 2, \\qquad \\text{distance between them} = 3 - (-2) = 5$$\n\n$$\\text{Area} = \\tfrac12 (12 + 2)(5) = 35$$\n\n**(A) is true, (B) is false.** So **(A) and (C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

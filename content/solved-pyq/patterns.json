@@ -1956,6 +1956,16 @@
    "id": "focal-distances-on-an-ellipse",
    "name": "Focal distances of a point on an ellipse",
    "approach_note": "Never compute the two distances separately. For a point on an ellipse they are $a \\pm e\\,(\\text{coordinate along the major axis})$, so their **sum is $2a$** and their **product is $a^2 - e^2 c^2$** where $c$ is that coordinate — and a question asking for $f_1 f_2$ wants the product, not the individual lengths. Settle which axis is major first by comparing the denominators, because the formula uses the coordinate along *that* axis."
+  },
+  {
+   "id": "auxiliary-circle-and-the-eccentric-angle",
+   "name": "Let the eccentric angle carry both the ellipse and its auxiliary circle",
+   "approach_note": "Write the point on the circle as $(a\\cos\\theta,\\ a\\sin\\theta)$ and the point vertically below it on the ellipse as $(a\\cos\\theta,\\ b\\sin\\theta)$ — the same $\\theta$ serves both, which is what the auxiliary circle is for. Any angle measured at the centre is then an angle of $\\theta$, and the two $y$-coordinates always stand in the ratio $b : a$."
+  },
+  {
+   "id": "tangent-at-an-eccentric-angle-pinned-by-an-area",
+   "name": "An area that pins down the point of contact",
+   "approach_note": "Do not solve for the external point first. Write the unknown point of contact in eccentric-angle form, let the given area fix its $y$-coordinate, and only then put the external point on that tangent."
   }
  ],
  "mat.conics.hyperbola": [
@@ -1973,6 +1983,11 @@
    "id": "focal-distances-on-a-hyperbola",
    "name": "Focal distances of a point on a hyperbola",
    "approach_note": "The focal distances are $|e\\,c - a|$ and $e\\,c + a$, with $c$ the coordinate along the transverse axis; their **difference is $2a$**, which is the check to run at the end. Identify the orientation first: a hyperbola sharing an ellipse's foci has its transverse axis along the ellipse's major axis, so a vertical ellipse forces the $y^2/a^2 - x^2/b^2$ form. Then $ae$ is the known focal distance from the centre, $e$ is given, and $b^2 = a^2(e^2-1)$ follows."
+  },
+  {
+   "id": "focal-triangle-and-the-reflection-property",
+   "name": "The focal triangle, and the tangent that bisects its angle",
+   "approach_note": "Two facts carry these. The tangent at $P$ bisects $\\angle SPS'$, so a line through a focus parallel to the tangent meets the other focal ray at the half-angle; and the cosine rule on the focal triangle, together with $|S'P - SP| = 2a$, turns $SP \\cdot S'P \\sin^2(\\alpha/2)$ into $b^2$ — a constant, with the position of $P$ gone."
   }
  ],
  "mat.conics.locus-and-linked-conics": [
@@ -1995,6 +2010,21 @@
    "id": "common-tangent-to-two-curves",
    "name": "Common tangent to two curves",
    "approach_note": "Write the tangent in the slope form of the *harder* curve and impose the easier curve's condition on it. For $y^2 = 4ax$ that is $y = mx + a/m$; for a circle of radius $R$ about the origin the condition is simply that the distance from the centre equals $R$, which gives a quadratic in $m^2$. Keep only $m^2 > 0$, take both signs of $m$, and intersect the resulting pair — by symmetry the meeting point lies on the axis, so one coordinate is zero."
+  },
+  {
+   "id": "locus-of-midpoints-fixed-by-an-area",
+   "name": "A locus of midpoints, fixed by the area the chord cuts off",
+   "approach_note": "Parametrise the two ends of the chord, write the area it cuts from the parabola in terms of the parameters, and read what the given area forces. The midpoint's coordinates carry the sum of the parameters, the area carries their difference, and eliminating between them leaves the locus."
+  },
+  {
+   "id": "four-small-conic-facts-in-one-match",
+   "name": "Four small facts, one from each conic",
+   "approach_note": "Each entry is a short standard computation, so do them and look for the point afterwards: the radius as a distance to a tangent line, the common tangent through the tangency condition, the normal at the end of a latus rectum, and $a$ and $e$ from one focus and its own directrix."
+  },
+  {
+   "id": "angle-between-two-curves-at-their-intersection",
+   "name": "The angle between two curves where they meet",
+   "approach_note": "Find the intersection first — with two conics that are each other's mirror image, subtracting the equations gives it in one line — then differentiate each curve implicitly at that point and put the two slopes into $\\tan\\theta = |(m_1-m_2)/(1+m_1m_2)|$."
   }
  ],
  "mat.conics.parabola": [
@@ -2012,6 +2042,21 @@
    "id": "circle-touching-a-parabola",
    "name": "Circle touching a parabola",
    "approach_note": "\"Touches\" is two conditions: the circle passes through the point, and the two curves share a tangent there. The second is handled most cheaply by putting the **centre on the normal** to the parabola at that point, which also makes the radius the distance from the centre to the point. A circle that touches the $x$-axis at $(a,0)$ has its centre at $(a, k)$ with $|k| = r$, so one unknown is already eliminated; equate the two expressions for $r$, solve, and use the sign condition given for $a$ to pick between the two circles that always come out."
+  },
+  {
+   "id": "chord-of-contact-then-work-in-the-triangle",
+   "name": "Chord of contact from an external point, then plain geometry",
+   "approach_note": "Write $T = 0$ for the external point — $yy_1 = 2a(x + x_1)$ — and intersect it with the parabola to get both points of contact. Everything after that is coordinate geometry on three known points: feet of perpendiculars, lengths, orthocentre."
+  },
+  {
+   "id": "normal-foot-on-the-axis-and-an-area-condition",
+   "name": "Where the normal meets the axis, and an area that fixes the constants",
+   "approach_note": "In slope form the normal at $(am^2, -2am)$ meets the axis at $(2a + am^2, 0)$, so the base measured from the focus is $a(1+m^2)$ and the height is $2am$. The area is then one expression in $a$ and $m$, and an integrality condition does the rest."
+  },
+  {
+   "id": "perpendicular-tangents-and-the-focal-distance",
+   "name": "Perpendicular tangents, then a focal distance",
+   "approach_note": "At $(x_0, y_0)$ on $y^2 = 4ax$ the tangent has slope $2a/y_0$, so perpendicularity fixes the second $y$ at once. Finish with the focal distance as the focal-directrix form gives it: $x + a$, never the distance formula."
   }
  ],
  "mat.definite-integration.area-under-curves": [

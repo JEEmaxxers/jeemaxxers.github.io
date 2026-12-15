@@ -1,0 +1,192 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "mat",
+ "subjectName": "Mathematics",
+ "subjectSlug": "mathematics",
+ "chapter": "mat.conics",
+ "chapterSlug": "conics",
+ "chapterFullSlug": "mat-conics",
+ "chapterName": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+ "unit": "Coordinate Geometry",
+ "subtopic": "mat.conics.ellipse",
+ "subtopicSlug": "ellipse",
+ "subtopicName": "Ellipse",
+ "patterns": [
+  {
+   "id": "auxiliary-circle-and-the-eccentric-angle",
+   "name": "Let the eccentric angle carry both the ellipse and its auxiliary circle",
+   "approach_note": "Write the point on the circle as $(a\\cos\\theta,\\ a\\sin\\theta)$ and the point vertically below it on the ellipse as $(a\\cos\\theta,\\ b\\sin\\theta)$ — the same $\\theta$ serves both, which is what the auxiliary circle is for. Any angle measured at the centre is then an angle of $\\theta$, and the two $y$-coordinates always stand in the ratio $b : a$.",
+   "count": 2
+  },
+  {
+   "id": "tangent-at-an-eccentric-angle-pinned-by-an-area",
+   "name": "An area that pins down the point of contact",
+   "approach_note": "Do not solve for the external point first. Write the unknown point of contact in eccentric-angle form, let the given area fix its $y$-coordinate, and only then put the external point on that tangent.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2024,
+  2022
+ ],
+ "formats": [
+  "multi",
+  "single"
+ ],
+ "count": 3,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p2-q07",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 7,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "auxiliary-circle-and-the-eccentric-angle",
+   "format": "multi",
+   "marking_section": "mat-s2",
+   "marking_scheme": {
+    "section": "mat-s2",
+    "section_name": "Mathematics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Let $P(x_1,y_1)$ and $Q(x_2,y_2)$ be two distinct points on the ellipse\n\n$$\\frac{x^2}{9} + \\frac{y^2}{4} = 1$$\n\nsuch that $y_1 > 0$, and $y_2 > 0$. Let $C$ denote the circle $x^2 + y^2 = 9$, and $M$ be the point $(3,0)$.\n\nSuppose the line $x = x_1$ intersects $C$ at $R$, and the line $x = x_2$ intersects $C$ at $S$, such that the $y$-coordinates of $R$ and $S$ are positive. Let $\\angle ROM = \\dfrac{\\pi}{6}$ and $\\angle SOM = \\dfrac{\\pi}{3}$, where $O$ denotes the origin $(0,0)$. Let $|XY|$ denote the length of the line segment $XY$.\n\nThen which of the following statements is (are) TRUE?",
+   "options": [
+    "The equation of the line joining $P$ and $Q$ is $2x + 3y = 3(1+\\sqrt3)$",
+    "The equation of the line joining $P$ and $Q$ is $2x + y = 3(1+\\sqrt3)$",
+    "If $N_2 = (x_2, 0)$, then $3\\,|N_2Q| = 2\\,|N_2S|$",
+    "If $N_1 = (x_1, 0)$, then $9\\,|N_1P| = 4\\,|N_1R|$"
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2
+    ],
+    "text": "(1), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**$C$ is the auxiliary circle.**\n\n$x^2+y^2 = 9$ is the circle on the major axis, so $R$ and $S$ are the auxiliary-circle points of $P$ and $Q$, and the angles given at the centre are exactly the eccentric angles:\n\n$$R = 3(\\cos\\tfrac{\\pi}{6},\\ \\sin\\tfrac{\\pi}{6}) = \\left(\\frac{3\\sqrt3}{2},\\ \\frac32\\right), \\qquad S = 3(\\cos\\tfrac{\\pi}{3},\\ \\sin\\tfrac{\\pi}{3}) = \\left(\\frac32,\\ \\frac{3\\sqrt3}{2}\\right)$$\n\nThe ellipse point below each one has the same $x$ and $\\dfrac{b}{a} = \\dfrac23$ of the $y$:\n\n$$P = \\left(\\frac{3\\sqrt3}{2},\\ 1\\right), \\qquad Q = \\left(\\frac32,\\ \\sqrt3\\right)$$\n\n**(A) and (B): the line $PQ$.**\n\n$$m = \\frac{\\sqrt3 - 1}{\\frac32 - \\frac{3\\sqrt3}{2}} = \\frac{\\sqrt3-1}{\\frac32(1-\\sqrt3)} = -\\frac23$$\n\nThrough $Q$: $\\ y - \\sqrt3 = -\\tfrac23\\left(x - \\tfrac32\\right)$, i.e.\n\n$$2x + 3y = 3 + 3\\sqrt3 = 3(1+\\sqrt3)$$\n\n**(A) is true, (B) is false.**\n\n**(C) and (D): the $2:3$ ratio.**\n\n$N_1$ and $N_2$ are the feet on the $x$-axis, so these lengths are just the $y$-coordinates, and every ellipse point is $\\dfrac{b}{a} = \\dfrac23$ of the height of its circle point:\n\n$$3|N_2Q| = 3\\sqrt3, \\qquad 2|N_2S| = 2 \\cdot \\frac{3\\sqrt3}{2} = 3\\sqrt3 \\qquad \\textbf{(C) is true}$$\n\n$$9|N_1P| = 9(1) = 9, \\qquad 4|N_1R| = 4 \\cdot \\frac32 = 6 \\qquad \\textbf{(D) is false}$$\n\nIn fact (D) could never hold: $9|N_1P| = 9 \\cdot \\tfrac23 |N_1R| = 6|N_1R|$, whatever the angle. So **(A) and (C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p1-q04",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 4,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "tangent-at-an-eccentric-angle-pinned-by-an-area",
+   "format": "single",
+   "marking_section": "mat-s1",
+   "marking_scheme": {
+    "section": "mat-s1",
+    "section_name": "Mathematics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the ellipse $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1$. Let $S(p,q)$ be a point in the first quadrant such that $\\dfrac{p^2}{9} + \\dfrac{q^2}{4} > 1$. Two tangents are drawn from $S$ to the ellipse, of which one meets the ellipse at one end point of the minor axis and the other meets the ellipse at a point $T$ in the fourth quadrant. Let $R$ be the vertex of the ellipse with positive $x$-coordinate and $O$ be the center of the ellipse. If the area of the triangle $\\triangle ORT$ is $\\dfrac32$, then which of the following options is correct?",
+   "options": [
+    "$q = 2,\\ p = 3\\sqrt3$",
+    "$q = 2,\\ p = 4\\sqrt3$",
+    "$q = 1,\\ p = 5\\sqrt3$",
+    "$q = 1,\\ p = 6\\sqrt3$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "$q = 2,\\ p = 3\\sqrt3$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Here $a = 3$, $b = 2$.\n\n**$q$ comes free.**\n\nOne tangent from $S$ touches at an end of the minor axis, $(0, \\pm 2)$. The tangent there is the horizontal line $y = \\pm 2$, and $S$ lies on it with $q > 0$, so\n\n$$q = 2$$\n\n**The area fixes $T$.**\n\n$R = (3,0)$ and $O = (0,0)$, so the triangle $ORT$ has base $OR = 3$ along the $x$-axis and height $|y_T|$:\n\n$$\\tfrac12 \\cdot 3 \\cdot |y_T| = \\tfrac32 \\quad\\Longrightarrow\\quad |y_T| = 1$$\n\nWrite $T = (3\\cos\\theta,\\ 2\\sin\\theta)$. In the fourth quadrant $\\sin\\theta < 0$ and $\\cos\\theta > 0$, so $2\\sin\\theta = -1$ gives $\\sin\\theta = -\\tfrac12$, $\\cos\\theta = \\tfrac{\\sqrt3}{2}$:\n\n$$T = \\left(\\frac{3\\sqrt3}{2},\\ -1\\right)$$\n\n**Then $p$.**\n\nThe tangent at $T$ is\n\n$$\\frac{x\\cos\\theta}{3} + \\frac{y\\sin\\theta}{2} = 1 \\quad\\Longrightarrow\\quad \\frac{\\sqrt3\\,x}{6} - \\frac{y}{4} = 1$$\n\nand $S = (p, 2)$ lies on it:\n\n$$\\frac{\\sqrt3\\,p}{6} - \\frac12 = 1 \\quad\\Longrightarrow\\quad \\sqrt3\\,p = 9 \\quad\\Longrightarrow\\quad p = 3\\sqrt3$$\n\n**Check** that $S$ really is outside: $\\dfrac{27}{9} + \\dfrac{4}{4} = 4 > 1$. So **(A)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q18",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 18,
+   "subject": "mat",
+   "unit": "Coordinate Geometry",
+   "chapter": "mat.conics",
+   "chapter_name": "Conic Sections (Parabola, Ellipse, Hyperbola)",
+   "subtopic": "mat.conics.ellipse",
+   "pattern_id": "auxiliary-circle-and-the-eccentric-angle",
+   "format": "single",
+   "marking_section": "mat-s3",
+   "marking_scheme": {
+    "section": "mat-s3",
+    "section_name": "Mathematics · Section 3",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider the ellipse\n\n$$\\frac{x^2}{4} + \\frac{y^2}{3} = 1.$$\n\nLet $H(\\alpha, 0)$, $0 < \\alpha < 2$, be a point. A straight line drawn through $H$ parallel to the $y$-axis crosses the ellipse and its auxiliary circle at points $E$ and $F$ respectively, in the first quadrant. The tangent to the ellipse at the point $E$ intersects the positive $x$-axis at a point $G$. Suppose the straight line joining $F$ and the origin makes an angle $\\phi$ with the positive $x$-axis.\n\n**List-I**\n\n(I) If $\\phi = \\dfrac{\\pi}{4}$, then the area of the triangle $FGH$ is\n\n(II) If $\\phi = \\dfrac{\\pi}{3}$, then the area of the triangle $FGH$ is\n\n(III) If $\\phi = \\dfrac{\\pi}{6}$, then the area of the triangle $FGH$ is\n\n(IV) If $\\phi = \\dfrac{\\pi}{12}$, then the area of the triangle $FGH$ is\n\n**List-II**\n\n(P) $\\dfrac{(\\sqrt3 - 1)^4}{8}$\n\n(Q) $1$\n\n(R) $\\dfrac34$\n\n(S) $\\dfrac{1}{2\\sqrt3}$\n\n(T) $\\dfrac{3\\sqrt3}{2}$\n\nThe correct option is:",
+   "options": [
+    "(I) $\\to$ (R); (II) $\\to$ (S); (III) $\\to$ (Q); (IV) $\\to$ (P)",
+    "(I) $\\to$ (R); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)",
+    "(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)",
+    "(I) $\\to$ (Q); (II) $\\to$ (S); (III) $\\to$ (Q); (IV) $\\to$ (P)"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**One formula for all four parts.**\n\nHere $a = 2$ and $b = \\sqrt3$, so the auxiliary circle is $x^2 + y^2 = 4$. The line $x = \\alpha$ meets it at $F$, and $\\phi$ is the angle $OF$ makes with the $x$-axis, so\n\n$$F = (2\\cos\\phi,\\ 2\\sin\\phi), \\qquad \\alpha = 2\\cos\\phi$$\n\nThat is exactly what the auxiliary circle is for: $E$ sits directly below $F$, so $E$ has the same eccentric angle,\n\n$$E = (2\\cos\\phi,\\ \\sqrt3\\sin\\phi), \\qquad H = (2\\cos\\phi,\\ 0)$$\n\nThe tangent at $E$ is $\\dfrac{x\\cos\\phi}{2} + \\dfrac{y\\sin\\phi}{\\sqrt3} = 1$, which meets the $x$-axis at\n\n$$G = \\left(\\frac{2}{\\cos\\phi},\\ 0\\right)$$\n\nThe triangle $FGH$ is right-angled at $H$, with\n\n$$FH = 2\\sin\\phi, \\qquad HG = \\frac{2}{\\cos\\phi} - 2\\cos\\phi = \\frac{2\\sin^2\\phi}{\\cos\\phi}$$\n\n$$\\boxed{\\ \\text{Area} = \\tfrac12 \\cdot 2\\sin\\phi \\cdot \\frac{2\\sin^2\\phi}{\\cos\\phi} = \\frac{2\\sin^3\\phi}{\\cos\\phi}\\ }$$\n\n**Now substitute.**\n\n**(I)** $\\phi = \\pi/4$: $\\ \\dfrac{2 \\cdot (1/\\sqrt2)^3}{1/\\sqrt2} = 2\\sin^2\\phi = 1$. $\\to$ **(Q)**\n\n**(II)** $\\phi = \\pi/3$: $\\ \\dfrac{2(\\sqrt3/2)^3}{1/2} = \\dfrac{3\\sqrt3}{2}$. $\\to$ **(T)**\n\n**(III)** $\\phi = \\pi/6$: $\\ \\dfrac{2(1/2)^3}{\\sqrt3/2} = \\dfrac{1}{2\\sqrt3}$. $\\to$ **(S)**\n\n**(IV)** $\\phi = \\pi/12$: with $\\sin 15^\\circ = \\dfrac{\\sqrt3-1}{2\\sqrt2}$ and $\\cos 15^\\circ = \\dfrac{\\sqrt3+1}{2\\sqrt2}$,\n\n$$\\text{Area} = \\frac{2(\\sqrt3-1)^3}{(2\\sqrt2)^3} \\cdot \\frac{2\\sqrt2}{\\sqrt3+1} = \\frac{(\\sqrt3-1)^3}{4(\\sqrt3+1)} = \\frac{(\\sqrt3-1)^4}{4(\\sqrt3+1)(\\sqrt3-1)} = \\frac{(\\sqrt3-1)^4}{8}$$\n\n$\\to$ **(P)**, using $(\\sqrt3+1)(\\sqrt3-1) = 2$ in the last step.\n\n(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P), which is option **(C)**.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}
