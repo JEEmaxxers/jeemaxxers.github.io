@@ -63,9 +63,9 @@ counts were right throughout; only the taxonomy columns had gone stale.
 | | Questions |
 | --- | ---: |
 | In the batch | 510 |
-| **Published** | **67** |
+| **Published** | **82** |
 | Held (not published) | 0 |
-| Not yet transcribed | 443 |
+| Not yet transcribed | 428 |
 
 Ten papers: 2022, 2023, 2024, 2025 and 2026, Paper 1 and Paper 2. Every question
 not yet reached is staged as a held stub carrying only what a machine can know
@@ -80,6 +80,7 @@ key, and the marking scheme of its own section (section 8).
 | Mathematics — Definite Integration & Area Under Curves | 16 | 16 | 0 | 4 | 11 |
 | Chemistry — p-Block Elements (Groups 13–18) | 16 | 16 | 0 | 4 | 13 |
 | Mathematics — Conic Sections | 15 | 15 | 0 | 4 | 13 |
+| Physics — Electrostatics | 15 | 15 | 0 | 4 | 15 |
 
 The one question that had no transcription at all, `jee-advanced-2022-p1-q44`,
 is now published: its crop was blank because of the pipeline's `deblue` step,
@@ -157,12 +158,48 @@ the point drop out entirely.
 The crops for 2022 Paper 1 Q13 and Q18 were blank, like the p-block pair, and
 were recovered the same way.
 
+**Electrostatics — all 15 published, every official answer matched**
+
+Fifteen questions, every one of them officially keyed, and the derivation
+agrees with all fifteen. One of them, 2026 Paper 2 Q8, is the fourth question
+in this batch whose key credits more than one answer: it accepts (B) and (D)
+together or (D) alone, and our own derivation — the field spins the dipole up
+and then, switched off, leaves it spinning at constant rate — gives (B) and
+(D), which the key credits. The card says so.
+
+Nine of the fifteen carry a figure, and none of the archive's crops could be
+used for one: a question image is a page from the paper, and copying it would
+put the paper's own typesetting on the site. The figures are drawn instead —
+plain SVG generated from coordinates computed for each one (a regular hexagon
+with its six perpendiculars, a cone capped by a hemisphere, two coaxial
+cylinders in cross-section, six parallel sheets, four pairs of dipoles, and so
+on), stroked in `currentColor` so they follow the page's light and dark theme.
+The audit already refuses `<image>`, base64 and `xlink:href` inside a question
+SVG, so a hand-drawn vector figure is the only kind that can reach a page.
+
+Twelve patterns were new and three existing ones took a question each. Two of
+the three say something about how this chapter is set: `flux-from-enclosed-charge`
+covers both the cone-and-hemisphere question of 2022 and the cylinder question
+of 2024, and in both the answer is a solid angle and nothing else — no radius,
+no height, no integral. The deeper common thread across the chapter is that
+five of the fifteen are settled by superposition applied *backwards*: a
+configuration with one charge changed is a symmetric configuration plus a
+single charge, a stack of sheets is a running total, a locus condition is one
+algebraic identity with the parameter left symbolic.
+
+A second data defect of the same shape as the p-block one surfaced here and is
+now fixed in `scripts/solved-pyq/patch.mjs`: a stub built from the key table
+alone can carry an accepted answer with no text, because the options did not
+exist when the stub was made. The build refused to publish it, correctly. The
+patch step now fills that text in from the options once they arrive, so the
+card can name each answer the key credits.
+
 ### Combined
 
-1072 published, 15 held, 443 still to transcribe, of 1530 questions across the
+1087 published, 15 held, 428 still to transcribe, of 1530 questions across the
 three batches. Every JEE Main question in the archive has been worked through;
 JEE Advanced is under way, one chapter at a time.
-Built site: 716 pages. `node scripts/audit.mjs` passes in full (repo and dist).
+Built site: 722 pages. `node scripts/audit.mjs` passes in full (repo and dist).
 0 KaTeX render errors in `dist/`. Every internal link resolves
 (`node scripts/linkcheck.mjs`). All 15 held questions confirmed absent from
 `dist/`.

@@ -1,0 +1,302 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+ "subtopicSlug": "gauss-law-and-conductors",
+ "subtopicName": "Gauss's law and conductors",
+ "patterns": [
+  {
+   "id": "flux-from-enclosed-charge",
+   "name": "Flux through a closed surface from the charge it encloses",
+   "approach_note": "Gauss's law only cares about the charge inside: $\\phi=\\dfrac{q_{\\text{enc}}}{\\varepsilon_0}$. So the work is geometric — for each surface check which charges fall inside it, add those with their signs, and ignore everything outside however close it sits.",
+   "count": 2
+  },
+  {
+   "id": "charge-from-a-radially-varying-density",
+   "name": "Charge from a density that varies with the radius",
+   "approach_note": "Integrate $dQ = \\rho(r)\\,4\\pi r^2\\,dr$ shell by shell, then feed the enclosed charge into Gauss's law. Once the total is in hand as a function of the outer radius, each option is one substitution — and $E$ and $V$ just outside the body are $\\dfrac{Q}{4\\pi\\varepsilon_0 r^2}$ and $\\dfrac{Q}{4\\pi\\varepsilon_0 r}$.",
+   "count": 1
+  },
+  {
+   "id": "flux-through-an-open-plane-by-integration",
+   "name": "Flux through an open plane, by integration",
+   "approach_note": "Gauss's law gives nothing directly here, because the surface is not closed. Write the radial field at a point of the plane, take the component along the plane's normal, and integrate strip by strip. For a line-like field the integral collapses to $\\int \\dfrac{dy}{s^2+y^2}$, an arctangent — so the answer comes out as a difference of two angles.",
+   "count": 1
+  },
+  {
+   "id": "grounding-a-conductor-near-a-point-charge",
+   "name": "Grounding a conductor that sits near a point charge",
+   "approach_note": "Grounding forces $V = 0$ on the conductor, and for a sphere of radius $a$ with a charge $q$ at distance $d$ that means an induced charge $-\\dfrac{qa}{d}$. Cut the ground away and that charge is stuck there, whatever happens next. The potential of an isolated sphere is then read from its centre: $\\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{Q_{\\text{sphere}}}{a} + \\dfrac{q}{d}\\right)$.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2024,
+  2022
+ ],
+ "formats": [
+  "single",
+  "multi",
+  "numerical"
+ ],
+ "count": 5,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p2-q18",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 18,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-through-an-open-plane-by-integration",
+   "format": "single",
+   "marking_section": "phy-s1",
+   "marking_scheme": {
+    "section": "phy-s1",
+    "section_name": "Physics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Two co-axial conducting cylinders of same length $\\ell$ with radii $\\sqrt2 R$ and $2R$ are kept as shown in the figure. The charge on the inner cylinder is $Q$ and the outer cylinder is grounded. The annular region between the cylinders is filled with a material of dielectric constant $\\kappa = 5$. Consider an imaginary plane of the same length $\\ell$ at a distance $R$ from the common axis of the cylinders. This plane is parallel to the axis of the cylinders. The cross-sectional view of this arrangement is shown in the figure. Ignoring edge effects, the flux of the electric field through the plane is ($\\varepsilon_0$ is the permittivity of free space):",
+   "options": [
+    "$\\dfrac{Q}{30\\varepsilon_0}$",
+    "$\\dfrac{Q}{15\\varepsilon_0}$",
+    "$\\dfrac{Q}{60\\varepsilon_0}$",
+    "$\\dfrac{Q}{120\\varepsilon_0}$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "$\\dfrac{Q}{60\\varepsilon_0}$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The field, and where it is non-zero.**\n\nWith line charge density $\\lambda = Q/\\ell$ on the inner cylinder and the dielectric filling the gap,\n\n$$E(s) = \\frac{\\lambda}{2\\pi\\kappa\\varepsilon_0 s} \\quad\\text{for } \\sqrt2 R < s < 2R$$\n\nand $E = 0$ inside the inner conductor and outside the grounded outer one. So only the part of the plane lying in the annulus contributes.\n\n**Set up the integral.**\n\nPut the axis along $z$ and the plane at $x = R$, with $y$ measured across it. A point $(R, y)$ of the plane is at distance $s = \\sqrt{R^2 + y^2}$ from the axis, and the radial field there has a component along the plane's normal $\\hat x$ equal to\n\n$$E_x = E(s)\\,\\frac{R}{s} = \\frac{\\lambda}{2\\pi\\kappa\\varepsilon_0}\\,\\frac{R}{R^2 + y^2}$$\n\nThe annulus condition $2R^2 < R^2 + y^2 < 4R^2$ gives $R < |y| < \\sqrt3 R$ — two strips, one on each side.\n\n**Integrate.**\n\n$$\\Phi = 2\\ell\\int_{R}^{\\sqrt3 R}\\frac{\\lambda}{2\\pi\\kappa\\varepsilon_0}\\frac{R\\,dy}{R^2+y^2}\n= \\frac{\\lambda\\ell}{\\pi\\kappa\\varepsilon_0}\\left[\\arctan\\frac{y}{R}\\right]_{R}^{\\sqrt3 R}$$\n\n$$= \\frac{Q}{\\pi\\kappa\\varepsilon_0}\\left(\\frac{\\pi}{3} - \\frac{\\pi}{4}\\right) = \\frac{Q}{\\pi\\kappa\\varepsilon_0}\\cdot\\frac{\\pi}{12} = \\frac{Q}{12\\kappa\\varepsilon_0}$$\n\nWith $\\kappa = 5$:\n\n$$\\Phi = \\frac{Q}{60\\varepsilon_0}$$\n\n**(C).**\n\nThe two angles $\\tfrac\\pi3$ and $\\tfrac\\pi4$ are exactly the half-angles at which the plane enters and leaves the annulus — which is why the radii were chosen as $\\sqrt2 R$ and $2R$.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Cross-section of two coaxial cylinders of radii root two R and 2R, with the imaginary plane seen edge-on at distance R from the axis\"><circle cx=\"150\" cy=\"150\" r=\"120\" fill=\"none\"/><circle cx=\"150\" cy=\"150\" r=\"85\" fill=\"none\"/><path d=\"M 210 16 L 210 284\" stroke-dasharray=\"6 4\"/><path d=\"M 150 150 L 210 150\"/><path d=\"M 150 144 L 150 156 M 210 144 L 210 156\" stroke-width=\"1\"/><text x=\"180.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">R</text><path d=\"M 150.0 150.0 L 90.0 90.0\"/><path d=\"M 96.5 92.6 L 90.0 90.0 L 92.6 96.5\" fill=\"none\"/><text x=\"104.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">√2R</text><path d=\"M 150.0 150.0 L 65.0 235.0\"/><path d=\"M 67.6 228.5 L 65.0 235.0 L 71.5 232.4\" fill=\"none\"/><text x=\"88.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2R</text><circle cx=\"150.0\" cy=\"150.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2025-p2-q21",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 21,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "grounding-a-conductor-near-a-point-charge",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A positive point charge of $10^{-8}$ C is kept at a distance of $20$ cm from the center of a neutral conducting sphere of radius $10$ cm. The sphere is then grounded and the charge on the sphere is measured. The grounding is then removed and subsequently the point charge is moved by a distance of $10$ cm further away from the center of the sphere along the radial direction. Taking $\\dfrac{1}{4\\pi\\varepsilon_0} = 9\\times10^9$ N m$^2$/C$^2$ (where $\\varepsilon_0$ is the permittivity of free space), which of the following statements is/are correct:",
+   "options": [
+    "Before the grounding, the electrostatic potential of the sphere is $450$ V.",
+    "Charge flowing from the sphere to the ground because of grounding is $5\\times10^{-9}$ C.",
+    "After the grounding is removed, the charge on the sphere is $-5\\times10^{-9}$ C.",
+    "The final electrostatic potential of the sphere is $300$ V."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     1,
+     2
+    ],
+    "text": "(1), (2), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "Write $k = 9\\times10^9$, $q = 10^{-8}$ C, $a = 0.1$ m, $d = 0.2$ m.\n\n**(A) Before grounding.**\n\nThe sphere is neutral. Its induced charges are rearranged, but they contribute nothing to the potential at the centre, so\n\n$$V = \\frac{kq}{d} = \\frac{(9\\times10^9)(10^{-8})}{0.2} = 450\\ \\text{V}$$\n\n**True.**\n\n**(B) and (C) The grounding.**\n\nGrounding forces $V = 0$ on the sphere. Reading the potential at the centre, with induced charge $Q'$ on the sphere,\n\n$$\\frac{kQ'}{a} + \\frac{kq}{d} = 0 \\quad\\Longrightarrow\\quad Q' = -\\frac{qa}{d} = -(10^{-8})\\frac{0.1}{0.2} = -5\\times10^{-9}\\ \\text{C}$$\n\nNegative charge $5$ nC arrives from the earth, i.e. positive charge $5\\times10^{-9}$ C flows from the sphere to the ground. **(B) is true.**\n\nOnce the earth connection is cut, that charge has nowhere to go, so the sphere keeps $-5\\times10^{-9}$ C. **(C) is true.**\n\n**(D) After the charge is moved.**\n\nNow $d' = 0.3$ m and the sphere is isolated with $Q' = -5$ nC:\n\n$$V = \\frac{kQ'}{a} + \\frac{kq}{d'} = \\frac{(9\\times10^9)(-5\\times10^{-9})}{0.1} + \\frac{(9\\times10^9)(10^{-8})}{0.3} = -450 + 300 = -150\\ \\text{V}$$\n\nNot $300$ V — and not even positive. **(D) is false.**\n\n**(A), (B) and (C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q27",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-from-enclosed-charge",
+   "format": "numerical",
+   "marking_section": "phy-s3",
+   "marking_scheme": {
+    "section": "phy-s3",
+    "section_name": "Physics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A charge is kept at the central point P of a cylindrical region. The two edges subtend a half-angle $\\theta$ at P, as shown in the figure. When $\\theta = 30^\\circ$, then the electric flux through the curved surface of the cylinder is $\\Phi$. If $\\theta = 60^\\circ$, then the electric flux through the curved surface becomes $\\Phi/\\sqrt n$, where the value of $n$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Account for the flux by solid angle.**\n\nThe charge $q$ at P sends out a total flux $q/\\varepsilon_0$, shared between the two flat faces and the curved surface. Each flat face is seen from P inside a cone of half-angle $\\theta$ about the axis, and a cone of half-angle $\\theta$ subtends solid angle\n\n$$\\Omega = 2\\pi(1 - \\cos\\theta)$$\n\nSo the two flat faces together take\n\n$$\\Phi_{\\text{faces}} = \\frac{q}{4\\pi\\varepsilon_0}\\cdot 2\\cdot 2\\pi(1-\\cos\\theta) = \\frac{q}{\\varepsilon_0}\\left(1 - \\cos\\theta\\right)$$\n\nand what is left goes through the curved surface:\n\n$$\\boxed{\\Phi_{\\text{curved}} = \\frac{q}{\\varepsilon_0} - \\frac{q}{\\varepsilon_0}(1-\\cos\\theta) = \\frac{q\\cos\\theta}{\\varepsilon_0}}$$\n\n**Compare the two cases.**\n\n$$\\theta = 30^\\circ:\\quad \\Phi = \\frac{q}{\\varepsilon_0}\\cdot\\frac{\\sqrt3}{2}\n\\qquad\\qquad\n\\theta = 60^\\circ:\\quad \\Phi' = \\frac{q}{\\varepsilon_0}\\cdot\\frac{1}{2}$$\n\n$$\\frac{\\Phi'}{\\Phi} = \\frac{1/2}{\\sqrt3/2} = \\frac{1}{\\sqrt3}$$\n\nSo $\\Phi' = \\Phi/\\sqrt3$ and\n\n$$n = \\boxed{3}$$",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 320\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A charge at the central point of a cylinder, with the rims of the two flat faces subtending a half-angle theta at it\"><ellipse cx=\"165\" cy=\"50\" rx=\"86\" ry=\"20\" fill=\"none\"/><path d=\"M 79 50 L 79 270\"/><path d=\"M 251 50 L 251 270\"/><path d=\"M 79 270 A 86 20 0 0 0 251 270\"/><path d=\"M 165 18 L 165 302\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M 165 160 L 251 50\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M 165 160 L 79 50\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M 165 160 L 251 270\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M 165 160 L 79 270\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><circle cx=\"165.0\" cy=\"160.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"149.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">P</text><path d=\"M 169 130 A 30 30 0 0 1 185 138\" stroke-width=\"1\"/><text x=\"187.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text><path d=\"M 169 190 A 30 30 0 0 0 185 182\" stroke-width=\"1\"/><text x=\"187.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q24",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 24,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-from-enclosed-charge",
+   "format": "numerical",
+   "marking_section": "phy-s1",
+   "marking_scheme": {
+    "section": "phy-s1",
+    "section_name": "Physics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A charge $q$ is surrounded by a closed surface consisting of an inverted cone of height $h$ and base radius $R$, and a hemisphere of radius $R$ as shown in the figure. The electric flux through the conical surface is $\\dfrac{nq}{6\\varepsilon_0}$ (in SI units). The value of $n$ is",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 3,
+    "text": "3"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The charge sits at the centre of the flat circular rim shared by the two pieces.**\n\nThat is the key geometric fact: $q$ lies in the plane of the circle of radius $R$, at its centre. The hemisphere sits above that plane and the cone hangs below it.\n\n**Split the total flux by solid angle.**\n\nThe whole closed surface encloses $q$, so by Gauss's law\n\n$$\\Phi_{\\text{total}} = \\frac{q}{\\varepsilon_0}$$\n\nEverything that leaves upward from the charge — the whole upper half of space, a solid angle of $2\\pi$ out of $4\\pi$ — crosses the hemisphere. Everything that leaves downward crosses the conical surface. By symmetry those two halves carry the flux equally:\n\n$$\\Phi_{\\text{cone}} = \\frac{1}{2}\\cdot\\frac{q}{\\varepsilon_0} = \\frac{q}{2\\varepsilon_0} = \\frac{3q}{6\\varepsilon_0}$$\n\nNote that neither $h$ nor $R$ appears: the cone's shape does not matter, only the solid angle it subtends at the charge.\n\n$$n = \\boxed{3}$$",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 320\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"An inverted cone of height h and base radius R capped by a hemisphere, with a charge at the centre of the shared circular rim\"><path d=\"M 88 140 A 92 92 0 0 1 272 140\"/><ellipse cx=\"180\" cy=\"140\" rx=\"92\" ry=\"16\" fill=\"none\"/><path d=\"M 88 140 L 180 310 L 272 140\"/><circle cx=\"186.0\" cy=\"140.0\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"202.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">q</text><path d=\"M 88 140 L 180 140\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><text x=\"134.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">R</text><path d=\"M 62 140 L 62 310\"/><path d=\"M 56 140 L 68 140 M 56 310 L 68 310\" stroke-width=\"1\"/><text x=\"48.0\" y=\"225.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">h</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q27",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 27,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "charge-from-a-radially-varying-density",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2,
+      "read_from": "mat-s2"
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1,
+      "read_from": "mat-s2"
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "In the figure, the inner (shaded) region $A$ represents a sphere of radius $r_A = 1$, within which the electrostatic charge density varies with the radial distance $r$ from the center as $\\rho_A = kr$, where $k$ is positive. In the spherical shell $B$ of outer radius $r_B$, the electrostatic charge density varies as $\\rho_B = \\dfrac{2k}{r}$. Assume that dimensions are taken care of. All physical quantities are in their SI units. Which of the following statement(s) is(are) correct?",
+   "options": [
+    "If $r_B = \\sqrt{\\dfrac{3}{2}}$, then the electric field is zero everywhere outside $B$.",
+    "If $r_B = \\dfrac{3}{2}$, then the electric potential just outside $B$ is $\\dfrac{k}{\\varepsilon_0}$.",
+    "If $r_B = 2$, then the total charge of the configuration is $15\\pi k$.",
+    "If $r_B = \\dfrac{5}{2}$, then the magnitude of the electric field just outside $B$ is $\\dfrac{13\\pi k}{\\varepsilon_0}$."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "If $r_B = \\dfrac{3}{2}$, then the electric potential just outside $B$ is $\\dfrac{k}{\\varepsilon_0}$."
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Total charge, once and for all.**\n\nInner sphere, $0 \\le r \\le 1$ with $\\rho_A = kr$:\n\n$$Q_A = \\int_0^1 kr\\,(4\\pi r^2)\\,dr = 4\\pi k\\int_0^1 r^3\\,dr = \\pi k$$\n\nShell, $1 \\le r \\le r_B$ with $\\rho_B = \\dfrac{2k}{r}$:\n\n$$Q_B = \\int_1^{r_B} \\frac{2k}{r}\\,(4\\pi r^2)\\,dr = 8\\pi k \\int_1^{r_B} r\\,dr = 4\\pi k\\left(r_B^2 - 1\\right)$$\n\n$$\\boxed{Q = Q_A + Q_B = \\pi k\\left(4r_B^2 - 3\\right)}$$\n\nEvery option is now one substitution.\n\n**(A) $r_B = \\sqrt{3/2}$.** Then $4r_B^2 - 3 = 6 - 3 = 3$, so $Q = 3\\pi k \\ne 0$ and the field outside is not zero. (For $Q$ to vanish we would need $r_B = \\tfrac{\\sqrt3}{2}$, which is less than $1$ and so not a shell at all.) **False.**\n\n**(B) $r_B = 3/2$.** Then $4r_B^2 - 3 = 9 - 3 = 6$, so $Q = 6\\pi k$, and just outside\n\n$$V = \\frac{Q}{4\\pi\\varepsilon_0 r_B} = \\frac{6\\pi k}{4\\pi\\varepsilon_0 \\cdot \\tfrac32} = \\frac{k}{\\varepsilon_0}$$\n\n**True.**\n\n**(C) $r_B = 2$.** Then $4r_B^2 - 3 = 16 - 3 = 13$, so $Q = 13\\pi k$, not $15\\pi k$. **False.**\n\n**(D) $r_B = 5/2$.** Then $4r_B^2 - 3 = 25 - 3 = 22$, so $Q = 22\\pi k$ and\n\n$$E = \\frac{Q}{4\\pi\\varepsilon_0 r_B^2} = \\frac{22\\pi k}{4\\pi\\varepsilon_0\\cdot\\tfrac{25}{4}} = \\frac{22k}{25\\varepsilon_0}$$\n\nwhich is nothing like $\\dfrac{13\\pi k}{\\varepsilon_0}$. **False.**\n\n**(B) only.**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A sphere A of radius r_A inside a spherical shell B of outer radius r_B, concentric\"><circle cx=\"165\" cy=\"150\" r=\"120\" fill=\"none\"/><circle cx=\"165\" cy=\"150\" r=\"62\" fill=\"currentColor\" fill-opacity=\"0.10\"/><path d=\"M 165.0 150.0 L 209.0 106.0\"/><path d=\"M 206.4 112.5 L 209.0 106.0 L 202.5 108.6\" fill=\"none\"/><text x=\"195.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">r</text><text x=\"203\" y=\"102\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\" font-style=\"italic\">A</text><path d=\"M 165.0 150.0 L 250.0 235.0\"/><path d=\"M 243.5 232.4 L 250.0 235.0 L 247.4 228.5\" fill=\"none\"/><text x=\"245.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">r</text><text x=\"253\" y=\"230\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\" font-style=\"italic\">B</text><text x=\"139.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">A</text><text x=\"69.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">B</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

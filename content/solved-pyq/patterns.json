@@ -3509,6 +3509,16 @@
    "id": "null-point-between-two-charges",
    "name": "Where the field of two charges cancels",
    "approach_note": "Set the magnitudes equal, $\\dfrac{kq_1}{x^2} = \\dfrac{kq_2}{(r-x)^2}$, and take square roots rather than expanding: $\\dfrac{r-x}{x} = \\sqrt{q_2/q_1}$ gives $x$ in one line. For two **like** charges the null point lies between them; for unlike charges it lies outside, beyond the smaller one."
+  },
+  {
+   "id": "symmetric-charges-with-one-replaced",
+   "name": "Equal charges on a symmetric figure, with one of them changed",
+   "approach_note": "Never add the six fields one by one. Equal charges at the corners of a symmetric figure give zero field at the centre, so a configuration with one charge changed from $q$ to $x$ is that zero plus a single charge $x-q$ sitting at one corner. Potential is easier still: every charge is the same distance from the centre, so only the total charge matters."
+  },
+  {
+   "id": "stack-of-charged-sheets",
+   "name": "A stack of charged sheets, region by region",
+   "approach_note": "For infinite sheets the field in a gap depends only on what is to its left and what is to its right: $E = \\dfrac{\\sigma_{\\text{left}} - \\sigma_{\\text{right}}}{2\\varepsilon_0}$. When the densities add to zero overall, this is just $\\dfrac{1}{\\varepsilon_0}$ times the running total of the sheets passed so far, which makes the whole stack one line of arithmetic. Potential differences are then $\\sum E_k d$ with signs kept."
   }
  ],
  "phy.electrostatics.electric-dipole": [
@@ -3521,6 +3531,21 @@
    "id": "dipole-oscillating-in-a-uniform-field",
    "name": "Dipole oscillating in a uniform field",
    "approach_note": "Small oscillations of a dipole about the field direction have $\\omega=\\sqrt{\\dfrac{pE}{I}}$, so the frequency depends on the field only through $\\sqrt{E}$. When extra fields are switched on, add them as vectors first and use the magnitude of the resultant — the direction of the equilibrium shifts but the frequency does not care about it."
+  },
+  {
+   "id": "dipole-potential-fixed-by-the-moment",
+   "name": "Far potential of a dipole, fixed by its moment alone",
+   "approach_note": "At a distant point only $\\vec p \\cdot \\hat r$ matters: $V = \\dfrac{\\vec p \\cdot \\hat r}{4\\pi\\varepsilon_0 r^2}$. Moving the two charges about changes $\\vec p$ and nothing else, so the new potential is the old one scaled by the ratio of the two values of $\\vec p \\cdot \\hat r$ — no distances need to be recomputed."
+  },
+  {
+   "id": "dipole-in-the-field-of-a-charged-shell",
+   "name": "Dipole oscillating in the field of a charged shell",
+   "approach_note": "The torque is $-pE\\sin\\theta$ whatever makes $E$, so $\\omega^2 = \\dfrac{pE}{I}$ for small angles. The whole question is then what $E$ is where the dipole sits: for a uniformly charged shell that is $\\dfrac{\\sigma R^2}{\\varepsilon_0 r^2}$ outside and exactly zero inside, so inside there is no oscillation at all."
+  },
+  {
+   "id": "dipole-spun-up-by-a-field-then-released",
+   "name": "A dipole spun up by a field, then let go",
+   "approach_note": "In a uniform field the net force is zero, so the centre of mass never moves: all the energy goes into rotation about it, with $I = 2m(d/2)^2$. Use $\\Delta K = -\\Delta U = pE(\\cos\\theta_f' - \\cos\\theta_i')$ measured from the field direction. Once the field is switched off there is no torque, so whatever $\\omega$ the dipole has at that moment it keeps."
   }
  ],
  "phy.electrostatics.gauss-law-and-conductors": [
@@ -3543,6 +3568,21 @@
    "id": "charge-density-and-curvature",
    "name": "Surface charge density follows the curvature",
    "approach_note": "On an isolated charged conductor the whole surface is at one potential, and charge piles up where the surface curves most sharply: $\\sigma \\propto 1/R_{\\text{curv}}$, so sharp points carry the highest density and flat or gently curved regions the lowest. Points related by the figure's symmetry carry equal density, and that pairing is usually what the options turn on."
+  },
+  {
+   "id": "charge-from-a-radially-varying-density",
+   "name": "Charge from a density that varies with the radius",
+   "approach_note": "Integrate $dQ = \\rho(r)\\,4\\pi r^2\\,dr$ shell by shell, then feed the enclosed charge into Gauss's law. Once the total is in hand as a function of the outer radius, each option is one substitution — and $E$ and $V$ just outside the body are $\\dfrac{Q}{4\\pi\\varepsilon_0 r^2}$ and $\\dfrac{Q}{4\\pi\\varepsilon_0 r}$."
+  },
+  {
+   "id": "flux-through-an-open-plane-by-integration",
+   "name": "Flux through an open plane, by integration",
+   "approach_note": "Gauss's law gives nothing directly here, because the surface is not closed. Write the radial field at a point of the plane, take the component along the plane's normal, and integrate strip by strip. For a line-like field the integral collapses to $\\int \\dfrac{dy}{s^2+y^2}$, an arctangent — so the answer comes out as a difference of two angles."
+  },
+  {
+   "id": "grounding-a-conductor-near-a-point-charge",
+   "name": "Grounding a conductor that sits near a point charge",
+   "approach_note": "Grounding forces $V = 0$ on the conductor, and for a sphere of radius $a$ with a charge $q$ at distance $d$ that means an induced charge $-\\dfrac{qa}{d}$. Cut the ground away and that charge is stuck there, whatever happens next. The potential of an isolated sphere is then read from its centre: $\\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{Q_{\\text{sphere}}}{a} + \\dfrac{q}{d}\\right)$."
   }
  ],
  "phy.electrostatics.potential-energy-and-work": [
@@ -3560,6 +3600,26 @@
    "id": "charged-drop-balanced-between-plates",
    "name": "Charged drop held up between parallel plates",
    "approach_note": "Balance weight against electric force: $qE=mg$ with $m=\\rho\\cdot\\tfrac43\\pi r^3$, then convert the field to a potential difference with $V=Ed$. Finish by deciding which plate must be at the higher potential — the field has to push the charge upward, so for a positive drop the field points up and the lower plate is the positive one."
+  },
+  {
+   "id": "one-dimensional-motion-read-from-the-energy",
+   "name": "Where the particle can go, read off the energy curve",
+   "approach_note": "Add the electrostatic energy and the energy of the extra constant force into a single $U(z)$, then stop calculating forces. A particle released at rest at $z_0$ moves downhill in $U$, and it reaches a point only if $U$ there is not above $U(z_0)$. Finding where $U'(z) = 0$ settles which way it goes, and comparing two values of $U$ settles whether it gets there."
+  },
+  {
+   "id": "small-oscillations-from-coulomb-energy",
+   "name": "Small oscillations about a Coulomb equilibrium",
+   "approach_note": "Write the interaction energy in terms of one coordinate measured along the path the body is free to move on, expand it about the equilibrium to second order, and read $k_{\\text{eff}}$ off $U \\approx U_0 + \\tfrac12 k_{\\text{eff}} x^2$. Using arc length as the coordinate is what keeps $\\omega^2 = k_{\\text{eff}}/m$ honest on a curved track."
+  },
+  {
+   "id": "potential-by-superposing-two-sources",
+   "name": "Potential difference by superposing two sources",
+   "approach_note": "With more than one charged body, do each separately and add — the wire's $\\dfrac{\\lambda}{2\\pi\\varepsilon_0}\\ln\\dfrac{b}{a}$ and the shell's $\\dfrac{kQ}{R}$ inside, $\\dfrac{kQ}{r}$ outside. Check for each point whether it is inside or outside each body before writing its term."
+  },
+  {
+   "id": "locus-of-equal-potential-magnitude",
+   "name": "The locus where two charges give equal potential",
+   "approach_note": "$|V_1| = |V_2|$ is $r_2 = |m| r_1$, the Apollonius condition. Square it, and the $x^2 + y^2$ terms survive with coefficient $1 - m^2$: a circle in general, and a straight line exactly when $m = \\pm 1$. Do the algebra once with $m$ symbolic and every option is a substitution."
   }
  ],
  "phy.em-waves.displacement-current-intensity-and-pressure": [

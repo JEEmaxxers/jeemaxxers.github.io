@@ -1285,9 +1285,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "locus-of-equal-potential-magnitude",
    "format": "multi",
    "marking_section": "phy-s2",
    "marking_scheme": {
@@ -1315,8 +1315,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Two charges $Q_1 = q$ and $Q_2 = mq$ are placed at the points $P_1(a, b)$ and $P_2(ma, mb)$, respectively, in the $XY$ plane, where $a, b \\ne 0$ and $m \\ne 0, 1$. If $V_1$ is the potential at a point in the $XY$ plane due to charge $Q_1$ and $V_2$ is the potential at that point due to charge $Q_2$. Correct statement(s) for the points at which $|V_1| = |V_2|$ is/are:",
+   "options": [
+    "For $m = -1$, locus of these points is $ax + by = 0$.",
+    "For $m = 2$, the locus of these points is a circle of radius $\\dfrac23\\sqrt{a^2+b^2}$ centered at $\\left(\\dfrac23 a, \\dfrac23 b\\right)$.",
+    "For $m = -2$, the locus of these points is a circle of radius $2\\sqrt{a^2+b^2}$ centered at $(2a, 2b)$.",
+    "For $m = -3$, locus of these points is $3bx + 3ay = 0$."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1328,10 +1333,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**Turn the condition into geometry.**\n\n$$|V_1| = |V_2| \\quad\\Longleftrightarrow\\quad \\frac{|q|}{r_1} = \\frac{|mq|}{r_2} \\quad\\Longleftrightarrow\\quad r_2 = |m|\\,r_1$$\n\nwhere $r_1$ is the distance from $P_1(a,b)$ and $r_2$ the distance from $P_2(ma, mb)$. Squaring:\n\n$$(x - ma)^2 + (y - mb)^2 = m^2\\left[(x-a)^2 + (y-b)^2\\right]$$\n\n**Expand once, with $m$ symbolic.**\n\n$$x^2 + y^2 - 2m(ax + by) + m^2(a^2+b^2) = m^2\\left[x^2+y^2 - 2(ax+by) + a^2+b^2\\right]$$\n\nThe $m^2(a^2+b^2)$ terms cancel, leaving\n\n$$(1-m^2)(x^2+y^2) - 2m(1-m)(ax+by) = 0$$\n\nand dividing by $1-m \\ne 0$:\n\n$$\\boxed{(1+m)(x^2+y^2) = 2m(ax+by)}$$\n\nEvery option is now a substitution.\n\n**(A) $m = -1$.** The quadratic term dies:\n\n$$0 = -2(ax+by) \\quad\\Longrightarrow\\quad ax + by = 0 \\quad \\textbf{True.}$$\n\n(This is the perpendicular bisector-like line through the origin — the only case where the locus is straight.)\n\n**(B) $m = 2$.** $3(x^2+y^2) = 4(ax+by)$, i.e.\n\n$$x^2 + y^2 - \\frac43(ax+by) = 0$$\n\na circle with centre $\\left(\\tfrac23 a, \\tfrac23 b\\right)$ and radius $\\sqrt{\\tfrac49 a^2 + \\tfrac49 b^2} = \\tfrac23\\sqrt{a^2+b^2}$. **True.**\n\n**(C) $m = -2$.** $-(x^2+y^2) = -4(ax+by)$, i.e.\n\n$$x^2+y^2 - 4(ax+by) = 0$$\n\ncentre $(2a, 2b)$, radius $\\sqrt{4a^2+4b^2} = 2\\sqrt{a^2+b^2}$. **True.**\n\n**(D) $m = -3$.** $-2(x^2+y^2) = -6(ax+by)$, i.e.\n\n$$x^2+y^2 = 3(ax+by)$$\n\na circle of centre $\\left(\\tfrac32 a, \\tfrac32 b\\right)$ — not the line $3bx + 3ay = 0$. **False.**\n\n**(A), (B) and (C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2026-p2-q26",
@@ -1345,9 +1350,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-spun-up-by-a-field-then-released",
    "format": "multi",
    "marking_section": "phy-s2",
    "marking_scheme": {
@@ -1375,11 +1380,20 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Consider an electric dipole comprising two charges $+q$ and $-q$ each with mass $m$, separated by a fixed distance $d$ and initially at rest with its dipole moment pointing along $\\hat\\imath$. A uniform electric field $E\\hat\\jmath$ is turned on at time $t = 0$ and it is turned off at $t = t_f$, when the dipole moment makes an angle $\\theta_f$ with $\\hat\\imath$. Neglecting any sources of energy loss, correct option(s) is/are:",
+   "options": [
+    "The center of mass of the dipole is deflected towards $\\hat\\jmath$ in the presence of the field.",
+    "If the magnitude of the final angular velocity $\\omega_f = \\sqrt{\\dfrac{2qE}{md}}$, then $\\theta_f = \\dfrac{\\pi}{6}$.",
+    "If $\\theta_f = \\pi/3$, then the change in kinetic energy of the dipole is given by $2\\sqrt3\\,qEd$.",
+    "For $\\theta_f = \\pi/4$, the dipole rotates around its center of mass with a constant angular velocity after $t > t_f$."
+   ],
    "answer": {
-    "kind": "unknown",
-    "text": ""
+    "kind": "options",
+    "indices": [
+     1,
+     3
+    ],
+    "text": "(2), (4)"
    },
    "accepted_answers": [
     {
@@ -1393,14 +1407,15 @@
     {
      "kind": "option",
      "index": 3,
-     "text": ""
+     "text": "For $\\theta_f = \\pi/4$, the dipole rotates around its center of mass with a constant angular velocity after $t > t_f$."
     }
    ],
    "answer_source": "official",
-   "solution": "",
+   "solution": "**(A) The centre of mass.**\n\nThe forces on the two charges are $+qE\\hat\\jmath$ and $-qE\\hat\\jmath$: equal and opposite, because the field is uniform. The net force is zero, so the centre of mass — at rest to begin with — never moves. **False.**\n\n**The energy balance.**\n\nThe dipole turns about its centre of mass, with\n\n$$I = 2m\\left(\\frac{d}{2}\\right)^2 = \\frac{md^2}{2}$$\n\nIts energy in the field is $U = -\\vec p\\cdot\\vec E$. Initially $\\vec p \\parallel \\hat\\imath$ is perpendicular to $\\vec E \\parallel \\hat\\jmath$, so $U_i = 0$; when $\\vec p$ has turned by $\\theta$ from $\\hat\\imath$ it makes an angle $\\tfrac\\pi2 - \\theta$ with $\\hat\\jmath$, so\n\n$$U(\\theta) = -qdE\\sin\\theta, \\qquad K(\\theta) = -\\Delta U = qdE\\sin\\theta$$\n\n**(B) $\\omega_f = \\sqrt{\\dfrac{2qE}{md}}$.**\n\n$$K = \\frac12 I\\omega_f^2 = \\frac12\\cdot\\frac{md^2}{2}\\cdot\\frac{2qE}{md} = \\frac{qEd}{2}$$\n\nSetting that equal to $qEd\\sin\\theta_f$ gives $\\sin\\theta_f = \\tfrac12$, so $\\theta_f = \\dfrac{\\pi}{6}$. **True.**\n\n**(C) $\\theta_f = \\pi/3$.**\n\n$$\\Delta K = qEd\\sin\\frac{\\pi}{3} = \\frac{\\sqrt3}{2}qEd$$\n\nnot $2\\sqrt3\\,qEd$ — too large by a factor of $4$. **False.**\n\n**(D) After the field is switched off.**\n\nWith no field there is no torque about the centre of mass, so the angular momentum, and hence $\\omega$, stays at whatever value it had at $t_f$. The dipole spins steadily about its (stationary) centre of mass. **True.**\n\n**(B) and (D).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits either (B) and (D) together, or (D) alone."
   },
   {
    "id": "jee-advanced-2026-p2-q27",

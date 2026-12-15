@@ -137,6 +137,16 @@ for (const [id, p] of Object.entries(patch)) {
   // One line on why the official key accepts more than one answer, shown on the card beside them.
   if (p.accepted_note !== undefined) q.accepted_note = p.accepted_note;
 
+  /* A stub made from the key table alone can carry an accepted answer with no text, because the
+   * options were not transcribed yet. They are now, so fill it in - the card has to be able to name
+   * each answer the key credits. */
+  for (const a of q.accepted_answers ?? []) {
+    if (a.text) continue;
+    if (a.kind === "option") a.text = q.options?.[a.index] ?? "";
+    else if (a.kind === "options") a.text = a.indices.map((i) => `(${i + 1})`).join(", ");
+    else if (a.kind === "value") a.text = String(a.value);
+  }
+
   /* A question whose official key accepts several answers is published only when our own derivation
    * matches one of them. The transcriber supplies that derivation in the patch - the one case where a
    * patch may carry an answer for an officially keyed question - and it is checked here rather than

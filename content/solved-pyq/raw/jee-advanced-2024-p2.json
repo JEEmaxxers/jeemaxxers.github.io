@@ -1085,9 +1085,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-in-the-field-of-a-charged-shell",
    "format": "multi",
    "marking_section": "phy-s2",
    "marking_scheme": {
@@ -1115,8 +1115,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "A small electric dipole $\\vec p_0$, having a moment of inertia $I$ about its center, is kept at a distance $r$ from the center of a spherical shell of radius $R$. The surface charge density $\\sigma$ is uniformly distributed on the spherical shell. The dipole is initially oriented at a small angle $\\theta$ as shown in the figure. While staying at a distance $r$, the dipole is free to rotate about its center. If released from rest, then which of the following statement(s) is(are) correct? [$\\varepsilon_0$ is the permittivity of free space.]",
+   "options": [
+    "The dipole will undergo small oscillations at any finite value of $r$.",
+    "The dipole will undergo small oscillations at any finite value of $r > R$.",
+    "The dipole will undergo small oscillations with an angular frequency of $\\sqrt{\\dfrac{2\\sigma p_0}{\\varepsilon_0 I}}$ at $r = 2R$.",
+    "The dipole will undergo small oscillations with an angular frequency of $\\sqrt{\\dfrac{\\sigma p_0}{100\\,\\varepsilon_0 I}}$ at $r = 10R$."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1127,10 +1132,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The field of the shell.**\n\nTotal charge $Q = 4\\pi R^2\\sigma$, so\n\n$$E(r) = \\begin{cases} 0, & r < R \\\\[4pt] \\dfrac{Q}{4\\pi\\varepsilon_0 r^2} = \\dfrac{\\sigma R^2}{\\varepsilon_0 r^2}, & r > R\\end{cases}$$\n\n**The oscillation.**\n\nFor a dipole tilted by a small angle $\\theta$ from the local field, the restoring torque is $-p_0E\\sin\\theta \\approx -p_0E\\theta$, so\n\n$$I\\ddot\\theta = -p_0 E\\,\\theta \\quad\\Longrightarrow\\quad \\omega^2 = \\frac{p_0 E}{I}$$\n\n**(A).** Inside the shell $E = 0$ exactly, so there is no restoring torque at all and the dipole just stays as it is. **False.**\n\n**(B).** Outside, $E > 0$ for every finite $r > R$, so the dipole always oscillates. **True.**\n\n**(C) $r = 2R$.**\n\n$$E = \\frac{\\sigma R^2}{\\varepsilon_0 (2R)^2} = \\frac{\\sigma}{4\\varepsilon_0}, \\qquad \\omega = \\sqrt{\\frac{\\sigma p_0}{4\\varepsilon_0 I}} = \\frac12\\sqrt{\\frac{\\sigma p_0}{\\varepsilon_0 I}}$$\n\nThe option claims $\\sqrt{\\dfrac{2\\sigma p_0}{\\varepsilon_0 I}}$, larger by a factor $2\\sqrt2$. **False.**\n\n**(D) $r = 10R$.**\n\n$$E = \\frac{\\sigma R^2}{\\varepsilon_0(10R)^2} = \\frac{\\sigma}{100\\,\\varepsilon_0}, \\qquad \\omega = \\sqrt{\\frac{\\sigma p_0}{100\\,\\varepsilon_0 I}}$$\n\n**True.**\n\n**(B) and (D).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A small dipole at distance r from the centre of a uniformly charged spherical shell of radius R, tilted by a small angle from the radial direction\"><circle cx=\"165\" cy=\"210\" r=\"88\" fill=\"none\"/><path d=\"M 165 210 L 165 40\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M 131.0 76.0 L 181.0 40.0\"/><path d=\"M 177.4 46.0 L 181.0 40.0 L 174.2 41.6\" fill=\"none\"/><text x=\"195.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">p</text><text x=\"203\" y=\"48\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">0</text><path d=\"M 161 56 A 18 18 0 0 1 174 47\" stroke-width=\"1\"/><text x=\"147.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text><path d=\"M 119.0 210.0 L 119.0 44.0\"/><path d=\"M 121.7 50.4 L 119.0 44.0 L 116.3 50.4\" fill=\"none\"/><text x=\"105.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">r</text><path d=\"M 165.0 210.0 L 227.0 148.0\"/><path d=\"M 224.4 154.5 L 227.0 148.0 L 220.5 150.6\" fill=\"none\"/><text x=\"209.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">R</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q23",
@@ -1343,9 +1348,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-from-enclosed-charge",
    "format": "numerical",
    "marking_section": "phy-s3",
    "marking_scheme": {
@@ -1357,7 +1362,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "A charge is kept at the central point P of a cylindrical region. The two edges subtend a half-angle $\\theta$ at P, as shown in the figure. When $\\theta = 30^\\circ$, then the electric flux through the curved surface of the cylinder is $\\Phi$. If $\\theta = 60^\\circ$, then the electric flux through the curved surface becomes $\\Phi/\\sqrt n$, where the value of $n$ is",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1366,10 +1371,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Account for the flux by solid angle.**\n\nThe charge $q$ at P sends out a total flux $q/\\varepsilon_0$, shared between the two flat faces and the curved surface. Each flat face is seen from P inside a cone of half-angle $\\theta$ about the axis, and a cone of half-angle $\\theta$ subtends solid angle\n\n$$\\Omega = 2\\pi(1 - \\cos\\theta)$$\n\nSo the two flat faces together take\n\n$$\\Phi_{\\text{faces}} = \\frac{q}{4\\pi\\varepsilon_0}\\cdot 2\\cdot 2\\pi(1-\\cos\\theta) = \\frac{q}{\\varepsilon_0}\\left(1 - \\cos\\theta\\right)$$\n\nand what is left goes through the curved surface:\n\n$$\\boxed{\\Phi_{\\text{curved}} = \\frac{q}{\\varepsilon_0} - \\frac{q}{\\varepsilon_0}(1-\\cos\\theta) = \\frac{q\\cos\\theta}{\\varepsilon_0}}$$\n\n**Compare the two cases.**\n\n$$\\theta = 30^\\circ:\\quad \\Phi = \\frac{q}{\\varepsilon_0}\\cdot\\frac{\\sqrt3}{2}\n\\qquad\\qquad\n\\theta = 60^\\circ:\\quad \\Phi' = \\frac{q}{\\varepsilon_0}\\cdot\\frac{1}{2}$$\n\n$$\\frac{\\Phi'}{\\Phi} = \\frac{1/2}{\\sqrt3/2} = \\frac{1}{\\sqrt3}$$\n\nSo $\\Phi' = \\Phi/\\sqrt3$ and\n\n$$n = \\boxed{3}$$",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 320\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A charge at the central point of a cylinder, with the rims of the two flat faces subtending a half-angle theta at it\"><ellipse cx=\"165\" cy=\"50\" rx=\"86\" ry=\"20\" fill=\"none\"/><path d=\"M 79 50 L 79 270\"/><path d=\"M 251 50 L 251 270\"/><path d=\"M 79 270 A 86 20 0 0 0 251 270\"/><path d=\"M 165 18 L 165 302\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M 165 160 L 251 50\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M 165 160 L 79 50\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M 165 160 L 251 270\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M 165 160 L 79 270\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><circle cx=\"165.0\" cy=\"160.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"149.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">P</text><path d=\"M 169 130 A 30 30 0 0 1 185 138\" stroke-width=\"1\"/><text x=\"187.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text><path d=\"M 169 190 A 30 30 0 0 0 185 182\" stroke-width=\"1\"/><text x=\"187.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q28",
@@ -1423,9 +1428,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "potential-by-superposing-two-sources",
    "format": "numerical",
    "marking_section": "phy-s3",
    "marking_scheme": {
@@ -1437,7 +1442,7 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
+   "question": "An infinitely long thin wire, having a uniform charge density per unit length of $5$ nC/m, is passing through a spherical shell of radius $1$ m, as shown in the figure. A $10$ nC charge is distributed uniformly over the spherical shell. If the configuration of the charges remains static, the magnitude of the potential difference between points P and R, in Volt, is [Given: In SI units $\\dfrac{1}{4\\pi\\varepsilon_0} = 9\\times10^9$, $\\ln 2 = 0.7$. Ignore the area pierced by the wire.]",
    "options": [],
    "answer": {
     "kind": "value",
@@ -1446,10 +1451,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Treat the wire and the shell separately, then add.**\n\nP is $0.5$ m from the wire and $0.5$ m from the centre, so it is **inside** the shell. R is $2$ m from the wire and $2$ m from the centre, so it is **outside**.\n\n**The wire.** For an infinite line of charge,\n\n$$V(a) - V(b) = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln\\frac{b}{a} = 2k\\lambda\\ln\\frac{b}{a}, \\qquad 2k\\lambda = 2(9\\times10^9)(5\\times10^{-9}) = 90$$\n\n$$\\Delta V_{\\text{wire}} = 90\\,\\ln\\frac{2}{0.5} = 90\\ln 4 = 90(2\\ln 2) = 90(1.4) = 126\\ \\text{V}$$\n\n**The shell.** Charge $Q = 10$ nC on a shell of radius $1$ m, so $kQ = (9\\times10^9)(10\\times10^{-9}) = 90$ V$\\cdot$m.\n\n$$V_{\\text{P}} = \\frac{kQ}{R_{\\text{shell}}} = \\frac{90}{1} = 90\\ \\text{V} \\quad (\\text{constant inside}), \\qquad V_{\\text{R}} = \\frac{kQ}{2} = 45\\ \\text{V}$$\n\n$$\\Delta V_{\\text{shell}} = 90 - 45 = 45\\ \\text{V}$$\n\n**Add.**\n\n$$V_{\\text{P}} - V_{\\text{R}} = 126 + 45 = \\boxed{171\\ \\text{V}}$$",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"An infinite charged wire passing through the centre of a spherical shell of radius 1 m, with P at 0.5 m and R at 2 m from the wire\"><circle cx=\"150\" cy=\"165\" r=\"100\" fill=\"none\"/><path d=\"M 150.0 315.0 L 150.0 24.0\"/><path d=\"M 152.7 30.4 L 150.0 24.0 L 147.3 30.4\" fill=\"none\"/><text x=\"132.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">∞</text><text x=\"124.0\" y=\"315.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">−∞</text><path d=\"M 50 165 L 350 165\" stroke-dasharray=\"6 5\" stroke-width=\"1\"/><circle cx=\"150.0\" cy=\"165.0\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 150.0 165.0 L 80.0 95.0\"/><path d=\"M 86.5 97.6 L 80.0 95.0 L 82.6 101.5\" fill=\"none\"/><text x=\"104.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">1 m</text><circle cx=\"200.0\" cy=\"165.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"200.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">P</text><circle cx=\"350.0\" cy=\"165.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"350.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">R</text><path d=\"M 150 191 L 200 191\"/><text x=\"175.0\" y=\"209.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">0.5 m</text><path d=\"M 150 231 L 350 231\"/><text x=\"250.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2 m</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2024-p2-q30",

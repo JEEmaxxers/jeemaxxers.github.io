@@ -1,0 +1,163 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.coulomb-force-and-field",
+ "subtopicSlug": "coulomb-force-and-field",
+ "subtopicName": "Coulomb force and electric field",
+ "patterns": [
+  {
+   "id": "symmetric-charges-with-one-replaced",
+   "name": "Equal charges on a symmetric figure, with one of them changed",
+   "approach_note": "Never add the six fields one by one. Equal charges at the corners of a symmetric figure give zero field at the centre, so a configuration with one charge changed from $q$ to $x$ is that zero plus a single charge $x-q$ sitting at one corner. Potential is easier still: every charge is the same distance from the centre, so only the total charge matters.",
+   "count": 1
+  },
+  {
+   "id": "stack-of-charged-sheets",
+   "name": "A stack of charged sheets, region by region",
+   "approach_note": "For infinite sheets the field in a gap depends only on what is to its left and what is to its right: $E = \\dfrac{\\sigma_{\\text{left}} - \\sigma_{\\text{right}}}{2\\varepsilon_0}$. When the densities add to zero overall, this is just $\\dfrac{1}{\\varepsilon_0}$ times the running total of the sheets passed so far, which makes the whole stack one line of arithmetic. Potential differences are then $\\sum E_k d$ with signs kept.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2025,
+  2022
+ ],
+ "formats": [
+  "multi"
+ ],
+ "count": 2,
+ "questions": [
+  {
+   "id": "jee-advanced-2025-p2-q23",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2025-p2",
+   "qno": 23,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "stack-of-charged-sheets",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Six infinitely large and thin non-conducting sheets are fixed in configurations I and II. As shown in the figure, the sheets carry uniform surface charge densities which are indicated in terms of $\\sigma_0$. The separation between any two consecutive sheets is $1\\ \\mu$m. The various regions between the sheets are denoted as 1, 2, 3, 4 and 5. If $\\sigma_0 = 9\\ \\mu$C/m$^2$, then which of the following statements is/are correct: (Take permittivity of free space $\\varepsilon_0 = 9\\times10^{-12}$ F/m)",
+   "options": [
+    "In region 4 of the configuration I, the magnitude of the electric field is zero.",
+    "In region 3 of the configuration II, the magnitude of the electric field is $\\dfrac{\\sigma_0}{\\varepsilon_0}$.",
+    "Potential difference between the first and the last sheets of the configuration I is $5$ V.",
+    "Potential difference between the first and the last sheets of the configuration II is zero."
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 0,
+    "text": "In region 4 of the configuration I, the magnitude of the electric field is zero."
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**One formula for the whole stack.**\n\nIn the gap after the first $n$ sheets, the field (taking $+x$ to the right) is\n\n$$E_n = \\frac{\\sigma_{\\text{left}} - \\sigma_{\\text{right}}}{2\\varepsilon_0}$$\n\nIn both configurations the six densities add to zero, so $\\sigma_{\\text{right}} = -\\sigma_{\\text{left}}$ and this collapses to\n\n$$\\boxed{E_n = \\frac{L_n}{\\varepsilon_0}}, \\qquad L_n = \\text{running total of the first } n \\text{ sheets}$$\n\n**Configuration I** $(+\\sigma_0, -\\sigma_0, +\\sigma_0, -\\sigma_0, +\\sigma_0, -\\sigma_0)$. Running totals: $\\sigma_0,\\ 0,\\ \\sigma_0,\\ 0,\\ \\sigma_0$, so\n\n$$E = \\frac{\\sigma_0}{\\varepsilon_0},\\ 0,\\ \\frac{\\sigma_0}{\\varepsilon_0},\\ 0,\\ \\frac{\\sigma_0}{\\varepsilon_0} \\quad \\text{in regions } 1\\ldots5$$\n\n**(A)** Region 4 of I: the running total is zero, so $E = 0$. **True.**\n\n**Configuration II** $(+\\tfrac{\\sigma_0}{2}, -\\sigma_0, +\\sigma_0, -\\sigma_0, +\\sigma_0, -\\tfrac{\\sigma_0}{2})$. Running totals: $\\tfrac{\\sigma_0}{2},\\ -\\tfrac{\\sigma_0}{2},\\ \\tfrac{\\sigma_0}{2},\\ -\\tfrac{\\sigma_0}{2},\\ \\tfrac{\\sigma_0}{2}$, so every region has\n\n$$|E| = \\frac{\\sigma_0}{2\\varepsilon_0}$$\n\n**(B)** Region 3 of II: $\\dfrac{\\sigma_0}{2\\varepsilon_0}$, half of what the option claims. **False.**\n\n**The numbers.** $\\dfrac{\\sigma_0}{\\varepsilon_0} = \\dfrac{9\\times10^{-6}}{9\\times10^{-12}} = 10^6$ V/m, and each gap is $d = 10^{-6}$ m, so one gap at full field contributes exactly $1$ V.\n\n**(C)** In I the field has the same sign in regions 1, 3, 5 and vanishes in 2 and 4, so the contributions add:\n\n$$|\\Delta V| = 3\\times\\frac{\\sigma_0}{\\varepsilon_0}d = 3\\ \\text{V} \\ne 5\\ \\text{V}. \\quad \\textbf{False.}$$\n\n**(D)** In II the signs alternate $+,-,+,-,+$ with equal magnitudes, so four of the five cancel in pairs and one is left:\n\n$$|\\Delta V| = \\frac{\\sigma_0}{2\\varepsilon_0}d = 0.5\\ \\text{V} \\ne 0. \\quad \\textbf{False.}$$\n\n**(A) only.**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 230\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Two configurations of six parallel charged sheets, with the five regions between them numbered\"><path d=\"M 40 70 L 40 180\"/><text x=\"40.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 94 70 L 94 180\"/><text x=\"94.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 148 70 L 148 180\"/><text x=\"148.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 202 70 L 202 180\"/><text x=\"202.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 256 70 L 256 180\"/><text x=\"256.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 310 70 L 310 180\"/><text x=\"310.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><text x=\"67.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">1</text><text x=\"121.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2</text><text x=\"175.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">3</text><text x=\"229.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">4</text><text x=\"283.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">5</text><text x=\"175.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">Configuration I</text><path d=\"M 390 70 L 390 180\"/><text x=\"390.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀/2</text><path d=\"M 444 70 L 444 180\"/><text x=\"444.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 498 70 L 498 180\"/><text x=\"498.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 552 70 L 552 180\"/><text x=\"552.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 606 70 L 606 180\"/><text x=\"606.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 660 70 L 660 180\"/><text x=\"660.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀/2</text><text x=\"417.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">1</text><text x=\"471.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2</text><text x=\"525.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">3</text><text x=\"579.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">4</text><text x=\"633.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">5</text><text x=\"525.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">Configuration II</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p1-q31",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2022-p1",
+   "qno": 31,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "symmetric-charges-with-one-replaced",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Six charges are placed around a regular hexagon of side length $a$ as shown in the figure. Five of them have charge $q$, and the remaining one has charge $x$. The perpendicular from each charge to the nearest hexagon side passes through the center O of the hexagon and is bisected by the side. Which of the following statement(s) is(are) correct in SI units?",
+   "options": [
+    "When $x = q$, the magnitude of the electric field at O is zero.",
+    "When $x = -q$, the magnitude of the electric field at O is $\\dfrac{q}{6\\pi\\varepsilon_0 a^2}$.",
+    "When $x = 2q$, the potential at O is $\\dfrac{7q}{4\\sqrt{3}\\,\\pi\\varepsilon_0 a}$.",
+    "When $x = -3q$, the potential at O is $-\\dfrac{3q}{4\\sqrt{3}\\,\\pi\\varepsilon_0 a}$."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     1,
+     2
+    ],
+    "text": "(1), (2), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**First, how far each charge is from O.**\n\nThe apothem of a regular hexagon of side $a$ — the perpendicular from the centre to a side — is $\\dfrac{\\sqrt3}{2}a$. Each charge sits on that perpendicular produced, and the side *bisects* the segment from the charge to O, so the charge is twice as far out:\n\n$$d = 2 \\cdot \\frac{\\sqrt3}{2}a = \\sqrt3\\,a$$\n\nAll six charges are at this same distance $\\sqrt3\\,a$ from O, spaced $60^\\circ$ apart.\n\n**(A) $x = q$.**\n\nSix equal charges at the vertices of a regular hexagon centred on O: the six field vectors have equal magnitude and directions $60^\\circ$ apart, so they cancel in pairs. The field at O is zero — **(A) is true**.\n\n**(B) $x = -q$.**\n\nWrite $-q = q + (-2q)$. The six charges $q$ give zero by (A), so all that is left is a charge $-2q$ at distance $\\sqrt3\\,a$:\n\n$$E = \\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{2q}{3a^2} = \\frac{q}{6\\pi\\varepsilon_0 a^2}$$\n\n**(B) is true.**\n\n**(C) $x = 2q$.**\n\nPotential is a scalar and every charge is at the same distance $\\sqrt3\\,a$, so only the total charge matters:\n\n$$V = \\frac{1}{4\\pi\\varepsilon_0}\\cdot\\frac{5q + 2q}{\\sqrt3\\,a} = \\frac{7q}{4\\sqrt3\\,\\pi\\varepsilon_0 a}$$\n\n**(C) is true.**\n\n**(D) $x = -3q$.**\n\nNow the total charge is $5q - 3q = 2q$, so\n\n$$V = \\frac{2q}{4\\sqrt3\\,\\pi\\varepsilon_0 a} = \\frac{q}{2\\sqrt3\\,\\pi\\varepsilon_0 a}$$\n\nwhich is positive, not $-\\dfrac{3q}{4\\sqrt3\\,\\pi\\varepsilon_0 a}$. **(D) is false.**\n\n**(A), (B) and (C).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A regular hexagon of side a with six charges, one outside each side, each on the perpendicular from the centre\"><polygon points=\"210.0,98.0 156.3,129.0 156.3,191.0 210.0,222.0 263.7,191.0 263.7,129.0\" fill=\"none\"/><path d=\"M 210 160 L 303.0 106.3\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"303.0\" cy=\"106.3\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"316.9\" y=\"102.3\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">q</text><path d=\"M 210 160 L 210.0 52.6\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"210.0\" cy=\"52.6\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"210.0\" y=\"40.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">q</text><path d=\"M 210 160 L 117.0 106.3\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"117.0\" cy=\"106.3\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"103.1\" y=\"102.3\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">q</text><path d=\"M 210 160 L 117.0 213.7\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"117.0\" cy=\"213.7\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"103.1\" y=\"225.7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">q</text><path d=\"M 210 160 L 210.0 267.4\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"210.0\" cy=\"267.4\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"210.0\" y=\"287.4\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">x</text><path d=\"M 210 160 L 303.0 213.7\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"303.0\" cy=\"213.7\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"316.9\" y=\"225.7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">q</text><circle cx=\"210.0\" cy=\"160.0\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"196.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">O</text><text x=\"248.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">a</text></svg>",
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.electric-dipole",
+ "subtopicSlug": "electric-dipole",
+ "subtopicName": "Electric dipole",
+ "patterns": [
+  {
+   "id": "resultant-field-of-two-dipoles",
+   "name": "Resultant field of two perpendicular dipoles",
+   "approach_note": "Identify where the point sits relative to each dipole: on the axis of one, $E=\\dfrac{2kp}{r^3}$, and on the equator of the other, $E=\\dfrac{kp}{r^3}$. The two fields are perpendicular, so the direction of the resultant comes straight from $\\tan\\theta=\\dfrac{E_\\perp}{E_\\parallel}$.",
+   "count": 1
+  },
+  {
+   "id": "dipole-potential-fixed-by-the-moment",
+   "name": "Far potential of a dipole, fixed by its moment alone",
+   "approach_note": "At a distant point only $\\vec p \\cdot \\hat r$ matters: $V = \\dfrac{\\vec p \\cdot \\hat r}{4\\pi\\varepsilon_0 r^2}$. Moving the two charges about changes $\\vec p$ and nothing else, so the new potential is the old one scaled by the ratio of the two values of $\\vec p \\cdot \\hat r$ — no distances need to be recomputed.",
+   "count": 1
+  },
+  {
+   "id": "dipole-in-the-field-of-a-charged-shell",
+   "name": "Dipole oscillating in the field of a charged shell",
+   "approach_note": "The torque is $-pE\\sin\\theta$ whatever makes $E$, so $\\omega^2 = \\dfrac{pE}{I}$ for small angles. The whole question is then what $E$ is where the dipole sits: for a uniformly charged shell that is $\\dfrac{\\sigma R^2}{\\varepsilon_0 r^2}$ outside and exactly zero inside, so inside there is no oscillation at all.",
+   "count": 1
+  },
+  {
+   "id": "dipole-spun-up-by-a-field-then-released",
+   "name": "A dipole spun up by a field, then let go",
+   "approach_note": "In a uniform field the net force is zero, so the centre of mass never moves: all the energy goes into rotation about it, with $I = 2m(d/2)^2$. Use $\\Delta K = -\\Delta U = pE(\\cos\\theta_f' - \\cos\\theta_i')$ measured from the field direction. Once the field is switched off there is no torque, so whatever $\\omega$ the dipole has at that moment it keeps.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2025,
+  2024,
+  2023
+ ],
+ "formats": [
+  "multi",
+  "single"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p2-q26",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 26,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-spun-up-by-a-field-then-released",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Consider an electric dipole comprising two charges $+q$ and $-q$ each with mass $m$, separated by a fixed distance $d$ and initially at rest with its dipole moment pointing along $\\hat\\imath$. A uniform electric field $E\\hat\\jmath$ is turned on at time $t = 0$ and it is turned off at $t = t_f$, when the dipole moment makes an angle $\\theta_f$ with $\\hat\\imath$. Neglecting any sources of energy loss, correct option(s) is/are:",
+   "options": [
+    "The center of mass of the dipole is deflected towards $\\hat\\jmath$ in the presence of the field.",
+    "If the magnitude of the final angular velocity $\\omega_f = \\sqrt{\\dfrac{2qE}{md}}$, then $\\theta_f = \\dfrac{\\pi}{6}$.",
+    "If $\\theta_f = \\pi/3$, then the change in kinetic energy of the dipole is given by $2\\sqrt3\\,qEd$.",
+    "For $\\theta_f = \\pi/4$, the dipole rotates around its center of mass with a constant angular velocity after $t > t_f$."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     3
+    ],
+    "text": "(2), (4)"
+   },
+   "accepted_answers": [
+    {
+     "kind": "options",
+     "indices": [
+      1,
+      3
+     ],
+     "text": "(2), (4)"
+    },
+    {
+     "kind": "option",
+     "index": 3,
+     "text": "For $\\theta_f = \\pi/4$, the dipole rotates around its center of mass with a constant angular velocity after $t > t_f$."
+    }
+   ],
+   "answer_source": "official",
+   "solution": "**(A) The centre of mass.**\n\nThe forces on the two charges are $+qE\\hat\\jmath$ and $-qE\\hat\\jmath$: equal and opposite, because the field is uniform. The net force is zero, so the centre of mass — at rest to begin with — never moves. **False.**\n\n**The energy balance.**\n\nThe dipole turns about its centre of mass, with\n\n$$I = 2m\\left(\\frac{d}{2}\\right)^2 = \\frac{md^2}{2}$$\n\nIts energy in the field is $U = -\\vec p\\cdot\\vec E$. Initially $\\vec p \\parallel \\hat\\imath$ is perpendicular to $\\vec E \\parallel \\hat\\jmath$, so $U_i = 0$; when $\\vec p$ has turned by $\\theta$ from $\\hat\\imath$ it makes an angle $\\tfrac\\pi2 - \\theta$ with $\\hat\\jmath$, so\n\n$$U(\\theta) = -qdE\\sin\\theta, \\qquad K(\\theta) = -\\Delta U = qdE\\sin\\theta$$\n\n**(B) $\\omega_f = \\sqrt{\\dfrac{2qE}{md}}$.**\n\n$$K = \\frac12 I\\omega_f^2 = \\frac12\\cdot\\frac{md^2}{2}\\cdot\\frac{2qE}{md} = \\frac{qEd}{2}$$\n\nSetting that equal to $qEd\\sin\\theta_f$ gives $\\sin\\theta_f = \\tfrac12$, so $\\theta_f = \\dfrac{\\pi}{6}$. **True.**\n\n**(C) $\\theta_f = \\pi/3$.**\n\n$$\\Delta K = qEd\\sin\\frac{\\pi}{3} = \\frac{\\sqrt3}{2}qEd$$\n\nnot $2\\sqrt3\\,qEd$ — too large by a factor of $4$. **False.**\n\n**(D) After the field is switched off.**\n\nWith no field there is no torque about the centre of mass, so the angular momentum, and hence $\\omega$, stays at whatever value it had at $t_f$. The dipole spins steadily about its (stationary) centre of mass. **True.**\n\n**(B) and (D).**",
+   "svg": null,
+   "status": "published",
+   "notes": "",
+   "accepted_note": "The official key credits either (B) and (D) together, or (D) alone."
+  },
+  {
+   "id": "jee-advanced-2025-p1-q30",
+   "exam": "jee-advanced",
+   "year": 2025,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2025-p1",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "resultant-field-of-two-dipoles",
+   "format": "single",
+   "marking_section": "phy-s4",
+   "marking_scheme": {
+    "section": "phy-s4",
+    "section_name": "Physics · Section 4",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "List-I shows four configurations, each consisting of a pair of ideal electric dipoles. Each dipole has a dipole moment of magnitude $p$, oriented as marked by arrows in the figures. In all the configurations the dipoles are fixed such that they are at a distance $2r$ apart along the $x$ direction. The midpoint of the line joining the two dipoles is $X$. The possible resultant electric fields $\\vec E$ at $X$ are given in List-II.\n\nChoose the option that describes the correct match between the entries in **List-I** to those in **List-II**.\n\n**List-II**\n\n(1) $\\vec E = 0$\n\n(2) $\\vec E = -\\dfrac{p}{2\\pi\\varepsilon_0 r^3}\\hat\\jmath$\n\n(3) $\\vec E = -\\dfrac{p}{4\\pi\\varepsilon_0 r^3}\\left(\\hat\\imath - \\hat\\jmath\\right)$\n\n(4) $\\vec E = \\dfrac{p}{4\\pi\\varepsilon_0 r^3}\\left(2\\hat\\imath - \\hat\\jmath\\right)$\n\n(5) $\\vec E = \\dfrac{p}{\\pi\\varepsilon_0 r^3}\\hat\\imath$",
+   "options": [
+    "P$\\to$3, Q$\\to$1, R$\\to$2, S$\\to$4",
+    "P$\\to$4, Q$\\to$5, R$\\to$3, S$\\to$1",
+    "P$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$5",
+    "P$\\to$2, Q$\\to$1, R$\\to$3, S$\\to$5"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 2,
+    "text": "P$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$5"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Two facts, applied four times.**\n\nEach dipole is a distance $r$ from $X$, and the line from either dipole to $X$ runs along $\\hat\\imath$. Writing $k = \\dfrac{1}{4\\pi\\varepsilon_0}$:\n\n* if the dipole points **along** that line (along $\\hat\\imath$), $X$ is an *axial* point: $\\vec E = \\dfrac{2kp}{r^3}\\hat p$;\n* if the dipole points **perpendicular** to it (along $\\pm\\hat\\jmath$), $X$ is an *equatorial* point: $\\vec E = -\\dfrac{kp}{r^3}\\hat p$.\n\n**(P) both dipoles along $+\\hat\\jmath$.** Both give equatorial fields $-\\dfrac{kp}{r^3}\\hat\\jmath$:\n\n$$\\vec E = -\\frac{2kp}{r^3}\\hat\\jmath = -\\frac{p}{2\\pi\\varepsilon_0 r^3}\\hat\\jmath \\quad\\Rightarrow\\quad \\textbf{(2)}$$\n\n**(Q) one along $+\\hat\\jmath$, one along $-\\hat\\jmath$.** The two equatorial fields are equal and opposite:\n\n$$\\vec E = 0 \\quad\\Rightarrow\\quad \\textbf{(1)}$$\n\n**(R) one along $+\\hat\\jmath$, one along $+\\hat\\imath$.** The first is equatorial, the second axial:\n\n$$\\vec E = -\\frac{kp}{r^3}\\hat\\jmath + \\frac{2kp}{r^3}\\hat\\imath = \\frac{p}{4\\pi\\varepsilon_0 r^3}\\left(2\\hat\\imath - \\hat\\jmath\\right) \\quad\\Rightarrow\\quad \\textbf{(4)}$$\n\n**(S) both along $+\\hat\\imath$.** Both are axial, and an axial field points along $\\vec p$ on either side of the dipole:\n\n$$\\vec E = \\frac{4kp}{r^3}\\hat\\imath = \\frac{p}{\\pi\\varepsilon_0 r^3}\\hat\\imath \\quad\\Rightarrow\\quad \\textbf{(5)}$$\n\nP$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$5.\n\n**(C).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 420\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Four configurations P, Q, R and S, each a pair of dipoles a distance 2r apart along x with their midpoint X\"><path d=\"M 40.0 390.0 L 40.0 352.0\"/><path d=\"M 42.7 358.4 L 40.0 352.0 L 37.3 358.4\" fill=\"none\"/><text x=\"30.0\" y=\"352.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">ĵ</text><path d=\"M 40.0 390.0 L 82.0 390.0\"/><path d=\"M 75.6 392.7 L 82.0 390.0 L 75.6 387.3\" fill=\"none\"/><text x=\"90.0\" y=\"396.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">î</text><text x=\"44.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(P)</text><circle cx=\"110.0\" cy=\"70.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 70.0 L 110.0 34.0\"/><path d=\"M 112.7 40.4 L 110.0 34.0 L 107.3 40.4\" fill=\"none\"/><circle cx=\"240.0\" cy=\"70.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 70.0 L 240.0 34.0\"/><path d=\"M 242.7 40.4 L 240.0 34.0 L 237.3 40.4\" fill=\"none\"/><path d=\"M 112 70 L 238 70\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"70.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text><text x=\"44.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(Q)</text><circle cx=\"110.0\" cy=\"150.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 150.0 L 110.0 114.0\"/><path d=\"M 112.7 120.4 L 110.0 114.0 L 107.3 120.4\" fill=\"none\"/><circle cx=\"240.0\" cy=\"150.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 150.0 L 240.0 186.0\"/><path d=\"M 237.3 179.6 L 240.0 186.0 L 242.7 179.6\" fill=\"none\"/><path d=\"M 112 150 L 238 150\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"150.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text><text x=\"44.0\" y=\"235.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(R)</text><circle cx=\"110.0\" cy=\"230.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 230.0 L 110.0 194.0\"/><path d=\"M 112.7 200.4 L 110.0 194.0 L 107.3 200.4\" fill=\"none\"/><circle cx=\"240.0\" cy=\"230.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 230.0 L 280.0 230.0\"/><path d=\"M 273.6 232.7 L 280.0 230.0 L 273.6 227.3\" fill=\"none\"/><path d=\"M 112 230 L 238 230\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"230.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text><text x=\"44.0\" y=\"315.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(S)</text><circle cx=\"110.0\" cy=\"310.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 310.0 L 150.0 310.0\"/><path d=\"M 143.6 312.7 L 150.0 310.0 L 143.6 307.3\" fill=\"none\"/><circle cx=\"240.0\" cy=\"310.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 310.0 L 280.0 310.0\"/><path d=\"M 273.6 312.7 L 280.0 310.0 L 273.6 307.3\" fill=\"none\"/><path d=\"M 112 310 L 238 310\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"310.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"301.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q22",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 22,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-in-the-field-of-a-charged-shell",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A small electric dipole $\\vec p_0$, having a moment of inertia $I$ about its center, is kept at a distance $r$ from the center of a spherical shell of radius $R$. The surface charge density $\\sigma$ is uniformly distributed on the spherical shell. The dipole is initially oriented at a small angle $\\theta$ as shown in the figure. While staying at a distance $r$, the dipole is free to rotate about its center. If released from rest, then which of the following statement(s) is(are) correct? [$\\varepsilon_0$ is the permittivity of free space.]",
+   "options": [
+    "The dipole will undergo small oscillations at any finite value of $r$.",
+    "The dipole will undergo small oscillations at any finite value of $r > R$.",
+    "The dipole will undergo small oscillations with an angular frequency of $\\sqrt{\\dfrac{2\\sigma p_0}{\\varepsilon_0 I}}$ at $r = 2R$.",
+    "The dipole will undergo small oscillations with an angular frequency of $\\sqrt{\\dfrac{\\sigma p_0}{100\\,\\varepsilon_0 I}}$ at $r = 10R$."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     1,
+     3
+    ],
+    "text": "(2), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**The field of the shell.**\n\nTotal charge $Q = 4\\pi R^2\\sigma$, so\n\n$$E(r) = \\begin{cases} 0, & r < R \\\\[4pt] \\dfrac{Q}{4\\pi\\varepsilon_0 r^2} = \\dfrac{\\sigma R^2}{\\varepsilon_0 r^2}, & r > R\\end{cases}$$\n\n**The oscillation.**\n\nFor a dipole tilted by a small angle $\\theta$ from the local field, the restoring torque is $-p_0E\\sin\\theta \\approx -p_0E\\theta$, so\n\n$$I\\ddot\\theta = -p_0 E\\,\\theta \\quad\\Longrightarrow\\quad \\omega^2 = \\frac{p_0 E}{I}$$\n\n**(A).** Inside the shell $E = 0$ exactly, so there is no restoring torque at all and the dipole just stays as it is. **False.**\n\n**(B).** Outside, $E > 0$ for every finite $r > R$, so the dipole always oscillates. **True.**\n\n**(C) $r = 2R$.**\n\n$$E = \\frac{\\sigma R^2}{\\varepsilon_0 (2R)^2} = \\frac{\\sigma}{4\\varepsilon_0}, \\qquad \\omega = \\sqrt{\\frac{\\sigma p_0}{4\\varepsilon_0 I}} = \\frac12\\sqrt{\\frac{\\sigma p_0}{\\varepsilon_0 I}}$$\n\nThe option claims $\\sqrt{\\dfrac{2\\sigma p_0}{\\varepsilon_0 I}}$, larger by a factor $2\\sqrt2$. **False.**\n\n**(D) $r = 10R$.**\n\n$$E = \\frac{\\sigma R^2}{\\varepsilon_0(10R)^2} = \\frac{\\sigma}{100\\,\\varepsilon_0}, \\qquad \\omega = \\sqrt{\\frac{\\sigma p_0}{100\\,\\varepsilon_0 I}}$$\n\n**True.**\n\n**(B) and (D).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"A small dipole at distance r from the centre of a uniformly charged spherical shell of radius R, tilted by a small angle from the radial direction\"><circle cx=\"165\" cy=\"210\" r=\"88\" fill=\"none\"/><path d=\"M 165 210 L 165 40\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M 131.0 76.0 L 181.0 40.0\"/><path d=\"M 177.4 46.0 L 181.0 40.0 L 174.2 41.6\" fill=\"none\"/><text x=\"195.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">p</text><text x=\"203\" y=\"48\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">0</text><path d=\"M 161 56 A 18 18 0 0 1 174 47\" stroke-width=\"1\"/><text x=\"147.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">θ</text><path d=\"M 119.0 210.0 L 119.0 44.0\"/><path d=\"M 121.7 50.4 L 119.0 44.0 L 116.3 50.4\" fill=\"none\"/><text x=\"105.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">r</text><path d=\"M 165.0 210.0 L 227.0 148.0\"/><path d=\"M 224.4 154.5 L 227.0 148.0 L 220.5 150.6\" fill=\"none\"/><text x=\"209.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">R</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2023-p2-q18",
+   "exam": "jee-advanced",
+   "year": 2023,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2023-p2",
+   "qno": 18,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-potential-fixed-by-the-moment",
+   "format": "single",
+   "marking_section": "phy-s1",
+   "marking_scheme": {
+    "section": "phy-s1",
+    "section_name": "Physics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "An electric dipole is formed by two charges $+q$ and $-q$ located in the $xy$-plane at $(0, 2)$ mm and $(0, -2)$ mm, respectively. The electric potential at point P $(100, 100)$ mm due to the dipole is $V_0$. The charges $+q$ and $-q$ are then moved to the points $(-1, 2)$ mm and $(1, -2)$ mm, respectively. What is the value of electric potential at P due to the new dipole?",
+   "options": [
+    "$V_0/4$",
+    "$V_0/2$",
+    "$V_0/\\sqrt2$",
+    "$3V_0/4$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$V_0/2$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**P is far away, so only the dipole moment matters.**\n\nThe charges are millimetres apart; P is about $140$ mm away. At that distance\n\n$$V = \\frac{\\vec p \\cdot \\hat r}{4\\pi\\varepsilon_0 r^2}$$\n\nand since P does not move, the new potential is the old one scaled by the ratio of $\\vec p \\cdot \\hat r$.\n\nHere $\\hat r$ points from the origin to $(100, 100)$, so $\\hat r = \\dfrac{1}{\\sqrt2}(1, 1)$.\n\n**The original dipole.**\n\n$\\vec p$ points from $-q$ to $+q$, that is from $(0,-2)$ to $(0,2)$:\n\n$$\\vec p_{\\text{old}} = q\\,(0, 4)\\ \\text{mm}, \\qquad \\vec p_{\\text{old}}\\cdot\\hat r = \\frac{4q}{\\sqrt2}$$\n\n**The new dipole.**\n\nNow $+q$ is at $(-1, 2)$ and $-q$ at $(1,-2)$, so the separation vector from $-q$ to $+q$ is $(-2, 4)$:\n\n$$\\vec p_{\\text{new}} = q\\,(-2, 4)\\ \\text{mm}, \\qquad \\vec p_{\\text{new}}\\cdot\\hat r = \\frac{q(-2 + 4)}{\\sqrt2} = \\frac{2q}{\\sqrt2}$$\n\n**Ratio.**\n\n$$\\frac{V_{\\text{new}}}{V_0} = \\frac{\\vec p_{\\text{new}}\\cdot\\hat r}{\\vec p_{\\text{old}}\\cdot\\hat r} = \\frac{2}{4} = \\frac12$$\n\n$$V_{\\text{new}} = \\frac{V_0}{2}$$\n\n**(B).**\n\nWorth noticing: the new dipole is *longer* than the old one ($|\\vec p|$ grows from $4q$ to $2\\sqrt5 q$), yet the potential at P drops — because the moment has tilted away from the direction of P.",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

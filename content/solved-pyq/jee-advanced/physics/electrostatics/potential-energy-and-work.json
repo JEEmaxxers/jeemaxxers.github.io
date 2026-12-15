@@ -1,0 +1,267 @@
+{
+ "exam": "jee-advanced",
+ "examName": "JEE Advanced",
+ "subject": "phy",
+ "subjectName": "Physics",
+ "subjectSlug": "physics",
+ "chapter": "phy.electrostatics",
+ "chapterSlug": "electrostatics",
+ "chapterFullSlug": "phy-electrostatics",
+ "chapterName": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+ "unit": "Electricity & Magnetism",
+ "subtopic": "phy.electrostatics.potential-energy-and-work",
+ "subtopicSlug": "potential-energy-and-work",
+ "subtopicName": "Potential, energy and work",
+ "patterns": [
+  {
+   "id": "one-dimensional-motion-read-from-the-energy",
+   "name": "Where the particle can go, read off the energy curve",
+   "approach_note": "Add the electrostatic energy and the energy of the extra constant force into a single $U(z)$, then stop calculating forces. A particle released at rest at $z_0$ moves downhill in $U$, and it reaches a point only if $U$ there is not above $U(z_0)$. Finding where $U'(z) = 0$ settles which way it goes, and comparing two values of $U$ settles whether it gets there.",
+   "count": 1
+  },
+  {
+   "id": "small-oscillations-from-coulomb-energy",
+   "name": "Small oscillations about a Coulomb equilibrium",
+   "approach_note": "Write the interaction energy in terms of one coordinate measured along the path the body is free to move on, expand it about the equilibrium to second order, and read $k_{\\text{eff}}$ off $U \\approx U_0 + \\tfrac12 k_{\\text{eff}} x^2$. Using arc length as the coordinate is what keeps $\\omega^2 = k_{\\text{eff}}/m$ honest on a curved track.",
+   "count": 1
+  },
+  {
+   "id": "potential-by-superposing-two-sources",
+   "name": "Potential difference by superposing two sources",
+   "approach_note": "With more than one charged body, do each separately and add — the wire's $\\dfrac{\\lambda}{2\\pi\\varepsilon_0}\\ln\\dfrac{b}{a}$ and the shell's $\\dfrac{kQ}{R}$ inside, $\\dfrac{kQ}{r}$ outside. Check for each point whether it is inside or outside each body before writing its term.",
+   "count": 1
+  },
+  {
+   "id": "locus-of-equal-potential-magnitude",
+   "name": "The locus where two charges give equal potential",
+   "approach_note": "$|V_1| = |V_2|$ is $r_2 = |m| r_1$, the Apollonius condition. Square it, and the $x^2 + y^2$ terms survive with coefficient $1 - m^2$: a circle in general, and a straight line exactly when $m = \\pm 1$. Do the algebra once with $m$ symbolic and every option is a substitution.",
+   "count": 1
+  }
+ ],
+ "years": [
+  2026,
+  2024,
+  2022
+ ],
+ "formats": [
+  "multi",
+  "single",
+  "numerical"
+ ],
+ "count": 4,
+ "questions": [
+  {
+   "id": "jee-advanced-2026-p2-q25",
+   "exam": "jee-advanced",
+   "year": 2026,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2026-p2",
+   "qno": 25,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "locus-of-equal-potential-magnitude",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Two charges $Q_1 = q$ and $Q_2 = mq$ are placed at the points $P_1(a, b)$ and $P_2(ma, mb)$, respectively, in the $XY$ plane, where $a, b \\ne 0$ and $m \\ne 0, 1$. If $V_1$ is the potential at a point in the $XY$ plane due to charge $Q_1$ and $V_2$ is the potential at that point due to charge $Q_2$. Correct statement(s) for the points at which $|V_1| = |V_2|$ is/are:",
+   "options": [
+    "For $m = -1$, locus of these points is $ax + by = 0$.",
+    "For $m = 2$, the locus of these points is a circle of radius $\\dfrac23\\sqrt{a^2+b^2}$ centered at $\\left(\\dfrac23 a, \\dfrac23 b\\right)$.",
+    "For $m = -2$, the locus of these points is a circle of radius $2\\sqrt{a^2+b^2}$ centered at $(2a, 2b)$.",
+    "For $m = -3$, locus of these points is $3bx + 3ay = 0$."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     1,
+     2
+    ],
+    "text": "(1), (2), (3)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Turn the condition into geometry.**\n\n$$|V_1| = |V_2| \\quad\\Longleftrightarrow\\quad \\frac{|q|}{r_1} = \\frac{|mq|}{r_2} \\quad\\Longleftrightarrow\\quad r_2 = |m|\\,r_1$$\n\nwhere $r_1$ is the distance from $P_1(a,b)$ and $r_2$ the distance from $P_2(ma, mb)$. Squaring:\n\n$$(x - ma)^2 + (y - mb)^2 = m^2\\left[(x-a)^2 + (y-b)^2\\right]$$\n\n**Expand once, with $m$ symbolic.**\n\n$$x^2 + y^2 - 2m(ax + by) + m^2(a^2+b^2) = m^2\\left[x^2+y^2 - 2(ax+by) + a^2+b^2\\right]$$\n\nThe $m^2(a^2+b^2)$ terms cancel, leaving\n\n$$(1-m^2)(x^2+y^2) - 2m(1-m)(ax+by) = 0$$\n\nand dividing by $1-m \\ne 0$:\n\n$$\\boxed{(1+m)(x^2+y^2) = 2m(ax+by)}$$\n\nEvery option is now a substitution.\n\n**(A) $m = -1$.** The quadratic term dies:\n\n$$0 = -2(ax+by) \\quad\\Longrightarrow\\quad ax + by = 0 \\quad \\textbf{True.}$$\n\n(This is the perpendicular bisector-like line through the origin — the only case where the locus is straight.)\n\n**(B) $m = 2$.** $3(x^2+y^2) = 4(ax+by)$, i.e.\n\n$$x^2 + y^2 - \\frac43(ax+by) = 0$$\n\na circle with centre $\\left(\\tfrac23 a, \\tfrac23 b\\right)$ and radius $\\sqrt{\\tfrac49 a^2 + \\tfrac49 b^2} = \\tfrac23\\sqrt{a^2+b^2}$. **True.**\n\n**(C) $m = -2$.** $-(x^2+y^2) = -4(ax+by)$, i.e.\n\n$$x^2+y^2 - 4(ax+by) = 0$$\n\ncentre $(2a, 2b)$, radius $\\sqrt{4a^2+4b^2} = 2\\sqrt{a^2+b^2}$. **True.**\n\n**(D) $m = -3$.** $-2(x^2+y^2) = -6(ax+by)$, i.e.\n\n$$x^2+y^2 = 3(ax+by)$$\n\na circle of centre $\\left(\\tfrac32 a, \\tfrac32 b\\right)$ — not the line $3bx + 3ay = 0$. **False.**\n\n**(A), (B) and (C).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p1-q20",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 1",
+   "sitting": "Paper 1",
+   "date": "2024-p1",
+   "qno": 20,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "small-oscillations-from-coulomb-energy",
+   "format": "single",
+   "marking_section": "phy-s1",
+   "marking_scheme": {
+    "section": "phy-s1",
+    "section_name": "Physics · Section 1",
+    "full": 3,
+    "wrong": -1,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "Two beads, each with charge $q$ and mass $m$, are on a horizontal, frictionless, non-conducting, circular hoop of radius $R$. One of the beads is glued to the hoop at some point, while the other one performs small oscillations about its equilibrium position along the hoop. The square of the angular frequency of the small oscillations is given by [$\\varepsilon_0$ is the permittivity of free space.]",
+   "options": [
+    "$q^2/(4\\pi\\varepsilon_0 R^3 m)$",
+    "$q^2/(32\\pi\\varepsilon_0 R^3 m)$",
+    "$q^2/(8\\pi\\varepsilon_0 R^3 m)$",
+    "$q^2/(16\\pi\\varepsilon_0 R^3 m)$"
+   ],
+   "answer": {
+    "kind": "option",
+    "index": 1,
+    "text": "$q^2/(32\\pi\\varepsilon_0 R^3 m)$"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Energy in terms of the angle between the beads.**\n\nLet the two beads subtend an angle $\\theta$ at the centre. The straight-line distance between them is the chord\n\n$$d = 2R\\sin\\frac{\\theta}{2}$$\n\nso the Coulomb energy is\n\n$$U(\\theta) = \\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{q^2}{2R\\sin(\\theta/2)}$$\n\nThis is smallest when $\\sin(\\theta/2)$ is largest, i.e. at $\\theta = \\pi$: the free bead sits diametrically opposite the glued one.\n\n**Expand about that equilibrium.**\n\nPut $\\theta = \\pi + \\varphi$ with $\\varphi$ small. Then $\\sin\\dfrac{\\theta}{2} = \\sin\\left(\\dfrac{\\pi}{2} + \\dfrac{\\varphi}{2}\\right) = \\cos\\dfrac{\\varphi}{2} \\approx 1 - \\dfrac{\\varphi^2}{8}$, so\n\n$$U \\approx \\frac{q^2}{8\\pi\\varepsilon_0 R}\\left(1 + \\frac{\\varphi^2}{8}\\right)$$\n\n**Use arc length, not the angle, as the coordinate.**\n\nThe bead moves along the hoop, so its displacement from equilibrium is $x = R\\varphi$. Substituting $\\varphi = x/R$:\n\n$$U \\approx \\text{const} + \\frac{q^2}{64\\pi\\varepsilon_0 R^3}\\,x^2$$\n\nComparing with $U = \\text{const} + \\tfrac12 k_{\\text{eff}} x^2$,\n\n$$k_{\\text{eff}} = \\frac{q^2}{32\\pi\\varepsilon_0 R^3}$$\n\n**Frequency.**\n\n$$\\omega^2 = \\frac{k_{\\text{eff}}}{m} = \\frac{q^2}{32\\pi\\varepsilon_0 R^3 m}$$\n\n**(B).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2024-p2-q29",
+   "exam": "jee-advanced",
+   "year": 2024,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2024-p2",
+   "qno": 29,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "potential-by-superposing-two-sources",
+   "format": "numerical",
+   "marking_section": "phy-s3",
+   "marking_scheme": {
+    "section": "phy-s3",
+    "section_name": "Physics · Section 3",
+    "full": 4,
+    "wrong": 0,
+    "unanswered": 0,
+    "partial": [],
+    "source": "the paper's own section instructions"
+   },
+   "question": "An infinitely long thin wire, having a uniform charge density per unit length of $5$ nC/m, is passing through a spherical shell of radius $1$ m, as shown in the figure. A $10$ nC charge is distributed uniformly over the spherical shell. If the configuration of the charges remains static, the magnitude of the potential difference between points P and R, in Volt, is [Given: In SI units $\\dfrac{1}{4\\pi\\varepsilon_0} = 9\\times10^9$, $\\ln 2 = 0.7$. Ignore the area pierced by the wire.]",
+   "options": [],
+   "answer": {
+    "kind": "value",
+    "value": 171,
+    "text": "171"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**Treat the wire and the shell separately, then add.**\n\nP is $0.5$ m from the wire and $0.5$ m from the centre, so it is **inside** the shell. R is $2$ m from the wire and $2$ m from the centre, so it is **outside**.\n\n**The wire.** For an infinite line of charge,\n\n$$V(a) - V(b) = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln\\frac{b}{a} = 2k\\lambda\\ln\\frac{b}{a}, \\qquad 2k\\lambda = 2(9\\times10^9)(5\\times10^{-9}) = 90$$\n\n$$\\Delta V_{\\text{wire}} = 90\\,\\ln\\frac{2}{0.5} = 90\\ln 4 = 90(2\\ln 2) = 90(1.4) = 126\\ \\text{V}$$\n\n**The shell.** Charge $Q = 10$ nC on a shell of radius $1$ m, so $kQ = (9\\times10^9)(10\\times10^{-9}) = 90$ V$\\cdot$m.\n\n$$V_{\\text{P}} = \\frac{kQ}{R_{\\text{shell}}} = \\frac{90}{1} = 90\\ \\text{V} \\quad (\\text{constant inside}), \\qquad V_{\\text{R}} = \\frac{kQ}{2} = 45\\ \\text{V}$$\n\n$$\\Delta V_{\\text{shell}} = 90 - 45 = 45\\ \\text{V}$$\n\n**Add.**\n\n$$V_{\\text{P}} - V_{\\text{R}} = 126 + 45 = \\boxed{171\\ \\text{V}}$$",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"An infinite charged wire passing through the centre of a spherical shell of radius 1 m, with P at 0.5 m and R at 2 m from the wire\"><circle cx=\"150\" cy=\"165\" r=\"100\" fill=\"none\"/><path d=\"M 150.0 315.0 L 150.0 24.0\"/><path d=\"M 152.7 30.4 L 150.0 24.0 L 147.3 30.4\" fill=\"none\"/><text x=\"132.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">∞</text><text x=\"124.0\" y=\"315.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">−∞</text><path d=\"M 50 165 L 350 165\" stroke-dasharray=\"6 5\" stroke-width=\"1\"/><circle cx=\"150.0\" cy=\"165.0\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 150.0 165.0 L 80.0 95.0\"/><path d=\"M 86.5 97.6 L 80.0 95.0 L 82.6 101.5\" fill=\"none\"/><text x=\"104.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">1 m</text><circle cx=\"200.0\" cy=\"165.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"200.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">P</text><circle cx=\"350.0\" cy=\"165.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"350.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">R</text><path d=\"M 150 191 L 200 191\"/><text x=\"175.0\" y=\"209.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">0.5 m</text><path d=\"M 150 231 L 350 231\"/><text x=\"250.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2 m</text></svg>",
+   "status": "published",
+   "notes": ""
+  },
+  {
+   "id": "jee-advanced-2022-p2-q30",
+   "exam": "jee-advanced",
+   "year": 2022,
+   "session": "Paper 2",
+   "sitting": "Paper 2",
+   "date": "2022-p2",
+   "qno": 30,
+   "subject": "phy",
+   "unit": "Electricity & Magnetism",
+   "chapter": "phy.electrostatics",
+   "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
+   "subtopic": "phy.electrostatics.potential-energy-and-work",
+   "pattern_id": "one-dimensional-motion-read-from-the-energy",
+   "format": "multi",
+   "marking_section": "phy-s2",
+   "marking_scheme": {
+    "section": "phy-s2",
+    "section_name": "Physics · Section 2",
+    "full": 4,
+    "wrong": -2,
+    "unanswered": 0,
+    "partial": [
+     {
+      "marks": 3,
+      "when": "all four options are correct but only three are chosen, and all three are correct",
+      "tier": 3
+     },
+     {
+      "marks": 2,
+      "when": "three or more options are correct but only two are chosen, and both are correct",
+      "tier": 2,
+      "read_from": "mat-s2"
+     },
+     {
+      "marks": 1,
+      "when": "two or more options are correct but only one is chosen, and it is correct",
+      "tier": 1,
+      "read_from": "mat-s2"
+     }
+    ],
+    "source": "the paper's own section instructions"
+   },
+   "question": "A disk of radius $R$ with uniform positive charge density $\\sigma$ is placed on the $xy$ plane with its center at the origin. The Coulomb potential along the $z$-axis is\n\n$$V(z) = \\frac{\\sigma}{2\\varepsilon_0}\\left(\\sqrt{R^2 + z^2} - z\\right)$$\n\nA particle of positive charge $q$ is placed initially at rest at a point on the $z$ axis with $z = z_0$ and $z_0 > 0$. In addition to the Coulomb force, the particle experiences a vertical force $\\vec F = -c\\,\\hat k$ with $c > 0$. Let $\\beta = \\dfrac{2c\\varepsilon_0}{q\\sigma}$. Which of the following statement(s) is(are) correct?",
+   "options": [
+    "For $\\beta = \\dfrac14$ and $z_0 = \\dfrac{25}{7}R$, the particle reaches the origin.",
+    "For $\\beta = \\dfrac14$ and $z_0 = \\dfrac{3}{7}R$, the particle reaches the origin.",
+    "For $\\beta = \\dfrac14$ and $z_0 = \\dfrac{R}{\\sqrt3}$, the particle returns back to $z = z_0$.",
+    "For $\\beta > 1$ and $z_0 > 0$, the particle always reaches the origin."
+   ],
+   "answer": {
+    "kind": "options",
+    "indices": [
+     0,
+     2,
+     3
+    ],
+    "text": "(1), (3), (4)"
+   },
+   "accepted_answers": null,
+   "answer_source": "official",
+   "solution": "**One energy function does the whole question.**\n\nThe extra force $-c\\,\\hat k$ is constant, so it carries potential energy $+cz$. With $k_0 = \\dfrac{q\\sigma}{2\\varepsilon_0}$ and $c = \\beta k_0$,\n\n$$U(z) = qV(z) + cz = k_0\\left[\\sqrt{R^2+z^2} - z + \\beta z\\right] = k_0\\left[\\sqrt{R^2+z^2} + (\\beta-1)z\\right]$$\n\nThe particle starts at rest at $z_0$, so by energy conservation it can reach a point $z$ only if $U(z) \\le U(z_0)$, and it moves in whichever direction $U$ decreases.\n\nIn particular $U(0) = k_0 R$.\n\n**The shape of $U$ for $\\beta = \\tfrac14$.**\n\n$$\\frac{U(z)}{k_0} = \\sqrt{R^2+z^2} - \\frac34 z, \\qquad \\frac{U'(z)}{k_0} = \\frac{z}{\\sqrt{R^2+z^2}} - \\frac34$$\n\n$U' = 0$ when $\\dfrac{z}{\\sqrt{R^2+z^2}} = \\dfrac34$, i.e. $16z^2 = 9R^2 + 9z^2$, i.e.\n\n$$z_{\\min} = \\frac{3R}{\\sqrt7} \\approx 1.134\\,R$$\n\n$U$ falls from $z = 0$ to $z_{\\min}$ and rises after it. So a particle released **above** $z_{\\min}$ is pushed down, and one released **below** $z_{\\min}$ is pushed up, away from the disk.\n\n**(A) $z_0 = \\tfrac{25}{7}R$.** This is above $z_{\\min}$, so the particle heads toward the origin. It gets there provided $U(0) \\le U(z_0)$:\n\n$$\\frac{U(z_0)}{k_0} = R\\sqrt{1 + \\frac{625}{49}} - \\frac34\\cdot\\frac{25}{7}R = \\frac{\\sqrt{674}}{7}R - \\frac{75}{28}R \\approx (3.709 - 2.679)R = 1.030\\,R$$\n\nThat exceeds $U(0)/k_0 = R$, so the particle does reach the origin (arriving with a little kinetic energy left). **True.**\n\n**(B) $z_0 = \\tfrac37 R \\approx 0.43R$.** This is below $z_{\\min}$, where $U$ is decreasing in $z$ — the force pushes the particle *up*. It moves away from the disk and never reaches the origin. **False.**\n\n**(C) $z_0 = \\dfrac{R}{\\sqrt3} \\approx 0.577R$.** Again below $z_{\\min}$, so the particle moves up. Past $z_{\\min}$ the energy rises again, so there is a turning point $z_t > z_{\\min}$ with $U(z_t) = U(z_0)$; the motion is bounded and the particle comes back down to $z_0$ with zero speed. **True.** (Consistently, $U(z_0)/k_0 = \\tfrac{2R}{\\sqrt3} - \\tfrac{3R}{4\\sqrt3} = \\tfrac{5R}{4\\sqrt3} \\approx 0.72R < R$, confirming it cannot reach the origin.)\n\n**(D) $\\beta > 1$.** Then $\\beta - 1 > 0$ and\n\n$$\\frac{U(z)}{k_0} = \\sqrt{R^2+z^2} + (\\beta-1)z$$\n\nis strictly increasing for $z > 0$: both terms grow. So from any $z_0 > 0$ the particle is pushed downward the whole way, and $U(0) < U(z_0)$ guarantees it arrives. **True.**\n\n**(A), (C) and (D).**",
+   "svg": null,
+   "status": "published",
+   "notes": ""
+  }
+ ]
+}

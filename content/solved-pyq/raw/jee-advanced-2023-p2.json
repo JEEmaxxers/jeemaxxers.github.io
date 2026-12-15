@@ -914,9 +914,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "dipole-potential-fixed-by-the-moment",
    "format": "single",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -928,19 +928,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "An electric dipole is formed by two charges $+q$ and $-q$ located in the $xy$-plane at $(0, 2)$ mm and $(0, -2)$ mm, respectively. The electric potential at point P $(100, 100)$ mm due to the dipole is $V_0$. The charges $+q$ and $-q$ are then moved to the points $(-1, 2)$ mm and $(1, -2)$ mm, respectively. What is the value of electric potential at P due to the new dipole?",
+   "options": [
+    "$V_0/4$",
+    "$V_0/2$",
+    "$V_0/\\sqrt2$",
+    "$3V_0/4$"
+   ],
    "answer": {
     "kind": "option",
     "index": 1,
-    "text": ""
+    "text": "$V_0/2$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "**P is far away, so only the dipole moment matters.**\n\nThe charges are millimetres apart; P is about $140$ mm away. At that distance\n\n$$V = \\frac{\\vec p \\cdot \\hat r}{4\\pi\\varepsilon_0 r^2}$$\n\nand since P does not move, the new potential is the old one scaled by the ratio of $\\vec p \\cdot \\hat r$.\n\nHere $\\hat r$ points from the origin to $(100, 100)$, so $\\hat r = \\dfrac{1}{\\sqrt2}(1, 1)$.\n\n**The original dipole.**\n\n$\\vec p$ points from $-q$ to $+q$, that is from $(0,-2)$ to $(0,2)$:\n\n$$\\vec p_{\\text{old}} = q\\,(0, 4)\\ \\text{mm}, \\qquad \\vec p_{\\text{old}}\\cdot\\hat r = \\frac{4q}{\\sqrt2}$$\n\n**The new dipole.**\n\nNow $+q$ is at $(-1, 2)$ and $-q$ at $(1,-2)$, so the separation vector from $-q$ to $+q$ is $(-2, 4)$:\n\n$$\\vec p_{\\text{new}} = q\\,(-2, 4)\\ \\text{mm}, \\qquad \\vec p_{\\text{new}}\\cdot\\hat r = \\frac{q(-2 + 4)}{\\sqrt2} = \\frac{2q}{\\sqrt2}$$\n\n**Ratio.**\n\n$$\\frac{V_{\\text{new}}}{V_0} = \\frac{\\vec p_{\\text{new}}\\cdot\\hat r}{\\vec p_{\\text{old}}\\cdot\\hat r} = \\frac{2}{4} = \\frac12$$\n\n$$V_{\\text{new}} = \\frac{V_0}{2}$$\n\n**(B).**\n\nWorth noticing: the new dipole is *longer* than the old one ($|\\vec p|$ grows from $4q$ to $2\\sqrt5 q$), yet the potential at P drops — because the moment has tilted away from the direction of P.",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2023-p2-q19",

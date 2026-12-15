@@ -927,9 +927,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "flux-through-an-open-plane-by-integration",
    "format": "single",
    "marking_section": "phy-s1",
    "marking_scheme": {
@@ -941,19 +941,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Two co-axial conducting cylinders of same length $\\ell$ with radii $\\sqrt2 R$ and $2R$ are kept as shown in the figure. The charge on the inner cylinder is $Q$ and the outer cylinder is grounded. The annular region between the cylinders is filled with a material of dielectric constant $\\kappa = 5$. Consider an imaginary plane of the same length $\\ell$ at a distance $R$ from the common axis of the cylinders. This plane is parallel to the axis of the cylinders. The cross-sectional view of this arrangement is shown in the figure. Ignoring edge effects, the flux of the electric field through the plane is ($\\varepsilon_0$ is the permittivity of free space):",
+   "options": [
+    "$\\dfrac{Q}{30\\varepsilon_0}$",
+    "$\\dfrac{Q}{15\\varepsilon_0}$",
+    "$\\dfrac{Q}{60\\varepsilon_0}$",
+    "$\\dfrac{Q}{120\\varepsilon_0}$"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "$\\dfrac{Q}{60\\varepsilon_0}$"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**The field, and where it is non-zero.**\n\nWith line charge density $\\lambda = Q/\\ell$ on the inner cylinder and the dielectric filling the gap,\n\n$$E(s) = \\frac{\\lambda}{2\\pi\\kappa\\varepsilon_0 s} \\quad\\text{for } \\sqrt2 R < s < 2R$$\n\nand $E = 0$ inside the inner conductor and outside the grounded outer one. So only the part of the plane lying in the annulus contributes.\n\n**Set up the integral.**\n\nPut the axis along $z$ and the plane at $x = R$, with $y$ measured across it. A point $(R, y)$ of the plane is at distance $s = \\sqrt{R^2 + y^2}$ from the axis, and the radial field there has a component along the plane's normal $\\hat x$ equal to\n\n$$E_x = E(s)\\,\\frac{R}{s} = \\frac{\\lambda}{2\\pi\\kappa\\varepsilon_0}\\,\\frac{R}{R^2 + y^2}$$\n\nThe annulus condition $2R^2 < R^2 + y^2 < 4R^2$ gives $R < |y| < \\sqrt3 R$ — two strips, one on each side.\n\n**Integrate.**\n\n$$\\Phi = 2\\ell\\int_{R}^{\\sqrt3 R}\\frac{\\lambda}{2\\pi\\kappa\\varepsilon_0}\\frac{R\\,dy}{R^2+y^2}\n= \\frac{\\lambda\\ell}{\\pi\\kappa\\varepsilon_0}\\left[\\arctan\\frac{y}{R}\\right]_{R}^{\\sqrt3 R}$$\n\n$$= \\frac{Q}{\\pi\\kappa\\varepsilon_0}\\left(\\frac{\\pi}{3} - \\frac{\\pi}{4}\\right) = \\frac{Q}{\\pi\\kappa\\varepsilon_0}\\cdot\\frac{\\pi}{12} = \\frac{Q}{12\\kappa\\varepsilon_0}$$\n\nWith $\\kappa = 5$:\n\n$$\\Phi = \\frac{Q}{60\\varepsilon_0}$$\n\n**(C).**\n\nThe two angles $\\tfrac\\pi3$ and $\\tfrac\\pi4$ are exactly the half-angles at which the plane enters and leaves the annulus — which is why the radii were chosen as $\\sqrt2 R$ and $2R$.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Cross-section of two coaxial cylinders of radii root two R and 2R, with the imaginary plane seen edge-on at distance R from the axis\"><circle cx=\"150\" cy=\"150\" r=\"120\" fill=\"none\"/><circle cx=\"150\" cy=\"150\" r=\"85\" fill=\"none\"/><path d=\"M 210 16 L 210 284\" stroke-dasharray=\"6 4\"/><path d=\"M 150 150 L 210 150\"/><path d=\"M 150 144 L 150 156 M 210 144 L 210 156\" stroke-width=\"1\"/><text x=\"180.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">R</text><path d=\"M 150.0 150.0 L 90.0 90.0\"/><path d=\"M 96.5 92.6 L 90.0 90.0 L 92.6 96.5\" fill=\"none\"/><text x=\"104.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">√2R</text><path d=\"M 150.0 150.0 L 65.0 235.0\"/><path d=\"M 67.6 228.5 L 65.0 235.0 L 71.5 232.4\" fill=\"none\"/><text x=\"88.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2R</text><circle cx=\"150.0\" cy=\"150.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q19",
@@ -1046,9 +1051,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.gauss-law-and-conductors",
+   "pattern_id": "grounding-a-conductor-near-a-point-charge",
    "format": "multi",
    "marking_section": "phy-s2",
    "marking_scheme": {
@@ -1076,8 +1081,13 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "A positive point charge of $10^{-8}$ C is kept at a distance of $20$ cm from the center of a neutral conducting sphere of radius $10$ cm. The sphere is then grounded and the charge on the sphere is measured. The grounding is then removed and subsequently the point charge is moved by a distance of $10$ cm further away from the center of the sphere along the radial direction. Taking $\\dfrac{1}{4\\pi\\varepsilon_0} = 9\\times10^9$ N m$^2$/C$^2$ (where $\\varepsilon_0$ is the permittivity of free space), which of the following statements is/are correct:",
+   "options": [
+    "Before the grounding, the electrostatic potential of the sphere is $450$ V.",
+    "Charge flowing from the sphere to the ground because of grounding is $5\\times10^{-9}$ C.",
+    "After the grounding is removed, the charge on the sphere is $-5\\times10^{-9}$ C.",
+    "The final electrostatic potential of the sphere is $300$ V."
+   ],
    "answer": {
     "kind": "options",
     "indices": [
@@ -1089,10 +1099,10 @@
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
+   "solution": "Write $k = 9\\times10^9$, $q = 10^{-8}$ C, $a = 0.1$ m, $d = 0.2$ m.\n\n**(A) Before grounding.**\n\nThe sphere is neutral. Its induced charges are rearranged, but they contribute nothing to the potential at the centre, so\n\n$$V = \\frac{kq}{d} = \\frac{(9\\times10^9)(10^{-8})}{0.2} = 450\\ \\text{V}$$\n\n**True.**\n\n**(B) and (C) The grounding.**\n\nGrounding forces $V = 0$ on the sphere. Reading the potential at the centre, with induced charge $Q'$ on the sphere,\n\n$$\\frac{kQ'}{a} + \\frac{kq}{d} = 0 \\quad\\Longrightarrow\\quad Q' = -\\frac{qa}{d} = -(10^{-8})\\frac{0.1}{0.2} = -5\\times10^{-9}\\ \\text{C}$$\n\nNegative charge $5$ nC arrives from the earth, i.e. positive charge $5\\times10^{-9}$ C flows from the sphere to the ground. **(B) is true.**\n\nOnce the earth connection is cut, that charge has nowhere to go, so the sphere keeps $-5\\times10^{-9}$ C. **(C) is true.**\n\n**(D) After the charge is moved.**\n\nNow $d' = 0.3$ m and the sphere is isolated with $Q' = -5$ nC:\n\n$$V = \\frac{kQ'}{a} + \\frac{kq}{d'} = \\frac{(9\\times10^9)(-5\\times10^{-9})}{0.1} + \\frac{(9\\times10^9)(10^{-8})}{0.3} = -450 + 300 = -150\\ \\text{V}$$\n\nNot $300$ V — and not even positive. **(D) is false.**\n\n**(A), (B) and (C).**",
    "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q22",
@@ -1165,9 +1175,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.coulomb-force-and-field",
+   "pattern_id": "stack-of-charged-sheets",
    "format": "multi",
    "marking_section": "phy-s2",
    "marking_scheme": {
@@ -1195,19 +1205,24 @@
     ],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "Six infinitely large and thin non-conducting sheets are fixed in configurations I and II. As shown in the figure, the sheets carry uniform surface charge densities which are indicated in terms of $\\sigma_0$. The separation between any two consecutive sheets is $1\\ \\mu$m. The various regions between the sheets are denoted as 1, 2, 3, 4 and 5. If $\\sigma_0 = 9\\ \\mu$C/m$^2$, then which of the following statements is/are correct: (Take permittivity of free space $\\varepsilon_0 = 9\\times10^{-12}$ F/m)",
+   "options": [
+    "In region 4 of the configuration I, the magnitude of the electric field is zero.",
+    "In region 3 of the configuration II, the magnitude of the electric field is $\\dfrac{\\sigma_0}{\\varepsilon_0}$.",
+    "Potential difference between the first and the last sheets of the configuration I is $5$ V.",
+    "Potential difference between the first and the last sheets of the configuration II is zero."
+   ],
    "answer": {
     "kind": "option",
     "index": 0,
-    "text": ""
+    "text": "In region 4 of the configuration I, the magnitude of the electric field is zero."
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**One formula for the whole stack.**\n\nIn the gap after the first $n$ sheets, the field (taking $+x$ to the right) is\n\n$$E_n = \\frac{\\sigma_{\\text{left}} - \\sigma_{\\text{right}}}{2\\varepsilon_0}$$\n\nIn both configurations the six densities add to zero, so $\\sigma_{\\text{right}} = -\\sigma_{\\text{left}}$ and this collapses to\n\n$$\\boxed{E_n = \\frac{L_n}{\\varepsilon_0}}, \\qquad L_n = \\text{running total of the first } n \\text{ sheets}$$\n\n**Configuration I** $(+\\sigma_0, -\\sigma_0, +\\sigma_0, -\\sigma_0, +\\sigma_0, -\\sigma_0)$. Running totals: $\\sigma_0,\\ 0,\\ \\sigma_0,\\ 0,\\ \\sigma_0$, so\n\n$$E = \\frac{\\sigma_0}{\\varepsilon_0},\\ 0,\\ \\frac{\\sigma_0}{\\varepsilon_0},\\ 0,\\ \\frac{\\sigma_0}{\\varepsilon_0} \\quad \\text{in regions } 1\\ldots5$$\n\n**(A)** Region 4 of I: the running total is zero, so $E = 0$. **True.**\n\n**Configuration II** $(+\\tfrac{\\sigma_0}{2}, -\\sigma_0, +\\sigma_0, -\\sigma_0, +\\sigma_0, -\\tfrac{\\sigma_0}{2})$. Running totals: $\\tfrac{\\sigma_0}{2},\\ -\\tfrac{\\sigma_0}{2},\\ \\tfrac{\\sigma_0}{2},\\ -\\tfrac{\\sigma_0}{2},\\ \\tfrac{\\sigma_0}{2}$, so every region has\n\n$$|E| = \\frac{\\sigma_0}{2\\varepsilon_0}$$\n\n**(B)** Region 3 of II: $\\dfrac{\\sigma_0}{2\\varepsilon_0}$, half of what the option claims. **False.**\n\n**The numbers.** $\\dfrac{\\sigma_0}{\\varepsilon_0} = \\dfrac{9\\times10^{-6}}{9\\times10^{-12}} = 10^6$ V/m, and each gap is $d = 10^{-6}$ m, so one gap at full field contributes exactly $1$ V.\n\n**(C)** In I the field has the same sign in regions 1, 3, 5 and vanishes in 2 and 4, so the contributions add:\n\n$$|\\Delta V| = 3\\times\\frac{\\sigma_0}{\\varepsilon_0}d = 3\\ \\text{V} \\ne 5\\ \\text{V}. \\quad \\textbf{False.}$$\n\n**(D)** In II the signs alternate $+,-,+,-,+$ with equal magnitudes, so four of the five cancel in pairs and one is left:\n\n$$|\\Delta V| = \\frac{\\sigma_0}{2\\varepsilon_0}d = 0.5\\ \\text{V} \\ne 0. \\quad \\textbf{False.}$$\n\n**(A) only.**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 230\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Two configurations of six parallel charged sheets, with the five regions between them numbered\"><path d=\"M 40 70 L 40 180\"/><text x=\"40.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 94 70 L 94 180\"/><text x=\"94.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 148 70 L 148 180\"/><text x=\"148.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 202 70 L 202 180\"/><text x=\"202.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 256 70 L 256 180\"/><text x=\"256.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 310 70 L 310 180\"/><text x=\"310.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><text x=\"67.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">1</text><text x=\"121.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2</text><text x=\"175.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">3</text><text x=\"229.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">4</text><text x=\"283.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">5</text><text x=\"175.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">Configuration I</text><path d=\"M 390 70 L 390 180\"/><text x=\"390.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀/2</text><path d=\"M 444 70 L 444 180\"/><text x=\"444.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 498 70 L 498 180\"/><text x=\"498.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 552 70 L 552 180\"/><text x=\"552.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀</text><path d=\"M 606 70 L 606 180\"/><text x=\"606.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">+σ₀</text><path d=\"M 660 70 L 660 180\"/><text x=\"660.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">−σ₀/2</text><text x=\"417.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">1</text><text x=\"471.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">2</text><text x=\"525.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">3</text><text x=\"579.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">4</text><text x=\"633.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">5</text><text x=\"525.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">Configuration II</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p2-q24",

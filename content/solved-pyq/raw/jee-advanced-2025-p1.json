@@ -1466,9 +1466,9 @@
    "unit": "Electricity & Magnetism",
    "chapter": "phy.electrostatics",
    "chapter_name": "Electrostatics: Charges, Field, Gauss's Law, Potential",
-   "chapter_source": "classifier",
-   "subtopic": null,
-   "pattern_id": null,
+   "chapter_source": "verified",
+   "subtopic": "phy.electrostatics.electric-dipole",
+   "pattern_id": "resultant-field-of-two-dipoles",
    "format": "single",
    "marking_section": "phy-s4",
    "marking_scheme": {
@@ -1480,19 +1480,24 @@
     "partial": [],
     "source": "the paper's own section instructions"
    },
-   "question": "",
-   "options": [],
+   "question": "List-I shows four configurations, each consisting of a pair of ideal electric dipoles. Each dipole has a dipole moment of magnitude $p$, oriented as marked by arrows in the figures. In all the configurations the dipoles are fixed such that they are at a distance $2r$ apart along the $x$ direction. The midpoint of the line joining the two dipoles is $X$. The possible resultant electric fields $\\vec E$ at $X$ are given in List-II.\n\nChoose the option that describes the correct match between the entries in **List-I** to those in **List-II**.\n\n**List-II**\n\n(1) $\\vec E = 0$\n\n(2) $\\vec E = -\\dfrac{p}{2\\pi\\varepsilon_0 r^3}\\hat\\jmath$\n\n(3) $\\vec E = -\\dfrac{p}{4\\pi\\varepsilon_0 r^3}\\left(\\hat\\imath - \\hat\\jmath\\right)$\n\n(4) $\\vec E = \\dfrac{p}{4\\pi\\varepsilon_0 r^3}\\left(2\\hat\\imath - \\hat\\jmath\\right)$\n\n(5) $\\vec E = \\dfrac{p}{\\pi\\varepsilon_0 r^3}\\hat\\imath$",
+   "options": [
+    "P$\\to$3, Q$\\to$1, R$\\to$2, S$\\to$4",
+    "P$\\to$4, Q$\\to$5, R$\\to$3, S$\\to$1",
+    "P$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$5",
+    "P$\\to$2, Q$\\to$1, R$\\to$3, S$\\to$5"
+   ],
    "answer": {
     "kind": "option",
     "index": 2,
-    "text": ""
+    "text": "P$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$5"
    },
    "accepted_answers": null,
    "answer_source": "official",
-   "solution": "",
-   "svg": null,
-   "status": "held",
-   "notes": "awaiting transcription"
+   "solution": "**Two facts, applied four times.**\n\nEach dipole is a distance $r$ from $X$, and the line from either dipole to $X$ runs along $\\hat\\imath$. Writing $k = \\dfrac{1}{4\\pi\\varepsilon_0}$:\n\n* if the dipole points **along** that line (along $\\hat\\imath$), $X$ is an *axial* point: $\\vec E = \\dfrac{2kp}{r^3}\\hat p$;\n* if the dipole points **perpendicular** to it (along $\\pm\\hat\\jmath$), $X$ is an *equatorial* point: $\\vec E = -\\dfrac{kp}{r^3}\\hat p$.\n\n**(P) both dipoles along $+\\hat\\jmath$.** Both give equatorial fields $-\\dfrac{kp}{r^3}\\hat\\jmath$:\n\n$$\\vec E = -\\frac{2kp}{r^3}\\hat\\jmath = -\\frac{p}{2\\pi\\varepsilon_0 r^3}\\hat\\jmath \\quad\\Rightarrow\\quad \\textbf{(2)}$$\n\n**(Q) one along $+\\hat\\jmath$, one along $-\\hat\\jmath$.** The two equatorial fields are equal and opposite:\n\n$$\\vec E = 0 \\quad\\Rightarrow\\quad \\textbf{(1)}$$\n\n**(R) one along $+\\hat\\jmath$, one along $+\\hat\\imath$.** The first is equatorial, the second axial:\n\n$$\\vec E = -\\frac{kp}{r^3}\\hat\\jmath + \\frac{2kp}{r^3}\\hat\\imath = \\frac{p}{4\\pi\\varepsilon_0 r^3}\\left(2\\hat\\imath - \\hat\\jmath\\right) \\quad\\Rightarrow\\quad \\textbf{(4)}$$\n\n**(S) both along $+\\hat\\imath$.** Both are axial, and an axial field points along $\\vec p$ on either side of the dipole:\n\n$$\\vec E = \\frac{4kp}{r^3}\\hat\\imath = \\frac{p}{\\pi\\varepsilon_0 r^3}\\hat\\imath \\quad\\Rightarrow\\quad \\textbf{(5)}$$\n\nP$\\to$2, Q$\\to$1, R$\\to$4, S$\\to$5.\n\n**(C).**",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 420\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"ui-sans-serif, system-ui, sans-serif\" font-size=\"13\" role=\"img\" aria-label=\"Four configurations P, Q, R and S, each a pair of dipoles a distance 2r apart along x with their midpoint X\"><path d=\"M 40.0 390.0 L 40.0 352.0\"/><path d=\"M 42.7 358.4 L 40.0 352.0 L 37.3 358.4\" fill=\"none\"/><text x=\"30.0\" y=\"352.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">ĵ</text><path d=\"M 40.0 390.0 L 82.0 390.0\"/><path d=\"M 75.6 392.7 L 82.0 390.0 L 75.6 387.3\" fill=\"none\"/><text x=\"90.0\" y=\"396.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">î</text><text x=\"44.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(P)</text><circle cx=\"110.0\" cy=\"70.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 70.0 L 110.0 34.0\"/><path d=\"M 112.7 40.4 L 110.0 34.0 L 107.3 40.4\" fill=\"none\"/><circle cx=\"240.0\" cy=\"70.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 70.0 L 240.0 34.0\"/><path d=\"M 242.7 40.4 L 240.0 34.0 L 237.3 40.4\" fill=\"none\"/><path d=\"M 112 70 L 238 70\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"70.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text><text x=\"44.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(Q)</text><circle cx=\"110.0\" cy=\"150.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 150.0 L 110.0 114.0\"/><path d=\"M 112.7 120.4 L 110.0 114.0 L 107.3 120.4\" fill=\"none\"/><circle cx=\"240.0\" cy=\"150.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 150.0 L 240.0 186.0\"/><path d=\"M 237.3 179.6 L 240.0 186.0 L 242.7 179.6\" fill=\"none\"/><path d=\"M 112 150 L 238 150\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"150.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text><text x=\"44.0\" y=\"235.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(R)</text><circle cx=\"110.0\" cy=\"230.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 230.0 L 110.0 194.0\"/><path d=\"M 112.7 200.4 L 110.0 194.0 L 107.3 200.4\" fill=\"none\"/><circle cx=\"240.0\" cy=\"230.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 230.0 L 280.0 230.0\"/><path d=\"M 273.6 232.7 L 280.0 230.0 L 273.6 227.3\" fill=\"none\"/><path d=\"M 112 230 L 238 230\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"230.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text><text x=\"44.0\" y=\"315.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">(S)</text><circle cx=\"110.0\" cy=\"310.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 110.0 310.0 L 150.0 310.0\"/><path d=\"M 143.6 312.7 L 150.0 310.0 L 143.6 307.3\" fill=\"none\"/><circle cx=\"240.0\" cy=\"310.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M 240.0 310.0 L 280.0 310.0\"/><path d=\"M 273.6 312.7 L 280.0 310.0 L 273.6 307.3\" fill=\"none\"/><path d=\"M 112 310 L 238 310\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><circle cx=\"175.0\" cy=\"310.0\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175.0\" y=\"301.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" font-style=\"italic\">X</text></svg>",
+   "status": "published",
+   "notes": ""
   },
   {
    "id": "jee-advanced-2025-p1-q31",
